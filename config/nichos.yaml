@@ -10,9 +10,13 @@
 #              secreto IG_TOKEN; solo cuentas profesionales)
 #   youtube:   su canal, como @nombre (feed público de YouTube)
 #   x:         (Fase 2)
+#   region:    región del público al que le habla (alimenta el mapa y la diversidad regional)
+#   postura:   solo para fuentes con línea política declarada o evidente:
+#              derecha, centro o izquierda (sirve para revisar el balance)
 #
-# Las cuentas de Instagram y YouTube son una primera propuesta: la primera
-# corrida comprueba cada una y las que fallen aparecen en el aviso del
+# Canastas ampliadas a unas 700 fuentes. Dominios, cuentas de Instagram y
+# canales de YouTube son una propuesta sin verificar: la primera corrida
+# comprueba cada una y las que fallen aparecen en el aviso del
 # dashboard y en data/estado/salud_fuentes.json para corregirlas aquí.
 
 nichos:
@@ -26,44 +30,215 @@ nichos:
       - {nombre: Chile Sustentable, dominio: chilesustentable.net}
       - {nombre: OLCA, dominio: olca.cl}
       - {nombre: Ladera Sur, dominio: laderasur.com, instagram: laderasur}
-      - {nombre: País Circular, dominio: paiscircular.cl}
+      - {nombre: País Circular, dominio: paiscircular.cl, instagram: paiscircular}
       - {nombre: Mongabay Latam, dominio: es.mongabay.com}
-      # @siguealchungungo no va aquí: es la cuenta propia y se mide aparte.
+      - {nombre: WWF Chile, dominio: wwf.cl, instagram: wwfchile}
+      - {nombre: Oceana Chile, dominio: chile.oceana.org, instagram: oceanachile}
+      - {nombre: Modatima, dominio: modatima.cl, instagram: modatima}
+      - {nombre: Fundación Basura, dominio: fundacionbasura.org, instagram: fundacionbasura}
+      - {nombre: Codeff, dominio: codeff.cl}
+      - {nombre: Fundación Rewilding Chile, dominio: rewildingchile.org, instagram: rewildingchile}
+      - {nombre: Parques para Chile, dominio: parquesparachile.cl}
+      - {nombre: Así Conserva Chile, dominio: asiconservachile.cl}
+      - {nombre: Fundación Mi Parque, dominio: miparque.cl, instagram: fundacionmiparque}
+      - {nombre: Fundación Legado Chile, dominio: legadochile.cl}
+      - {nombre: Sistema B Chile, dominio: sistemab.org, postura: centro}
+      - {nombre: Acción Empresas, dominio: accionempresas.cl, postura: centro}
+      - {nombre: TriCiclos, dominio: triciclos.net, instagram: triciclos}
+      - {nombre: Algramo, dominio: algramo.com, instagram: algramo}
+      - {nombre: Kyklos, dominio: kyklos.cl}
+      - {nombre: Plastic Oceans Chile, dominio: plasticoceans.cl}
+      - {nombre: Escazú Ahora, dominio: escazuahora.cl, instagram: escazuahora}
+      - {nombre: Fridays for Future Chile, instagram: fridaysforfuturechile}
+      - {nombre: CR2 Centro de Ciencia del Clima y la Resiliencia, dominio: cr2.cl}
+      - {nombre: Instituto de Ecología y Biodiversidad, dominio: ieb-chile.cl}
+      - {nombre: Centro UC de Cambio Global, dominio: cambioglobal.uc.cl}
+      - {nombre: Ministerio del Medio Ambiente, dominio: mma.gob.cl, instagram: mma_chile}
+      - {nombre: Superintendencia del Medio Ambiente, dominio: portal.sma.gob.cl}
+      - {nombre: Servicio de Evaluación Ambiental, dominio: sea.gob.cl}
+      - {nombre: CONAF, dominio: conaf.cl}
+      - {nombre: Tribunal Ambiental de Santiago, dominio: tribunalambiental.cl}
+      - {nombre: Endémico, dominio: endemico.org}
+      - {nombre: Chile Desarrollo Sustentable, dominio: chiledesarrollosustentable.cl, postura: centro}
+      - {nombre: Ecoceanos, dominio: ecoceanos.cl, region: Los Lagos}
+      - {nombre: Aysén Reserva de Vida, dominio: aysenreservadevida.cl, region: Aysén}
+      - {nombre: Red de Acción por los Derechos Ambientales, dominio: radachile.org, region: La Araucanía}
+      - {nombre: Mujeres de Zonas de Sacrificio en Resistencia, instagram: mujeresdezonasdesacrificio, region: Valparaíso}
+      - {nombre: Fundación Relaves, dominio: relaves.org, region: Antofagasta}
+      - {nombre: Observatorio Latinoamericano de Conflictos Ambientales Norte, dominio: olca.cl/norte, region: Tarapacá}
+      - {nombre: Fundación Ñuble Sustentable, dominio: nublesustentable.cl, region: Ñuble}
+      - {nombre: Fundación Huilo Huilo, dominio: huilohuilo.com, region: Los Ríos}
+      - {nombre: Fundación Cequa, dominio: cequa.cl, region: Magallanes}
+      - {nombre: Centro de Estudios Avanzados en Zonas Áridas, dominio: ceaza.cl, region: Coquimbo}
+      - {nombre: Fundación Tierra Austral, dominio: tierraaustral.cl}
+      - {nombre: Centro de Investigación en Ecosistemas de la Patagonia, dominio: ciep.cl, region: Aysén}
+      - {nombre: Instituto Milenio en Socio-Ecología Costera, dominio: secos.cl, region: Valparaíso}
+      - {nombre: Fundación Plantae, dominio: plantae.cl, region: Maule}
+      - {nombre: Fundación Chile Lagos Limpios, dominio: chilelagoslimpios.cl, region: Los Lagos}
+      - {nombre: Atacama Desierto Florido, dominio: desiertoflorido.cl, region: Atacama}
+      - {nombre: Fundación Tompkins Conservation, dominio: tompkinsconservation.org}
+      - {nombre: Cultiva, dominio: cultiva.cl, region: Metropolitana}
 
   futbol:
     nombre: Fútbol y deportes
     grupo: masivo
     fuentes:
       - {nombre: Redgol, dominio: redgol.cl, instagram: redgol}
-      - {nombre: En Cancha, dominio: encancha.cl}  # verificar
+      - {nombre: En Cancha, dominio: encancha.cl}
       - {nombre: ANFP / La Roja, dominio: anfp.cl, instagram: laroja}
-      - {nombre: Colo-Colo, instagram: colocolo}
-      - {nombre: Universidad de Chile (club), instagram: udechile}
-      - {nombre: Universidad Católica (club), instagram: cruzados_oficial}
-      - {nombre: ESPN Chile, youtube: "@ESPNChile"}
-      - {nombre: TNT Sports Chile, youtube: "@TNTSportsCL"}
+      - {nombre: Al Aire Libre, dominio: alairelibre.cl}
+      - {nombre: Dale Albo, dominio: dalealbo.cl}
+      - {nombre: ESPN Chile, dominio: espn.cl, youtube: '@ESPNChile'}
+      - {nombre: TNT Sports Chile, dominio: tntsports.cl, youtube: '@TNTSportsCL'}
+      - {nombre: CDF, dominio: cdf.cl}
+      - {nombre: Comité Olímpico de Chile, dominio: coch.cl, instagram: teamchile_coch}
+      - {nombre: Instituto Nacional de Deportes, dominio: ind.cl}
+      - {nombre: Ministerio del Deporte, dominio: mindep.cl}
+      - {nombre: Colo-Colo, dominio: colocolo.cl, instagram: colocolo, region: Metropolitana}
+      - {nombre: Universidad de Chile (club), dominio: udechile.cl, instagram: udechile, region: Metropolitana}
+      - {nombre: Universidad Católica (club), dominio: cruzados.cl, instagram: cruzados_oficial, region: Metropolitana}
+      - {nombre: Unión Española, dominio: unionespanola.cl, region: Metropolitana}
+      - {nombre: Audax Italiano, dominio: audaxitaliano.cl, region: Metropolitana}
+      - {nombre: Palestino, dominio: palestino.cl, region: Metropolitana}
+      - {nombre: Magallanes (club), dominio: clubmagallanes.cl, region: Metropolitana}
+      - {nombre: Everton de Viña del Mar, dominio: everton.cl, region: Valparaíso}
+      - {nombre: Santiago Wanderers, dominio: santiagowanderers.cl, region: Valparaíso}
+      - {nombre: Unión La Calera, dominio: unionlacalera.cl, region: Valparaíso}
+      - {nombre: Unión San Felipe, dominio: unionsanfelipe.cl, region: Valparaíso}
+      - {nombre: San Marcos de Arica, dominio: sanmarcosdearica.cl, region: Arica y Parinacota}
+      - {nombre: Deportes Iquique, dominio: deportesiquique.cl, region: Tarapacá}
+      - {nombre: Cobreloa, dominio: cobreloa.cl, region: Antofagasta}
+      - {nombre: Deportes Antofagasta, dominio: cdantofagasta.cl, region: Antofagasta}
+      - {nombre: Cobresal, dominio: cobresal.cl, region: Atacama}
+      - {nombre: Deportes Copiapó, dominio: deportescopiapo.cl, region: Atacama}
+      - {nombre: Coquimbo Unido, dominio: coquimbounido.cl, region: Coquimbo}
+      - {nombre: Deportes La Serena, dominio: deporteslaserena.cl, region: Coquimbo}
+      - {nombre: O'Higgins FC, dominio: ohigginsfc.cl, region: O'Higgins}
+      - {nombre: Rangers de Talca, dominio: rangers.cl, region: Maule}
+      - {nombre: Curicó Unido, dominio: curicounido.cl, region: Maule}
+      - {nombre: Ñublense, dominio: nublense.cl, region: Ñuble}
+      - {nombre: Huachipato, dominio: huachipato.cl, region: Biobío}
+      - {nombre: Universidad de Concepción (club), dominio: cdudec.cl, region: Biobío}
+      - {nombre: Deportes Concepción, dominio: deportesconcepcion.cl, region: Biobío}
+      - {nombre: Deportes Temuco, dominio: deportestemuco.cl, region: La Araucanía}
+      - {nombre: Deportes Valdivia, dominio: deportesvaldivia.cl, region: Los Ríos}
+      - {nombre: Deportes Puerto Montt, dominio: deportespuertomontt.cl, region: Los Lagos}
+      - {nombre: Deportes Provincial Osorno, dominio: provincialosorno.cl, region: Los Lagos}
+      - {nombre: Deportes Magallanes Punta Arenas, dominio: pinguinosfc.cl, region: Magallanes}
+      - {nombre: Federación de Básquetbol de Chile, dominio: febachile.cl}
+      - {nombre: Federación de Rugby (Chile Rugby), dominio: chilerugby.cl}
+      - {nombre: Federación de Tenis de Chile, dominio: tenischile.cl}
+      - {nombre: Federación Atlética de Chile, dominio: fedachi.cl}
       - {nombre: Arturo Vidal, instagram: kingarturo23oficial}
+      - {nombre: Alexis Sánchez, instagram: alexis_officia1}
+      - {nombre: Claudio Bravo, instagram: claudiobravo1}
+      - {nombre: Fútbol Femenino Chile (ANFP), dominio: futbolfemenino.cl}
+      - {nombre: Running Chile, dominio: runningchile.cl}
+      - {nombre: Maratón de Santiago, dominio: maratondesantiago.com, region: Metropolitana}
 
   farandula:
     nombre: Farándula y entretenimiento
     grupo: masivo
     fuentes:
       - {nombre: La Cuarta, dominio: lacuarta.com, instagram: lacuarta}
-      - {nombre: Mega, dominio: mega.cl, instagram: mega, youtube: "@MegaChile"}
-      - {nombre: Chilevisión, dominio: chilevision.cl, instagram: chilevision, youtube: "@chilevision"}
-      - {nombre: Canal 13, dominio: 13.cl, instagram: canal13, youtube: "@canal13"}
-      - {nombre: TVN, dominio: tvn.cl, instagram: tvn, youtube: "@tvn"}
-      - {nombre: Festival de Viña del Mar, instagram: festivaldevina}
+      - {nombre: Mega, dominio: mega.cl, instagram: mega, youtube: '@MegaChile'}
+      - {nombre: Chilevisión, dominio: chilevision.cl, instagram: chilevision, youtube: '@chilevision'}
+      - {nombre: Canal 13, dominio: 13.cl, instagram: canal13, youtube: '@canal13'}
+      - {nombre: TVN, dominio: tvn.cl, instagram: tvn, youtube: '@tvn'}
+      - {nombre: La Red, dominio: lared.cl, instagram: lared}
+      - {nombre: TV+, dominio: tvmas.tv}
+      - {nombre: Publimetro, dominio: publimetro.cl, instagram: publimetrochile}
+      - {nombre: Página 7, dominio: pagina7.cl}
+      - {nombre: Glamorama, dominio: glamorama.cl}
+      - {nombre: ADN Radio, dominio: adnradio.cl}
+      - {nombre: Radio Corazón, dominio: corazon.cl}
+      - {nombre: Radio Pudahuel, dominio: pudahuel.cl}
+      - {nombre: Radio Carolina, dominio: carolina.cl}
+      - {nombre: Radio Futuro, dominio: futuro.cl}
+      - {nombre: Radio Rock & Pop, dominio: rockandpop.cl}
+      - {nombre: Radio Concierto, dominio: concierto.cl}
+      - {nombre: Radio Imagina, dominio: imagina.cl}
+      - {nombre: Radio Activa, dominio: radioactiva.cl}
+      - {nombre: Radio FM Dos, dominio: fmdos.cl}
+      - {nombre: Radio Romántica, dominio: romantica.cl}
+      - {nombre: Radio Disney Chile, dominio: radiodisney.cl}
+      - {nombre: Festival de Viña del Mar, dominio: festivaldevina.cl, instagram: festivaldevina, region: Valparaíso}
+      - {nombre: Festival del Huaso de Olmué, dominio: festivaldeolmue.cl, region: Valparaíso}
+      - {nombre: Lollapalooza Chile, dominio: lollapaloozacl.com, instagram: lollapaloozacl, region: Metropolitana}
+      - {nombre: Fauna Primavera, dominio: faunaprimavera.cl, region: Metropolitana}
+      - {nombre: Movistar Arena, dominio: movistararena.cl, instagram: movistararena, region: Metropolitana}
+      - {nombre: Teatro Caupolicán, dominio: teatrocaupolican.cl, region: Metropolitana}
+      - {nombre: Teatro Municipal de Santiago, dominio: municipal.cl, region: Metropolitana}
+      - {nombre: Santiago a Mil, dominio: teatroamil.cl, instagram: fundacionteatroamil, region: Metropolitana}
       - {nombre: Katteyes, instagram: katteyes}
+      - {nombre: UCV TV, dominio: ucvtv.cl, region: Valparaíso}
+      - {nombre: Canal 9 Biobío Televisión, dominio: canal9.cl, region: Biobío}
+      - {nombre: TVU Concepción, dominio: tvu.cl, region: Biobío}
+      - {nombre: ITV Patagonia, dominio: itvpatagonia.com, region: Magallanes}
+      - {nombre: Antofagasta TV, dominio: antofagastatv.cl, region: Antofagasta}
+      - {nombre: Atacama TV, dominio: atacamatv.cl, region: Atacama}
+      - {nombre: Thema TV Coquimbo, dominio: thematv.cl, region: Coquimbo}
+      - {nombre: Canal 2 San Antonio, dominio: canal2.cl, region: Valparaíso}
+      - {nombre: Contivisión Maule, dominio: contivision.cl, region: Maule}
+      - {nombre: Puerto Montt TV (Canal 13 Regional Sur), dominio: soyosorno.cl/tv, region: Los Lagos}
+      - {nombre: Radio Sago Osorno, dominio: radiosago.cl, region: Los Lagos}
+      - {nombre: Radio Bienvenida Temuco, dominio: radiobienvenida.cl, region: La Araucanía}
+      - {nombre: Radio Polar Punta Arenas, dominio: radiopolar.com, region: Magallanes}
+      - {nombre: Radio Madero Iquique, dominio: radiomadero.cl, region: Tarapacá}
+      - {nombre: Radio Neura Arica, dominio: radioneura.cl, region: Arica y Parinacota}
+      - {nombre: Radio Santa María Aysén, dominio: radiosantamaria.cl, region: Aysén}
+      - {nombre: Radio Ñuble, dominio: radionuble.cl, region: Ñuble}
+      - {nombre: Radio Valparaíso, dominio: radiovalparaiso.cl, region: Valparaíso}
+      - {nombre: Radio El Conquistador, dominio: elconquistadorfm.net}
+      - {nombre: Cinemark Chile, dominio: cinemark.cl}
+      - {nombre: Netflix Latinoamérica, instagram: netflixlat}
 
   humor:
     nombre: Humor y memes
     grupo: masivo
-    # Vive casi entero en redes. El equipo debería sumar las cuentas que de verdad circulan.
     fuentes:
       - {nombre: Chilememeo, instagram: chilememeo}
-      - {nombre: Edo Caroe, instagram: edocaroe, youtube: "@EdoCaroe"}
-      - {nombre: Stefan Kramer, instagram: stefankramer, youtube: "@StefanKramer"}
+      - {nombre: Edo Caroe, instagram: edocaroe, youtube: '@EdoCaroe'}
+      - {nombre: Stefan Kramer, instagram: stefankramer, youtube: '@StefanKramer'}
+      - {nombre: The Clinic, dominio: theclinic.cl, instagram: theclinicchile, postura: izquierda}
+      - {nombre: 'Chilevisión Humor (Sin Filtros, etc.)', youtube: '@chilevisionhumor'}
+      - {nombre: Club de la Comedia, instagram: clubdelacomedia}
+      - {nombre: Comedy Central Latinoamérica, instagram: comedycentrallatam}
+      - {nombre: Paul Vásquez (El Flaco), instagram: elflacopaulvasquez}
+      - {nombre: Bombo Fica, instagram: bombofica}
+      - {nombre: Ernesto Belloni (Che Copete), instagram: ernestobelloni}
+      - {nombre: Natalia Valdebenito, instagram: nataliavaldebenito}
+      - {nombre: Javiera Contador, instagram: javicontador}
+      - {nombre: Coco Legrand, instagram: cocolegrand}
+      - {nombre: Fabrizio Copano, instagram: fabriziocopano, youtube: '@FabrizioCopano'}
+      - {nombre: Pedro Ruminot, instagram: pedroruminot}
+      - {nombre: Sergio Freire, instagram: sergiofreire}
+      - {nombre: Jani Dueñas, instagram: janiduenas}
+      - {nombre: Alison Mandel, instagram: alisonmandel}
+      - {nombre: Felipe Avello, instagram: felipeavello}
+      - {nombre: Luis Slimming, instagram: luisslimming}
+      - {nombre: Dinamita Show, instagram: dinamitashow}
+      - {nombre: Memes Chile, instagram: memeschile}
+      - {nombre: Chile Memes, instagram: chile.memes}
+      - {nombre: Huevadas Chilenas, instagram: huevadaschilenas}
+      - {nombre: Momos Chilenos, instagram: momoschilenos}
+      - {nombre: Conce Memes, instagram: concememes, region: Biobío}
+      - {nombre: Valpo Memes, instagram: valpomemes, region: Valparaíso}
+      - {nombre: Temuco Memes, instagram: temucomemes, region: La Araucanía}
+      - {nombre: Antofa Memes, instagram: antofamemes, region: Antofagasta}
+      - {nombre: Iquique Memes, instagram: iquiquememes, region: Tarapacá}
+      - {nombre: Memes de La Serena, instagram: laserenamemes, region: Coquimbo}
+      - {nombre: Punta Arenas Memes, instagram: puntaarenasmemes, region: Magallanes}
+      - {nombre: Valdivia Memes, instagram: valdiviamemes, region: Los Ríos}
+      - {nombre: Puerto Montt Memes, instagram: puertomonttmemes, region: Los Lagos}
+      - {nombre: Talca Memes, instagram: talcamemes, region: Maule}
+      - {nombre: Rancagua Memes, instagram: rancaguamemes, region: O'Higgins}
+      - {nombre: Chillán Memes, instagram: chillanmemes, region: Ñuble}
+      - {nombre: Arica Memes, instagram: aricamemes, region: Arica y Parinacota}
+      - {nombre: Copiapó Memes, instagram: copiapomemes, region: Atacama}
+      - {nombre: Coyhaique Memes, instagram: coyhaiquememes, region: Aysén}
+      - {nombre: Radio Pudahuel Humor (La Mañana de Pudahuel), youtube: '@RadioPudahuel'}
+      - {nombre: Kramer Humor YouTube, youtube: '@KramerOficial'}
 
   finanzas:
     nombre: Finanzas y emprendimiento
@@ -72,8 +247,59 @@ nichos:
       - {nombre: Diario Financiero, dominio: df.cl, instagram: diariofinanciero}
       - {nombre: Sercotec, dominio: sercotec.cl, instagram: sercotec}
       - {nombre: Corfo, dominio: corfo.cl, instagram: corfo}
-      - {nombre: Fintual, instagram: fintual, youtube: "@Fintual"}
+      - {nombre: Fintual, dominio: fintual.cl, instagram: fintual, youtube: '@Fintual'}
       - {nombre: Romina Capetillo, instagram: rominacapetillo}
+      - {nombre: Pulso (La Tercera), dominio: latercera.com/pulso}
+      - {nombre: Emol Economía, dominio: emol.com/noticias/economia}
+      - {nombre: El Mostrador Mercados, dominio: elmostrador.cl/mercados}
+      - {nombre: Revista Capital, dominio: capital.cl}
+      - {nombre: Ex-Ante, dominio: ex-ante.cl, postura: centro}
+      - {nombre: Bolsa de Santiago, dominio: bolsadesantiago.com}
+      - {nombre: Banco Central de Chile, dominio: bcentral.cl}
+      - {nombre: Comisión para el Mercado Financiero, dominio: cmfchile.cl}
+      - {nombre: Ministerio de Hacienda, dominio: hacienda.cl}
+      - {nombre: Servicio de Impuestos Internos, dominio: sii.cl}
+      - {nombre: Superintendencia de Pensiones, dominio: spensiones.cl}
+      - {nombre: INE Chile, dominio: ine.gob.cl, instagram: ine_chile}
+      - {nombre: Dirección del Trabajo, dominio: dt.gob.cl}
+      - {nombre: Ministerio de Economía, dominio: economia.gob.cl}
+      - {nombre: CPC Confederación de la Producción y del Comercio, dominio: cpc.cl, postura: derecha}
+      - {nombre: Sofofa, dominio: sofofa.cl, postura: derecha}
+      - {nombre: Cámara Chilena de la Construcción, dominio: cchc.cl}
+      - {nombre: Cámara Nacional de Comercio, dominio: cnc.cl}
+      - {nombre: Conapyme, dominio: conapyme.cl}
+      - {nombre: Asech Asociación de Emprendedores, dominio: asech.cl}
+      - {nombre: Endeavor Chile, dominio: endeavor.cl}
+      - {nombre: Start-Up Chile, dominio: startupchile.org}
+      - {nombre: Fundación Sol, dominio: fundacionsol.cl, postura: izquierda}
+      - {nombre: Clapes UC, dominio: clapesuc.cl}
+      - {nombre: OCEC UDP, dominio: ocec.udp.cl}
+      - {nombre: Observatorio del Contexto Económico, dominio: ocec.udp.cl/observatorio}
+      - {nombre: CEP Centro de Estudios Públicos, dominio: cepchile.cl, postura: centro}
+      - {nombre: Espacio Público, dominio: espaciopublico.cl, postura: centro}
+      - {nombre: Banco Estado, dominio: bancoestado.cl, instagram: bancoestado}
+      - {nombre: Caja Los Andes, dominio: cajalosandes.cl}
+      - {nombre: Chilecompra, dominio: chilecompra.cl}
+      - {nombre: Mujeres Empresarias, dominio: mujeresempresarias.cl}
+      - {nombre: Cámara de Comercio de Santiago, dominio: ccs.cl}
+      - {nombre: Asociación de Bancos, dominio: abif.cl}
+      - {nombre: Asociación de AFP, dominio: aafp.cl, postura: derecha}
+      - {nombre: Coordinadora No+AFP, dominio: coordinadoranomasafp.cl, postura: izquierda}
+      - {nombre: El Mercurio Inversiones, dominio: elmercurio.com/inversiones}
+      - {nombre: Señal DF (podcast/video), youtube: '@DiarioFinancieroCL'}
+      - {nombre: Rankia Chile, dominio: rankia.cl}
+      - {nombre: Cámara de Comercio de Valparaíso, dominio: ccv.cl, region: Valparaíso}
+      - {nombre: Cámara de la Producción y del Comercio de Concepción, dominio: cpcc.cl, region: Biobío}
+      - {nombre: Asociación de Industriales de Antofagasta, dominio: aia.cl, region: Antofagasta}
+      - {nombre: Corporación de Desarrollo Productivo de La Araucanía, dominio: corparaucania.cl, region: La Araucanía}
+      - {nombre: Cámara Chilena de Comercio de Magallanes, dominio: camaramagallanes.cl, region: Magallanes}
+      - {nombre: Corporación Industrial para el Desarrollo Regional del Biobío, dominio: cidere.cl, region: Biobío}
+      - {nombre: Asociación de Industriales de Iquique, dominio: aiiquique.cl, region: Tarapacá}
+      - {nombre: Corproa Atacama, dominio: corproa.cl, region: Atacama}
+      - {nombre: Consejo Minero, dominio: consejominero.cl}
+      - {nombre: Sonami, dominio: sonami.cl}
+      - {nombre: Cochilco, dominio: cochilco.cl}
+      - {nombre: Mercado Libre Chile Noticias, dominio: mercadolibre.cl/blog}
 
   hogar:
     nombre: Hogar, familia y consumo
@@ -85,9 +311,56 @@ nichos:
       - {nombre: Junji, dominio: junji.gob.cl, instagram: junjichile}
       - {nombre: Chile Crece Más, instagram: chilecrecemas}
       - {nombre: Mamá Porque, instagram: mamaporque}
-      - {nombre: Revista Paula, instagram: revistapaula}
-      - {nombre: ASOF ferias libres, instagram: asofchile}
+      - {nombre: Revista Paula, dominio: paula.cl, instagram: revistapaula}
+      - {nombre: ASOF ferias libres, dominio: asof.cl, instagram: asofchile}
       - {nombre: Álvaro Barrientos, instagram: alvarobarrientos}
+      - {nombre: Ministerio de Educación, dominio: mineduc.cl, instagram: mineduc}
+      - {nombre: Agencia de Calidad de la Educación, dominio: agenciaeducacion.cl}
+      - {nombre: Superintendencia de Educación, dominio: supereduc.cl}
+      - {nombre: Colegio de Profesores, dominio: colegiodeprofesores.cl, postura: izquierda}
+      - {nombre: Fundación Integra, dominio: integra.cl, instagram: fundacionintegra}
+      - {nombre: Elige Educar, dominio: eligeeducar.cl, instagram: eligeeducar}
+      - {nombre: Acción Educar, dominio: accioneducar.cl, postura: derecha}
+      - {nombre: Fundación Familias Primero, dominio: familiasprimero.cl, postura: derecha}
+      - {nombre: Comunidad Mujer, dominio: comunidadmujer.cl, postura: centro}
+      - {nombre: Corporación Humanas, dominio: humanas.cl, postura: izquierda}
+      - {nombre: Defensoría de la Niñez, dominio: defensorianinez.cl}
+      - {nombre: Mejor Niñez, dominio: mejorninez.cl}
+      - {nombre: Ministerio de la Mujer, dominio: minmujeryeg.gob.cl}
+      - {nombre: Ministerio de Desarrollo Social y Familia, dominio: desarrollosocialyfamilia.gob.cl}
+      - {nombre: Ministerio de Vivienda, dominio: minvu.gob.cl}
+      - {nombre: Techo Chile, dominio: techo.org/chile, instagram: techochile}
+      - {nombre: Hogar de Cristo Vivienda (Fundación Vivienda), dominio: fundacionvivienda.cl}
+      - {nombre: Desafío Levantemos Chile, dominio: levantemoschile.cl, instagram: levantemoschile}
+      - {nombre: Fundación Mi Casa, dominio: fundacionmicasa.cl}
+      - {nombre: Conadecus (consumidores), dominio: conadecus.cl}
+      - {nombre: Odecu (consumidores), dominio: odecu.cl}
+      - {nombre: 'Lider (supermercado, ofertas)', dominio: lider.cl}
+      - {nombre: Jumbo, dominio: jumbo.cl}
+      - {nombre: Unimarc, dominio: unimarc.cl}
+      - {nombre: Tottus, dominio: tottus.cl}
+      - {nombre: Falabella, dominio: falabella.com}
+      - {nombre: Paris, dominio: paris.cl}
+      - {nombre: Cyber Day Chile, dominio: cyber.cl}
+      - {nombre: Recetas Gourmet (Revista), dominio: gourmet.cl}
+      - {nombre: Cocina Chilena, instagram: cocinachilena}
+      - {nombre: La Vale Cocina, instagram: lavalecocina}
+      - {nombre: Javiera Suárez, instagram: javierasuarezr}
+      - {nombre: Crianza Respetuosa Chile, instagram: crianzarespetuosachile}
+      - {nombre: Biobío Mujer (Radio Bío-Bío), dominio: biobiochile.cl/biobiochile/vida-actual}
+      - {nombre: Ya (El Mercurio), dominio: ya.cl}
+      - {nombre: Mujer (La Tercera), dominio: latercera.com/mouse}
+      - {nombre: Apoderados Chile (Corpade), dominio: corpade.cl}
+      - {nombre: Fundación Educacional Oportunidad, dominio: fundacionoportunidad.cl}
+      - {nombre: Enseña Chile, dominio: ensenachile.cl}
+      - {nombre: Junaeb, dominio: junaeb.cl}
+      - {nombre: Feria Lo Valledor, dominio: lovalledor.cl, region: Metropolitana}
+      - {nombre: Feria Pinto Temuco, instagram: feriapintotemuco, region: La Araucanía}
+      - {nombre: SEREMI Educación Biobío, dominio: biobio.mineduc.cl, region: Biobío}
+      - {nombre: SEREMI Educación Antofagasta, dominio: antofagasta.mineduc.cl, region: Antofagasta}
+      - {nombre: SEREMI Educación La Araucanía, dominio: araucania.mineduc.cl, region: La Araucanía}
+      - {nombre: SEREMI Educación Los Lagos, dominio: loslagos.mineduc.cl, region: Los Lagos}
+      - {nombre: SEREMI Educación Valparaíso, dominio: valparaiso.mineduc.cl, region: Valparaíso}
 
   salud:
     nombre: Salud y bienestar
@@ -98,28 +371,153 @@ nichos:
       - {nombre: Clínica Las Condes, dominio: clinicalascondes.cl, instagram: clinicalascondes}
       - {nombre: Clínica Alemana, dominio: alemana.cl, instagram: clinicaalemana}
       - {nombre: Elige Vivir Sano, instagram: eligevivirsano}
+      - {nombre: Instituto de Salud Pública, dominio: ispch.cl}
+      - {nombre: Fonasa, dominio: fonasa.cl, instagram: fonasa}
+      - {nombre: Superintendencia de Salud, dominio: supersalud.gob.cl}
+      - {nombre: Cenabast, dominio: cenabast.cl}
+      - {nombre: Red de Salud UC Christus, dominio: ucchristus.cl}
+      - {nombre: Clínica Santa María, dominio: clinicasantamaria.cl}
+      - {nombre: Clínica Dávila, dominio: davila.cl}
+      - {nombre: Clínica Indisa, dominio: indisa.cl}
+      - {nombre: Hospital Clínico Universidad de Chile, dominio: redclinica.cl}
+      - {nombre: Isapres de Chile, dominio: isapresdechile.cl, postura: derecha}
+      - {nombre: Fundación Las Rosas, dominio: fundacionlasrosas.cl}
+      - {nombre: Teletón, dominio: teleton.cl, instagram: teletonchile}
+      - {nombre: Fundación Arturo López Pérez, dominio: falp.cl}
+      - {nombre: Coaniquem, dominio: coaniquem.cl}
+      - {nombre: Colegio de Enfermeras, dominio: colegiodeenfermeras.cl}
+      - {nombre: Colegio de Psicólogos, dominio: colegiopsicologos.cl}
+      - {nombre: Colegio de Nutricionistas, dominio: nutricionistasdechile.cl}
+      - {nombre: Colegio de Químicos Farmacéuticos, dominio: colegiofarmaceutico.cl}
+      - {nombre: Confusam, dominio: confusam.cl, postura: izquierda}
+      - {nombre: Fenpruss, dominio: fenpruss.cl}
+      - {nombre: Sociedad Chilena de Pediatría, dominio: sochipe.cl}
+      - {nombre: Sociedad Chilena de Enfermedades Respiratorias, dominio: serchile.cl}
+      - {nombre: Sociedad Chilena de Salud Mental, dominio: schilesaludmental.cl}
+      - {nombre: Escuela de Salud Pública UChile, dominio: saludpublica.uchile.cl}
+      - {nombre: Centro de Políticas Públicas UC (Salud), dominio: politicaspublicas.uc.cl}
+      - {nombre: Instituto de Salud Pública Universidad Andrés Bello, dominio: ispub.unab.cl}
+      - {nombre: Observatorio Chileno de Salud Pública, dominio: ochisap.cl}
+      - {nombre: Fundación Todo Mejora, dominio: todomejora.org}
+      - {nombre: Fundación José Ignacio, dominio: fundacionjoseignacio.org}
+      - {nombre: Senda, dominio: senda.gob.cl}
+      - {nombre: Cruz Verde, dominio: cruzverde.cl}
+      - {nombre: Farmacias Ahumada, dominio: farmaciasahumada.cl}
+      - {nombre: Salcobrand, dominio: salcobrand.cl}
+      - {nombre: Farmacias Populares (Achifarp), dominio: achifarp.cl}
+      - {nombre: MedLab Media (salud), dominio: medichi.cl}
+      - {nombre: Servicio de Salud Biobío, dominio: ssbiobio.cl, region: Biobío}
+      - {nombre: Servicio de Salud Concepción, dominio: ssconcepcion.cl, region: Biobío}
+      - {nombre: Servicio de Salud Valparaíso San Antonio, dominio: ssvsa.cl, region: Valparaíso}
+      - {nombre: Servicio de Salud Antofagasta, dominio: ssantofagasta.cl, region: Antofagasta}
+      - {nombre: Servicio de Salud Araucanía Sur, dominio: araucaniasur.cl, region: La Araucanía}
+      - {nombre: Servicio de Salud Magallanes, dominio: ssmagallanes.cl, region: Magallanes}
+      - {nombre: Servicio de Salud Arica, dominio: saludarica.cl, region: Arica y Parinacota}
+      - {nombre: Servicio de Salud Iquique, dominio: saludiquique.cl, region: Tarapacá}
+      - {nombre: Servicio de Salud Atacama, dominio: saludatacama.cl, region: Atacama}
+      - {nombre: Servicio de Salud Coquimbo, dominio: sscoquimbo.cl, region: Coquimbo}
+      - {nombre: Servicio de Salud O'Higgins, dominio: saludohiggins.cl, region: O'Higgins}
+      - {nombre: Servicio de Salud Maule, dominio: ssmaule.cl, region: Maule}
+      - {nombre: Servicio de Salud Ñuble, dominio: serviciodesaludnuble.cl, region: Ñuble}
+      - {nombre: Servicio de Salud Valdivia, dominio: ssvaldivia.cl, region: Los Ríos}
+      - {nombre: Servicio de Salud Reloncaví, dominio: ssdelreloncavi.cl, region: Los Lagos}
+      - {nombre: Servicio de Salud Aysén, dominio: saludaysen.cl, region: Aysén}
 
   mascotas:
     nombre: Mascotas y animales
     grupo: vida_cotidiana
     fuentes:
-      - {nombre: Colegio Médico Veterinario, dominio: colegioveterinario.cl}  # verificar
-      - {nombre: Mascotas Online, dominio: mascotasonline.cl}  # verificar
+      - {nombre: Colegio Médico Veterinario, dominio: colegioveterinario.cl}
+      - {nombre: Mascotas Online, dominio: mascotasonline.cl}
       - {nombre: Fundación Ayuda Callejeros, instagram: ayudacallejeros}
       - {nombre: Sonrisa Animal Chile, instagram: sonrisaanimalchile}
       - {nombre: Patitas Amigas, instagram: patitasamigas}
-      - {nombre: Mascota Protegida, instagram: mascotaprotegida}
+      - {nombre: Mascota Protegida (Subdere), dominio: mascotaprotegida.cl, instagram: mascotaprotegida}
+      - {nombre: SAG Servicio Agrícola y Ganadero, dominio: sag.gob.cl}
+      - {nombre: Subdere, dominio: subdere.gov.cl}
+      - {nombre: Fundación Adopta, dominio: fundacionadopta.cl, instagram: fundacionadopta}
+      - {nombre: Fundación Huellas Chile, instagram: huellaschile}
+      - {nombre: Fundación Abandonados, instagram: fundacionabandonados}
+      - {nombre: Fundación Rescata un Amigo, instagram: rescataunamigo}
+      - {nombre: Animal Libre, dominio: animallibre.org, instagram: animallibre, postura: izquierda}
+      - {nombre: Fundación Vegetarianos Hoy, dominio: vegetarianoshoy.org}
+      - {nombre: Sociedad Protectora de Animales Benjamín Vicuña Mackenna, dominio: protectora.cl}
+      - {nombre: Rescate Animal Chile, instagram: rescateanimalchile}
+      - {nombre: Buin Zoo, dominio: buinzoo.cl, instagram: buinzoo, region: Metropolitana}
+      - {nombre: Zoológico Nacional (Parque Metropolitano), dominio: parquemet.cl, region: Metropolitana}
+      - {nombre: Museo Nacional de Historia Natural, dominio: mnhn.gob.cl}
+      - {nombre: Red de Observadores de Aves de Chile, dominio: redobservadores.cl}
+      - {nombre: Aves de Chile, dominio: avesdechile.cl}
+      - {nombre: Clínica Veterinaria UChile, dominio: veterinaria.uchile.cl}
+      - {nombre: Facultad de Ciencias Veterinarias UdeC, dominio: veterinaria.udec.cl, region: Biobío}
+      - {nombre: Facultad de Veterinaria UACh, dominio: veterinaria.uach.cl, region: Los Ríos}
+      - {nombre: Sernapesca (fauna marina), dominio: sernapesca.cl}
+      - {nombre: Fundación Ballena Azul, dominio: ballenaazul.org, region: Los Lagos}
+      - {nombre: CONAF Fauna, dominio: conaf.cl/fauna}
+      - {nombre: Ladera Sur Fauna, dominio: laderasur.com/fauna}
+      - {nombre: SuperZoo, dominio: superzoo.cl}
 
   jovenes:
     nombre: Jóvenes y cultura urbana
     grupo: identitario
     fuentes:
       - {nombre: INJUV, dominio: injuv.gob.cl, instagram: injuv}
-      - {nombre: Universidad de Chile, dominio: uchile.cl, instagram: uchile}
-      - {nombre: Pontificia Universidad Católica, dominio: uc.cl, instagram: ucatolica}
-      - {nombre: Jere Klein, instagram: jereklein, youtube: "@JereKlein"}
-      - {nombre: FloyyMenor, instagram: floyymenor, youtube: "@FloyyMenor"}
-      - {nombre: Nico Borie, youtube: "@nicoborie"}
+      - {nombre: Universidad de Chile, dominio: uchile.cl, instagram: uchile, region: Metropolitana}
+      - {nombre: Pontificia Universidad Católica, dominio: uc.cl, instagram: ucatolica, region: Metropolitana}
+      - {nombre: Jere Klein, instagram: jereklein, youtube: '@JereKlein'}
+      - {nombre: FloyyMenor, instagram: floyymenor, youtube: '@FloyyMenor'}
+      - {nombre: Nico Borie, youtube: '@nicoborie'}
+      - {nombre: Cris MJ, instagram: crismj, youtube: '@CrisMJ'}
+      - {nombre: Pailita, instagram: pailita, youtube: '@Pailita'}
+      - {nombre: Marcianeke, instagram: marcianeke, youtube: '@Marcianeke'}
+      - {nombre: Young Cister, instagram: youngcister, youtube: '@YoungCister'}
+      - {nombre: Princesa Alba, instagram: princesaalba}
+      - {nombre: Mon Laferte, instagram: monlaferte, youtube: '@MonLaferte'}
+      - {nombre: Los Bunkers, instagram: losbunkers}
+      - {nombre: Javiera Mena, instagram: javieramena}
+      - {nombre: Germán Garmendia (HolaSoyGerman), instagram: germangarmendia, youtube: '@HolaSoyGerman'}
+      - {nombre: JuegaGerman, youtube: '@JuegaGerman'}
+      - {nombre: Kika Silva, instagram: kikasilvaa}
+      - {nombre: Confech (estudiantes), instagram: confech, postura: izquierda}
+      - {nombre: FECH, dominio: fech.cl, instagram: fech_uchile, postura: izquierda}
+      - {nombre: FEUC, instagram: feuc}
+      - {nombre: Movimiento Gremial UC, instagram: gremialismo, postura: derecha}
+      - {nombre: Universidad de Santiago, dominio: usach.cl, instagram: usach, region: Metropolitana}
+      - {nombre: Universidad Diego Portales, dominio: udp.cl, region: Metropolitana}
+      - {nombre: Universidad Adolfo Ibáñez, dominio: uai.cl}
+      - {nombre: Universidad de los Andes, dominio: uandes.cl, region: Metropolitana}
+      - {nombre: Universidad del Desarrollo, dominio: udd.cl}
+      - {nombre: Universidad de Valparaíso, dominio: uv.cl, region: Valparaíso}
+      - {nombre: Pontificia Universidad Católica de Valparaíso, dominio: pucv.cl, region: Valparaíso}
+      - {nombre: Universidad Técnica Federico Santa María, dominio: usm.cl, region: Valparaíso}
+      - {nombre: Universidad de Concepción, dominio: udec.cl, instagram: udeconce, region: Biobío}
+      - {nombre: Universidad del Bío-Bío, dominio: ubiobio.cl, region: Biobío}
+      - {nombre: Universidad de La Frontera, dominio: ufro.cl, region: La Araucanía}
+      - {nombre: Universidad Austral de Chile, dominio: uach.cl, region: Los Ríos}
+      - {nombre: Universidad de Los Lagos, dominio: ulagos.cl, region: Los Lagos}
+      - {nombre: Universidad de Magallanes, dominio: umag.cl, region: Magallanes}
+      - {nombre: Universidad de Antofagasta, dominio: uantof.cl, region: Antofagasta}
+      - {nombre: Universidad Católica del Norte, dominio: ucn.cl, region: Antofagasta}
+      - {nombre: Universidad de Tarapacá, dominio: uta.cl, region: Arica y Parinacota}
+      - {nombre: Universidad Arturo Prat, dominio: unap.cl, region: Tarapacá}
+      - {nombre: Universidad de Atacama, dominio: uda.cl, region: Atacama}
+      - {nombre: Universidad de La Serena, dominio: userena.cl, region: Coquimbo}
+      - {nombre: Universidad de O'Higgins, dominio: uoh.cl, region: O'Higgins}
+      - {nombre: Universidad de Talca, dominio: utalca.cl, region: Maule}
+      - {nombre: Universidad Católica del Maule, dominio: ucm.cl, region: Maule}
+      - {nombre: Universidad de Aysén, dominio: uaysen.cl, region: Aysén}
+      - {nombre: Duoc UC, dominio: duoc.cl, instagram: duocuc}
+      - {nombre: Inacap, dominio: inacap.cl, instagram: inacap}
+      - {nombre: DEMRE (PAES), dominio: demre.cl}
+      - {nombre: Puntaje Nacional, dominio: puntajenacional.cl, youtube: '@PuntajeNacional'}
+      - {nombre: Ministerio de las Culturas, dominio: cultura.gob.cl}
+      - {nombre: Centro Gabriela Mistral GAM, dominio: gam.cl, instagram: centrogam, region: Metropolitana}
+      - {nombre: Juventudes Comunistas, instagram: jjcc_chile, postura: izquierda}
+      - {nombre: Juventud UDI, instagram: juventududi, postura: derecha}
+      - {nombre: Juventud Republicana, instagram: juventudrepublicana, postura: derecha}
+      - {nombre: Juventud Socialista, instagram: jsdechile, postura: izquierda}
+      - {nombre: Jóvenes RN, instagram: jovenesrn, postura: derecha}
+      - {nombre: Juventud Frente Amplio, instagram: juventudfa, postura: izquierda}
 
   regiones:
     nombre: Regiones y mundo rural
@@ -135,52 +533,257 @@ nichos:
       - {nombre: Sociedad Nacional de Agricultura, dominio: sna.cl}
       - {nombre: Fedefruta, dominio: fedefruta.cl}
       - {nombre: INDAP, dominio: indap.gob.cl, instagram: indapchile}
+      - {nombre: La Estrella de Arica, dominio: estrellaarica.cl, region: Arica y Parinacota}
+      - {nombre: El Morrocotudo, dominio: elmorrocotudo.cl, region: Arica y Parinacota}
+      - {nombre: La Estrella de Iquique, dominio: estrellaiquique.cl, region: Tarapacá}
+      - {nombre: El Longino, dominio: elongino.cl, region: Tarapacá}
+      - {nombre: Edición Cero Iquique, dominio: edicioncero.cl, region: Tarapacá}
+      - {nombre: El Mercurio de Calama, dominio: mercuriocalama.cl, region: Antofagasta}
+      - {nombre: La Estrella de Antofagasta, dominio: estrellaantofagasta.cl, region: Antofagasta}
+      - {nombre: Soy Antofagasta, dominio: soychile.cl/antofagasta, region: Antofagasta}
+      - {nombre: Diario Chañarcillo, dominio: chanarcillo.cl, region: Atacama}
+      - {nombre: El Diario de Atacama, dominio: diarioatacama.cl, region: Atacama}
+      - {nombre: El Día La Serena, dominio: diarioeldia.cl, region: Coquimbo}
+      - {nombre: Diario El Ovallino, dominio: elovallino.cl, region: Coquimbo}
+      - {nombre: La Estrella de Valparaíso, dominio: estrellavalpo.cl, region: Valparaíso}
+      - {nombre: G5noticias, dominio: g5noticias.cl, region: Valparaíso}
+      - {nombre: El Observador Quillota, dominio: observador.cl, region: Valparaíso}
+      - {nombre: El Rancagüino, dominio: elrancaguino.cl, region: O'Higgins}
+      - {nombre: El Tipógrafo, dominio: eltipografo.cl, region: O'Higgins}
+      - {nombre: Diario El Centro Talca, dominio: diarioelcentro.cl, region: Maule}
+      - {nombre: Diario Talca, dominio: diariotalca.cl, region: Maule}
+      - {nombre: La Discusión Chillán, dominio: ladiscusion.cl, region: Ñuble}
+      - {nombre: Crónica Chillán, dominio: cronicachillan.cl, region: Ñuble}
+      - {nombre: Diario Concepción, dominio: diarioconcepcion.cl, region: Biobío}
+      - {nombre: Sabes.cl, dominio: sabes.cl, region: Biobío}
+      - {nombre: La Tribuna Los Ángeles, dominio: latribuna.cl, region: Biobío}
+      - {nombre: Diario Austral de Valdivia, dominio: australvaldivia.cl, region: Los Ríos}
+      - {nombre: El Llanquihue, dominio: elllanquihue.cl, region: Los Lagos}
+      - {nombre: El Austral de Osorno, dominio: australosorno.cl, region: Los Lagos}
+      - {nombre: La Estrella de Chiloé, dominio: estrellachiloe.cl, region: Los Lagos}
+      - {nombre: El Divisadero, dominio: eldivisadero.cl, region: Aysén}
+      - {nombre: El Diario de Aysén, dominio: diarioaysen.cl, region: Aysén}
+      - {nombre: El Pingüino, dominio: elpinguino.com, region: Magallanes}
+      - {nombre: Radio Polar Noticias, dominio: polarnoticias.cl, region: Magallanes}
+      - {nombre: Soy Chile (red regional), dominio: soychile.cl}
+      - {nombre: Radio Cooperativa Regiones, dominio: cooperativa.cl}
+      - {nombre: ANAMURI (mujeres rurales e indígenas), dominio: anamuri.cl, postura: izquierda}
+      - {nombre: SOCABIO Biobío, dominio: socabio.cl, region: Biobío}
+      - {nombre: Sociedad Agrícola y Ganadera de Osorno SAGO, dominio: sago.cl, region: Los Lagos}
+      - {nombre: Asociación de Exportadores de Frutas ASOEX, dominio: asoex.cl}
+      - {nombre: Consorcio Lechero, dominio: consorciolechero.cl, region: Los Lagos}
+      - {nombre: Mundo Agro, dominio: mundoagro.cl}
+      - {nombre: Campo Sureño (El Austral), dominio: camposureno.cl, region: La Araucanía}
+      - {nombre: Revista del Campo (El Mercurio), dominio: elmercurio.com/campo}
+      - {nombre: Agrimundo, dominio: agrimundo.cl}
+      - {nombre: Asociación Chilena de Municipalidades, dominio: achm.cl}
+      - {nombre: Asociación de Municipalidades de Chile (AMUCH), dominio: amuch.cl}
+      - {nombre: Gobierno Regional de Biobío, dominio: gorebiobio.cl, region: Biobío}
+      - {nombre: Gobierno Regional de Antofagasta, dominio: goreantofagasta.cl, region: Antofagasta}
+      - {nombre: Gobierno Regional de Valparaíso, dominio: gorevalparaiso.cl, region: Valparaíso}
+      - {nombre: Gobierno Regional de La Araucanía, dominio: gorearaucania.cl, region: La Araucanía}
+      - {nombre: Gobierno Regional de Magallanes, dominio: goremagallanes.cl, region: Magallanes}
 
   pueblos:
     nombre: Pueblos originarios
     grupo: identitario
     fuentes:
-      - {nombre: Mapuexpress, dominio: mapuexpress.org}
+      - {nombre: Mapuexpress, dominio: mapuexpress.org, region: La Araucanía}
       - {nombre: Observatorio Ciudadano, dominio: observatorio.cl}
       - {nombre: Conadi, dominio: conadi.gob.cl}
+      - {nombre: Radio Kimche Mapu, dominio: kimchemapu.cl, region: Los Ríos}
+      - {nombre: Werken Kvrvf, dominio: werken.cl, region: La Araucanía}
+      - {nombre: Azkintuwe, dominio: azkintuwe.org, region: La Araucanía}
+      - {nombre: Centro de Estudios Interculturales e Indígenas CIIR, dominio: ciir.cl}
+      - {nombre: Instituto de Estudios Indígenas UFRO, dominio: iei.ufro.cl, region: La Araucanía}
+      - {nombre: Museo Chileno de Arte Precolombino, dominio: precolombino.cl, region: Metropolitana}
+      - {nombre: Museo Mapuche de Cañete, dominio: museomapuchecanete.gob.cl, region: Biobío}
+      - {nombre: Museo Regional de La Araucanía, dominio: museoregionalaraucania.gob.cl, region: La Araucanía}
+      - {nombre: Museo Antropológico Padre Sebastián Englert (Rapa Nui), dominio: museorapanui.gob.cl, region: Valparaíso}
+      - {nombre: Museo Arqueológico de San Pedro de Atacama, dominio: museosanpedro.cl, region: Antofagasta}
+      - {nombre: Museo Universidad de Tarapacá San Miguel de Azapa, dominio: masma.uta.cl, region: Arica y Parinacota}
+      - {nombre: Ma'u Henua (Rapa Nui), dominio: mauhenua.org, region: Valparaíso}
+      - {nombre: Corporación Selk'nam Chile, instagram: selknamchile, region: Magallanes}
+      - {nombre: Ñuke Mapu (archivo), dominio: mapuche.info}
+      - {nombre: Programa de Pueblos Indígenas PNUD Chile, dominio: undp.org/es/chile}
+      - {nombre: Subsecretaría de Servicios Sociales (Pueblos Indígenas), dominio: subsecretariaserviciossociales.gob.cl}
+      - {nombre: Ministerio de Desarrollo Social — Consulta Indígena, dominio: consultaindigena.mideplan.cl}
+      - {nombre: Cátedra Indígena UChile, dominio: catedraindigena.uchile.cl}
+      - {nombre: Instituto Nacional de Derechos Humanos, dominio: indh.cl}
+      - {nombre: Fundación Instituto Indígena, dominio: institutoindigena.cl, region: La Araucanía}
+      - {nombre: Mapuche Kimeltuwe (lengua), instagram: kimeltuwe}
+      - {nombre: Kimeltuwe YouTube, youtube: '@Kimeltuwe'}
+      - {nombre: Parlamento de Koz Koz, dominio: kozkoz.cl, region: Los Ríos}
+      - {nombre: Fundación Aitue, dominio: aitue.cl, region: La Araucanía, postura: centro}
 
   tecnologia:
     nombre: Tecnología y gaming
     grupo: identitario
     fuentes:
       - {nombre: FayerWayer, dominio: fayerwayer.com}
-      - {nombre: Wayerless, dominio: wayerless.com}  # verificar
+      - {nombre: Wayerless, dominio: wayerless.com}
       - {nombre: Agencia de Sostenibilidad Energética, dominio: agenciase.org}
-      - {nombre: ZeeMods, youtube: "@ZeeMods"}
+      - {nombre: ZeeMods, youtube: '@ZeeMods'}
+      - {nombre: Emol Tecnología, dominio: emol.com/noticias/Tecnologia}
+      - {nombre: TrendTIC, dominio: trendtic.cl}
+      - {nombre: País Digital, dominio: paisdigital.org}
+      - {nombre: Ministerio de Ciencia, dominio: minciencia.gob.cl}
+      - {nombre: ANID, dominio: anid.cl}
+      - {nombre: CENIA Inteligencia Artificial, dominio: cenia.cl}
+      - {nombre: ACTI (Asociación Chilena de Empresas de TI), dominio: acti.cl}
+      - {nombre: Subtel, dominio: subtel.gob.cl}
+      - {nombre: Derechos Digitales, dominio: derechosdigitales.org, postura: izquierda}
+      - {nombre: Fundación Kodea, dominio: kodea.org}
+      - {nombre: Laboratoria Chile, dominio: laboratoria.la}
+      - {nombre: Coordinador Eléctrico Nacional, dominio: coordinador.cl}
+      - {nombre: Generadoras de Chile, dominio: generadoras.cl}
+      - {nombre: ACERA Energías Renovables, dominio: acera.cl}
+      - {nombre: Electromov, dominio: electromov.cl}
+      - {nombre: Reporte Minero, dominio: reporteminero.cl}
+      - {nombre: Revista Electricidad, dominio: revistaei.cl}
+      - {nombre: Revista Nueva Minería y Energía, dominio: nuevamineria.com}
+      - {nombre: Centro de Modelamiento Matemático, dominio: cmm.uchile.cl}
+      - {nombre: Data Observatory, dominio: dataobservatory.net, region: Antofagasta}
+      - {nombre: ALMA Observatorio, dominio: almaobservatory.org, region: Antofagasta}
+      - {nombre: ESO Chile, dominio: eso.org, region: Antofagasta}
+      - {nombre: Explora (ciencia escolar), dominio: explora.cl}
+      - {nombre: Centro de Innovación UC, dominio: centrodeinnovacion.uc.cl}
+      - {nombre: Instituto Milenio Fundamentos de los Datos, dominio: imfd.cl}
+      - {nombre: Wom Chile, dominio: wom.cl}
+      - {nombre: Entel, dominio: entel.cl}
+      - {nombre: Movistar Chile, dominio: movistar.cl}
+      - {nombre: Claro Chile, dominio: claro.cl}
+      - {nombre: Ciberseguridad CSIRT, dominio: csirt.gob.cl}
+      - {nombre: Centro de Investigación Tecnológica del Agua en el Desierto CEITSAZA, dominio: ceitsaza.cl, region: Antofagasta}
 
   fe:
     nombre: Comunidades de fe
     grupo: identitario
     fuentes:
       - {nombre: Conferencia Episcopal de Chile, dominio: iglesia.cl}
-      - {nombre: Arzobispado de Santiago, dominio: iglesiadesantiago.cl}
+      - {nombre: Arzobispado de Santiago, dominio: iglesiadesantiago.cl, region: Metropolitana}
       - {nombre: Hogar de Cristo, dominio: hogardecristo.cl, instagram: hogardecristo}
+      - {nombre: Iglesia Metodista Pentecostal de Chile, dominio: imp.cl}
+      - {nombre: IPV Radio (Iglesia Palabra Viva), dominio: palabraviva.cl, region: Metropolitana}
+      - {nombre: Arzobispado de Concepción, dominio: iglesiadeconcepcion.cl, region: Biobío}
+      - {nombre: Obispado de Valparaíso, dominio: obispadodevalparaiso.cl, region: Valparaíso}
+      - {nombre: Obispado de Temuco, dominio: obispadodetemuco.cl, region: La Araucanía}
+      - {nombre: Obispado de Antofagasta, dominio: iglesiadeantofagasta.cl, region: Antofagasta}
+      - {nombre: Obispado de Punta Arenas, dominio: iglesiademagallanes.cl, region: Magallanes}
+      - {nombre: Obispado de Iquique, dominio: obispadodeiquique.cl, region: Tarapacá}
+      - {nombre: Obispado de Arica, dominio: obispadodearica.cl, region: Arica y Parinacota}
+      - {nombre: Arzobispado de La Serena, dominio: arzobispadodelaserena.cl, region: Coquimbo}
+      - {nombre: Obispado de Rancagua, dominio: obispadoderancagua.cl, region: O'Higgins}
+      - {nombre: Obispado de Talca, dominio: iglesiadetalca.cl, region: Maule}
+      - {nombre: Obispado de Chillán, dominio: obispadodechillan.cl, region: Ñuble}
+      - {nombre: Obispado de Valdivia, dominio: obispadodevaldivia.cl, region: Los Ríos}
+      - {nombre: Arzobispado de Puerto Montt, dominio: arzobispadopuertomontt.cl, region: Los Lagos}
+      - {nombre: Vicariato Apostólico de Aysén, dominio: vicariatoaysen.cl, region: Aysén}
+      - {nombre: Obispado de Copiapó, dominio: obispadodecopiapo.cl, region: Atacama}
+      - {nombre: Radio María Chile, dominio: radiomaria.cl}
+      - {nombre: Revista Mensaje (jesuitas), dominio: mensaje.cl, postura: centro}
+      - {nombre: Jesuitas Chile, dominio: jesuitas.cl}
+      - {nombre: Caritas Chile, dominio: caritaschile.org}
+      - {nombre: Fundación Cristo Vive, dominio: cristovive.cl}
+      - {nombre: Opus Dei Chile, dominio: opusdei.org/es-cl}
+      - {nombre: Schoenstatt Chile, dominio: schoenstatt.cl}
+      - {nombre: Santuario de Santa Teresa de Los Andes, dominio: santuarioteresadelosandes.cl, region: Valparaíso}
+      - {nombre: Iglesia Evangélica Pentecostal, dominio: iep.cl}
+      - {nombre: Ejército de Salvación Chile, dominio: ejercitodesalvacion.cl}
+      - {nombre: Iglesia Adventista de Chile, dominio: adventistas.cl}
+      - {nombre: Iglesia de Jesucristo de los Santos de los Últimos Días Chile, dominio: iglesiadejesucristo.cl}
+      - {nombre: Sociedad Bíblica Chilena, dominio: sbch.cl}
+      - {nombre: Radio Armonía (evangélica), dominio: radioarmonia.cl}
+      - {nombre: Radio Bethel (evangélica), dominio: radiobethel.cl}
+      - {nombre: Capellanía Evangélica, dominio: capellaniaevangelica.cl}
+      - {nombre: Comunidad Judía de Chile, dominio: cjch.cl}
+      - {nombre: Centro Islámico de Chile, dominio: islamchile.cl}
+      - {nombre: Comunidad Bahá'í de Chile, dominio: bahai.cl}
+      - {nombre: Templo Bahá'í de Sudamérica, dominio: templo.bahai.cl, region: Metropolitana}
+      - {nombre: Comunidad Budista Soka Gakkai Chile, dominio: sgichile.org}
+      - {nombre: Oficina Nacional de Asuntos Religiosos, dominio: onar.gob.cl}
+      - {nombre: Comunidad y Justicia, dominio: comunidadyjusticia.cl, postura: derecha}
+      - {nombre: Pastoral UC, dominio: pastoraluc.cl}
+      - {nombre: Fundación Paternitas, dominio: paternitas.cl}
 
   derecha:
     nombre: Derecha digital
     grupo: politico
     fuentes:
-      - {nombre: El Líbero, dominio: ellibero.cl}
-      - {nombre: Libertad y Desarrollo, dominio: lyd.org}
-      - {nombre: Fundación para el Progreso, dominio: fppchile.org}
-      - {nombre: Instituto de Estudios de la Sociedad, dominio: ieschile.cl}
-      - {nombre: Partido Republicano, instagram: partidorepublicanocl}
-      - {nombre: UDI, instagram: udipopular}
-      - {nombre: Renovación Nacional, instagram: renovacionnacional}
+      - {nombre: El Líbero, dominio: ellibero.cl, postura: derecha}
+      - {nombre: Libertad y Desarrollo, dominio: lyd.org, postura: derecha}
+      - {nombre: Fundación para el Progreso, dominio: fppchile.org, postura: derecha}
+      - {nombre: Instituto de Estudios de la Sociedad, dominio: ieschile.cl, postura: derecha}
+      - {nombre: Partido Republicano, dominio: partidorepublicanodechile.cl, instagram: partidorepublicanocl, postura: derecha}
+      - {nombre: UDI, dominio: udi.cl, instagram: udipopular, postura: derecha}
+      - {nombre: Renovación Nacional, dominio: rn.cl, instagram: renovacionnacional, postura: derecha}
+      - {nombre: Evópoli, dominio: evopoli.cl, instagram: evopoli, postura: derecha}
+      - {nombre: Partido Social Cristiano, dominio: partidosocialcristiano.cl, postura: derecha}
+      - {nombre: Partido Nacional Libertario, dominio: partidolibertario.cl, postura: derecha}
+      - {nombre: Demócratas, dominio: partidodemocratas.cl, postura: centro}
+      - {nombre: Amarillos por Chile, dominio: amarillosporchile.cl, postura: centro}
+      - {nombre: Ideas Republicanas, dominio: ideasrepublicanas.cl, postura: derecha}
+      - {nombre: Fundación Jaime Guzmán, dominio: fjguzman.cl, postura: derecha}
+      - {nombre: Instituto Libertad, dominio: institutolibertad.cl, postura: derecha}
+      - {nombre: Horizontal, dominio: horizontalchile.cl, postura: derecha}
+      - {nombre: Instituto Res Pública, dominio: respublica.cl, postura: derecha}
+      - {nombre: Observatorio Judicial, dominio: observatoriojudicial.org, postura: derecha}
+      - {nombre: Fundación Nueva Democracia, dominio: fnd.cl, postura: derecha}
+      - {nombre: Radio Agricultura, dominio: radioagricultura.cl, postura: derecha}
+      - {nombre: Bancada UDI Diputados, instagram: bancadaudi, postura: derecha}
+      - {nombre: Bancada RN Diputados, instagram: bancadarn, postura: derecha}
+      - {nombre: Bancada Republicana, instagram: bancadarepublicana, postura: derecha}
+      - {nombre: Juventud UDI (política), dominio: juventududi.cl, postura: derecha}
+      - {nombre: Jóvenes Evópoli, instagram: jovenesevopoli, postura: derecha}
+      - {nombre: Fundación Piensa, dominio: fundacionpiensa.cl, region: Valparaíso, postura: derecha}
+      - {nombre: Multigremial de La Araucanía, dominio: multigremialaraucania.cl, region: La Araucanía, postura: derecha}
+      - {nombre: Fundación Avanza Chile, dominio: avanzachile.cl, postura: derecha}
+      - {nombre: IdeaPaís, dominio: ideapais.cl, postura: derecha}
+      - {nombre: Chile Vamos, dominio: chilevamos.cl, instagram: chilevamos, postura: derecha}
+      - {nombre: Partido de la Gente, dominio: partidodelagente.cl, postura: centro}
+      - {nombre: Bancada Evópoli, instagram: bancadaevopoli, postura: derecha}
 
   izquierda:
     nombre: Izquierda digital
     grupo: politico
     fuentes:
-      - {nombre: El Desconcierto, dominio: eldesconcierto.cl}
-      - {nombre: El Siglo, dominio: elsiglo.cl}
-      - {nombre: Fundación Nodo XXI, dominio: nodoxxi.cl}
-      - {nombre: Chile 21, dominio: chile21.cl}
-      - {nombre: Partido Comunista, instagram: pcdechile}
-      - {nombre: Frente Amplio, instagram: frenteamplio_}
-      - {nombre: Partido Socialista, instagram: partidosocialistadechile}
+      - {nombre: El Desconcierto, dominio: eldesconcierto.cl, postura: izquierda}
+      - {nombre: El Siglo, dominio: elsiglo.cl, postura: izquierda}
+      - {nombre: Fundación Nodo XXI, dominio: nodoxxi.cl, postura: izquierda}
+      - {nombre: Chile 21, dominio: chile21.cl, postura: izquierda}
+      - {nombre: Partido Comunista, dominio: pcchile.cl, instagram: pcdechile, postura: izquierda}
+      - {nombre: Frente Amplio, dominio: frenteamplio.cl, instagram: frenteamplio_, postura: izquierda}
+      - {nombre: Partido Socialista, dominio: pschile.cl, instagram: partidosocialistadechile, postura: izquierda}
+      - {nombre: PPD, dominio: ppd.cl, postura: izquierda}
+      - {nombre: Partido Liberal, dominio: partidoliberal.cl, postura: izquierda}
+      - {nombre: Partido Radical, dominio: partidoradical.cl, postura: izquierda}
+      - {nombre: Democracia Cristiana, dominio: pdc.cl, postura: centro}
+      - {nombre: FRVS, dominio: frvs.cl, postura: izquierda}
+      - {nombre: Partido Humanista, dominio: partidohumanista.cl, postura: izquierda}
+      - {nombre: Instituto Igualdad, dominio: igualdad.cl, postura: izquierda}
+      - {nombre: Fundación Rumbo Colectivo, dominio: rumbocolectivo.cl, postura: izquierda}
+      - {nombre: CENDA, dominio: cendachile.cl, postura: izquierda}
+      - {nombre: Fundación Dialoga, dominio: fundaciondialoga.cl, postura: izquierda}
+      - {nombre: Le Monde Diplomatique Chile, dominio: lemondediplomatique.cl, postura: izquierda}
+      - {nombre: Radio Universidad de Chile, dominio: radio.uchile.cl, postura: izquierda}
+      - {nombre: El Ciudadano, dominio: elciudadano.com, postura: izquierda}
+      - {nombre: Interferencia, dominio: interferencia.cl, postura: izquierda}
+      - {nombre: Revista Rosa, dominio: revistarosa.cl, postura: izquierda}
+      - {nombre: Radio Nuevo Mundo, dominio: rnm.cl, postura: izquierda}
+      - {nombre: Resumen Chile, dominio: resumen.cl, postura: izquierda}
+      - {nombre: CUT Central Unitaria de Trabajadores, dominio: cut.cl, postura: izquierda}
+      - {nombre: ANEF, dominio: anef.cl, postura: izquierda}
+      - {nombre: Bancada PS Diputados, instagram: bancadaps, postura: izquierda}
+      - {nombre: Bancada Comunista, instagram: bancadapc, postura: izquierda}
+      - {nombre: Bancada Frente Amplio, instagram: bancadafa, postura: izquierda}
+      - {nombre: Juventudes Comunistas (política), dominio: jjcc.cl, postura: izquierda}
+      - {nombre: Coordinadora Feminista 8M, dominio: cf8m.cl, postura: izquierda}
+      - {nombre: Movilh, dominio: movilh.cl, postura: izquierda}
+      - {nombre: Fundación Iguales, dominio: iguales.cl, postura: izquierda}
+      - {nombre: Londres 38, dominio: londres38.cl, postura: izquierda}
+      - {nombre: Museo de la Memoria, dominio: museodelamemoria.cl, postura: izquierda}
+      - {nombre: Ukamau, dominio: ukamau.cl, postura: izquierda}
+      - {nombre: Fundación Heinrich Böll Cono Sur, dominio: cl.boell.org, postura: izquierda}
+      - {nombre: Fundación Friedrich Ebert Chile, dominio: chile.fes.de, postura: izquierda}
+      - {nombre: Resumen Concepción, dominio: resumen.cl/concepcion, region: Biobío, postura: izquierda}
+      - {nombre: Radio Placeres Valparaíso, dominio: radioplaceres.cl, region: Valparaíso, postura: izquierda}

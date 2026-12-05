@@ -69,7 +69,13 @@ def agrupar(articulos: list[dict], umbral: float = 0.7, min_fuentes: int = 3, fu
         return [], vec
     modelo = AgglomerativeClustering(n_clusters=None, metric="cosine", linkage="average",
                                      distance_threshold=umbral)
-    etiquetas = modelo.fit_predict(X[idx].toarray())
+    if len(idx) > 2500:  # muchas publicaciones: se reduce a 150 dimensiones para no agotar la memoria
+        from sklearn.decomposition import TruncatedSVD
+        from sklearn.preprocessing import normalize
+        Z = normalize(TruncatedSVD(n_components=150, random_state=0).fit_transform(X[idx])).astype(np.float32)
+    else:
+        Z = X[idx].toarray()
+    etiquetas = modelo.fit_predict(Z)
     grupos: dict[int, list[int]] = {}
     for i, e in zip(idx, etiquetas):
         grupos.setdefault(int(e), []).append(int(i))

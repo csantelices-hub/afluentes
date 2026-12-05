@@ -33,15 +33,16 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> di
         trends = leer_json(DATOS / "tendencias" / "ultimo.json", {"terminos": {}})["terminos"]
     estado_trends = leer_json(DATOS / "estado" / "tendencias.json", {}) if con_red else {}
 
-    narr = metricas.calcular_narrativas(top, trends, cfg)
     arts = articulos_recientes(cfg["ventana_dias"], fecha)
+    minimos = metricas.minimos_por_nicho(arts, cfg)
+    narr = metricas.calcular_narrativas(top, trends, cfg, minimos)
     total_fuentes = sum(1 for _ in recolectar_medios.todas_las_fuentes())
     previo = leer_json(DATOS / "historial" / f"{fecha.fromordinal(fecha.toordinal() - 7).isoformat()}.json", {})
 
     datos = {
         "fecha": fecha.isoformat(),
         "narrativas": narr,
-        "temas_fijos": metricas.calcular_temas(trends, cfg, fecha),
+        "temas_fijos": metricas.calcular_temas(trends, cfg, fecha, minimos),
         "nichos": metricas.calcular_nichos(narr, arts, estado_fuentes),
         "brechas": metricas.brechas(narr),
         "fuentes_puente": metricas.fuentes_puente(narr, cfg),
@@ -57,6 +58,7 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> di
         "fuentes": total_fuentes,
         "fuentes_activas": len({a["fuente"] for a in arts}),
         "titulares": len(arts),
+        "minimos_nicho": minimos,
     }
     datos["avisos"] = construir_sitio.avisos(estado_fuentes, estado_trends, uso, len(arts), total_fuentes, estado_ig)
     datos["lectura"] = lectura.escribir(datos, forzar=forzar_lectura)

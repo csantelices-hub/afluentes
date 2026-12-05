@@ -10,6 +10,9 @@ ventana_dias: 7
 # este número de fuentes distintas de ese nicho (evita que una fuente
 # dudosa infle el cruce).
 min_fuentes_por_nicho: 2
+# Con canastas grandes, 2 fuentes es muy fácil: también se exige esta proporción
+# de las fuentes del nicho que publicaron en la semana (0.06 = 6 %, o sea 3 de 50).
+min_proporcion_nicho: 0.06
 
 # Umbrales del cuadrante "Trascendió".
 trasciende:
@@ -18,8 +21,8 @@ trasciende:
 
 # Nivel de confianza según cuántas fuentes distintas mencionaron la narrativa.
 confianza:
-  alta: 20
-  media: 8
+  alta: 40
+  media: 15
 
 # Cuántas narrativas se muestran y se consultan en Google Trends.
 max_narrativas: 12
@@ -33,5 +36,11 @@ modelo_ia: claude-haiku-5-5
 
 # Versión de la API de Meta (Instagram). Meta mantiene cada versión unos 2 años.
 version_graph: v23.0
+
+# Límites de recolección por corrida (para no chocar con los límites de cada servicio).
+google_por_consulta: 6          # dominios por consulta a Google Noticias
+gdelt_max_respaldo: 40          # fuentes sin datos que se reintentan con GDELT
+instagram_max_cuentas: 150      # Meta permite unas 200 consultas por hora
+dias_guardados: 120             # días de publicaciones que se guardan en data/
 # Segunda pasada: junta grupos que son la misma noticia contada con otras palabras.
 umbral_fusion: 0.85

@@ -11,6 +11,7 @@ Reglas (ver config/ajustes.yaml):
 from __future__ import annotations
 
 import datetime as dt
+import math
 from collections import Counter, defaultdict
 
 from .comun import ajustes, articulos_recientes, contiene, hoy, nichos, temas_fijos
@@ -33,8 +34,19 @@ def pesos_por_nicho(arts: list[dict]) -> dict[str, float]:
     return dict(peso)
 
 
-def alcanzados(arts: list[dict], minimo: float) -> list[str]:
-    return sorted(n for n, p in pesos_por_nicho(arts).items() if p >= minimo)
+def alcanzados(arts: list[dict], minimo) -> list[str]:
+    """`minimo` es un número o un dict nicho -> mínimo de fuentes."""
+    umbral = (lambda n: minimo.get(n, 2)) if isinstance(minimo, dict) else (lambda n: minimo)
+    return sorted(n for n, p in pesos_por_nicho(arts).items() if p >= umbral(n))
+
+
+def minimos_por_nicho(arts: list[dict], cfg: dict) -> dict[str, float]:
+    """Fuentes necesarias para dar un nicho por alcanzado: al menos 2 y al menos una proporción de sus fuentes activas."""
+    activas = Counter()
+    for fuente, nicho in {(a["fuente"], a["nicho"]) for a in arts}:
+        activas[nicho] += 1
+    prop = cfg.get("min_proporcion_nicho", 0)
+    return {n: max(cfg["min_fuentes_por_nicho"], math.ceil(prop * c)) for n, c in activas.items()}
 
 
 def confianza(n_fuentes: int, cfg: dict) -> str:
@@ -123,8 +135,8 @@ def medios_regionales(arts: list[dict]) -> dict[str, int]:
     return dict(Counter(a["region"] for a in arts if a.get("region")))
 
 
-def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict) -> list[dict]:
-    minimo = cfg["min_fuentes_por_nicho"]
+def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=None) -> list[dict]:
+    minimo = minimo or cfg["min_fuentes_por_nicho"]
     salida = []
     for n in narrativas:
         arts, prev = n["articulos"], n.get("articulos_previos", [])
@@ -162,8 +174,8 @@ def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict) -> list
     return salida
 
 
-def calcular_temas(trends: dict, cfg: dict, hasta: dt.date) -> list[dict]:
-    minimo = cfg["min_fuentes_por_nicho"]
+def calcular_temas(trends: dict, cfg: dict, hasta: dt.date, minimo=None) -> list[dict]:
+    minimo = minimo or cfg["min_fuentes_por_nicho"]
     arts_8s = articulos_recientes(56, hasta)
     salida = []
     for t in temas_fijos():

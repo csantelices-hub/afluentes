@@ -43,10 +43,10 @@ Las cuentas de referentes se leen con "Business Discovery": solo funcionan las c
 
 | Archivo | Qué se cambia |
 |---|---|
-| `config/nichos.yaml` | Nichos y sus canastas de fuentes. Las marcadas "verificar" hay que confirmarlas. |
+| `config/nichos.yaml` | Nichos y sus canastas (unas 700 fuentes, con región y, cuando corresponde, postura política). Las que no traen datos aparecen en "Estado de las fuentes". |
 | `config/temas_fijos.yaml` | Los 8 temas que se siguen siempre. |
 | `config/marcos.yaml` | Los 7 marcos narrativos. |
-| `config/ajustes.yaml` | Umbrales: nichos y búsquedas para "trascender", confianza, cantidad de narrativas, agrupación. |
+| `config/ajustes.yaml` | Umbrales: fuentes mínimas por nicho (absoluto y proporcional), nichos y búsquedas para "trascender", confianza, agrupación y límites de recolección por servicio. |
 
 ## Probar sin internet
 

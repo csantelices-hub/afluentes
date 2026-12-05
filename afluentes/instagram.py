@@ -61,12 +61,17 @@ def _texto(caption: str | None) -> str:
 def referentes(dias: int = 2, g: Graph | None = None) -> dict:
     g = g or Graph()
     salud = leer_json(SALUD, {})
-    limite = (hoy() - dt.timedelta(days=dias)).isoformat()
     todo, caidas = [], []
-    for nid, f in todas_las_fuentes():
-        cuenta = f.get("instagram")
-        if not cuenta:
-            continue
+    # Meta permite ~200 consultas por hora: cada día se revisan primero las cuentas revisadas hace más tiempo,
+    # y a cada una se le piden las publicaciones desde su última revisión.
+    cuentas = [(nid, f) for nid, f in todas_las_fuentes() if f.get("instagram")]
+    revisado = lambda f: salud.get(f["nombre"], {}).get("canales", {}).get("instagram", {}).get("revisado") or ""
+    cuentas.sort(key=lambda x: revisado(x[1]))
+    for nid, f in cuentas[: ajustes().get("instagram_max_cuentas", 150)]:
+        cuenta = f["instagram"]
+        ultima = revisado(f)
+        desde = max(ultima, (hoy() - dt.timedelta(days=7)).isoformat()) if ultima else (hoy() - dt.timedelta(days=dias)).isoformat()
+        limite = min(desde, (hoy() - dt.timedelta(days=dias)).isoformat())
         try:
             d = g.get(g.yo, fields=f"business_discovery.username({cuenta}){{followers_count,media.limit(25){{{CAMPOS_MEDIA}}}}}")
             bd = d["business_discovery"]
