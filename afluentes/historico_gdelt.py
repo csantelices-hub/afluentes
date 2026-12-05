@@ -17,6 +17,10 @@ from .recolectar_medios import CABECERAS, fuentes_web
 URL = "https://api.gdeltproject.org/api/v2/doc/doc"
 
 
+class Saturado(Exception):
+    """GDELT respondió 429 (demasiadas consultas) incluso después de esperar."""
+
+
 def consultar(dominio: str, desde: dt.date, hasta: dt.date) -> list[dict]:
     base, _, ruta = dominio.partition("/")
     params = {
@@ -27,7 +31,15 @@ def consultar(dominio: str, desde: dt.date, hasta: dt.date) -> list[dict]:
         "startdatetime": desde.strftime("%Y%m%d000000"),
         "enddatetime": hasta.strftime("%Y%m%d235959"),
     }
-    r = requests.get(URL, params=params, headers=CABECERAS, timeout=60)
+    # GDELT pide una consulta cada 5 segundos y a veces limita las IP compartidas de GitHub:
+    # ante un 429 espera y reintenta dos veces antes de rendirse.
+    for espera in (15, 45, None):
+        r = requests.get(URL, params=params, headers=CABECERAS, timeout=60)
+        if r.status_code != 429:
+            break
+        if espera is None:
+            raise Saturado("GDELT limitó las consultas (429)")
+        time.sleep(espera)
     r.raise_for_status()
     try:
         arts = r.json().get("articles", [])
@@ -45,12 +57,22 @@ def consultar(dominio: str, desde: dt.date, hasta: dt.date) -> list[dict]:
 def reconstruir(dias: int = 90, tramo: int = 14) -> None:
     fin = hoy()
     inicio = fin - dt.timedelta(days=dias)
+    seguidas = 0
     for nid, f in fuentes_web():
         desde = inicio
         while desde < fin:
             hasta = min(desde + dt.timedelta(days=tramo - 1), fin)
             try:
                 items = consultar(f["dominio"], desde, hasta)
+                seguidas = 0
+            except Saturado:
+                seguidas += 1
+                if seguidas >= 10:
+                    log.warning("GDELT sigue limitando las consultas: se detiene el histórico y se guarda lo que hay.")
+                    return
+                log.warning("GDELT limitó las consultas (%s seguidas): pausa de 2 minutos.", seguidas)
+                time.sleep(120)
+                items = []
             except Exception as exc:
                 log.warning("GDELT falló para %s (%s a %s): %s", f["dominio"], desde, hasta, exc)
                 items = []

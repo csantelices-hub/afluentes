@@ -220,11 +220,20 @@ def recolectar(dias: int = 2) -> dict:
     # 3. GDELT como respaldo, para las que llevan más tiempo sin datos
     vacias = [(nid, f) for nid, f in fuentes if f.get("dominio") and not resultados.get(f["nombre"], ([],))[0]]
     vacias.sort(key=lambda x: (salud.get(x[1]["nombre"], {}).get("canales", {}).get("web", {}).get("ultimo_dato") or ""))
+    from .historico_gdelt import Saturado
+    saturado = 0
     for nid, f in vacias[: cfg.get("gdelt_max_respaldo", 40)]:
         try:
             items = gdelt_reciente(f["dominio"], dias)
+            saturado = 0
             if items:
                 resultados[f["nombre"]] = (items, "gdelt", None)
+        except Saturado:
+            saturado += 1
+            if saturado >= 2:
+                # Si GDELT bloquea, seguir insistiendo solo alarga la corrida: se retoma mañana.
+                log.warning("GDELT está limitando las consultas: se salta el respaldo por hoy.")
+                break
         except Exception as exc:
             log.warning("GDELT de %s: %s", f["nombre"], exc)
         time.sleep(5.5)
