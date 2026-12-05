@@ -1,5 +1,11 @@
 # Canastas de fuentes por nicho.
 #
+# NO EDITES LAS FUENTES AQUÍ. La lista maestra es la planilla "Fuentes de Afluentes"
+# (https://claude.ai/artifact/JEUBe3zuNQ7LTZRmXmwQLf). Una tarea programada la copia
+# a este archivo todos los días con herramientas/planilla_a_nichos.py, y lo que se
+# cambie aquí directamente se pierde en la siguiente copia. Los nichos (nombre y grupo)
+# sí se cambian aquí: la planilla solo trae las fuentes.
+#
 # Cada fuente tiene un nicho principal (a quién le habla, no de qué habla).
 # Si una fuente está entre dos nichos, se agrega `secundario`: pesa la mitad.
 #
