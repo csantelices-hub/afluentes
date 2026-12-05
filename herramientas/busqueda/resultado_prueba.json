@@ -1,0 +1,257 @@
+{
+ "fecha": "2026-12-05",
+ "dias": 14,
+ "estado": {
+  "ddg_bloqueado": false,
+  "bing_bloqueado": false,
+  "ig_limite": false
+ },
+ "resultados": [
+  {
+   "id": "fix:Fundación Plantae",
+   "nicho": "ambientalismo",
+   "nombre": "Fundación Plantae",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "fundacionplantae.cl",
+    "responde": true,
+    "final": "https://fundacionplantae.cl/",
+    "titulo": "Fundación Plantae – conservación, acceso y uso consciente de los espacios naturales",
+    "site_name": "",
+    "ig_enlazados": [
+     "fundacionplantae"
+    ],
+    "yt_enlazados": [
+     "channel/UC3AB2RRBFJlXkcliwevP7dQ"
+    ],
+    "rss": "https://fundacionplantae.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-05-15",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [
+    "sitio plantae.cl (planilla): ConnectionError"
+   ],
+   "instagram": {
+    "handle": "fundacionplantae",
+    "nombre": "Fundación Plantae",
+    "seguidores": 24169,
+    "publicaciones": 1084,
+    "ultima": "2026-12-04",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UC3AB2RRBFJlXkcliwevP7dQ",
+    "cid": "UC3AB2RRBFJlXkcliwevP7dQ",
+    "titulo": "Plantae Fundación",
+    "ultima": "2026-04-30"
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "fix:Huachipato",
+   "nicho": "futbol",
+   "nombre": "Huachipato",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q1023191",
+     "label": "Club Deportivo Huachipato",
+     "desc": "club de fútbol chileno con sede en Talcahuano"
+    },
+    {
+     "qid": "Q21044380",
+     "label": "Huachipato",
+     "desc": "asentamiento de Chile"
+    }
+   ],
+   "web": {
+    "dominio": "huachipatofc.cl",
+    "responde": true,
+    "final": "https://huachipatofc.cl/",
+    "titulo": "Huachipato FC",
+    "site_name": "Huachipato FC",
+    "ig_enlazados": [
+     "huachipato_fc"
+    ],
+    "yt_enlazados": [
+     "channel/UCueWAV5S6Q09n8zh1yY4W7Q"
+    ],
+    "rss": "https://huachipatofc.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-11-29",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [
+    "sitio huachipato.cl (planilla): ConnectionError"
+   ],
+   "instagram": {
+    "handle": "huachipato_fc",
+    "nombre": "Huachipato FC",
+    "seguidores": 101707,
+    "publicaciones": 18038,
+    "ultima": "2026-12-05",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UCueWAV5S6Q09n8zh1yY4W7Q",
+    "cid": "UCueWAV5S6Q09n8zh1yY4W7Q",
+    "titulo": "Huachipato FC TV",
+    "ultima": "2026-12-03"
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "fix:Natalia Valdebenito",
+   "nicho": "humor",
+   "nombre": "Natalia Valdebenito",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q6038528",
+     "label": "Natalia Valdebenito",
+     "desc": "Actriz chilena"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "nataliavaldebenito",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    },
+    {
+     "handle": "valdebenitonata",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "nataliavaldebenito_",
+    "nombre": "NATALIA VALDEBENITO",
+    "seguidores": 1627,
+    "publicaciones": 42,
+    "ultima": "2026-08-18",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-08-18",
+   "activa": false
+  },
+  {
+   "id": "fix:Banco Central de Chile",
+   "nicho": "finanzas",
+   "nombre": "Banco Central de Chile",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q2631674",
+     "label": "Banco Central de Chile",
+     "desc": "organismo constitucional económico chileno"
+    }
+   ],
+   "web": {
+    "dominio": "bcentral.cl",
+    "responde": true,
+    "final": "https://www.bcentral.cl/inicio",
+    "titulo": "Inicio - Banco Central de Chile",
+    "site_name": "Banco Central de Chile",
+    "ig_enlazados": [
+     "bancocentralchile"
+    ],
+    "yt_enlazados": [
+     "user/BancoCentralChile"
+    ],
+    "fecha_por": "google_noticias",
+    "ultima": "2026-12-05",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "bancocentralchile",
+    "nombre": "Banco Central de Chile",
+    "seguidores": 87860,
+    "publicaciones": 1040,
+    "ultima": "2026-12-03",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "user/BancoCentralChile",
+    "cid": "UCBLXfkzobiUiiYZav6EO_pg",
+    "titulo": "Banco Central de Chile",
+    "ultima": "2026-12-04"
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "fix:Servicio de Salud Magallanes",
+   "nicho": "salud",
+   "nombre": "Servicio de Salud Magallanes",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q108767108",
+     "label": "Servicio de Salud Magallanes",
+     "desc": "Servicio de salud de Magallanes de Chile"
+    }
+   ],
+   "notas": [
+    "sitio ssmagallanes.cl (planilla): ConnectionError"
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:WCS Chile",
+   "nicho": "ambientalismo",
+   "nombre": "WCS Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "chile.wcs.org",
+    "responde": true,
+    "final": "https://chile.wcs.org/",
+    "titulo": "WCS Chile",
+    "site_name": "",
+    "ig_enlazados": [
+     "wcs_chile"
+    ],
+    "yt_enlazados": [
+     "user/KarukinkaNatural"
+    ],
+    "ultima": "2016-09-08",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "wcs_chile",
+    "nombre": "WCS Chile",
+    "seguidores": 21796,
+    "publicaciones": 1400,
+    "ultima": "2026-12-03",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "user/KarukinkaNatural",
+    "cid": "UChLiifOyNUzu9j-8PcpJ82Q",
+    "titulo": "WCS CHILE",
+    "ultima": "2026-08-28"
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  }
+ ]
+}
