@@ -3,73 +3,101 @@
 # Cada fuente tiene un nicho principal (a quién le habla, no de qué habla).
 # Si una fuente está entre dos nichos, se agrega `secundario`: pesa la mitad.
 #
-# Fase 1 solo lee medios y sitios web (campo `dominio`). Las cuentas de redes
-# sociales se agregan en las fases 2 (X) y 3 (Instagram) con los campos
-# `x` e `instagram`. Las marcadas con "verificar" hay que confirmarlas.
+# Dónde se lee cada fuente (puede tener varios campos; cuenta como UNA fuente):
+#   dominio:   su sitio web, vía Google Noticias (y GDELT si Google no trae nada)
+#   rss:       su feed propio, si tiene (se prefiere al de Google Noticias)
+#   instagram: su cuenta pública de empresa o creador, sin @ (requiere el
+#              secreto IG_TOKEN; solo cuentas profesionales)
+#   youtube:   su canal, como @nombre (feed público de YouTube)
+#   x:         (Fase 2)
+#
+# Las cuentas de Instagram y YouTube son una primera propuesta: la primera
+# corrida comprueba cada una y las que fallen aparecen en el aviso del
+# dashboard y en data/estado/salud_fuentes.json para corregirlas aquí.
 
 nichos:
   ambientalismo:
     nombre: Ambientalismo
     grupo: referencia
     fuentes:
-      - {nombre: FIMA, dominio: fima.cl}
-      - {nombre: Greenpeace Chile, dominio: greenpeace.org/chile}
-      - {nombre: Fundación Terram, dominio: terram.cl}
+      - {nombre: FIMA, dominio: fima.cl, instagram: fima_chile}
+      - {nombre: Greenpeace Chile, dominio: greenpeace.org/chile, instagram: greenpeacechile}
+      - {nombre: Fundación Terram, dominio: terram.cl, instagram: fundacionterram}
       - {nombre: Chile Sustentable, dominio: chilesustentable.net}
       - {nombre: OLCA, dominio: olca.cl}
-      - {nombre: Ladera Sur, dominio: laderasur.com}
+      - {nombre: Ladera Sur, dominio: laderasur.com, instagram: laderasur}
       - {nombre: País Circular, dominio: paiscircular.cl}
       - {nombre: Mongabay Latam, dominio: es.mongabay.com}
+      # @siguealchungungo no va aquí: es la cuenta propia y se mide aparte.
 
   futbol:
     nombre: Fútbol y deportes
     grupo: masivo
     fuentes:
-      - {nombre: Redgol, dominio: redgol.cl}
+      - {nombre: Redgol, dominio: redgol.cl, instagram: redgol}
       - {nombre: En Cancha, dominio: encancha.cl}  # verificar
-      - {nombre: ANFP, dominio: anfp.cl}
+      - {nombre: ANFP / La Roja, dominio: anfp.cl, instagram: laroja}
+      - {nombre: Colo-Colo, instagram: colocolo}
+      - {nombre: Universidad de Chile (club), instagram: udechile}
+      - {nombre: Universidad Católica (club), instagram: cruzados_oficial}
+      - {nombre: ESPN Chile, youtube: "@ESPNChile"}
+      - {nombre: TNT Sports Chile, youtube: "@TNTSportsCL"}
+      - {nombre: Arturo Vidal, instagram: kingarturo23oficial}
 
   farandula:
     nombre: Farándula y entretenimiento
     grupo: masivo
     fuentes:
-      - {nombre: La Cuarta, dominio: lacuarta.com}
-      - {nombre: Mega, dominio: mega.cl}
-      - {nombre: Chilevisión, dominio: chilevision.cl}
-      - {nombre: Canal 13, dominio: 13.cl}
-      - {nombre: TVN, dominio: tvn.cl}
+      - {nombre: La Cuarta, dominio: lacuarta.com, instagram: lacuarta}
+      - {nombre: Mega, dominio: mega.cl, instagram: mega, youtube: "@MegaChile"}
+      - {nombre: Chilevisión, dominio: chilevision.cl, instagram: chilevision, youtube: "@chilevision"}
+      - {nombre: Canal 13, dominio: 13.cl, instagram: canal13, youtube: "@canal13"}
+      - {nombre: TVN, dominio: tvn.cl, instagram: tvn, youtube: "@tvn"}
+      - {nombre: Festival de Viña del Mar, instagram: festivaldevina}
+      - {nombre: Katteyes, instagram: katteyes}
 
   humor:
     nombre: Humor y memes
     grupo: masivo
-    # Este nicho vive casi entero en redes: se completa en las fases 2 y 3.
-    fuentes: []
+    # Vive casi entero en redes. El equipo debería sumar las cuentas que de verdad circulan.
+    fuentes:
+      - {nombre: Chilememeo, instagram: chilememeo}
+      - {nombre: Edo Caroe, instagram: edocaroe, youtube: "@EdoCaroe"}
+      - {nombre: Stefan Kramer, instagram: stefankramer, youtube: "@StefanKramer"}
 
   finanzas:
     nombre: Finanzas y emprendimiento
     grupo: vida_cotidiana
     fuentes:
-      - {nombre: Diario Financiero, dominio: df.cl}
-      - {nombre: Sercotec, dominio: sercotec.cl}
-      - {nombre: Corfo, dominio: corfo.cl}
+      - {nombre: Diario Financiero, dominio: df.cl, instagram: diariofinanciero}
+      - {nombre: Sercotec, dominio: sercotec.cl, instagram: sercotec}
+      - {nombre: Corfo, dominio: corfo.cl, instagram: corfo}
+      - {nombre: Fintual, instagram: fintual, youtube: "@Fintual"}
+      - {nombre: Romina Capetillo, instagram: rominacapetillo}
 
   hogar:
     nombre: Hogar, familia y consumo
     grupo: vida_cotidiana
     fuentes:
-      - {nombre: Sernac, dominio: sernac.cl}
-      - {nombre: UNICEF Chile, dominio: unicef.org/chile}
-      - {nombre: Educación 2020, dominio: educacion2020.cl}
-      - {nombre: Junji, dominio: junji.gob.cl}
+      - {nombre: Sernac, dominio: sernac.cl, instagram: sernac}
+      - {nombre: UNICEF Chile, dominio: unicef.org/chile, instagram: unicefchile}
+      - {nombre: Educación 2020, dominio: educacion2020.cl, instagram: educacion2020}
+      - {nombre: Junji, dominio: junji.gob.cl, instagram: junjichile}
+      - {nombre: Chile Crece Más, instagram: chilecrecemas}
+      - {nombre: Mamá Porque, instagram: mamaporque}
+      - {nombre: Revista Paula, instagram: revistapaula}
+      - {nombre: ASOF ferias libres, instagram: asofchile}
+      - {nombre: Álvaro Barrientos, instagram: alvarobarrientos}
 
   salud:
     nombre: Salud y bienestar
     grupo: vida_cotidiana
     fuentes:
-      - {nombre: Ministerio de Salud, dominio: minsal.cl}
+      - {nombre: Ministerio de Salud, dominio: minsal.cl, instagram: ministeriodesalud}
       - {nombre: Colegio Médico, dominio: colegiomedico.cl}
-      - {nombre: Clínica Las Condes, dominio: clinicalascondes.cl}
-      - {nombre: Clínica Alemana, dominio: alemana.cl}
+      - {nombre: Clínica Las Condes, dominio: clinicalascondes.cl, instagram: clinicalascondes}
+      - {nombre: Clínica Alemana, dominio: alemana.cl, instagram: clinicaalemana}
+      - {nombre: Elige Vivir Sano, instagram: eligevivirsano}
 
   mascotas:
     nombre: Mascotas y animales
@@ -77,14 +105,21 @@ nichos:
     fuentes:
       - {nombre: Colegio Médico Veterinario, dominio: colegioveterinario.cl}  # verificar
       - {nombre: Mascotas Online, dominio: mascotasonline.cl}  # verificar
+      - {nombre: Fundación Ayuda Callejeros, instagram: ayudacallejeros}
+      - {nombre: Sonrisa Animal Chile, instagram: sonrisaanimalchile}
+      - {nombre: Patitas Amigas, instagram: patitasamigas}
+      - {nombre: Mascota Protegida, instagram: mascotaprotegida}
 
   jovenes:
     nombre: Jóvenes y cultura urbana
     grupo: identitario
     fuentes:
-      - {nombre: INJUV, dominio: injuv.gob.cl}
-      - {nombre: Universidad de Chile, dominio: uchile.cl}
-      - {nombre: Pontificia Universidad Católica, dominio: uc.cl}
+      - {nombre: INJUV, dominio: injuv.gob.cl, instagram: injuv}
+      - {nombre: Universidad de Chile, dominio: uchile.cl, instagram: uchile}
+      - {nombre: Pontificia Universidad Católica, dominio: uc.cl, instagram: ucatolica}
+      - {nombre: Jere Klein, instagram: jereklein, youtube: "@JereKlein"}
+      - {nombre: FloyyMenor, instagram: floyymenor, youtube: "@FloyyMenor"}
+      - {nombre: Nico Borie, youtube: "@nicoborie"}
 
   regiones:
     nombre: Regiones y mundo rural
@@ -99,7 +134,7 @@ nichos:
       - {nombre: Redagrícola, dominio: redagricola.com}
       - {nombre: Sociedad Nacional de Agricultura, dominio: sna.cl}
       - {nombre: Fedefruta, dominio: fedefruta.cl}
-      - {nombre: INDAP, dominio: indap.gob.cl}
+      - {nombre: INDAP, dominio: indap.gob.cl, instagram: indapchile}
 
   pueblos:
     nombre: Pueblos originarios
@@ -116,6 +151,7 @@ nichos:
       - {nombre: FayerWayer, dominio: fayerwayer.com}
       - {nombre: Wayerless, dominio: wayerless.com}  # verificar
       - {nombre: Agencia de Sostenibilidad Energética, dominio: agenciase.org}
+      - {nombre: ZeeMods, youtube: "@ZeeMods"}
 
   fe:
     nombre: Comunidades de fe
@@ -123,7 +159,7 @@ nichos:
     fuentes:
       - {nombre: Conferencia Episcopal de Chile, dominio: iglesia.cl}
       - {nombre: Arzobispado de Santiago, dominio: iglesiadesantiago.cl}
-      - {nombre: Hogar de Cristo, dominio: hogardecristo.cl}
+      - {nombre: Hogar de Cristo, dominio: hogardecristo.cl, instagram: hogardecristo}
 
   derecha:
     nombre: Derecha digital
@@ -133,6 +169,9 @@ nichos:
       - {nombre: Libertad y Desarrollo, dominio: lyd.org}
       - {nombre: Fundación para el Progreso, dominio: fppchile.org}
       - {nombre: Instituto de Estudios de la Sociedad, dominio: ieschile.cl}
+      - {nombre: Partido Republicano, instagram: partidorepublicanocl}
+      - {nombre: UDI, instagram: udipopular}
+      - {nombre: Renovación Nacional, instagram: renovacionnacional}
 
   izquierda:
     nombre: Izquierda digital
@@ -142,3 +181,6 @@ nichos:
       - {nombre: El Siglo, dominio: elsiglo.cl}
       - {nombre: Fundación Nodo XXI, dominio: nodoxxi.cl}
       - {nombre: Chile 21, dominio: chile21.cl}
+      - {nombre: Partido Comunista, instagram: pcdechile}
+      - {nombre: Frente Amplio, instagram: frenteamplio_}
+      - {nombre: Partido Socialista, instagram: partidosocialistadechile}

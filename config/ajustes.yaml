@@ -30,5 +30,8 @@ umbral_agrupacion: 0.7
 # Modelo de IA para clasificar marcos y escribir la lectura semanal.
 # Se usa solo si existe el secreto ANTHROPIC_API_KEY.
 modelo_ia: claude-haiku-5-5
+
+# Versión de la API de Meta (Instagram). Meta mantiene cada versión unos 2 años.
+version_graph: v23.0
 # Segunda pasada: junta grupos que son la misma noticia contada con otras palabras.
 umbral_fusion: 0.85

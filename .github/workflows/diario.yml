@@ -33,6 +33,8 @@ jobs:
       - name: Recolectar y calcular
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python -m afluentes.main ${{ inputs.lectura && '--lectura' || '' }}
       - name: Guardar datos en el repositorio
         run: |

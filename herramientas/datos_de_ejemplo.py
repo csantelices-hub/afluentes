@@ -64,8 +64,8 @@ def fuentes_de(nid):
 
 
 def titular(plantilla, nid, f, fecha, k):
-    return {"titulo": plantilla.format(lugar=random.choice(LUGARES)), "enlace": f"https://{f['dominio']}/ejemplo/{fecha}/{k}",
-            "fecha": fecha.isoformat(), "fuente": f["nombre"], "dominio": f["dominio"], "nicho": nid,
+    return {"titulo": plantilla.format(lugar=random.choice(LUGARES)), "enlace": f"https://{f.get('dominio') or 'ejemplo.cl'}/ejemplo/{fecha}/{k}",
+            "fecha": fecha.isoformat(), "fuente": f["nombre"], "dominio": f.get("dominio"), "nicho": nid,
             "secundario": f.get("secundario"), "region": f.get("region"), "origen": "ejemplo"}
 
 
@@ -89,6 +89,16 @@ def main():
                     k += 1
                     fecha = fin - dt.timedelta(days=dia)
                     por_dia.setdefault(fecha, []).append(titular(random.choice(plantillas), nid, f, fecha, k))
+    # Instagram de ejemplo: las fuentes con cuenta publican sobre el calor y las mascotas
+    for nid in nichos():
+        for f in nichos()[nid].get("fuentes") or []:
+            if f.get("instagram") and random.random() < 0.5:
+                busq, plantillas, *_ = random.choice(TEMAS[:3])
+                fecha = fin - dt.timedelta(days=random.randint(0, 5))
+                k += 1
+                it = titular(random.choice(plantillas), nid, f, fecha, k) | {"canal": "instagram", "interacciones": random.randint(200, 30000)}
+                it["enlace"] = f"https://www.instagram.com/p/ejemplo{k}/"
+                por_dia.setdefault(fecha, []).append(it)
     for fecha, filas in por_dia.items():
         anexar_jsonl(DATOS / "articulos" / f"{fecha.isoformat()}.jsonl", filas)
 
@@ -116,6 +126,16 @@ def main():
     escribir_json(DATOS / "tendencias" / "ultimo.json", {"fecha": fin.isoformat(), "terminos": salida})
     escribir_json(DATOS / "estado" / "fuentes.json", {"fecha": fin.isoformat(), "titulares": k, "fuentes_sin_datos": [
         {"fuente": f["nombre"], "nicho": "regiones", "motivo": "sin titulares"} for f in fuentes_de("regiones")[:2]]})
+    posts = [{"texto": t, "caption": t, "enlace": f"https://www.instagram.com/p/propio{i}/", "fecha": (fin - dt.timedelta(days=3 * i)).isoformat(),
+              "tipo": "REELS" if i % 2 else "FEED", "reach": random.randint(2000, 40000), "saved": random.randint(10, 900),
+              "shares": random.randint(5, 600), "total_interactions": random.randint(100, 5000)}
+             for i, t in enumerate(["Ola de calor: cómo cuidarte y cuidar a otros", "Litio en salares: lo que hay que saber",
+                                    "Sequía y precio de alimentos", "Qué es una zona de sacrificio", "Reciclaje en tu comuna"])]
+    escribir_json(DATOS / "instagram" / "propia.json", {"fecha": fin.isoformat(), "usuario": "siguealchungungo", "seguidores": 48210,
+        "publicaciones": 812, "metricas": {"reach": {"semana": 61200, "anterior": 48800}, "accounts_engaged": {"semana": 5400, "anterior": 4100},
+        "total_interactions": {"semana": 9800, "anterior": 7600}, "views": {"semana": 152000, "anterior": 120400}},
+        "edad": {"13-17": 300, "18-24": 9800, "25-34": 19200, "35-44": 10400, "45-54": 5100, "55-64": 2300, "65+": 1100},
+        "genero": {"F": 31000, "M": 15800, "U": 1400}, "posts": posts})
     print(f"{k} titulares de ejemplo en {DATOS}")
 
 

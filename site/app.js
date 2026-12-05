@@ -59,7 +59,7 @@
     $("actualizado").textContent = fechaLarga(d.generado);
     document.querySelectorAll(".js-minn").forEach((e) => (e.textContent = d.ajustes.trasciende.min_nichos));
     document.querySelectorAll(".js-minb").forEach((e) => (e.textContent = d.ajustes.trasciende.min_busquedas));
-    pintarAvisos(); pintarKpis(); pintarLectura(); pintarMatriz(); pintarTabla(); pintarDetalle(); pintarTemas(); pintarNichos(); pintarBrechas();
+    pintarAvisos(); pintarKpis(); pintarLectura(); pintarMatriz(); pintarTabla(); pintarDetalle(); pintarTemas(); pintarNichos(); pintarBrechas(); pintarCuenta(); pintarSalud();
   }
 
   function elegir(id, ir) {
@@ -102,10 +102,11 @@
 
   function pintarMatriz() {
     const narr = S.datos.narrativas;
-    const maxI = Math.max(1, ...narr.map((n) => n.intensidad));
+    const maxI = Math.max(1, ...narr.map((n) => n.intensidad)), maxG = Math.max(1, ...narr.map((n) => n.interacciones || 0));
+    const hayIG = narr.some((n) => n.interacciones > 0);
     let lineas = "", fantasmas = "", burbujas = "";
     narr.forEach((n) => {
-      const x = posX(n.n_nichos), y = posY(n.busquedas), d = Math.round(14 + 34 * Math.sqrt(n.intensidad / maxI)), c = color(n.entrada);
+      const x = posX(n.n_nichos), y = posY(n.busquedas), d = Math.round(14 + 34 * Math.sqrt(hayIG ? 0.5 * n.intensidad / maxI + 0.5 * (n.interacciones || 0) / maxG : n.intensidad / maxI)), c = color(n.entrada);
       if (!n.nueva && n.cuadrante_previo) {
         const px = posX(n.nichos_previos), py = posY(n.busquedas_previas);
         if (Math.abs(px - x) + Math.abs(py - y) > 2) {
@@ -117,7 +118,7 @@
       burbujas += `<button type="button" class="burbuja${on ? " on" : ""}" data-id="${esc(n.id)}" aria-pressed="${on}" aria-label="Ver detalle: ${esc(n.nombre)}" style="left:${x}%;top:${y}%"><span class="c" style="width:${d}px;height:${d}px;background:${c}4D;border-color:${c};border-style:${n.nueva ? "dashed" : "solid"}"></span><span class="t">${esc(corto(n.nombre))}</span></button>`;
     });
     const entradas = [...new Set(narr.map((n) => n.entrada))];
-    const leyenda = `<div class="leyenda"><span class="muted" style="font-weight:600">Nicho de entrada:</span>${entradas.map((e) => `<span class="p"><i style="background:${color(e)}"></i>${esc(nNicho(e))}</span>`).join("")}<span class="muted">Borde punteado = tema nuevo</span><span class="muted">Línea punteada = recorrido desde la semana anterior</span><span class="muted">Tamaño = cobertura (titulares)</span></div>`;
+    const leyenda = `<div class="leyenda"><span class="muted" style="font-weight:600">Nicho de entrada:</span>${entradas.map((e) => `<span class="p"><i style="background:${color(e)}"></i>${esc(nNicho(e))}</span>`).join("")}<span class="muted">Borde punteado = tema nuevo</span><span class="muted">Línea punteada = recorrido desde la semana anterior</span><span class="muted">Tamaño = ${hayIG ? "cobertura + interacción en Instagram" : "cobertura (titulares)"}</span></div>`;
     const grupos = ["busca", "trascendio", "burbuja", "conversa"].map((q) => {
       const items = narr.filter((n) => n.cuadrante === q);
       return `<div class="cuadlista${q === "trascendio" ? " tr" : ""}"><div class="small" style="font-weight:600;color:${q === "trascendio" ? "var(--blue2)" : "var(--muted)"}">${CUAD[q]}</div><div class="pills" style="margin-top:8px">${items.length ? items.map((n) => `<button type="button" class="pildora" data-id="${esc(n.id)}" style="border-color:${color(n.entrada)};${n.id === S.sel ? `background:${color(n.entrada)};color:#fff` : ""}">${esc(corto(n.nombre))}</button>`).join("") : '<span class="xs muted">Ninguna esta semana</span>'}</div></div>`;
@@ -143,7 +144,7 @@
         <td><button type="button" class="linknar" data-id="${esc(n.id)}" aria-pressed="${n.id === S.sel}">${esc(n.nombre)}</button></td>
         <td><details><summary>${n.n_nichos} de ${tot}</summary><ul>${n.nichos.length ? n.nichos.map((x) => `<li>${esc(nNicho(x))}</li>`).join("") : "<li>Ninguno con 2 fuentes o más</li>"}</ul></details></td>
         <td>${b == null ? '<span class="muted">sin dato</span>' : b}${!reg && n.busquedas_viejas ? ' <span class="xs muted">(dato anterior)</span>' : ""}</td>
-        <td>${num(n.intensidad)}</td>
+        <td>${num(n.intensidad)}${n.interacciones ? `<br><span class="xs muted">${num(n.interacciones)} interacciones IG</span>` : ""}${n.vistas ? `<br><span class="xs muted">${num(n.vistas)} vistas YouTube</span>` : ""}</td>
         <td>${esc(nMarco(n.marco))}</td>
         <td><span class="conf-${esc(n.confianza)}">${esc(n.confianza)}</span> <span class="muted">· ${n.fuentes} fuentes</span></td>
         <td><span class="t-${esc(flecha)}">${esc(flecha)}</span></td></tr>`;
@@ -154,7 +155,7 @@
         <th>Narrativa</th>
         <th>Nichos${tip("En cuántos nichos apareció la narrativa, contando solo los nichos donde la mencionan al menos 2 fuentes distintas de su canasta.")}</th>
         <th>${reg ? "Búsquedas en " + esc(reg) + tip("Índice de Google Trends por región, de 0 a 100: 100 es la región donde el tema pesó más dentro de lo que se busca allí.") + '<br><span class="sub">peso en la región</span>' : "Búsquedas" + tip("Índice de Google Trends de 0 a 100 en Chile, promedio de los últimos 7 días. 100 es el momento de mayor interés de los últimos 3 meses.") + '<br><span class="sub">índice 0–100</span>'}</th>
-        <th>Intensidad${tip("En la Fase 1, cuántos titulares hablaron de la narrativa en la semana. Desde la Fase 2 se suma la interacción en X.")}<br><span class="sub">titulares</span></th>
+        <th>Intensidad${tip("Cuántas publicaciones (titulares, videos y posts) hablaron de la narrativa en la semana, y la suma de \"me gusta\" y comentarios en los posts de Instagram de las canastas. Desde la Fase 2 se suma X.")}<br><span class="sub">publicaciones</span></th>
         <th>Marco principal${tip("La forma en que más se contó la narrativa: economía, salud, identidad local, seguridad, interés humano, humor o soluciones.")}</th>
         <th>Confianza${tip("Cuántas fuentes distintas mencionaron la narrativa. Alta: " + S.datos.ajustes.confianza.alta + " o más. Media: " + S.datos.ajustes.confianza.media + " a " + (S.datos.ajustes.confianza.alta - 1) + ". Baja: menos, mirar con cautela.")}</th>
         <th>Vs. semana anterior</th></tr></thead><tbody>${filas || '<tr><td colspan="7" class="vacio">Sin narrativas esta semana.</td></tr>'}</tbody></table></div>`;
@@ -194,9 +195,9 @@
             <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px">${pasos || '<span class="vacio">Todavía no alcanza ningún nicho con 2 fuentes.</span>'}</div>
             <p class="small muted" style="margin:0">Entró por ${esc(nNicho(n.entrada))}. ${n.fuentes} fuentes distintas, ${n.intensidad} titulares esta semana (${n.intensidad_previa} la anterior).</p></div>
           <div style="display:flex;flex-direction:column;gap:8px"><div style="font-weight:600">Titulares</div><ul style="margin:0;padding-left:18px;font-size:14px;display:flex;flex-direction:column;gap:4px">${tits}</ul></div>
-          <div class="grid2"><div class="pronto"><strong>Edad del público en TikTok</strong><br>Llega en una fase posterior (TikTok Creative Center). El género no se mide.</div>
-            <div class="pronto"><strong>Cuentas principales e interacción</strong><br>Llega en la Fase 2 (X) y la Fase 3 (Instagram). Solo cuentas públicas con alcance, nunca personas comunes.</div></div>
-        </div></div>`;
+          <div class="grid2"><div style="display:flex;flex-direction:column;gap:8px"><div style="font-weight:600">Cuentas principales en Instagram${tip("Cuentas públicas de las canastas que más interacción tuvieron con esta narrativa. Nunca personas comunes.")}</div>
+            ${(n.cuentas || []).length ? n.cuentas.map((c) => `<div style="display:flex;flex-direction:column;gap:2px;border-bottom:1px solid var(--line2);padding-bottom:8px"><a class="ext" href="${url(c.enlace)}" target="_blank" rel="noopener noreferrer" style="font-weight:600;font-size:14px">${esc(c.fuente)}${EXT}</a><span class="small muted">${esc(nNicho(c.nicho))} · ${num(c.interacciones)} interacciones en ${c.posts} ${c.posts === 1 ? "post" : "posts"}</span></div>`).join("") : '<span class="small muted">Ninguna cuenta de Instagram de las canastas habló de esto esta semana.</span>'}</div>
+            <div class="pronto"><strong>Edad del público</strong><br>La edad de quienes siguen @siguealchungungo está en «Nuestra cuenta». La edad del público general de un tema (TikTok) llega en una fase posterior. Las cuentas de X llegan en la Fase 2.</div></div></div>`;
     $("selnar").onchange = (e) => elegir(e.target.value, false);
   }
 
@@ -243,9 +244,50 @@
         <div><div class="small" style="font-weight:600;color:var(--blue2)">Grande adentro, no sale de la burbuja</div><div style="font-size:14px;line-height:1.6">${lista(b.adentro)}</div></div></div>`;
   }
 
+  function barra(obj, colores) {
+    const ks = Object.keys(obj || {});
+    if (!ks.length) return '<span class="xs muted">Sin datos</span>';
+    return `<div style="display:flex;height:28px;border-radius:8px;overflow:hidden;font-size:12px;font-weight:600">${ks.map((k, i) => obj[k] >= 1 ? `<span title="${esc(k)}: ${obj[k]}%" style="width:${obj[k]}%;background:${colores[i % colores.length]};color:${i < 3 ? "#fff" : "#15202B"};display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap">${obj[k] >= 8 ? esc(k) : ""}</span>` : "").join("")}</div>
+      <div class="xs muted" style="display:flex;flex-wrap:wrap;gap:4px 12px">${ks.map((k) => `<span>${esc(k)}: ${obj[k]}%</span>`).join("")}</div>`;
+  }
+
+  function pintarCuenta() {
+    const c = S.datos.cuenta_propia;
+    if (!c) {
+      $("cuenta").innerHTML = '<h2>Nuestra cuenta</h2><p class="vacio">Instagram de @siguealchungungo todavía no está conectado (falta el token de la API de Meta).</p>';
+      return;
+    }
+    const m = c.metricas || {};
+    const cifra = (k, etiqueta) => {
+      const v = (m[k] || {}).semana, a = (m[k] || {}).anterior;
+      const d = v != null && a ? Math.round((100 * (v - a)) / a) : null;
+      return `<div class="kpi"><div class="small muted">${etiqueta}</div><div class="num">${num(v)}</div><div class="xs muted">${d == null ? "últimos 7 días" : `${d >= 0 ? "+" : ""}${d}% vs. semana anterior`}</div></div>`;
+    };
+    const GEN = { F: "Mujeres", M: "Hombres", U: "Sin dato" };
+    const genero = Object.fromEntries(Object.entries(c.genero || {}).map(([k, v]) => [GEN[k] || k, v]));
+    const posts = (c.posts || []).map((p) => `<li style="margin-bottom:6px"><a class="ext" href="${url(p.enlace)}" target="_blank" rel="noopener noreferrer">${esc(p.texto || "(sin texto)")}${EXT}</a>
+      <span class="xs muted">· ${esc(fechaLarga(p.fecha))} · ${num(p.interacciones)} interacciones${p.reach ? ` · alcance ${num(p.reach)}` : ""}${p.saved ? ` · ${num(p.saved)} guardados` : ""}${p.shares ? ` · ${num(p.shares)} compartidos` : ""}</span>
+      ${p.tema || p.narrativa ? `<br><span class="xs" style="color:var(--blue2)">${p.tema ? "Tema fijo: " + esc(p.tema) : ""}${p.tema && p.narrativa ? " · " : ""}${p.narrativa ? "Narrativa de la semana: " + esc(corto(p.narrativa)) : ""}</span>` : ""}</li>`).join("");
+    $("cuenta").innerHTML = `
+      <div class="fila"><h2>Nuestra cuenta: @${esc(c.usuario)}${tip("Datos de la cuenta propia de Instagram, como los entrega Meta: alcance, interacción y seguidores por edad y género, siempre agregados.")}</h2><span class="small muted">${num(c.seguidores)} seguidores</span></div>
+      <div class="kpis">${cifra("reach", "Alcance")}${cifra("total_interactions", "Interacciones")}${cifra("accounts_engaged", "Cuentas que interactuaron")}${cifra("views", "Visualizaciones")}</div>
+      <div class="grid2" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px">
+        <div style="display:flex;flex-direction:column;gap:8px"><div style="font-weight:600">Seguidores por edad</div>${barra(c.edad, ["#1D5FD1", "#3D73D6", "#5B87DE", "#7B9EE4", "#A3B8E6", "#C3D1EE", "#DCE5F5"])}</div>
+        <div style="display:flex;flex-direction:column;gap:8px"><div style="font-weight:600">Seguidores por género</div>${barra(genero, ["#1D5FD1", "#5B87DE", "#A3B8E6"])}</div></div>
+      <div><div style="font-weight:600;margin-bottom:6px">Lo que mejor funcionó (últimas 4 semanas)</div>${posts ? `<ol style="margin:0;padding-left:22px;font-size:14px">${posts}</ol>` : '<p class="vacio">Sin publicaciones recientes.</p>'}</div>`;
+  }
+
+  function pintarSalud() {
+    const s = S.datos.salud_fuentes || [];
+    const CAN = { web: "sitio web", youtube: "YouTube", instagram: "Instagram" };
+    $("salud").innerHTML = `<summary>Estado de las fuentes (${s.length ? s.length + " canales sin datos hace 7 días o más" : "todas trayendo datos"})</summary>
+      ${s.length ? `<p>Estos canales no han traído nada en la última semana. Puede ser un dominio o cuenta mal escrita, una cuenta que no es profesional (Instagram) o un sitio que Google no indexa. Se corrigen en <code>config/nichos.yaml</code>.</p>
+      <ul style="font-size:13px;color:var(--ink2)">${s.map((x) => `<li><strong>${esc(x.fuente)}</strong> (${esc(nNicho(x.nicho))}) · ${esc(CAN[x.canal] || x.canal)} · ${x.ultimo_dato ? "último dato " + esc(fechaLarga(x.ultimo_dato)) : "nunca ha traído datos"}${x.error ? ` · <span class="muted">${esc(x.error.slice(0, 90))}</span>` : ""}</li>`).join("")}</ul>` : ""}`;
+  }
+
   function descargarCSV() {
     if (!S.datos) return;
-    const cols = ["nombre", "cuadrante", "n_nichos", "nichos", "busquedas", "intensidad", "fuentes", "confianza", "marco", "tendencia", "entrada", "busqueda"];
+    const cols = ["nombre", "cuadrante", "n_nichos", "nichos", "busquedas", "intensidad", "interacciones", "vistas", "fuentes", "confianza", "marco", "tendencia", "entrada", "busqueda"];
     const celda = (v) => `"${String(Array.isArray(v) ? v.map(nNicho).join("; ") : v == null ? "" : v).replace(/"/g, '""')}"`;
     const filas = S.datos.narrativas.map((n) => cols.map((c) => celda(c === "marco" ? nMarco(n.marco) : c === "entrada" ? nNicho(n.entrada) : c === "cuadrante" ? CUAD[n.cuadrante] : n[c])).join(","));
     const blob = new Blob(["﻿" + [cols.join(","), ...filas].join("\n")], { type: "text/csv;charset=utf-8" });

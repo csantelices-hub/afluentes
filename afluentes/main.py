@@ -9,15 +9,17 @@ from __future__ import annotations
 
 import argparse
 
-from . import construir_sitio, lectura, marcos, metricas, narrativas, recolectar_medios, tendencias
+from . import construir_sitio, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, tendencias
 from .comun import DATOS, ajustes, articulos_recientes, hoy, leer_json, log, temas_fijos
 
 
 def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> dict:
     cfg = ajustes()
     fecha = fecha or hoy()
+    estado_ig = {"activo": False}
     if con_red:
         recolectar_medios.recolectar()
+        estado_ig = instagram.correr()
     estado_fuentes = leer_json(DATOS / "estado" / "fuentes.json", {})
 
     todas = marcos.fusionar(narrativas.detectar(fecha))
@@ -33,7 +35,7 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> di
 
     narr = metricas.calcular_narrativas(top, trends, cfg)
     arts = articulos_recientes(cfg["ventana_dias"], fecha)
-    total_fuentes = sum(1 for _ in recolectar_medios.fuentes_web())
+    total_fuentes = sum(1 for _ in recolectar_medios.todas_las_fuentes())
     previo = leer_json(DATOS / "historial" / f"{fecha.fromordinal(fecha.toordinal() - 7).isoformat()}.json", {})
 
     datos = {
@@ -43,6 +45,8 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> di
         "nichos": metricas.calcular_nichos(narr, arts, estado_fuentes),
         "brechas": metricas.brechas(narr),
         "fuentes_puente": metricas.fuentes_puente(narr, cfg),
+        "cuenta_propia": metricas.cuenta_propia(leer_json(DATOS / "instagram" / "propia.json"), narr),
+        "salud_fuentes": recolectar_medios.silenciosas(7),
     }
     datos["kpis"] = {
         "narrativas": len(todas),
@@ -54,7 +58,7 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> di
         "fuentes_activas": len({a["fuente"] for a in arts}),
         "titulares": len(arts),
     }
-    datos["avisos"] = construir_sitio.avisos(estado_fuentes, estado_trends, uso, len(arts), total_fuentes)
+    datos["avisos"] = construir_sitio.avisos(estado_fuentes, estado_trends, uso, len(arts), total_fuentes, estado_ig)
     datos["lectura"] = lectura.escribir(datos, forzar=forzar_lectura)
     salida = construir_sitio.construir(datos)
     log.info("Listo: %s narrativas (%s trascendieron)", len(narr), datos["kpis"]["trascendieron"])
