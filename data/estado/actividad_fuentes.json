@@ -1,0 +1,5550 @@
+{
+ "fecha": "2026-12-05",
+ "dias": 14,
+ "fuentes": [
+  {
+   "fuente": "FIMA",
+   "nicho": "ambientalismo",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-11-16",
+   "detalle": "web: sin publicaciones recientes (feed propio) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": "https://fima.cl/feed/"
+  },
+  {
+   "fuente": "Greenpeace Chile",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Terram",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Chile Sustentable",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-24",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "OLCA",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ladera Sur",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "País Circular",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Mongabay Latam",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "WWF Chile",
+   "nicho": "ambientalismo",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde con error 403 · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Oceana Chile",
+   "nicho": "ambientalismo",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-11-19",
+   "detalle": "web: sin publicaciones recientes (feed propio) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": "https://chile.oceana.org/feed/"
+  },
+  {
+   "fuente": "Modatima",
+   "nicho": "ambientalismo",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Basura",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (feed propio) · instagram: activa",
+   "rss_encontrado": "https://fundacionbasura.org/feed/"
+  },
+  {
+   "fuente": "Codeff",
+   "nicho": "ambientalismo",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-08-17",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://codeff.cl/feed/"
+  },
+  {
+   "fuente": "Fundación Rewilding Chile",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (feed propio) · instagram: activa",
+   "rss_encontrado": "https://rewildingchile.org/feed/"
+  },
+  {
+   "fuente": "Parques para Chile",
+   "nicho": "ambientalismo",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde con error 403",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Así Conserva Chile",
+   "nicho": "ambientalismo",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde con error 403",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Mi Parque",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Legado Chile",
+   "nicho": "ambientalismo",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-11-16",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://legadochile.cl/feed/"
+  },
+  {
+   "fuente": "Sistema B Chile",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Acción Empresas",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "TriCiclos",
+   "nicho": "ambientalismo",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Algramo",
+   "nicho": "ambientalismo",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2024-08-24",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: sin publicaciones recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Kyklos",
+   "nicho": "ambientalismo",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Plastic Oceans Chile",
+   "nicho": "ambientalismo",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2024-08-16",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://plasticoceans.cl/feed/"
+  },
+  {
+   "fuente": "Escazú Ahora",
+   "nicho": "ambientalismo",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fridays for Future Chile",
+   "nicho": "ambientalismo",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2025-08-06",
+   "detalle": "instagram: sin publicaciones recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "CR2 Centro de Ciencia del Clima y la Resiliencia",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Instituto de Ecología y Biodiversidad",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Centro UC de Cambio Global",
+   "nicho": "ambientalismo",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ministerio del Medio Ambiente",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Superintendencia del Medio Ambiente",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Servicio de Evaluación Ambiental",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "CONAF",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Tribunal Ambiental de Santiago",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Endémico",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-30",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Chile Desarrollo Sustentable",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ecoceanos",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-27",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Aysén Reserva de Vida",
+   "nicho": "ambientalismo",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Red de Acción por los Derechos Ambientales",
+   "nicho": "ambientalismo",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Mujeres de Zonas de Sacrificio en Resistencia",
+   "nicho": "ambientalismo",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Relaves",
+   "nicho": "ambientalismo",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2024-02-29",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://relaves.org/feed/"
+  },
+  {
+   "fuente": "Observatorio Latinoamericano de Conflictos Ambientales Norte",
+   "nicho": "ambientalismo",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde con error 404",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Ñuble Sustentable",
+   "nicho": "ambientalismo",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Huilo Huilo",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Cequa",
+   "nicho": "ambientalismo",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2025-03-12",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://cequa.cl/feed/"
+  },
+  {
+   "fuente": "Centro de Estudios Avanzados en Zonas Áridas",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Tierra Austral",
+   "nicho": "ambientalismo",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Centro de Investigación en Ecosistemas de la Patagonia",
+   "nicho": "ambientalismo",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Instituto Milenio en Socio-Ecología Costera",
+   "nicho": "ambientalismo",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Plantae",
+   "nicho": "ambientalismo",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Chile Lagos Limpios",
+   "nicho": "ambientalismo",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Atacama Desierto Florido",
+   "nicho": "ambientalismo",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Tompkins Conservation",
+   "nicho": "ambientalismo",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Cultiva",
+   "nicho": "ambientalismo",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2021-11-17",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://cultiva.cl/feed/"
+  },
+  {
+   "fuente": "Redgol",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "En Cancha",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "ANFP / La Roja",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Al Aire Libre",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Dale Albo",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "ESPN Chile",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · youtube: no se encontró el canal (HTTPError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "TNT Sports Chile",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "CDF",
+   "nicho": "futbol",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Comité Olímpico de Chile",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Instituto Nacional de Deportes",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ministerio del Deporte",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Colo-Colo",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad de Chile (club)",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad Católica (club)",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Unión Española",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-27",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Audax Italiano",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-30",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Palestino",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Magallanes (club)",
+   "nicho": "futbol",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2025-09-28",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://clubmagallanes.cl/feed/"
+  },
+  {
+   "fuente": "Everton de Viña del Mar",
+   "nicho": "futbol",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Santiago Wanderers",
+   "nicho": "futbol",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Unión La Calera",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2025-08-10",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Unión San Felipe",
+   "nicho": "futbol",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "San Marcos de Arica",
+   "nicho": "futbol",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Deportes Iquique",
+   "nicho": "futbol",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Cobreloa",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Deportes Antofagasta",
+   "nicho": "futbol",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde con error 500",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Cobresal",
+   "nicho": "futbol",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Deportes Copiapó",
+   "nicho": "futbol",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Coquimbo Unido",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-29",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Deportes La Serena",
+   "nicho": "futbol",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "O'Higgins FC",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Rangers de Talca",
+   "nicho": "futbol",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Curicó Unido",
+   "nicho": "futbol",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ñublense",
+   "nicho": "futbol",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Huachipato",
+   "nicho": "futbol",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad de Concepción (club)",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2025-05-19",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Deportes Concepción",
+   "nicho": "futbol",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Deportes Temuco",
+   "nicho": "futbol",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Deportes Valdivia",
+   "nicho": "futbol",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Deportes Puerto Montt",
+   "nicho": "futbol",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Deportes Provincial Osorno",
+   "nicho": "futbol",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Deportes Magallanes Punta Arenas",
+   "nicho": "futbol",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Federación de Básquetbol de Chile",
+   "nicho": "futbol",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-10-23",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://febachile.cl/feed/"
+  },
+  {
+   "fuente": "Federación de Rugby (Chile Rugby)",
+   "nicho": "futbol",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Federación de Tenis de Chile",
+   "nicho": "futbol",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Federación Atlética de Chile",
+   "nicho": "futbol",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Arturo Vidal",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-30",
+   "detalle": "instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Alexis Sánchez",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Claudio Bravo",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fútbol Femenino Chile (ANFP)",
+   "nicho": "futbol",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Running Chile",
+   "nicho": "futbol",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Maratón de Santiago",
+   "nicho": "futbol",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "La Cuarta",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Mega",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id) · youtube: no se encontró el canal (HTTPError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Chilevisión",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: activa · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Canal 13",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id) · youtube: no se encontró el canal (HTTPError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "TVN",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: activa · youtube: no se encontró el canal (HTTPError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "La Red",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "TV+",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Publimetro",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: sin publicaciones recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Página 7",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Glamorama",
+   "nicho": "farandula",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "ADN Radio",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Corazón",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Pudahuel",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Carolina",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Futuro",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Rock & Pop",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Concierto",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Imagina",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-28",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Activa",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio FM Dos",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Romántica",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Disney Chile",
+   "nicho": "farandula",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (SSLError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Festival de Viña del Mar",
+   "nicho": "farandula",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Festival del Huaso de Olmué",
+   "nicho": "farandula",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Lollapalooza Chile",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: sin publicaciones recientes (feed propio) · instagram: activa",
+   "rss_encontrado": "https://lollapaloozacl.com/feed/"
+  },
+  {
+   "fuente": "Fauna Primavera",
+   "nicho": "farandula",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Movistar Arena",
+   "nicho": "farandula",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Teatro Caupolicán",
+   "nicho": "farandula",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-11-18",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://teatrocaupolican.cl/feed/"
+  },
+  {
+   "fuente": "Teatro Municipal de Santiago",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Santiago a Mil",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Katteyes",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "UCV TV",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-26",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Canal 9 Biobío Televisión",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "TVU Concepción",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "ITV Patagonia",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Antofagasta TV",
+   "nicho": "farandula",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Atacama TV",
+   "nicho": "farandula",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Thema TV Coquimbo",
+   "nicho": "farandula",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Canal 2 San Antonio",
+   "nicho": "farandula",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (SSLError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Contivisión Maule",
+   "nicho": "farandula",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Puerto Montt TV (Canal 13 Regional Sur)",
+   "nicho": "farandula",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Sago Osorno",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Bienvenida Temuco",
+   "nicho": "farandula",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Polar Punta Arenas",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Madero Iquique",
+   "nicho": "farandula",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Neura Arica",
+   "nicho": "farandula",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Santa María Aysén",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Ñuble",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Valparaíso",
+   "nicho": "farandula",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-05-22",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://radiovalparaiso.cl/feed/"
+  },
+  {
+   "fuente": "Radio El Conquistador",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Cinemark Chile",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Netflix Latinoamérica",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Chilememeo",
+   "nicho": "humor",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-05-20",
+   "detalle": "instagram: sin publicaciones recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Edo Caroe",
+   "nicho": "humor",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-06-09",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id) · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Stefan Kramer",
+   "nicho": "humor",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "instagram: activa · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "The Clinic",
+   "nicho": "humor",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Chilevisión Humor (Sin Filtros, etc.)",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "youtube: no se encontró el canal (HTTPError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Club de la Comedia",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Comedy Central Latinoamérica",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Paul Vásquez (El Flaco)",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Bombo Fica",
+   "nicho": "humor",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ernesto Belloni (Che Copete)",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Natalia Valdebenito",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Javiera Contador",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Coco Legrand",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fabrizio Copano",
+   "nicho": "humor",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "instagram: activa · youtube: no se encontró el canal (HTTPError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Pedro Ruminot",
+   "nicho": "humor",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Sergio Freire",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Jani Dueñas",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Alison Mandel",
+   "nicho": "humor",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Felipe Avello",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Luis Slimming",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Dinamita Show",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Memes Chile",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Chile Memes",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Huevadas Chilenas",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Momos Chilenos",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Conce Memes",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Valpo Memes",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Temuco Memes",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Antofa Memes",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Iquique Memes",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Memes de La Serena",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Punta Arenas Memes",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Valdivia Memes",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Puerto Montt Memes",
+   "nicho": "humor",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-30",
+   "detalle": "instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Talca Memes",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Rancagua Memes",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Chillán Memes",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Arica Memes",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Copiapó Memes",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Coyhaique Memes",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Pudahuel Humor (La Mañana de Pudahuel)",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "youtube: no se encontró el canal (HTTPError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Kramer Humor YouTube",
+   "nicho": "humor",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "youtube: no se encontró el canal (HTTPError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Diario Financiero",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Sercotec",
+   "nicho": "finanzas",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2025-08-02",
+   "detalle": "web: el sitio no responde (ConnectionError) · instagram: sin publicaciones recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Corfo",
+   "nicho": "finanzas",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fintual",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Romina Capetillo",
+   "nicho": "finanzas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Pulso (La Tercera)",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Emol Economía",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Mostrador Mercados",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Revista Capital",
+   "nicho": "finanzas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (SSLError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ex-Ante",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (feed propio)",
+   "rss_encontrado": "https://ex-ante.cl/feed/"
+  },
+  {
+   "fuente": "Bolsa de Santiago",
+   "nicho": "finanzas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (SSLError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Banco Central de Chile",
+   "nicho": "finanzas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Comisión para el Mercado Financiero",
+   "nicho": "finanzas",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ministerio de Hacienda",
+   "nicho": "finanzas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde con error 429",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Servicio de Impuestos Internos",
+   "nicho": "finanzas",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Superintendencia de Pensiones",
+   "nicho": "finanzas",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "INE Chile",
+   "nicho": "finanzas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde con error 404 · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Dirección del Trabajo",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ministerio de Economía",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "CPC Confederación de la Producción y del Comercio",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-25",
+   "detalle": "web: activa (feed propio)",
+   "rss_encontrado": "https://cpc.cl/feed/"
+  },
+  {
+   "fuente": "Sofofa",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-27",
+   "detalle": "web: activa (feed propio)",
+   "rss_encontrado": "https://sofofa.cl/feed/"
+  },
+  {
+   "fuente": "Cámara Chilena de la Construcción",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Cámara Nacional de Comercio",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Conapyme",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-23",
+   "detalle": "web: activa (feed propio)",
+   "rss_encontrado": "https://conapyme.cl/feed/"
+  },
+  {
+   "fuente": "Asech Asociación de Emprendedores",
+   "nicho": "finanzas",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Endeavor Chile",
+   "nicho": "finanzas",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-10-29",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://endeavor.cl/feed/"
+  },
+  {
+   "fuente": "Start-Up Chile",
+   "nicho": "finanzas",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Sol",
+   "nicho": "finanzas",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Clapes UC",
+   "nicho": "finanzas",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "OCEC UDP",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2021-05-07",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Observatorio del Contexto Económico",
+   "nicho": "finanzas",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "CEP Centro de Estudios Públicos",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Espacio Público",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-26",
+   "detalle": "web: activa (feed propio)",
+   "rss_encontrado": "https://espaciopublico.cl/feed/"
+  },
+  {
+   "fuente": "Banco Estado",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Caja Los Andes",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Chilecompra",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Mujeres Empresarias",
+   "nicho": "finanzas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (SSLError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Cámara de Comercio de Santiago",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Asociación de Bancos",
+   "nicho": "finanzas",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Asociación de AFP",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Coordinadora No+AFP",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-24",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Mercurio Inversiones",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Señal DF (podcast/video)",
+   "nicho": "finanzas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "youtube: no se encontró el canal (HTTPError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Rankia Chile",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Cámara de Comercio de Valparaíso",
+   "nicho": "finanzas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Cámara de la Producción y del Comercio de Concepción",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-30",
+   "detalle": "web: activa (feed propio)",
+   "rss_encontrado": "https://cpcc.cl/feed/"
+  },
+  {
+   "fuente": "Asociación de Industriales de Antofagasta",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Corporación de Desarrollo Productivo de La Araucanía",
+   "nicho": "finanzas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Cámara Chilena de Comercio de Magallanes",
+   "nicho": "finanzas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Corporación Industrial para el Desarrollo Regional del Biobío",
+   "nicho": "finanzas",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Asociación de Industriales de Iquique",
+   "nicho": "finanzas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Corproa Atacama",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "web: activa (feed propio)",
+   "rss_encontrado": "https://corproa.cl/feed/"
+  },
+  {
+   "fuente": "Consejo Minero",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-02",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Sonami",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Cochilco",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-24",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Mercado Libre Chile Noticias",
+   "nicho": "finanzas",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Sernac",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "UNICEF Chile",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Educación 2020",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: sin publicaciones recientes (feed propio) · instagram: activa",
+   "rss_encontrado": "https://educacion2020.cl/feed/"
+  },
+  {
+   "fuente": "Junji",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Chile Crece Más",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Mamá Porque",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Revista Paula",
+   "nicho": "hogar",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "ASOF ferias libres",
+   "nicho": "hogar",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-05-15",
+   "detalle": "web: sin publicaciones recientes (feed propio) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": "https://asof.cl/feed/"
+  },
+  {
+   "fuente": "Álvaro Barrientos",
+   "nicho": "hogar",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ministerio de Educación",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Agencia de Calidad de la Educación",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Superintendencia de Educación",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-02",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Colegio de Profesores",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Integra",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-27",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Elige Educar",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: sin publicaciones recientes (feed propio) · instagram: activa",
+   "rss_encontrado": "https://eligeeducar.cl/feed/"
+  },
+  {
+   "fuente": "Acción Educar",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-30",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Familias Primero",
+   "nicho": "hogar",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Comunidad Mujer",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Corporación Humanas",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Defensoría de la Niñez",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Mejor Niñez",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ministerio de la Mujer",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-02",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ministerio de Desarrollo Social y Familia",
+   "nicho": "hogar",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ministerio de Vivienda",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Techo Chile",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (feed propio) · instagram: activa",
+   "rss_encontrado": "https://techo.org/chile/feed/"
+  },
+  {
+   "fuente": "Hogar de Cristo Vivienda (Fundación Vivienda)",
+   "nicho": "hogar",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-11-03",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://fundacionvivienda.cl/feed/"
+  },
+  {
+   "fuente": "Desafío Levantemos Chile",
+   "nicho": "hogar",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Mi Casa",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Conadecus (consumidores)",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Odecu (consumidores)",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Lider (supermercado, ofertas)",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Jumbo",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Unimarc",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Tottus",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Falabella",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Paris",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Cyber Day Chile",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2024-05-01",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Recetas Gourmet (Revista)",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Cocina Chilena",
+   "nicho": "hogar",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "La Vale Cocina",
+   "nicho": "hogar",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2018-10-09",
+   "detalle": "instagram: sin publicaciones recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Javiera Suárez",
+   "nicho": "hogar",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Crianza Respetuosa Chile",
+   "nicho": "hogar",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Biobío Mujer (Radio Bío-Bío)",
+   "nicho": "hogar",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde con error 404",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ya (El Mercurio)",
+   "nicho": "hogar",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Mujer (La Tercera)",
+   "nicho": "hogar",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde con error 404",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Apoderados Chile (Corpade)",
+   "nicho": "hogar",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Educacional Oportunidad",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-26",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Enseña Chile",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Junaeb",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Feria Lo Valledor",
+   "nicho": "hogar",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Feria Pinto Temuco",
+   "nicho": "hogar",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "SEREMI Educación Biobío",
+   "nicho": "hogar",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "SEREMI Educación Antofagasta",
+   "nicho": "hogar",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "SEREMI Educación La Araucanía",
+   "nicho": "hogar",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "SEREMI Educación Los Lagos",
+   "nicho": "hogar",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "SEREMI Educación Valparaíso",
+   "nicho": "hogar",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ministerio de Salud",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Colegio Médico",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-02",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Clínica Las Condes",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Clínica Alemana",
+   "nicho": "salud",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Elige Vivir Sano",
+   "nicho": "salud",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-11-12",
+   "detalle": "instagram: sin publicaciones recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Instituto de Salud Pública",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fonasa",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Superintendencia de Salud",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Cenabast",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-02",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Red de Salud UC Christus",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Clínica Santa María",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Clínica Dávila",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Clínica Indisa",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Hospital Clínico Universidad de Chile",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Isapres de Chile",
+   "nicho": "salud",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Las Rosas",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-02",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Teletón",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Arturo López Pérez",
+   "nicho": "salud",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Coaniquem",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-25",
+   "detalle": "web: activa (feed propio)",
+   "rss_encontrado": "https://coaniquem.cl/feed/"
+  },
+  {
+   "fuente": "Colegio de Enfermeras",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2025-10-28",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Colegio de Psicólogos",
+   "nicho": "salud",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Colegio de Nutricionistas",
+   "nicho": "salud",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Colegio de Químicos Farmacéuticos",
+   "nicho": "salud",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Confusam",
+   "nicho": "salud",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-11-09",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://confusam.cl/feed/"
+  },
+  {
+   "fuente": "Fenpruss",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-05-20",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Sociedad Chilena de Pediatría",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Sociedad Chilena de Enfermedades Respiratorias",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Sociedad Chilena de Salud Mental",
+   "nicho": "salud",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2024-06-25",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://schilesaludmental.cl/feed/"
+  },
+  {
+   "fuente": "Escuela de Salud Pública UChile",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Centro de Políticas Públicas UC (Salud)",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-30",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Instituto de Salud Pública Universidad Andrés Bello",
+   "nicho": "salud",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Observatorio Chileno de Salud Pública",
+   "nicho": "salud",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-05-02",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://ochisap.cl/feed/"
+  },
+  {
+   "fuente": "Fundación Todo Mejora",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-25",
+   "detalle": "web: activa (feed propio)",
+   "rss_encontrado": "https://todomejora.org/feed/"
+  },
+  {
+   "fuente": "Fundación José Ignacio",
+   "nicho": "salud",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Senda",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Cruz Verde",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Farmacias Ahumada",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Salcobrand",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Farmacias Populares (Achifarp)",
+   "nicho": "salud",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "MedLab Media (salud)",
+   "nicho": "salud",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-11-04",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://medichi.cl/feed/"
+  },
+  {
+   "fuente": "Servicio de Salud Biobío",
+   "nicho": "salud",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde con error 403",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Servicio de Salud Concepción",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Servicio de Salud Valparaíso San Antonio",
+   "nicho": "salud",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Servicio de Salud Antofagasta",
+   "nicho": "salud",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Servicio de Salud Araucanía Sur",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Servicio de Salud Magallanes",
+   "nicho": "salud",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Servicio de Salud Arica",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2024-01-08",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Servicio de Salud Iquique",
+   "nicho": "salud",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Servicio de Salud Atacama",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-24",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Servicio de Salud Coquimbo",
+   "nicho": "salud",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Servicio de Salud O'Higgins",
+   "nicho": "salud",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde con error 403",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Servicio de Salud Maule",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Servicio de Salud Ñuble",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Servicio de Salud Valdivia",
+   "nicho": "salud",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Servicio de Salud Reloncaví",
+   "nicho": "salud",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Servicio de Salud Aysén",
+   "nicho": "salud",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde con error 403",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Colegio Médico Veterinario",
+   "nicho": "mascotas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Mascotas Online",
+   "nicho": "mascotas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (SSLError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Ayuda Callejeros",
+   "nicho": "mascotas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Sonrisa Animal Chile",
+   "nicho": "mascotas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Patitas Amigas",
+   "nicho": "mascotas",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2021-03-25",
+   "detalle": "instagram: sin publicaciones recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Mascota Protegida (Subdere)",
+   "nicho": "mascotas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde con error 418 · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "SAG Servicio Agrícola y Ganadero",
+   "nicho": "mascotas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Subdere",
+   "nicho": "mascotas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Adopta",
+   "nicho": "mascotas",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2021-12-09",
+   "detalle": "web: sin publicaciones recientes (feed propio) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": "https://fundacionadopta.cl/feed/"
+  },
+  {
+   "fuente": "Fundación Huellas Chile",
+   "nicho": "mascotas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Abandonados",
+   "nicho": "mascotas",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2022-09-06",
+   "detalle": "instagram: sin publicaciones recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Rescata un Amigo",
+   "nicho": "mascotas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Animal Libre",
+   "nicho": "mascotas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Vegetarianos Hoy",
+   "nicho": "mascotas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Sociedad Protectora de Animales Benjamín Vicuña Mackenna",
+   "nicho": "mascotas",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-11-19",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://protectora.cl/feed/"
+  },
+  {
+   "fuente": "Rescate Animal Chile",
+   "nicho": "mascotas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Buin Zoo",
+   "nicho": "mascotas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Zoológico Nacional (Parque Metropolitano)",
+   "nicho": "mascotas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Museo Nacional de Historia Natural",
+   "nicho": "mascotas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Red de Observadores de Aves de Chile",
+   "nicho": "mascotas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-02",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Aves de Chile",
+   "nicho": "mascotas",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Clínica Veterinaria UChile",
+   "nicho": "mascotas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Facultad de Ciencias Veterinarias UdeC",
+   "nicho": "mascotas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Facultad de Veterinaria UACh",
+   "nicho": "mascotas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Sernapesca (fauna marina)",
+   "nicho": "mascotas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Ballena Azul",
+   "nicho": "mascotas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "CONAF Fauna",
+   "nicho": "mascotas",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ladera Sur Fauna",
+   "nicho": "mascotas",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "SuperZoo",
+   "nicho": "mascotas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "INJUV",
+   "nicho": "jovenes",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2022-11-21",
+   "detalle": "web: sin publicaciones recientes (feed propio) · instagram: sin publicaciones recientes",
+   "rss_encontrado": "https://injuv.gob.cl/rss.xml"
+  },
+  {
+   "fuente": "Universidad de Chile",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Pontificia Universidad Católica",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Jere Klein",
+   "nicho": "jovenes",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-09-09",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id) · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "FloyyMenor",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "instagram: activa · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Nico Borie",
+   "nicho": "jovenes",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-05-29",
+   "detalle": "youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Cris MJ",
+   "nicho": "jovenes",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id) · youtube: no se encontró el canal (HTTPError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Pailita",
+   "nicho": "jovenes",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id) · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Marcianeke",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "instagram: activa · youtube: no se encontró el canal (HTTPError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Young Cister",
+   "nicho": "jovenes",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-10-05",
+   "detalle": "instagram: sin publicaciones recientes · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Princesa Alba",
+   "nicho": "jovenes",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Mon Laferte",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-25",
+   "detalle": "instagram: activa · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Los Bunkers",
+   "nicho": "jovenes",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Javiera Mena",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Germán Garmendia (HolaSoyGerman)",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "instagram: activa · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "JuegaGerman",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Kika Silva",
+   "nicho": "jovenes",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Confech (estudiantes)",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-02",
+   "detalle": "instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "FECH",
+   "nicho": "jovenes",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2023-08-28",
+   "detalle": "web: sin publicaciones recientes (feed propio) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": "https://fech.cl/feed/"
+  },
+  {
+   "fuente": "FEUC",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Movimiento Gremial UC",
+   "nicho": "jovenes",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad de Santiago",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad Diego Portales",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad Adolfo Ibáñez",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad de los Andes",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad del Desarrollo",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad de Valparaíso",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Pontificia Universidad Católica de Valparaíso",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad Técnica Federico Santa María",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad de Concepción",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad del Bío-Bío",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad de La Frontera",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad Austral de Chile",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad de Los Lagos",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad de Magallanes",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad de Antofagasta",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad Católica del Norte",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad de Tarapacá",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad Arturo Prat",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad de Atacama",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad de La Serena",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2025-04-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad de O'Higgins",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad de Talca",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad Católica del Maule",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Universidad de Aysén",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Duoc UC",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Inacap",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "DEMRE (PAES)",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Puntaje Nacional",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · youtube: no se encontró el canal (HTTPError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ministerio de las Culturas",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Centro Gabriela Mistral GAM",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Juventudes Comunistas",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Juventud UDI",
+   "nicho": "jovenes",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Juventud Republicana",
+   "nicho": "jovenes",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Juventud Socialista",
+   "nicho": "jovenes",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Jóvenes RN",
+   "nicho": "jovenes",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Juventud Frente Amplio",
+   "nicho": "jovenes",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Bío-Bío",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Sur",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Mercurio de Valparaíso",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Austral de Temuco",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "La Prensa Austral",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Mercurio de Antofagasta",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Redagrícola",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Sociedad Nacional de Agricultura",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fedefruta",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-02",
+   "detalle": "web: activa (feed propio)",
+   "rss_encontrado": "https://fedefruta.cl/feed/"
+  },
+  {
+   "fuente": "INDAP",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "La Estrella de Arica",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Morrocotudo",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "La Estrella de Iquique",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Longino",
+   "nicho": "regiones",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Edición Cero Iquique",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Mercurio de Calama",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "La Estrella de Antofagasta",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Soy Antofagasta",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Diario Chañarcillo",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Diario de Atacama",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Día La Serena",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Diario El Ovallino",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "La Estrella de Valparaíso",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "G5noticias",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Observador Quillota",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Rancagüino",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Tipógrafo",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Diario El Centro Talca",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Diario Talca",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "La Discusión Chillán",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Crónica Chillán",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Diario Concepción",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Sabes.cl",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "La Tribuna Los Ángeles",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Diario Austral de Valdivia",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Llanquihue",
+   "nicho": "regiones",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Austral de Osorno",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "La Estrella de Chiloé",
+   "nicho": "regiones",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Divisadero",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Diario de Aysén",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-29",
+   "detalle": "web: activa (feed propio)",
+   "rss_encontrado": "https://diarioaysen.cl/feed/"
+  },
+  {
+   "fuente": "El Pingüino",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Polar Noticias",
+   "nicho": "regiones",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Soy Chile (red regional)",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Cooperativa Regiones",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "ANAMURI (mujeres rurales e indígenas)",
+   "nicho": "regiones",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ReadTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "SOCABIO Biobío",
+   "nicho": "regiones",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Sociedad Agrícola y Ganadera de Osorno SAGO",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Asociación de Exportadores de Frutas ASOEX",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2023-11-06",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Consorcio Lechero",
+   "nicho": "regiones",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Mundo Agro",
+   "nicho": "regiones",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde con error 403",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Campo Sureño (El Austral)",
+   "nicho": "regiones",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (SSLError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Revista del Campo (El Mercurio)",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2020-07-15",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Agrimundo",
+   "nicho": "regiones",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Asociación Chilena de Municipalidades",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Asociación de Municipalidades de Chile (AMUCH)",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Gobierno Regional de Biobío",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Gobierno Regional de Antofagasta",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Gobierno Regional de Valparaíso",
+   "nicho": "regiones",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Gobierno Regional de La Araucanía",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Gobierno Regional de Magallanes",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-02",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Mapuexpress",
+   "nicho": "pueblos",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Observatorio Ciudadano",
+   "nicho": "pueblos",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Conadi",
+   "nicho": "pueblos",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-02",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Kimche Mapu",
+   "nicho": "pueblos",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Werken Kvrvf",
+   "nicho": "pueblos",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2019-11-01",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://werken.cl/feed/"
+  },
+  {
+   "fuente": "Azkintuwe",
+   "nicho": "pueblos",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (SSLError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Centro de Estudios Interculturales e Indígenas CIIR",
+   "nicho": "pueblos",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2025-12-01",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://ciir.cl/feed/"
+  },
+  {
+   "fuente": "Instituto de Estudios Indígenas UFRO",
+   "nicho": "pueblos",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Museo Chileno de Arte Precolombino",
+   "nicho": "pueblos",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Museo Mapuche de Cañete",
+   "nicho": "pueblos",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Museo Regional de La Araucanía",
+   "nicho": "pueblos",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Museo Antropológico Padre Sebastián Englert (Rapa Nui)",
+   "nicho": "pueblos",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Museo Arqueológico de San Pedro de Atacama",
+   "nicho": "pueblos",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Museo Universidad de Tarapacá San Miguel de Azapa",
+   "nicho": "pueblos",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde con error 503",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ma'u Henua (Rapa Nui)",
+   "nicho": "pueblos",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Corporación Selk'nam Chile",
+   "nicho": "pueblos",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ñuke Mapu (archivo)",
+   "nicho": "pueblos",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Programa de Pueblos Indígenas PNUD Chile",
+   "nicho": "pueblos",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Subsecretaría de Servicios Sociales (Pueblos Indígenas)",
+   "nicho": "pueblos",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ministerio de Desarrollo Social — Consulta Indígena",
+   "nicho": "pueblos",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Cátedra Indígena UChile",
+   "nicho": "pueblos",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Instituto Nacional de Derechos Humanos",
+   "nicho": "pueblos",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Instituto Indígena",
+   "nicho": "pueblos",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-26",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Mapuche Kimeltuwe (lengua)",
+   "nicho": "pueblos",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2025-06-13",
+   "detalle": "instagram: sin publicaciones recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Kimeltuwe YouTube",
+   "nicho": "pueblos",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "youtube: no se encontró el canal (HTTPError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Parlamento de Koz Koz",
+   "nicho": "pueblos",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Aitue",
+   "nicho": "pueblos",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "FayerWayer",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Wayerless",
+   "nicho": "tecnologia",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Agencia de Sostenibilidad Energética",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "ZeeMods",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-25",
+   "detalle": "youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Emol Tecnología",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "TrendTIC",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "País Digital",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ministerio de Ciencia",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-28",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "ANID",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "CENIA Inteligencia Artificial",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-30",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "ACTI (Asociación Chilena de Empresas de TI)",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Subtel",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Derechos Digitales",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Kodea",
+   "nicho": "tecnologia",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-11-05",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://kodea.org/feed/"
+  },
+  {
+   "fuente": "Laboratoria Chile",
+   "nicho": "tecnologia",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Coordinador Eléctrico Nacional",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Generadoras de Chile",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-30",
+   "detalle": "web: activa (feed propio)",
+   "rss_encontrado": "https://generadoras.cl/feed/"
+  },
+  {
+   "fuente": "ACERA Energías Renovables",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-01",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Electromov",
+   "nicho": "tecnologia",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Reporte Minero",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Revista Electricidad",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Revista Nueva Minería y Energía",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Centro de Modelamiento Matemático",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Data Observatory",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "ALMA Observatorio",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-26",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "ESO Chile",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Explora (ciencia escolar)",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-24",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Centro de Innovación UC",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-27",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Instituto Milenio Fundamentos de los Datos",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Wom Chile",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Entel",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Movistar Chile",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Claro Chile",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-30",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ciberseguridad CSIRT",
+   "nicho": "tecnologia",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde con error 403",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Centro de Investigación Tecnológica del Agua en el Desierto CEITSAZA",
+   "nicho": "tecnologia",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Conferencia Episcopal de Chile",
+   "nicho": "fe",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Arzobispado de Santiago",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-02",
+   "detalle": "web: activa (feed propio)",
+   "rss_encontrado": "https://iglesiadesantiago.cl/feed/"
+  },
+  {
+   "fuente": "Hogar de Cristo",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (feed propio) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": "https://hogardecristo.cl/feed/"
+  },
+  {
+   "fuente": "Iglesia Metodista Pentecostal de Chile",
+   "nicho": "fe",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "IPV Radio (Iglesia Palabra Viva)",
+   "nicho": "fe",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Arzobispado de Concepción",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Obispado de Valparaíso",
+   "nicho": "fe",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Obispado de Temuco",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (feed propio)",
+   "rss_encontrado": "https://obispadodetemuco.cl/feed/"
+  },
+  {
+   "fuente": "Obispado de Antofagasta",
+   "nicho": "fe",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Obispado de Punta Arenas",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Obispado de Iquique",
+   "nicho": "fe",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Obispado de Arica",
+   "nicho": "fe",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Arzobispado de La Serena",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-23",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Obispado de Rancagua",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Obispado de Talca",
+   "nicho": "fe",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Obispado de Chillán",
+   "nicho": "fe",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Obispado de Valdivia",
+   "nicho": "fe",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (SSLError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Arzobispado de Puerto Montt",
+   "nicho": "fe",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Vicariato Apostólico de Aysén",
+   "nicho": "fe",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Obispado de Copiapó",
+   "nicho": "fe",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio María Chile",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-29",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Revista Mensaje (jesuitas)",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Jesuitas Chile",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Caritas Chile",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Cristo Vive",
+   "nicho": "fe",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Opus Dei Chile",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Schoenstatt Chile",
+   "nicho": "fe",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-11-06",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://schoenstatt.cl/feed/"
+  },
+  {
+   "fuente": "Santuario de Santa Teresa de Los Andes",
+   "nicho": "fe",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Iglesia Evangélica Pentecostal",
+   "nicho": "fe",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ejército de Salvación Chile",
+   "nicho": "fe",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2024-09-08",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://ejercitodesalvacion.cl/feed/"
+  },
+  {
+   "fuente": "Iglesia Adventista de Chile",
+   "nicho": "fe",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Iglesia de Jesucristo de los Santos de los Últimos Días Chile",
+   "nicho": "fe",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (SSLError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Sociedad Bíblica Chilena",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Armonía (evangélica)",
+   "nicho": "fe",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Bethel (evangélica)",
+   "nicho": "fe",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Capellanía Evangélica",
+   "nicho": "fe",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Comunidad Judía de Chile",
+   "nicho": "fe",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-03-25",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://cjch.cl/feed/"
+  },
+  {
+   "fuente": "Centro Islámico de Chile",
+   "nicho": "fe",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (SSLError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Comunidad Bahá'í de Chile",
+   "nicho": "fe",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Templo Bahá'í de Sudamérica",
+   "nicho": "fe",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Comunidad Budista Soka Gakkai Chile",
+   "nicho": "fe",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Oficina Nacional de Asuntos Religiosos",
+   "nicho": "fe",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde con error 403",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Comunidad y Justicia",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (feed propio)",
+   "rss_encontrado": "https://comunidadyjusticia.cl/feed/"
+  },
+  {
+   "fuente": "Pastoral UC",
+   "nicho": "fe",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Paternitas",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-25",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Líbero",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Libertad y Desarrollo",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación para el Progreso",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Instituto de Estudios de la Sociedad",
+   "nicho": "derecha",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Partido Republicano",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-30",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "UDI",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: sin publicaciones recientes (feed propio) · instagram: activa",
+   "rss_encontrado": "https://udi.cl/feed/"
+  },
+  {
+   "fuente": "Renovación Nacional",
+   "nicho": "derecha",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Evópoli",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: sin publicaciones recientes (feed propio) · instagram: activa",
+   "rss_encontrado": "https://evopoli.cl/feed/"
+  },
+  {
+   "fuente": "Partido Social Cristiano",
+   "nicho": "derecha",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Partido Nacional Libertario",
+   "nicho": "derecha",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2025-03-31",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://partidolibertario.cl/feed/"
+  },
+  {
+   "fuente": "Demócratas",
+   "nicho": "derecha",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Amarillos por Chile",
+   "nicho": "derecha",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ideas Republicanas",
+   "nicho": "derecha",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-08-06",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://ideasrepublicanas.cl/feed/"
+  },
+  {
+   "fuente": "Fundación Jaime Guzmán",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Instituto Libertad",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Horizontal",
+   "nicho": "derecha",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Instituto Res Pública",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-30",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Observatorio Judicial",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-30",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Nueva Democracia",
+   "nicho": "derecha",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Agricultura",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Bancada UDI Diputados",
+   "nicho": "derecha",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Bancada RN Diputados",
+   "nicho": "derecha",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Bancada Republicana",
+   "nicho": "derecha",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Juventud UDI (política)",
+   "nicho": "derecha",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Jóvenes Evópoli",
+   "nicho": "derecha",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Piensa",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Multigremial de La Araucanía",
+   "nicho": "derecha",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2025-08-12",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://multigremialaraucania.cl/feed/"
+  },
+  {
+   "fuente": "Fundación Avanza Chile",
+   "nicho": "derecha",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "IdeaPaís",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Chile Vamos",
+   "nicho": "derecha",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2017-06-15",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: sin publicaciones recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Partido de la Gente",
+   "nicho": "derecha",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2023-07-31",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://partidodelagente.cl/feed/"
+  },
+  {
+   "fuente": "Bancada Evópoli",
+   "nicho": "derecha",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-01-27",
+   "detalle": "instagram: sin publicaciones recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Desconcierto",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Siglo",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Nodo XXI",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-30",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Chile 21",
+   "nicho": "izquierda",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-10-19",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://chile21.cl/feed/"
+  },
+  {
+   "fuente": "Partido Comunista",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Frente Amplio",
+   "nicho": "izquierda",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2025-09-19",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: sin publicaciones recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Partido Socialista",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias) · instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "PPD",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Partido Liberal",
+   "nicho": "izquierda",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Partido Radical",
+   "nicho": "izquierda",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Democracia Cristiana",
+   "nicho": "izquierda",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-10-28",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://pdc.cl/feed/"
+  },
+  {
+   "fuente": "FRVS",
+   "nicho": "izquierda",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Partido Humanista",
+   "nicho": "izquierda",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde con error 503",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Instituto Igualdad",
+   "nicho": "izquierda",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Rumbo Colectivo",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "CENDA",
+   "nicho": "izquierda",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (SSLError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Dialoga",
+   "nicho": "izquierda",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ConnectionError)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Le Monde Diplomatique Chile",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Universidad de Chile",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "El Ciudadano",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Interferencia",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Revista Rosa",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Nuevo Mundo",
+   "nicho": "izquierda",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Resumen Chile",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "CUT Central Unitaria de Trabajadores",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "ANEF",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Bancada PS Diputados",
+   "nicho": "izquierda",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Bancada Comunista",
+   "nicho": "izquierda",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Bancada Frente Amplio",
+   "nicho": "izquierda",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "instagram: no se pudo leer: cuenta personal, inexistente o con otro nombre (110: Invalid user id)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Juventudes Comunistas (política)",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Coordinadora Feminista 8M",
+   "nicho": "izquierda",
+   "estado": "Sin publicaciones en 14 días",
+   "ultima_publicacion": "2026-05-30",
+   "detalle": "web: sin publicaciones recientes (feed propio)",
+   "rss_encontrado": "https://cf8m.cl/feed/"
+  },
+  {
+   "fuente": "Movilh",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Iguales",
+   "nicho": "izquierda",
+   "estado": "No se encontró",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio no responde (ReadTimeout)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Londres 38",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-09-10",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Museo de la Memoria",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-04",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ukamau",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-25",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Heinrich Böll Cono Sur",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "web: activa (feed propio)",
+   "rss_encontrado": "https://cl.boell.org/feed.xml"
+  },
+  {
+   "fuente": "Fundación Friedrich Ebert Chile",
+   "nicho": "izquierda",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Resumen Concepción",
+   "nicho": "izquierda",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Placeres Valparaíso",
+   "nicho": "izquierda",
+   "estado": "Por revisar a mano",
+   "ultima_publicacion": "",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed",
+   "rss_encontrado": ""
+  }
+ ]
+}
