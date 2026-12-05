@@ -1,0 +1,46 @@
+name: Buscar fuentes
+
+# Busca y verifica fuentes (sitio, Instagram, YouTube, feed) a partir de una lista de entrada.
+# Se corre a mano sobre la rama `busqueda`; el resultado se guarda en esa misma rama.
+on:
+  workflow_dispatch:
+    inputs:
+      entrada:
+        description: "Archivo de entrada (en herramientas/busqueda/)"
+        default: "entrada_1.json"
+      dias:
+        description: "Días hacia atrás"
+        default: "14"
+
+permissions:
+  contents: write
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Buscar y verificar
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          ENTRADA: ${{ inputs.entrada }}
+          DIAS: ${{ inputs.dias }}
+          AFLUENTES_DATOS: /tmp/datos
+        run: python -m afluentes.buscar_fuentes "herramientas/busqueda/$ENTRADA" "herramientas/busqueda/resultado_$ENTRADA" "$DIAS"
+      - name: Guardar el resultado
+        run: |
+          git config user.name "afluentes-bot"
+          git config user.email "afluentes-bot@users.noreply.github.com"
+          git add herramientas/busqueda/
+          git commit -m "Resultado de la búsqueda de fuentes ($ENTRADA)" || true
+          git pull --rebase
+          git push
+        env:
+          ENTRADA: ${{ inputs.entrada }}
