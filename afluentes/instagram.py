@@ -7,8 +7,10 @@ Con un token de la API de Instagram (secretos IG_TOKEN e IG_USER_ID) hace dos co
    con "Business Discovery". Guarda el texto inicial, el enlace y los conteos de
    "me gusta" y comentarios. Esas publicaciones entran a las narrativas igual que
    los titulares y suman interacción.
-2. Cuenta propia: alcance, interacción, seguidores por edad y género (agregados,
-   como los entrega Instagram) y qué publicaciones funcionaron mejor.
+2. Cuenta propia (solo si `cuenta_propia: true` en config/ajustes.yaml): alcance,
+   interacción, seguidores por edad y género (agregados, como los entrega Instagram)
+   y qué publicaciones funcionaron mejor. Viene apagada porque el repositorio y el
+   dashboard son públicos.
 
 Nunca guarda quién comentó o dio "me gusta". La búsqueda por hashtag queda para
 después: Meta exige una revisión de la app para habilitarla.
@@ -32,6 +34,17 @@ class SinToken(Exception):
     pass
 
 
+def limpiar(texto: str) -> str:
+    """Borra el token de cualquier mensaje antes de guardarlo o mostrarlo.
+
+    Los errores de conexión de `requests` incluyen la dirección completa de la consulta,
+    y esa dirección lleva el token. Los archivos de data/ se suben a un repositorio público.
+    """
+    texto = re.sub(r"access_token=[^&\s'\"]+", "access_token=***", str(texto))
+    token = os.environ.get("IG_TOKEN")
+    return texto.replace(token, "***") if token else texto
+
+
 class Graph:
     def __init__(self):
         self.token = os.environ.get("IG_TOKEN")
@@ -42,11 +55,15 @@ class Graph:
 
     def get(self, ruta: str, **params) -> dict:
         params["access_token"] = self.token
-        r = requests.get(f"{self.base}/{ruta}", params=params, timeout=30)
-        datos = r.json()
+        try:
+            r = requests.get(f"{self.base}/{ruta}", params=params, timeout=30)
+            datos = r.json()
+        except (requests.RequestException, ValueError) as exc:
+            # El mensaje original trae la dirección con el token: se descarta y queda solo el tipo de error.
+            raise RuntimeError(f"no hubo respuesta válida de Meta ({type(exc).__name__})") from None
         if "error" in datos:
             err = datos["error"]
-            raise RuntimeError(f"{err.get('code')}: {err.get('message', '')[:160]}")
+            raise RuntimeError(limpiar(f"{err.get('code')}: {err.get('message', '')[:160]}"))
         return datos
 
 
@@ -87,8 +104,8 @@ def referentes(dias: int = 2, g: Graph | None = None) -> dict:
             anotar_salud(salud, f, nid, "instagram", len(items))
             todo += con_fuente(items, nid, f, "instagram")
         except Exception as exc:
-            log.warning("Instagram de %s (@%s): %s", f["nombre"], cuenta, exc)
-            anotar_salud(salud, f, nid, "instagram", 0, str(exc)[:200])
+            log.warning("Instagram de %s (@%s): %s", f["nombre"], cuenta, limpiar(exc))
+            anotar_salud(salud, f, nid, "instagram", 0, limpiar(exc)[:200])
             caidas.append({"fuente": f["nombre"], "nicho": nid, "canal": "instagram", "motivo": "error"})
         time.sleep(1)
     nuevos = guardar(todo)
@@ -106,7 +123,7 @@ def _total(g: Graph, metrica: str, desde: int, hasta: int) -> int | None:
         d = g.get(f"{g.yo}/insights", metric=metrica, period="day", metric_type="total_value", since=desde, until=hasta)
         return d["data"][0]["total_value"]["value"]
     except Exception as exc:
-        log.warning("Insight %s: %s", metrica, exc)
+        log.warning("Insight %s: %s", metrica, limpiar(exc))
         return None
 
 
@@ -117,7 +134,7 @@ def _demografia(g: Graph, corte: str) -> dict[str, int]:
         res = d["data"][0]["total_value"]["breakdowns"][0]["results"]
         return {r["dimension_values"][0]: r["value"] for r in res}
     except Exception as exc:
-        log.warning("Demografía por %s: %s", corte, exc)
+        log.warning("Demografía por %s: %s", corte, limpiar(exc))
         return {}
 
 
@@ -143,7 +160,7 @@ def cuenta_propia(g: Graph | None = None) -> dict:
             ins = g.get(f"{m['id']}/insights", metric="reach,saved,shares,total_interactions")
             p.update({x["name"]: (x.get("values") or [{}])[0].get("value", x.get("total_value", {}).get("value")) for x in ins["data"]})
         except Exception as exc:
-            log.warning("Insights de una publicación propia: %s", exc)
+            log.warning("Insights de una publicación propia: %s", limpiar(exc))
         posts.append(p)
     salida = {"fecha": hoy().isoformat(), "usuario": perfil.get("username"), "seguidores": perfil.get("followers_count"),
               "publicaciones": perfil.get("media_count"), "metricas": metricas, "edad": edad, "genero": genero, "posts": posts}
@@ -153,7 +170,8 @@ def cuenta_propia(g: Graph | None = None) -> dict:
 
 
 def correr(dias: int = 2) -> dict:
-    """Ambas partes. Si no hay token, no hace nada y lo informa."""
+    """Referentes siempre; cuenta propia solo si `cuenta_propia: true` en config/ajustes.yaml.
+    Si no hay token, no hace nada y lo informa."""
     try:
         g = Graph()
     except SinToken as exc:
@@ -163,12 +181,17 @@ def correr(dias: int = 2) -> dict:
     try:
         res["referentes"] = referentes(dias, g)
     except Exception as exc:
-        log.warning("Instagram referentes falló: %s", exc)
-        res["error"] = str(exc)[:200]
-    try:
-        cuenta_propia(g)
-    except Exception as exc:
-        log.warning("Instagram cuenta propia falló: %s", exc)
-        res["error"] = str(exc)[:200]
+        log.warning("Instagram referentes falló: %s", limpiar(exc))
+        res["error"] = limpiar(exc)[:200]
+    propia = DATOS / "instagram" / "propia.json"
+    if ajustes().get("cuenta_propia", False):
+        try:
+            cuenta_propia(g)
+        except Exception as exc:
+            log.warning("Instagram cuenta propia falló: %s", limpiar(exc))
+            res["error"] = limpiar(exc)[:200]
+    elif propia.exists():
+        # Las estadísticas internas no se publican: si quedó un archivo de antes, se borra.
+        propia.unlink()
     escribir_json(DATOS / "estado" / "instagram.json", {"fecha": hoy().isoformat(), **{k: v for k, v in res.items() if k != "referentes"}})
     return res

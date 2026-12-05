@@ -8,7 +8,7 @@ Solo usa datos agregados y fuentes públicas. Nunca identifica ni sigue a person
 
 Una acción de GitHub (`.github/workflows/diario.yml`) corre todos los días:
 
-1. **Recolecta publicaciones** de las fuentes de cada nicho (`config/nichos.yaml`): sitios web (RSS propio, Google Noticias o GDELT como respaldo), canales de YouTube y cuentas públicas de Instagram. También lee la cuenta propia de @siguealchungungo.
+1. **Recolecta publicaciones** de las fuentes de cada nicho (`config/nichos.yaml`): sitios web (RSS propio, Google Noticias o GDELT como respaldo), canales de YouTube y cuentas públicas de Instagram. La cuenta propia de @siguealchungungo solo se lee si `cuenta_propia: true` en `config/ajustes.yaml` (viene apagada, ver «Seguridad»).
 2. **Agrupa titulares** parecidos de la última semana en narrativas (TF-IDF + agrupamiento jerárquico).
 3. **Nombra y clasifica** cada narrativa (nombre, término de búsqueda, marco) con la API de Claude. Sin clave, usa palabras clave.
 4. **Consulta Google Trends** para Chile y por región (narrativas y temas fijos).
@@ -39,6 +39,14 @@ Se usa la API oficial de Meta a través de la cuenta de @siguealchungungo. Como 
 
 Las cuentas de referentes se leen con "Business Discovery": solo funcionan las cuentas de empresa o creador. Las que fallen aparecen en "Estado de las fuentes", al final del dashboard.
 
+## Seguridad
+
+- El repositorio y el dashboard son **públicos**: todo lo que entra a `data/` y `site/` lo puede ver cualquiera.
+- Por eso las estadísticas internas de @siguealchungungo (`cuenta_propia` en `config/ajustes.yaml`) vienen apagadas, y `data/instagram/propia.json` está en `.gitignore`.
+- Los errores de Instagram se limpian antes de guardarse (`instagram.limpiar`): los mensajes de conexión traen la dirección de la consulta, que lleva el token.
+- Los workflows solo corren por horario o a mano, nunca con aportes de terceros, así que nadie de afuera puede usar los secretos.
+- Si el token se filtra: en Facebook, Configuración → Integraciones comerciales, elimina la app. Después genera uno nuevo y actualiza `IG_TOKEN`.
+
 ## Ajustes
 
 | Archivo | Qué se cambia |
@@ -61,7 +69,7 @@ Para verlo, copia `site/index.html`, `app.js` y `styles.css` junto a esa carpeta
 
 ## Fases
 
-- **Fase 1 (esta):** medios y sitios chilenos, YouTube, cuentas públicas de Instagram y la cuenta propia, + Google Trends nacional y por región.
+- **Fase 1 (esta):** medios y sitios chilenos, YouTube, cuentas públicas de Instagram (y la cuenta propia, apagada por defecto), + Google Trends nacional y por región.
 - **Fase 2:** X (conteos agregados e interacción de cuentas públicas). Costo aproximado US$11 al mes.
 - **Fase 3:** hashtags de Instagram (requiere revisión de Meta) y edad aproximada del público en TikTok.
 
