@@ -67,6 +67,45 @@ def google_noticias(dominio: str, dias: int = 2) -> list[dict]:
     return salida
 
 
+def _dominio_de(url: str) -> str:
+    host = urllib.parse.urlparse(url or "").netloc.lower()
+    return host[4:] if host.startswith("www.") else host
+
+
+def google_lote(dominios: list[str], dias: int = 2) -> dict[str, list[dict]]:
+    """Una consulta para varios dominios. Si viene llena (Google corta en ~100), se consulta uno por uno."""
+    cfg = ajustes()
+    q = urllib.parse.quote("(" + " OR ".join(f"site:{d}" for d in dominios) + f") when:{dias}d")
+    feed = _feed(URL_GN.format(q=q, hl=cfg["idioma"], gl=cfg["pais"], lang=cfg["idioma"].split("-")[0]))
+    if len(feed.entries) >= 90 and len(dominios) > 1:
+        salida = {}
+        for d in dominios:
+            salida[d] = google_noticias(d, dias)
+            time.sleep(1)
+        return salida
+    salida = {d: [] for d in dominios}
+    for e in feed.entries:
+        fuente = e.get("source") or {}
+        host = _dominio_de(fuente.get("href", ""))
+        destino = next((d for d in dominios if host == d or host.endswith("." + d)), None)
+        if not destino:
+            continue
+        titulo = e.get("title", "").strip()
+        if fuente.get("title") and titulo.endswith(" - " + fuente["title"]):
+            titulo = titulo[: -len(" - " + fuente["title"])]
+        if titulo:
+            salida[destino].append({"titulo": titulo, "enlace": e.get("link", ""), "fecha": _fecha(e)})
+    return salida
+
+
+def podar(dias: int) -> None:
+    """Borra las publicaciones guardadas más antiguas que `dias` (el histórico usa 90)."""
+    limite = (hoy() - dt.timedelta(days=dias)).isoformat()
+    for ruta in (DATOS / "articulos").glob("*.jsonl"):
+        if ruta.stem < limite:
+            ruta.unlink()
+
+
 def rss_propio(url: str, dias: int = 2) -> list[dict]:
     limite = (hoy() - dt.timedelta(days=dias)).isoformat()
     return [{"titulo": e.get("title", "").strip(), "enlace": e.get("link", ""), "fecha": _fecha(e)}
@@ -141,37 +180,79 @@ def anotar_salud(salud: dict, f: dict, nid: str, canal: str, n: int | None, erro
 
 
 def recolectar(dias: int = 2) -> dict:
+    cfg = ajustes()
     salud = leer_json(SALUD, {})
-    todo, caidas = [], []
-    for nid, f in todas_las_fuentes():
-        if f.get("dominio") or f.get("rss"):
-            items, error, via = [], None, "web"
+    todo, caidas, sin_web = [], [], []
+    fuentes = list(todas_las_fuentes())
+
+    # 1. RSS propios
+    resultados: dict[str, tuple[list[dict], str, str | None]] = {}
+    for nid, f in fuentes:
+        if f.get("rss"):
             try:
-                if f.get("rss"):
-                    items, via = rss_propio(f["rss"], dias), "rss"
-                if not items and f.get("dominio"):
-                    items, via = google_noticias(f["dominio"], dias), "google"
-                if not items and f.get("dominio"):
-                    items, via = gdelt_reciente(f["dominio"], dias), "gdelt"
+                resultados[f["nombre"]] = (rss_propio(f["rss"], dias), "rss", None)
             except Exception as exc:
-                error = str(exc)[:200]
-                log.warning("Web de %s: %s", f["nombre"], exc)
+                resultados[f["nombre"]] = ([], "rss", str(exc)[:200])
+
+    # 2. Google Noticias en lotes (los dominios con ruta, como unicef.org/chile, van solos)
+    pendientes = [(nid, f) for nid, f in fuentes if f.get("dominio") and not resultados.get(f["nombre"], ([],))[0]]
+    simples = [x for x in pendientes if "/" not in x[1]["dominio"]]
+    con_ruta = [x for x in pendientes if "/" in x[1]["dominio"]]
+    n = cfg.get("google_por_consulta", 6)
+    for i in range(0, len(simples), n):
+        lote = simples[i:i + n]
+        try:
+            por_dom = google_lote([f["dominio"] for _, f in lote], dias)
+            for _, f in lote:
+                resultados[f["nombre"]] = (por_dom.get(f["dominio"], []), "google", None)
+        except Exception as exc:
+            log.warning("Google Noticias (lote %s): %s", i // n, exc)
+            for _, f in lote:
+                resultados[f["nombre"]] = ([], "google", str(exc)[:200])
+        time.sleep(1.5)
+    for _, f in con_ruta:
+        try:
+            resultados[f["nombre"]] = (google_noticias(f["dominio"], dias), "google", None)
+        except Exception as exc:
+            resultados[f["nombre"]] = ([], "google", str(exc)[:200])
+        time.sleep(1)
+
+    # 3. GDELT como respaldo, para las que llevan más tiempo sin datos
+    vacias = [(nid, f) for nid, f in fuentes if f.get("dominio") and not resultados.get(f["nombre"], ([],))[0]]
+    vacias.sort(key=lambda x: (salud.get(x[1]["nombre"], {}).get("canales", {}).get("web", {}).get("ultimo_dato") or ""))
+    for nid, f in vacias[: cfg.get("gdelt_max_respaldo", 40)]:
+        try:
+            items = gdelt_reciente(f["dominio"], dias)
+            if items:
+                resultados[f["nombre"]] = (items, "gdelt", None)
+        except Exception as exc:
+            log.warning("GDELT de %s: %s", f["nombre"], exc)
+        time.sleep(5.5)
+
+    for nid, f in fuentes:
+        if f["nombre"] in resultados:
+            items, via, error = resultados[f["nombre"]]
             anotar_salud(salud, f, nid, "web", len(items), error)
             if not items:
                 caidas.append({"fuente": f["nombre"], "nicho": nid, "canal": "web", "motivo": "error" if error else "sin titulares"})
             todo += con_fuente(items, nid, f, via)
-            time.sleep(1)
-        if f.get("youtube"):
-            items, error = [], None
-            try:
-                items = youtube(f["youtube"], dias)
-            except Exception as exc:
-                error = str(exc)[:200]
-                log.warning("YouTube de %s: %s", f["nombre"], exc)
-                caidas.append({"fuente": f["nombre"], "nicho": nid, "canal": "youtube", "motivo": "error"})
-            anotar_salud(salud, f, nid, "youtube", len(items), error)
-            todo += con_fuente(items, nid, f, "youtube")
+
+    # 4. YouTube
+    for nid, f in fuentes:
+        if not f.get("youtube"):
+            continue
+        items, error = [], None
+        try:
+            items = youtube(f["youtube"], dias)
+        except Exception as exc:
+            error = str(exc)[:200]
+            caidas.append({"fuente": f["nombre"], "nicho": nid, "canal": "youtube", "motivo": "error"})
+        anotar_salud(salud, f, nid, "youtube", len(items), error)
+        todo += con_fuente(items, nid, f, "youtube")
+        time.sleep(0.5)
+
     nuevos = guardar(todo)
+    podar(cfg.get("dias_guardados", 120))
     escribir_json(SALUD, salud)
     estado = {"fecha": hoy().isoformat(), "titulares": nuevos, "fuentes_sin_datos": caidas}
     escribir_json(DATOS / "estado" / "fuentes.json", estado)
