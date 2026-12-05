@@ -1,0 +1,122 @@
+{
+ "fecha": "2026-12-05",
+ "dias": 14,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 3,
+  "motores": {
+   "yahoo": {
+    "ok": 4,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "bing": {
+    "ok": 2,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "resultados": [
+  {
+   "id": "t1",
+   "nicho": "humor",
+   "nombre": "Coco Legrand",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q5775955",
+     "label": "Coco Legrand",
+     "desc": "humorista y actor chileno"
+    }
+   ],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "t2",
+   "nicho": "humor",
+   "nombre": "Jani Dueñas",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q2883305",
+     "label": "Alejandra Dueñas",
+     "desc": "actriz, locutora y comediante chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "lajanidu",
+    "nombre": "𝖩𝖺𝗇𝗂",
+    "seguidores": 184639,
+    "publicaciones": 47,
+    "ultima": "2026-11-11",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-11-11",
+   "activa": false
+  },
+  {
+   "id": "t3",
+   "nicho": "fe",
+   "nombre": "Obispado de Chillán",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "diocesisdechillan",
+    "nombre": "Diócesis de Chillán",
+    "seguidores": 3941,
+    "publicaciones": 1775,
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "t4",
+   "nicho": "salud",
+   "nombre": "Servicio de Salud Magallanes",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q108767108",
+     "label": "Servicio de Salud Magallanes",
+     "desc": "Servicio de salud de Magallanes de Chile"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "saludmagallanes",
+    "nombre": "Salud Magallanes",
+    "seguidores": 16631,
+    "publicaciones": 6307,
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 0.67
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  }
+ ]
+}
