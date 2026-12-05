@@ -66,10 +66,12 @@ def con_claude(datos: dict) -> dict:
     import anthropic
     resumen = {
         "narrativas": [{k: r[k] for k in ("nombre", "resumen", "nichos", "busquedas", "busquedas_previas", "intensidad",
-                                         "marco", "confianza", "cuadrante", "tendencia", "recorrido", "regiones")}
+                                         "interacciones", "canales", "marco", "confianza", "cuadrante", "tendencia", "recorrido", "regiones")}
                        for r in datos["narrativas"]],
         "temas_fijos": [{k: t[k] for k in ("nombre", "indice", "anterior", "nichos", "titulares")} for t in datos["temas_fijos"]],
         "brechas": datos["brechas"], "avisos": datos.get("avisos", []),
+        "cuenta_propia_top": [{k: p[k] for k in ("texto", "interacciones", "tema", "narrativa")}
+                              for p in ((datos.get("cuenta_propia") or {}).get("posts") or [])[:3]],
         "nombres_nichos": {k: v["nombre"] for k, v in nichos().items()},
         "nombres_marcos": {m["id"]: m["nombre"] for m in marcos()},
     }
@@ -81,7 +83,7 @@ def con_claude(datos: dict) -> dict:
         f"{json.dumps(resumen, ensure_ascii=False)}\n\n"
         "Responde solo con un objeto JSON: {\"puntos\": [3 a 5 frases breves], \"analisis\": [{\"titulo\": ..., "
         "\"texto\": ...}] con 3 o 4 párrafos cortos sobre recorrido entre nichos, cómo lo contaron derecha e izquierda "
-        "si aparece, regiones, y datos a mirar con cautela}."
+        "si aparece, regiones, cómo le fue a nuestra cuenta de Instagram si hay datos, y datos a mirar con cautela}."
     )
     r = anthropic.Anthropic().messages.create(model=ajustes()["modelo_ia"], max_tokens=1500,
                                                messages=[{"role": "user", "content": prompt}])

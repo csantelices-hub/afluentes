@@ -75,10 +75,27 @@ def muestra_titulares(arts: list[dict], k: int = 5) -> list[dict]:
                 continue
             vistos_f.add(a["fuente"])
             vistos_n.add(a["nicho"])
-            salida.append({"titulo": a["titulo"], "enlace": a["enlace"], "fuente": a["fuente"], "nicho": a["nicho"], "fecha": a["fecha"]})
+            salida.append({"titulo": a["titulo"], "enlace": a["enlace"], "fuente": a["fuente"], "nicho": a["nicho"],
+                           "fecha": a["fecha"], "canal": _canal(a), "interacciones": a.get("interacciones")})
             if len(salida) == k:
                 return salida
     return salida
+
+
+def cuentas_principales(arts: list[dict], k: int = 4) -> list[dict]:
+    """Cuentas públicas de las canastas con más interacción en Instagram sobre la narrativa."""
+    por = {}
+    for a in arts:
+        if _canal(a) != "instagram":
+            continue
+        c = por.setdefault(a["fuente"], {"fuente": a["fuente"], "nicho": a["nicho"], "interacciones": 0, "posts": 0, "enlace": a["enlace"], "_max": -1})
+        i = a.get("interacciones") or 0
+        c["interacciones"] += i
+        c["posts"] += 1
+        if i > c["_max"]:
+            c["_max"], c["enlace"] = i, a["enlace"]
+    top = sorted(por.values(), key=lambda c: -c["interacciones"])[:k]
+    return [{x: v for x, v in c.items() if x != "_max"} for c in top]
 
 
 def tendencia(nn: int, nn_prev: int, b: int | None, b_prev: int | None, nueva: bool) -> str:
@@ -90,6 +107,11 @@ def tendencia(nn: int, nn_prev: int, b: int | None, b_prev: int | None, nueva: b
     if delta <= -1:
         return "Baja"
     return "Estable"
+
+
+def _canal(a: dict) -> str:
+    c = a.get("canal") or "web"
+    return c if c in ("instagram", "youtube") else "web"
 
 
 def regiones_de(trend: dict | None) -> dict[str, int]:
@@ -122,6 +144,11 @@ def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict) -> list
             "nichos_previos": len(reached_prev),
             "busquedas": b, "busquedas_previas": b_prev, "busquedas_viejas": bool((tr or {}).get("viejo")),
             "intensidad": len(arts), "intensidad_previa": len(prev),
+            "interacciones": sum(a.get("interacciones") or 0 for a in arts),
+            "interacciones_previas": sum(a.get("interacciones") or 0 for a in prev),
+            "vistas": sum(a.get("vistas") or 0 for a in arts),
+            "canales": dict(Counter(_canal(a) for a in arts)),
+            "cuentas": cuentas_principales(arts),
             "fuentes": len(fuentes), "lista_fuentes": fuentes, "confianza": confianza(len(fuentes), cfg),
             "cuadrante": cuadrante(len(reached), b, cfg),
             "cuadrante_previo": cuadrante(len(reached_prev), b_prev, cfg) if not nueva else None,
@@ -162,7 +189,7 @@ def calcular_nichos(narr: list[dict], arts: list[dict], estado_fuentes: dict) ->
     caidas = {(c["nicho"], c["fuente"]) for c in estado_fuentes.get("fuentes_sin_datos", [])}
     salida = []
     for nid, nicho in nichos().items():
-        canasta = [f for f in nicho.get("fuentes") or [] if f.get("dominio")]
+        canasta = list(nicho.get("fuentes") or [])
         activas = {a["fuente"] for a in arts if a["nicho"] == nid}
         temas = []
         for r in narr:
@@ -194,3 +221,29 @@ def brechas(narr: list[dict]) -> dict:
     afuera = [r["nombre"] for r in narr if r["n_nichos"] >= 4 and "ambientalismo" not in r["nichos_mencion"]]
     adentro = [r["nombre"] for r in narr if "ambientalismo" in r["nichos"] and r["n_nichos"] <= 2]
     return {"afuera": afuera[:5], "adentro": adentro[:5]}
+
+
+def cuenta_propia(propia: dict | None, narr: list[dict]) -> dict | None:
+    """Resume la cuenta propia de Instagram y conecta cada publicación con temas fijos y narrativas."""
+    if not propia:
+        return None
+    temas = temas_fijos()
+    posts = []
+    for p in propia.get("posts", []):
+        texto = p.get("caption") or p.get("texto", "")
+        tema = next((t["nombre"] for t in temas if contiene(texto, t["palabras"] + [t["busqueda"]])), None)
+        narrativa = next((r["nombre"] for r in narr if sum(contiene(texto, [w]) for w in r["palabras"][:5]) >= 2), None)
+        inter = p.get("total_interactions")
+        if inter is None:
+            inter = (p.get("me_gusta") or 0) + (p.get("comentarios") or 0)
+        posts.append({k: p.get(k) for k in ("texto", "enlace", "fecha", "tipo", "reach", "saved", "shares")}
+                     | {"interacciones": inter, "tema": tema, "narrativa": narrativa})
+    posts.sort(key=lambda p: -(p["interacciones"] or 0))
+
+    def pct(d: dict) -> dict:
+        tot = sum(d.values()) or 1
+        return {k: round(100 * v / tot) for k, v in d.items()}
+
+    return {"fecha": propia.get("fecha"), "usuario": propia.get("usuario"), "seguidores": propia.get("seguidores"),
+            "metricas": propia.get("metricas", {}), "edad": pct(propia.get("edad") or {}),
+            "genero": pct(propia.get("genero") or {}), "posts": posts[:8]}

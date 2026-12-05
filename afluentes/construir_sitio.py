@@ -11,12 +11,14 @@ COLORES = {
 }
 
 
-def avisos(estado_fuentes: dict, estado_trends: dict, uso_marcos: dict, n_titulares: int, total_fuentes: int) -> list[dict]:
+def avisos(estado_fuentes: dict, estado_trends: dict, uso_marcos: dict, n_titulares: int, total_fuentes: int,
+           estado_ig: dict | None = None) -> list[dict]:
     salida = []
     caidas = estado_fuentes.get("fuentes_sin_datos", [])
     if caidas:
         regionales = sorted({c["fuente"] for c in caidas if c["nicho"] == "regiones"})
-        txt = f"No se pudieron leer {len(caidas)} de {total_fuentes} fuentes en la última recolección."
+        n = len({c["fuente"] for c in caidas})
+        txt = f"{n} de {total_fuentes} fuentes no trajeron datos en algún canal en la última recolección (detalle en «Estado de las fuentes»)."
         if regionales:
             txt += " Entre ellas, medios regionales (" + ", ".join(regionales[:4]) + "): los resultados por región pueden estar subestimados."
         salida.append({"tipo": "fuentes", "texto": txt, "detalle": caidas})
@@ -25,6 +27,8 @@ def avisos(estado_fuentes: dict, estado_trends: dict, uso_marcos: dict, n_titula
         salida.append({"tipo": "trends", "texto": f"Google Trends no respondió para {faltan} términos: se muestran sus últimos valores conocidos."})
     if uso_marcos.get("palabras"):
         salida.append({"tipo": "marcos", "texto": f"{uso_marcos['palabras']} narrativas se nombraron y clasificaron por palabras clave, sin IA; pueden ser menos precisas."})
+    if estado_ig and estado_ig.get("error"):
+        salida.append({"tipo": "instagram", "texto": "Instagram no respondió (puede que el token haya vencido): " + estado_ig["error"][:120]})
     if n_titulares < 300:
         salida.append({"tipo": "pocos", "texto": f"Esta semana hay solo {n_titulares} titulares analizados; mirar los resultados con cautela."})
     return salida
@@ -50,6 +54,8 @@ def construir(datos: dict) -> dict:
         "nichos": datos["nichos"],
         "brechas": datos["brechas"],
         "fuentes_puente": datos["fuentes_puente"],
+        "cuenta_propia": datos.get("cuenta_propia"),
+        "salud_fuentes": datos.get("salud_fuentes", []),
     }
     escribir_json(DATOS / "historial" / f"{datos['fecha']}.json", salida)
     escribir_json(SITIO / "data" / "latest.json", salida)

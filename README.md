@@ -8,7 +8,7 @@ Solo usa datos agregados y fuentes públicas. Nunca identifica ni sigue a person
 
 Una acción de GitHub (`.github/workflows/diario.yml`) corre todos los días:
 
-1. **Recolecta titulares** de las fuentes de cada nicho (`config/nichos.yaml`) con la búsqueda RSS de Google Noticias.
+1. **Recolecta publicaciones** de las fuentes de cada nicho (`config/nichos.yaml`): sitios web (RSS propio, Google Noticias o GDELT como respaldo), canales de YouTube y cuentas públicas de Instagram. También lee la cuenta propia de @siguealchungungo.
 2. **Agrupa titulares** parecidos de la última semana en narrativas (TF-IDF + agrupamiento jerárquico).
 3. **Nombra y clasifica** cada narrativa (nombre, término de búsqueda, marco) con la API de Claude. Sin clave, usa palabras clave.
 4. **Consulta Google Trends** para Chile y por región (narrativas y temas fijos).
@@ -20,10 +20,24 @@ Una acción de GitHub (`.github/workflows/diario.yml`) corre todos los días:
 
 1. **Pages:** Settings → Pages → Source: *GitHub Actions*.
 2. **Clave de Claude (opcional pero recomendada):** Settings → Secrets and variables → Actions → *New repository secret*, nombre `ANTHROPIC_API_KEY`. La clave se crea en la Consola de Claude con los créditos de API del plan Team (los activa un Owner de la organización). Nunca se escribe en el código.
-3. **Histórico de 3 meses:** Actions → *Histórico (3 meses)* → *Run workflow*. Tarda alrededor de una hora.
-4. **Primera corrida:** Actions → *Diario* → *Run workflow*. Después corre sola cada mañana.
+3. **Instagram (opcional):** ver la sección de abajo.
+4. **Histórico de 3 meses:** Actions → *Histórico (3 meses)* → *Run workflow*. Tarda alrededor de una hora.
+5. **Primera corrida:** Actions → *Diario* → *Run workflow*. Después corre sola cada mañana.
 
 Si una corrida falla, GitHub avisa por correo a quien la activó.
+
+## Conectar Instagram
+
+Se usa la API oficial de Meta a través de la cuenta de @siguealchungungo. Como la app la usan solo quienes administran la cuenta, no necesita revisión de Meta (salvo la búsqueda por hashtag, que queda para después).
+
+1. @siguealchungungo debe ser cuenta profesional (empresa o creador) y estar vinculada a una página de Facebook.
+2. En [developers.facebook.com](https://developers.facebook.com) crea una app de tipo empresa y agrega el producto Instagram ("configuración de la API con inicio de sesión de Facebook").
+3. En el Explorador de la API Graph, elige la app y genera un token con los permisos `instagram_basic`, `instagram_manage_insights`, `pages_show_list`, `pages_read_engagement` y `business_management`, entrando con la cuenta de Facebook que administra la página.
+4. En el Depurador de tokens, pulsa "Extender token de acceso" (queda de 60 días). Con ese token, consulta `me/accounts`: el `access_token` de la página **no vence**. Ese es `IG_TOKEN`.
+5. Consulta `{id-de-la-página}?fields=instagram_business_account`: ese id es `IG_USER_ID`.
+6. Guarda ambos como secretos del repositorio (`IG_TOKEN` e `IG_USER_ID`).
+
+Las cuentas de referentes se leen con "Business Discovery": solo funcionan las cuentas de empresa o creador. Las que fallen aparecen en "Estado de las fuentes", al final del dashboard.
 
 ## Ajustes
 
@@ -47,9 +61,9 @@ Para verlo, copia `site/index.html`, `app.js` y `styles.css` junto a esa carpeta
 
 ## Fases
 
-- **Fase 1 (esta):** medios y sitios chilenos + Google Trends nacional y por región. La intensidad es la cobertura en medios.
+- **Fase 1 (esta):** medios y sitios chilenos, YouTube, cuentas públicas de Instagram y la cuenta propia, + Google Trends nacional y por región.
 - **Fase 2:** X (conteos agregados e interacción de cuentas públicas). Costo aproximado US$11 al mes.
-- **Fase 3:** Instagram (hashtags y cuentas públicas) y edad aproximada del público en TikTok.
+- **Fase 3:** hashtags de Instagram (requiere revisión de Meta) y edad aproximada del público en TikTok.
 
 ## Límites conocidos
 
