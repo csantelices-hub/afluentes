@@ -52,7 +52,8 @@ _busq_lock = threading.Lock()
 _busq_ultimo = [0.0]
 _gn_lock = threading.Lock()
 _ig_lock = threading.Lock()
-_estado = {"ddg_bloqueado": False, "bing_bloqueado": False, "ig_limite": False}
+IG_PAUSA = 19  # segundos entre llamadas: la API permite unas 200 por hora
+_estado = {"ig_limite": False, "ig_llamadas": 0}
 SES = requests.Session()
 SES.headers.update(CABECERAS | {"Accept-Language": "es-CL,es;q=0.9"})
 
@@ -107,37 +108,65 @@ def _turno_busqueda():
         _busq_ultimo[0] = time.time()
 
 
+MOTORES = {
+    "yahoo": ("https://search.yahoo.com/search", "p", {"ei": "UTF-8", "vl": "lang_es"}),
+    "mojeek": ("https://www.mojeek.com/search", "q", {}),
+    "brave": ("https://search.brave.com/search", "q", {"source": "web"}),
+    "bing": ("https://www.bing.com/search", "q", {"setlang": "es", "cc": "CL"}),
+    "ddg": ("https://html.duckduckgo.com/html/", "q", {"kl": "cl-es"}),
+}
+_motor_estado = {m: {"ok": 0, "vacio": 0, "bloqueado": False} for m in MOTORES}
+_estado["motores"] = _motor_estado
+
+
+def _extraer(motor: str, texto: str) -> list[str]:
+    urls = []
+    if motor == "yahoo":
+        urls = [urllib.parse.unquote(u) for u in re.findall(r"/RU=([^/]+)/RK=", texto)]
+    elif motor == "ddg":
+        for m in re.finditer(r'class="result__a"[^>]*href="([^"]+)"', texto):
+            u = html.unescape(m.group(1))
+            if "uddg=" in u:
+                u = urllib.parse.unquote(urllib.parse.parse_qs(urllib.parse.urlparse(u).query).get("uddg", [""])[0])
+            urls.append(u)
+    elif motor == "bing":
+        urls = [html.unescape(u) for u in re.findall(r'<h2[^>]*><a[^>]+href="(https?://[^"]+)"', texto)]
+    if not urls:  # genérico: enlaces externos en orden de aparición
+        propio = urllib.parse.urlparse(MOTORES[motor][0]).netloc.split(".")[-2]
+        for u in re.findall(r'href="(https?://[^"]+)"', texto):
+            u = html.unescape(u)
+            host = urllib.parse.urlparse(u).netloc
+            if propio in host or any(x in host for x in ("yimg.", "bing.", "microsoft.", "brave.com", "mojeek", "yahoo.", "duckduckgo")):
+                continue
+            urls.append(u)
+    return list(dict.fromkeys(urls))
+
+
 def buscar(q: str) -> list[str]:
-    """Devuelve URLs de resultados. DuckDuckGo primero; Bing si DuckDuckGo bloquea."""
-    if not _estado["ddg_bloqueado"]:
+    """URLs de resultados. Prueba los buscadores en orden y salta los que bloquean."""
+    for motor, (url, param, extra) in MOTORES.items():
+        est = _motor_estado[motor]
+        if est["bloqueado"]:
+            continue
         _turno_busqueda()
         try:
-            r = _get("https://html.duckduckgo.com/html/", params={"q": q, "kl": "cl-es"})
-            if r.status_code == 200 and "result__a" in r.text:
-                urls = []
-                for m in re.finditer(r'class="result__a"[^>]*href="([^"]+)"', r.text):
-                    u = html.unescape(m.group(1))
-                    if "uddg=" in u:
-                        u = urllib.parse.unquote(urllib.parse.parse_qs(urllib.parse.urlparse(u).query).get("uddg", [""])[0])
-                    urls.append(u)
-                return urls
-            if r.status_code in (202, 403, 429) or "anomaly" in r.text.lower():
-                log.warning("DuckDuckGo bloqueó las búsquedas; se sigue con Bing")
-                _estado["ddg_bloqueado"] = True
+            r = _get(url, params={param: q, **extra}, timeout=20)
         except requests.RequestException:
-            pass
-    if not _estado["bing_bloqueado"]:
-        _turno_busqueda()
-        try:
-            r = _get("https://www.bing.com/search", params={"q": q, "setlang": "es", "cc": "CL", "count": "15"})
-            if r.status_code == 200:
-                urls = [html.unescape(m.group(1)) for m in re.finditer(r'<li class="b_algo"[^>]*>.*?<a[^>]+href="(https?://[^"]+)"', r.text, re.S)]
-                if urls:
-                    return urls
-            elif r.status_code in (403, 429):
-                _estado["bing_bloqueado"] = True
-        except requests.RequestException:
-            pass
+            continue
+        bajo = r.text[:5000].lower()
+        if r.status_code in (202, 403, 429, 503) or "captcha" in bajo or "anomaly" in bajo or "unusual traffic" in bajo:
+            est["bloqueado"] = True
+            log.warning("Buscador %s bloqueado (HTTP %s)", motor, r.status_code)
+            continue
+        urls = _extraer(motor, r.text)
+        if urls:
+            est["ok"] += 1
+            est["vacio"] = 0
+            return urls
+        est["vacio"] += 1
+        if est["vacio"] >= 4:
+            est["bloqueado"] = True
+            log.warning("Buscador %s no devuelve resultados; se deja de usar", motor)
     return []
 
 
@@ -277,7 +306,8 @@ def revisar_ig(handle: str) -> dict:
     if _estado["ig_limite"]:
         return {"handle": handle, "error": "límite de la API alcanzado; no revisado"}
     with _ig_lock:
-        time.sleep(1.5)
+        time.sleep(IG_PAUSA)
+        _estado["ig_llamadas"] += 1
         try:
             g = Graph()
             d = g.get(g.yo, fields=f"business_discovery.username({handle}){{username,name,followers_count,media_count,"
@@ -285,10 +315,18 @@ def revisar_ig(handle: str) -> dict:
         except Exception as exc:
             msg = limpiar(exc)
             if re.match(r"(4|17|32|613|80002):", msg) or "limit" in msg.lower():
-                log.warning("Instagram: límite de la API (%s). Pausa de 10 minutos.", msg[:80])
-                time.sleep(600)
-                _estado["ig_limite"] = True
-            return {"handle": handle, "error": msg[:100]}
+                log.warning("Instagram: límite de la API (%s). Pausa de 20 minutos y reintento.", msg[:80])
+                time.sleep(1200)
+                try:
+                    d = g.get(g.yo, fields=f"business_discovery.username({handle}){{username,name,followers_count,media_count,"
+                                           f"media.limit(5){{timestamp}}}}")["business_discovery"]
+                except Exception as exc2:
+                    msg = limpiar(exc2)
+                    if re.match(r"(4|17|32|613|80002):", msg):
+                        _estado["ig_limite"] = True
+                    return {"handle": handle, "error": msg[:100]}
+            else:
+                return {"handle": handle, "error": msg[:100]}
     fechas = [m["timestamp"][:10] for m in (d.get("media") or {}).get("data", [])]
     return {"handle": d.get("username", handle), "nombre": d.get("name", ""), "seguidores": d.get("followers_count"),
             "publicaciones": d.get("media_count"), "ultima": max(fechas, default=None)}
