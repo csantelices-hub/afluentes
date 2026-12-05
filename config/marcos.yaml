@@ -1,0 +1,32 @@
+# Marcos narrativos: la forma en que se cuenta un tema.
+# La IA usa la definición; las palabras clave se usan solo si no hay clave de API.
+
+marcos:
+  - id: economia
+    nombre: Economía
+    definicion: Costos, precios, cuentas, empleo o efectos en el bolsillo.
+    palabras: [precio, precios, cuenta, cuentas, costo, alza, empleo, bolsillo, tarifa, sueldo]
+  - id: salud
+    nombre: Salud
+    definicion: Efectos en el cuerpo, enfermedades o bienestar.
+    palabras: [salud, enfermos, hospital, enfermedad, respiratorio, médico, intoxicación]
+  - id: identidad
+    nombre: Identidad local
+    definicion: Orgullo o pertenencia a un lugar, comunidad o territorio.
+    palabras: [vecinos, comunidad, territorio, nuestro, pueblo, localidad, comuna]
+  - id: seguridad
+    nombre: Seguridad
+    definicion: Riesgo, amenaza, emergencia o alerta.
+    palabras: [alerta, emergencia, riesgo, evacuación, amenaza, peligro, racionamiento]
+  - id: humano
+    nombre: Interés humano
+    definicion: Historias de personas o animales concretos afectados.
+    palabras: [historia, familia, rescate, rescatan, testimonio, vecina, niño, niña]
+  - id: humor
+    nombre: Humor
+    definicion: Meme, ironía o chiste sobre el tema.
+    palabras: [meme, memes, viral, chiste, humor]
+  - id: soluciones
+    nombre: Soluciones
+    definicion: Buenas noticias, logros, iniciativas o alternativas.
+    palabras: [logra, logran, iniciativa, proyecto, recupera, solución, innovación]

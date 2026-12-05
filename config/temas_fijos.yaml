@@ -1,0 +1,37 @@
+# Temas que Afluentes sigue siempre, aunque esa semana nadie hable de ellos.
+# `busqueda` es el término que se consulta en Google Trends.
+# `palabras` sirven para encontrar el tema en los titulares.
+
+temas:
+  - id: agua
+    nombre: Agua y sequía
+    busqueda: sequía
+    palabras: [sequía, megasequía, APR, camión aljibe, agua potable, racionamiento, código de aguas]
+  - id: incendios
+    nombre: Incendios forestales
+    busqueda: incendio forestal
+    palabras: [incendio, incendios, brigadistas, Conaf, forestal, quemas]
+  - id: calor
+    nombre: Calor extremo
+    busqueda: ola de calor
+    palabras: [ola de calor, calor extremo, temperaturas, cambio climático]
+  - id: aire
+    nombre: Aire y leña
+    busqueda: leña
+    palabras: [leña, preemergencia, calidad del aire, humo, contaminación atmosférica]
+  - id: sacrificio
+    nombre: Zonas de sacrificio
+    busqueda: zona de sacrificio
+    palabras: [zona de sacrificio, Quintero, Puchuncaví, intoxicación, termoeléctrica]
+  - id: litio
+    nombre: Litio y minería
+    busqueda: litio
+    palabras: [litio, salar, relaves, minería, minera]
+  - id: mar
+    nombre: Mar y salmonicultura
+    busqueda: salmoneras
+    palabras: [salmonera, salmoneras, marea roja, pesca artesanal, ley de pesca]
+  - id: basura
+    nombre: Basura y reciclaje
+    busqueda: reciclaje
+    palabras: [reciclaje, Ley REP, microbasural, basural, plásticos]

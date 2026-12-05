@@ -1,0 +1,196 @@
+"""Calcula todo lo que muestra el dashboard a partir de narrativas y búsquedas.
+
+Reglas (ver config/ajustes.yaml):
+- Un nicho cuenta como alcanzado si al menos 2 fuentes distintas de su canasta
+  mencionan la narrativa. Una fuente con nicho secundario suma 0,5 a ese nicho.
+- Trascendió = alcanza `min_nichos` nichos y su índice de búsqueda llega a `min_busquedas`.
+- Confianza según cuántas fuentes distintas la mencionan.
+- Intensidad: en la Fase 1 es la cobertura (cantidad de titulares). Desde la
+  Fase 2 se suma la interacción observada en X.
+"""
+from __future__ import annotations
+
+import datetime as dt
+from collections import Counter, defaultdict
+
+from .comun import ajustes, articulos_recientes, contiene, hoy, nichos, temas_fijos
+from .tendencias import REGIONES, resumen_serie, semanal
+
+NOMBRE_REGION = dict(REGIONES)
+REGION_POR_NOMBRE = {n: c for c, n in REGIONES} | {"Región Metropolitana": "CL-RM"}
+
+
+def pesos_por_nicho(arts: list[dict]) -> dict[str, float]:
+    """Suma de pesos de fuentes distintas por nicho (principal 1, secundario 0,5)."""
+    fuentes = {}
+    for a in arts:
+        fuentes[a["fuente"]] = (a["nicho"], a.get("secundario"))
+    peso = defaultdict(float)
+    for principal, secundario in fuentes.values():
+        peso[principal] += 1
+        if secundario:
+            peso[secundario] += 0.5
+    return dict(peso)
+
+
+def alcanzados(arts: list[dict], minimo: float) -> list[str]:
+    return sorted(n for n, p in pesos_por_nicho(arts).items() if p >= minimo)
+
+
+def confianza(n_fuentes: int, cfg: dict) -> str:
+    if n_fuentes >= cfg["confianza"]["alta"]:
+        return "Alta"
+    if n_fuentes >= cfg["confianza"]["media"]:
+        return "Media"
+    return "Baja"
+
+
+def cuadrante(n_nichos: int, busq: int | None, cfg: dict) -> str:
+    cruza = n_nichos >= cfg["trasciende"]["min_nichos"]
+    busca = (busq or 0) >= cfg["trasciende"]["min_busquedas"]
+    if cruza and busca:
+        return "trascendio"
+    if cruza:
+        return "conversa"
+    if busca:
+        return "busca"
+    return "burbuja"
+
+
+def recorrido(arts: list[dict], reached: list[str]) -> list[dict]:
+    """Orden en que la narrativa apareció en cada nicho alcanzado."""
+    primero = {}
+    for a in sorted(arts, key=lambda a: a["fecha"]):
+        primero.setdefault(a["nicho"], a["fecha"])
+    pasos = [{"nicho": n, "fecha": primero[n]} for n in reached if n in primero]
+    return sorted(pasos, key=lambda p: p["fecha"])
+
+
+def muestra_titulares(arts: list[dict], k: int = 5) -> list[dict]:
+    """Un titular por fuente, empezando por nichos distintos."""
+    vistos_f, vistos_n, salida = set(), set(), []
+    for ronda in (0, 1):
+        for a in sorted(arts, key=lambda a: a["fecha"], reverse=True):
+            if a["fuente"] in vistos_f or (ronda == 0 and a["nicho"] in vistos_n):
+                continue
+            vistos_f.add(a["fuente"])
+            vistos_n.add(a["nicho"])
+            salida.append({"titulo": a["titulo"], "enlace": a["enlace"], "fuente": a["fuente"], "nicho": a["nicho"], "fecha": a["fecha"]})
+            if len(salida) == k:
+                return salida
+    return salida
+
+
+def tendencia(nn: int, nn_prev: int, b: int | None, b_prev: int | None, nueva: bool) -> str:
+    if nueva:
+        return "Nueva"
+    delta = (nn - nn_prev) + ((b or 0) - (b_prev or 0)) / 20
+    if delta >= 1:
+        return "Sube"
+    if delta <= -1:
+        return "Baja"
+    return "Estable"
+
+
+def regiones_de(trend: dict | None) -> dict[str, int]:
+    regs = (trend or {}).get("regiones") or {}
+    return {NOMBRE_REGION[c]: v for c, v in regs.items() if c in NOMBRE_REGION}
+
+
+def medios_regionales(arts: list[dict]) -> dict[str, int]:
+    return dict(Counter(a["region"] for a in arts if a.get("region")))
+
+
+def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict) -> list[dict]:
+    minimo = cfg["min_fuentes_por_nicho"]
+    salida = []
+    for n in narrativas:
+        arts, prev = n["articulos"], n.get("articulos_previos", [])
+        reached, reached_prev = alcanzados(arts, minimo), alcanzados(prev, minimo)
+        tr = trends.get(n.get("busqueda", ""))
+        rs = resumen_serie((tr or {}).get("serie") or [])
+        b, b_prev = rs["indice"], rs["anterior"]
+        fuentes = sorted({a["fuente"] for a in arts})
+        nueva = len({a["fuente"] for a in prev}) < 2
+        entrada = min(arts, key=lambda a: a["fecha"])["nicho"]
+        salida.append({
+            "id": n["id"], "nombre": n.get("nombre") or n["id"], "resumen": n.get("resumen", ""),
+            "busqueda": n.get("busqueda", ""), "marco": n.get("marco", ""), "clasificado_por": n.get("por", ""),
+            "palabras": n["palabras"][:6],
+            "nichos": reached, "n_nichos": len(reached),
+            "nichos_mencion": sorted({a["nicho"] for a in arts}),
+            "nichos_previos": len(reached_prev),
+            "busquedas": b, "busquedas_previas": b_prev, "busquedas_viejas": bool((tr or {}).get("viejo")),
+            "intensidad": len(arts), "intensidad_previa": len(prev),
+            "fuentes": len(fuentes), "lista_fuentes": fuentes, "confianza": confianza(len(fuentes), cfg),
+            "cuadrante": cuadrante(len(reached), b, cfg),
+            "cuadrante_previo": cuadrante(len(reached_prev), b_prev, cfg) if not nueva else None,
+            "entrada": entrada, "recorrido": recorrido(arts, reached),
+            "nueva": nueva, "tendencia": tendencia(len(reached), len(reached_prev), b, b_prev, nueva),
+            "regiones": regiones_de(tr), "medios_regionales": medios_regionales(arts),
+            "titulares": muestra_titulares(arts), "_arts": arts,
+        })
+    orden = {"trascendio": 0, "conversa": 1, "busca": 2, "burbuja": 3}
+    salida.sort(key=lambda r: (orden[r["cuadrante"]], -r["n_nichos"], -(r["busquedas"] or 0), -r["fuentes"]))
+    return salida
+
+
+def calcular_temas(trends: dict, cfg: dict, hasta: dt.date) -> list[dict]:
+    minimo = cfg["min_fuentes_por_nicho"]
+    arts_8s = articulos_recientes(56, hasta)
+    salida = []
+    for t in temas_fijos():
+        propios = [a for a in arts_8s if contiene(a["titulo"], t["palabras"] + [t["busqueda"]])]
+        semanas = []
+        for k in range(8, 0, -1):
+            ini, fin = hasta - dt.timedelta(days=7 * k), hasta - dt.timedelta(days=7 * (k - 1))
+            semanas.append(sum(1 for a in propios if ini < dt.date.fromisoformat(a["fecha"]) <= fin))
+        esta = [a for a in propios if dt.date.fromisoformat(a["fecha"]) > hasta - dt.timedelta(days=7)]
+        tr = trends.get(t["busqueda"]) or {}
+        serie = tr.get("serie") or []
+        rs = resumen_serie(serie)
+        salida.append({
+            "id": t["id"], "nombre": t["nombre"], "busqueda": t["busqueda"],
+            "indice": rs["indice"], "anterior": rs["anterior"], "semanas_busqueda": semanal(serie),
+            "semanas_titulares": semanas, "nichos": alcanzados(esta, minimo), "titulares": len(esta),
+            "regiones": regiones_de(tr), "viejo": bool(tr.get("viejo")), "muestra": muestra_titulares(esta, 3),
+        })
+    return salida
+
+
+def calcular_nichos(narr: list[dict], arts: list[dict], estado_fuentes: dict) -> list[dict]:
+    caidas = {(c["nicho"], c["fuente"]) for c in estado_fuentes.get("fuentes_sin_datos", [])}
+    salida = []
+    for nid, nicho in nichos().items():
+        canasta = [f for f in nicho.get("fuentes") or [] if f.get("dominio")]
+        activas = {a["fuente"] for a in arts if a["nicho"] == nid}
+        temas = []
+        for r in narr:
+            menciones = sum(1 for a in r["_arts"] if a["nicho"] == nid or a.get("secundario") == nid)
+            if menciones:
+                temas.append({"id": r["id"], "nombre": r["nombre"], "marco": r["marco"], "menciones": menciones})
+        temas.sort(key=lambda x: -x["menciones"])
+        salida.append({
+            "id": nid, "nombre": nicho["nombre"], "grupo": nicho.get("grupo", ""),
+            "fuentes_canasta": len(canasta), "fuentes_activas": len(activas),
+            "fuentes_caidas": sum(1 for f in canasta if (nid, f["nombre"]) in caidas),
+            "titulares": sum(1 for a in arts if a["nicho"] == nid), "temas": temas[:5],
+        })
+    return salida
+
+
+def fuentes_puente(narr: list[dict], cfg: dict) -> list[dict]:
+    """Fuentes que aparecen en varias narrativas que luego cruzaron muchos nichos."""
+    cuenta, nicho_de = Counter(), {}
+    for r in narr:
+        if r["n_nichos"] >= cfg["trasciende"]["min_nichos"]:
+            for a in r["_arts"]:
+                nicho_de[a["fuente"]] = a["nicho"]
+            cuenta.update({a["fuente"] for a in r["_arts"]})
+    return [{"fuente": f, "nicho": nicho_de[f], "narrativas": c} for f, c in cuenta.most_common(8) if c >= 2]
+
+
+def brechas(narr: list[dict]) -> dict:
+    afuera = [r["nombre"] for r in narr if r["n_nichos"] >= 4 and "ambientalismo" not in r["nichos_mencion"]]
+    adentro = [r["nombre"] for r in narr if "ambientalismo" in r["nichos"] and r["n_nichos"] <= 2]
+    return {"afuera": afuera[:5], "adentro": adentro[:5]}

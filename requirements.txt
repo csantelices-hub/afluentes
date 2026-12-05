@@ -1,0 +1,8 @@
+feedparser>=6.0
+requests>=2.31
+pyyaml>=6.0
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+pytrends>=4.9.2
+anthropic>=0.40

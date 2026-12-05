@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Afluentes · Sigue al Chungungo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="top" aria-label="Secciones">
+  <div class="in">
+    <span class="marca">Afluentes</span>
+    <div class="navscroll">
+      <a class="navlink" href="#resumen">Resumen</a>
+      <a class="navlink" href="#matriz">Matriz</a>
+      <a class="navlink" href="#narrativas">Narrativas</a>
+      <a class="navlink" href="#detalle">Detalle</a>
+      <a class="navlink" href="#temas">Temas fijos</a>
+      <a class="navlink" href="#nichos">Nichos</a>
+      <a class="navlink" href="#metodologia">Cómo se mide</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <header class="cab" id="resumen">
+    <div style="display:flex;flex-direction:column;gap:6px">
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+        <h1>Afluentes</h1>
+        <span class="etiqueta" id="fase">Fase 1 · medios y búsquedas</span>
+      </div>
+      <p class="muted" style="margin:0">Qué narrativas salen de su nicho y llegan a más personas en Chile</p>
+    </div>
+    <div class="controles">
+      <label class="campo">Semana <select id="semana" aria-label="Semana"></select></label>
+      <label class="campo">Territorio <select id="territorio" aria-label="Territorio"><option value="">Todo Chile</option></select></label>
+      <button type="button" class="btn prim" id="imprimir">Descargar lectura (PDF)</button>
+      <button type="button" class="btn sec" id="csv">Descargar datos (CSV)</button>
+      <button type="button" class="btn sec" id="copiar">Copiar enlace</button>
+    </div>
+  </header>
+
+  <div id="avisos"></div>
+  <div class="kpis" id="kpis"></div>
+
+  <section class="card lectura" id="lectura"></section>
+
+  <section class="card" id="matriz"></section>
+  <section class="card" id="narrativas"></section>
+  <section class="card foco" id="detalle"></section>
+  <section class="card" id="temas"></section>
+  <section class="card" id="nichos"></section>
+  <section class="card" id="brechas"></section>
+
+  <section class="card" id="metodologia">
+    <h2>Cómo se mide</h2>
+    <div class="metodo">
+      <p><strong>Narrativa:</strong> un grupo de titulares sobre un mismo tema, contado de forma parecida. El sistema las detecta solo, juntando titulares similares de la última semana.</p>
+      <p><strong>Trascender:</strong> una narrativa trasciende cuando aparece en al menos <span class="js-minn">5</span> nichos y además su índice de búsqueda en Google Chile llega a <span class="js-minb">40</span>.</p>
+      <p><strong>Nichos y canastas:</strong> cada nicho se mide con una lista de medios, organizaciones y sitios públicos que representan su conversación. Un nicho cuenta solo si al menos 2 fuentes distintas de su canasta mencionan la narrativa.</p>
+      <p><strong>Intensidad y confianza:</strong> en esta fase, la intensidad es la cobertura (cuántos titulares). Desde la Fase 2 se suma la interacción en X. La confianza depende de cuántas fuentes distintas mencionaron la narrativa.</p>
+      <p><strong>Búsquedas:</strong> índice de Google Trends de 0 a 100 para el término de cada narrativa, promedio de los últimos 7 días. 100 es el punto de mayor interés de los últimos 3 meses; no es la cantidad exacta de búsquedas.</p>
+      <p><strong>Privacidad:</strong> solo datos agregados y fuentes públicas. Afluentes nunca identifica ni sigue a personas comunes.</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>Datos agregados, sin identificar personas. Fuentes: medios y sitios chilenos (vía Google Noticias y GDELT) y Google Trends. Actualizado: <strong id="actualizado">—</strong></span>
+    <a href="#metodologia">Cómo se mide</a>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

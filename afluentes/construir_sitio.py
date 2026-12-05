@@ -1,0 +1,60 @@
+"""Junta todo en site/data/latest.json (lo que lee el dashboard) y guarda el historial."""
+from __future__ import annotations
+
+from .comun import DATOS, SITIO, ajustes, escribir_json, leer_json, marcos, nichos
+
+COLORES = {
+    "ambientalismo": "#2E7D32", "futbol": "#0B7A75", "farandula": "#C2337A", "humor": "#D9600F",
+    "finanzas": "#8E44AD", "hogar": "#1D5FD1", "salud": "#C0392B", "mascotas": "#B9770E",
+    "jovenes": "#E0457B", "regiones": "#B38600", "pueblos": "#6D4C41", "tecnologia": "#7A4FD6",
+    "fe": "#5D6D7E", "derecha": "#1F3A93", "izquierda": "#A93226",
+}
+
+
+def avisos(estado_fuentes: dict, estado_trends: dict, uso_marcos: dict, n_titulares: int, total_fuentes: int) -> list[dict]:
+    salida = []
+    caidas = estado_fuentes.get("fuentes_sin_datos", [])
+    if caidas:
+        regionales = sorted({c["fuente"] for c in caidas if c["nicho"] == "regiones"})
+        txt = f"No se pudieron leer {len(caidas)} de {total_fuentes} fuentes en la última recolección."
+        if regionales:
+            txt += " Entre ellas, medios regionales (" + ", ".join(regionales[:4]) + "): los resultados por región pueden estar subestimados."
+        salida.append({"tipo": "fuentes", "texto": txt, "detalle": caidas})
+    if estado_trends and estado_trends.get("frescos", 0) < estado_trends.get("consultados", 0):
+        faltan = estado_trends["consultados"] - estado_trends["frescos"]
+        salida.append({"tipo": "trends", "texto": f"Google Trends no respondió para {faltan} términos: se muestran sus últimos valores conocidos."})
+    if uso_marcos.get("palabras"):
+        salida.append({"tipo": "marcos", "texto": f"{uso_marcos['palabras']} narrativas se nombraron y clasificaron por palabras clave, sin IA; pueden ser menos precisas."})
+    if n_titulares < 300:
+        salida.append({"tipo": "pocos", "texto": f"Esta semana hay solo {n_titulares} titulares analizados; mirar los resultados con cautela."})
+    return salida
+
+
+def publico(r: dict) -> dict:
+    return {k: v for k, v in r.items() if not k.startswith("_")}
+
+
+def construir(datos: dict) -> dict:
+    cfg = ajustes()
+    salida = {
+        "generado": datos["fecha"],
+        "ajustes": {k: cfg[k] for k in ("min_fuentes_por_nicho", "trasciende", "confianza", "ventana_dias")},
+        "nichos_info": {k: {"nombre": v["nombre"], "grupo": v.get("grupo", ""), "color": COLORES.get(k, "#5B6672")}
+                        for k, v in nichos().items()},
+        "marcos_info": {m["id"]: m["nombre"] for m in marcos()},
+        "kpis": datos["kpis"],
+        "avisos": datos["avisos"],
+        "lectura": datos["lectura"],
+        "narrativas": [publico(r) for r in datos["narrativas"]],
+        "temas_fijos": datos["temas_fijos"],
+        "nichos": datos["nichos"],
+        "brechas": datos["brechas"],
+        "fuentes_puente": datos["fuentes_puente"],
+    }
+    escribir_json(DATOS / "historial" / f"{datos['fecha']}.json", salida)
+    escribir_json(SITIO / "data" / "latest.json", salida)
+    fechas = sorted(p.stem for p in (DATOS / "historial").glob("*.json"))[-60:]
+    for f in fechas:  # copia el historial reciente al sitio para el selector de semana
+        escribir_json(SITIO / "data" / "historial" / f"{f}.json", leer_json(DATOS / "historial" / f"{f}.json"))
+    escribir_json(SITIO / "data" / "historial.json", fechas[::-1])
+    return salida

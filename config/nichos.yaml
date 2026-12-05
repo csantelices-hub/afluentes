@@ -1,0 +1,144 @@
+# Canastas de fuentes por nicho.
+#
+# Cada fuente tiene un nicho principal (a quién le habla, no de qué habla).
+# Si una fuente está entre dos nichos, se agrega `secundario`: pesa la mitad.
+#
+# Fase 1 solo lee medios y sitios web (campo `dominio`). Las cuentas de redes
+# sociales se agregan en las fases 2 (X) y 3 (Instagram) con los campos
+# `x` e `instagram`. Las marcadas con "verificar" hay que confirmarlas.
+
+nichos:
+  ambientalismo:
+    nombre: Ambientalismo
+    grupo: referencia
+    fuentes:
+      - {nombre: FIMA, dominio: fima.cl}
+      - {nombre: Greenpeace Chile, dominio: greenpeace.org/chile}
+      - {nombre: Fundación Terram, dominio: terram.cl}
+      - {nombre: Chile Sustentable, dominio: chilesustentable.net}
+      - {nombre: OLCA, dominio: olca.cl}
+      - {nombre: Ladera Sur, dominio: laderasur.com}
+      - {nombre: País Circular, dominio: paiscircular.cl}
+      - {nombre: Mongabay Latam, dominio: es.mongabay.com}
+
+  futbol:
+    nombre: Fútbol y deportes
+    grupo: masivo
+    fuentes:
+      - {nombre: Redgol, dominio: redgol.cl}
+      - {nombre: En Cancha, dominio: encancha.cl}  # verificar
+      - {nombre: ANFP, dominio: anfp.cl}
+
+  farandula:
+    nombre: Farándula y entretenimiento
+    grupo: masivo
+    fuentes:
+      - {nombre: La Cuarta, dominio: lacuarta.com}
+      - {nombre: Mega, dominio: mega.cl}
+      - {nombre: Chilevisión, dominio: chilevision.cl}
+      - {nombre: Canal 13, dominio: 13.cl}
+      - {nombre: TVN, dominio: tvn.cl}
+
+  humor:
+    nombre: Humor y memes
+    grupo: masivo
+    # Este nicho vive casi entero en redes: se completa en las fases 2 y 3.
+    fuentes: []
+
+  finanzas:
+    nombre: Finanzas y emprendimiento
+    grupo: vida_cotidiana
+    fuentes:
+      - {nombre: Diario Financiero, dominio: df.cl}
+      - {nombre: Sercotec, dominio: sercotec.cl}
+      - {nombre: Corfo, dominio: corfo.cl}
+
+  hogar:
+    nombre: Hogar, familia y consumo
+    grupo: vida_cotidiana
+    fuentes:
+      - {nombre: Sernac, dominio: sernac.cl}
+      - {nombre: UNICEF Chile, dominio: unicef.org/chile}
+      - {nombre: Educación 2020, dominio: educacion2020.cl}
+      - {nombre: Junji, dominio: junji.gob.cl}
+
+  salud:
+    nombre: Salud y bienestar
+    grupo: vida_cotidiana
+    fuentes:
+      - {nombre: Ministerio de Salud, dominio: minsal.cl}
+      - {nombre: Colegio Médico, dominio: colegiomedico.cl}
+      - {nombre: Clínica Las Condes, dominio: clinicalascondes.cl}
+      - {nombre: Clínica Alemana, dominio: alemana.cl}
+
+  mascotas:
+    nombre: Mascotas y animales
+    grupo: vida_cotidiana
+    fuentes:
+      - {nombre: Colegio Médico Veterinario, dominio: colegioveterinario.cl}  # verificar
+      - {nombre: Mascotas Online, dominio: mascotasonline.cl}  # verificar
+
+  jovenes:
+    nombre: Jóvenes y cultura urbana
+    grupo: identitario
+    fuentes:
+      - {nombre: INJUV, dominio: injuv.gob.cl}
+      - {nombre: Universidad de Chile, dominio: uchile.cl}
+      - {nombre: Pontificia Universidad Católica, dominio: uc.cl}
+
+  regiones:
+    nombre: Regiones y mundo rural
+    grupo: identitario
+    fuentes:
+      - {nombre: Radio Bío-Bío, dominio: biobiochile.cl}
+      - {nombre: El Sur, dominio: elsur.cl, region: Biobío}
+      - {nombre: El Mercurio de Valparaíso, dominio: mercuriovalpo.cl, region: Valparaíso}
+      - {nombre: El Austral de Temuco, dominio: australtemuco.cl, region: La Araucanía}
+      - {nombre: La Prensa Austral, dominio: laprensaaustral.cl, region: Magallanes}
+      - {nombre: El Mercurio de Antofagasta, dominio: mercurioantofagasta.cl, region: Antofagasta}
+      - {nombre: Redagrícola, dominio: redagricola.com}
+      - {nombre: Sociedad Nacional de Agricultura, dominio: sna.cl}
+      - {nombre: Fedefruta, dominio: fedefruta.cl}
+      - {nombre: INDAP, dominio: indap.gob.cl}
+
+  pueblos:
+    nombre: Pueblos originarios
+    grupo: identitario
+    fuentes:
+      - {nombre: Mapuexpress, dominio: mapuexpress.org}
+      - {nombre: Observatorio Ciudadano, dominio: observatorio.cl}
+      - {nombre: Conadi, dominio: conadi.gob.cl}
+
+  tecnologia:
+    nombre: Tecnología y gaming
+    grupo: identitario
+    fuentes:
+      - {nombre: FayerWayer, dominio: fayerwayer.com}
+      - {nombre: Wayerless, dominio: wayerless.com}  # verificar
+      - {nombre: Agencia de Sostenibilidad Energética, dominio: agenciase.org}
+
+  fe:
+    nombre: Comunidades de fe
+    grupo: identitario
+    fuentes:
+      - {nombre: Conferencia Episcopal de Chile, dominio: iglesia.cl}
+      - {nombre: Arzobispado de Santiago, dominio: iglesiadesantiago.cl}
+      - {nombre: Hogar de Cristo, dominio: hogardecristo.cl}
+
+  derecha:
+    nombre: Derecha digital
+    grupo: politico
+    fuentes:
+      - {nombre: El Líbero, dominio: ellibero.cl}
+      - {nombre: Libertad y Desarrollo, dominio: lyd.org}
+      - {nombre: Fundación para el Progreso, dominio: fppchile.org}
+      - {nombre: Instituto de Estudios de la Sociedad, dominio: ieschile.cl}
+
+  izquierda:
+    nombre: Izquierda digital
+    grupo: politico
+    fuentes:
+      - {nombre: El Desconcierto, dominio: eldesconcierto.cl}
+      - {nombre: El Siglo, dominio: elsiglo.cl}
+      - {nombre: Fundación Nodo XXI, dominio: nodoxxi.cl}
+      - {nombre: Chile 21, dominio: chile21.cl}
