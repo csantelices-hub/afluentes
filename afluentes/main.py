@@ -1,0 +1,69 @@
+"""Corrida diaria completa: recolectar → narrativas → marcos → búsquedas → métricas → lectura → sitio.
+
+Uso:
+    python -m afluentes.main            # corrida diaria normal
+    python -m afluentes.main --sin-red  # recalcula con los datos ya guardados (sin recolectar ni Trends)
+    python -m afluentes.main --lectura  # fuerza a reescribir la lectura de la semana
+"""
+from __future__ import annotations
+
+import argparse
+
+from . import construir_sitio, lectura, marcos, metricas, narrativas, recolectar_medios, tendencias
+from .comun import DATOS, ajustes, articulos_recientes, hoy, leer_json, log, temas_fijos
+
+
+def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> dict:
+    cfg = ajustes()
+    fecha = fecha or hoy()
+    if con_red:
+        recolectar_medios.recolectar()
+    estado_fuentes = leer_json(DATOS / "estado" / "fuentes.json", {})
+
+    todas = marcos.fusionar(narrativas.detectar(fecha))
+    top = todas[: cfg["max_narrativas"]]
+    uso = marcos.clasificar(top)
+
+    terminos = [n["busqueda"] for n in top if n.get("busqueda")] + [t["busqueda"] for t in temas_fijos()]
+    if con_red:
+        trends = tendencias.consultar(terminos)
+    else:
+        trends = leer_json(DATOS / "tendencias" / "ultimo.json", {"terminos": {}})["terminos"]
+    estado_trends = leer_json(DATOS / "estado" / "tendencias.json", {}) if con_red else {}
+
+    narr = metricas.calcular_narrativas(top, trends, cfg)
+    arts = articulos_recientes(cfg["ventana_dias"], fecha)
+    total_fuentes = sum(1 for _ in recolectar_medios.fuentes_web())
+    previo = leer_json(DATOS / "historial" / f"{fecha.fromordinal(fecha.toordinal() - 7).isoformat()}.json", {})
+
+    datos = {
+        "fecha": fecha.isoformat(),
+        "narrativas": narr,
+        "temas_fijos": metricas.calcular_temas(trends, cfg, fecha),
+        "nichos": metricas.calcular_nichos(narr, arts, estado_fuentes),
+        "brechas": metricas.brechas(narr),
+        "fuentes_puente": metricas.fuentes_puente(narr, cfg),
+    }
+    datos["kpis"] = {
+        "narrativas": len(todas),
+        "narrativas_previas": (previo.get("kpis") or {}).get("narrativas"),
+        "trascendieron": sum(1 for r in narr if r["cuadrante"] == "trascendio"),
+        "nuevas_creciendo": sum(1 for r in narr if r["nueva"] and r["n_nichos"] >= 2),
+        "nichos": len(datos["nichos"]),
+        "fuentes": total_fuentes,
+        "fuentes_activas": len({a["fuente"] for a in arts}),
+        "titulares": len(arts),
+    }
+    datos["avisos"] = construir_sitio.avisos(estado_fuentes, estado_trends, uso, len(arts), total_fuentes)
+    datos["lectura"] = lectura.escribir(datos, forzar=forzar_lectura)
+    salida = construir_sitio.construir(datos)
+    log.info("Listo: %s narrativas (%s trascendieron)", len(narr), datos["kpis"]["trascendieron"])
+    return salida
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--sin-red", action="store_true")
+    ap.add_argument("--lectura", action="store_true")
+    a = ap.parse_args()
+    correr(con_red=not a.sin_red, forzar_lectura=a.lectura)

@@ -1,0 +1,258 @@
+/* Afluentes · dashboard estático. Lee data/latest.json (o una fecha del historial) y dibuja todo. */
+(function () {
+  "use strict";
+
+  const REGIONES = [["Arica y Parinacota", 18], ["Tarapacá", 24], ["Antofagasta", 48], ["Atacama", 40], ["Coquimbo", 32],
+    ["Valparaíso", 20], ["Metropolitana", 18], ["O'Higgins", 16], ["Maule", 20], ["Ñuble", 14], ["Biobío", 18],
+    ["La Araucanía", 20], ["Los Ríos", 14], ["Los Lagos", 30], ["Aysén", 48], ["Magallanes", 56]];
+  const CUAD = { trascendio: "Trascendió", busca: "Se busca, pero no cruza", burbuja: "Se quedó en la burbuja", conversa: "Se conversa, pero no se busca" };
+  const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+  const EXT = '<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M14 4h6v6"/><path d="M10 14 20 4"/><path d="M20 14v6H4V4h6"/></svg>';
+  const WARN = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><path d="M12 3 2 21h20L12 3z"/><path d="M12 10v5"/><path d="M12 18h.01"/></svg>';
+
+  const S = { datos: null, sel: null, nicho: null, territorio: "", avisoCerrado: false };
+  const $ = (id) => document.getElementById(id);
+
+  // Todo texto que viene de los datos (titulares, nombres) pasa por aquí antes de ir al HTML.
+  const esc = (v) => String(v == null ? "" : v).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const url = (u) => (/^https?:\/\//i.test(u || "") ? esc(u) : "#");
+  const tip = (t) => `<span class="tip" tabindex="0" aria-label="Ayuda: ${esc(t)}">?<span class="tipbox" aria-hidden="true">${esc(t)}</span></span>`;
+  const nNicho = (id) => (S.datos.nichos_info[id] || { nombre: id }).nombre;
+  const color = (id) => (S.datos.nichos_info[id] || { color: "#5B6672" }).color;
+  const nMarco = (id) => S.datos.marcos_info[id] || "—";
+  const fechaLarga = (iso) => { const d = new Date(iso + "T12:00:00"); return `${d.getDate()} de ${MESES[d.getMonth()]}`; };
+  const semanaDe = (iso) => { const d = new Date(iso + "T12:00:00"); const i = new Date(d); i.setDate(d.getDate() - 6); return `${fechaLarga(i.toISOString().slice(0, 10))} al ${fechaLarga(iso)}`; };
+  const num = (v) => (v == null ? "—" : Number(v).toLocaleString("es-CL"));
+
+  async function cargar(fecha) {
+    const ruta = fecha ? `data/historial/${fecha}.json` : "data/latest.json";
+    const r = await fetch(ruta, { cache: "no-store" });
+    if (!r.ok) throw new Error("No se encontró " + ruta);
+    S.datos = await r.json();
+    const lista = S.datos.narrativas;
+    if (!lista.find((n) => n.id === S.sel)) S.sel = lista.length ? lista[0].id : null;
+    if (!S.nicho) S.nicho = "ambientalismo";
+    pintar();
+  }
+
+  async function iniciar() {
+    $("territorio").innerHTML += REGIONES.map(([r]) => `<option value="${esc(r)}">${esc(r)}</option>`).join("");
+    try {
+      const fechas = await (await fetch("data/historial.json", { cache: "no-store" })).json();
+      $("semana").innerHTML = fechas.map((f, i) => `<option value="${i ? esc(f) : ""}">${esc(semanaDe(f))}${i ? "" : " (última)"}</option>`).join("");
+    } catch (e) { $("semana").innerHTML = '<option value="">Última semana</option>'; }
+    $("semana").onchange = (e) => cargar(e.target.value);
+    $("territorio").onchange = (e) => { S.territorio = e.target.value; pintarTabla(); pintarDetalle(); };
+    $("imprimir").onclick = () => { document.querySelectorAll("details").forEach((d) => (d.open = true)); window.print(); };
+    $("copiar").onclick = async () => {
+      try { await navigator.clipboard.writeText(location.href.split("#")[0]); $("copiar").textContent = "Enlace copiado"; }
+      catch (e) { $("copiar").textContent = "No se pudo copiar"; }
+      setTimeout(() => ($("copiar").textContent = "Copiar enlace"), 2000);
+    };
+    $("csv").onclick = descargarCSV;
+    try { await cargar(""); }
+    catch (e) { $("lectura").innerHTML = '<h2>Todavía no hay datos</h2><p class="vacio">La primera corrida diaria aún no termina. Vuelve a mirar en unas horas.</p>'; }
+  }
+
+  function pintar() {
+    const d = S.datos;
+    $("actualizado").textContent = fechaLarga(d.generado);
+    document.querySelectorAll(".js-minn").forEach((e) => (e.textContent = d.ajustes.trasciende.min_nichos));
+    document.querySelectorAll(".js-minb").forEach((e) => (e.textContent = d.ajustes.trasciende.min_busquedas));
+    pintarAvisos(); pintarKpis(); pintarLectura(); pintarMatriz(); pintarTabla(); pintarDetalle(); pintarTemas(); pintarNichos(); pintarBrechas();
+  }
+
+  function elegir(id, ir) {
+    S.sel = id;
+    pintarMatriz(); pintarTabla(); pintarDetalle();
+    if (ir) $("detalle").scrollIntoView({ behavior: "smooth" });
+  }
+
+  function pintarAvisos() {
+    const a = S.datos.avisos || [];
+    if (!a.length || S.avisoCerrado) { $("avisos").innerHTML = ""; return; }
+    $("avisos").innerHTML = `<div class="aviso" role="status">${WARN}<div style="flex:1;min-width:0;font-size:14px"><strong>Datos incompletos o a mirar con cautela:</strong><ul>${a.map((x) => `<li>${esc(x.texto)}</li>`).join("")}</ul></div><button type="button" class="cerrar" aria-label="Cerrar aviso">×</button></div>`;
+    $("avisos").querySelector(".cerrar").onclick = () => { S.avisoCerrado = true; pintarAvisos(); };
+  }
+
+  function pintarKpis() {
+    const k = S.datos.kpis, d = S.datos;
+    const dif = k.narrativas_previas == null ? "primera semana con datos" : `${k.narrativas - k.narrativas_previas >= 0 ? "+" : ""}${k.narrativas - k.narrativas_previas} respecto de la semana anterior`;
+    $("kpis").innerHTML = `
+      <div class="kpi"><div class="small muted">Narrativas detectadas${tip("Grupos de titulares sobre un mismo tema que mencionan al menos 3 fuentes distintas. Se muestran las " + d.narrativas.length + " más grandes.")}</div><div class="num">${num(k.narrativas)}</div><div class="xs muted">${esc(dif)}</div></div>
+      <div class="kpi dest"><div class="small" style="color:var(--blue2);font-weight:600">Trascendieron</div><div class="num" style="color:var(--blue2)">${num(k.trascendieron)}</div><div class="xs muted">cruzaron ${d.ajustes.trasciende.min_nichos} o más nichos y subieron en búsquedas</div></div>
+      <div class="kpi"><div class="small muted">Temas nuevos creciendo</div><div class="num" style="color:var(--warn)">${num(k.nuevas_creciendo)}</div><div class="xs muted">no estaban la semana anterior y ya cruzan 2 o más nichos</div></div>
+      <div class="kpi"><div class="small muted">Fuentes analizadas</div><div class="num">${num(k.fuentes_activas)}<span style="font-size:18px" class="muted"> de ${num(k.fuentes)}</span></div><div class="xs muted">${num(k.titulares)} titulares en ${num(k.nichos)} nichos esta semana</div></div>`;
+  }
+
+  function pintarLectura() {
+    const l = S.datos.lectura || {};
+    const tit = (l.titulares || []).map((t) => `<li><a class="ext" href="${url(t.enlace)}" target="_blank" rel="noopener noreferrer">${esc(t.titulo)}${EXT}</a> <span class="muted">· ${esc(t.fuente)}</span></li>`).join("");
+    const an = (l.analisis || []).map((p) => `<p><strong>${esc(p.titulo)}:</strong> ${esc(p.texto)}</p>`).join("");
+    $("lectura").innerHTML = `
+      <div class="fila"><h2>Lectura de la semana</h2><span class="xs muted">${l.por === "ia" ? "Redactada con IA a partir de los datos" : "Lectura automática a partir de los datos"}${l.fecha ? " · " + esc(fechaLarga(l.fecha)) : ""}</span></div>
+      ${(l.puntos || []).length ? `<ol>${l.puntos.map((p) => `<li>${esc(p)}</li>`).join("")}</ol>` : '<p class="vacio">Aún no hay lectura para esta semana.</p>'}
+      ${tit ? `<div class="caja"><div class="small muted" style="font-weight:600;margin-bottom:6px">Titulares de ejemplo</div><ul>${tit}</ul></div>` : ""}
+      ${an ? `<details class="analisis"><summary>Ver análisis completo</summary>${an}</details>` : ""}`;
+  }
+
+  // Posición en la matriz: los umbrales quedan justo en la mitad de cada eje.
+  function posX(n) { const m = S.datos.ajustes.trasciende.min_nichos, tot = Object.keys(S.datos.nichos_info).length; const x = n < m ? (n / m) * 50 : 50 + ((n - m) / Math.max(1, tot - m)) * 50; return Math.max(4, Math.min(96, x)); }
+  function posY(b) { const m = S.datos.ajustes.trasciende.min_busquedas; b = b || 0; const y = b < m ? (b / m) * 50 : 50 + ((b - m) / (100 - m)) * 50; return 100 - Math.max(5, Math.min(95, y)); }
+
+  function pintarMatriz() {
+    const narr = S.datos.narrativas;
+    const maxI = Math.max(1, ...narr.map((n) => n.intensidad));
+    let lineas = "", fantasmas = "", burbujas = "";
+    narr.forEach((n) => {
+      const x = posX(n.n_nichos), y = posY(n.busquedas), d = Math.round(14 + 34 * Math.sqrt(n.intensidad / maxI)), c = color(n.entrada);
+      if (!n.nueva && n.cuadrante_previo) {
+        const px = posX(n.nichos_previos), py = posY(n.busquedas_previas);
+        if (Math.abs(px - x) + Math.abs(py - y) > 2) {
+          lineas += `<line x1="${px}" y1="${py}" x2="${x}" y2="${y}" stroke="#8A96A3" stroke-width="1.5" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"/>`;
+          fantasmas += `<span class="fantasma" aria-hidden="true" style="left:${px}%;top:${py}%"></span>`;
+        }
+      }
+      const on = n.id === S.sel;
+      burbujas += `<button type="button" class="burbuja${on ? " on" : ""}" data-id="${esc(n.id)}" aria-pressed="${on}" aria-label="Ver detalle: ${esc(n.nombre)}" style="left:${x}%;top:${y}%"><span class="c" style="width:${d}px;height:${d}px;background:${c}4D;border-color:${c};border-style:${n.nueva ? "dashed" : "solid"}"></span><span class="t">${esc(corto(n.nombre))}</span></button>`;
+    });
+    const entradas = [...new Set(narr.map((n) => n.entrada))];
+    const leyenda = `<div class="leyenda"><span class="muted" style="font-weight:600">Nicho de entrada:</span>${entradas.map((e) => `<span class="p"><i style="background:${color(e)}"></i>${esc(nNicho(e))}</span>`).join("")}<span class="muted">Borde punteado = tema nuevo</span><span class="muted">Línea punteada = recorrido desde la semana anterior</span><span class="muted">Tamaño = cobertura (titulares)</span></div>`;
+    const grupos = ["busca", "trascendio", "burbuja", "conversa"].map((q) => {
+      const items = narr.filter((n) => n.cuadrante === q);
+      return `<div class="cuadlista${q === "trascendio" ? " tr" : ""}"><div class="small" style="font-weight:600;color:${q === "trascendio" ? "var(--blue2)" : "var(--muted)"}">${CUAD[q]}</div><div class="pills" style="margin-top:8px">${items.length ? items.map((n) => `<button type="button" class="pildora" data-id="${esc(n.id)}" style="border-color:${color(n.entrada)};${n.id === S.sel ? `background:${color(n.entrada)};color:#fff` : ""}">${esc(corto(n.nombre))}</button>`).join("") : '<span class="xs muted">Ninguna esta semana</span>'}</div></div>`;
+    }).join("");
+    $("matriz").innerHTML = `
+      <div class="fila"><h2>¿Qué trascendió esta semana?${tip("Cada punto es una narrativa. A la derecha, cruza más nichos; arriba, se busca más en Google. El tamaño es la cobertura en medios y la línea punteada muestra dónde estaba la semana anterior.")}</h2><span class="small muted">Elige una narrativa para ver su detalle</span></div>
+      ${narr.length ? `<div class="m-desk" style="display:flex;flex-direction:column;gap:8px"><div class="matriz"><div class="eje-y">Se busca en Google →</div><div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:8px">
+        <div class="plano"><div class="cuad">${CUAD.busca}</div><div class="cuad tr">${CUAD.trascendio}</div><div class="cuad bl">${CUAD.burbuja}</div><div class="cuad br">${CUAD.conversa}</div>
+        <svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none">${lineas}</svg>${fantasmas}${burbujas}</div>
+        <div class="small muted" style="text-align:center;font-weight:600">Cruza nichos →</div>${leyenda}</div></div></div>
+        <div class="m-mob" style="flex-direction:column;gap:14px">${grupos}</div>` : '<p class="vacio">Todavía no hay suficientes titulares para detectar narrativas.</p>'}`;
+    $("matriz").querySelectorAll("[data-id]").forEach((b) => (b.onclick = () => elegir(b.dataset.id, true)));
+  }
+
+  function corto(t) { return t.length > 34 ? t.slice(0, 32).replace(/\s+\S*$/, "") + "…" : t; }
+
+  function pintarTabla() {
+    const narr = S.datos.narrativas, reg = S.territorio, tot = Object.keys(S.datos.nichos_info).length;
+    const filas = narr.map((n) => {
+      const b = reg ? (n.regiones || {})[reg] : n.busquedas;
+      const flecha = n.nueva ? "Nueva" : n.tendencia;
+      return `<tr class="${n.id === S.sel ? "sel" : ""}">
+        <td><button type="button" class="linknar" data-id="${esc(n.id)}" aria-pressed="${n.id === S.sel}">${esc(n.nombre)}</button></td>
+        <td><details><summary>${n.n_nichos} de ${tot}</summary><ul>${n.nichos.length ? n.nichos.map((x) => `<li>${esc(nNicho(x))}</li>`).join("") : "<li>Ninguno con 2 fuentes o más</li>"}</ul></details></td>
+        <td>${b == null ? '<span class="muted">sin dato</span>' : b}${!reg && n.busquedas_viejas ? ' <span class="xs muted">(dato anterior)</span>' : ""}</td>
+        <td>${num(n.intensidad)}</td>
+        <td>${esc(nMarco(n.marco))}</td>
+        <td><span class="conf-${esc(n.confianza)}">${esc(n.confianza)}</span> <span class="muted">· ${n.fuentes} fuentes</span></td>
+        <td><span class="t-${esc(flecha)}">${esc(flecha)}</span></td></tr>`;
+    }).join("");
+    $("narrativas").innerHTML = `
+      <div class="fila"><h2>Narrativas transversales</h2><span class="small muted">Clic en el nombre para ver su detalle; en el número de nichos para ver cuáles</span></div>
+      <div class="tabla"><table><thead><tr>
+        <th>Narrativa</th>
+        <th>Nichos${tip("En cuántos nichos apareció la narrativa, contando solo los nichos donde la mencionan al menos 2 fuentes distintas de su canasta.")}</th>
+        <th>${reg ? "Búsquedas en " + esc(reg) + tip("Índice de Google Trends por región, de 0 a 100: 100 es la región donde el tema pesó más dentro de lo que se busca allí.") + '<br><span class="sub">peso en la región</span>' : "Búsquedas" + tip("Índice de Google Trends de 0 a 100 en Chile, promedio de los últimos 7 días. 100 es el momento de mayor interés de los últimos 3 meses.") + '<br><span class="sub">índice 0–100</span>'}</th>
+        <th>Intensidad${tip("En la Fase 1, cuántos titulares hablaron de la narrativa en la semana. Desde la Fase 2 se suma la interacción en X.")}<br><span class="sub">titulares</span></th>
+        <th>Marco principal${tip("La forma en que más se contó la narrativa: economía, salud, identidad local, seguridad, interés humano, humor o soluciones.")}</th>
+        <th>Confianza${tip("Cuántas fuentes distintas mencionaron la narrativa. Alta: " + S.datos.ajustes.confianza.alta + " o más. Media: " + S.datos.ajustes.confianza.media + " a " + (S.datos.ajustes.confianza.alta - 1) + ". Baja: menos, mirar con cautela.")}</th>
+        <th>Vs. semana anterior</th></tr></thead><tbody>${filas || '<tr><td colspan="7" class="vacio">Sin narrativas esta semana.</td></tr>'}</tbody></table></div>`;
+    $("narrativas").querySelectorAll("[data-id]").forEach((b) => (b.onclick = () => elegir(b.dataset.id, true)));
+  }
+
+  const tono = (v) => (v == null ? "#F1F3F5" : v > 80 ? "#1D4BA8" : v > 60 ? "#4F80DA" : v > 40 ? "#85A9E8" : v > 20 ? "#B9CFF4" : "#E3ECFB");
+
+  function pintarDetalle() {
+    const n = S.datos.narrativas.find((x) => x.id === S.sel);
+    if (!n) { $("detalle").innerHTML = '<h2>Detalle de la narrativa</h2><p class="vacio">Elige una narrativa en la matriz o la tabla.</p>'; return; }
+    const regs = n.regiones || {}, conDato = REGIONES.filter(([r]) => regs[r] != null);
+    const orden = [...conDato].sort((a, b) => regs[b[0]] - regs[a[0]]);
+    const mapa = REGIONES.map(([r, h], i) => {
+      const v = regs[r], marca = r === S.territorio;
+      return `<div class="r"><span class="b" title="${esc(r)}: ${v == null ? "sin dato" : v}" style="height:${h}px;background:${tono(v)};border-radius:${i === 0 ? "6px 6px 0 0" : i === REGIONES.length - 1 ? "0 0 6px 6px" : "0"}${marca ? ";outline:2px solid #15202B" : ""}"></span><span class="l"${v >= 80 || marca ? ' style="font-weight:600"' : ""}>${esc(r)} · ${v == null ? "—" : v}</span></div>`;
+    }).join("");
+    const medios = Object.entries(n.medios_regionales || {});
+    const nota = conDato.length
+      ? `El término «${esc(n.busqueda)}» pesó más en ${esc(orden.slice(0, 2).map((x) => x[0]).join(" y "))}.` + (medios.length ? ` En medios regionales apareció en ${medios.map(([r, c]) => `${esc(r)} (${c})`).join(", ")}.` : " No apareció en los medios regionales de las canastas.")
+      : "Google Trends no tiene datos por región para este término (puede tener pocas búsquedas).";
+    const pasos = (n.recorrido || []).map((p, i, a) => `<span style="display:inline-flex;align-items:center;gap:8px"><span class="chip${i === a.length - 1 ? " ult" : ""}" style="border-left:6px solid ${color(p.nicho)}"><strong>${esc(fechaLarga(p.fecha))}</strong> ${esc(nNicho(p.nicho))}</span>${i < a.length - 1 ? '<span aria-hidden="true" style="color:#8A96A3">→</span>' : ""}</span>`).join("");
+    const tits = (n.titulares || []).map((t) => `<li><a class="ext" href="${url(t.enlace)}" target="_blank" rel="noopener noreferrer">${esc(t.titulo)}${EXT}</a> <span class="muted">· ${esc(t.fuente)} (${esc(nNicho(t.nicho))})</span></li>`).join("");
+    $("detalle").innerHTML = `
+      <div class="det-cab"><div style="display:flex;flex-direction:column;gap:4px"><div class="sobre">Detalle de la narrativa</div><h2 style="font-size:26px">${esc(n.nombre)}</h2>
+        <p class="small muted" style="margin:0">${n.resumen ? esc(n.resumen) + " · " : ""}Marco: ${esc(nMarco(n.marco))} · ${CUAD[n.cuadrante]} · búsqueda en Google: «${esc(n.busqueda || "—")}»</p></div>
+        <label class="campo">Narrativa <select id="selnar">${S.datos.narrativas.map((x) => `<option value="${esc(x.id)}"${x.id === n.id ? " selected" : ""}>${esc(corto(x.nombre))}</option>`).join("")}</select></label></div>
+      <div class="det-cuerpo">
+        <div style="display:flex;flex-direction:column;gap:8px;flex:none"><div style="font-weight:600">Búsquedas por región${tip("Índice de Google Trends por región en los últimos 7 días, de 0 a 100: 100 es la región donde el tema pesó más dentro de lo que se busca. No es la cantidad de búsquedas ni depende de la población.")}</div>
+          <div class="xs muted">Mapa esquemático, de norte a sur</div><div class="mapa" role="img" aria-label="Índice de búsqueda por región de norte a sur">${mapa}</div>
+          <div style="display:flex;flex-direction:column;gap:4px;margin-top:8px"><div class="escala">${["#E3ECFB", "#B9CFF4", "#85A9E8", "#4F80DA", "#1D4BA8"].map((c) => `<span style="background:${c}"></span>`).join("")}</div><div class="xs muted" style="display:flex;justify-content:space-between;width:220px"><span>0</span><span>índice</span><span>100</span></div></div></div>
+        <div class="det-der">
+          <div class="grid2"><div><div class="small" style="font-weight:600;color:var(--blue2)">Donde más se buscó</div><div>${conDato.length ? esc(orden.slice(0, 3).map((x) => x[0]).join(" · ")) : "—"}</div></div>
+            <div><div class="small muted" style="font-weight:600">Donde menos se buscó</div><div>${conDato.length ? esc(orden.slice(-3).reverse().map((x) => x[0]).join(" · ")) : "—"}</div></div></div>
+          <div class="caja" style="font-size:14px"><strong>Lectura:</strong> ${nota}</div>
+          <div style="display:flex;flex-direction:column;gap:10px"><div style="font-weight:600">Recorrido entre nichos${tip("Día en que la narrativa apareció por primera vez en cada nicho alcanzado. El primero es el nicho de entrada.")}</div>
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px">${pasos || '<span class="vacio">Todavía no alcanza ningún nicho con 2 fuentes.</span>'}</div>
+            <p class="small muted" style="margin:0">Entró por ${esc(nNicho(n.entrada))}. ${n.fuentes} fuentes distintas, ${n.intensidad} titulares esta semana (${n.intensidad_previa} la anterior).</p></div>
+          <div style="display:flex;flex-direction:column;gap:8px"><div style="font-weight:600">Titulares</div><ul style="margin:0;padding-left:18px;font-size:14px;display:flex;flex-direction:column;gap:4px">${tits}</ul></div>
+          <div class="grid2"><div class="pronto"><strong>Edad del público en TikTok</strong><br>Llega en una fase posterior (TikTok Creative Center). El género no se mide.</div>
+            <div class="pronto"><strong>Cuentas principales e interacción</strong><br>Llega en la Fase 2 (X) y la Fase 3 (Instagram). Solo cuentas públicas con alcance, nunca personas comunes.</div></div>
+        </div></div>`;
+    $("selnar").onchange = (e) => elegir(e.target.value, false);
+  }
+
+  function linea(vals, c) {
+    if (!vals || vals.length < 2) return '<div class="xs muted" style="height:40px;display:flex;align-items:center">Sin serie todavía</div>';
+    const max = Math.max(100, ...vals), paso = 144 / (vals.length - 1);
+    const pts = vals.map((v, i) => `${(4 + i * paso).toFixed(1)},${(36 - (v / max) * 32).toFixed(1)}`).join(" ");
+    return `<svg aria-hidden="true" viewBox="0 0 152 40" style="width:100%;height:40px"><polyline points="${pts}" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+  }
+
+  function pintarTemas() {
+    const ts = S.datos.temas_fijos || [];
+    $("temas").innerHTML = `
+      <div class="fila"><h2>Temas fijos${tip("Temas que Afluentes sigue siempre, aunque esa semana nadie hable de ellos. La línea muestra el índice de búsquedas de las últimas 8 semanas; la flecha, el cambio respecto de la semana anterior.")}</h2><span class="small muted">Últimas 8 semanas · índice de búsquedas</span></div>
+      <div class="temas">${ts.map((t) => {
+        const d = t.indice != null && t.anterior != null ? t.indice - t.anterior : null;
+        const tr = d == null ? "flat" : d >= 3 ? "up" : d <= -3 ? "down" : "flat";
+        const c = { up: "#1D5FD1", down: "#B4440B", flat: "#5B6672" }[tr], fl = { up: "▲", down: "▼", flat: "=" }[tr];
+        return `<div class="tema"><div style="font-weight:600;font-size:14px">${esc(t.nombre)}</div>${linea(t.semanas_busqueda && t.semanas_busqueda.length ? t.semanas_busqueda : null, c)}
+          <div class="xs muted" style="display:flex;justify-content:space-between;gap:6px"><span>Índice ${t.indice == null ? "—" : t.indice} ${d == null ? "" : `<strong style="color:${c}">${fl} ${d > 0 ? "+" : ""}${d}</strong>`}</span><span>${t.titulares} titulares · ${t.nichos.length} nichos</span></div></div>`;
+      }).join("")}</div>`;
+  }
+
+  function pintarNichos() {
+    const ns = S.datos.nichos || [], n = ns.find((x) => x.id === S.nicho) || ns[0];
+    if (!n) return;
+    const puente = S.datos.fuentes_puente || [];
+    $("nichos").innerHTML = `
+      <h2>Vista por nicho${tip("Elige un nicho para ver qué narrativas circulan dentro de él esta semana, con qué marco y cuántas fuentes de su canasta se analizaron.")}</h2>
+      <div class="pills" role="group" aria-label="Elegir nicho">${ns.map((x) => `<button type="button" class="pill" data-n="${esc(x.id)}" aria-pressed="${x.id === n.id}">${esc(x.nombre)}</button>`).join("")}</div>
+      <div class="small muted">Fuentes con titulares esta semana: <strong style="color:var(--ink)">${n.fuentes_activas} de ${n.fuentes_canasta}</strong>${n.fuentes_caidas ? ` · ${n.fuentes_caidas} sin datos en la última recolección` : ""} · ${n.titulares} titulares${n.fuentes_canasta === 0 ? " · este nicho aún no tiene fuentes web (se mide desde la Fase 2)" : ""}</div>
+      <div class="tarjetas">${n.temas.length ? n.temas.map((t, i) => `<button type="button" class="tarjeta" data-id="${esc(t.id)}" style="text-align:left;background:#fff;cursor:pointer;font:inherit;color:inherit"><span class="xs muted">#${i + 1}</span><span style="font-weight:600">${esc(t.nombre)}</span><span class="small muted">Marco: ${esc(nMarco(t.marco))} · ${t.menciones} menciones</span></button>`).join("") : '<p class="vacio">Ninguna de las narrativas principales apareció en este nicho.</p>'}</div>
+      ${puente.length ? `<div class="caja"><div class="small" style="font-weight:600;margin-bottom:6px">Fuentes puente${tip("Fuentes que aparecen en varias de las narrativas que cruzaron muchos nichos esta semana. Sirven para ver quién conecta conversaciones.")}</div><div class="small">${puente.map((p) => `${esc(p.fuente)} <span class="muted">(${esc(nNicho(p.nicho))}, ${p.narrativas})</span>`).join(" · ")}</div></div>` : ""}`;
+    $("nichos").querySelectorAll("[data-n]").forEach((b) => (b.onclick = () => { S.nicho = b.dataset.n; pintarNichos(); }));
+    $("nichos").querySelectorAll(".tarjeta[data-id]").forEach((b) => (b.onclick = () => elegir(b.dataset.id, true)));
+  }
+
+  function pintarBrechas() {
+    const b = S.datos.brechas || { afuera: [], adentro: [] };
+    const lista = (xs) => (xs.length ? xs.map(esc).join(" · ") : '<span class="muted">Ninguna esta semana</span>');
+    $("brechas").innerHTML = `<h2 style="font-size:20px">Brechas${tip("Afuera: narrativas que cruzan 4 o más nichos y no aparecen en las fuentes ambientalistas. Adentro: narrativas fuertes en el ambientalismo que no salen de 2 nichos.")}</h2>
+      <div class="grid2" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px">
+        <div><div class="small" style="font-weight:600;color:var(--warn)">Grande afuera, ausente en el ambientalismo</div><div style="font-size:14px;line-height:1.6">${lista(b.afuera)}</div></div>
+        <div><div class="small" style="font-weight:600;color:var(--blue2)">Grande adentro, no sale de la burbuja</div><div style="font-size:14px;line-height:1.6">${lista(b.adentro)}</div></div></div>`;
+  }
+
+  function descargarCSV() {
+    if (!S.datos) return;
+    const cols = ["nombre", "cuadrante", "n_nichos", "nichos", "busquedas", "intensidad", "fuentes", "confianza", "marco", "tendencia", "entrada", "busqueda"];
+    const celda = (v) => `"${String(Array.isArray(v) ? v.map(nNicho).join("; ") : v == null ? "" : v).replace(/"/g, '""')}"`;
+    const filas = S.datos.narrativas.map((n) => cols.map((c) => celda(c === "marco" ? nMarco(n.marco) : c === "entrada" ? nNicho(n.entrada) : c === "cuadrante" ? CUAD[n.cuadrante] : n[c])).join(","));
+    const blob = new Blob(["﻿" + [cols.join(","), ...filas].join("\n")], { type: "text/csv;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = `afluentes-${S.datos.generado}.csv`; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+
+  iniciar();
+})();

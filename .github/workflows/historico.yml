@@ -1,0 +1,36 @@
+name: Histórico (3 meses)
+
+# Se corre a mano una vez, desde la pestaña Actions. Tarda alrededor de una hora.
+on:
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Días hacia atrás"
+        default: "90"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: afluentes
+  cancel-in-progress: false
+
+jobs:
+  historico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -c "from afluentes.historico_gdelt import reconstruir; reconstruir(int('${{ inputs.dias }}'))"
+      - run: |
+          git config user.name "afluentes-bot"
+          git config user.email "afluentes-bot@users.noreply.github.com"
+          git pull --rebase
+          git add data
+          git diff --cached --quiet || git commit -m "Histórico de titulares (GDELT)"
+          git push

@@ -1,0 +1,34 @@
+# Ajustes generales de Afluentes.
+
+pais: CL
+idioma: es-419
+
+# Cuántos días mira cada actualización para detectar narrativas.
+ventana_dias: 7
+
+# Un nicho cuenta como alcanzado solo si el tema aparece en al menos
+# este número de fuentes distintas de ese nicho (evita que una fuente
+# dudosa infle el cruce).
+min_fuentes_por_nicho: 2
+
+# Umbrales del cuadrante "Trascendió".
+trasciende:
+  min_nichos: 5
+  min_busquedas: 40
+
+# Nivel de confianza según cuántas fuentes distintas mencionaron la narrativa.
+confianza:
+  alta: 20
+  media: 8
+
+# Cuántas narrativas se muestran y se consultan en Google Trends.
+max_narrativas: 12
+# Qué tan parecidos deben ser dos titulares para ir a la misma narrativa
+# (distancia coseno: más alto = grupos más grandes y más mezclados).
+umbral_agrupacion: 0.7
+
+# Modelo de IA para clasificar marcos y escribir la lectura semanal.
+# Se usa solo si existe el secreto ANTHROPIC_API_KEY.
+modelo_ia: claude-haiku-5-5
+# Segunda pasada: junta grupos que son la misma noticia contada con otras palabras.
+umbral_fusion: 0.85
