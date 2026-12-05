@@ -253,6 +253,10 @@
 
   function pintarCuenta() {
     const c = S.datos.cuenta_propia;
+    const activa = S.datos.cuenta_propia_activa !== false;
+    $("cuenta").style.display = activa || c ? "" : "none";
+    document.querySelectorAll('a.navlink[href="#cuenta"]').forEach((a) => { a.style.display = activa || c ? "" : "none"; });
+    if (!activa && !c) return;
     if (!c) {
       $("cuenta").innerHTML = '<h2>Nuestra cuenta</h2><p class="vacio">Instagram de @siguealchungungo todavía no está conectado (falta el token de la API de Meta).</p>';
       return;

@@ -3,3 +3,6 @@ __pycache__/
 .venv/
 .env
 .DS_Store
+
+# Estadísticas internas de Instagram: nunca al repositorio público.
+data/instagram/propia.json

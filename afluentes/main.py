@@ -46,7 +46,8 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> di
         "nichos": metricas.calcular_nichos(narr, arts, estado_fuentes),
         "brechas": metricas.brechas(narr),
         "fuentes_puente": metricas.fuentes_puente(narr, cfg),
-        "cuenta_propia": metricas.cuenta_propia(leer_json(DATOS / "instagram" / "propia.json"), narr),
+        "cuenta_propia": (metricas.cuenta_propia(leer_json(DATOS / "instagram" / "propia.json"), narr)
+                          if cfg.get("cuenta_propia", False) else None),
         "salud_fuentes": recolectar_medios.silenciosas(7),
     }
     datos["kpis"] = {

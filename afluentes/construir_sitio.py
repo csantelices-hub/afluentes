@@ -54,6 +54,7 @@ def construir(datos: dict) -> dict:
         "nichos": datos["nichos"],
         "brechas": datos["brechas"],
         "fuentes_puente": datos["fuentes_puente"],
+        "cuenta_propia_activa": bool(cfg.get("cuenta_propia", False)),
         "cuenta_propia": datos.get("cuenta_propia"),
         "salud_fuentes": datos.get("salud_fuentes", []),
     }
