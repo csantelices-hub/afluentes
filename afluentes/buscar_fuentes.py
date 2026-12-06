@@ -436,6 +436,8 @@ def procesar(item: dict, dias: int) -> dict:
             m = re.search(r"instagram\.com/([A-Za-z0-9_.]{2,30})", u)
             if not m or m.group(1).lower() in IG_NO or m.group(1).lower() in probados:
                 continue
+            if parecido(nombre, m.group(1)) < 0.5:  # el usuario debe parecerse al nombre: ahorra llamadas a la API
+                continue
             probados.add(m.group(1).lower())
             r = revisar_ig(m.group(1))
             r["origen"] = "buscador"
@@ -445,7 +447,7 @@ def procesar(item: dict, dias: int) -> dict:
                     ig = r
                     break
             out.setdefault("ig_descartados", []).append(r)
-            if len(probados) >= 4:
+            if len(probados) >= 3:
                 break
     if ig:
         out["instagram"] = ig
@@ -478,20 +480,28 @@ def main() -> None:
     resultados = []
     hechos = [0]
 
+    lock = threading.Lock()
+
+    def guardar():
+        json.dump({"fecha": hoy().isoformat(), "dias": dias, "estado": _estado, "completo": len(resultados) == len(items),
+                   "resultados": resultados}, open(salida, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
     def uno(it):
         try:
             r = procesar(it, dias)
         except Exception as exc:
             r = {"id": it.get("id"), "nombre": it.get("nombre"), "error": f"{type(exc).__name__}: {exc}"[:200]}
-        hechos[0] += 1
-        if hechos[0] % 25 == 0:
-            log.info("%s/%s", hechos[0], len(items))
+        with lock:
+            resultados.append(r)
+            hechos[0] += 1
+            if hechos[0] % 20 == 0:
+                log.info("%s/%s", hechos[0], len(items))
+                guardar()
         return r
 
     with ThreadPoolExecutor(max_workers=6) as ex:
-        resultados = list(ex.map(uno, items))
-    json.dump({"fecha": hoy().isoformat(), "dias": dias, "estado": _estado, "resultados": resultados},
-              open(salida, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        list(ex.map(uno, items))
+    guardar()
     log.info("Listo: %s activas de %s. Estado de buscadores: %s", sum(r.get("activa", False) for r in resultados), len(resultados), _estado)
 
 
