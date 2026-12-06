@@ -1,0 +1,1030 @@
+{
+ "fecha": "2026-12-06",
+ "dias": 14,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 61,
+  "motores": {
+   "yahoo": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "bing": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "handle:Gabriel Boric:gabrielboric",
+   "nicho": "izquierda",
+   "nombre": "Gabriel Boric",
+   "accion": "nueva",
+   "notas": [],
+   "instagram": {
+    "handle": "gabrielboric",
+    "nombre": "Gabriel Boric Font",
+    "seguidores": 2125368,
+    "publicaciones": 5044,
+    "ultima": "2026-12-04",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "handle:Carolina Tohá:carolina.toha",
+   "nicho": "izquierda",
+   "nombre": "Carolina Tohá",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "carolina.toha",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Camila Vallejo:camila_vallejo",
+   "nicho": "izquierda",
+   "nombre": "Camila Vallejo",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "camila_vallejo",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Camila Vallejo:camilavallejo",
+   "nicho": "izquierda",
+   "nombre": "Camila Vallejo",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "camilavallejo",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Carolina Tohá:carolinatoha",
+   "nicho": "izquierda",
+   "nombre": "Carolina Tohá",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "carolinatoha",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Jeannette Jara:jeannettejara",
+   "nicho": "izquierda",
+   "nombre": "Jeannette Jara",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "jeannettejara",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Jeannette Jara:jeannette.jara",
+   "nicho": "izquierda",
+   "nombre": "Jeannette Jara",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "jeannette.jara",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Jeannette Jara:jeannettejaraoficial",
+   "nicho": "izquierda",
+   "nombre": "Jeannette Jara",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "jeannettejaraoficial",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Daniel Jadue:danieljadue",
+   "nicho": "izquierda",
+   "nombre": "Daniel Jadue",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "danieljadue",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Daniel Jadue:jadue.daniel",
+   "nicho": "izquierda",
+   "nombre": "Daniel Jadue",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "jadue.daniel",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:José Antonio Kast:joseantoniokast",
+   "nicho": "derecha",
+   "nombre": "José Antonio Kast",
+   "accion": "nueva",
+   "notas": [],
+   "instagram": {
+    "handle": "joseantoniokast",
+    "nombre": "José Antonio Kast Rist",
+    "seguidores": 1110575,
+    "publicaciones": 2848,
+    "ultima": "2026-05-27",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-05-27",
+   "activa": false
+  },
+  {
+   "id": "handle:José Antonio Kast:jakast",
+   "nicho": "derecha",
+   "nombre": "José Antonio Kast",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "jakast",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Belén Mora:belenmora",
+   "nicho": "humor",
+   "nombre": "Belén Mora",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "belenmora",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Belén Mora:belen.mora",
+   "nicho": "humor",
+   "nombre": "Belén Mora",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "belen.mora",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Belén Mora:belenmoraoficial",
+   "nicho": "humor",
+   "nombre": "Belén Mora",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "belenmoraoficial",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Daniel Alcaíno:danielalcaino",
+   "nicho": "humor",
+   "nombre": "Daniel Alcaíno",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "danielalcaino",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Daniel Alcaíno:danielalcainoc",
+   "nicho": "humor",
+   "nombre": "Daniel Alcaíno",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "danielalcainoc",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Daniel Alcaíno:danielalcainocuevas",
+   "nicho": "humor",
+   "nombre": "Daniel Alcaíno",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "danielalcainocuevas",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Kike Morandé:kikemorande",
+   "nicho": "humor",
+   "nombre": "Kike Morandé",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "kikemorande",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Kike Morandé:kike.morande",
+   "nicho": "humor",
+   "nombre": "Kike Morandé",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "kike.morande",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Coca Guazzini:cocaguazzini",
+   "nicho": "humor",
+   "nombre": "Coca Guazzini",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cocaguazzini",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Coca Guazzini:coca.guazzini",
+   "nicho": "humor",
+   "nombre": "Coca Guazzini",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "coca.guazzini",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Jorge Alís:jorgealis",
+   "nicho": "humor",
+   "nombre": "Jorge Alís",
+   "accion": "nueva",
+   "notas": [],
+   "instagram": {
+    "handle": "jorgealis",
+    "nombre": "Jorge Alis",
+    "seguidores": 925389,
+    "publicaciones": 613,
+    "ultima": "2026-12-04",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "handle:Jorge Alís:jorgealisoficial",
+   "nicho": "humor",
+   "nombre": "Jorge Alís",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "jorgealisoficial",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Paloma Salas:palomasalas",
+   "nicho": "humor",
+   "nombre": "Paloma Salas",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "palomasalas",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Paloma Salas:palomasalascomedia",
+   "nicho": "humor",
+   "nombre": "Paloma Salas",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "palomasalascomedia",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Charly Badulaque:charlybadulaque",
+   "nicho": "humor",
+   "nombre": "Charly Badulaque",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "charlybadulaque",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Óscar Gangas:oscargangas",
+   "nicho": "humor",
+   "nombre": "Óscar Gangas",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "oscargangas",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Óscar Gangas:oscargangasoficial",
+   "nicho": "humor",
+   "nombre": "Óscar Gangas",
+   "accion": "nueva",
+   "notas": [],
+   "instagram": {
+    "handle": "oscargangasoficial",
+    "nombre": "Óscar Luis Gangas Suárez",
+    "seguidores": 1214,
+    "publicaciones": 14,
+    "ultima": "2025-08-24",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2025-08-24",
+   "activa": false
+  },
+  {
+   "id": "handle:Palta Meléndez:paltamelendez",
+   "nicho": "humor",
+   "nombre": "Palta Meléndez",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "paltamelendez",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Palta Meléndez:elpaltamelendez",
+   "nicho": "humor",
+   "nombre": "Palta Meléndez",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "elpaltamelendez",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Javiera Contador:javieracontador",
+   "nicho": "humor",
+   "nombre": "Javiera Contador",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "javieracontador",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Javiera Contador:javiera.contador",
+   "nicho": "humor",
+   "nombre": "Javiera Contador",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "javiera.contador",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Hermógenes con H:hermogenesconh",
+   "nicho": "humor",
+   "nombre": "Hermógenes con H",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "hermogenesconh",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Los Atletas de la Risa:losatletasdelarisa",
+   "nicho": "humor",
+   "nombre": "Los Atletas de la Risa",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "losatletasdelarisa",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Ernesto Belloni:ernestobellonioficial",
+   "nicho": "humor",
+   "nombre": "Ernesto Belloni",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ernestobellonioficial",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Ernesto Belloni:checopete",
+   "nicho": "humor",
+   "nombre": "Ernesto Belloni",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "checopete",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Paul Vásquez:paulvasquezoficial",
+   "nicho": "humor",
+   "nombre": "Paul Vásquez",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "paulvasquezoficial",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Paul Vásquez:elflacopaulvasquez_",
+   "nicho": "humor",
+   "nombre": "Paul Vásquez",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "elflacopaulvasquez_",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Luis Slimming:luis.slimming",
+   "nicho": "humor",
+   "nombre": "Luis Slimming",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "luis.slimming",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Luis Slimming:slimmingluis",
+   "nicho": "humor",
+   "nombre": "Luis Slimming",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "slimmingluis",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Iván Arenas:ivanarenasoficial",
+   "nicho": "humor",
+   "nombre": "Iván Arenas",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ivanarenasoficial",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Iván Arenas:profesorrossa",
+   "nicho": "humor",
+   "nombre": "Iván Arenas",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "profesorrossa",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Mauricio Palma:mauriciopalmacomedia",
+   "nicho": "humor",
+   "nombre": "Mauricio Palma",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "mauriciopalmacomedia",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Mauricio Palma:mauricio.palma",
+   "nicho": "humor",
+   "nombre": "Mauricio Palma",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "mauricio.palma",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Diócesis de San Bernardo:diocesisdesanbernardo",
+   "nicho": "fe",
+   "nombre": "Diócesis de San Bernardo",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "diocesisdesanbernardo",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Diócesis de San Bernardo:diocesissanbernardo",
+   "nicho": "fe",
+   "nombre": "Diócesis de San Bernardo",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "diocesissanbernardo",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Diócesis de Valparaíso:iglesiadevalparaiso",
+   "nicho": "fe",
+   "nombre": "Diócesis de Valparaíso",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "iglesiadevalparaiso",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Diócesis de Valparaíso:diocesisdevalparaiso",
+   "nicho": "fe",
+   "nombre": "Diócesis de Valparaíso",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "diocesisdevalparaiso",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Diócesis de Copiapó:diocesisdecopiapo",
+   "nicho": "fe",
+   "nombre": "Diócesis de Copiapó",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "diocesisdecopiapo",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Diócesis de Copiapó:obispadodecopiapo",
+   "nicho": "fe",
+   "nombre": "Diócesis de Copiapó",
+   "accion": "nueva",
+   "notas": [],
+   "instagram": {
+    "handle": "obispadodecopiapo",
+    "nombre": "Doris Obispado de Copiapó",
+    "seguidores": 609,
+    "publicaciones": 619,
+    "ultima": "2026-10-31",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "ultima": "2026-10-31",
+   "activa": false
+  },
+  {
+   "id": "handle:Visión Mundial Chile:visionmundialchile",
+   "nicho": "fe",
+   "nombre": "Visión Mundial Chile",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "visionmundialchile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Visión Mundial Chile:worldvisionchile",
+   "nicho": "fe",
+   "nombre": "Visión Mundial Chile",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "worldvisionchile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Catedral Evangélica de Chile:catedralevangelicadechile",
+   "nicho": "fe",
+   "nombre": "Catedral Evangélica de Chile",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "catedralevangelicadechile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Catedral Evangélica de Chile:catedralevangelica",
+   "nicho": "fe",
+   "nombre": "Catedral Evangélica de Chile",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "catedralevangelica",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Diócesis de Iquique:diocesisdeiquique",
+   "nicho": "fe",
+   "nombre": "Diócesis de Iquique",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "diocesisdeiquique",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Diócesis de Iquique:iglesiadeiquique",
+   "nicho": "fe",
+   "nombre": "Diócesis de Iquique",
+   "accion": "nueva",
+   "notas": [],
+   "instagram": {
+    "handle": "iglesiadeiquique",
+    "nombre": "Iglesia de Iquique",
+    "seguidores": 4284,
+    "publicaciones": 3294,
+    "ultima": "2026-12-06",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-06",
+   "activa": true
+  },
+  {
+   "id": "handle:Diócesis de Antofagasta:arzobispadoantofagasta",
+   "nicho": "fe",
+   "nombre": "Diócesis de Antofagasta",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "arzobispadoantofagasta",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Diócesis de Antofagasta:iglesiadeantofagasta",
+   "nicho": "fe",
+   "nombre": "Diócesis de Antofagasta",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "iglesiadeantofagasta",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Iglesia Metodista Pentecostal:imp_chile",
+   "nicho": "fe",
+   "nombre": "Iglesia Metodista Pentecostal",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "imp_chile",
+     "nombre": "International Medical Products S.A.",
+     "seguidores": 881,
+     "publicaciones": 270,
+     "ultima": "2026-12-03",
+     "origen": "planilla",
+     "parecido": 0.0
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Iglesia Metodista Pentecostal:iglesiametodistapentecostal",
+   "nicho": "fe",
+   "nombre": "Iglesia Metodista Pentecostal",
+   "accion": "nueva",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "iglesiametodistapentecostal",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  }
+ ]
+}
