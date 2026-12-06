@@ -1,0 +1,2673 @@
+{
+ "fecha": "2026-12-06",
+ "dias": 14,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 70,
+  "motores": {
+   "yahoo": {
+    "ok": 3,
+    "vacio": 4,
+    "bloqueado": true
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "bing": {
+    "ok": 1,
+    "vacio": 4,
+    "bloqueado": true
+   },
+   "ddg": {
+    "ok": 19,
+    "vacio": 0,
+    "bloqueado": true
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "fix:Bancada UDI Diputados",
+   "nicho": "derecha",
+   "nombre": "Bancada UDI Diputados",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Bancada RN Diputados",
+   "nicho": "derecha",
+   "nombre": "Bancada RN Diputados",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Fridays for Future Chile",
+   "nicho": "ambientalismo",
+   "nombre": "Fridays for Future Chile",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "fridaysforfuturechile",
+    "nombre": "Viernes Por El Futuro Chile",
+    "seguidores": 27084,
+    "publicaciones": 563,
+    "ultima": "2025-08-06",
+    "origen": "planilla",
+    "parecido": 0.67
+   },
+   "ultima": "2025-08-06",
+   "activa": false
+  },
+  {
+   "id": "fix:Bancada Evópoli",
+   "nicho": "derecha",
+   "nombre": "Bancada Evópoli",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "bancadaevopoli",
+    "nombre": "Evolución Política | Bancada",
+    "seguidores": 2161,
+    "publicaciones": 1013,
+    "ultima": "2026-01-27",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-01-27",
+   "activa": false
+  },
+  {
+   "id": "fix:Jóvenes Evópoli",
+   "nicho": "derecha",
+   "nombre": "Jóvenes Evópoli",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "jevopoli",
+    "nombre": "Juventud Evopoli",
+    "seguidores": 741,
+    "publicaciones": 157,
+    "ultima": "2026-11-26",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-11-26",
+   "activa": true
+  },
+  {
+   "id": "nueva:José Antonio Kast",
+   "nicho": "derecha",
+   "nombre": "José Antonio Kast",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q5937916",
+     "label": "José Antonio Kast",
+     "desc": "presidente de Chile desde 2026"
+    },
+    {
+     "qid": "Q136820458",
+     "label": "José Antonio Kast Adriasola",
+     "desc": "abogado y político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "joseantoniokast",
+    "nombre": "José Antonio Kast Rist",
+    "seguidores": 1110585,
+    "publicaciones": 2848,
+    "ultima": "2026-05-27",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UCGLRRRKMp4K1AKJabf8OeEg",
+    "cid": "UCGLRRRKMp4K1AKJabf8OeEg",
+    "titulo": "José Antonio Kast",
+    "ultima": "2026-03-12"
+   },
+   "ultima": "2026-05-27",
+   "activa": false
+  },
+  {
+   "id": "fix:Bancada Republicana",
+   "nicho": "derecha",
+   "nombre": "Bancada Republicana",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "bancadarepublicanacorevalpo",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Johannes Kaiser",
+   "nicho": "derecha",
+   "nombre": "Johannes Kaiser",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "joukaiser",
+    "nombre": "Johannes Kaiser",
+    "seguidores": 319179,
+    "publicaciones": 2211,
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Rodolfo Carter",
+   "nicho": "derecha",
+   "nombre": "Rodolfo Carter",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q17155059",
+     "label": "Rodolfo Carter",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "rodolfocarterfernandez",
+    "nombre": "Rodolfo Carter",
+    "seguidores": 151804,
+    "publicaciones": 2253,
+    "ultima": "2026-11-25",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-25",
+   "activa": true
+  },
+  {
+   "id": "nueva:Evelyn Matthei",
+   "nicho": "derecha",
+   "nombre": "Evelyn Matthei",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q8846905",
+     "label": "Evelyn Matthei",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [
+    "sitio evelynmatthei.cl (wikidata): ConnectionError"
+   ],
+   "instagram": {
+    "handle": "evelynmatthei",
+    "nombre": "Evelyn Matthei Fornet",
+    "seguidores": 784948,
+    "publicaciones": 7592,
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Teresa Marinovic",
+   "nicho": "derecha",
+   "nombre": "Teresa Marinovic",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q106900657",
+     "label": "Teresa Marinovic",
+     "desc": "Columnista"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "teremarinovic",
+    "nombre": "Tere Marinovic",
+    "seguidores": 155830,
+    "publicaciones": 841,
+    "ultima": "2026-09-09",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-09-09",
+   "activa": false
+  },
+  {
+   "id": "nueva:Gloria Hutt",
+   "nicho": "derecha",
+   "nombre": "Gloria Hutt",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q5881260",
+     "label": "Gloria Hutt",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "gloria.hutt",
+    "nombre": "Gloria Hutt Hesse",
+    "seguidores": 20850,
+    "publicaciones": 999,
+    "ultima": "2026-11-14",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-14",
+   "activa": false
+  },
+  {
+   "id": "nueva4:Gonzalo de la Carrera",
+   "nicho": "derecha",
+   "nombre": "Gonzalo de la Carrera",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q109891959",
+     "label": "Gonzalo de la Carrera",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "gonzalodelacarrera",
+    "nombre": "Gonzalo de La Carrera",
+    "seguidores": 38031,
+    "publicaciones": 1108,
+    "ultima": "2026-01-01",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-01-01",
+   "activa": false
+  },
+  {
+   "id": "fix:Chilevisión Humor (Sin Filtros, etc.)",
+   "nicho": "humor",
+   "nombre": "Chilevisión Humor (Sin Filtros, etc.)",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Arturo Squella",
+   "nicho": "derecha",
+   "nombre": "Arturo Squella",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "arturosquella",
+    "nombre": "Arturo Squella",
+    "seguidores": 21225,
+    "publicaciones": 980,
+    "ultima": "2026-12-02",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-02",
+   "activa": true
+  },
+  {
+   "id": "fix:Paul Vásquez (El Flaco)",
+   "nicho": "humor",
+   "nombre": "Paul Vásquez (El Flaco)",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Juan Antonio Coloma",
+   "nicho": "derecha",
+   "nombre": "Juan Antonio Coloma",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q5947246",
+     "label": "Juan Antonio Coloma",
+     "desc": "político chileno"
+    },
+    {
+     "qid": "Q16295677",
+     "label": "Juan Antonio Coloma Álamos",
+     "desc": "abogado y político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "juanantoniocoloma",
+    "nombre": "Juan Antonio Coloma Alamos",
+    "seguidores": 17723,
+    "publicaciones": 2535,
+    "ultima": "2026-09-26",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-09-26",
+   "activa": false
+  },
+  {
+   "id": "nueva4:Iván Poduje",
+   "nicho": "derecha",
+   "nombre": "Iván Poduje",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q127672419",
+     "label": "Iván Poduje",
+     "desc": "arquitecto, académico y político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "ipoduje",
+    "nombre": "Ivan Poduje",
+    "seguidores": 309828,
+    "publicaciones": 5974,
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "fix:Chilememeo",
+   "nicho": "humor",
+   "nombre": "Chilememeo",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "chilememeo",
+    "nombre": "CHILEMEMEO😝🐲",
+    "seguidores": 107531,
+    "publicaciones": 6136,
+    "ultima": "2026-05-20",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-05-20",
+   "activa": false
+  },
+  {
+   "id": "fix:Club de la Comedia",
+   "nicho": "humor",
+   "nombre": "Club de la Comedia",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "cludelacomedia",
+    "nombre": "Club de la Comedia",
+    "seguidores": 710,
+    "publicaciones": 33,
+    "ultima": "2019-11-29",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2019-11-29",
+   "activa": false
+  },
+  {
+   "id": "fix:Ernesto Belloni (Che Copete)",
+   "nicho": "humor",
+   "nombre": "Ernesto Belloni (Che Copete)",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "belloniernesto",
+    "nombre": "Ernesto Belloni Allendes",
+    "seguidores": 122636,
+    "publicaciones": 382,
+    "ultima": "2026-10-02",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "ultima": "2026-10-02",
+   "activa": false
+  },
+  {
+   "id": "fix:Natalia Valdebenito",
+   "nicho": "humor",
+   "nombre": "Natalia Valdebenito",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q6038528",
+     "label": "Natalia Valdebenito",
+     "desc": "Actriz chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "nataliavaldebenito_",
+    "nombre": "NATALIA VALDEBENITO",
+    "seguidores": 1627,
+    "publicaciones": 42,
+    "ultima": "2026-08-18",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-08-18",
+   "activa": false
+  },
+  {
+   "id": "fix:Javiera Contador",
+   "nicho": "humor",
+   "nombre": "Javiera Contador",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q441727",
+     "label": "Javiera Contador",
+     "desc": "actriz, presentadora, locutora y comediante chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "javiera_contador",
+    "nombre": "Javi Contador Valenzuela",
+    "seguidores": 1218583,
+    "publicaciones": 3137,
+    "ultima": "2026-11-19",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-19",
+   "activa": false
+  },
+  {
+   "id": "fix:Coco Legrand",
+   "nicho": "humor",
+   "nombre": "Coco Legrand",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q5775955",
+     "label": "Coco Legrand",
+     "desc": "humorista y actor chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "cocolegrandoficial",
+    "nombre": "Coco Legrand",
+    "seguidores": 81756,
+    "publicaciones": 35,
+    "ultima": "2023-02-20",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2023-02-20",
+   "activa": false
+  },
+  {
+   "id": "fix:Jani Dueñas",
+   "nicho": "humor",
+   "nombre": "Jani Dueñas",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q2883305",
+     "label": "Alejandra Dueñas",
+     "desc": "actriz, locutora y comediante chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "lajanidu",
+    "nombre": "𝖩𝖺𝗇𝗂",
+    "seguidores": 184636,
+    "publicaciones": 47,
+    "ultima": "2026-11-11",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "ultima": "2026-11-11",
+   "activa": false
+  },
+  {
+   "id": "nueva4:Ruth Hurtado",
+   "nicho": "derecha",
+   "nombre": "Ruth Hurtado",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q108435591",
+     "label": "Ruth Hurtado",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ruthconstituyente",
+     "error": "110: Invalid user id",
+     "origen": "wikidata"
+    },
+    {
+     "handle": "hurtado.ruth",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "ruth_hurtado__",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Dinamita Show",
+   "nicho": "humor",
+   "nombre": "Dinamita Show",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q5807303",
+     "label": "Dinamita Show",
+     "desc": "dúo humorístico Chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "dinamita_show_homenaje",
+    "nombre": "Dinamita show Homenaje",
+    "seguidores": 163011,
+    "publicaciones": 128,
+    "ultima": "2026-05-24",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-05-24",
+   "activa": false
+  },
+  {
+   "id": "fix:Chile Memes",
+   "nicho": "humor",
+   "nombre": "Chile Memes",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "memesaldia.chile",
+    "nombre": "Memes Al Día Chile",
+    "seguidores": 66763,
+    "publicaciones": 6047,
+    "ultima": "2026-12-03",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "fix:Momos Chilenos",
+   "nicho": "humor",
+   "nombre": "Momos Chilenos",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "momos_chilenoos",
+    "nombre": "MOMOS CHILENOS 🇨🇱 KPOP",
+    "seguidores": 46,
+    "publicaciones": 27,
+    "ultima": "2019-11-18",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2019-11-18",
+   "activa": false
+  },
+  {
+   "id": "fix:Conce Memes",
+   "nicho": "humor",
+   "nombre": "Conce Memes",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "conce_memes",
+    "nombre": "CONCE MEMES",
+    "seguidores": 82,
+    "publicaciones": 33,
+    "ultima": "2016-11-17",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2016-11-17",
+   "activa": false
+  },
+  {
+   "id": "fix:Luis Slimming",
+   "nicho": "humor",
+   "nombre": "Luis Slimming",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q123974179",
+     "label": "Luis Slimming",
+     "desc": "comediante chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "lslimming",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "luisslimming",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Talca Memes",
+   "nicho": "humor",
+   "nombre": "Talca Memes",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Temuco Memes",
+   "nicho": "humor",
+   "nombre": "Temuco Memes",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "memestemuco3",
+    "nombre": "Memes temuco",
+    "seguidores": 41,
+    "publicaciones": 21,
+    "ultima": "2019-10-23",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2019-10-23",
+   "activa": false
+  },
+  {
+   "id": "fix:Valdivia Memes",
+   "nicho": "humor",
+   "nombre": "Valdivia Memes",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "valdiviamemes2.0",
+    "nombre": "valdiviamemes",
+    "seguidores": 22945,
+    "publicaciones": 274,
+    "ultima": "2024-08-03",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2024-08-03",
+   "activa": false
+  },
+  {
+   "id": "fix:Rancagua Memes",
+   "nicho": "humor",
+   "nombre": "Rancagua Memes",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "memes_rancaguaa",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Copiapó Memes",
+   "nicho": "humor",
+   "nombre": "Copiapó Memes",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Radio Pudahuel Humor (La Mañana de Pudahuel)",
+   "nicho": "humor",
+   "nombre": "Radio Pudahuel Humor (La Mañana de Pudahuel)",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Kramer Humor YouTube",
+   "nicho": "humor",
+   "nombre": "Kramer Humor YouTube",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Daniel Alcaíno",
+   "nicho": "humor",
+   "nombre": "Daniel Alcaíno",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q5216381",
+     "label": "Daniel Alcaíno",
+     "desc": "actor y comediante chileno"
+    }
+   ],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Rodrigo Villegas",
+   "nicho": "humor",
+   "nombre": "Rodrigo Villegas",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Chiqui Aguayo",
+   "nicho": "humor",
+   "nombre": "Chiqui Aguayo",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q108839559",
+     "label": "Chiqui Aguayo",
+     "desc": "actriz y comediante chilena"
+    }
+   ],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Belén Mora",
+   "nicho": "humor",
+   "nombre": "Belén Mora",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Los Atletas de la Risa",
+   "nicho": "humor",
+   "nombre": "Los Atletas de la Risa",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Iván Arenas",
+   "nicho": "humor",
+   "nombre": "Iván Arenas",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Nicolás Copano",
+   "nicho": "humor",
+   "nombre": "Nicolás Copano",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Mauricio Palma",
+   "nicho": "humor",
+   "nombre": "Mauricio Palma",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Hermógenes con H",
+   "nicho": "humor",
+   "nombre": "Hermógenes con H",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Coca Guazzini",
+   "nicho": "humor",
+   "nombre": "Coca Guazzini",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Kike Morandé",
+   "nicho": "humor",
+   "nombre": "Kike Morandé",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Diego Urrutia",
+   "nicho": "humor",
+   "nombre": "Diego Urrutia",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Jorge Alís",
+   "nicho": "humor",
+   "nombre": "Jorge Alís",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Gonzalo Valenzuela comediante",
+   "nicho": "humor",
+   "nombre": "Gonzalo Valenzuela comediante",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Paloma Salas",
+   "nicho": "humor",
+   "nombre": "Paloma Salas",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Chilensis memes",
+   "nicho": "humor",
+   "nombre": "Chilensis memes",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Memes de Chile",
+   "nicho": "humor",
+   "nombre": "Memes de Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:El Chileno Promedio",
+   "nicho": "humor",
+   "nombre": "El Chileno Promedio",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Weones Chilenos",
+   "nicho": "humor",
+   "nombre": "Weones Chilenos",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Iquique Memes",
+   "nicho": "humor",
+   "nombre": "Iquique Memes",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "memes_de_iquique",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "iquiquefandom",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Memes de La Serena",
+   "nicho": "humor",
+   "nombre": "Memes de La Serena",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "memess_la_serena",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "weas_serena",
+    "nombre": "SUBIMOS PURAS WEAS",
+    "seguidores": 178,
+    "publicaciones": 3,
+    "ultima": "2026-10-12",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-10-12",
+   "activa": false
+  },
+  {
+   "id": "nueva:Daniel Alcaíno Yerko Puchento",
+   "nicho": "humor",
+   "nombre": "Daniel Alcaíno Yerko Puchento",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Arica Memes",
+   "nicho": "humor",
+   "nombre": "Arica Memes",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "arica.memes",
+    "nombre": "Memes Arica Sigueme!",
+    "seguidores": 13815,
+    "publicaciones": 1486,
+    "ultima": "2026-08-13",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-08-13",
+   "activa": false
+  },
+  {
+   "id": "nueva:Bigote Arrocet",
+   "nicho": "humor",
+   "nombre": "Bigote Arrocet",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "bigote_arrocet",
+    "nombre": "𝙀𝙙𝙢𝙪𝙣𝙙𝙤 𝘼𝙧𝙧𝙤𝙘𝙚𝙩 𝙫𝙤𝙣 𝙇𝙤𝙝𝙨𝙚",
+    "seguidores": 35,
+    "publicaciones": 0,
+    "ultima": null,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Belén Mora actriz",
+   "nicho": "humor",
+   "nombre": "Belén Mora actriz",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Chillán Memes",
+   "nicho": "humor",
+   "nombre": "Chillán Memes",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "memes_chillan_oficial",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "dankchileanmemes",
+    "nombre": "DankChileanMemes",
+    "seguidores": 107980,
+    "publicaciones": 3950,
+    "ultima": "2025-10-10",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2025-10-10",
+   "activa": false
+  },
+  {
+   "id": "nueva:Rodrigo Muñoz comediante",
+   "nicho": "humor",
+   "nombre": "Rodrigo Muñoz comediante",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Rodrigo Salinas",
+   "nicho": "humor",
+   "nombre": "Rodrigo Salinas",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q6110802",
+     "label": "Rodrigo Salinas (dibujante)",
+     "desc": "guionista, dibujante y comediante chileno"
+    },
+    {
+     "qid": "Q18127720",
+     "label": "Rodrigo Alonso Salinas Muñoz",
+     "desc": "balonmanista chileno (n. 1989)"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "rodrisalinas9",
+    "nombre": "Rodrigo Salinas",
+    "seguidores": 19141,
+    "publicaciones": 339,
+    "ultima": "2026-11-07",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-07",
+   "activa": false
+  },
+  {
+   "id": "nueva:El Bananero",
+   "nicho": "humor",
+   "nombre": "El Bananero",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "elbananerosoyio_",
+    "nombre": "EL BANANERO",
+    "seguidores": 469793,
+    "publicaciones": 181,
+    "ultima": "2026-10-05",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-10-05",
+   "activa": false
+  },
+  {
+   "id": "fix:Punta Arenas Memes",
+   "nicho": "humor",
+   "nombre": "Punta Arenas Memes",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "punta.arenas_",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "puntaarenaschile",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "visitapuntaarenas",
+    "nombre": "Visita Punta Arenas",
+    "seguidores": 10516,
+    "publicaciones": 738,
+    "ultima": "2024-06-16",
+    "origen": "buscador",
+    "parecido": 0.67
+   },
+   "ultima": "2024-06-16",
+   "activa": false
+  },
+  {
+   "id": "nueva4:Charly Badulaque",
+   "nicho": "humor",
+   "nombre": "Charly Badulaque",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Óscar Gangas",
+   "nicho": "humor",
+   "nombre": "Óscar Gangas",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q6174793",
+     "label": "Óscar Gangas",
+     "desc": "humorista chileno"
+    }
+   ],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Palta Meléndez",
+   "nicho": "humor",
+   "nombre": "Palta Meléndez",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q23681190",
+     "label": "Palta Meléndez",
+     "desc": "actor, comediante e imitador chileno"
+    }
+   ],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Coté Evans",
+   "nicho": "humor",
+   "nombre": "Coté Evans",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Bancada PS Diputados",
+   "nicho": "izquierda",
+   "nombre": "Bancada PS Diputados",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Bancada Comunista",
+   "nicho": "izquierda",
+   "nombre": "Bancada Comunista",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Bancada Frente Amplio",
+   "nicho": "izquierda",
+   "nombre": "Bancada Frente Amplio",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Gabriel Boric",
+   "nicho": "izquierda",
+   "nombre": "Gabriel Boric",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Camila Vallejo",
+   "nicho": "izquierda",
+   "nombre": "Camila Vallejo",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Jeannette Jara",
+   "nicho": "izquierda",
+   "nombre": "Jeannette Jara",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Daniel Jadue",
+   "nicho": "izquierda",
+   "nombre": "Daniel Jadue",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Carolina Tohá",
+   "nicho": "izquierda",
+   "nombre": "Carolina Tohá",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Ernesto Belloni",
+   "nicho": "humor",
+   "nombre": "Ernesto Belloni",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q5836787",
+     "label": "Ernesto Belloni",
+     "desc": "actor y comediante chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "belloniernesto",
+    "nombre": "Ernesto Belloni Allendes",
+    "seguidores": 122636,
+    "publicaciones": 382,
+    "ultima": "2026-10-02",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-10-02",
+   "activa": false
+  },
+  {
+   "id": "nueva:Sinergia humor",
+   "nicho": "humor",
+   "nombre": "Sinergia humor",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "sinergiacomunidadok",
+    "nombre": "Sinergia comunidad",
+    "seguidores": 386,
+    "publicaciones": 11,
+    "ultima": "2026-07-21",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "ultima": "2026-07-21",
+   "activa": false
+  },
+  {
+   "id": "nueva:Toto Acuña",
+   "nicho": "humor",
+   "nombre": "Toto Acuña",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "totoacunaoficial",
+    "nombre": "Francisco Acuña",
+    "seguidores": 263711,
+    "publicaciones": 633,
+    "ultima": "2026-11-03",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-03",
+   "activa": false
+  },
+  {
+   "id": "nueva:Fabián Ibarra comediante",
+   "nicho": "humor",
+   "nombre": "Fabián Ibarra comediante",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "fabianibarra12",
+    "nombre": "Fabian Ibarra",
+    "seguidores": 258,
+    "publicaciones": 107,
+    "ultima": "2026-10-20",
+    "origen": "planilla",
+    "parecido": 0.67
+   },
+   "ultima": "2026-10-20",
+   "activa": false
+  },
+  {
+   "id": "fix:Juventud UDI",
+   "nicho": "jovenes",
+   "nombre": "Juventud UDI",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Teresa Paneque",
+   "nicho": "humor",
+   "nombre": "Teresa Paneque",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q108163971",
+     "label": "Teresa Paneque",
+     "desc": "astrónoma y divulgadora científica chilena"
+    }
+   ],
+   "web": {
+    "dominio": "terepaneque.com",
+    "responde": true,
+    "final": "https://terepaneque.com/",
+    "titulo": "Teresa Paneque -",
+    "site_name": "Teresa Paneque",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "fecha_por": "sitemap",
+    "ultima": "2025-11-18",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "terepaneque",
+    "nombre": "Teresa Paneque",
+    "seguidores": 687020,
+    "publicaciones": 633,
+    "ultima": "2026-11-29",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-29",
+   "activa": true
+  },
+  {
+   "id": "fix:Cris MJ",
+   "nicho": "jovenes",
+   "nombre": "Cris MJ",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "cris_emejota",
+    "nombre": "Cris MJ",
+    "seguidores": 4890096,
+    "publicaciones": 72,
+    "ultima": "2026-09-24",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-09-24",
+   "activa": false
+  },
+  {
+   "id": "fix:Pailita",
+   "nicho": "jovenes",
+   "nombre": "Pailita",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "pailita.k7k",
+    "nombre": "P A I L I T A",
+    "seguidores": 2843615,
+    "publicaciones": 146,
+    "ultima": "2026-11-17",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@Pailita",
+    "cid": "UC_AaW-8P0L5LdiESe0fUIAQ",
+    "titulo": "pailita",
+    "ultima": "2008-12-05"
+   },
+   "ultima": "2026-11-17",
+   "activa": false
+  },
+  {
+   "id": "fix:Young Cister",
+   "nicho": "jovenes",
+   "nombre": "Young Cister",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q116698532",
+     "label": "Young Cister",
+     "desc": "cantante chileno"
+    }
+   ],
+   "notas": [
+    "sitio youngcistermerch.com (wikidata): ConnectionError"
+   ],
+   "instagram": {
+    "handle": "youngcister",
+    "nombre": "",
+    "seguidores": 899063,
+    "publicaciones": 13,
+    "ultima": "2026-10-05",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@YoungCister",
+    "cid": "UCvrpp10ovMg3sIYC29oWEWQ",
+    "titulo": "LOS 4F",
+    "ultima": "2024-09-24"
+   },
+   "ultima": "2026-10-05",
+   "activa": false
+  },
+  {
+   "id": "nueva:Gino Mella",
+   "nicho": "jovenes",
+   "nombre": "Gino Mella",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Ankatu Alquinta",
+   "nicho": "jovenes",
+   "nombre": "Ankatu Alquinta",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q5696190",
+     "label": "Ankatu Alquinta",
+     "desc": "músico chileno"
+    }
+   ],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Mora Lucay",
+   "nicho": "jovenes",
+   "nombre": "Mora Lucay",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Movimiento Gremial UC",
+   "nicho": "jovenes",
+   "nombre": "Movimiento Gremial UC",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "movimientogremialuc",
+    "nombre": "Movimiento Gremial UC",
+    "seguidores": 16657,
+    "publicaciones": 1198,
+    "ultima": "2026-10-30",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-10-30",
+   "activa": false
+  },
+  {
+   "id": "nueva:Kidd Voodoo",
+   "nicho": "jovenes",
+   "nombre": "Kidd Voodoo",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q131388088",
+     "label": "Kidd Voodoo",
+     "desc": "cantante chileno"
+    }
+   ],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Standly",
+   "nicho": "jovenes",
+   "nombre": "Standly",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Julianno Sosa",
+   "nicho": "jovenes",
+   "nombre": "Julianno Sosa",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Harry Nach",
+   "nicho": "jovenes",
+   "nombre": "Harry Nach",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Easykid",
+   "nicho": "jovenes",
+   "nombre": "Easykid",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Denise Rosenthal",
+   "nicho": "jovenes",
+   "nombre": "Denise Rosenthal",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Francisca Valenzuela",
+   "nicho": "jovenes",
+   "nombre": "Francisca Valenzuela",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Tomasa del Real",
+   "nicho": "jovenes",
+   "nombre": "Tomasa del Real",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Bayron Fire",
+   "nicho": "jovenes",
+   "nombre": "Bayron Fire",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Akriila",
+   "nicho": "jovenes",
+   "nombre": "Akriila",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Jóvenes RN",
+   "nicho": "jovenes",
+   "nombre": "Jóvenes RN",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "jovenes_rn_cuu",
+    "nombre": "JÓVENES REGIÓN NORTE CUU",
+    "seguidores": 222,
+    "publicaciones": 40,
+    "ultima": "2024-05-02",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2024-05-02",
+   "activa": false
+  },
+  {
+   "id": "fix:Juventud Frente Amplio",
+   "nicho": "jovenes",
+   "nombre": "Juventud Frente Amplio",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "jfrenteamplio",
+    "nombre": "Jóvenes FA",
+    "seguidores": 14064,
+    "publicaciones": 551,
+    "ultima": "2026-11-02",
+    "origen": "planilla",
+    "parecido": 0.67
+   },
+   "ultima": "2026-11-02",
+   "activa": false
+  },
+  {
+   "id": "nueva:Pablo Chill-E",
+   "nicho": "jovenes",
+   "nombre": "Pablo Chill-E",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q112605782",
+     "label": "Pablo Chill-E",
+     "desc": "cantante chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "shishibosspaulito",
+    "nombre": "Pablo Chill-E $$G",
+    "seguidores": 2506141,
+    "publicaciones": 55,
+    "ultima": "2026-11-30",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-30",
+   "activa": true
+  },
+  {
+   "id": "nueva:Paloma Mami",
+   "nicho": "jovenes",
+   "nombre": "Paloma Mami",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q59752656",
+     "label": "Paloma Mami",
+     "desc": "cantante chilenaestadounidense"
+    }
+   ],
+   "web": {
+    "dominio": "palomamamimusic.com",
+    "responde": true,
+    "final": "https://www.palomamamimusic.com/",
+    "titulo": "Home - Paloma Mami",
+    "site_name": "Paloma Mami",
+    "ig_enlazados": [
+     "palomamami"
+    ],
+    "yt_enlazados": [
+     "channel/UC8g9gvSOKzrTDP9XPB8Mblg",
+     "channel/UCbvFKOlVJY__Gu0H2fre4ww"
+    ],
+    "rss": "https://www.palomamamimusic.com/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2025-11-04",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "palomamami",
+    "nombre": "Paloma Mami",
+    "seguidores": 4572754,
+    "publicaciones": 49,
+    "ultima": "2026-11-12",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UC8g9gvSOKzrTDP9XPB8Mblg",
+    "cid": "UC8g9gvSOKzrTDP9XPB8Mblg",
+    "titulo": "Paloma Mami",
+    "ultima": "2026-06-26"
+   },
+   "ultima": "2026-11-12",
+   "activa": false
+  },
+  {
+   "id": "nueva:Mundo Mascota Chile",
+   "nicho": "mascotas",
+   "nombre": "Mundo Mascota Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Gatos Chile",
+   "nicho": "mascotas",
+   "nombre": "Gatos Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Corporación Selk'nam Chile",
+   "nicho": "pueblos",
+   "nombre": "Corporación Selk'nam Chile",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:DrefQuila",
+   "nicho": "jovenes",
+   "nombre": "DrefQuila",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q59152236",
+     "label": "DrefQuila",
+     "desc": "cantante chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "dref_kun",
+    "nombre": "DrefQuila",
+    "seguidores": 641148,
+    "publicaciones": 125,
+    "ultima": "2026-12-05",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UCCJ0kCaWlCtL6fSaPDr2-_A",
+    "cid": "UCCJ0kCaWlCtL6fSaPDr2-_A",
+    "titulo": "DrefQuila",
+    "ultima": "2026-11-27"
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "fix:Kimeltuwe YouTube",
+   "nicho": "pueblos",
+   "nombre": "Kimeltuwe YouTube",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Iglesia Anglicana de Chile",
+   "nicho": "fe",
+   "nombre": "Iglesia Anglicana de Chile",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q59838856",
+     "label": "Iglesia Anglicana de Chile",
+     "desc": "Provincia eclesiástica de la Comunión Anglicana"
+    }
+   ],
+   "notas": [
+    "sitio iach.cl (wikidata): no coincide el nombre: iach.cl – sitio web"
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Iglesia Evangélica Luterana en Chile",
+   "nicho": "fe",
+   "nombre": "Iglesia Evangélica Luterana en Chile",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q19595546",
+     "label": "Iglesia Evangélica Luterana en Chile",
+     "desc": ""
+    }
+   ],
+   "web": {
+    "dominio": "ielch.cl",
+    "responde": true,
+    "final": "https://ielch.cl/cgi-sys/suspendedpage.cgi",
+    "titulo": "Servicio Suspendido",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": null,
+    "origen": "planilla",
+    "parecido": 0.0
+   },
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Universidad Católica Silva Henríquez",
+   "nicho": "fe",
+   "nombre": "Universidad Católica Silva Henríquez",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q6156390",
+     "label": "Universidad Católica Silva Henríquez",
+     "desc": "universidad en Chile"
+    }
+   ],
+   "notas": [
+    "sitio ww3.ucsh.cl (wikidata): ConnectionError"
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Nuevo Tiempo Chile",
+   "nicho": "fe",
+   "nombre": "Nuevo Tiempo Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Patitas Amigas",
+   "nicho": "mascotas",
+   "nombre": "Patitas Amigas",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "patitasamigas",
+    "nombre": "PatitasAmigas",
+    "seguidores": 253,
+    "publicaciones": 96,
+    "ultima": "2021-03-25",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2021-03-25",
+   "activa": false
+  },
+  {
+   "id": "nueva:Arzobispado de Puerto Montt",
+   "nicho": "fe",
+   "nombre": "Arzobispado de Puerto Montt",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Diócesis de Antofagasta",
+   "nicho": "fe",
+   "nombre": "Diócesis de Antofagasta",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Diócesis de Iquique",
+   "nicho": "fe",
+   "nombre": "Diócesis de Iquique",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Vicariato de Aysén",
+   "nicho": "fe",
+   "nombre": "Vicariato de Aysén",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Fundación Cristo Vive",
+   "nicho": "fe",
+   "nombre": "Fundación Cristo Vive",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Iglesia Evangélica Pentecostal de Chile",
+   "nicho": "fe",
+   "nombre": "Iglesia Evangélica Pentecostal de Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Centro Islámico de Chile",
+   "nicho": "fe",
+   "nombre": "Centro Islámico de Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Soka Gakkai Chile",
+   "nicho": "fe",
+   "nombre": "Soka Gakkai Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Pastoral UC",
+   "nicho": "fe",
+   "nombre": "Pastoral UC",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Iglesia de Jesucristo de los Santos de los Últimos Días en Chile",
+   "nicho": "fe",
+   "nombre": "Iglesia de Jesucristo de los Santos de los Últimos Días en Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Fundación Huellas Chile",
+   "nicho": "mascotas",
+   "nombre": "Fundación Huellas Chile",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "fundacion.huellaschile",
+    "nombre": "Fundación Huellas Chile",
+    "seguidores": 936,
+    "publicaciones": 225,
+    "ultima": "2026-10-19",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-10-19",
+   "activa": false
+  },
+  {
+   "id": "nueva:Iglesia Metodista de Chile",
+   "nicho": "fe",
+   "nombre": "Iglesia Metodista de Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Diócesis de San Bernardo",
+   "nicho": "fe",
+   "nombre": "Diócesis de San Bernardo",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Diócesis de Valparaíso",
+   "nicho": "fe",
+   "nombre": "Diócesis de Valparaíso",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Diócesis de Copiapó",
+   "nicho": "fe",
+   "nombre": "Diócesis de Copiapó",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Catedral Evangélica de Chile",
+   "nicho": "fe",
+   "nombre": "Catedral Evangélica de Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Visión Mundial Chile",
+   "nicho": "fe",
+   "nombre": "Visión Mundial Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Unión Bautista de Chile",
+   "nicho": "fe",
+   "nombre": "Unión Bautista de Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Iglesia Metodista Pentecostal",
+   "nicho": "fe",
+   "nombre": "Iglesia Metodista Pentecostal",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Diócesis de Rancagua",
+   "nicho": "fe",
+   "nombre": "Diócesis de Rancagua",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Partido Social Cristiano",
+   "nicho": "derecha",
+   "nombre": "Partido Social Cristiano",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Demócratas Chile",
+   "nicho": "derecha",
+   "nombre": "Demócratas Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Amarillos por Chile",
+   "nicho": "derecha",
+   "nombre": "Amarillos por Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Bancada Republicana",
+   "nicho": "derecha",
+   "nombre": "Bancada Republicana",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Diputados UDI",
+   "nicho": "derecha",
+   "nombre": "Diputados UDI",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Diputados RN",
+   "nicho": "derecha",
+   "nombre": "Diputados RN",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Fundación Avanza Chile",
+   "nicho": "derecha",
+   "nombre": "Fundación Avanza Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Agricultura TV",
+   "nicho": "derecha",
+   "nombre": "Agricultura TV",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva4:Fundación Libertad Chile",
+   "nicho": "derecha",
+   "nombre": "Fundación Libertad Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Fundación Abandonados",
+   "nicho": "mascotas",
+   "nombre": "Fundación Abandonados",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "fundacionabandonados",
+    "nombre": "Fundacion Abandonados",
+    "seguidores": 427,
+    "publicaciones": 36,
+    "ultima": "2022-09-06",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2022-09-06",
+   "activa": false
+  },
+  {
+   "id": "nueva:Azkintuwe",
+   "nicho": "pueblos",
+   "nombre": "Azkintuwe",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Mapuche Kimün",
+   "nicho": "pueblos",
+   "nombre": "Mapuche Kimün",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Ma'u Henua",
+   "nicho": "pueblos",
+   "nombre": "Ma'u Henua",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Corporación Selk'nam Chile",
+   "nicho": "pueblos",
+   "nombre": "Corporación Selk'nam Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Museo de San Pedro de Atacama",
+   "nicho": "pueblos",
+   "nombre": "Museo de San Pedro de Atacama",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Instituto de Estudios Indígenas e Interculturales UFRO",
+   "nicho": "pueblos",
+   "nombre": "Instituto de Estudios Indígenas e Interculturales UFRO",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Kimeltuwe Materiales Mapudungun",
+   "nicho": "pueblos",
+   "nombre": "Kimeltuwe Materiales Mapudungun",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Radio Kurruf",
+   "nicho": "pueblos",
+   "nombre": "Radio Kurruf",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Revista Rakizuar",
+   "nicho": "pueblos",
+   "nombre": "Revista Rakizuar",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Werken Noticias",
+   "nicho": "pueblos",
+   "nombre": "Werken Noticias",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Pueblo Rapa Nui",
+   "nicho": "pueblos",
+   "nombre": "Pueblo Rapa Nui",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Asociación Indígena Aymara",
+   "nicho": "pueblos",
+   "nombre": "Asociación Indígena Aymara",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Diócesis de Valdivia",
+   "nicho": "fe",
+   "nombre": "Diócesis de Valdivia",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q877715",
+     "label": "diócesis de Valdivia",
+     "desc": "diocese of the Catholic Church in Chile"
+    }
+   ],
+   "web": {
+    "dominio": "obispadodevaldivia.cl",
+    "responde": true,
+    "final": "http://obispadodevaldivia.cl/",
+    "titulo": "Obispado de Valdivia | Sitio web oficial del Obispado de Valdivia, Diócesis de Valdivia",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "http://obispadodevaldivia.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-04-11",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ultima": "2026-04-11",
+   "activa": false
+  },
+  {
+   "id": "nueva:Comunidad Diaguita Chile",
+   "nicho": "pueblos",
+   "nombre": "Comunidad Diaguita Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Fundación Rescata un Amigo",
+   "nicho": "mascotas",
+   "nombre": "Fundación Rescata un Amigo",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "descubriendo_un_amigo",
+    "nombre": "Fundación",
+    "seguidores": 155,
+    "publicaciones": 155,
+    "ultima": "2026-10-30",
+    "origen": "planilla",
+    "parecido": 0.67
+   },
+   "ultima": "2026-10-30",
+   "activa": false
+  },
+  {
+   "id": "nueva:Asociación Indígena Aymara Arica",
+   "nicho": "pueblos",
+   "nombre": "Asociación Indígena Aymara Arica",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Pueblo Atacameño Lickanantay",
+   "nicho": "pueblos",
+   "nombre": "Pueblo Atacameño Lickanantay",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "fix:Mapuche Kimeltuwe (lengua)",
+   "nicho": "pueblos",
+   "nombre": "Mapuche Kimeltuwe (lengua)",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "kimeltuwe",
+     "nombre": "Kimeltuwe",
+     "seguidores": 62102,
+     "publicaciones": 1334,
+     "ultima": "2025-06-13",
+     "origen": "planilla",
+     "parecido": 0.33
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Comunidad Mapuche Urbana",
+   "nicho": "pueblos",
+   "nombre": "Comunidad Mapuche Urbana",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Escuela de Mapudungun",
+   "nicho": "pueblos",
+   "nombre": "Escuela de Mapudungun",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Prelatura de Calama",
+   "nicho": "fe",
+   "nombre": "Prelatura de Calama",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "prelatura",
+    "nombre": "Prelatura Cafayate",
+    "seguidores": 200,
+    "publicaciones": 18,
+    "ultima": "2019-04-30",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "ultima": "2019-04-30",
+   "activa": false
+  },
+  {
+   "id": "nueva:Comunidad de Historia Mapuche",
+   "nicho": "pueblos",
+   "nombre": "Comunidad de Historia Mapuche",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "comunidadhistoriamapuche.cl",
+    "responde": true,
+    "final": "https://www.comunidadhistoriamapuche.cl/",
+    "titulo": "Inicio - Comunidad de Historia Mapuche",
+    "site_name": "Comunidad de Historia Mapuche",
+    "ig_enlazados": [
+     "chmapuche"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://www.comunidadhistoriamapuche.cl/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2026-08-03",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "chmapuche",
+    "nombre": "Comunidad de Historia Mapuche",
+    "seguidores": 405,
+    "publicaciones": 11,
+    "ultima": "2026-07-23",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-08-03",
+   "activa": false
+  },
+  {
+   "id": "nueva:Radio Mapuche",
+   "nicho": "pueblos",
+   "nombre": "Radio Mapuche",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "radio_mapuche_aukinko",
+    "nombre": "Radio Mapuche Aukinko",
+    "seguidores": 2587,
+    "publicaciones": 619,
+    "ultima": "2026-10-22",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-10-22",
+   "activa": false
+  },
+  {
+   "id": "nueva:Lof Mapuche",
+   "nicho": "pueblos",
+   "nombre": "Lof Mapuche",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "lof_rengka",
+    "nombre": "Lof Rengka Nguillatuwe Mapuche",
+    "seguidores": 3660,
+    "publicaciones": 1089,
+    "ultima": "2025-12-26",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2025-12-26",
+   "activa": false
+  },
+  {
+   "id": "nueva:Mapuche Kimeltuwe",
+   "nicho": "pueblos",
+   "nombre": "Mapuche Kimeltuwe",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "kimeltuwe",
+    "nombre": "Kimeltuwe",
+    "seguidores": 62102,
+    "publicaciones": 1334,
+    "ultima": "2025-06-13",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "ultima": "2025-06-13",
+   "activa": false
+  }
+ ]
+}
