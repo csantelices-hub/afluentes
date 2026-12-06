@@ -27,6 +27,7 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Buscar y verificar
+        timeout-minutes: 160
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -35,6 +36,7 @@ jobs:
           AFLUENTES_DATOS: /tmp/datos
         run: python -m afluentes.buscar_fuentes "herramientas/busqueda/$ENTRADA" "herramientas/busqueda/resultado_$ENTRADA" "$DIAS"
       - name: Guardar el resultado
+        if: always()
         run: |
           git config user.name "afluentes-bot"
           git config user.email "afluentes-bot@users.noreply.github.com"
