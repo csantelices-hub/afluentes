@@ -1,0 +1,4498 @@
+{
+ "fecha": "2026-12-06",
+ "dias": 14,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 149,
+  "motores": {
+   "yahoo": {
+    "ok": 172,
+    "vacio": 1,
+    "bloqueado": false
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "bing": {
+    "ok": 6,
+    "vacio": 1,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 7,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "nueva:Pancho del Sur",
+   "nicho": "humor",
+   "nombre": "Pancho del Sur",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "panchodelsurchileno",
+    "nombre": "pancho del sur",
+    "seguidores": 4390,
+    "publicaciones": 480,
+    "ultima": "2026-12-03",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "nueva:Bigote Arrocet",
+   "nicho": "humor",
+   "nombre": "Bigote Arrocet",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q859737",
+     "label": "Bigote Arrocet",
+     "desc": "humorista argentino"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "bigote_arrocet",
+    "nombre": "𝙀𝙙𝙢𝙪𝙣𝙙𝙤 𝘼𝙧𝙧𝙤𝙘𝙚𝙩 𝙫𝙤𝙣 𝙇𝙤𝙝𝙨𝙚",
+    "seguidores": 35,
+    "publicaciones": 0,
+    "ultima": null,
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Dino Gordillo",
+   "nicho": "humor",
+   "nombre": "Dino Gordillo",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q5807389",
+     "label": "Dino Gordillo",
+     "desc": "humorista chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "dinogordilloficial",
+    "nombre": "Dino Gordillo",
+    "seguidores": 49453,
+    "publicaciones": 164,
+    "ultima": "2026-11-26",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-26",
+   "activa": true
+  },
+  {
+   "id": "nueva:Rodrigo Salinas",
+   "nicho": "humor",
+   "nombre": "Rodrigo Salinas",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q6110802",
+     "label": "Rodrigo Salinas (dibujante)",
+     "desc": "guionista, dibujante y comediante chileno"
+    },
+    {
+     "qid": "Q18127720",
+     "label": "Rodrigo Alonso Salinas Muñoz",
+     "desc": "balonmanista chileno (n. 1989)"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "rodrisalinas9",
+    "nombre": "Rodrigo Salinas",
+    "seguidores": 19141,
+    "publicaciones": 339,
+    "ultima": "2026-11-07",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-07",
+   "activa": false
+  },
+  {
+   "id": "nueva:Daniel Alcaíno Yerko Puchento",
+   "nicho": "humor",
+   "nombre": "Daniel Alcaíno Yerko Puchento",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:El Bananero",
+   "nicho": "humor",
+   "nombre": "El Bananero",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "elbananerosoyio_",
+    "nombre": "EL BANANERO",
+    "seguidores": 469797,
+    "publicaciones": 181,
+    "ultima": "2026-10-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-10-05",
+   "activa": false
+  },
+  {
+   "id": "nueva:Ernesto Belloni",
+   "nicho": "humor",
+   "nombre": "Ernesto Belloni",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "belloniernesto",
+    "nombre": "Ernesto Belloni Allendes",
+    "seguidores": 122636,
+    "publicaciones": 382,
+    "ultima": "2026-10-02",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-10-02",
+   "activa": false
+  },
+  {
+   "id": "nueva:Juan Pablo López comediante",
+   "nicho": "humor",
+   "nombre": "Juan Pablo López comediante",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "lopezcomediante",
+    "nombre": "Juan Pablo López",
+    "seguidores": 1757390,
+    "publicaciones": 1842,
+    "ultima": "2026-12-02",
+    "origen": "buscador",
+    "parecido": 0.75
+   },
+   "ultima": "2026-12-02",
+   "activa": true
+  },
+  {
+   "id": "nueva:Álvaro Salas",
+   "nicho": "humor",
+   "nombre": "Álvaro Salas",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "alvarosalasoficial",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "alvaaro_salas",
+    "nombre": "Álvaro Salas | Entrenador Online",
+    "seguidores": 49178,
+    "publicaciones": 167,
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Chiqui Aguayo comediante",
+   "nicho": "humor",
+   "nombre": "Chiqui Aguayo comediante",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "chiquiaguayo",
+    "nombre": "CHIQUI",
+    "seguidores": 847041,
+    "publicaciones": 2344,
+    "ultima": "2026-12-02",
+    "origen": "buscador",
+    "parecido": 0.67
+   },
+   "ultima": "2026-12-02",
+   "activa": true
+  },
+  {
+   "id": "nueva:Grandes Comediantes Chile",
+   "nicho": "humor",
+   "nombre": "Grandes Comediantes Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Rodrigo Villegas comediante",
+   "nicho": "humor",
+   "nombre": "Rodrigo Villegas comediante",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "rodrigovillegascomediante",
+    "nombre": "Rodrigo Villegas| COMEDIANTE✨😁",
+    "seguidores": 442263,
+    "publicaciones": 2152,
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Comedia Central Chile",
+   "nicho": "humor",
+   "nombre": "Comedia Central Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "comedycentralla",
+    "nombre": "Comedy Central Latinoamérica",
+    "seguidores": 1949037,
+    "publicaciones": 30040,
+    "ultima": "2026-12-06",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-06",
+   "activa": true
+  },
+  {
+   "id": "nueva:Teatro Cariola",
+   "nicho": "humor",
+   "nombre": "Teatro Cariola",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q16638070",
+     "label": "Teatro Cariola",
+     "desc": "monumento nacional de Chile"
+    }
+   ],
+   "web": {
+    "dominio": "teatrocariola.cl",
+    "responde": true,
+    "final": "https://teatrocariola.cl/",
+    "titulo": "Teatro Carlos Cariola",
+    "site_name": "",
+    "ig_enlazados": [
+     "teatrocariola.cl"
+    ],
+    "yt_enlazados": [],
+    "ultima": null,
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "teatrocariola.cl",
+    "nombre": "Teatro Cariola",
+    "seguidores": 15980,
+    "publicaciones": 94,
+    "ultima": "2025-06-27",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2025-06-27",
+   "activa": false
+  },
+  {
+   "id": "nueva:Gary Medel",
+   "nicho": "futbol",
+   "nombre": "Gary Medel",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q329524",
+     "label": "Gary Medel",
+     "desc": "futbolista chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "gary_medel17",
+    "nombre": "Gary Medel",
+    "seguidores": 3419582,
+    "publicaciones": 584,
+    "ultima": "2026-09-05",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-09-05",
+   "activa": false
+  },
+  {
+   "id": "nueva:Erick Pulgar",
+   "nicho": "futbol",
+   "nombre": "Erick Pulgar",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q16911636",
+     "label": "Erick Pulgar",
+     "desc": "futbolista chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "erickpulga",
+    "nombre": "Erick Pulga ⚡️",
+    "seguidores": 418547,
+    "publicaciones": 591,
+    "ultima": "2026-12-03",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "nueva:Ben Brereton Díaz",
+   "nicho": "futbol",
+   "nombre": "Ben Brereton Díaz",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q28606351",
+     "label": "Ben Brereton",
+     "desc": "futbolista chilenobritánico"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "ben.brereton",
+    "nombre": "Ben Brereton Diaz",
+    "seguidores": 1063291,
+    "publicaciones": 434,
+    "ultima": "2026-11-22",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-22",
+   "activa": true
+  },
+  {
+   "id": "nueva:Club de la Comedia Chile",
+   "nicho": "humor",
+   "nombre": "Club de la Comedia Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "elclubdelacomediachile",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "elclubdelacomediachv",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Iván Zamorano",
+   "nicho": "futbol",
+   "nombre": "Iván Zamorano",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q192035",
+     "label": "Iván Zamorano",
+     "desc": "futbolista chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "ivanzamorano___",
+    "nombre": "ivan zamorano",
+    "seguidores": 11751,
+    "publicaciones": 2,
+    "ultima": "2024-03-26",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2024-03-26",
+   "activa": false
+  },
+  {
+   "id": "nueva:Selección Chilena de Fútbol Femenino",
+   "nicho": "futbol",
+   "nombre": "Selección Chilena de Fútbol Femenino",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Charles Aránguiz",
+   "nicho": "futbol",
+   "nombre": "Charles Aránguiz",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q797945",
+     "label": "Charles Aránguiz",
+     "desc": "futbolista chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "charles.20aranguiz",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "aranguizchile",
+    "nombre": "Charles Aránguiz FansPage",
+    "seguidores": 7223,
+    "publicaciones": 509,
+    "ultima": "2019-08-24",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2019-08-24",
+   "activa": false
+  },
+  {
+   "id": "nueva:Belén Mora actriz",
+   "nicho": "humor",
+   "nombre": "Belén Mora actriz",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "belen_mora",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "_belen_mora",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "belen._mora",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Marcelo Salas",
+   "nicho": "futbol",
+   "nombre": "Marcelo Salas",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q295438",
+     "label": "Marcelo Salas",
+     "desc": "futbolista chileno"
+    }
+   ],
+   "notas": [
+    "sitio marcelosalas.cl (wikidata): ConnectionError"
+   ],
+   "instagram": {
+    "handle": "marcelosalas11",
+    "nombre": "Marcelo Salas",
+    "seguidores": 433597,
+    "publicaciones": 472,
+    "ultima": "2026-12-03",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "nueva:Claudio Borghi",
+   "nicho": "futbol",
+   "nombre": "Claudio Borghi",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "claudio.borghiaquilini",
+    "nombre": "Claudio Borghi",
+    "seguidores": 13504,
+    "publicaciones": 238,
+    "ultima": "2026-11-15",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-15",
+   "activa": false
+  },
+  {
+   "id": "nueva:Primera B de Chile",
+   "nicho": "futbol",
+   "nombre": "Primera B de Chile",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q9062713",
+     "label": "Primera B de Chile 2010",
+     "desc": "60° edición de la Primera B de Chile"
+    },
+    {
+     "qid": "Q6086079",
+     "label": "Primera B de Chile 2002",
+     "desc": "52° edición de la Primera B de Chile"
+    }
+   ],
+   "web": {
+    "dominio": "primerabchile.cl",
+    "responde": true,
+    "final": "https://primerabchile.cl/",
+    "titulo": "Primera B Chile, El Portal del Ascenso chileno",
+    "site_name": "PrimeraBChile.cl",
+    "ig_enlazados": [
+     "primerabdechile"
+    ],
+    "yt_enlazados": [
+     "channel/UCLTsHiAES6T2SvknwWIbASw"
+    ],
+    "rss": "https://primerabchile.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "primerabdechile",
+    "nombre": "Primera B Chile",
+    "seguidores": 65761,
+    "publicaciones": 12986,
+    "ultima": "2026-12-05",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UCLTsHiAES6T2SvknwWIbASw",
+    "cid": "UCLTsHiAES6T2SvknwWIbASw",
+    "titulo": "Primera B Chile",
+    "ultima": "2026-12-05"
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Deportes Recoleta",
+   "nicho": "futbol",
+   "nombre": "Deportes Recoleta",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q27960431",
+     "label": "Club Deportes Recoleta",
+     "desc": "club de fútbol de Chile"
+    },
+    {
+     "qid": "Q132129856",
+     "label": "Club de Deportes Recoleta (femenino)",
+     "desc": ""
+    }
+   ],
+   "web": {
+    "dominio": "deportesrecoletasadp.cl",
+    "responde": true,
+    "final": "https://deportesrecoletasadp.cl/",
+    "titulo": "Inicio - Deportes Recoleta",
+    "site_name": "Deportes Recoleta - El Club de Deportes Recoleta es un equipo de fútbol chileno, de la comuna de Recoleta en la ciudad de Santiago, Región Metropolitana. Fue fundado el 23 de enero de 2014 y actualmente juega en la Primera B de Chile.",
+    "ig_enlazados": [
+     "17841405039688201",
+     "deportes.recoletasadp"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://deportesrecoletasadp.cl/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2025-07-01",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [
+    "sitio recoleta.cl/deportes-recoleta (wikidata): HTTP 403"
+   ],
+   "ig_descartados": [
+    {
+     "handle": "17841405039688201",
+     "error": "110: Invalid user id",
+     "origen": "sitio"
+    }
+   ],
+   "instagram": {
+    "handle": "deportes.recoletasadp",
+    "nombre": "Club Deportes Recoleta SADP",
+    "seguidores": 30489,
+    "publicaciones": 3995,
+    "ultima": "2026-12-05",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Club Deportivo Universidad de Concepción",
+   "nicho": "futbol",
+   "nombre": "Club Deportivo Universidad de Concepción",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q721560",
+     "label": "Club Deportivo Universidad de Concepción",
+     "desc": "club de fútbol chileno"
+    },
+    {
+     "qid": "Q5006087",
+     "label": "Club Deportivo Universidad de Concepción (baloncesto)",
+     "desc": "basketball team in Concepción, Biobio Region"
+    }
+   ],
+   "web": {
+    "dominio": "cdudec.cl",
+    "responde": true,
+    "final": "https://cdudec.cl/",
+    "titulo": "Club Deportivo Universidad de Concepción",
+    "site_name": "",
+    "ig_enlazados": [
+     "futboludec"
+    ],
+    "yt_enlazados": [
+     "@FutbolUdeC"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-04",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "futboludec",
+    "nombre": "C.D. Universidad de Concepción",
+    "seguidores": 63729,
+    "publicaciones": 10714,
+    "ultima": "2026-12-06",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@FutbolUdeC",
+    "cid": "UCLWgHMitbIIGipxPoWror3g",
+    "titulo": "FutbolUdeC",
+    "ultima": "2026-08-31"
+   },
+   "ultima": "2026-12-06",
+   "activa": true
+  },
+  {
+   "id": "nueva:Club Deportes Iquique",
+   "nicho": "futbol",
+   "nombre": "Club Deportes Iquique",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q642824",
+     "label": "Club de Deportes Iquique",
+     "desc": "Club chileno"
+    }
+   ],
+   "web": {
+    "dominio": "clubdeportesiquique.cl",
+    "responde": true,
+    "final": "https://www.clubdeportesiquique.com/",
+    "titulo": "Inicio - Club Deportes Iquique",
+    "site_name": "Club Deportes Iquique",
+    "ig_enlazados": [
+     "cdiquique"
+    ],
+    "yt_enlazados": [
+     "@ClubDeportesIquique"
+    ],
+    "rss": "https://www.clubdeportesiquique.com/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-11-25",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "cdiquique",
+    "nombre": "Club Deportes Iquique",
+    "seguidores": 112255,
+    "publicaciones": 10164,
+    "ultima": "2026-12-04",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:Club de Deportes Cobresal",
+   "nicho": "futbol",
+   "nombre": "Club de Deportes Cobresal",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q642669",
+     "label": "Club de Deportes Cobresal",
+     "desc": "equipo de fútbol de Chile"
+    },
+    {
+     "qid": "Q18747683",
+     "label": "Club de Deportes Cobresal",
+     "desc": ""
+    }
+   ],
+   "web": {
+    "dominio": "cdcobresal.cl",
+    "responde": true,
+    "final": "https://cdcobresal.cl/",
+    "titulo": "Club Deportes Cobresal – 47 años de historia",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [
+     "channel/UChLL7l8jnVDiPWrw46d12Fw"
+    ],
+    "rss": "https://cdcobresal.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-11-27",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "cobresaloficial",
+    "nombre": "Club de Deportes Cobresal",
+    "seguidores": 54125,
+    "publicaciones": 13439,
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UChLL7l8jnVDiPWrw46d12Fw",
+    "cid": "UChLL7l8jnVDiPWrw46d12Fw",
+    "titulo": "CBSL TV",
+    "ultima": "2026-12-01"
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Deportes Santa Cruz",
+   "nicho": "futbol",
+   "nombre": "Deportes Santa Cruz",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q2879549",
+     "label": "Club de Deportes Santa Cruz",
+     "desc": "club de fútbol chileno"
+    }
+   ],
+   "web": {
+    "dominio": "deportessantacruz.cl",
+    "responde": true,
+    "final": "https://www.deportessantacruz.cl/",
+    "titulo": "Inicio | Deportes Santa Cruz",
+    "site_name": "Deportes Santa Cruz",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://www.deportessantacruz.cl/blog-feed.xml",
+    "fecha_por": "sitemap",
+    "ultima": "2026-11-12",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "deportessantacruz",
+    "nombre": "Deportes Santa Cruz",
+    "seguidores": 31860,
+    "publicaciones": 5044,
+    "ultima": "2026-11-16",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-16",
+   "activa": false
+  },
+  {
+   "id": "nueva:Club Deportes Antofagasta",
+   "nicho": "futbol",
+   "nombre": "Club Deportes Antofagasta",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q2076979",
+     "label": "Club de Deportes Antofagasta",
+     "desc": "club de fútbol de Chile"
+    }
+   ],
+   "web": {
+    "dominio": "cdantofagasta.club",
+    "responde": true,
+    "final": "https://www.cdantofagasta.club/",
+    "titulo": "CD Antofagasta · Sitio oficial",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": null,
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "clubdeportesantofagasta",
+    "nombre": "Club Deportes Antofagasta",
+    "seguidores": 65286,
+    "publicaciones": 10976,
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Club Deportes Limache",
+   "nicho": "futbol",
+   "nombre": "Club Deportes Limache",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q105144613",
+     "label": "Club de Deportes Limache",
+     "desc": "equipo de fútbol de Chile"
+    }
+   ],
+   "web": {
+    "dominio": "deporteslimache.cl",
+    "responde": true,
+    "final": "https://deporteslimache.cl/",
+    "titulo": "Deportes Limache",
+    "site_name": "Deportes Limache",
+    "ig_enlazados": [
+     "cdlimache"
+    ],
+    "yt_enlazados": [
+     "@deporteslimacheoficial"
+    ],
+    "rss": "https://deporteslimache.cl/blog/x5feed.php",
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-01",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cdlimache",
+     "error": "110: Invalid user id",
+     "origen": "wikidata"
+    }
+   ],
+   "instagram": {
+    "handle": "clubdeporteslimache",
+    "nombre": "Club Deportes Limache",
+    "seguidores": 19428,
+    "publicaciones": 862,
+    "ultima": "2026-12-06",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@deporteslimacheoficial",
+    "cid": "UC8GxGSW0s6FKH4UVqkJCOOA",
+    "titulo": "Club Deportes Limache",
+    "ultima": "2026-11-04"
+   },
+   "ultima": "2026-12-06",
+   "activa": true
+  },
+  {
+   "id": "nueva:Club Deportes Temuco",
+   "nicho": "futbol",
+   "nombre": "Club Deportes Temuco",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q2742992",
+     "label": "Club de Deportes Temuco",
+     "desc": "equipo de fútbol de Temuco, Chile"
+    }
+   ],
+   "web": {
+    "dominio": "deportes-temuco.cl/oficial",
+    "responde": true,
+    "final": "http://deportes-temuco.cl/oficial",
+    "titulo": "",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": null,
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "deportes_temuco_oficial",
+    "nombre": "Club Deportes Temuco",
+    "seguidores": 118305,
+    "publicaciones": 12108,
+    "ultima": "2026-12-05",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Club Deportes Puerto Montt",
+   "nicho": "futbol",
+   "nombre": "Club Deportes Puerto Montt",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "dpm_puertomontt",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Club Everton de Viña del Mar",
+   "nicho": "futbol",
+   "nombre": "Club Everton de Viña del Mar",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "evertonvina",
+    "nombre": "Everton de Viña del Mar",
+    "seguidores": 90606,
+    "publicaciones": 12647,
+    "ultima": "2026-12-06",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-06",
+   "activa": true
+  },
+  {
+   "id": "nueva:Club Deportes Magallanes Punta Arenas",
+   "nicho": "futbol",
+   "nombre": "Club Deportes Magallanes Punta Arenas",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Club Rangers de Talca",
+   "nicho": "futbol",
+   "nombre": "Club Rangers de Talca",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "rangersdetalca.com",
+    "responde": true,
+    "final": "https://www.rangersdetalca.com/portal/",
+    "titulo": "Rangers de Talca",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://www.rangersdetalca.com/portal/feed",
+    "fecha_por": "feed",
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "rangersdetalca.cl",
+    "nombre": "Rangers de Talca",
+    "seguidores": 62331,
+    "publicaciones": 7639,
+    "ultima": "2026-12-03",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:Club Deportes Copiapó",
+   "nicho": "futbol",
+   "nombre": "Club Deportes Copiapó",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "clubdeportescopiapo.cl",
+    "responde": true,
+    "final": "https://clubdeportescopiapo.cl/",
+    "titulo": ". - Club Deportes Copiapó",
+    "site_name": "Club Deportes Copiapó",
+    "ig_enlazados": [
+     "deportescopiapo"
+    ],
+    "yt_enlazados": [
+     "channel/UCjyiZ8QNQWxoRcBl2Tb83QQ"
+    ],
+    "rss": "https://clubdeportescopiapo.cl/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2025-12-09",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "deportescopiapo",
+    "nombre": "Club de Deportes Copiapó",
+    "seguidores": 52475,
+    "publicaciones": 4684,
+    "ultima": "2026-12-02",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UCjyiZ8QNQWxoRcBl2Tb83QQ",
+    "cid": "UCjyiZ8QNQWxoRcBl2Tb83QQ",
+    "titulo": "Club Deportes Copiapó",
+    "ultima": "2026-07-22"
+   },
+   "ultima": "2026-12-02",
+   "activa": true
+  },
+  {
+   "id": "nueva:Club Deportes La Serena",
+   "nicho": "futbol",
+   "nombre": "Club Deportes La Serena",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q642098",
+     "label": "Club Deportes La Serena",
+     "desc": "club de fútbol"
+    }
+   ],
+   "web": {
+    "dominio": "cdlaserena.cl",
+    "responde": true,
+    "final": "https://www.cdlaserena.cl/",
+    "titulo": "Club Deportes La Serena – Sitio Web Oficial",
+    "site_name": "",
+    "ig_enlazados": [
+     "cdlsoficial"
+    ],
+    "yt_enlazados": [
+     "channel/UCmuRlntOLqa0P9n46gzuvGw"
+    ],
+    "rss": "https://www.cdlaserena.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-11-06",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "cdlsoficial",
+    "nombre": "Club Deportes La Serena",
+    "seguidores": 74478,
+    "publicaciones": 7133,
+    "ultima": "2026-12-06",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UCmuRlntOLqa0P9n46gzuvGw",
+    "cid": "UCmuRlntOLqa0P9n46gzuvGw",
+    "titulo": "CDLS Oficial",
+    "ultima": "2026-10-21"
+   },
+   "ultima": "2026-12-06",
+   "activa": true
+  },
+  {
+   "id": "nueva:Fundación Patitas Chile",
+   "nicho": "mascotas",
+   "nombre": "Fundación Patitas Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Club Unión San Felipe",
+   "nicho": "futbol",
+   "nombre": "Club Unión San Felipe",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "unionsanfelipe.com",
+    "responde": true,
+    "final": "https://www.unionsanfelipe.com/",
+    "titulo": "Unión San Felipe - Unión San Felipe",
+    "site_name": "Unión San Felipe",
+    "ig_enlazados": [
+     "usanfelipe"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://www.unionsanfelipe.com/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2026-11-16",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "usanfelipe",
+    "nombre": "Unión San Felipe",
+    "seguidores": 28922,
+    "publicaciones": 5289,
+    "ultima": "2026-12-05",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Adopta un Amigo",
+   "nicho": "mascotas",
+   "nombre": "Adopta un Amigo",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "adopta_un_amigoo",
+    "nombre": "Adopta un amigo",
+    "seguidores": 12278,
+    "publicaciones": 512,
+    "ultima": "2026-12-01",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-01",
+   "activa": true
+  },
+  {
+   "id": "nueva:Hospital Veterinario de Santiago",
+   "nicho": "mascotas",
+   "nombre": "Hospital Veterinario de Santiago",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "hvs.cl",
+    "responde": true,
+    "final": "https://www.hvs.cl/",
+    "titulo": "Hospital Veterinario de Santiago",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://www.hvs.cl/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2025-12-15",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ultima": "2025-12-15",
+   "activa": false
+  },
+  {
+   "id": "nueva:Fundación Ayuda Animal",
+   "nicho": "mascotas",
+   "nombre": "Fundación Ayuda Animal",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "fundacionanimal.cl",
+    "responde": true,
+    "final": "https://www.fundacionanimal.cl/",
+    "titulo": "Home - Fundacion Animal",
+    "site_name": "Fundacion Animal",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "fecha_por": "sitemap",
+    "ultima": "2026-03-03",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "ayuda_animal_fundacion",
+    "nombre": "Fundacion Ayuda Animal",
+    "seguidores": 495,
+    "publicaciones": 289,
+    "ultima": "2020-12-01",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-03-03",
+   "activa": false
+  },
+  {
+   "id": "nueva:Club San Marcos de Arica",
+   "nicho": "futbol",
+   "nombre": "Club San Marcos de Arica",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "sanmarcos.arica",
+    "nombre": "San Marcos de Arica",
+    "seguidores": 4437,
+    "publicaciones": 1405,
+    "ultima": "2021-06-03",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2021-06-03",
+   "activa": false
+  },
+  {
+   "id": "nueva:Clínica Veterinaria Alemana",
+   "nicho": "mascotas",
+   "nombre": "Clínica Veterinaria Alemana",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "clinicaalemana.cl",
+    "responde": true,
+    "final": "https://www.clinicaalemana.cl:443/",
+    "titulo": "Clínica Alemana",
+    "site_name": "Clínica Alemana",
+    "ig_enlazados": [
+     "clinicaalemanadesantiago"
+    ],
+    "yt_enlazados": [
+     "user/ClinicaAlemanaStgo"
+    ],
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 0.67,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "clinicaalemanadesantiago",
+    "nombre": "Clínica Alemana",
+    "seguidores": 149101,
+    "publicaciones": 1615,
+    "ultima": "2026-12-03",
+    "origen": "sitio",
+    "parecido": 0.67
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Bienestar Animal Chile",
+   "nicho": "mascotas",
+   "nombre": "Bienestar Animal Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "funba.cl",
+    "responde": true,
+    "final": "https://funba.cl/",
+    "titulo": "Fundación Bienestar Animal | Educación, bienestar animal y PEKU",
+    "site_name": "Fundación Bienestar Animal",
+    "ig_enlazados": [
+     "funba.cl"
+    ],
+    "yt_enlazados": [
+     "@funba_cl"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-10-29",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "funba.cl",
+    "nombre": "Fundación Bienestar Animal",
+    "seguidores": 117,
+    "publicaciones": 11,
+    "ultima": "2026-03-05",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@funba_cl",
+    "cid": "UCBjJfehnvS4-Vi5gutbCUNA",
+    "titulo": "funba_cl",
+    "ultima": null
+   },
+   "ultima": "2026-10-29",
+   "activa": false
+  },
+  {
+   "id": "nueva:ONG Ecopolis",
+   "nicho": "mascotas",
+   "nombre": "ONG Ecopolis",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "ecopolischile.blogspot.com",
+    "responde": true,
+    "final": "https://ecopolischile.blogspot.com/",
+    "titulo": "Ecopolis Disciplinas Integradas",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://ecopolischile.blogspot.com/feeds/posts/default",
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-02",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "ecopoliscol",
+    "nombre": "Ecópolis",
+    "seguidores": 5187,
+    "publicaciones": 173,
+    "ultima": "2026-10-20",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-02",
+   "activa": true
+  },
+  {
+   "id": "nueva:Gatitos Chile",
+   "nicho": "mascotas",
+   "nombre": "Gatitos Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "chilegatitosenadopcion",
+    "nombre": "Chile Gatitos en Adopción 🐾🐈",
+    "seguidores": 69136,
+    "publicaciones": 3526,
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Mundo Animal Chile",
+   "nicho": "mascotas",
+   "nombre": "Mundo Animal Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "mundo-animal.cl",
+    "responde": true,
+    "final": "https://mundo-animal.cl/",
+    "titulo": "Mundo Animal",
+    "site_name": "",
+    "ig_enlazados": [
+     "mundoanimalsanfernando"
+    ],
+    "yt_enlazados": [],
+    "fecha_por": "sitemap",
+    "ultima": "2026-11-15",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "mundoanimalsanfernando",
+    "nombre": "Mundo Animal | Peluquería Canina San Fernando 🐾",
+    "seguidores": 68,
+    "publicaciones": 117,
+    "ultima": "2026-12-04",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:Fundación Mapu",
+   "nicho": "mascotas",
+   "nombre": "Fundación Mapu",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "fundacionraimapu.cl",
+    "responde": true,
+    "final": "https://fundacionraimapu.cl/",
+    "titulo": "Inicio | Fundación Raimapu",
+    "site_name": "Fundación Raimapu",
+    "ig_enlazados": [
+     "fundacionraimapu"
+    ],
+    "yt_enlazados": [
+     "@FundacionRaimapu"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2025-04-14",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "fundacionraimapu",
+    "nombre": "Fundación Raimapu",
+    "seguidores": 3062,
+    "publicaciones": 809,
+    "ultima": "2026-12-05",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@FundacionRaimapu",
+    "cid": "UCKRdQSGzPyZIuPfNmr0_qZw",
+    "titulo": "Fundacion Raimapu",
+    "ultima": "2026-09-09"
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Club de Perros de Chile",
+   "nicho": "mascotas",
+   "nombre": "Club de Perros de Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "clubdeperrosygatos.cl",
+    "responde": true,
+    "final": "https://www.clubdeperrosygatos.cl/",
+    "titulo": "Club de Perros y Gatos | Ofertas Black hasta 70% OFF",
+    "site_name": "Club de Perros y Gatos",
+    "ig_enlazados": [
+     "clubdeperrosygatos.cl"
+    ],
+    "yt_enlazados": [
+     "c/ClubdePerrosyGatos"
+    ],
+    "rss": "https://www.clubdeperrosygatos.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-03",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "clubdeperrosygatos.cl",
+    "nombre": "Club de Perros y Gatos Chile",
+    "seguidores": 322423,
+    "publicaciones": 5826,
+    "ultima": "2026-12-06",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "c/ClubdePerrosyGatos",
+    "cid": "UCsfgaTZQnjmd4KFVniqVf-Q",
+    "titulo": "Club de Perros y Gatos",
+    "ultima": "2026-12-01"
+   },
+   "ultima": "2026-12-06",
+   "activa": true
+  },
+  {
+   "id": "nueva:Purina Chile",
+   "nicho": "mascotas",
+   "nombre": "Purina Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "purina.cl",
+    "responde": true,
+    "final": "https://purina.cl/purina",
+    "titulo": "Alimento para perros y gatos Purina | Purina Chile",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "purinaonechile",
+    "nombre": "Purina One",
+    "seguidores": 13806,
+    "publicaciones": 85,
+    "ultima": "2025-12-12",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:Pueblo Rapa Nui",
+   "nicho": "pueblos",
+   "nombre": "Pueblo Rapa Nui",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Mapuche Noticias",
+   "nicho": "pueblos",
+   "nombre": "Mapuche Noticias",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "mapuchediario.cl",
+    "responde": true,
+    "final": "https://www.mapuchediario.cl/",
+    "titulo": "Homepage - Diariomapuche",
+    "site_name": "Diariomapuche",
+    "ig_enlazados": [
+     "diariomapuche"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://www.mapuchediario.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "diariomapuche",
+    "nombre": "DiarioMapuche - Periodismo territorial",
+    "seguidores": 20782,
+    "publicaciones": 397,
+    "ultima": "2026-12-01",
+    "origen": "sitio",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:Pueblo Mapuche",
+   "nicho": "pueblos",
+   "nombre": "Pueblo Mapuche",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q178484",
+     "label": "pueblo mapuche",
+     "desc": "pueblo indígena que habita la región de la Araucanía y Patagonia, en los Estados actuales de Chile y Argentina respectivamente"
+    }
+   ],
+   "web": {
+    "dominio": "pueblosindigenas.es",
+    "responde": true,
+    "final": "https://pueblosindigenas.es/",
+    "titulo": "Pueblos indígenas del mundo: culturas y lenguas",
+    "site_name": "Pueblos Indigenas",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://pueblosindigenas.es/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-11-25",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "wall_mapuche",
+    "nombre": "Pueblo Mapuche",
+    "seguidores": 57855,
+    "publicaciones": 771,
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Consejo de Pueblos Atacameños",
+   "nicho": "pueblos",
+   "nombre": "Consejo de Pueblos Atacameños",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q118322962",
+     "label": "Consejo de Pueblos Atacameños",
+     "desc": "asociación indígena de Chile"
+    }
+   ],
+   "web": {
+    "dominio": "consejodepueblos.cl",
+    "responde": true,
+    "final": "https://consejodepueblos.cl/",
+    "titulo": "Consejodepueblos.cl – Sitio Web",
+    "site_name": "",
+    "ig_enlazados": [
+     "comunicaciones_cpa"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://consejodepueblos.cl/?feed=rss2",
+    "fecha_por": "feed",
+    "ultima": "2026-09-29",
+    "origen": "buscador",
+    "parecido": 0.67
+   },
+   "notas": [
+    "sitio lickanantay.com (wikidata): HTTP 404"
+   ],
+   "instagram": {
+    "handle": "comunicaciones_cpa",
+    "nombre": "Comunicaciones Consejo de Pueblos Atacameños",
+    "seguidores": 5882,
+    "publicaciones": 1172,
+    "ultima": "2026-12-03",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "nueva:Comunidad Indígena Colla",
+   "nicho": "pueblos",
+   "nombre": "Comunidad Indígena Colla",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "comunidad_collas",
+    "nombre": "Comunidad Indigena Collas Unidos",
+    "seguidores": 126,
+    "publicaciones": 43,
+    "ultima": "2026-12-01",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-01",
+   "activa": true
+  },
+  {
+   "id": "nueva:Pueblo Kawésqar",
+   "nicho": "pueblos",
+   "nombre": "Pueblo Kawésqar",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "pueblokawesqar.org",
+    "responde": true,
+    "final": "https://www.pueblokawesqar.org/",
+    "titulo": "Fundación Pueblo Kawésqar | Wæs",
+    "site_name": "Fundacion",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "pueblo_kawesqar",
+    "nombre": "Fundación Pueblo Kawésqar",
+    "seguidores": 4686,
+    "publicaciones": 178,
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Asociación Indígena Aymara",
+   "nicho": "pueblos",
+   "nombre": "Asociación Indígena Aymara",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "aymaramarka.cl",
+    "responde": true,
+    "final": "https://aymaramarka.cl/",
+    "titulo": "Aymara Marka Chile | Información de los pueblos originarios en Chile. Buscamos la fraternidad latinoamericana. Contribuyendo con nuestra cosmovisión A",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "fecha_por": "sitemap",
+    "ultima": "2026-04-10",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "asociacionaymarachanavaya",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "asociacion_aymaralahuayca",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": "2026-04-10",
+   "activa": false
+  },
+  {
+   "id": "nueva:Radio Mapuche",
+   "nicho": "pueblos",
+   "nombre": "Radio Mapuche",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "radio_mapuche_aukinko",
+    "nombre": "Radio Mapuche Aukinko",
+    "seguidores": 2587,
+    "publicaciones": 619,
+    "ultima": "2026-10-22",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-10-22",
+   "activa": false
+  },
+  {
+   "id": "nueva:Interculturalidad UFRO",
+   "nicho": "pueblos",
+   "nombre": "Interculturalidad UFRO",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "estudiosindigenas.ufro.cl",
+    "responde": true,
+    "final": "https://estudiosindigenas.ufro.cl/",
+    "titulo": "Inicio -",
+    "site_name": "",
+    "ig_enlazados": [
+     "ieii_ufro",
+     "vripufro"
+    ],
+    "yt_enlazados": [
+     "channel/UC1r3rR0lF0198Sil7QCyk1g"
+    ],
+    "rss": "https://estudiosindigenas.ufro.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-11-27",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "ieii_ufro",
+    "nombre": "Instituto de Estudios Indígenas e Interculturales",
+    "seguidores": 5230,
+    "publicaciones": 557,
+    "ultima": "2026-11-30",
+    "origen": "sitio",
+    "parecido": 0.5
+   },
+   "youtube": {
+    "ref": "channel/UC1r3rR0lF0198Sil7QCyk1g",
+    "cid": "UC1r3rR0lF0198Sil7QCyk1g",
+    "titulo": "VICERRECTORIA DE INVESTIGACIÓN Y POSTGRADO",
+    "ultima": "2026-08-25"
+   },
+   "ultima": "2026-11-30",
+   "activa": true
+  },
+  {
+   "id": "nueva:Museo Regional de Rancagua",
+   "nicho": "pueblos",
+   "nombre": "Museo Regional de Rancagua",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q9046924",
+     "label": "Museo Regional de Rancagua",
+     "desc": "museo en Chile"
+    }
+   ],
+   "web": {
+    "dominio": "museorancagua.cl",
+    "responde": true,
+    "final": "https://www.museorancagua.gob.cl/",
+    "titulo": "Inicio | Museo Regional de Rancagua",
+    "site_name": "",
+    "ig_enlazados": [
+     "museoregionalrancagua"
+    ],
+    "yt_enlazados": [
+     "channel/UC_ncLJ3XQjFYsRArhu9-tdA"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-04",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "museoregionalrancagua",
+    "nombre": "Museo Regional de Rancagua",
+    "seguidores": 11709,
+    "publicaciones": 1425,
+    "ultima": "2026-12-02",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UC_ncLJ3XQjFYsRArhu9-tdA",
+    "cid": "UC_ncLJ3XQjFYsRArhu9-tdA",
+    "titulo": "Museo Regional de Rancagua",
+    "ultima": "2026-12-02"
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:Comunidad Diaguita Chile",
+   "nicho": "pueblos",
+   "nombre": "Comunidad Diaguita Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "comunidad.serindigena.org",
+    "responde": true,
+    "final": "http://comunidad.serindigena.org/index.php/es/",
+    "titulo": "Inicio - Pueblos Originarios de Chile Ser Indigena",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "http://comunidad.serindigena.org/index.php/es/?format=feed&type=rss",
+    "fecha_por": "feed",
+    "ultima": "2020-11-24",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "diaguitakaypacha_chile",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "asambleanacionaldiaguita",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": "2020-11-24",
+   "activa": false
+  },
+  {
+   "id": "nueva:Diócesis de Temuco",
+   "nicho": "fe",
+   "nombre": "Diócesis de Temuco",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q877204",
+     "label": "diócesis de Temuco",
+     "desc": "Iglesia Católica en Temuco"
+    }
+   ],
+   "web": {
+    "dominio": "obispadodetemuco.cl/obispado",
+    "responde": true,
+    "final": "https://obispadotemuco.cl/obispado-de-temuco-cedio-derechos-de-agua/",
+    "titulo": "Obispado de Temuco cedió Derechos de Agua - Diócesis de Temuco",
+    "site_name": "Diócesis de Temuco",
+    "ig_enlazados": [
+     "diocesisdetemuco"
+    ],
+    "yt_enlazados": [
+     "channel/UCG9kl4EyTbVXlb0v3w2Rt-Q"
+    ],
+    "rss": "https://obispadotemuco.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-05",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "diocesisdetemuco",
+    "nombre": "Diócesis San José de Temuco",
+    "seguidores": 4761,
+    "publicaciones": 2167,
+    "ultima": "2026-12-04",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UCG9kl4EyTbVXlb0v3w2Rt-Q",
+    "cid": "UCG9kl4EyTbVXlb0v3w2Rt-Q",
+    "titulo": "Diócesis de Temuco",
+    "ultima": "2025-04-18"
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Lof Mapuche",
+   "nicho": "pueblos",
+   "nombre": "Lof Mapuche",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "mapuche.info",
+    "responde": true,
+    "final": "https://mapuche.info/",
+    "titulo": "Ñuke Mapu Centro de Documentación Mapuche.Info",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [
+     "user/MapucheInfo"
+    ],
+    "rss": "https://mapuche.info/?format=feed&type=rss",
+    "fecha_por": "feed",
+    "ultima": "2024-08-10",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "mapuchelof",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "lof_rengka",
+    "nombre": "Lof Rengka Nguillatuwe Mapuche",
+    "seguidores": 3660,
+    "publicaciones": 1089,
+    "ultima": "2025-12-26",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2025-12-26",
+   "activa": false
+  },
+  {
+   "id": "nueva:Diócesis de Osorno",
+   "nicho": "fe",
+   "nombre": "Diócesis de Osorno",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q873585",
+     "label": "diócesis de Osorno",
+     "desc": "circunscripción eclesiástica de la Iglesia católica en Chile"
+    }
+   ],
+   "web": {
+    "dominio": "iglesia.cl/osorno",
+    "responde": true,
+    "final": "https://iglesia.cl/osorno/",
+    "titulo": "Redireccionando...",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": null,
+    "origen": "wikidata",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "obispado.osorno",
+    "nombre": "Obispado de Osorno",
+    "seguidores": 1561,
+    "publicaciones": 738,
+    "ultima": "2026-12-06",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-06",
+   "activa": true
+  },
+  {
+   "id": "nueva:Diócesis de San Felipe",
+   "nicho": "fe",
+   "nombre": "Diócesis de San Felipe",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q875734",
+     "label": "diócesis de San Felipe",
+     "desc": "chile"
+    }
+   ],
+   "web": {
+    "dominio": "diocesisdesanfelipe.cl",
+    "responde": true,
+    "final": "https://diocesisdesanfelipe.cl/",
+    "titulo": "Diocesis de San Felipe",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-02",
+    "origen": "wikidata",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "diocesisdesanfelipe",
+    "nombre": "Diócesis de San Felipe",
+    "seguidores": 4682,
+    "publicaciones": 6087,
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Diócesis de Melipilla",
+   "nicho": "fe",
+   "nombre": "Diócesis de Melipilla",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q872257",
+     "label": "diócesis de Melipilla",
+     "desc": "Catholic ecclesiastical territory in Chile"
+    }
+   ],
+   "web": {
+    "dominio": "iglesiademelipilla.cl",
+    "responde": true,
+    "final": "https://iglesiademelipilla.cl/",
+    "titulo": "Iglesia de Melipilla - Iglesia de Melipilla",
+    "site_name": "Iglesia de Melipilla",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://iglesiademelipilla.cl/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2026-11-17",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "notas": [
+    "sitio iglesiademelipilla.cl/web (wikidata): HTTP 404"
+   ],
+   "instagram": {
+    "handle": "diocesismelipilla",
+    "nombre": "Diócesis de Melipilla",
+    "seguidores": 2497,
+    "publicaciones": 2509,
+    "ultima": "2026-12-06",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-06",
+   "activa": true
+  },
+  {
+   "id": "nueva:Diócesis de Linares",
+   "nicho": "fe",
+   "nombre": "Diócesis de Linares",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q871254",
+     "label": "Diócesis de Linares (Chile)",
+     "desc": "diocesis en Chile"
+    }
+   ],
+   "web": {
+    "dominio": "obispadodelinares.cl",
+    "responde": true,
+    "final": "https://obispadodelinares.cl/ol/",
+    "titulo": "Diócesis de Linares/Chile – Sitio oficial del Obispado de la Diócesis San Ambrosio de Linares, Región del Maule, Chile",
+    "site_name": "Diócesis de Linares/Chile",
+    "ig_enlazados": [
+     "diocesisdelinares"
+    ],
+    "yt_enlazados": [
+     "@diocesisdelinareschile2922",
+     "channel/UC_76P4z_sE5xzXEJjPDwp9Q"
+    ],
+    "rss": "https://obispadodelinares.cl/ol/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-03",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "diocesisdelinares",
+    "nombre": "Diocesis de Linares - Chile",
+    "seguidores": 2177,
+    "publicaciones": 3277,
+    "ultima": "2026-12-04",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UC_76P4z_sE5xzXEJjPDwp9Q",
+    "cid": "UC_76P4z_sE5xzXEJjPDwp9Q",
+    "titulo": "Diócesis de Linares Chile",
+    "ultima": "2026-12-05"
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Diócesis de Los Ángeles",
+   "nicho": "fe",
+   "nombre": "Diócesis de Los Ángeles",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q876063",
+     "label": "diócesis de Santa María de Los Ángeles",
+     "desc": "diócesis en Chile"
+    }
+   ],
+   "web": {
+    "dominio": "obispadolosangeles.cl",
+    "responde": true,
+    "final": "https://obispadolosangeles.cl/",
+    "titulo": "Index of /",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": null,
+    "origen": "wikidata",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "diocesis_stamariadelosangeles",
+    "nombre": "Diócesis Los Ángeles Chile",
+    "seguidores": 3042,
+    "publicaciones": 2236,
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Diócesis de Villarrica",
+   "nicho": "fe",
+   "nombre": "Diócesis de Villarrica",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q877911",
+     "label": "diócesis de Villarrica",
+     "desc": "diócesis católica en Chile"
+    }
+   ],
+   "notas": [
+    "sitio diocesisdevillarrica.cl (wikidata): HTTP 403"
+   ],
+   "instagram": {
+    "handle": "diocesisvillarrica",
+    "nombre": "Diócesis de Villarrica",
+    "seguidores": 3282,
+    "publicaciones": 2061,
+    "ultima": "2026-12-03",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "nueva:Diócesis de Ancud",
+   "nicho": "fe",
+   "nombre": "Diócesis de Ancud",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q636820",
+     "label": "diócesis de San Carlos de Ancud",
+     "desc": "circunscripción eclesiástica de la Iglesia católica en Chile"
+    }
+   ],
+   "web": {
+    "dominio": "obispadodeancud.cl",
+    "responde": true,
+    "final": "https://www.obispadodeancud.cl/",
+    "titulo": "Obispado de Ancud – Diócesis San Carlos de Ancud, Chiloé.",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://www.obispadodeancud.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-11-30",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "obispado_de_ancud",
+    "nombre": "Obispado de Ancud",
+    "seguidores": 708,
+    "publicaciones": 528,
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:Prelatura de Calama",
+   "nicho": "fe",
+   "nombre": "Prelatura de Calama",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "prelatura",
+    "nombre": "Prelatura Cafayate",
+    "seguidores": 200,
+    "publicaciones": 18,
+    "ultima": "2019-04-30",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2019-04-30",
+   "activa": false
+  },
+  {
+   "id": "nueva:Pastoral Juvenil Santiago",
+   "nicho": "fe",
+   "nombre": "Pastoral Juvenil Santiago",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "institutopastoraljuvenil.cl",
+    "responde": true,
+    "final": "https://www.institutopastoraljuvenil.cl/",
+    "titulo": "Instituto de Pastoral Juvenil",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-03",
+    "origen": "buscador",
+    "parecido": 0.67,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "pastoral_juvenil_sa",
+    "nombre": "Pastoral Juvenil Santiago Apóstol",
+    "seguidores": 142,
+    "publicaciones": 168,
+    "ultima": "2026-11-29",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "nueva:Radio Armonía",
+   "nicho": "fe",
+   "nombre": "Radio Armonía",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q6096164",
+     "label": "Radio Armonía",
+     "desc": "radio chilena"
+    }
+   ],
+   "web": {
+    "dominio": "armonia.cl",
+    "responde": true,
+    "final": "https://armonia.cl/",
+    "titulo": "ARMONIA",
+    "site_name": "",
+    "ig_enlazados": [
+     "embed.js",
+     "ministerioarmonia"
+    ],
+    "yt_enlazados": [
+     "c/MinisterioArmon"
+    ],
+    "ultima": "2026-03-05",
+    "origen": "buscador",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "embed.js",
+     "error": "110: Invalid user id",
+     "origen": "sitio"
+    }
+   ],
+   "instagram": {
+    "handle": "ministerioarmonia",
+    "nombre": "Ministerio Armonía 🇨🇱🎧",
+    "seguidores": 12620,
+    "publicaciones": 2952,
+    "ultima": "2026-12-05",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Republicanos Chile",
+   "nicho": "derecha",
+   "nombre": "Republicanos Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "republicanos_chile",
+    "nombre": "Republicanos por 𝘾𝙝𝙞𝙡𝙚 🇨🇱",
+    "seguidores": 37230,
+    "publicaciones": 621,
+    "ultima": "2026-12-03",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "nueva:Diputados Republicanos",
+   "nicho": "derecha",
+   "nombre": "Diputados Republicanos",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "diputadosrepublicanos.cl",
+    "responde": true,
+    "final": "https://diputadosrepublicanos.cl/",
+    "titulo": "Diputados Republicanos - Noticias y Actualidad",
+    "site_name": "Diputados Republicanos",
+    "ig_enlazados": [
+     "diputadosrepublicanos"
+    ],
+    "yt_enlazados": [
+     "channel/UC6qg1DGHb94BJFR8zki_KMA"
+    ],
+    "rss": "https://diputadosrepublicanos.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-01",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "diputadosrepublicanos",
+    "nombre": "Diputados Republicanos",
+    "seguidores": 40362,
+    "publicaciones": 12026,
+    "ultima": "2026-12-03",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UC6qg1DGHb94BJFR8zki_KMA",
+    "cid": "UC6qg1DGHb94BJFR8zki_KMA",
+    "titulo": "Diputados Republicanos",
+    "ultima": "2026-12-03"
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "nueva:Senadores UDI",
+   "nicho": "derecha",
+   "nombre": "Senadores UDI",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "udi.cl",
+    "responde": true,
+    "final": "https://udi.cl/",
+    "titulo": "Home - UDI | Unión Demócrata Independiente",
+    "site_name": "UDI | Unión Demócrata Independiente",
+    "ig_enlazados": [
+     "udipopular"
+    ],
+    "yt_enlazados": [
+     "user/udipopular"
+    ],
+    "rss": "https://udi.cl/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2026-11-12",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "udipopular",
+    "nombre": "Unión Demócrata Independiente",
+    "seguidores": 30880,
+    "publicaciones": 6338,
+    "ultima": "2026-12-04",
+    "origen": "sitio",
+    "parecido": 0.0
+   },
+   "youtube": {
+    "ref": "user/udipopular",
+    "cid": "UCqsrjz2A_l43O4xOLDmYowA",
+    "titulo": "DiputadosUDI",
+    "ultima": "2017-11-28"
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:Iglesia Metodista de Chile",
+   "nicho": "fe",
+   "nombre": "Iglesia Metodista de Chile",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q5912929",
+     "label": "Iglesia metodista de Chile",
+     "desc": "denominación metodista del protestantismo histórico en Chile"
+    }
+   ],
+   "web": {
+    "dominio": "metodistachile.cl",
+    "responde": true,
+    "final": "https://www.metodistachile.cl/",
+    "titulo": "Iglesia Metodista de Chile – Vida y Misión",
+    "site_name": "",
+    "ig_enlazados": [
+     "metodistadechile"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://www.metodistachile.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-11-16",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "metodistadechile",
+     "error": "110: Invalid user id",
+     "origen": "sitio"
+    },
+    {
+     "handle": "iglesiametodistaglobalchile",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": "2026-11-16",
+   "activa": false
+  },
+  {
+   "id": "nueva:Enlace TV Chile",
+   "nicho": "fe",
+   "nombre": "Enlace TV Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "enlace.org",
+    "responde": true,
+    "final": "https://www.enlace.org/",
+    "titulo": "Enlace Televisión Cristiana",
+    "site_name": "Enlace - Una imagen que viene de lo alto",
+    "ig_enlazados": [
+     "enlacetv"
+    ],
+    "yt_enlazados": [
+     "user/televisionenlace"
+    ],
+    "rss": "https://www.enlace.org/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-03",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "enlacetv",
+    "nombre": "Enlace TV",
+    "seguidores": 875063,
+    "publicaciones": 7570,
+    "ultima": "2026-12-06",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "user/televisionenlace",
+    "cid": "UC0qFX9cnDZCMSJriRqcN37A",
+    "titulo": "enlacetv",
+    "ultima": "2026-12-04"
+   },
+   "ultima": "2026-12-06",
+   "activa": true
+  },
+  {
+   "id": "nueva:Francisco Chahuán",
+   "nicho": "derecha",
+   "nombre": "Francisco Chahuán",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q5865438",
+     "label": "Francisco Chahuán",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "chahuan.cl",
+    "nombre": "Francisco Chahuán",
+    "seguidores": 22067,
+    "publicaciones": 5831,
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:Javier Macaya",
+   "nicho": "derecha",
+   "nombre": "Javier Macaya",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q5573249",
+     "label": "Javier Macaya Danús",
+     "desc": "abogado y político chileno"
+    }
+   ],
+   "web": {
+    "dominio": "javiermacaya.cl",
+    "responde": true,
+    "final": "https://javiermacaya.cl/",
+    "titulo": "Javier Macaya – Javier Macaya Senador",
+    "site_name": "",
+    "ig_enlazados": [
+     "javier.macaya"
+    ],
+    "yt_enlazados": [
+     "@javier.macaya",
+     "channel/UCDtpcJa3G4_hrAEz0RVFenQ"
+    ],
+    "rss": "https://javiermacaya.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2024-01-23",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "javier.macaya",
+    "nombre": "Javier Macaya Danús",
+    "seguidores": 19999,
+    "publicaciones": 2546,
+    "ultima": "2026-12-05",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@javier.macaya",
+    "cid": "UCDtpcJa3G4_hrAEz0RVFenQ",
+    "titulo": "Javier Macaya Danus",
+    "ultima": "2024-06-18"
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Diego Schalper",
+   "nicho": "derecha",
+   "nombre": "Diego Schalper",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q55640523",
+     "label": "Diego Schalper",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "diego_schalper",
+    "nombre": "Diego Schalper",
+    "seguidores": 66644,
+    "publicaciones": 4733,
+    "ultima": "2026-12-03",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "nueva:Felipe Kast",
+   "nicho": "derecha",
+   "nombre": "Felipe Kast",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q1403199",
+     "label": "Felipe Kast",
+     "desc": "economista y político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "felipekast",
+    "nombre": "Felipe Kast",
+    "seguidores": 179631,
+    "publicaciones": 3862,
+    "ultima": "2026-12-05",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Gloria Hutt",
+   "nicho": "derecha",
+   "nombre": "Gloria Hutt",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q5881260",
+     "label": "Gloria Hutt",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "gloria.hutt",
+    "nombre": "Gloria Hutt Hesse",
+    "seguidores": 20850,
+    "publicaciones": 999,
+    "ultima": "2026-11-14",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-14",
+   "activa": false
+  },
+  {
+   "id": "nueva:Libertad y Desarrollo",
+   "nicho": "derecha",
+   "nombre": "Libertad y Desarrollo",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q6541314",
+     "label": "Libertad y Desarrollo",
+     "desc": "organization"
+    }
+   ],
+   "web": {
+    "dominio": "lyd.org",
+    "responde": true,
+    "final": "https://lyd.org/",
+    "titulo": "Libertad y Desarrollo | CENTRO DE ESTUDIOS E INVESTIGACION QUE PROMUEVE LOS VALORES Y PRINCIPIOS DE UNA SOCIEDAD LIBRE.",
+    "site_name": "Libertad y Desarrollo",
+    "ig_enlazados": [
+     "lydchile"
+    ],
+    "yt_enlazados": [
+     "user/LibertadyDesarrollo"
+    ],
+    "rss": "https://lyd.org/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-04",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "lydchile",
+    "nombre": "Libertad y Desarrollo",
+    "seguidores": 22317,
+    "publicaciones": 1403,
+    "ultima": "2026-12-02",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UC1kBn-pkSepyMFMbLh0xRWg",
+    "cid": "UC1kBn-pkSepyMFMbLh0xRWg",
+    "titulo": "Libertad y Desarrollo Chile",
+    "ultima": "2026-11-26"
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:Revolución Democrática",
+   "nicho": "izquierda",
+   "nombre": "Revolución Democrática",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q6107151",
+     "label": "Revolución Democrática",
+     "desc": "partido político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "revoluciondemocratica",
+    "nombre": "Frente Amplio Chile",
+    "seguidores": 43256,
+    "publicaciones": 1,
+    "ultima": "2024-07-17",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2024-07-17",
+   "activa": false
+  },
+  {
+   "id": "nueva:Partido Comunes",
+   "nicho": "izquierda",
+   "nombre": "Partido Comunes",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "comunes.col",
+    "nombre": "COMUNES 🌹",
+    "seguidores": 20545,
+    "publicaciones": 2319,
+    "ultima": "2026-11-30",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-11-30",
+   "activa": true
+  },
+  {
+   "id": "nueva:Convergencia Social",
+   "nicho": "izquierda",
+   "nombre": "Convergencia Social",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q63565503",
+     "label": "Convergencia Social",
+     "desc": "partido político chileno"
+    },
+    {
+     "qid": "Q5786131",
+     "label": "Convergencia Socialista",
+     "desc": "coalición política chilena (1979-1983)"
+    }
+   ],
+   "notas": [
+    "sitio convergenciasocial.cl (wikidata): ConnectionError"
+   ],
+   "instagram": {
+    "handle": "convergenciasocial",
+    "nombre": "Punto de Convergencia",
+    "seguidores": 0,
+    "publicaciones": 5,
+    "ultima": "2026-09-05",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-09-05",
+   "activa": false
+  },
+  {
+   "id": "nueva:Frente Amplio Chile",
+   "nicho": "izquierda",
+   "nombre": "Frente Amplio Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "frenteampliochile.cl",
+    "responde": true,
+    "final": "https://frenteampliochile.cl/",
+    "titulo": "Frente Amplio Chile - Cuidemos lo bueno, cambiemos lo injusto",
+    "site_name": "Frente Amplio Chile",
+    "ig_enlazados": [
+     "frenteamplio.cl"
+    ],
+    "yt_enlazados": [
+     "@elfrenteamplio"
+    ],
+    "rss": "https://frenteampliochile.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "frenteamplio.cl",
+    "nombre": "Frente Amplio",
+    "seguidores": 149067,
+    "publicaciones": 2676,
+    "ultima": "2026-12-05",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@elfrenteamplio",
+    "cid": "UC5dU6BZ7nf4r1gSl2EocW4w",
+    "titulo": "El Frente Amplio CL",
+    "ultima": "2026-12-03"
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Paulina Vodanovic",
+   "nicho": "izquierda",
+   "nombre": "Paulina Vodanovic",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q108173736",
+     "label": "Paulina Vodanovic Rojas",
+     "desc": "abogada y política chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "paulinavodanovic",
+    "nombre": "Paulina Vodanovic",
+    "seguidores": 23659,
+    "publicaciones": 3629,
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:Constanza Martínez",
+   "nicho": "izquierda",
+   "nombre": "Constanza Martínez",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q112226569",
+     "label": "Constanza Paz Martínez Gil",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "constanzamartinezg",
+    "nombre": "Constanza Martinez Photographer",
+    "seguidores": 16603,
+    "publicaciones": 629,
+    "ultima": "2026-12-02",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-02",
+   "activa": true
+  },
+  {
+   "id": "nueva:Karol Cariola",
+   "nicho": "izquierda",
+   "nombre": "Karol Cariola",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q510917",
+     "label": "Karol Cariola",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "karolcariolaoliva",
+    "nombre": "Karol Cariola Oliva",
+    "seguidores": 315687,
+    "publicaciones": 3796,
+    "ultima": "2026-12-03",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UCfN8lrUpIFrxMlaETOUrCIg",
+    "cid": "UCfN8lrUpIFrxMlaETOUrCIg",
+    "titulo": "Karol Cariola",
+    "ultima": "2026-06-05"
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "nueva:Gael Yeomans",
+   "nicho": "izquierda",
+   "nombre": "Gael Yeomans",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q51144757",
+     "label": "Gael Yeomans",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [
+    "sitio gaelyeomans.cl (wikidata): ConnectionError"
+   ],
+   "instagram": {
+    "handle": "gaelyeomans",
+    "nombre": "Gael Fernanda Yeomans Araya",
+    "seguidores": 101220,
+    "publicaciones": 2662,
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UCx1YL2jvAU4dSITDM8UwtqA",
+    "cid": "UCx1YL2jvAU4dSITDM8UwtqA",
+    "titulo": "Gael Yeomans",
+    "ultima": "2026-12-04"
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:Tomás Vodanovic",
+   "nicho": "izquierda",
+   "nombre": "Tomás Vodanovic",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q106892691",
+     "label": "Tomás Vodanovic",
+     "desc": "sociólogo y político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "tomasvodanovic",
+    "nombre": "Tomás Vodanovic",
+    "seguidores": 499878,
+    "publicaciones": 4058,
+    "ultima": "2026-12-05",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Juventud Socialista de Chile",
+   "nicho": "jovenes",
+   "nombre": "Juventud Socialista de Chile",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q5957169",
+     "label": "Juventud Socialista de Chile",
+     "desc": "Chilean Youth Organization advocating socialism"
+    }
+   ],
+   "web": {
+    "dominio": "jschile.cl",
+    "responde": true,
+    "final": "https://pschile.cl/jschile/",
+    "titulo": "INICIO - Juventud Socialista de Chile",
+    "site_name": "Juventud Socialista de Chile",
+    "ig_enlazados": [
+     "juventudsocialista"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://pschile.cl/jschile/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-04",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "juventudsocialista",
+    "nombre": "JUVENTUD SOCIALISTA DE CHILE",
+    "seguidores": 29733,
+    "publicaciones": 1306,
+    "ultima": "2026-12-05",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Hospital Clínico UC",
+   "nicho": "salud",
+   "nombre": "Hospital Clínico UC",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "ucchristus.cl",
+    "responde": true,
+    "final": "https://www.ucchristus.cl/",
+    "titulo": "Clínica, Hospital y Centros Médicos | UC CHRISTUS",
+    "site_name": "reduc",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "fecha_por": "google_noticias",
+    "ultima": "2026-12-03",
+    "origen": "buscador",
+    "parecido": 0.67
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "hospitalclinicouchile",
+    "nombre": "RedClinica",
+    "seguidores": 37384,
+    "publicaciones": 2926,
+    "ultima": "2026-12-03",
+    "origen": "buscador",
+    "parecido": 0.67
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "nueva:Clínica Universidad de los Andes",
+   "nicho": "salud",
+   "nombre": "Clínica Universidad de los Andes",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q136506061",
+     "label": "Clínica Universidad de los Andes",
+     "desc": "hospital universitario privado en Las Condes, Santiago de Chile"
+    }
+   ],
+   "notas": [
+    "sitio clinicauandes.cl (wikidata): HTTP 403"
+   ],
+   "instagram": {
+    "handle": "clinicauandes",
+    "nombre": "Clínica Universidad de los Andes",
+    "seguidores": 36388,
+    "publicaciones": 3324,
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:Hospital Clínico Regional de Concepción",
+   "nicho": "salud",
+   "nombre": "Hospital Clínico Regional de Concepción",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "hospitalregional.cl",
+    "responde": true,
+    "final": "https://hospitalregional.cl/",
+    "titulo": "Hospital Clínico Regional Dr. Guillermo Grant Benavente - Concepción, Chile",
+    "site_name": "",
+    "ig_enlazados": [
+     "hggbconcepcion"
+    ],
+    "yt_enlazados": [
+     "user/hggbconce"
+    ],
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "hggbconcepcion",
+    "nombre": "Hospital Guillermo Grant Benavente",
+    "seguidores": 20907,
+    "publicaciones": 1366,
+    "ultima": "2026-12-05",
+    "origen": "sitio",
+    "parecido": 0.25
+   },
+   "youtube": {
+    "ref": "user/hggbconce",
+    "cid": "UCjU6l2axjpTs1-WlgN1LFnQ",
+    "titulo": "Hospital Guillermo Grant- Concepción",
+    "ultima": "2025-01-15"
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Hospital Carlos Van Buren",
+   "nicho": "salud",
+   "nombre": "Hospital Carlos Van Buren",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q5908381",
+     "label": "Hospital Carlos Van Buren",
+     "desc": "hospital de Valparaíso, Chile"
+    }
+   ],
+   "web": {
+    "dominio": "hospitalcarlosvanburen.cl",
+    "responde": true,
+    "final": "https://hospitalcarlosvanburen.cl/",
+    "titulo": "Hospital Carlos Van Buren - Un mejor Hospital para todos",
+    "site_name": "Hospital Carlos Van Buren",
+    "ig_enlazados": [],
+    "yt_enlazados": [
+     "channel/UCr8ZHiASQffx2r34SssUoUg"
+    ],
+    "rss": "https://hospitalcarlosvanburen.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-11-13",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "hospitalcarlosvanburen",
+    "nombre": "Hospital Carlos Van Buren",
+    "seguidores": 10386,
+    "publicaciones": 1414,
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UCr8ZHiASQffx2r34SssUoUg",
+    "cid": "UCr8ZHiASQffx2r34SssUoUg",
+    "titulo": "Hospital Carlos Van Buren",
+    "ultima": "2026-10-07"
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:Irací Hassler",
+   "nicho": "izquierda",
+   "nombre": "Irací Hassler",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q106866749",
+     "label": "Irací Hassler",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [
+    "sitio iracihassler.cl (wikidata): ConnectionError"
+   ],
+   "ig_descartados": [
+    {
+     "handle": "iracixstgo",
+     "error": "110: Invalid user id",
+     "origen": "wikidata"
+    }
+   ],
+   "instagram": {
+    "handle": "iraci.hassler",
+    "nombre": "Irací Hassler Jacob",
+    "seguidores": 183694,
+    "publicaciones": 5569,
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Hospital Regional de Antofagasta",
+   "nicho": "salud",
+   "nombre": "Hospital Regional de Antofagasta",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q5902851",
+     "label": "Hospital Regional de Antofagasta",
+     "desc": "hospital público de Chile"
+    }
+   ],
+   "web": {
+    "dominio": "hospitalantofagasta.gob.cl",
+    "responde": true,
+    "final": "https://www.hospitalantofagasta.gob.cl/",
+    "titulo": "Hospital Regional Dr. Leonardo Guzmán - Sitio Informativo del Hospital Regional de Antofagasta",
+    "site_name": "Hospital Regional Dr. Leonardo Guzmán",
+    "ig_enlazados": [
+     "hospitalantofagasta"
+    ],
+    "yt_enlazados": [
+     "@hospitalregionalantofagast4869"
+    ],
+    "ultima": "2017-11-06",
+    "origen": "wikidata",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "hospitalantofagasta",
+    "nombre": "Hospital Regional Antofagasta",
+    "seguidores": 17506,
+    "publicaciones": 4545,
+    "ultima": "2026-12-05",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@hospitalregionalantofagast4869",
+    "cid": "UCKOJ6faSWDZAHLsSW9mCSXQ",
+    "titulo": "Hospital Regional Antofagasta Audiovisual",
+    "ultima": "2026-10-22"
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Hospital Clínico de Magallanes",
+   "nicho": "salud",
+   "nombre": "Hospital Clínico de Magallanes",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q26720972",
+     "label": "Hospital Clínico de Magallanes",
+     "desc": "hospital de Punta Arenas, Chile"
+    }
+   ],
+   "web": {
+    "dominio": "hospitalclinicomagallanes.cl",
+    "responde": true,
+    "final": "https://hospitalclinicomagallanes.cl/",
+    "titulo": "Hospital Clínico Magallanes - Hospital Clínico Magallanes",
+    "site_name": "Hospital Clínico Magallanes",
+    "ig_enlazados": [
+     "hospitalclinicomagallanes"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://hospitalclinicomagallanes.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-01",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "hospitalclinicomagallanes",
+    "nombre": "Hospital Clínico Magallanes",
+    "seguidores": 16586,
+    "publicaciones": 3540,
+    "ultima": "2026-12-05",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Colegio de Psicólogos de Chile",
+   "nicho": "salud",
+   "nombre": "Colegio de Psicólogos de Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "colpsi.cl",
+    "responde": true,
+    "final": "https://www.colpsi.cl/",
+    "titulo": "Colegio de Psicólogas y Psicólogos de Chile A.G",
+    "site_name": "",
+    "ig_enlazados": [
+     "colpsichile"
+    ],
+    "yt_enlazados": [
+     "@colpsichile"
+    ],
+    "rss": "https://www.colpsi.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-05-27",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "colpsichile",
+    "nombre": "Colegio de Psicólogas y Psicólogos de Chile A.G.",
+    "seguidores": 30158,
+    "publicaciones": 474,
+    "ultima": "2026-12-05",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@colpsichile",
+    "cid": "UClReJyLU6-5sMiFuM5YX0CQ",
+    "titulo": "colpsichile",
+    "ultima": "2026-11-21"
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Colegio de Nutricionistas de Chile",
+   "nicho": "salud",
+   "nombre": "Colegio de Nutricionistas de Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "colegiodenutricionistas.cl",
+    "responde": true,
+    "final": "https://colegiodenutricionistas.cl/",
+    "titulo": "Bienvenidas(os) al Colegio de Nutricionistas de Chile - Colegio de Nutricionistas de Chile",
+    "site_name": "Colegio de Nutricionistas de Chile",
+    "ig_enlazados": [
+     "colegio_de_nutricionistas"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://colegiodenutricionistas.cl/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2026-11-25",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "colegio_de_nutricionistas",
+    "nombre": "Nutricionistas de Chile",
+    "seguidores": 40164,
+    "publicaciones": 2023,
+    "ultima": "2026-12-03",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "nueva:Tottus Chile",
+   "nicho": "hogar",
+   "nombre": "Tottus Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "tottus.com",
+    "responde": true,
+    "final": "https://tottus.com/",
+    "titulo": "Supermercado Tottus",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": null,
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "tottus_cl",
+    "nombre": "Tottus Chile",
+    "seguidores": 318995,
+    "publicaciones": 2420,
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Cocina Chilena recetas",
+   "nicho": "hogar",
+   "nombre": "Cocina Chilena recetas",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "cocina-chilena.com",
+    "responde": true,
+    "final": "https://www.cocina-chilena.com/",
+    "titulo": "Deliciosas recetas de la cocina chilena",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": null,
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "enmicocinahoy",
+    "nombre": "La Cocina Chilena de Pilar",
+    "seguidores": 62612,
+    "publicaciones": 4757,
+    "ultima": "2026-12-03",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "nueva:Mujeres de Zonas de Sacrificio",
+   "nicho": "ambientalismo",
+   "nombre": "Mujeres de Zonas de Sacrificio",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Lo Valledor",
+   "nicho": "hogar",
+   "nombre": "Lo Valledor",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q15919048",
+     "label": "Estación Lo Valledor",
+     "desc": "estación de ferrocarril de Chile"
+    },
+    {
+     "qid": "Q5977973",
+     "label": "Lo Valledor",
+     "desc": "estación del Metro de Santiago, Chile"
+    }
+   ],
+   "web": {
+    "dominio": "mercadolovalledor.cl",
+    "responde": true,
+    "final": "https://mercadolovalledor.cl/",
+    "titulo": "Mercado Mayorista Lo Valledor | El centro hortofrutícola de Chile",
+    "site_name": "Mercado Mayorista Lo Valledor",
+    "ig_enlazados": [
+     "instalovalledor"
+    ],
+    "yt_enlazados": [
+     "user/LoValledorTV"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "instalovalledor",
+    "nombre": "Mercado Mayorista Lo Valledor",
+    "seguidores": 18211,
+    "publicaciones": 1111,
+    "ultima": "2026-12-02",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "user/LoValledorTV",
+    "cid": "UCTF1Nxc9sW3jF_KSaBJ3v2A",
+    "titulo": "Mercado Mayorista Lo Valledor",
+    "ultima": "2026-08-25"
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:Revista Ya El Mercurio",
+   "nicho": "hogar",
+   "nombre": "Revista Ya El Mercurio",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "elmercurio.com",
+    "responde": true,
+    "final": "https://digital.elmercurio.com/2026/12/06/A",
+    "titulo": "2026-12-06 | Homepage | Diario El Mercurio",
+    "site_name": "El Mercurio",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 0.5,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "revista_ya",
+    "nombre": "Revista Ya",
+    "seguidores": 90759,
+    "publicaciones": 3723,
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Radio Madero",
+   "nicho": "farandula",
+   "nombre": "Radio Madero",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "madero.cl",
+    "responde": true,
+    "final": "https://madero.cl/",
+    "titulo": "Plataforma integrada de medios - Madero",
+    "site_name": "Madero",
+    "ig_enlazados": [
+     "maderocl"
+    ],
+    "yt_enlazados": [
+     "@madero_tv",
+     "channel/UCQz1yGDi9kVLONWymhQ1VVw"
+    ],
+    "rss": "https://madero.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "maderocl",
+    "nombre": "Madero CL",
+    "seguidores": 22483,
+    "publicaciones": 24037,
+    "ultima": "2026-12-06",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@madero_tv",
+    "cid": "UCqTs5dbtCcmGDFSCYCFVA0Q",
+    "titulo": "Madero CL",
+    "ultima": "2026-12-05"
+   },
+   "ultima": "2026-12-06",
+   "activa": true
+  },
+  {
+   "id": "nueva:Crianza Respetuosa",
+   "nicho": "hogar",
+   "nombre": "Crianza Respetuosa",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "redcrianzarespetuosa.cl",
+    "responde": true,
+    "final": "https://redcrianzarespetuosa.cl/",
+    "titulo": "Red Chilena de Crianza Respetuosa | Red Chilena de Crianza Respetuosa",
+    "site_name": "",
+    "ig_enlazados": [
+     "redcrianzarespetuosa.cl"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://redcrianzarespetuosa.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-05-19",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "redcrianzarespetuosa.cl",
+    "nombre": "Corporación Red Chilena de Crianza Respetuosa",
+    "seguidores": 19544,
+    "publicaciones": 834,
+    "ultima": "2026-12-03",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "nueva:Cámara Regional del Comercio de Valparaíso",
+   "nicho": "finanzas",
+   "nombre": "Cámara Regional del Comercio de Valparaíso",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Cámara de Comercio de Punta Arenas",
+   "nicho": "finanzas",
+   "nombre": "Cámara de Comercio de Punta Arenas",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Radio Neura",
+   "nicho": "farandula",
+   "nombre": "Radio Neura",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "radioneuraarica.cl",
+    "responde": true,
+    "final": "https://radioneuraarica.cl/",
+    "titulo": "Radio Neura Arica | Bienvenidos::::",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://radioneuraarica.cl/feed/",
+    "fecha_por": "google_noticias",
+    "ultima": "2026-12-01",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "radioneurafm",
+    "nombre": "Radio Neura FM",
+    "seguidores": 272,
+    "publicaciones": 4,
+    "ultima": "2021-08-30",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-01",
+   "activa": true
+  },
+  {
+   "id": "nueva:Thema TV",
+   "nicho": "farandula",
+   "nombre": "Thema TV",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "thematelevision.cl",
+    "responde": true,
+    "final": "https://www.thematelevision.cl/",
+    "titulo": "Thema Televisión",
+    "site_name": "Thema Televisión",
+    "ig_enlazados": [
+     "thema_television"
+    ],
+    "yt_enlazados": [
+     "@thematelevisionhd6794"
+    ],
+    "rss": "https://www.thematelevision.cl/rss/feed",
+    "fecha_por": "feed",
+    "ultima": "2026-12-03",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "thema_television",
+     "error": "110: Invalid user id",
+     "origen": "sitio"
+    }
+   ],
+   "instagram": {
+    "handle": "thema.tv",
+    "nombre": "Thema Televisión",
+    "seguidores": 700,
+    "publicaciones": 308,
+    "ultima": "2026-02-14",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@thematelevisionhd6794",
+    "cid": "UCraDKG3400c1seP9HPR2HZg",
+    "titulo": "Thema Televisión HD",
+    "ultima": "2025-11-29"
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "nueva:Corpade apoderados",
+   "nicho": "hogar",
+   "nombre": "Corpade apoderados",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "coordinadora.corpade",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "corpade",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "corpade.ec",
+    "nombre": "Corporación de Artesanos del Ecuador",
+    "seguidores": 151,
+    "publicaciones": 53,
+    "ultima": "2026-11-21",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-11-21",
+   "activa": false
+  },
+  {
+   "id": "nueva:Polar Noticias",
+   "nicho": "regiones",
+   "nombre": "Polar Noticias",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "radiopolar.com",
+    "responde": true,
+    "final": "https://www.radiopolar.com/",
+    "titulo": "Radio Polar | Polar Comunicaciones | Región de Magallanes",
+    "site_name": "Polar Comunicaciones",
+    "ig_enlazados": [
+     "polarcomunicaciones"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://www.radiopolar.com/rss/feed",
+    "fecha_por": "feed",
+    "ultima": "2026-12-06",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "polarcomunicaciones",
+    "nombre": "Radio Polar",
+    "seguidores": 43446,
+    "publicaciones": 27958,
+    "ultima": "2026-12-06",
+    "origen": "sitio",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-06",
+   "activa": true
+  },
+  {
+   "id": "nueva:Mundo Agro Chile",
+   "nicho": "regiones",
+   "nombre": "Mundo Agro Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "mundoagro.io",
+    "responde": true,
+    "final": "https://mundoagro.io/cl/",
+    "titulo": "Mundoagro | Noticias y técnica frutícola",
+    "site_name": "Mundoagro",
+    "ig_enlazados": [
+     "revistamundoagro"
+    ],
+    "yt_enlazados": [
+     "@revistamundoagro"
+    ],
+    "rss": "https://mundoagro.io/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "revistamundoagro",
+    "nombre": "Mundoagro",
+    "seguidores": 38444,
+    "publicaciones": 4025,
+    "ultima": "2026-12-04",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@revistamundoagro",
+    "cid": "UCArhQOB6x__oFmh_JJ33UoA",
+    "titulo": "Mundoagro",
+    "ultima": "2026-11-09"
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:CSIRT de Gobierno",
+   "nicho": "tecnologia",
+   "nombre": "CSIRT de Gobierno",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "bacsirt",
+    "nombre": "Centro de Ciberseguridad",
+    "seguidores": 13773,
+    "publicaciones": 418,
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:Corparaucanía",
+   "nicho": "finanzas",
+   "nombre": "Corparaucanía",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "corpa.tideapps.com",
+    "responde": true,
+    "final": "https://corpa.tideapps.com/",
+    "titulo": "Corparaucania – Corporación para el Desarrollo Productivo de La Araucanía",
+    "site_name": "",
+    "ig_enlazados": [
+     "corparaucania"
+    ],
+    "yt_enlazados": [
+     "user/corparaucaniachile"
+    ],
+    "rss": "https://corpa.tideapps.com/feed/",
+    "fecha_por": "feed",
+    "ultima": "2006-03-14",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "corparaucania",
+    "nombre": "Corparaucanía",
+    "seguidores": 4163,
+    "publicaciones": 961,
+    "ultima": "2026-11-12",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "user/corparaucaniachile",
+    "cid": "UC62K-GQYq1zKcpNtakJtbHQ",
+    "titulo": "Corparaucanía",
+    "ultima": "2026-08-26"
+   },
+   "ultima": "2026-11-12",
+   "activa": false
+  },
+  {
+   "id": "nueva:Asociación Indígena Aymara Arica",
+   "nicho": "pueblos",
+   "nombre": "Asociación Indígena Aymara Arica",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Laboratoria",
+   "nicho": "tecnologia",
+   "nombre": "Laboratoria",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "laboratoriala",
+    "nombre": "Laboratoria",
+    "seguidores": 63183,
+    "publicaciones": 1519,
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:Pueblo Atacameño Lickanantay",
+   "nicho": "pueblos",
+   "nombre": "Pueblo Atacameño Lickanantay",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Universidad Católica de Temuco",
+   "nicho": "pueblos",
+   "nombre": "Universidad Católica de Temuco",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q2744138",
+     "label": "Universidad Católica de Temuco",
+     "desc": "universidad de Chile"
+    },
+    {
+     "qid": "Q74537595",
+     "label": "Universidad Católica de Temuco, Facultad de Ciencias Sociales",
+     "desc": "organisation involved in scholarly research"
+    }
+   ],
+   "web": {
+    "dominio": "vinculacion.uct.cl",
+    "responde": true,
+    "final": "https://vinculacion.uct.cl/",
+    "titulo": "Dirección de Vinculación con el Medio en Universidad Católica de Temuco – Dirección de Vinculación con el Medio en Universidad Católica de Temuco",
+    "site_name": "",
+    "ig_enlazados": [
+     "uctemuco",
+     "vinculacion.uct"
+    ],
+    "yt_enlazados": [
+     "user/canaluctemuco"
+    ],
+    "rss": "https://vinculacion.uct.cl/feed/",
+    "fecha_por": "google_noticias",
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [
+    "sitio uct.cl (wikidata): no coincide el nombre: Inicio > UCT"
+   ],
+   "instagram": {
+    "handle": "uctemuco",
+    "nombre": "Universidad Católica de Temuco",
+    "seguidores": 38623,
+    "publicaciones": 7987,
+    "ultima": "2026-12-05",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "user/canaluctemuco",
+    "cid": "UCRzO9L02xVujkmFosiY7iiA",
+    "titulo": "UC Temuco",
+    "ultima": "2026-12-01"
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "nueva:SEREMI de Educación Biobío",
+   "nicho": "hogar",
+   "nombre": "SEREMI de Educación Biobío",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "educaciondelbiobio",
+    "nombre": "Seremi de Educación Región del Biobío",
+    "seguidores": 21661,
+    "publicaciones": 4529,
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:Mapuche Kimeltuwe",
+   "nicho": "pueblos",
+   "nombre": "Mapuche Kimeltuwe",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "kimeltuwe",
+    "nombre": "Kimeltuwe",
+    "seguidores": 62102,
+    "publicaciones": 1334,
+    "ultima": "2025-06-13",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2025-06-13",
+   "activa": false
+  },
+  {
+   "id": "nueva:Comunidad Mapuche Urbana",
+   "nicho": "pueblos",
+   "nombre": "Comunidad Mapuche Urbana",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "comunidad_mapuche",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Pueblo Chango",
+   "nicho": "pueblos",
+   "nombre": "Pueblo Chango",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "pueblosindigenas.es",
+    "responde": true,
+    "final": "https://pueblosindigenas.es/",
+    "titulo": "Pueblos indígenas del mundo: culturas y lenguas",
+    "site_name": "Pueblos Indigenas",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://pueblosindigenas.es/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-11-25",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "consejo_nacional_pueblo_chango",
+    "nombre": "Consejo Nacional del Pueblo Chango",
+    "seguidores": 1441,
+    "publicaciones": 87,
+    "ultima": "2026-07-16",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-25",
+   "activa": true
+  },
+  {
+   "id": "nueva:Consejo de Ancianos Rapa Nui",
+   "nicho": "pueblos",
+   "nombre": "Consejo de Ancianos Rapa Nui",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "codeipa_rapa_nui",
+    "nombre": "CODEIPA",
+    "seguidores": 3674,
+    "publicaciones": 734,
+    "ultima": "2026-12-03",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "nueva:Pato Pimienta",
+   "nicho": "humor",
+   "nombre": "Pato Pimienta",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q6066358",
+     "label": "Pato Pimienta",
+     "desc": "actor y comediante chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "patopimienta",
+    "nombre": "Patricio Pimienta",
+    "seguidores": 125656,
+    "publicaciones": 1892,
+    "ultima": "2026-11-26",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-26",
+   "activa": true
+  },
+  {
+   "id": "nueva:Sinergia humor",
+   "nicho": "humor",
+   "nombre": "Sinergia humor",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "sinergiacomunidadok",
+    "nombre": "Sinergia comunidad",
+    "seguidores": 386,
+    "publicaciones": 11,
+    "ultima": "2026-07-21",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-07-21",
+   "activa": false
+  },
+  {
+   "id": "nueva:Escuela de Mapudungun",
+   "nicho": "pueblos",
+   "nombre": "Escuela de Mapudungun",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "escuelamapudungung857",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Rodrigo Muñoz comediante",
+   "nicho": "humor",
+   "nombre": "Rodrigo Muñoz comediante",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "rodrigoomunoz",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Toto Acuña",
+   "nicho": "humor",
+   "nombre": "Toto Acuña",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "totoacunaoficial",
+    "nombre": "Francisco Acuña",
+    "seguidores": 263712,
+    "publicaciones": 633,
+    "ultima": "2026-11-03",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-03",
+   "activa": false
+  },
+  {
+   "id": "nueva:Ignacio Socías",
+   "nicho": "humor",
+   "nombre": "Ignacio Socías",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q126313772",
+     "label": "Ignacio Socías",
+     "desc": "comediante chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "elsocias",
+    "nombre": "Ignacio Socías",
+    "seguidores": 461877,
+    "publicaciones": 2397,
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "nueva:Ciberseguridad Chile",
+   "nicho": "tecnologia",
+   "nombre": "Ciberseguridad Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "ciberseguridadchile",
+    "nombre": "Ciberseguridad Chile ®",
+    "seguidores": 7,
+    "publicaciones": 4,
+    "ultima": "2024-07-18",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2024-07-18",
+   "activa": false
+  },
+  {
+   "id": "nueva:Fabián Ibarra comediante",
+   "nicho": "humor",
+   "nombre": "Fabián Ibarra comediante",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "fabian_ibarra_",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "fabianibarra12",
+    "nombre": "Fabian Ibarra",
+    "seguidores": 258,
+    "publicaciones": 107,
+    "ultima": "2026-10-20",
+    "origen": "buscador",
+    "parecido": 0.67
+   },
+   "ultima": "2026-10-20",
+   "activa": false
+  },
+  {
+   "id": "nueva:Hospital Clínico Veterinario Universidad Mayor",
+   "nicho": "mascotas",
+   "nombre": "Hospital Clínico Veterinario Universidad Mayor",
+   "accion": "nueva",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "nueva:Women in Tech Chile",
+   "nicho": "tecnologia",
+   "nombre": "Women in Tech Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "women-in-tech.org",
+    "responde": true,
+    "final": "https://women-in-tech.org/",
+    "titulo": "Home 2026 - Women in Tech® Global",
+    "site_name": "Women in Tech® Global",
+    "ig_enlazados": [
+     "womenintechorg"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://women-in-tech.org/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2026-10-26",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "womenintechorg",
+    "nombre": "Women In Tech Gobal",
+    "seguidores": 34768,
+    "publicaciones": 1974,
+    "ultima": "2026-06-08",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-10-26",
+   "activa": false
+  },
+  {
+   "id": "nueva:Platanus Hack",
+   "nicho": "tecnologia",
+   "nombre": "Platanus Hack",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "hack.platan.us",
+    "responde": true,
+    "final": "https://hack.platan.us/",
+    "titulo": "Platanus Hack 26: Latam Tour",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-11-04",
+    "origen": "buscador",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "platanusventures",
+    "nombre": "Platanus",
+    "seguidores": 5128,
+    "publicaciones": 62,
+    "ultima": "2026-11-11",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-11-11",
+   "activa": false
+  },
+  {
+   "id": "nueva:Fundación Gatos Chile",
+   "nicho": "mascotas",
+   "nombre": "Fundación Gatos Chile",
+   "accion": "nueva",
+   "wikidata": [],
+   "web": {
+    "dominio": "vidadegatoschile.cl",
+    "responde": true,
+    "final": "https://vidadegatoschile.cl/",
+    "titulo": "Vida de Gatos Chile",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "fecha_por": "sitemap",
+    "ultima": "2026-11-10",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "vidadegatoschile",
+    "nombre": "FUNDACIÓN VIDA DE GATOS CHILE",
+    "seguidores": 108901,
+    "publicaciones": 1690,
+    "ultima": "2026-12-06",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-06",
+   "activa": true
+  },
+  {
+   "id": "nueva:Chile Digital",
+   "nicho": "tecnologia",
+   "nombre": "Chile Digital",
+   "accion": "nueva",
+   "wikidata": [
+    {
+     "qid": "Q125606438",
+     "label": "Chile Digital Fest",
+     "desc": ""
+    }
+   ],
+   "web": {
+    "dominio": "digital-chile.com",
+    "responde": true,
+    "final": "https://digital-chile.com/",
+    "titulo": "Chile Digital",
+    "site_name": "",
+    "ig_enlazados": [
+     "dpl_news"
+    ],
+    "yt_enlazados": [
+     "@dpl_news"
+    ],
+    "rss": "https://digital-chile.com/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-05-06",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "notas": [
+    "sitio pomeloproducciones.cl (wikidata): ConnectionError"
+   ],
+   "ig_descartados": [
+    {
+     "handle": "chiledigitalfest",
+     "error": "110: Invalid user id",
+     "origen": "wikidata"
+    }
+   ],
+   "instagram": {
+    "handle": "dpl_news",
+    "nombre": "DPL News",
+    "seguidores": 1319,
+    "publicaciones": 2260,
+    "ultima": "2026-12-05",
+    "origen": "sitio",
+    "parecido": 0.0
+   },
+   "youtube": {
+    "ref": "@dpl_news",
+    "cid": "UCLT2BHsc7FMduEiaGaZgQfg",
+    "titulo": "DPL News",
+    "ultima": "2026-10-13"
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  }
+ ]
+}
