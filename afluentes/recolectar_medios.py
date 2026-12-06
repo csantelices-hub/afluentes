@@ -122,7 +122,9 @@ def canal_youtube(handle: str) -> str:
     cache = leer_json(DATOS / "estado" / "youtube_ids.json", {})
     if handle in cache:
         return cache[handle]
-    h = handle if handle.startswith("@") else "@" + handle
+    if re.fullmatch(r"(channel/)?UC[\w-]{22}", handle):
+        return handle.split("/")[-1]
+    h = handle if handle.startswith(("@", "c/", "user/")) else "@" + handle
     r = requests.get(f"https://www.youtube.com/{urllib.parse.quote(h)}", headers=CABECERAS | {"Accept-Language": "es-CL"},
                      cookies={"CONSENT": "YES+1"}, timeout=30)
     r.raise_for_status()
