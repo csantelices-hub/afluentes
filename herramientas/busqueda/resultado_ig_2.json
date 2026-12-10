@@ -1,0 +1,3108 @@
+{
+ "fecha": "2026-12-10",
+ "dias": 14,
+ "estado": {
+  "ig_limite": true,
+  "ig_llamadas": 32,
+  "motores": {
+   "yahoo": {
+    "ok": 56,
+    "vacio": 2,
+    "bloqueado": false
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "bing": {
+    "ok": 7,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 3,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "ig:Sociedad Agrícola y Ganadera de Osorno SAGO",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Sociedad Agrícola y Ganadera de Osorno SAGO",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "sago.cl",
+    "responde": true,
+    "final": "https://sago.cl/",
+    "titulo": "SAGO AG – Sociedad Agrícola y Ganadera de Osorno A.G.",
+    "site_name": "SAGO AG",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://sago.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Asociación de Exportadores de Frutas ASOEX",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Asociación de Exportadores de Frutas ASOEX",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [
+    "sitio asoex.cl (planilla): ConnectionError"
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "ig:Radio Cooperativa Regiones",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Radio Cooperativa Regiones",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "cooperativa.cl",
+    "responde": true,
+    "final": "https://cooperativa.cl/",
+    "titulo": "Noticias de Chile, actualidad, deportes y streaming | Cooperativa",
+    "site_name": "Cooperativa.cl",
+    "ig_enlazados": [
+     "cooperativa",
+     "lanuestra.cl"
+    ],
+    "yt_enlazados": [
+     "@CooperativaFM",
+     "@LaNuestracl"
+    ],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.5,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "cooperativa",
+    "nombre": "Cooperativa",
+    "seguidores": 1365998,
+    "publicaciones": 34398,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 0.5
+   },
+   "youtube": {
+    "ref": "@CooperativaFM",
+    "cid": "UC13uZwIWmnmBJQuiTJWbVhQ",
+    "titulo": "CooperativaFM",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Asociación de Municipalidades de Chile (AMUCH)",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Asociación de Municipalidades de Chile (AMUCH)",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "amuch.cl",
+    "responde": true,
+    "final": "https://amuch.cl/",
+    "titulo": "AMUCH | Asociación de Municipalidades de Chile",
+    "site_name": "AMUCH",
+    "ig_enlazados": [
+     "amuchchile"
+    ],
+    "yt_enlazados": [
+     "@tvamuchchile"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "amuchchile",
+    "nombre": "Asociación de Municipalidades de Chile",
+    "seguidores": 12169,
+    "publicaciones": 2447,
+    "ultima": "2026-12-09",
+    "origen": "sitio",
+    "parecido": 0.5
+   },
+   "youtube": {
+    "ref": "@tvamuchchile",
+    "cid": "UCK6UkQwoby3GAKVFZD3bXmA",
+    "titulo": "TELEVISIÓN MUNICIPAL",
+    "ultima": "2026-11-26"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Revista del Campo (El Mercurio)",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Revista del Campo (El Mercurio)",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "elmercurio.com/campo",
+    "responde": true,
+    "final": "https://www.elmercurio.com/campo/",
+    "titulo": "El Mercurio.com Campo - El periódico líder de noticias en Chile | El Mercurio Campo",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2020-09-01",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "revistadelcampo",
+    "nombre": "Revista del Campo",
+    "seguidores": 29529,
+    "publicaciones": 1224,
+    "ultima": "2026-12-10",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Asociación Chilena de Municipalidades",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Asociación Chilena de Municipalidades",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q5708527",
+     "label": "Asociación Chilena de Municipalidades",
+     "desc": "organización de municipios"
+    }
+   ],
+   "web": {
+    "dominio": "achm.cl",
+    "responde": true,
+    "final": "https://www.achm.cl/",
+    "titulo": "Asociación Chilena de Municipalidades — 346 Comunas, Un Solo Chile",
+    "site_name": "Asociación Chilena de Municipalidades",
+    "ig_enlazados": [
+     "achmchile"
+    ],
+    "yt_enlazados": [
+     "channel/UCt_oLbolaEX0Us_TiEuSOUg"
+    ],
+    "rss": "https://www.achm.cl/feed.xml",
+    "fecha_por": "feed",
+    "ultima": "2026-12-04",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "achmchile",
+     "error": "110: Invalid user id",
+     "origen": "sitio"
+    }
+   ],
+   "instagram": {
+    "handle": "chilenademunicipalidades",
+    "nombre": "Asociación Chilena de Municipalidades",
+    "seguidores": 22169,
+    "publicaciones": 9445,
+    "ultima": "2026-12-10",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UCt_oLbolaEX0Us_TiEuSOUg",
+    "cid": "UCt_oLbolaEX0Us_TiEuSOUg",
+    "titulo": "Asociación Chilena de Municipalidades",
+    "ultima": "2026-12-03"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Soy Puerto Montt",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Soy Puerto Montt",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "soychile.cl/puerto-montt",
+    "responde": true,
+    "final": "https://soychile.cl/puerto-montt",
+    "titulo": "Puerto Montt - Región de Los Lagos | soypuertomontt.cl | Soychile.cl",
+    "site_name": "SoyChile.cl - Noticias de todo nuestro país",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.67,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "soy.depuerto",
+    "nombre": "Soy De Puerto/  @noticias de #puertomontt #chile",
+    "seguidores": 16219,
+    "publicaciones": 4196,
+    "ultima": "2026-12-10",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Observatorio Ciudadano",
+   "nicho": "Pueblos originarios",
+   "nombre": "Observatorio Ciudadano",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "observatorio.cl",
+    "responde": true,
+    "final": "https://observatorio.cl/",
+    "titulo": "Observatorio Ciudadano – Organización no gubernamental de defensa, promoción y documentación de derechos humanos",
+    "site_name": "",
+    "ig_enlazados": [
+     "observatoriociudadanochile"
+    ],
+    "yt_enlazados": [
+     "@observatoriociudadano8113"
+    ],
+    "rss": "https://observatorio.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-09",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "observatoriociudadanochile",
+    "nombre": "Observatorio Ciudadano",
+    "seguidores": 22387,
+    "publicaciones": 1321,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Ñuke Mapu (archivo)",
+   "nicho": "Pueblos originarios",
+   "nombre": "Ñuke Mapu (archivo)",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "mapuche.info",
+    "responde": true,
+    "final": "https://mapuche.info/",
+    "titulo": "Ñuke Mapu Centro de Documentación Mapuche.Info",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [
+     "user/MapucheInfo"
+    ],
+    "rss": "https://mapuche.info/?format=feed&type=rss",
+    "fecha_por": "google_noticias",
+    "ultima": "2026-12-03",
+    "origen": "planilla",
+    "parecido": 0.67
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "f_nukemapu",
+    "nombre": "Fundación Ñuke Mapu🌵",
+    "seguidores": 1239,
+    "publicaciones": 533,
+    "ultima": "2025-07-25",
+    "origen": "buscador",
+    "parecido": 0.67
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "ig:Fundación Aitue",
+   "nicho": "Pueblos originarios",
+   "nombre": "Fundación Aitue",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "aitue.cl",
+    "responde": true,
+    "final": "https://www.aitue.cl/",
+    "titulo": "Inmobiliaria Aitue",
+    "site_name": "Inmobiliaria Aitue",
+    "ig_enlazados": [
+     "inmobiliaria.aitue"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://www.aitue.cl/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "inmobiliaria.aitue",
+    "nombre": "Aitue",
+    "seguidores": 29106,
+    "publicaciones": 742,
+    "ultima": "2026-12-09",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Soy Valparaíso",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Soy Valparaíso",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "soychile.cl/valparaiso",
+    "responde": true,
+    "final": "https://soychile.cl/valparaiso",
+    "titulo": "Valparaíso - Región de Valparaíso | soyvalparaiso.cl | Soychile.cl",
+    "site_name": "SoyChile.cl - Noticias de todo nuestro país",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.5,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "soyvalparaiso",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "yosoyvalparaiso",
+    "nombre": "Yo soy Valparaíso",
+    "seguidores": 504,
+    "publicaciones": 24,
+    "ultima": "2024-05-24",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Moe Varua Rapa Nui",
+   "nicho": "Pueblos originarios",
+   "nombre": "Moe Varua Rapa Nui",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "moevarua.com",
+    "responde": true,
+    "final": "https://moevarua.com/",
+    "titulo": "Portal Cultural de Isla de Pascua | MoeVarua Rapa Nui",
+    "site_name": "moeVarua Rapa Nui",
+    "ig_enlazados": [
+     "moevarua_rapanui"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://moevarua.com/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-03",
+    "origen": "planilla",
+    "parecido": 0.75
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "moevarua_rapanui",
+    "nombre": "moeVarua Rapa Nui",
+    "seguidores": 4268,
+    "publicaciones": 333,
+    "ultima": "2026-12-04",
+    "origen": "sitio",
+    "parecido": 0.75
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "ig:FayerWayer",
+   "nicho": "Tecnología y gaming",
+   "nombre": "FayerWayer",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "fayerwayer.com",
+    "responde": true,
+    "final": "https://www.fayerwayer.com/",
+    "titulo": "FayerWayer",
+    "site_name": "FayerWayer",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://www.fayerwayer.com/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "fayerwayeroficial",
+    "nombre": "FayerWayer",
+    "seguidores": 29043,
+    "publicaciones": 3825,
+    "ultima": "2026-12-10",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Emol Tecnología",
+   "nicho": "Tecnología y gaming",
+   "nombre": "Emol Tecnología",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [
+    "sitio emol.com/noticias/Tecnologia (planilla): ConnectionError"
+   ],
+   "instagram": {
+    "handle": "emolcom",
+    "nombre": "Emol",
+    "seguidores": 109193,
+    "publicaciones": 2586,
+    "ultima": "2026-12-03",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "ig:TrendTIC",
+   "nicho": "Tecnología y gaming",
+   "nombre": "TrendTIC",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "trendtic.cl",
+    "responde": true,
+    "final": "https://www.trendtic.cl/",
+    "titulo": "trendTIC – Medio Especializado en tendencias tecnológicas",
+    "site_name": "",
+    "ig_enlazados": [
+     "revistatrendtic"
+    ],
+    "yt_enlazados": [
+     "@trendTIC"
+    ],
+    "rss": "https://www.trendtic.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "revistatrendtic",
+    "nombre": "Revista trendtic",
+    "seguidores": 2088,
+    "publicaciones": 1717,
+    "ultima": "2026-12-07",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@trendTIC",
+    "cid": "UCrmRNzRsJvsZik-1EN2yvAw",
+    "titulo": "trendTIC",
+    "ultima": "2026-11-16"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:País Digital",
+   "nicho": "Tecnología y gaming",
+   "nombre": "País Digital",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "paisdigital.org",
+    "responde": true,
+    "final": "https://paisdigital.org/",
+    "titulo": "Inicio 2026 - Fundación País Digital",
+    "site_name": "Fundación País Digital",
+    "ig_enlazados": [
+     "fpaisdigital"
+    ],
+    "yt_enlazados": [
+     "channel/UCt36MdB8YHX54A7om1sD5Ug"
+    ],
+    "rss": "https://paisdigital.org/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-01",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "fpaisdigital",
+    "nombre": "Fundación País Digital",
+    "seguidores": 19853,
+    "publicaciones": 1233,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UCt36MdB8YHX54A7om1sD5Ug",
+    "cid": "UCt36MdB8YHX54A7om1sD5Ug",
+    "titulo": "PAÍS DIGITAL",
+    "ultima": "2026-11-05"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:ACTI (Asociación Chilena de Empresas de TI)",
+   "nicho": "Tecnología y gaming",
+   "nombre": "ACTI (Asociación Chilena de Empresas de TI)",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "acti.cl",
+    "responde": true,
+    "final": "https://acti.cl/",
+    "titulo": "ACTI-2026",
+    "site_name": "Asociación Chilena de Empresas de Tecnologías de Información A.G.",
+    "ig_enlazados": [
+     "acti_chile"
+    ],
+    "yt_enlazados": [
+     "@ACTIChile"
+    ],
+    "rss": "https://acti.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-09",
+    "origen": "planilla",
+    "parecido": 0.33
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "acti_chile",
+    "nombre": "ACTI Chile",
+    "seguidores": 2430,
+    "publicaciones": 1226,
+    "ultima": "2026-12-09",
+    "origen": "sitio",
+    "parecido": 0.33
+   },
+   "youtube": {
+    "ref": "@ACTIChile",
+    "cid": "UC684QSfXwqHTmBkMwU3gLUA",
+    "titulo": "ACTI Chile",
+    "ultima": "2026-12-08"
+   },
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "ig:Derechos Digitales",
+   "nicho": "Tecnología y gaming",
+   "nombre": "Derechos Digitales",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "derechosdigitales.org",
+    "responde": true,
+    "final": "https://www.derechosdigitales.org/",
+    "titulo": "Derechos Digitales – En Derechos Digitales trabajamos por la autonomía y dignidad en el uso tecnológico, promoviendo tecnologías inclusivas y sostenib",
+    "site_name": "Derechos Digitales",
+    "ig_enlazados": [
+     "derechos_digitales"
+    ],
+    "yt_enlazados": [
+     "c/DerechosDigitales_latam"
+    ],
+    "rss": "https://www.derechosdigitales.org/feed/",
+    "fecha_por": "google_noticias",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "derechos_digitales",
+    "nombre": "Derechos Digitales",
+    "seguidores": 47202,
+    "publicaciones": 644,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "c/DerechosDigitales_latam",
+    "cid": "UCKk1mgUoYXftVvSV1xVrJHw",
+    "titulo": "Derechos Digitales",
+    "ultima": "2026-11-16"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Generadoras de Chile",
+   "nicho": "Tecnología y gaming",
+   "nombre": "Generadoras de Chile",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "generadoras.cl",
+    "responde": true,
+    "final": "https://generadoras.cl/",
+    "titulo": "Generadoras | Energía que Transforma Vidas",
+    "site_name": "",
+    "ig_enlazados": [
+     "generadoras.cl"
+    ],
+    "yt_enlazados": [
+     "@generadorasdechile2004"
+    ],
+    "rss": "https://generadoras.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-11-30",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "generadoras.cl",
+    "nombre": "Generadoras de Chile",
+    "seguidores": 4297,
+    "publicaciones": 409,
+    "ultima": "2026-12-07",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@generadorasdechile2004",
+    "cid": "UCejI1HkNpcrI4h1n-XLEkqg",
+    "titulo": "Generadoras de Chile",
+    "ultima": "2026-10-01"
+   },
+   "ultima": "2026-12-07",
+   "activa": true
+  },
+  {
+   "id": "ig:ACERA Energías Renovables",
+   "nicho": "Tecnología y gaming",
+   "nombre": "ACERA Energías Renovables",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "acera.cl",
+    "responde": true,
+    "final": "https://www.acera.cl/",
+    "titulo": "ACERA - Asociación Chilena de Energías Renovables y Almace.",
+    "site_name": "ACERA A.G. - Asociación Chilena de Energías Renovables y Almacenamiento",
+    "ig_enlazados": [
+     "acera.ag"
+    ],
+    "yt_enlazados": [
+     "channel/UCx22b-Ib3vu5k51y5P_P6eg"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-01",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "acera.ag",
+    "nombre": "ACERA AG",
+    "seguidores": 5882,
+    "publicaciones": 1165,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 0.33
+   },
+   "youtube": {
+    "ref": "channel/UCx22b-Ib3vu5k51y5P_P6eg",
+    "cid": "UCx22b-Ib3vu5k51y5P_P6eg",
+    "titulo": "ACERA AG",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Reporte Minero",
+   "nicho": "Tecnología y gaming",
+   "nombre": "Reporte Minero",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "reporteminero.cl",
+    "responde": true,
+    "final": "https://www.reporteminero.cl/",
+    "titulo": "Reporte Minero | El portal de minería en Chile",
+    "site_name": "Reporte Minero | El portal de minería en Chile",
+    "ig_enlazados": [
+     "reporteminero"
+    ],
+    "yt_enlazados": [
+     "channel/UCY4SaSp56EE6SuapmEhCg4Q"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "reporteminero",
+    "nombre": "Reporte Minero",
+    "seguidores": 59682,
+    "publicaciones": 8382,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UCY4SaSp56EE6SuapmEhCg4Q",
+    "cid": "UCY4SaSp56EE6SuapmEhCg4Q",
+    "titulo": "Reporte Minero",
+    "ultima": "2026-12-07"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Obispado de Punta Arenas",
+   "nicho": "Comunidades de fe",
+   "nombre": "Obispado de Punta Arenas",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "iglesiademagallanes.cl",
+    "responde": true,
+    "final": "https://iglesiademagallanes.cl/",
+    "titulo": "Iglesia de Magallanes | 80 años caminando juntos",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://iglesiademagallanes.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.0
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Revista Nueva Minería y Energía",
+   "nicho": "Tecnología y gaming",
+   "nombre": "Revista Nueva Minería y Energía",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "nuevamineria.com",
+    "responde": true,
+    "final": "https://www.nuevamineria.com/revista/",
+    "titulo": "Revista Nueva Minería & Energía",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [
+     "@revistanuevamineria"
+    ],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "revistanuevamineria",
+    "nombre": "Revista Nueva Minería y Energía",
+    "seguidores": 199,
+    "publicaciones": 15,
+    "ultima": "2023-12-14",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@revistanuevamineria",
+    "cid": "UCZYTffj88yFCRhLJhVQhOiQ",
+    "titulo": "Revista Nueva Mineria & Energia",
+    "ultima": "2026-03-13"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Arzobispado de Santiago",
+   "nicho": "Comunidades de fe",
+   "nombre": "Arzobispado de Santiago",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q175832",
+     "label": "Arquidiócesis de Santiago de Chile",
+     "desc": "roman catholic archdiocese in Chile"
+    }
+   ],
+   "web": {
+    "dominio": "iglesiadesantiago.cl",
+    "responde": true,
+    "final": "https://iglesiadesantiago.cl/",
+    "titulo": "Iglesia de Santiago |",
+    "site_name": "",
+    "ig_enlazados": [
+     "iglesiadesantiago"
+    ],
+    "yt_enlazados": [
+     "@iglesiadesantiago"
+    ],
+    "rss": "https://iglesiadesantiago.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "iglesiadesantiago",
+    "nombre": "Iglesia de Santiago de Chile",
+    "seguidores": 41640,
+    "publicaciones": 3499,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 0.5
+   },
+   "youtube": {
+    "ref": "@iglesiadesantiago",
+    "cid": "UC5VbiGJTJsrGNSxr84sSMUA",
+    "titulo": "Iglesia de Santiago",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Obispado de Temuco",
+   "nicho": "Comunidades de fe",
+   "nombre": "Obispado de Temuco",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "obispadodetemuco.cl",
+    "responde": true,
+    "final": "https://obispadotemuco.cl/",
+    "titulo": "Diócesis de Temuco",
+    "site_name": "Diócesis de Temuco",
+    "ig_enlazados": [
+     "diocesisdetemuco"
+    ],
+    "yt_enlazados": [
+     "channel/UCG9kl4EyTbVXlb0v3w2Rt-Q"
+    ],
+    "rss": "https://obispadotemuco.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "diocesisdetemuco",
+    "nombre": "Diócesis San José de Temuco",
+    "seguidores": 4799,
+    "publicaciones": 2180,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 0.5
+   },
+   "youtube": {
+    "ref": "channel/UCG9kl4EyTbVXlb0v3w2Rt-Q",
+    "cid": "UCG9kl4EyTbVXlb0v3w2Rt-Q",
+    "titulo": "Diócesis de Temuco",
+    "ultima": "2025-04-18"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Arzobispado de Puerto Montt",
+   "nicho": "Comunidades de fe",
+   "nombre": "Arzobispado de Puerto Montt",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "arzobispadodepuertomontt.cl",
+    "responde": true,
+    "final": "https://www.arzobispadodepuertomontt.cl/",
+    "titulo": "Arzobispado de Puerto Montt – Arzobispado de Puerto Montt",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://www.arzobispadodepuertomontt.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-09",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "ig:Obispado de Iquique",
+   "nicho": "Comunidades de fe",
+   "nombre": "Obispado de Iquique",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "iglesiadeiquique.cl",
+    "responde": true,
+    "final": "https://www.iglesiadeiquique.cl/",
+    "titulo": "Inicio | Diócesis de Iquique",
+    "site_name": "Diócesis de Iquique",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-07",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "iglesiadeiquique",
+     "error": "4: (#4) Application request limit reached",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": "2026-12-07",
+   "activa": true
+  },
+  {
+   "id": "ig:Revista Mensaje (jesuitas)",
+   "nicho": "Comunidades de fe",
+   "nombre": "Revista Mensaje (jesuitas)",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "mensaje.cl",
+    "responde": true,
+    "final": "https://www.mensaje.cl/",
+    "titulo": "Revista Mensaje | Política, Sociedad, Teología, Cultura",
+    "site_name": "Revista Mensaje | Revista Mensaje",
+    "ig_enlazados": [
+     "revistamensaje"
+    ],
+    "yt_enlazados": [
+     "channel/UCHRZcVC6H2SIaE236eI501Q"
+    ],
+    "rss": "https://www.mensaje.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "revistamensaje",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    }
+   ],
+   "youtube": {
+    "ref": "channel/UCHRZcVC6H2SIaE236eI501Q",
+    "cid": "UCHRZcVC6H2SIaE236eI501Q",
+    "titulo": "Revista Mensaje",
+    "ultima": "2026-10-23"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Jesuitas Chile",
+   "nicho": "Comunidades de fe",
+   "nombre": "Jesuitas Chile",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "jesuitas.cl",
+    "responde": true,
+    "final": "https://jesuitas.cl/",
+    "titulo": "Jesuitas Chile – Sitio de información de la Provincia chilena de la Compañía de Jesús",
+    "site_name": "",
+    "ig_enlazados": [
+     "jesuitaschile"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://jesuitas.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-04",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "jesuitaschile",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    }
+   ],
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "ig:Caritas Chile",
+   "nicho": "Comunidades de fe",
+   "nombre": "Caritas Chile",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "caritaschile.org",
+    "responde": true,
+    "final": "https://caritaschile.org/",
+    "titulo": "Caritas Chile",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-09",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "caritaschileorg",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "ig:Opus Dei Chile",
+   "nicho": "Comunidades de fe",
+   "nombre": "Opus Dei Chile",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "opusdei.org/es-cl",
+    "responde": true,
+    "final": "https://opusdei.org/es-cl/",
+    "titulo": "Opus Dei - Encontrar a Dios en la vida ordinaria",
+    "site_name": "Opus Dei",
+    "ig_enlazados": [
+     "opusdei"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://opusdei.org/es-cl/lastarticles.xml",
+    "fecha_por": "feed",
+    "ultima": "2026-12-09",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "opusdei",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    },
+    {
+     "handle": "opusdeichile",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "opusdei_en",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "ig:Sociedad Bíblica Chilena",
+   "nicho": "Comunidades de fe",
+   "nombre": "Sociedad Bíblica Chilena",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "sbch.cl",
+    "responde": true,
+    "final": "https://sbch.cl/",
+    "titulo": "",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": null,
+    "origen": "planilla",
+    "parecido": 0.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "biblicachilena",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "ig:Comunidad y Justicia",
+   "nicho": "Comunidades de fe",
+   "nombre": "Comunidad y Justicia",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "comunidadyjusticia.cl",
+    "responde": true,
+    "final": "https://comunidadyjusticia.cl/",
+    "titulo": "Inicio | Comunidad y Justicia",
+    "site_name": "Comunidad y Justicia",
+    "ig_enlazados": [
+     "comunidadyjusticia"
+    ],
+    "yt_enlazados": [
+     "@comunidadyjusticia1005"
+    ],
+    "rss": "https://comunidadyjusticia.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "comunidadyjusticia",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    }
+   ],
+   "youtube": {
+    "ref": "@comunidadyjusticia1005",
+    "cid": "UCITwn6uRPmtDmlQ3-JuiNKw",
+    "titulo": "Comunidad y Justicia",
+    "ultima": "2025-03-26"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Salesianos Chile",
+   "nicho": "Comunidades de fe",
+   "nombre": "Salesianos Chile",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "salesianos.cl",
+    "responde": true,
+    "final": "https://salesianos.cl/",
+    "titulo": "Salesianos en Chile | InspectorÃ­a San Gabriel ArcÃ¡ngel",
+    "site_name": "Salesianos en Chile",
+    "ig_enlazados": [
+     "salesianoschile"
+    ],
+    "yt_enlazados": [
+     "channel/UCoYp65GMNUBNGOstWBN1kAw"
+    ],
+    "ultima": null,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "salesianoschile",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    }
+   ],
+   "youtube": {
+    "ref": "UCoYp65GMNUBNGOstWBN1kAw",
+    "cid": "UCoYp65GMNUBNGOstWBN1kAw",
+    "titulo": "Comunicaciones Salesianos Chile",
+    "ultima": "2026-12-09"
+   },
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio Estrella del Mar",
+   "nicho": "Comunidades de fe",
+   "nombre": "Radio Estrella del Mar",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q2917786",
+     "label": "Radio Estrella del Mar",
+     "desc": "conglomerado de radioemisoras del obispado de Ancud"
+    }
+   ],
+   "web": {
+    "dominio": "radioestrelladelmar.cl",
+    "responde": true,
+    "final": "https://www.radioestrelladelmar.cl/",
+    "titulo": "Radio Estrella del Mar – Sintoniza con tu Misión",
+    "site_name": "Radio Estrella del Mar",
+    "ig_enlazados": [
+     "radio_estrelladelmar"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://www.radioestrelladelmar.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "radio_estrelladelmar",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    },
+    {
+     "handle": "radioestrelladelmar",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Diócesis de Ancud",
+   "nicho": "Comunidades de fe",
+   "nombre": "Diócesis de Ancud",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "obispadodeancud.cl",
+    "responde": true,
+    "final": "https://www.obispadodeancud.cl/",
+    "titulo": "Obispado de Ancud – Diócesis San Carlos de Ancud, Chiloé.",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://www.obispadodeancud.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-11-30",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "obispado_de_ancud",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": "2026-11-30",
+   "activa": true
+  },
+  {
+   "id": "ig:Instituto de Pastoral Juvenil",
+   "nicho": "Comunidades de fe",
+   "nombre": "Instituto de Pastoral Juvenil",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "institutopastoraljuvenil.cl",
+    "responde": true,
+    "final": "https://www.institutopastoraljuvenil.cl/",
+    "titulo": "Instituto de Pastoral Juvenil",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-03",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "ig:El Líbero",
+   "nicho": "Derecha digital",
+   "nombre": "El Líbero",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q108661009",
+     "label": "El Líbero",
+     "desc": "periódico chileno"
+    }
+   ],
+   "web": {
+    "dominio": "ellibero.cl",
+    "responde": true,
+    "final": "https://ellibero.cl/",
+    "titulo": "El Líbero",
+    "site_name": "El Líbero",
+    "ig_enlazados": [],
+    "yt_enlazados": [
+     "channel/UCbZNo0dHLynunjSpvdAEJDA"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "elliberocl",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "libero.pe",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "youtube": {
+    "ref": "channel/UCbZNo0dHLynunjSpvdAEJDA",
+    "cid": "UCbZNo0dHLynunjSpvdAEJDA",
+    "titulo": "El Líbero",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Libertad y Desarrollo",
+   "nicho": "Derecha digital",
+   "nombre": "Libertad y Desarrollo",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q6541314",
+     "label": "Libertad y Desarrollo",
+     "desc": "organization"
+    }
+   ],
+   "web": {
+    "dominio": "lyd.org",
+    "responde": true,
+    "final": "https://lyd.org/",
+    "titulo": "Libertad y Desarrollo | CENTRO DE ESTUDIOS E INVESTIGACION QUE PROMUEVE LOS VALORES Y PRINCIPIOS DE UNA SOCIEDAD LIBRE.",
+    "site_name": "Libertad y Desarrollo",
+    "ig_enlazados": [
+     "lydchile"
+    ],
+    "yt_enlazados": [
+     "user/LibertadyDesarrollo"
+    ],
+    "rss": "https://lyd.org/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "lydchile",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "wikidata"
+    },
+    {
+     "handle": "libertad_desarrollo_cdg",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "youtube": {
+    "ref": "UC1kBn-pkSepyMFMbLh0xRWg",
+    "cid": "UC1kBn-pkSepyMFMbLh0xRWg",
+    "titulo": "Libertad y Desarrollo Chile",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Fundación para el Progreso",
+   "nicho": "Derecha digital",
+   "nombre": "Fundación para el Progreso",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q76824978",
+     "label": "Fundación para el Progreso",
+     "desc": "think tank chileno"
+    }
+   ],
+   "web": {
+    "dominio": "fppchile.org",
+    "responde": true,
+    "final": "https://fppchile.org/",
+    "titulo": "Home - Fundación para el Progreso",
+    "site_name": "Fundación para el Progreso - Centro de estudios liberal, independiente y sin fines de lucro, formado por profesionales, jóvenes, líderes de opinión, académicos e intelectuales públicos en Chile.",
+    "ig_enlazados": [
+     "fppchile"
+    ],
+    "yt_enlazados": [
+     "user/FPProgreso"
+    ],
+    "rss": "https://fppchile.org/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "fppchile",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "wikidata"
+    }
+   ],
+   "youtube": {
+    "ref": "user/FPProgreso",
+    "cid": "UCc8TbSged5O_G8_eVD-YmbQ",
+    "titulo": "Fundación para el Progreso",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Fundación Jaime Guzmán",
+   "nicho": "Derecha digital",
+   "nombre": "Fundación Jaime Guzmán",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q116942779",
+     "label": "Fundación Jaime Guzmán",
+     "desc": "think tank gremialista"
+    }
+   ],
+   "web": {
+    "dominio": "fjguzman.cl",
+    "responde": true,
+    "final": "https://www.fjguzman.cl/",
+    "titulo": "Fundación Jaime Guzmán",
+    "site_name": "",
+    "ig_enlazados": [
+     "fundacionjaimeguzman"
+    ],
+    "yt_enlazados": [
+     "channel/UCltI4Y7Qucq66wILgREoPng"
+    ],
+    "rss": "https://www.fjguzman.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-09",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "fundacionjaimeguzman",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    }
+   ],
+   "youtube": {
+    "ref": "channel/UCltI4Y7Qucq66wILgREoPng",
+    "cid": "UCltI4Y7Qucq66wILgREoPng",
+    "titulo": "Fundación Jaime Guzmán",
+    "ultima": "2026-11-17"
+   },
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "ig:Instituto Libertad",
+   "nicho": "Derecha digital",
+   "nombre": "Instituto Libertad",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "institutolibertad.cl",
+    "responde": true,
+    "final": "https://institutolibertad.cl/",
+    "titulo": "Instituto Libertad | Pensamiento, AcciÃ³n y Futuro",
+    "site_name": "Instituto Libertad",
+    "ig_enlazados": [
+     "institutolibertad"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://institutolibertad.cl/rss.xml",
+    "fecha_por": "feed",
+    "ultima": "2026-12-08",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "institutolibertad",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    },
+    {
+     "handle": "instlibertad",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "institutolibertad_",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": "2026-12-08",
+   "activa": true
+  },
+  {
+   "id": "ig:Instituto Res Pública",
+   "nicho": "Derecha digital",
+   "nombre": "Instituto Res Pública",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "respublica.cl",
+    "responde": true,
+    "final": "https://respublica.cl/",
+    "titulo": "Res publica centro de estudios en línea",
+    "site_name": "",
+    "ig_enlazados": [
+     "respublica_cl"
+    ],
+    "yt_enlazados": [],
+    "fecha_por": "google_noticias",
+    "ultima": "2026-11-30",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "respublica_cl",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    },
+    {
+     "handle": "institutorespublica",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": "2026-11-30",
+   "activa": true
+  },
+  {
+   "id": "ig:Observatorio Judicial",
+   "nicho": "Derecha digital",
+   "nombre": "Observatorio Judicial",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "observatoriojudicial.org",
+    "responde": true,
+    "final": "https://observatoriojudicial.org/",
+    "titulo": "Observatorio Judicial",
+    "site_name": "Observatorio Judicial",
+    "ig_enlazados": [],
+    "yt_enlazados": [
+     "channel/UCk2DoeUXcSG5F_mSrGVtMuA"
+    ],
+    "rss": "https://observatoriojudicial.org/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-11-30",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "observatoriojudicial",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "observatorio.judicial",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "youtube": {
+    "ref": "channel/UCk2DoeUXcSG5F_mSrGVtMuA",
+    "cid": "UCk2DoeUXcSG5F_mSrGVtMuA",
+    "titulo": "Observatorio Judicial",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio Agricultura",
+   "nicho": "Derecha digital",
+   "nombre": "Radio Agricultura",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "radioagricultura.cl",
+    "responde": true,
+    "final": "https://www.radioagricultura.cl/",
+    "titulo": "Home - Radio Agricultura",
+    "site_name": "",
+    "ig_enlazados": [
+     "embed.js",
+     "radioagricultura"
+    ],
+    "yt_enlazados": [
+     "c/AgriculturaTV"
+    ],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "embed.js",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    },
+    {
+     "handle": "radioagricultura",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    },
+    {
+     "handle": "agricultura_tv",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "youtube": {
+    "ref": "c/AgriculturaTV",
+    "cid": "UCBkkqRIsRTbio4W7MwAZiEw",
+    "titulo": "Agricultura TV",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Fundación Piensa",
+   "nicho": "Derecha digital",
+   "nombre": "Fundación Piensa",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "fundacionpiensa.cl",
+    "responde": true,
+    "final": "https://fundacionpiensa.cl/",
+    "titulo": "Inicio - P!ensa",
+    "site_name": "P!ensa",
+    "ig_enlazados": [
+     "fundacionpiensa"
+    ],
+    "yt_enlazados": [
+     "@PiensaTV",
+     "user/fundacionpiensa"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-07",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "fundacionpiensa",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    },
+    {
+     "handle": "piensaverde_cl",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "youtube": {
+    "ref": "@PiensaTV",
+    "cid": "UCOxJFD3KSeLU8iaBeTr774g",
+    "titulo": "P!ensa TV",
+    "ultima": "2026-11-10"
+   },
+   "ultima": "2026-12-07",
+   "activa": true
+  },
+  {
+   "id": "ig:IdeaPaís",
+   "nicho": "Derecha digital",
+   "nombre": "IdeaPaís",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "ideapais.cl",
+    "responde": true,
+    "final": "https://www.ideapais.cl/",
+    "titulo": "IdeaPaÃ­s",
+    "site_name": "",
+    "ig_enlazados": [
+     "cristianstewartc",
+     "egcox_",
+     "ideapais",
+     "kevincanalesg"
+    ],
+    "yt_enlazados": [
+     "user/IdeaPais"
+    ],
+    "ultima": "2026-12-09",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cristianstewartc",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    },
+    {
+     "handle": "egcox_",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    },
+    {
+     "handle": "ideapais",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    }
+   ],
+   "youtube": {
+    "ref": "user/IdeaPais",
+    "cid": "UCt23mJrSCKX5JdiR3p-Uqag",
+    "titulo": "IdeaPais",
+    "ultima": "2026-12-09"
+   },
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "ig:El Desconcierto",
+   "nicho": "Izquierda digital",
+   "nombre": "El Desconcierto",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q81744655",
+     "label": "El Desconcierto",
+     "desc": "medio de comunicación digital chileno"
+    }
+   ],
+   "web": {
+    "dominio": "eldesconcierto.cl",
+    "responde": true,
+    "final": "https://eldesconcierto.cl/",
+    "titulo": "El Desconcierto",
+    "site_name": "El Desconcierto",
+    "ig_enlazados": [
+     "eldesconcierto"
+    ],
+    "yt_enlazados": [
+     "@ElDesconciertoChile"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "eldesconcierto",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    },
+    {
+     "handle": "el_desconcierto",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "youtube": {
+    "ref": "@ElDesconciertoChile",
+    "cid": "UCLJP7x6rgYFJMuP59B9LK1A",
+    "titulo": "El Desconcierto",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Siglo",
+   "nicho": "Izquierda digital",
+   "nombre": "El Siglo",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [
+    "sitio elsiglo.cl (planilla): ConnectTimeout"
+   ],
+   "ig_descartados": [
+    {
+     "handle": "elsiglodigital",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "elsiglocomv",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "elsiglocomvediario",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "ig:Fundación Nodo XXI",
+   "nicho": "Izquierda digital",
+   "nombre": "Fundación Nodo XXI",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "nodoxxi.cl",
+    "responde": true,
+    "final": "https://www.nodoxxi.cl/",
+    "titulo": "Inicio - Fundación Nodo XXI",
+    "site_name": "Fundación Nodo XXI",
+    "ig_enlazados": [
+     "nodoxxi"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://www.nodoxxi.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "nodoxxi",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    }
+   ],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:PPD",
+   "nicho": "Izquierda digital",
+   "nombre": "PPD",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "ppd.cl",
+    "responde": true,
+    "final": "https://www.ppd.cl/",
+    "titulo": "Partido por la Democracia",
+    "site_name": "",
+    "ig_enlazados": [
+     "ppd_chile"
+    ],
+    "yt_enlazados": [
+     "@PPDChileOficial"
+    ],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ppd_chile",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    },
+    {
+     "handle": "ppd",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "youtube": {
+    "ref": "@PPDChileOficial",
+    "cid": "UCqgkMa1J8FWcmjuaCKF2V8w",
+    "titulo": "PPD Chile",
+    "ultima": "2026-11-27"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Fundación Rumbo Colectivo",
+   "nicho": "Izquierda digital",
+   "nombre": "Fundación Rumbo Colectivo",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "rumbocolectivo.cl",
+    "responde": true,
+    "final": "https://rumbocolectivo.cl/",
+    "titulo": "Rumbo Colectivo",
+    "site_name": "",
+    "ig_enlazados": [
+     "rumbocolectivo"
+    ],
+    "yt_enlazados": [
+     "channel/UCxluw3eGec5FKHZT_SCW6ow"
+    ],
+    "rss": "https://rumbocolectivo.cl/feed/",
+    "fecha_por": "google_noticias",
+    "ultima": "2026-11-07",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "rumbocolectivo",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    }
+   ],
+   "youtube": {
+    "ref": "channel/UCxluw3eGec5FKHZT_SCW6ow",
+    "cid": "UCxluw3eGec5FKHZT_SCW6ow",
+    "titulo": "Rumbo Colectivo",
+    "ultima": "2026-11-10"
+   },
+   "ultima": "2026-11-10",
+   "activa": false
+  },
+  {
+   "id": "ig:Le Monde Diplomatique Chile",
+   "nicho": "Izquierda digital",
+   "nombre": "Le Monde Diplomatique Chile",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "lemondediplomatique.cl",
+    "responde": true,
+    "final": "https://www.lemondediplomatique.cl/",
+    "titulo": "Le Monde Diplomatique - Edición Chilena",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://www.lemondediplomatique.cl/rss/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "lemondediplomatique.cl",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio Universidad de Chile",
+   "nicho": "Izquierda digital",
+   "nombre": "Radio Universidad de Chile",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q9065663",
+     "label": "Radio Universidad de Chile",
+     "desc": "Estación de radio de Chile"
+    }
+   ],
+   "web": {
+    "dominio": "radio.uchile.cl",
+    "responde": true,
+    "final": "https://radio.uchile.cl/",
+    "titulo": "Diario y Radio Universidad Chile - Análisis, opinión y noticias - Medio informativo digital y radio en vivo.",
+    "site_name": "Diario y Radio Universidad Chile",
+    "ig_enlazados": [
+     "radiouchile"
+    ],
+    "yt_enlazados": [
+     "@RadioUChile102.5FM"
+    ],
+    "rss": "https://radio.uchile.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "radiouchile",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    }
+   ],
+   "youtube": {
+    "ref": "@RadioUChile102.5FM",
+    "cid": "UCLFjv-Saz8b2_01asg9IQ-w",
+    "titulo": "Radio Universidad de Chile",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Ciudadano",
+   "nicho": "Izquierda digital",
+   "nombre": "El Ciudadano",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q20014072",
+     "label": "El Ciudadano",
+     "desc": "periódico chileno"
+    }
+   ],
+   "web": {
+    "dominio": "elciudadano.com",
+    "responde": true,
+    "final": "https://www.elciudadano.com/",
+    "titulo": "El Ciudadano - Noticias de Chile, Latinoamérica y el Mundo",
+    "site_name": "El Ciudadano",
+    "ig_enlazados": [
+     "el.ciudadano"
+    ],
+    "yt_enlazados": [
+     "@CanalElCiudadano",
+     "channel/UCJrlV1drEWg2OEZFLUcFbTQ"
+    ],
+    "rss": "https://www.elciudadano.com/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "el.ciudadano",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    },
+    {
+     "handle": "portalelciudadano",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "elciudadanodiario",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "youtube": {
+    "ref": "@CanalElCiudadano",
+    "cid": "UC3LhsuyQ5Jrd5rP01wp-oHw",
+    "titulo": "Canal Ciudadano",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Interferencia",
+   "nicho": "Izquierda digital",
+   "nombre": "Interferencia",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "interferencia.cl",
+    "responde": true,
+    "final": "https://interferencia.cl/",
+    "titulo": "Interferencia |",
+    "site_name": "Interferencia",
+    "ig_enlazados": [
+     "interferencia.cl"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://interferencia.cl/rss.xml",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "interferencia.cl",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    }
+   ],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Revista Rosa",
+   "nicho": "Izquierda digital",
+   "nombre": "Revista Rosa",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "revistarosa.cl",
+    "responde": true,
+    "final": "https://www.revistarosa.cl/",
+    "titulo": "ROSA una revista de izquierda",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-06",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "revista_rosa_",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "revista_rosa",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "revistarosa",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": "2026-12-06",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio Nuevo Mundo",
+   "nicho": "Izquierda digital",
+   "nombre": "Radio Nuevo Mundo",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q6096501",
+     "label": "Radio Nuevo Mundo",
+     "desc": "estación de radio de Chile"
+    }
+   ],
+   "web": {
+    "dominio": "rnm.cl",
+    "responde": true,
+    "final": "https://cimasalud.cl/examenes-traumatologia/",
+    "titulo": "Exámenes y Precios | Clínica Cima Salud",
+    "site_name": "Clínica Cima Salud",
+    "ig_enlazados": [
+     "clinicacimasalud"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://cimasalud.cl/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-01",
+    "origen": "planilla",
+    "parecido": 0.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "clinicacimasalud",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    },
+    {
+     "handle": "rnuevomundo",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "nuevomundogt",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": "2026-12-01",
+   "activa": true
+  },
+  {
+   "id": "ig:Resumen Chile",
+   "nicho": "Izquierda digital",
+   "nombre": "Resumen Chile",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "resumen.cl",
+    "responde": true,
+    "final": "https://resumen.cl/",
+    "titulo": "Resumen.cl | Periódico Resumen",
+    "site_name": "",
+    "ig_enlazados": [
+     "resumen.cl"
+    ],
+    "yt_enlazados": [
+     "user/resumentelevision"
+    ],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "resumen.cl",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    },
+    {
+     "handle": "udechile_resumen",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "youtube": {
+    "ref": "user/resumentelevision",
+    "cid": "UCo_KXHDLnBe1kF42eAy3K1w",
+    "titulo": "Resumen TV",
+    "ultima": "2026-12-07"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:CUT Central Unitaria de Trabajadores",
+   "nicho": "Izquierda digital",
+   "nombre": "CUT Central Unitaria de Trabajadores",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "cut.cl",
+    "responde": true,
+    "final": "https://cut.cl/web/",
+    "titulo": "Central Unitaria de Trabajadores y Trabajadoras de Chile (CUT) | Central Unitaria de Trabajadores y Trabajadoras de Chile (CUT)",
+    "site_name": "",
+    "ig_enlazados": [
+     "cutchileoficial"
+    ],
+    "yt_enlazados": [
+     "@RadioRecabarren"
+    ],
+    "rss": "https://cut.cl/web/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-05",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cutchileoficial",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    }
+   ],
+   "youtube": {
+    "ref": "@RadioRecabarren",
+    "cid": "UCSi9-pW-7UK6R1Nl9CkePPw",
+    "titulo": "Radio Recabarren",
+    "ultima": "2026-12-09"
+   },
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "ig:ANEF",
+   "nicho": "Izquierda digital",
+   "nombre": "ANEF",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "anef.cl",
+    "responde": true,
+    "final": "https://anef.cl/",
+    "titulo": "Inicio - ANEF CHILE",
+    "site_name": "ANEF CHILE",
+    "ig_enlazados": [
+     "anef_chile"
+    ],
+    "yt_enlazados": [
+     "@anefchile6167"
+    ],
+    "rss": "https://anef.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-09",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "anef_chile",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    },
+    {
+     "handle": "anef",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "anefswim",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "youtube": {
+    "ref": "@anefchile6167",
+    "cid": "UCOSxbQYMcrBBRycyqqE-qnQ",
+    "titulo": "ANEF Chile",
+    "ultima": "2026-11-20"
+   },
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "ig:Juventudes Comunistas (política)",
+   "nicho": "Izquierda digital",
+   "nombre": "Juventudes Comunistas (política)",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "jjcc.cl",
+    "responde": true,
+    "final": "https://jjcc.cl/",
+    "titulo": "JJCC - Descubre las noticias políticas a nivel mundial en JJCC",
+    "site_name": "JJCC",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://jjcc.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.33
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Movilh",
+   "nicho": "Izquierda digital",
+   "nombre": "Movilh",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "movilh.cl",
+    "responde": true,
+    "final": "https://www.movilh.cl/",
+    "titulo": "Movilh Chile – Movimiento de Integración y Liberación Homosexual",
+    "site_name": "",
+    "ig_enlazados": [
+     "embed.js",
+     "movilh"
+    ],
+    "yt_enlazados": [
+     "channel/UC0BX0XMPPa8fV1rfWJk2SwQ"
+    ],
+    "rss": "https://www.movilh.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "embed.js",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    },
+    {
+     "handle": "movilh",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    }
+   ],
+   "youtube": {
+    "ref": "channel/UC0BX0XMPPa8fV1rfWJk2SwQ",
+    "cid": "UC0BX0XMPPa8fV1rfWJk2SwQ",
+    "titulo": "Movilh Chile",
+    "ultima": "2026-11-24"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Londres 38",
+   "nicho": "Izquierda digital",
+   "nombre": "Londres 38",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "londres38.cl",
+    "responde": true,
+    "final": "https://londres38.cl/",
+    "titulo": "Londres 38",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "londres38.cl",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "londres38cmp",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Ukamau",
+   "nicho": "Izquierda digital",
+   "nombre": "Ukamau",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "ukamau.cl",
+    "responde": true,
+    "final": "https://ukamau.cl/",
+    "titulo": "Ukamau | Movimiento Social y Popular",
+    "site_name": "Ukamau",
+    "ig_enlazados": [
+     "ukamauchile"
+    ],
+    "yt_enlazados": [
+     "user/MPUkamau"
+    ],
+    "rss": "https://ukamau.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-11-25",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ukamauchile",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    },
+    {
+     "handle": "ukamaucolombia",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "ukamau_",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "youtube": {
+    "ref": "user/MPUkamau",
+    "cid": "UCB969mHOe_dcfz_E0qEuwcw",
+    "titulo": "Movimiento UKAMAU",
+    "ultima": "2026-12-09"
+   },
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "ig:Fundación Heinrich Böll Cono Sur",
+   "nicho": "Izquierda digital",
+   "nombre": "Fundación Heinrich Böll Cono Sur",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q141737404",
+     "label": "Fundación Heinrich Böll Cono Sur",
+     "desc": "oficina regional de la Fundación Heinrich Böll en Santiago de Chile"
+    }
+   ],
+   "web": {
+    "dominio": "cl.boell.org",
+    "responde": true,
+    "final": "https://cl.boell.org/es",
+    "titulo": "Heinrich Böll Stiftung - Santiago de Chile | Chile | Perú | Bolivia",
+    "site_name": "Heinrich Böll Stiftung - Santiago de Chile | Chile | Perú | Bolivia",
+    "ig_enlazados": [
+     "chilehbs"
+    ],
+    "yt_enlazados": [
+     "channel/UC8f1rGJKRPvt6-M3t10oErQ"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-01",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "chilehbs",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    }
+   ],
+   "youtube": {
+    "ref": "channel/UC8f1rGJKRPvt6-M3t10oErQ",
+    "cid": "UC8f1rGJKRPvt6-M3t10oErQ",
+    "titulo": "Fundación Heinrich Böll Santiago de Chile",
+    "ultima": "2026-05-29"
+   },
+   "ultima": "2026-12-01",
+   "activa": true
+  },
+  {
+   "id": "ig:Resumen Concepción",
+   "nicho": "Izquierda digital",
+   "nombre": "Resumen Concepción",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "resumen.cl/concepcion",
+    "responde": true,
+    "final": "https://resumen.cl/concepcion",
+    "titulo": "Resumen.cl",
+    "site_name": "",
+    "ig_enlazados": [
+     "resumen.cl"
+    ],
+    "yt_enlazados": [
+     "user/resumentelevision"
+    ],
+    "ultima": null,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "resumen.cl",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    }
+   ],
+   "youtube": {
+    "ref": "UCo_KXHDLnBe1kF42eAy3K1w",
+    "cid": "UCo_KXHDLnBe1kF42eAy3K1w",
+    "titulo": "Resumen TV",
+    "ultima": "2026-12-07"
+   },
+   "ultima": "2026-12-07",
+   "activa": true
+  },
+  {
+   "id": "ig:La Voz de los que Sobran",
+   "nicho": "Izquierda digital",
+   "nombre": "La Voz de los que Sobran",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q135651097",
+     "label": "la voz de los que sobran",
+     "desc": "Medio de comunicación"
+    }
+   ],
+   "web": {
+    "dominio": "lavozdelosquesobran.cl",
+    "responde": true,
+    "final": "https://lavozdelosquesobran.cl/",
+    "titulo": "Homepage - La Voz De Los Que Sobran",
+    "site_name": "La Voz De Los Que Sobran",
+    "ig_enlazados": [
+     "delosquesobrancl"
+    ],
+    "yt_enlazados": [
+     "@delosquesobran"
+    ],
+    "rss": "https://lavozdelosquesobran.cl/feed",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "delosquesobrancl",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "sitio"
+    }
+   ],
+   "youtube": {
+    "ref": "@delosquesobran",
+    "cid": "UCEnSee5vPeNAm2EFpb_UaRw",
+    "titulo": "La Voz De Los Que Sobran",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Chuncho TV",
+   "nicho": "Fútbol y deportes",
+   "nombre": "Chuncho TV",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "chuncho.tv",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "chunchotv.tienda",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "youtube": {
+    "ref": "@chunchotv",
+    "cid": "UC3-SHnLPLErasETUseQMsDQ",
+    "titulo": "Chuncho TV",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Shot con Juanma Astorga",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "El Shot con Juanma Astorga",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "ig:Bombastic con Cecilia Gutiérrez",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "Bombastic con Cecilia Gutiérrez",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "ig:Podcast Lista de Espera",
+   "nicho": "Salud y bienestar",
+   "nombre": "Podcast Lista de Espera",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "ig:Mascotas Online",
+   "nicho": "Mascotas y animales",
+   "nombre": "Mascotas Online",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "mascotas_online",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "mascotasonline_",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "mascotasonlinemx",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "youtube": {
+    "ref": "UCSHvqhH7jizaV7yz9Pm35Aw",
+    "cid": "UCSHvqhH7jizaV7yz9Pm35Aw",
+    "titulo": "SuperZoo",
+    "ultima": "2026-11-30"
+   },
+   "ultima": "2026-11-30",
+   "activa": true
+  },
+  {
+   "id": "ig:JuegaGerman",
+   "nicho": "Jóvenes y cultura urbana",
+   "nombre": "JuegaGerman",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "juegagerman__",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "juegagerman_",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "juegagerman",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "youtube": {
+    "ref": "@JuegaGerman",
+    "cid": "UCYiGq8XF7YQD00x7wAd62Zg",
+    "titulo": "JuegaGerman",
+    "ultima": "2026-12-09"
+   },
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "ig:Paralelo 33 (Rodrigo Prenafeta)",
+   "nicho": "Jóvenes y cultura urbana",
+   "nombre": "Paralelo 33 (Rodrigo Prenafeta)",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "youtube": {
+    "ref": "@Paralelo33",
+    "cid": "UCJuwh_ZDpZKUxkjTDz8rh3A",
+    "titulo": "Paralelo 33 LIVE",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Agrimundo",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Agrimundo",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "agrimundo.sa",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "agrimundo",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    },
+    {
+     "handle": "agrimundo_co",
+     "error": "límite de la API alcanzado; no revisado",
+     "origen": "buscador"
+    }
+   ],
+   "youtube": {
+    "ref": "@agrimundotv",
+    "cid": "UCl1IHIfX-BWf5w2ugA7ClWg",
+    "titulo": "AGRIMUNDOTV PODCAST",
+    "ultima": "2026-12-05"
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "ig:ZeeMods",
+   "nicho": "Tecnología y gaming",
+   "nombre": "ZeeMods",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [],
+   "youtube": {
+    "ref": "@ZeeMods",
+    "cid": "UCJm5h7DFcc76Uv_7aUWUcRQ",
+    "titulo": "TitoZee",
+    "ultima": "2026-11-25"
+   },
+   "ultima": "2026-11-25",
+   "activa": false
+  },
+  {
+   "id": "ig:Arzobispado de La Serena",
+   "nicho": "Comunidades de fe",
+   "nombre": "Arzobispado de La Serena",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q1364790",
+     "label": "Arquidiócesis de La Serena",
+     "desc": "Territorio eclesiástico católico"
+    }
+   ],
+   "web": {
+    "dominio": "arzobispadodelaserena.cl",
+    "responde": true,
+    "final": "https://www.arzobispadodelaserena.cl/",
+    "titulo": "",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": null,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "koinonia.laserena",
+    "nombre": "Revista Koinonía",
+    "seguidores": 3709,
+    "publicaciones": 3677,
+    "ultima": "2026-12-03",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "ig:Obispado de Rancagua",
+   "nicho": "Comunidades de fe",
+   "nombre": "Obispado de Rancagua",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "obispadoderancagua.cl",
+    "responde": true,
+    "final": "https://obispadoderancagua.cl/",
+    "titulo": "Diócesis de Rancagua",
+    "site_name": "",
+    "ig_enlazados": [
+     "rumbosdiocesana"
+    ],
+    "yt_enlazados": [
+     "channel/UCVj8vPkXcrVpHhr_--eNtLQ"
+    ],
+    "ultima": "2026-12-09",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "rumbosdiocesana",
+     "error": "110: Invalid user id",
+     "origen": "sitio"
+    }
+   ],
+   "youtube": {
+    "ref": "channel/UCVj8vPkXcrVpHhr_--eNtLQ",
+    "cid": "UCVj8vPkXcrVpHhr_--eNtLQ",
+    "titulo": "Comunicaciones Obispado de Rancagua",
+    "ultima": "2026-12-08"
+   },
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "ig:Arzobispado de Concepción",
+   "nicho": "Comunidades de fe",
+   "nombre": "Arzobispado de Concepción",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "iglesiadeconcepcion.cl",
+    "responde": true,
+    "final": "https://iglesiadeconcepcion.cl/",
+    "titulo": "Arzobispado de la Santísima Concepción - Sitio oficial con biografía del Arzobispo, homilías de éste, lista de pastorales, congregaciones y parroquias",
+    "site_name": "Arzobispado de la Santísima Concepción",
+    "ig_enlazados": [
+     "espiritualidadconcepcion",
+     "iglesiadeconcepcion"
+    ],
+    "yt_enlazados": [
+     "channel/UCdaNXQAP1AMtxwXuVOsQLkw"
+    ],
+    "rss": "https://iglesiadeconcepcion.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "espiritualidadconcepcion",
+     "error": "110: Invalid user id",
+     "origen": "sitio"
+    }
+   ],
+   "instagram": {
+    "handle": "iglesiadeconcepcion",
+    "nombre": "Iglesia de Concepción",
+    "seguidores": 19510,
+    "publicaciones": 6819,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 0.5
+   },
+   "youtube": {
+    "ref": "channel/UCdaNXQAP1AMtxwXuVOsQLkw",
+    "cid": "UCdaNXQAP1AMtxwXuVOsQLkw",
+    "titulo": "Iglesia de Concepción",
+    "ultima": "2026-11-08"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Revista Electricidad",
+   "nicho": "Tecnología y gaming",
+   "nombre": "Revista Electricidad",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [
+    "sitio revistaei.cl (planilla): ConnectTimeout"
+   ],
+   "ig_descartados": [
+    {
+     "handle": "revistaelectricidad",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "electricidadyelectronica",
+    "nombre": "Electricidad y Electrónica",
+    "seguidores": 4641,
+    "publicaciones": 56,
+    "ultima": "2023-11-15",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2023-11-15",
+   "activa": false
+  },
+  {
+   "id": "ig:Radio María Chile",
+   "nicho": "Comunidades de fe",
+   "nombre": "Radio María Chile",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q6096452",
+     "label": "Radio María Chile",
+     "desc": "estación de radio católica"
+    }
+   ],
+   "notas": [
+    "sitio radiomaria.cl (planilla): ConnectTimeout"
+   ],
+   "instagram": {
+    "handle": "radiomariacl",
+    "nombre": "Radio María Chile",
+    "seguidores": 35696,
+    "publicaciones": 9421,
+    "ultima": "2026-12-10",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UClMwb2kCYemWyDIZ2dYttKA",
+    "cid": "UClMwb2kCYemWyDIZ2dYttKA",
+    "titulo": "Radio María Chile",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  }
+ ]
+}
