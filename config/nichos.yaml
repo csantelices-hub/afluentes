@@ -44,9 +44,6 @@ nichos:
       - {nombre: Modatima, dominio: modatima.cl, instagram: modatimachile}
       - {nombre: Fundación Basura, dominio: fundacionbasura.org, instagram: fundacionbasura}
       - {nombre: Codeff, dominio: codeff.cl, rss: 'https://codeff.cl/feed/', instagram: codeffchile, youtube: UC7V2W1aGDGzul8NeZJ7HGAQ}
-      - {nombre: Fundación Rewilding Chile, dominio: rewildingchile.org, instagram: rewildingchile}
-      - {nombre: Fundación Mi Parque, dominio: miparque.cl, rss: 'https://miparque.cl/es/feed/', instagram: miparque, youtube: UCb0fEf-4UoTmKD3NMhE9aiQ}
-      - {nombre: Fundación Legado Chile, dominio: legadochile.cl, rss: 'https://legadochile.cl/feed/', instagram: legadochile}
       - {nombre: Sistema B Chile, dominio: sistemab.org, postura: centro}
       - {nombre: Acción Empresas, dominio: accionempresas.cl, postura: centro}
       - {nombre: Escazú Ahora, dominio: escazuahora.cl, instagram: escazuahorachile}
@@ -55,16 +52,11 @@ nichos:
       - {nombre: Ecoceanos, dominio: ecoceanos.cl, region: Los Lagos}
       - {nombre: Mujeres de Zonas de Sacrificio en Resistencia, instagram: mujeres_zona_sacrificio, region: Valparaíso}
       - {nombre: Fundación Relaves, dominio: relaves.org, rss: 'https://relaves.org/feed/', instagram: fundacionrelaves, region: Antofagasta}
-      - {nombre: Fundación Ñuble Sustentable, youtube: UCbBRfzu0XWqNdM1uJsvaoqQ, region: Ñuble}
-      - {nombre: Fundación Tierra Austral, dominio: tierraaustral.cl, instagram: tierraaustralfundacion}
-      - {nombre: Fundación Plantae, dominio: fundacionplantae.cl, rss: 'https://fundacionplantae.cl/feed/', instagram: fundacionplantae, youtube: UC3AB2RRBFJlXkcliwevP7dQ, region: Maule}
-      - {nombre: Fundación Tompkins Conservation, dominio: tompkinsconservation.org, instagram: kristine_tompkins, youtube: '@TompkinsConservation'}
       - {nombre: Cultiva, dominio: cultiva.cl, rss: 'https://www.cultiva.cl/feed/', instagram: cultiva_reforestacion, youtube: UC0FnLQh8ByoqYBpMBamDEMA, region: Metropolitana}
       - {nombre: WCS Chile, dominio: chile.wcs.org, instagram: wcs_chile, youtube: UChLiifOyNUzu9j-8PcpJ82Q}
       - {nombre: Costa Humboldt, dominio: costahumboldt.org, rss: 'https://www.costahumboldt.org/feed/', instagram: costahumboldt, youtube: '@costahumboldt'}
       - {nombre: Escenarios Hídricos 2030, dominio: escenarioshidricos.cl, rss: 'https://escenarioshidricos.cl/feed/', youtube: UCQ-0KsduhYWzYl1rUtgw5nA}
       - {nombre: Fundación Glaciares Chilenos, dominio: glaciareschilenos.org, rss: 'https://www.glaciareschilenos.org/feed/', instagram: glaciareschilenos}
-      - {nombre: Fundación Mar Adentro, dominio: fundacionmaradentro.cl, rss: 'https://fundacionmaradentro.cl/feed/', instagram: fundacionmaradentro, youtube: '@fundacionmaradentro7621'}
       - {nombre: ONG Ecosistemas, dominio: ecosistemas.cl, rss: 'https://www.ecosistemas.cl/feed/', instagram: ong.ecosistemas, youtube: '@ongecosistemas'}
 
   futbol:
@@ -265,13 +257,11 @@ nichos:
       - {nombre: Colegio de Profesores, dominio: colegiodeprofesores.cl, instagram: colegiodeprofesores, postura: izquierda}
       - {nombre: Elige Educar, dominio: eligeeducar.cl, instagram: eligeeducar}
       - {nombre: Acción Educar, dominio: accioneducar.cl, instagram: accioneducar, postura: derecha}
-      - {nombre: Fundación Familias Primero, dominio: familiasprimero.cl, rss: 'https://www.familiasprimero.cl/blog-feed.xml', instagram: familiasprimero, youtube: '@familiasprimero', postura: derecha}
       - {nombre: Comunidad Mujer, dominio: comunidadmujer.cl, instagram: comunidadmujer, postura: centro}
       - {nombre: Corporación Humanas, dominio: humanas.cl, instagram: corporacionhumanas, postura: izquierda}
       - {nombre: Defensoría de la Niñez, dominio: defensorianinez.cl}
       - {nombre: Techo Chile, dominio: techo.org/chile, instagram: techochile}
       - {nombre: Desafío Levantemos Chile, dominio: desafiolevantemoschile.cl, rss: 'https://desafiolevantemoschile.org/feed/', instagram: desafiochile, youtube: UCXLtmboiaUUBdQ8mea4YITw}
-      - {nombre: Fundación Mi Casa, dominio: fundacionmicasa.cl}
       - {nombre: Conadecus (consumidores), dominio: conadecus.cl, instagram: conadecus}
       - {nombre: Odecu (consumidores), dominio: odecu.cl}
       - {nombre: Mamá sin Caos (Catalina Schaerer), instagram: mamasincaos}
@@ -284,7 +274,6 @@ nichos:
       - {nombre: Crianza Respetuosa Chile, instagram: crianza.respetuosa}
       - {nombre: Ya (El Mercurio), instagram: revista_ya}
       - {nombre: Mujer (La Tercera), instagram: laterceracom, youtube: UCEQ_IiWGNvyvwSF3Sd-aQFA}
-      - {nombre: Fundación Educacional Oportunidad, dominio: fundacionoportunidad.cl, instagram: fundacionoportunidad.cl}
       - {nombre: Enseña Chile, dominio: ensenachile.cl, instagram: ensenachile}
       - {nombre: Amanda Céspedes (Fundación Educacional Amanda), dominio: fundacionamanda.cl, instagram: fundacion_educacional_amanda, youtube: UCRVSC14SgqrGjioBNOwANyA}
       - {nombre: Pilar Sordo, instagram: pilarsordooficial}
@@ -329,7 +318,6 @@ nichos:
       - {nombre: Sociedad Chilena de Enfermedades Respiratorias, dominio: serchile.cl, instagram: s.e.r.chile}
       - {nombre: Escuela de Salud Pública UChile, dominio: saludpublica.uchile.cl, instagram: esp.uchile}
       - {nombre: Centro de Políticas Públicas UC (Salud), dominio: politicaspublicas.uc.cl, instagram: centrodepoliticaspublicasuc}
-      - {nombre: Instituto de Salud Pública Universidad Andrés Bello, dominio: ispandresbello.cl, rss: 'https://www.ispandresbello.cl/feed/'}
       - {nombre: Observatorio Chileno de Salud Pública, dominio: ochisap.cl, rss: 'https://www.ochisap.cl/feed/'}
       - {nombre: Fundación Todo Mejora, dominio: todomejora.org, instagram: todomejora}
       - {nombre: Fundación José Ignacio, dominio: fundacionjoseignacio.org, instagram: fundacionjoseignacio, youtube: UCiwDDM--NZbEbUtmzn1CY8w}
@@ -359,21 +347,14 @@ nichos:
     fuentes:
       - {nombre: Colegio Médico Veterinario, dominio: colegioveterinario.cl, instagram: colmevet}
       - {nombre: Mascotas Online, youtube: UCSHvqhH7jizaV7yz9Pm35Aw}
-      - {nombre: Fundación Ayuda Callejeros, instagram: ayudacallejeros}
-      - {nombre: Sonrisa Animal Chile, instagram: sonrisaanimalchile}
       - {nombre: Caballo y Rodeo, dominio: caballoyrodeo.cl, instagram: caballoyrodeo.cl, x: Caballoyrodeocl}
       - {nombre: Fundación Derecho y Defensa Animal, dominio: fundaciondyda.com, instagram: derechoydefensanimal}
-      - {nombre: Fundación Adopta, dominio: fundacionadopta.cl, rss: 'https://fundacionadopta.cl/feed/', instagram: fundacion_adopta}
       - {nombre: Animal Libre, dominio: animallibre.org, instagram: animallibre, postura: izquierda}
       - {nombre: Fundación Vegetarianos Hoy, instagram: vegetarianos_hoy}
       - {nombre: Mestizos Magazine, dominio: mestizos.cl, rss: 'https://www.mestizos.cl/rss/global.xml', instagram: mestizosmagazine, x: mestizos_cl}
-      - {nombre: Fundación Esperanza Animal, instagram: fundacionesperanzaanimalchile}
       - {nombre: Dr. Enzo Roubaud, instagram: dr.roubaud}
-      - {nombre: Fundación Adopta un Callejero Calama, instagram: adoptauncallejerocalama, region: Antofagasta}
-      - {nombre: Fundación Ángeles Guardianes, instagram: fundacion.angelesguardianes, region: Antofagasta}
       - {nombre: Corporación ACLAS (Animalistas Coquimbo-La Serena), dominio: corporacionaclas.com, instagram: corporacion.aclas, x: AdoptaLaSerena, region: Coquimbo}
       - {nombre: Ladera Sur Fauna, dominio: laderasur.com/fauna, youtube: UCQ-gQTzv3XhoFdVnrdJXAdg}
-      - {nombre: Fundación Vida de Gatos, dominio: vidadegatoschile.cl, instagram: vidadegatoschile}
 
   jovenes:
     nombre: Jóvenes y cultura urbana
@@ -484,7 +465,6 @@ nichos:
       - {nombre: Kimeltuwe, dominio: kimeltuwe.cl, instagram: kimeltuwe, youtube: UCDO-4e9OWbbq1dYkrSAf1fQ}
       - {nombre: Ñuke Mapu (archivo), dominio: mapuche.info, rss: 'https://mapuche.info/?format=feed&type=rss'}
       - {nombre: Comunidad de Historia Mapuche, instagram: chmapuche, region: La Araucanía}
-      - {nombre: Fundación Instituto Indígena, dominio: institutoindigena.cl, region: La Araucanía}
       - {nombre: Fundación Aitue, dominio: aitue.cl, region: La Araucanía, postura: centro}
       - {nombre: Moe Varua Rapa Nui, dominio: moevarua.com, rss: 'https://moevarua.com/feed/', region: Valparaíso}
       - {nombre: Diario Mapuche, dominio: mapuchediario.cl, rss: 'https://www.mapuchediario.cl/feed/', instagram: diariomapuche}
@@ -504,8 +484,6 @@ nichos:
       - {nombre: País Digital, dominio: paisdigital.org}
       - {nombre: ACTI (Asociación Chilena de Empresas de TI), dominio: acti.cl}
       - {nombre: Derechos Digitales, dominio: derechosdigitales.org, postura: izquierda}
-      - {nombre: Fundación Kodea, dominio: kodea.org, rss: 'https://kodea.org/feed/', instagram: kodeaorg, youtube: UC9aShoh0mkbOwmvPl8rPAvw}
-      - {nombre: Laboratoria Chile, dominio: laboratoria.la, instagram: laboratoriala, youtube: '@laboratoriaoficial'}
       - {nombre: Generadoras de Chile, dominio: generadoras.cl}
       - {nombre: ACERA Energías Renovables, dominio: acera.cl}
       - {nombre: Reporte Minero, dominio: reporteminero.cl}
@@ -534,7 +512,6 @@ nichos:
       - {nombre: Revista Mensaje (jesuitas), dominio: mensaje.cl, postura: centro}
       - {nombre: Jesuitas Chile, dominio: jesuitas.cl}
       - {nombre: Caritas Chile, dominio: caritaschile.org}
-      - {nombre: Fundación Cristo Vive, dominio: fcristovive.cl, rss: 'https://www.fcristovive.cl/blog-feed.xml', instagram: fundacioncristovive}
       - {nombre: Opus Dei Chile, dominio: opusdei.org/es-cl}
       - {nombre: Schoenstatt Chile, dominio: schoenstatt.cl, rss: 'https://schoenstatt.cl/feed/', instagram: schoenstattchile, youtube: '@SchoenstattChile'}
       - {nombre: Ejército de Salvación Chile, dominio: ejercitodesalvacion.cl, rss: 'https://www.ejercitodesalvacion.cl/feed/', instagram: ejercitodesalvacionchile, youtube: '@ejercitodesalvacionchileof7110'}
@@ -544,7 +521,6 @@ nichos:
       - {nombre: Radio Armonía (evangélica), dominio: radioarmonia.cl, instagram: ministerioarmonia}
       - {nombre: Templo Bahá'í de Sudamérica, dominio: templo.bahai.cl, instagram: templobahai, region: Metropolitana}
       - {nombre: Comunidad y Justicia, dominio: comunidadyjusticia.cl, postura: derecha}
-      - {nombre: Fundación Paternitas, dominio: paternitas.cl}
       - {nombre: Salesianos Chile, dominio: salesianos.cl, youtube: UCoYp65GMNUBNGOstWBN1kAw}
       - {nombre: Radio Estrella del Mar, dominio: radioestrelladelmar.cl, rss: 'https://www.radioestrelladelmar.cl/feed/'}
       - {nombre: Diócesis de San Felipe, dominio: diocesisdesanfelipe.cl, instagram: diocesisdesanfelipe}
@@ -617,7 +593,6 @@ nichos:
       - {nombre: Movilh, dominio: movilh.cl, postura: izquierda}
       - {nombre: Fundación Iguales, dominio: iguales.cl, rss: 'https://iguales.cl/feed/', instagram: igualeschile, youtube: UCiyuMVzeoq7Rx6_Pz_teZ_g, postura: izquierda}
       - {nombre: Londres 38, dominio: londres38.cl, postura: izquierda}
-      - {nombre: Museo de la Memoria, dominio: museodelamemoria.cl, postura: izquierda}
       - {nombre: Ukamau, dominio: ukamau.cl, postura: izquierda}
       - {nombre: Fundación Heinrich Böll Cono Sur, dominio: cl.boell.org, postura: izquierda}
       - {nombre: Fundación Friedrich Ebert Chile, dominio: chile.fes.de, instagram: feschile, youtube: UCp9vxVYEjrlVyEeIq1BdeMg, postura: izquierda}
