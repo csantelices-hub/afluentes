@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-08",
- "titulares": 2998,
+ "fecha": "2026-12-10",
+ "titulares": 3841,
  "fuentes_sin_datos": [
   {
    "fuente": "FIMA",
@@ -10,12 +10,6 @@
   },
   {
    "fuente": "Greenpeace Chile",
-   "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Fundación Terram",
    "nicho": "ambientalismo",
    "canal": "web",
    "motivo": "sin titulares"
@@ -111,13 +105,19 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Instituto de Ecología y Biodiversidad",
+   "nicho": "ambientalismo",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Centro UC de Cambio Global",
    "nicho": "ambientalismo",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Tribunal Ambiental de Santiago",
+   "fuente": "Superintendencia del Medio Ambiente",
    "nicho": "ambientalismo",
    "canal": "web",
    "motivo": "sin titulares"
@@ -135,13 +135,13 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Centro de Estudios Avanzados en Zonas Áridas",
+   "fuente": "Fundación Tierra Austral",
    "nicho": "ambientalismo",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Fundación Tierra Austral",
+   "fuente": "Centro de Investigación en Ecosistemas de la Patagonia",
    "nicho": "ambientalismo",
    "canal": "web",
    "motivo": "sin titulares"
@@ -198,82 +198,40 @@
    "fuente": "Centro de Humedales Río Cruces",
    "nicho": "ambientalismo",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Fundación Mar Adentro",
    "nicho": "ambientalismo",
    "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Fundación Chile",
-   "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "ONG Ecosistemas",
    "nicho": "ambientalismo",
    "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Redgol",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "En Cancha",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "ANFP / La Roja",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Al Aire Libre",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Dale Albo",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "ESPN Chile",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "TNT Sports Chile",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Comité Olímpico de Chile",
    "nicho": "futbol",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
-   "fuente": "Ministerio del Deporte",
+   "fuente": "Colo-Colo",
    "nicho": "futbol",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Universidad Católica (club)",
+   "fuente": "Universidad de Chile (club)",
+   "nicho": "futbol",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Unión Española",
    "nicho": "futbol",
    "canal": "web",
    "motivo": "sin titulares"
@@ -282,37 +240,31 @@
    "fuente": "Audax Italiano",
    "nicho": "futbol",
    "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Palestino",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Magallanes (club)",
    "nicho": "futbol",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Santiago Wanderers",
    "nicho": "futbol",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Unión La Calera",
    "nicho": "futbol",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Unión San Felipe",
    "nicho": "futbol",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Deportes Iquique",
@@ -363,12 +315,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Huachipato",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Universidad de Concepción (club)",
    "nicho": "futbol",
    "canal": "web",
@@ -405,6 +351,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Federación de Rugby (Chile Rugby)",
+   "nicho": "futbol",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Federación Atlética de Chile",
    "nicho": "futbol",
    "canal": "web",
@@ -417,130 +369,328 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "La Cuarta",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Mega",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Chilevisión",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Canal 13",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "TVN",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "TV+",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Publimetro",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Página 7",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
    "fuente": "Glamorama",
    "nicho": "farandula",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "ADN Radio",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Radio Corazón",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Radio Pudahuel",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Radio Carolina",
    "nicho": "farandula",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Radio Futuro",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Radio Rock & Pop",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Radio Concierto",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Radio Imagina",
    "nicho": "farandula",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Radio Activa",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Radio FM Dos",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Radio Romántica",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Radio Disney Chile",
    "nicho": "farandula",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Festival de Viña del Mar",
    "nicho": "farandula",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Lollapalooza Chile",
    "nicho": "farandula",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Fauna Primavera",
    "nicho": "farandula",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Movistar Arena",
    "nicho": "farandula",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Teatro Caupolicán",
    "nicho": "farandula",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Teatro Municipal de Santiago",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Santiago a Mil",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "UCV TV",
    "nicho": "farandula",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
-   "fuente": "Canal 2 San Antonio",
+   "fuente": "Canal 9 Biobío Televisión",
    "nicho": "farandula",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "TVU Concepción",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "ITV Patagonia",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Contivisión Maule",
    "nicho": "farandula",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Radio Sago Osorno",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Radio Bienvenida Temuco",
    "nicho": "farandula",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Radio Polar Punta Arenas",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Radio Neura Arica",
    "nicho": "farandula",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Radio Santa María Aysén",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Radio Ñuble",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Radio El Conquistador",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Cinemark Chile",
    "nicho": "farandula",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Meganoticias",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "24 Horas",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "T13",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Puntoticket",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Radio Infinita",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Edo Caroe",
    "nicho": "humor",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Felipe Avello",
    "nicho": "humor",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Teresa Paneque",
    "nicho": "humor",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Diario Financiero",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Sercotec",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Corfo",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Fintual",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Revista Capital",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Ministerio de Hacienda",
@@ -549,70 +699,88 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "INE Chile",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
    "fuente": "Dirección del Trabajo",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Ministerio de Economía",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "CPC Confederación de la Producción y del Comercio",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Sofofa",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Cámara Chilena de la Construcción",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Cámara Nacional de Comercio",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Conapyme",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Asech Asociación de Emprendedores",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Endeavor Chile",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Start-Up Chile",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Fundación Sol",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Clapes UC",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "OCEC UDP",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Observatorio del Contexto Económico",
@@ -624,16 +792,34 @@
    "fuente": "CEP Centro de Estudios Públicos",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Espacio Público",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Banco Estado",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Caja Los Andes",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Chilecompra",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Mujeres Empresarias",
    "nicho": "finanzas",
    "canal": "web",
    "motivo": "sin titulares"
@@ -669,46 +855,76 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Rankia Chile",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
    "fuente": "Cámara de Comercio y Turismo de Valparaíso",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Cámara de la Producción y del Comercio de Concepción",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Asociación de Industriales de Antofagasta",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Corproa Atacama",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Consejo Minero",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Sonami",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Cochilco",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Fundación ChileMujeres",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Tenpo",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Racional",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Bloomberg Línea",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Educación 2020",
@@ -718,12 +934,6 @@
   },
   {
    "fuente": "ASOF ferias libres",
-   "nicho": "hogar",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Colegio de Profesores",
    "nicho": "hogar",
    "canal": "web",
    "motivo": "sin titulares"
@@ -741,12 +951,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Acción Educar",
-   "nicho": "hogar",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Fundación Familias Primero",
    "nicho": "hogar",
    "canal": "web",
@@ -756,19 +960,43 @@
    "fuente": "Comunidad Mujer",
    "nicho": "hogar",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Corporación Humanas",
    "nicho": "hogar",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Defensoría de la Niñez",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Mejor Niñez",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Ministerio de la Mujer",
    "nicho": "hogar",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Ministerio de Desarrollo Social y Familia",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Ministerio de Vivienda",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Techo Chile",
@@ -780,25 +1008,67 @@
    "fuente": "Desafío Levantemos Chile",
    "nicho": "hogar",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Fundación Mi Casa",
    "nicho": "hogar",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Conadecus (consumidores)",
    "nicho": "hogar",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Odecu (consumidores)",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Lider (supermercado, ofertas)",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Jumbo",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Unimarc",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Tottus",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Falabella",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Paris",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Cyber Day Chile",
    "nicho": "hogar",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Fundación Educacional Oportunidad",
@@ -819,16 +1089,40 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Sodimac",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Easy",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Santa Isabel",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
    "fuente": "La Polar",
    "nicho": "hogar",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Mercado Libre Chile",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "La Cocina Chilena de Pila",
    "nicho": "hogar",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Red Chilena de Crianza Respetuosa",
@@ -867,19 +1161,13 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Clínica Santa María",
+   "nicho": "salud",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Clínica Dávila",
-   "nicho": "salud",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Clínica Indisa",
-   "nicho": "salud",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Hospital Clínico Universidad de Chile",
    "nicho": "salud",
    "canal": "web",
    "motivo": "sin titulares"
@@ -892,6 +1180,12 @@
   },
   {
    "fuente": "Fundación Las Rosas",
+   "nicho": "salud",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Teletón",
    "nicho": "salud",
    "canal": "web",
    "motivo": "sin titulares"
@@ -933,13 +1227,13 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Sociedad Chilena de Enfermedades Respiratorias",
+   "fuente": "Confusam",
    "nicho": "salud",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Escuela de Salud Pública UChile",
+   "fuente": "Sociedad Chilena de Enfermedades Respiratorias",
    "nicho": "salud",
    "canal": "web",
    "motivo": "sin titulares"
@@ -987,44 +1281,44 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Servicio de Salud Atacama",
+   "fuente": "Servicio de Salud Ñuble",
    "nicho": "salud",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
-   "fuente": "Fundación Diabetes Juvenil",
+   "fuente": "RedSalud",
    "nicho": "salud",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Clínica MEDS",
+   "nicho": "salud",
+   "canal": "web",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Hospital Sótero del Río",
+   "nicho": "salud",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Hospital Clínico Regional de Concepción",
    "nicho": "salud",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Hospital Carlos Van Buren",
    "nicho": "salud",
    "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Hospital Regional de Antofagasta",
-   "nicho": "salud",
-   "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Hospital Clínico de Magallanes",
    "nicho": "salud",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Colegio Médico Veterinario",
-   "nicho": "mascotas",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -1038,25 +1332,37 @@
    "fuente": "Animal Libre",
    "nicho": "mascotas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Sociedad Protectora de Animales Benjamín Vicuña Mackenna",
+   "nicho": "mascotas",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Buin Zoo",
    "nicho": "mascotas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Zoológico Nacional (Parque Metropolitano)",
    "nicho": "mascotas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
   },
   {
    "fuente": "Museo Nacional de Historia Natural",
    "nicho": "mascotas",
    "canal": "web",
-   "motivo": "sin titulares"
+   "motivo": "error"
+  },
+  {
+   "fuente": "Red de Observadores de Aves de Chile",
+   "nicho": "mascotas",
+   "canal": "web",
+   "motivo": "error"
   },
   {
    "fuente": "Clínica Veterinaria UChile",
@@ -1066,12 +1372,6 @@
   },
   {
    "fuente": "Facultad de Ciencias Veterinarias UdeC",
-   "nicho": "mascotas",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Facultad de Veterinaria UACh",
    "nicho": "mascotas",
    "canal": "web",
    "motivo": "sin titulares"
@@ -1113,7 +1413,7 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Universidad de La Serena",
+   "fuente": "Universidad de Tarapacá",
    "nicho": "jovenes",
    "canal": "web",
    "motivo": "sin titulares"
@@ -1137,184 +1437,28 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Sociedad Nacional de Agricultura",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
    "fuente": "Fedefruta",
    "nicho": "regiones",
    "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "INDAP",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "La Estrella de Arica",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "El Morrocotudo",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "La Estrella de Iquique",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Diario El Ovallino",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "La Estrella de Valparaíso",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "G5noticias",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "El Observador Quillota",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "El Rancagüino",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "El Tipógrafo",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Diario El Centro Talca",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Diario Talca",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "La Discusión Chillán",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Crónica Chillán",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Diario Concepción",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Sabes.cl",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "La Tribuna Los Ángeles",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Diario Austral de Valdivia",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "El Austral de Osorno",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "La Estrella de Chiloé",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "El Divisadero",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "El Diario de Aysén",
    "nicho": "regiones",
    "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "El Pingüino",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Soy Chile (red regional)",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Radio Cooperativa Regiones",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "ANAMURI (mujeres rurales e indígenas)",
    "nicho": "regiones",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "SOCABIO Biobío",
    "nicho": "regiones",
    "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Sociedad Agrícola y Ganadera de Osorno SAGO",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Asociación de Exportadores de Frutas ASOEX",
@@ -1330,6 +1474,18 @@
   },
   {
    "fuente": "Asociación de Municipalidades de Chile (AMUCH)",
+   "nicho": "regiones",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Gobierno Regional de Biobío",
+   "nicho": "regiones",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Gobierno Regional de Antofagasta",
    "nicho": "regiones",
    "canal": "web",
    "motivo": "sin titulares"
@@ -1401,12 +1557,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Moe Varua Rapa Nui",
-   "nicho": "pueblos",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Fundación Altiplano",
    "nicho": "pueblos",
    "canal": "web",
@@ -1449,12 +1599,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Emol Tecnología",
-   "nicho": "tecnologia",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "País Digital",
    "nicho": "tecnologia",
    "canal": "web",
@@ -1468,12 +1612,6 @@
   },
   {
    "fuente": "CENIA Inteligencia Artificial",
-   "nicho": "tecnologia",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "ACTI (Asociación Chilena de Empresas de TI)",
    "nicho": "tecnologia",
    "canal": "web",
    "motivo": "sin titulares"
@@ -1510,12 +1648,6 @@
   },
   {
    "fuente": "Data Observatory",
-   "nicho": "tecnologia",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "ALMA Observatorio",
    "nicho": "tecnologia",
    "canal": "web",
    "motivo": "sin titulares"
@@ -1581,13 +1713,13 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Radio María Chile",
+   "fuente": "Jesuitas Chile",
    "nicho": "fe",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Jesuitas Chile",
+   "fuente": "Fundación Cristo Vive",
    "nicho": "fe",
    "canal": "web",
    "motivo": "sin titulares"
@@ -1689,6 +1821,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Partido Republicano",
+   "nicho": "derecha",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "UDI",
    "nicho": "derecha",
    "canal": "web",
@@ -1725,12 +1863,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Instituto Libertad",
-   "nicho": "derecha",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Horizontal",
    "nicho": "derecha",
    "canal": "web",
@@ -1743,12 +1875,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Observatorio Judicial",
-   "nicho": "derecha",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Fundación Piensa",
    "nicho": "derecha",
    "canal": "web",
@@ -1756,6 +1882,12 @@
   },
   {
    "fuente": "Multigremial de La Araucanía",
+   "nicho": "derecha",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "IdeaPaís",
    "nicho": "derecha",
    "canal": "web",
    "motivo": "sin titulares"
@@ -1839,6 +1971,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Londres 38",
+   "nicho": "izquierda",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Ukamau",
    "nicho": "izquierda",
    "canal": "web",
@@ -1869,122 +2007,38 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Ladera Sur",
-   "nicho": "ambientalismo",
+   "fuente": "SEREMI Educación Los Lagos",
+   "nicho": "hogar",
    "canal": "instagram",
    "motivo": "error"
   },
   {
-   "fuente": "País Circular",
-   "nicho": "ambientalismo",
+   "fuente": "SEREMI Educación Valparaíso",
+   "nicho": "hogar",
    "canal": "instagram",
    "motivo": "error"
   },
   {
-   "fuente": "WWF Chile",
-   "nicho": "ambientalismo",
+   "fuente": "La Cocina Chilena de Pila",
+   "nicho": "hogar",
    "canal": "instagram",
    "motivo": "error"
   },
   {
-   "fuente": "Oceana Chile",
-   "nicho": "ambientalismo",
+   "fuente": "Red Chilena de Crianza Respetuosa",
+   "nicho": "hogar",
    "canal": "instagram",
    "motivo": "error"
   },
   {
-   "fuente": "Modatima",
-   "nicho": "ambientalismo",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Fundación Basura",
-   "nicho": "ambientalismo",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Codeff",
-   "nicho": "ambientalismo",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Fundación Rewilding Chile",
-   "nicho": "ambientalismo",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Fundación Mi Parque",
-   "nicho": "ambientalismo",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Fundación Legado Chile",
-   "nicho": "ambientalismo",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "TriCiclos",
-   "nicho": "ambientalismo",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Kyklos",
-   "nicho": "ambientalismo",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Escazú Ahora",
-   "nicho": "ambientalismo",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Ministerio del Medio Ambiente",
-   "nicho": "ambientalismo",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Mujeres de Zonas de Sacrificio en Resistencia",
-   "nicho": "ambientalismo",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Fundación Relaves",
-   "nicho": "ambientalismo",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Fundación Tierra Austral",
-   "nicho": "ambientalismo",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Centro de Investigación en Ecosistemas de la Patagonia",
-   "nicho": "ambientalismo",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Fundación Plantae",
-   "nicho": "ambientalismo",
+   "fuente": "Ministerio de Salud",
+   "nicho": "salud",
    "canal": "instagram",
    "motivo": "error"
   }
  ],
  "instagram": {
-  "publicaciones": 588,
-  "cuentas_con_error": 19
+  "publicaciones": 470,
+  "cuentas_con_error": 5
  }
 }
