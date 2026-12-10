@@ -1,0 +1,1924 @@
+{
+ "fecha": "2026-12-10",
+ "dias": 14,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 113,
+  "motores": {
+   "yahoo": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "bing": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "handle:El Sur:diarioelsur",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Sur",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "diarioelsur",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:La Estrella de Arica:estrellaarica",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "La Estrella de Arica",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "estrellaarica",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:El Mercurio de Valparaíso:mercuriovalpo",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Mercurio de Valparaíso",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "mercuriovalpo",
+    "nombre": "El Mercurio de Valparaíso",
+    "seguidores": 18738,
+    "publicaciones": 3079,
+    "ultima": "2026-12-02",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-02",
+   "activa": true
+  },
+  {
+   "id": "handle:El Austral de Temuco:australtemuco",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Austral de Temuco",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "australtemuco",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:La Prensa Austral:laprensaaustral",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "La Prensa Austral",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "laprensaaustral",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:El Mercurio de Antofagasta:mercurioantofagasta",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Mercurio de Antofagasta",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "mercurioantofagasta",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:El Morrocotudo:elmorrocotudo",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Morrocotudo",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "elmorrocotudo",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:La Estrella de Iquique:estrellaiquique",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "La Estrella de Iquique",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "estrellaiquique",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:El Mercurio de Calama:mercuriocalama",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Mercurio de Calama",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "mercuriocalama",
+    "nombre": "El Mercurio de Calama",
+    "seguidores": 2046,
+    "publicaciones": 889,
+    "ultima": "2022-04-19",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2022-04-19",
+   "activa": false
+  },
+  {
+   "id": "handle:La Estrella de Antofagasta:estrellaantofagasta",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "La Estrella de Antofagasta",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "estrellaantofagasta",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Soy Antofagasta:soyantofagasta",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Soy Antofagasta",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "soyantofagasta",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:El Diario de Atacama:diarioatacama",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Diario de Atacama",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "diarioatacama",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:La Estrella de Valparaíso:estrellavalpo",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "La Estrella de Valparaíso",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "estrellavalpo",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:El Longino:diariolongino",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Longino",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "diariolongino",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:El Longino:ellongino",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Longino",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ellongino",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:El Día La Serena:diarioeldia",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Día La Serena",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "diarioeldia",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Crónica Chillán:cronicachillan",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Crónica Chillán",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "cronicachillan",
+    "nombre": "Diario Crónica Chillán",
+    "seguidores": 1087,
+    "publicaciones": 8029,
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "handle:Diario Austral de Valdivia:australvaldivia",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Diario Austral de Valdivia",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "australvaldivia",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:El Austral de Osorno:australosorno",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Austral de Osorno",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "australosorno",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:La Estrella de Chiloé:laestrellachiloe",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "La Estrella de Chiloé",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "laestrellachiloe",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:La Estrella de Chiloé:estrellachiloe",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "La Estrella de Chiloé",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "estrellachiloe",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:El Diario de Aysén:diarioaysen",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Diario de Aysén",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "diarioaysen",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Soy Chile (red regional):soychilecl",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Soy Chile (red regional)",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "soychilecl",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Soy Chile (red regional):soychile",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Soy Chile (red regional)",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "soychile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Soy Valparaíso:soyvalparaiso",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Soy Valparaíso",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "soyvalparaiso",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Soy Puerto Montt:soypuertomontt",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Soy Puerto Montt",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "soypuertomontt",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Redagrícola:redagricola",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Redagrícola",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "redagricola",
+    "nombre": "redagricola",
+    "seguidores": 68,
+    "publicaciones": 18,
+    "ultima": "2021-12-17",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2021-12-17",
+   "activa": false
+  },
+  {
+   "id": "handle:OLCA:olca_chile",
+   "nicho": "Ambientalismo",
+   "nombre": "OLCA",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "olca_chile",
+    "nombre": "OLCA",
+    "seguidores": 18501,
+    "publicaciones": 3822,
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "handle:OLCA:olcachile",
+   "nicho": "Ambientalismo",
+   "nombre": "OLCA",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "olcachile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Ecoceanos:ecoceanos",
+   "nicho": "Ambientalismo",
+   "nombre": "Ecoceanos",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "ecoceanos",
+    "nombre": "Ecoceanos",
+    "seguidores": 8964,
+    "publicaciones": 872,
+    "ultima": "2026-12-08",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-08",
+   "activa": true
+  },
+  {
+   "id": "handle:Chile Sustentable:chilesustentable",
+   "nicho": "Ambientalismo",
+   "nombre": "Chile Sustentable",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "chilesustentable",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Isapres de Chile:isapresdechile",
+   "nicho": "Salud y bienestar",
+   "nombre": "Isapres de Chile",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "isapresdechile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Jaime Mañalich:jaimemanalich",
+   "nicho": "Salud y bienestar",
+   "nombre": "Jaime Mañalich",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "jaimemanalich",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Jaime Mañalich:drmanalich",
+   "nicho": "Salud y bienestar",
+   "nombre": "Jaime Mañalich",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "drmanalich",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:El Líbero:elliberocl",
+   "nicho": "Derecha digital",
+   "nombre": "El Líbero",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "elliberocl",
+    "nombre": "El Líbero",
+    "seguidores": 123902,
+    "publicaciones": 14724,
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "handle:El Líbero:ellibero",
+   "nicho": "Derecha digital",
+   "nombre": "El Líbero",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ellibero",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Libertad y Desarrollo:lydchile",
+   "nicho": "Derecha digital",
+   "nombre": "Libertad y Desarrollo",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "lydchile",
+    "nombre": "Libertad y Desarrollo",
+    "seguidores": 22316,
+    "publicaciones": 1406,
+    "ultima": "2026-12-08",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-08",
+   "activa": true
+  },
+  {
+   "id": "handle:Libertad y Desarrollo:lyd_chile",
+   "nicho": "Derecha digital",
+   "nombre": "Libertad y Desarrollo",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "lyd_chile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Fundación para el Progreso:fppchile",
+   "nicho": "Derecha digital",
+   "nombre": "Fundación para el Progreso",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "fppchile",
+    "nombre": "𝗙𝘂𝗻𝗱𝗮𝗰𝗶𝗼́𝗻 𝗽𝗮𝗿𝗮 𝗲𝗹 𝗣𝗿𝗼𝗴𝗿𝗲𝘀𝗼",
+    "seguidores": 103897,
+    "publicaciones": 7144,
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "handle:Fundación Jaime Guzmán:fjguzman",
+   "nicho": "Derecha digital",
+   "nombre": "Fundación Jaime Guzmán",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "fjguzman",
+    "nombre": "Francisco Guzmán Iturra",
+    "seguidores": 526,
+    "publicaciones": 34,
+    "ultima": "2026-05-27",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "ultima": "2026-05-27",
+   "activa": false
+  },
+  {
+   "id": "handle:Instituto Res Pública:respublicachile",
+   "nicho": "Derecha digital",
+   "nombre": "Instituto Res Pública",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "respublicachile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:IdeaPaís:ideapais",
+   "nicho": "Derecha digital",
+   "nombre": "IdeaPaís",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "ideapais",
+    "nombre": "IdeaPaís",
+    "seguidores": 26507,
+    "publicaciones": 3497,
+    "ultima": "2026-12-09",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "handle:Radio Agricultura:radioagricultura",
+   "nicho": "Derecha digital",
+   "nombre": "Radio Agricultura",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "radioagricultura",
+    "nombre": "Agricultura",
+    "seguidores": 310041,
+    "publicaciones": 60514,
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "handle:El Desconcierto:eldesconcierto",
+   "nicho": "Izquierda digital",
+   "nombre": "El Desconcierto",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "eldesconcierto",
+    "nombre": "El Desconcierto",
+    "seguidores": 543454,
+    "publicaciones": 19066,
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "handle:El Siglo:elsiglo_cl",
+   "nicho": "Izquierda digital",
+   "nombre": "El Siglo",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "elsiglo_cl",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:El Siglo:diarioelsiglo",
+   "nicho": "Izquierda digital",
+   "nombre": "El Siglo",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "diarioelsiglo",
+    "nombre": "Diario El Siglo",
+    "seguidores": 3276,
+    "publicaciones": 38,
+    "ultima": "2026-12-04",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "handle:El Ciudadano:elciudadanocom",
+   "nicho": "Izquierda digital",
+   "nombre": "El Ciudadano",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "elciudadanocom",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:El Ciudadano:elciudadano",
+   "nicho": "Izquierda digital",
+   "nombre": "El Ciudadano",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "elciudadano",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Interferencia:interferenciacl",
+   "nicho": "Izquierda digital",
+   "nombre": "Interferencia",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "interferenciacl",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Revista Rosa:revistarosa",
+   "nicho": "Izquierda digital",
+   "nombre": "Revista Rosa",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "revistarosa",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Radio Nuevo Mundo:radionuevomundo",
+   "nicho": "Izquierda digital",
+   "nombre": "Radio Nuevo Mundo",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "radionuevomundo",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Resumen Chile:resumenchile",
+   "nicho": "Izquierda digital",
+   "nombre": "Resumen Chile",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "resumenchile",
+    "nombre": "ResumenChile",
+    "seguidores": 1,
+    "publicaciones": 1,
+    "ultima": "2020-04-28",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2020-04-28",
+   "activa": false
+  },
+  {
+   "id": "handle:Resumen Chile:resumen.cl",
+   "nicho": "Izquierda digital",
+   "nombre": "Resumen Chile",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "resumen.cl",
+    "nombre": "Resumen",
+    "seguidores": 149835,
+    "publicaciones": 24283,
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "handle:CUT Central Unitaria de Trabajadores:cutchile",
+   "nicho": "Izquierda digital",
+   "nombre": "CUT Central Unitaria de Trabajadores",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cutchile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:ANEF:anefchile",
+   "nicho": "Izquierda digital",
+   "nombre": "ANEF",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "anefchile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Movilh:movilhchile",
+   "nicho": "Izquierda digital",
+   "nombre": "Movilh",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "movilhchile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Movilh:movilh",
+   "nicho": "Izquierda digital",
+   "nombre": "Movilh",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "movilh",
+    "nombre": "Movilh Chile",
+    "seguidores": 138313,
+    "publicaciones": 4962,
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "handle:Londres 38:londres38",
+   "nicho": "Izquierda digital",
+   "nombre": "Londres 38",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "londres38",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Ukamau:ukamau_",
+   "nicho": "Izquierda digital",
+   "nombre": "Ukamau",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ukamau_",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Ukamau:ukamau",
+   "nicho": "Izquierda digital",
+   "nombre": "Ukamau",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ukamau",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:La Voz de los que Sobran:lavozdelosquesobran",
+   "nicho": "Izquierda digital",
+   "nombre": "La Voz de los que Sobran",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "lavozdelosquesobran",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Le Monde Diplomatique Chile:lemondediplomatiquechile",
+   "nicho": "Izquierda digital",
+   "nombre": "Le Monde Diplomatique Chile",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "lemondediplomatiquechile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Radio Universidad de Chile:radiouchile",
+   "nicho": "Izquierda digital",
+   "nombre": "Radio Universidad de Chile",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "radiouchile",
+    "nombre": "Radio Universidad de Chile",
+    "seguidores": 128092,
+    "publicaciones": 4820,
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "handle:Radio Universidad de Chile:radio.uchile",
+   "nicho": "Izquierda digital",
+   "nombre": "Radio Universidad de Chile",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "radio.uchile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Revista Mensaje (jesuitas):revistamensaje",
+   "nicho": "Comunidades de fe",
+   "nombre": "Revista Mensaje (jesuitas)",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "revistamensaje",
+    "nombre": "Revista Mensaje",
+    "seguidores": 1864,
+    "publicaciones": 4705,
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "handle:Jesuitas Chile:jesuitaschile",
+   "nicho": "Comunidades de fe",
+   "nombre": "Jesuitas Chile",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "jesuitaschile",
+    "nombre": "Jesuitas Chile",
+    "seguidores": 17351,
+    "publicaciones": 3677,
+    "ultima": "2026-12-09",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "handle:Caritas Chile:caritaschile",
+   "nicho": "Comunidades de fe",
+   "nombre": "Caritas Chile",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "caritaschile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Opus Dei Chile:opusdeichile",
+   "nicho": "Comunidades de fe",
+   "nombre": "Opus Dei Chile",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "opusdeichile",
+    "nombre": "opusdeiChile",
+    "seguidores": 5434,
+    "publicaciones": 1037,
+    "ultima": "2021-03-01",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "ultima": "2021-03-01",
+   "activa": false
+  },
+  {
+   "id": "handle:Salesianos Chile:salesianoschile",
+   "nicho": "Comunidades de fe",
+   "nombre": "Salesianos Chile",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "salesianoschile",
+    "nombre": "Salesianos Chile",
+    "seguidores": 6931,
+    "publicaciones": 1714,
+    "ultima": "2026-12-09",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "handle:Comunidad y Justicia:comunidadyjusticia",
+   "nicho": "Comunidades de fe",
+   "nombre": "Comunidad y Justicia",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "comunidadyjusticia",
+    "nombre": "Comunidad y Justicia",
+    "seguidores": 4032,
+    "publicaciones": 1070,
+    "ultima": "2025-06-12",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2025-06-12",
+   "activa": false
+  },
+  {
+   "id": "handle:PPD:ppdchile",
+   "nicho": "Izquierda digital",
+   "nombre": "PPD",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ppdchile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:PPD:ppd_chile",
+   "nicho": "Izquierda digital",
+   "nombre": "PPD",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "ppd_chile",
+    "nombre": "Partido Por la Democracia",
+    "seguidores": 13397,
+    "publicaciones": 3403,
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "handle:Fundación Nodo XXI:nodoxxi",
+   "nicho": "Izquierda digital",
+   "nombre": "Fundación Nodo XXI",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "nodoxxi",
+    "nombre": "Nodo XXI",
+    "seguidores": 13738,
+    "publicaciones": 2091,
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "handle:Fundación Rumbo Colectivo:rumbocolectivo",
+   "nicho": "Izquierda digital",
+   "nombre": "Fundación Rumbo Colectivo",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "rumbocolectivo",
+    "nombre": "Rumbo Colectivo 🇨🇱",
+    "seguidores": 31882,
+    "publicaciones": 1380,
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "handle:Fundación Heinrich Böll Cono Sur:boellconosur",
+   "nicho": "Izquierda digital",
+   "nombre": "Fundación Heinrich Böll Cono Sur",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "boellconosur",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Fundación Heinrich Böll Cono Sur:hbs_conosur",
+   "nicho": "Izquierda digital",
+   "nombre": "Fundación Heinrich Böll Cono Sur",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "hbs_conosur",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Observatorio Judicial:observatoriojudicial",
+   "nicho": "Derecha digital",
+   "nombre": "Observatorio Judicial",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "observatoriojudicial",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Instituto Libertad:institutolibertad",
+   "nicho": "Derecha digital",
+   "nombre": "Instituto Libertad",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "institutolibertad",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Fundación Piensa:fundacionpiensa",
+   "nicho": "Derecha digital",
+   "nombre": "Fundación Piensa",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "fundacionpiensa",
+    "nombre": "Fundación P!ensa",
+    "seguidores": 18413,
+    "publicaciones": 2685,
+    "ultima": "2026-12-08",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-08",
+   "activa": true
+  },
+  {
+   "id": "handle:Asociación de Exportadores de Frutas ASOEX:asoexchile",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Asociación de Exportadores de Frutas ASOEX",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "asoexchile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Asociación de Exportadores de Frutas ASOEX:asoex",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Asociación de Exportadores de Frutas ASOEX",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "asoex",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Sociedad Agrícola y Ganadera de Osorno SAGO:sagoosorno",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Sociedad Agrícola y Ganadera de Osorno SAGO",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "sagoosorno",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:JuegaGerman:juegagerman",
+   "nicho": "Jóvenes y cultura urbana",
+   "nombre": "JuegaGerman",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "juegagerman",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:ZeeMods:zeemods",
+   "nicho": "Tecnología y gaming",
+   "nombre": "ZeeMods",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "zeemods",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Agrimundo:agrimundotv",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Agrimundo",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "agrimundotv",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Agrimundo:agrimundo",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Agrimundo",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "agrimundo",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Radio Estrella del Mar:radioestrelladelmar",
+   "nicho": "Comunidades de fe",
+   "nombre": "Radio Estrella del Mar",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "radioestrelladelmar",
+    "nombre": "Radio Estrella del Mar",
+    "seguidores": 644,
+    "publicaciones": 523,
+    "ultima": "2026-11-02",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-02",
+   "activa": false
+  },
+  {
+   "id": "handle:Sociedad Bíblica Chilena:sociedadbiblicachile",
+   "nicho": "Comunidades de fe",
+   "nombre": "Sociedad Bíblica Chilena",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "sociedadbiblicachile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Obispado de Punta Arenas:iglesiademagallanes",
+   "nicho": "Comunidades de fe",
+   "nombre": "Obispado de Punta Arenas",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "iglesiademagallanes",
+     "nombre": "Iglesia de Magallanes",
+     "seguidores": 613,
+     "publicaciones": 228,
+     "ultima": "2026-12-07",
+     "origen": "planilla",
+     "parecido": 0.0
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Arzobispado de Puerto Montt:arzobispadopuertomontt",
+   "nicho": "Comunidades de fe",
+   "nombre": "Arzobispado de Puerto Montt",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "arzobispadopuertomontt",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Obispado de Iquique:iglesiadeiquique",
+   "nicho": "Comunidades de fe",
+   "nombre": "Obispado de Iquique",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "iglesiadeiquique",
+    "nombre": "Iglesia de Iquique",
+    "seguidores": 4298,
+    "publicaciones": 3297,
+    "ultima": "2026-12-06",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-06",
+   "activa": true
+  },
+  {
+   "id": "handle:Obispado de Rancagua:obispadoderancagua",
+   "nicho": "Comunidades de fe",
+   "nombre": "Obispado de Rancagua",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "obispadoderancagua",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Diócesis de Ancud:obispadodeancud",
+   "nicho": "Comunidades de fe",
+   "nombre": "Diócesis de Ancud",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "obispadodeancud",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Diócesis de Ancud:diocesisdeancud",
+   "nicho": "Comunidades de fe",
+   "nombre": "Diócesis de Ancud",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "diocesisdeancud",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Instituto de Pastoral Juvenil:institutopastoraljuvenil",
+   "nicho": "Comunidades de fe",
+   "nombre": "Instituto de Pastoral Juvenil",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "institutopastoraljuvenil",
+    "nombre": "Instituto de Pastoral Juvenil",
+    "seguidores": 0,
+    "publicaciones": 0,
+    "ultima": null,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Juventudes Comunistas (política):jjcc_chile",
+   "nicho": "Izquierda digital",
+   "nombre": "Juventudes Comunistas (política)",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "jjcc_chile",
+    "nombre": "Juventudes Comunistas de Chile",
+    "seguidores": 90421,
+    "publicaciones": 5890,
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.67
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "handle:Radio El Conquistador:elconquistadorfm",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "Radio El Conquistador",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "elconquistadorfm",
+    "nombre": "Radio El Conquistador FM",
+    "seguidores": 52331,
+    "publicaciones": 2025,
+    "ultima": "2026-12-08",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-08",
+   "activa": true
+  },
+  {
+   "id": "handle:Radio Neura Arica:radioneuraarica",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "Radio Neura Arica",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "radioneuraarica",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Odecu (consumidores):odecuchile",
+   "nicho": "Hogar, familia y consumo",
+   "nombre": "Odecu (consumidores)",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "odecuchile",
+    "nombre": "ODECU",
+    "seguidores": 1327,
+    "publicaciones": 621,
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "handle:Asociación Yo Cuido:yocuido",
+   "nicho": "Hogar, familia y consumo",
+   "nombre": "Asociación Yo Cuido",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "yocuido",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Observatorio Chileno de Salud Pública:ochisap",
+   "nicho": "Salud y bienestar",
+   "nombre": "Observatorio Chileno de Salud Pública",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ochisap",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Escenarios Hídricos 2030:escenarioshidricos2030",
+   "nicho": "Ambientalismo",
+   "nombre": "Escenarios Hídricos 2030",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "escenarioshidricos2030",
+    "nombre": "Escenarios Hídricos 2030 | EH2030",
+    "seguidores": 3233,
+    "publicaciones": 253,
+    "ultima": "2026-11-06",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-06",
+   "activa": false
+  },
+  {
+   "id": "handle:Escenarios Hídricos 2030:escenarioshidricos",
+   "nicho": "Ambientalismo",
+   "nombre": "Escenarios Hídricos 2030",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "escenarioshidricos",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:CNDC Confederación Nacional de Dueños de Camiones:cndcchile",
+   "nicho": "Finanzas y emprendimiento",
+   "nombre": "CNDC Confederación Nacional de Dueños de Camiones",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cndcchile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:El Deportero:eldeportero",
+   "nicho": "Fútbol y deportes",
+   "nombre": "El Deportero",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "eldeportero",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Chuncho TV:chunchotv",
+   "nicho": "Fútbol y deportes",
+   "nombre": "Chuncho TV",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "chunchotv",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Podcast Lista de Espera:listadeesperapodcast",
+   "nicho": "Salud y bienestar",
+   "nombre": "Podcast Lista de Espera",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "listadeesperapodcast",
+    "nombre": "",
+    "seguidores": 16,
+    "publicaciones": 10,
+    "ultima": "2026-01-28",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-01-28",
+   "activa": false
+  },
+  {
+   "id": "handle:Mascotas Online:mascotasonline",
+   "nicho": "Mascotas y animales",
+   "nombre": "Mascotas Online",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "mascotasonline",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Sistema B Chile:sistemabchile",
+   "nicho": "Ambientalismo",
+   "nombre": "Sistema B Chile",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "sistemabchile",
+    "nombre": "Sistema B Chile",
+    "seguidores": 18662,
+    "publicaciones": 1822,
+    "ultima": "2026-12-07",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-07",
+   "activa": true
+  },
+  {
+   "id": "handle:Revista Capital:revistacapital",
+   "nicho": "Finanzas y emprendimiento",
+   "nombre": "Revista Capital",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "revistacapital",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Revista Electricidad:revistaelectricidad",
+   "nicho": "Tecnología y gaming",
+   "nombre": "Revista Electricidad",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "revistaelectricidad",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Arzobispado de La Serena:arzobispadolaserena",
+   "nicho": "Comunidades de fe",
+   "nombre": "Arzobispado de La Serena",
+   "accion": "corregir",
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "arzobispadolaserena",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "handle:Fundación Aitue:fundacionaitue",
+   "nicho": "Pueblos originarios",
+   "nombre": "Fundación Aitue",
+   "accion": "corregir",
+   "notas": [],
+   "instagram": {
+    "handle": "fundacionaitue",
+    "nombre": "Fundación Aitue",
+    "seguidores": 1586,
+    "publicaciones": 485,
+    "ultima": "2026-12-01",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-01",
+   "activa": true
+  }
+ ]
+}
