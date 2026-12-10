@@ -20,7 +20,7 @@ import urllib.parse
 import feedparser
 import requests
 
-from .comun import DATOS, ajustes, anexar_jsonl, escribir_json, hoy, leer_json, leer_jsonl, log, nichos
+from .comun import DATOS, ajustes, anexar_jsonl, es_ruido, escribir_json, hoy, leer_json, leer_jsonl, log, nichos, sitios_tienda
 
 URL_GN = "https://news.google.com/rss/search?q={q}&hl={hl}&gl={gl}&ceid={gl}:{lang}"
 URL_YT = "https://www.youtube.com/feeds/videos.xml?channel_id={cid}"
@@ -29,8 +29,13 @@ SALUD = DATOS / "estado" / "salud_fuentes.json"
 
 
 def todas_las_fuentes():
+    """Cada fuente con su nicho. Las tiendas online (sitios_tienda en ajustes) se leen sin su sitio web:
+    lo que Google devuelve de ellas son fichas de productos, no noticias."""
+    tiendas = sitios_tienda()
     for nid, nicho in nichos().items():
         for f in nicho.get("fuentes") or []:
+            if f.get("dominio") in tiendas:
+                f = {k: v for k, v in f.items() if k != "dominio"}
             yield nid, f
 
 
@@ -154,6 +159,8 @@ def guardar(items: list[dict]) -> int:
     for it in items:
         por_dia.setdefault(it["fecha"], []).append(it)
     nuevos = 0
+    for dia in list(por_dia):
+        por_dia[dia] = [it for it in por_dia[dia] if not es_ruido(it)]
     for dia, filas in por_dia.items():
         ruta = DATOS / "articulos" / f"{dia}.jsonl"
         ya = {a.get("enlace") for a in leer_jsonl(ruta)}
