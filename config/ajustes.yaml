@@ -44,6 +44,32 @@ version_graph: v23.0
 
 # Límites de recolección por corrida (para no chocar con los límites de cada servicio).
 google_por_consulta: 6          # dominios por consulta a Google Noticias
+# Tiendas online: no se leen por su sitio web, porque Google devuelve sus fichas de productos
+# («Bomba de agua F150...») como si fueran noticias. Se siguen leyendo por YouTube o Instagram si los tienen.
+sitios_tienda:
+  - lider.cl
+  - jumbo.cl
+  - unimarc.cl
+  - tottus.cl
+  - falabella.com
+  - paris.cl
+  - sodimac.cl
+  - easy.cl
+  - santaisabel.cl
+  - lapolar.cl
+  - mercadolibre.cl
+  - cruzverde.cl
+  - farmaciasahumada.cl
+  - salcobrand.cl
+  - superzoo.cl
+  - wom.cl
+  - entel.cl
+  - movistar.cl
+  - claro.cl
+  - cajalosandes.cl
+  - racional.cl
+  - tenpo.cl
+
 gdelt_max_respaldo: 40          # fuentes sin datos que se reintentan con GDELT
 instagram_max_cuentas: 150      # Meta permite unas 200 consultas por hora
 dias_guardados: 120             # días de publicaciones que se guardan en data/

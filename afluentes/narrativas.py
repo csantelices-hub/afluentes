@@ -91,7 +91,12 @@ def agrupar(articulos: list[dict], umbral: float = 0.7, min_fuentes: int = 3, fu
         orden = [k for k in centro.argsort()[::-1][:8] if centro[k] > 0]
         top = [str(nombres[k]) for k in orden]
         sims = cosine_similarity(X[miembros], centro.reshape(1, -1)).ravel()
-        central = articulos[miembros[int(sims.argmax())]]["titulo"]
+        # El nombre de la narrativa es el titular más central que sea una frase de verdad (6+ palabras,
+        # de un medio o sitio): evita nombrarla con un menú, un hashtag o el nombre de una sección.
+        orden_sim = [miembros[int(k)] for k in sims.argsort()[::-1]]
+        frases = [i for i in orden_sim if articulos[i].get("canal") in ("google", "rss", "gdelt")
+                  and len([w for w in articulos[i]["titulo"].split() if any(c.isalnum() for c in w)]) >= 6]
+        central = articulos[(frases or orden_sim)[0]]["titulo"]
         firma = hashlib.sha1("|".join(sorted(top[:4])).encode()).hexdigest()[:10]
         narrativas.append({"id": firma, "palabras": top, "central": central, "centro": centro, "articulos": arts})
     narrativas.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)

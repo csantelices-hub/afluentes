@@ -73,13 +73,69 @@ def leer_jsonl(ruta: Path) -> list[dict]:
         return [json.loads(l) for l in f if l.strip()]
 
 
+_MEDIDA = re.compile(r"\b\d+([.,]\d+)?(cm|mm|mts?|kg|grs?|lts?|ml|cc|gb|tb|mah)\b|\b\d+([.,]\d+)?\s?x\s?\d+([.,]\d+)?\s?(cm|mm|m|mts)?\b|\d+([.,]\d+)?/\d+\"", re.I)
+_CODIGO = re.compile(r"\b(?=[A-Z0-9-]*\d{3,})(?=[A-Z0-9-]*[A-Z]{2,})[A-Z0-9-]{6,}\b")
+_BASURA = re.compile(r"\.pdf\b|^b[uú]squeda:|results? with digital objects|\bpage \d+ of \d+|todos los derechos reservados|"
+                     r"^untitled$|iniciar sesi[oó]n|^cerrar$|^suscr[ií]bete$|^suscribirse$|compra online|^edici[oó]n impresa$", re.I)
+_CANALES_WEB = ("google", "rss", "gdelt")
+
+
+def _sin_sufijo(titulo: str, fuente: str = "", dominio: str = "") -> str:
+    """Quita el « - Nombre del medio» que Google Noticias agrega al final, solo si ese final es el medio."""
+    partes = re.split(r"\s+[-–|]\s+", titulo.strip())
+    if len(partes) < 2:
+        return titulo.strip().lstrip("-–| ").strip()
+    ref = set(normalizar(fuente + " " + dominio.split("/")[0].replace(".", " ")).split()) - {"cl", "com", "www", "de", "la", "el"}
+    compacto = re.sub(r"[^a-z0-9]", "", normalizar(fuente + dominio.split("/")[0]))
+
+    def es_medio(x: str) -> bool:
+        c = re.sub(r"[^a-z0-9]", "", normalizar(x))
+        return bool(set(normalizar(x).replace(".", " ").split()) & ref) or (len(c) >= 4 and (c in compacto or compacto in c))
+
+    while len(partes) > 1 and (not partes[-1] or es_medio(partes[-1])):
+        partes.pop()
+    return " - ".join(partes).strip().lstrip("-–| ").strip()
+
+
+def es_ruido(a: dict) -> str | None:
+    """Motivo si el «titular» no es una noticia (ficha de producto, menú, portada de sección, PDF), o None."""
+    if a.get("canal") not in _CANALES_WEB:
+        return None
+    titulo = (a.get("titulo") or "").strip()
+    if titulo[:1] in "-–|":  # Google no encontró titular: solo queda el nombre del sitio
+        return "vacío"
+    base = _sin_sufijo(titulo, a.get("fuente", ""), a.get("dominio") or "")
+    if not base:
+        return "vacío"
+    ref = set(normalizar(a.get("fuente", "") + " " + (a.get("dominio") or "").replace(".", " ")).split())
+    if set(normalizar(base).split()) <= ref | {"de", "del", "la", "el", "los", "las", "y"}:
+        return "vacío"  # el «titular» es el nombre de la fuente
+    if _BASURA.search(base):
+        return "no es noticia"
+    if _MEDIDA.search(base) or _CODIGO.search(base):
+        return "producto"
+    if len([w for w in base.split() if any(c.isalnum() for c in w)]) < 4:
+        return "corto"
+    partes = [x for x in re.split(r"\s+[-–|]\s+", base) if x]
+    if len(partes) >= 2 and len(partes[0].split()) == 1:
+        return "no es noticia"  # título de página («Vancouver - Revista ... - Universidad»), no un titular
+    return None
+
+
+def sitios_tienda() -> set[str]:
+    return set(ajustes().get("sitios_tienda") or [])
+
+
 def articulos_recientes(dias: int, hasta: dt.date | None = None) -> list[dict]:
-    """Todos los titulares guardados de los últimos `dias` días, sin duplicados."""
+    """Todos los titulares guardados de los últimos `dias` días, sin duplicados ni ruido."""
     hasta = hasta or hoy()
+    tiendas = sitios_tienda()
     vistos, salida = set(), []
     for i in range(dias):
         dia = hasta - dt.timedelta(days=i)
         for a in leer_jsonl(DATOS / "articulos" / f"{dia.isoformat()}.jsonl"):
+            if es_ruido(a) or (a.get("canal") in _CANALES_WEB and a.get("dominio") in tiendas):
+                continue
             clave = a.get("enlace") or (a["fuente"], a["titulo"])
             if clave in vistos:
                 continue
