@@ -1,0 +1,3105 @@
+{
+ "fecha": "2026-12-10",
+ "dias": 14,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 60,
+  "motores": {
+   "yahoo": {
+    "ok": 0,
+    "vacio": 4,
+    "bloqueado": true
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "bing": {
+    "ok": 7,
+    "vacio": 4,
+    "bloqueado": true
+   },
+   "ddg": {
+    "ok": 4,
+    "vacio": 0,
+    "bloqueado": true
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "ig:OLCA",
+   "nicho": "Ambientalismo",
+   "nombre": "OLCA",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q1187799",
+     "label": "Olca",
+     "desc": "estratovolcán en el norte de Chile y el suroeste de Bolivia"
+    }
+   ],
+   "web": {
+    "dominio": "olca.cl",
+    "responde": true,
+    "final": "https://olca.cl/oca/index.htm",
+    "titulo": "olca",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-08",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ultima": "2026-12-08",
+   "activa": true
+  },
+  {
+   "id": "ig:Mongabay Latam",
+   "nicho": "Ambientalismo",
+   "nombre": "Mongabay Latam",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "es.mongabay.com",
+    "responde": true,
+    "final": "https://es.mongabay.com/",
+    "titulo": "Información sobre conservación de la naturaleza - Mongabay Latam",
+    "site_name": "Noticias ambientales",
+    "ig_enlazados": [
+     "mongabaylatam"
+    ],
+    "yt_enlazados": [
+     "@MongabayLatam"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "mongabaylatam",
+    "nombre": "Mongabay LatAm",
+    "seguidores": 84447,
+    "publicaciones": 7170,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@MongabayLatam",
+    "cid": "UCnrubbmyCz8krGnpsbhJRYg",
+    "titulo": "Mongabay",
+    "ultima": "2026-12-09"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Ecoceanos",
+   "nicho": "Ambientalismo",
+   "nombre": "Ecoceanos",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "ecoceanos.cl",
+    "responde": true,
+    "final": "https://www.ecoceanos.cl/",
+    "titulo": "Portada - ECOCEANOS",
+    "site_name": "ECOCEANOS",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://www.ecoceanos.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-11-27",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ultima": "2026-11-27",
+   "activa": true
+  },
+  {
+   "id": "ig:Sistema B Chile",
+   "nicho": "Ambientalismo",
+   "nombre": "Sistema B Chile",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "sistemab.org",
+    "responde": true,
+    "final": "https://www.sistemab.org/",
+    "titulo": "Sistema B",
+    "site_name": "Sistema B",
+    "ig_enlazados": [
+     "comunidadbbolivia",
+     "comunidadbvzla",
+     "sistemab",
+     "sistemabacc",
+     "sistemabarg"
+    ],
+    "yt_enlazados": [
+     "@SistemaBInternacional",
+     "channel/UC3qXdx2hwt192-KA9zUpSeg"
+    ],
+    "rss": "https://www.sistemab.org/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "comunidadbbolivia",
+    "nombre": "Comunidad B Bolivia",
+    "seguidores": 126,
+    "publicaciones": 16,
+    "ultima": "2024-02-17",
+    "origen": "sitio",
+    "parecido": 0.0
+   },
+   "youtube": {
+    "ref": "@SistemaBInternacional",
+    "cid": "UCDA3PVOi7W75dmRV4NLA5NA",
+    "titulo": "Sistema B",
+    "ultima": "2026-12-06"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Deportero",
+   "nicho": "Fútbol y deportes",
+   "nombre": "El Deportero",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "eldeportero.cl",
+    "responde": true,
+    "final": "https://eldeportero.cl/",
+    "titulo": "El Deportero",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://eldeportero.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Escenarios Hídricos 2030",
+   "nicho": "Ambientalismo",
+   "nombre": "Escenarios Hídricos 2030",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "escenarioshidricos.cl",
+    "responde": true,
+    "final": "https://escenarioshidricos.cl/",
+    "titulo": "Escenarios Hídricos 2030 - Hacia la seguridad hídrica de Chile",
+    "site_name": "Escenarios Hídricos 2030",
+    "ig_enlazados": [],
+    "yt_enlazados": [
+     "channel/UCQ-0KsduhYWzYl1rUtgw5nA"
+    ],
+    "rss": "https://escenarioshidricos.cl/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-04",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "youtube": {
+    "ref": "UCQ-0KsduhYWzYl1rUtgw5nA",
+    "cid": "UCQ-0KsduhYWzYl1rUtgw5nA",
+    "titulo": "Fundación Chile",
+    "ultima": "2026-12-03"
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "ig:Endémico",
+   "nicho": "Ambientalismo",
+   "nombre": "Endémico",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "endemico.org",
+    "responde": true,
+    "final": "https://endemico.org/",
+    "titulo": "Revista Endémico - La cultura creativa del movimiento ambiental",
+    "site_name": "Revista Endémico",
+    "ig_enlazados": [
+     "endemicoediciones",
+     "revistaendemico"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://endemico.org/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-09",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "endemicoediciones",
+    "nombre": "Endemico",
+    "seguidores": 38197,
+    "publicaciones": 1404,
+    "ultima": "2026-12-09",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "ig:Acción Empresas",
+   "nicho": "Ambientalismo",
+   "nombre": "Acción Empresas",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "accionempresas.cl",
+    "responde": true,
+    "final": "https://accionempresas.cl/",
+    "titulo": "Acción Empresas | Sostenibilidad empresarial en Chile",
+    "site_name": "Acción Empresas",
+    "ig_enlazados": [
+     "accionempresas"
+    ],
+    "yt_enlazados": [
+     "channel/UCoJjQp3vw0JtdVtMpla1o0A"
+    ],
+    "rss": "https://accionempresas.cl/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "accionempresas",
+    "nombre": "Acción Empresas | Desarrollo Sostenible",
+    "seguidores": 6758,
+    "publicaciones": 1003,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UCoJjQp3vw0JtdVtMpla1o0A",
+    "cid": "UCoJjQp3vw0JtdVtMpla1o0A",
+    "titulo": "AcciónEmpresas",
+    "ultima": "2026-11-17"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Chile Sustentable",
+   "nicho": "Ambientalismo",
+   "nombre": "Chile Sustentable",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q141715068",
+     "label": "Chile Sustentable",
+     "desc": "fundación no gubernamental chilena que trabaja en aguas, glaciares, biodiversidad, transición energética y política ambiental"
+    }
+   ],
+   "web": {
+    "dominio": "chilesustentable.net",
+    "responde": true,
+    "final": "https://chilesustentable.net/",
+    "titulo": "ChileSustentable – Propuesta Ciudadana para el Cambio",
+    "site_name": "",
+    "ig_enlazados": [
+     "chile_sustentable"
+    ],
+    "yt_enlazados": [
+     "channel/UCbBRfzu0XWqNdM1uJsvaoqQ"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2023-10-11",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "chile_sustentable",
+     "error": "110: Invalid user id",
+     "origen": "sitio"
+    }
+   ],
+   "youtube": {
+    "ref": "channel/UCbBRfzu0XWqNdM1uJsvaoqQ",
+    "cid": "UCbBRfzu0XWqNdM1uJsvaoqQ",
+    "titulo": "Chile Sustentable",
+    "ultima": "2026-11-30"
+   },
+   "ultima": "2026-11-30",
+   "activa": true
+  },
+  {
+   "id": "ig:Chile Desarrollo Sustentable",
+   "nicho": "Ambientalismo",
+   "nombre": "Chile Desarrollo Sustentable",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "chiledesarrollosustentable.cl",
+    "responde": true,
+    "final": "https://www.chiledesarrollosustentable.cl/",
+    "titulo": "Home | Chile Desarrollo Sustentable",
+    "site_name": "Chile Desarrollo Sustentable | Somos Chile Desarrollo Sustentable el primer portal de Desarrollo Sostenible en Chile y Latinoamerica",
+    "ig_enlazados": [
+     "cdsustentable"
+    ],
+    "yt_enlazados": [
+     "user/CDSchile"
+    ],
+    "rss": "https://www.chiledesarrollosustentable.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "cdsustentable",
+    "nombre": "Chile Desarrollo Sustentable",
+    "seguidores": 597,
+    "publicaciones": 291,
+    "ultima": "2026-11-21",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "user/CDSchile",
+    "cid": "UCAIkklXRtbe7PIykaTwYv0A",
+    "titulo": "CDSustentable",
+    "ultima": "2020-07-25"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:ADN Radio",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "ADN Radio",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q5653556",
+     "label": "ADN Radio Chile",
+     "desc": "estación de radio chilena"
+    }
+   ],
+   "web": {
+    "dominio": "adnradio.cl",
+    "responde": true,
+    "final": "https://www.adnradio.cl:443/",
+    "titulo": "ADN Radio | EN VIVO Actualidad, deportes, noticias y radio online",
+    "site_name": "",
+    "ig_enlazados": [
+     "adnchile",
+     "adncl"
+    ],
+    "yt_enlazados": [
+     "user/ADNRadioChile"
+    ],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "adnchile",
+    "nombre": "Radio ADN",
+    "seguidores": 1248086,
+    "publicaciones": 60312,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "user/ADNRadioChile",
+    "cid": "UCczkrFICr0xEgDsk51zZojA",
+    "titulo": "ADN Chile",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio Corazón",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "Radio Corazón",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "corazon.cl",
+    "responde": true,
+    "final": "https://www.corazon.cl/",
+    "titulo": "Radio CorazÃ³n — La NÃºmero Uno",
+    "site_name": "Radio CorazÃ³n",
+    "ig_enlazados": [
+     "radiocorazonfm"
+    ],
+    "yt_enlazados": [
+     "user/RadioCorazonFM"
+    ],
+    "rss": "https://feeds.feedburner.com/corazon/sj52ALSu97p",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "radiocorazonfm",
+    "nombre": "Radio Corazón FM",
+    "seguidores": 637023,
+    "publicaciones": 21027,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "user/RadioCorazonFM",
+    "cid": "UCi85Z68fSImgVgtuBt3QJ0w",
+    "titulo": "Radio Corazón",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio Pudahuel",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "Radio Pudahuel",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q6096557",
+     "label": "Radio Pudahuel",
+     "desc": "estación de radio chilena"
+    }
+   ],
+   "web": {
+    "dominio": "pudahuel.cl",
+    "responde": true,
+    "final": "http://www.pudahuel.cl/",
+    "titulo": "Pudahuel | La Radio de Chile",
+    "site_name": "Pudahuel",
+    "ig_enlazados": [
+     "radiopudahuel"
+    ],
+    "yt_enlazados": [
+     "c/RadioPudahuelCL"
+    ],
+    "rss": "https://www.pudahuel.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "radiopudahuel",
+    "nombre": "Radio Pudahuel",
+    "seguidores": 450758,
+    "publicaciones": 26074,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "c/RadioPudahuelCL",
+    "cid": "UCoWsL-wFoohh78hRo_eZARA",
+    "titulo": "Radio Pudahuel",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio Carolina",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "Radio Carolina",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q6096214",
+     "label": "Radio Carolina",
+     "desc": "estación de radio chilena"
+    },
+    {
+     "qid": "Q140836124",
+     "label": "Radio Carolina",
+     "desc": "radio station in Chile"
+    }
+   ],
+   "web": {
+    "dominio": "carolina.cl",
+    "responde": true,
+    "final": "https://www.carolina.cl/",
+    "titulo": "Radio Carolina",
+    "site_name": "",
+    "ig_enlazados": [
+     "radiocarolina"
+    ],
+    "yt_enlazados": [
+     "@carolinactm",
+     "user/yoveocarolina"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "radiocarolina",
+    "nombre": "Radio Carolina",
+    "seguidores": 1163854,
+    "publicaciones": 20952,
+    "ultima": "2026-12-10",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@carolinactm",
+    "cid": "UCmleXhXwXkhuL17RkSGAMXg",
+    "titulo": "Carolina C.T.M. (Carolina TV)",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio Futuro",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "Radio Futuro",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q6096351",
+     "label": "Radio Futuro",
+     "desc": "estación de radio chilena"
+    },
+    {
+     "qid": "Q140836115",
+     "label": "Radio Futuro",
+     "desc": "radio station in Chile"
+    }
+   ],
+   "web": {
+    "dominio": "futuro.cl",
+    "responde": true,
+    "final": "https://www.futuro.cl/",
+    "titulo": "Futuro Chile | La Radio del Rock",
+    "site_name": "Futuro Chile",
+    "ig_enlazados": [
+     "futurofm"
+    ],
+    "yt_enlazados": [
+     "user/radiofuturotv"
+    ],
+    "rss": "https://feeds.feedburner.com/futuro/TKe5xCwmkht",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "futurofm",
+    "nombre": "Radio Futuro",
+    "seguidores": 499145,
+    "publicaciones": 28952,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "user/radiofuturotv",
+    "cid": "UC4ZQZFCySssx8rM21sZ5z4A",
+    "titulo": "Radio Futuro",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:TV+",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "TV+",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q3547157",
+     "label": "TV+",
+     "desc": "canal de televisión chileno, conocido anteriormente como UCV Televisión"
+    }
+   ],
+   "web": {
+    "dominio": "tvmas.tv",
+    "responde": true,
+    "final": "https://tvmas.tv/",
+    "titulo": "TV MÃ¡s",
+    "site_name": "",
+    "ig_enlazados": [
+     "embed.js",
+     "tvmas.tv"
+    ],
+    "yt_enlazados": [
+     "user/UCVTVONLINE"
+    ],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "embed.js",
+     "error": "110: Invalid user id",
+     "origen": "sitio"
+    }
+   ],
+   "instagram": {
+    "handle": "tvmas.tv",
+    "nombre": "TVMAS",
+    "seguidores": 478050,
+    "publicaciones": 14164,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "user/UCVTVONLINE",
+    "cid": "UCZnboDa_k5jxFCGp6jVhpUQ",
+    "titulo": "TVMAS",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio Rock & Pop",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "Radio Rock & Pop",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "rockandpop.cl",
+    "responde": true,
+    "final": "https://www.rockandpop.cl/",
+    "titulo": "Rock&Pop | MÃºsica 24/7, noticias, actualidad, concursos",
+    "site_name": "Rock&Pop",
+    "ig_enlazados": [
+     "rockandpopchile"
+    ],
+    "yt_enlazados": [
+     "user/mirockandpop"
+    ],
+    "rss": "https://feeds.feedburner.com/rockandpop/5ZnXpxMgBOS",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "rockandpopchile",
+    "nombre": "Rock & Pop Chile",
+    "seguidores": 336670,
+    "publicaciones": 21506,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "user/mirockandpop",
+    "cid": "UC49MwUzUI2dF_phYTg7mBXw",
+    "titulo": "Rock and Pop FM",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio Concierto",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "Radio Concierto",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q6096244",
+     "label": "Radio Concierto",
+     "desc": "estación de radio chilena"
+    }
+   ],
+   "web": {
+    "dominio": "concierto.cl",
+    "responde": true,
+    "final": "https://www.concierto.cl/",
+    "titulo": "Radio Concierto Chile - SÃ³lo grandes canciones",
+    "site_name": "Radio Concierto Chile",
+    "ig_enlazados": [
+     "conciertoradio",
+     "embed.js"
+    ],
+    "yt_enlazados": [
+     "c/RadioConciertoChile"
+    ],
+    "rss": "https://feeds.feedburner.com/concierto/TPc8UmELMx8",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "conciertoradio",
+    "nombre": "Radio Concierto",
+    "seguidores": 239263,
+    "publicaciones": 24705,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "c/RadioConciertoChile",
+    "cid": "UCnN6wrS3nloRl0xB6Qglb0g",
+    "titulo": "Radio Concierto",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio FM Dos",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "Radio FM Dos",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "fmdos.cl",
+    "responde": true,
+    "final": "https://www.fmdos.cl/",
+    "titulo": "FMDOS — La radio de los dos",
+    "site_name": "FMDOS",
+    "ig_enlazados": [
+     "fmdos"
+    ],
+    "yt_enlazados": [
+     "channel/UCM0-eJHWqLUxBrI3KMcL4VA"
+    ],
+    "rss": "https://www.fmdos.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "fmdos",
+    "nombre": "FMDOS",
+    "seguidores": 891031,
+    "publicaciones": 29014,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 0.0
+   },
+   "youtube": {
+    "ref": "channel/UCM0-eJHWqLUxBrI3KMcL4VA",
+    "cid": "UCM0-eJHWqLUxBrI3KMcL4VA",
+    "titulo": "FMDOS",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio Romántica",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "Radio Romántica",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "romantica.cl",
+    "responde": true,
+    "final": "https://www.romantica.cl/",
+    "titulo": "RomÃ¡ntica",
+    "site_name": "",
+    "ig_enlazados": [
+     "embed.js",
+     "romanticafm104.1"
+    ],
+    "yt_enlazados": [
+     "c/romanticafm1041"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "embed.js",
+     "error": "110: Invalid user id",
+     "origen": "sitio"
+    }
+   ],
+   "instagram": {
+    "handle": "romanticafm104.1",
+    "nombre": "Radio Romántica",
+    "seguidores": 228270,
+    "publicaciones": 10595,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "c/romanticafm1041",
+    "cid": "UCrdbO8nfLlezHZlDQAeki6w",
+    "titulo": "Radio Romántica 104.1",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio El Conquistador",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "Radio El Conquistador",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "elconquistadorfm.net",
+    "responde": true,
+    "final": "https://elconquistadorfm.net/",
+    "titulo": "El Conquistador FM — Noticias, Radio y TV en Vivo",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [
+     "@soyelconquistador",
+     "channel/UCiBkbU6jMFk1wRsgpCt_Rdw"
+    ],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "youtube": {
+    "ref": "@soyelconquistador",
+    "cid": "UCiBkbU6jMFk1wRsgpCt_Rdw",
+    "titulo": "El Conquistador FM",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio Imagina",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "Radio Imagina",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q6096383",
+     "label": "Radio Imagina",
+     "desc": "estación de radio chilena"
+    },
+    {
+     "qid": "Q140836116",
+     "label": "Radio Imagina",
+     "desc": "radio station in Chile"
+    }
+   ],
+   "web": {
+    "dominio": "imagina.cl",
+    "responde": true,
+    "final": "https://www.imagina.cl/",
+    "titulo": "Departamentos en Venta nuevos | Inmobiliaria Imagina",
+    "site_name": "Imagina",
+    "ig_enlazados": [
+     "InmobiliariaImagina"
+    ],
+    "yt_enlazados": [
+     "channel/UCA2oZC-_4OuMFYSgN2TDf5A"
+    ],
+    "rss": "https://www.imagina.cl/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "InmobiliariaImagina",
+     "error": "110: Invalid user id",
+     "origen": "sitio"
+    }
+   ],
+   "instagram": {
+    "handle": "radioimagina",
+    "nombre": "Radio Imagina",
+    "seguidores": 202573,
+    "publicaciones": 10135,
+    "ultima": "2026-12-10",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UCA2oZC-_4OuMFYSgN2TDf5A",
+    "cid": "UCA2oZC-_4OuMFYSgN2TDf5A",
+    "titulo": "Inmobiliaria Imagina",
+    "ultima": "2026-11-03"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio Activa",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "Radio Activa",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q140930453",
+     "label": "Radio Activa",
+     "desc": "radio station in Chile"
+    }
+   ],
+   "web": {
+    "dominio": "radioactiva.cl",
+    "responde": true,
+    "final": "https://www.radioactiva.cl/",
+    "titulo": "RadioActiva 92.5 | Â¡SÃ³lo se vive una vez!",
+    "site_name": "RadioActiva 92.5",
+    "ig_enlazados": [
+     "embed.js",
+     "radioactivachile"
+    ],
+    "yt_enlazados": [
+     "user/CanalRadioActiva"
+    ],
+    "rss": "https://feeds.feedburner.com/radioactiva/fPT2Y0w2LHG",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "embed.js",
+     "error": "110: Invalid user id",
+     "origen": "sitio"
+    }
+   ],
+   "instagram": {
+    "handle": "radioactivachile",
+    "nombre": "Radio Activa",
+    "seguidores": 708655,
+    "publicaciones": 26745,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "user/CanalRadioActiva",
+    "cid": "UCvNfoG_LaHXsX67L6Y7OqyQ",
+    "titulo": "RadioActiva Chile",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio Santa María Aysén",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "Radio Santa María Aysén",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "radiosantamaria.cl",
+    "responde": true,
+    "final": "https://www.radiosantamaria.cl/",
+    "titulo": "Radio Santa María | Noticias de la Región de Aysén",
+    "site_name": "Santa María",
+    "ig_enlazados": [
+     "derco.recasur",
+     "recasur_dercocenter"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://www.radiosantamaria.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "derco.recasur",
+    "nombre": "Derco Recasur",
+    "seguidores": 5791,
+    "publicaciones": 181,
+    "ultima": "2026-12-03",
+    "origen": "sitio",
+    "parecido": 0.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio Disney Chile",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "Radio Disney Chile",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q6096279",
+     "label": "Radio Disney Chile",
+     "desc": "estación de radio chilena"
+    }
+   ],
+   "web": {
+    "dominio": "radiodisney.cl",
+    "responde": true,
+    "final": "https://cl.radiodisney.com",
+    "titulo": "Inicio | Radio Disney Chile FM 95.3",
+    "site_name": "Radio Disney",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "radiodisneychile",
+    "nombre": "Radio Disney Chile",
+    "seguidores": 110740,
+    "publicaciones": 5725,
+    "ultima": "2026-12-10",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:24 Horas",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "24 Horas",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q2935885",
+     "label": "24 Horas",
+     "desc": "canal de televisión de Chile"
+    }
+   ],
+   "web": {
+    "dominio": "24horas.cl",
+    "responde": true,
+    "final": "https://www.24horas.cl/",
+    "titulo": "24horas.cl te informa de las noticias de Chile y el mundo | 24horas",
+    "site_name": "24horas",
+    "ig_enlazados": [
+     "24horascl"
+    ],
+    "yt_enlazados": [
+     "user/24horas"
+    ],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.5,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "24horascl",
+    "nombre": "24horascl",
+    "seguidores": 2043696,
+    "publicaciones": 90511,
+    "ultima": "2026-12-10",
+    "origen": "wikidata",
+    "parecido": 0.5
+   },
+   "youtube": {
+    "ref": "UCTXNz3gjAypWp3EhlIATEJQ",
+    "cid": "UCTXNz3gjAypWp3EhlIATEJQ",
+    "titulo": "24 Horas - TVN Chile",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio Infinita",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "Radio Infinita",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q6096386",
+     "label": "Radio Infinita",
+     "desc": "estación de radio chilena"
+    }
+   ],
+   "web": {
+    "dominio": "infinita.cl",
+    "responde": true,
+    "final": "https://www.infinita.cl/",
+    "titulo": "Infinita",
+    "site_name": "",
+    "ig_enlazados": [
+     "embed.js",
+     "radioinfinita"
+    ],
+    "yt_enlazados": [],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "embed.js",
+     "error": "110: Invalid user id",
+     "origen": "sitio"
+    }
+   ],
+   "instagram": {
+    "handle": "radioinfinita",
+    "nombre": "Radio Infinita",
+    "seguidores": 297785,
+    "publicaciones": 25850,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Mostrador Mercados",
+   "nicho": "Finanzas y emprendimiento",
+   "nombre": "El Mostrador Mercados",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "elmostrador.cl/mercados",
+    "responde": true,
+    "final": "https://www.elmostrador.cl/mercados/",
+    "titulo": "Mercados",
+    "site_name": "Mercados",
+    "ig_enlazados": [
+     "el_mostrador",
+     "embed.js"
+    ],
+    "yt_enlazados": [
+     "channel/UCAOZvFm0xSBcom35r6-mcEA"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "el_mostrador",
+    "nombre": "Diario El Mostrador",
+    "seguidores": 669342,
+    "publicaciones": 58216,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 0.5
+   },
+   "youtube": {
+    "ref": "channel/UCAOZvFm0xSBcom35r6-mcEA",
+    "cid": "UCAOZvFm0xSBcom35r6-mcEA",
+    "titulo": "El Mostrador",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:CNDC Confederación Nacional de Dueños de Camiones",
+   "nicho": "Finanzas y emprendimiento",
+   "nombre": "CNDC Confederación Nacional de Dueños de Camiones",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "cndc.cl",
+    "responde": true,
+    "final": "https://cndc.cl/",
+    "titulo": "",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": null,
+    "origen": "planilla",
+    "parecido": 0.2
+   },
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "ig:Revista Capital",
+   "nicho": "Finanzas y emprendimiento",
+   "nombre": "Revista Capital",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q5748484",
+     "label": "Capital",
+     "desc": "revista chilena"
+    }
+   ],
+   "web": {
+    "dominio": "capital.cl",
+    "responde": true,
+    "final": "https://www.df.cl/capital",
+    "titulo": "Capital | Diario Financiero",
+    "site_name": "Diario Financiero",
+    "ig_enlazados": [
+     "diariofinanciero"
+    ],
+    "yt_enlazados": [
+     "user/DiarioFinancieroTV"
+    ],
+    "ultima": null,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "revista_capital",
+    "nombre": "Astro",
+    "seguidores": 0,
+    "publicaciones": 0,
+    "ultima": null,
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UClsjSNCR-0KAFw0v5uVMCHQ",
+    "cid": "UClsjSNCR-0KAFw0v5uVMCHQ",
+    "titulo": "Diario Financiero",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Odecu (consumidores)",
+   "nicho": "Hogar, familia y consumo",
+   "nombre": "Odecu (consumidores)",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "odecu.cl",
+    "responde": true,
+    "final": "https://odecu.cl/",
+    "titulo": "ODECU – Organización de Consumidores y Usuarios de Chile – Organización de Consumidores de Usuarios de Chile",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://odecu.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-07",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ultima": "2026-12-07",
+   "activa": true
+  },
+  {
+   "id": "ig:Asociación Yo Cuido",
+   "nicho": "Hogar, familia y consumo",
+   "nombre": "Asociación Yo Cuido",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "yocuido.cl",
+    "responde": true,
+    "final": "https://yocuido.cl/",
+    "titulo": "Asociación Yo Cuido – Cuidadoras informales organizadas",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://yocuido.cl/index.php/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-11-22",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ultima": "2026-11-22",
+   "activa": false
+  },
+  {
+   "id": "ig:Corproa Atacama",
+   "nicho": "Finanzas y emprendimiento",
+   "nombre": "Corproa Atacama",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "corproa.cl",
+    "responde": true,
+    "final": "https://www.corproa.cl/",
+    "titulo": "Corporación para el Desarrollo de la Región de Atacama - Corporación para el Desarrollo de la Región de Atacama",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://www.corproa.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-07",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "corproa.cl",
+    "nombre": "Corproa Atacama",
+    "seguidores": 7428,
+    "publicaciones": 2638,
+    "ultima": "2026-12-10",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio Neura Arica",
+   "nicho": "Farándula y entretenimiento",
+   "nombre": "Radio Neura Arica",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "radioneuraarica.cl",
+    "responde": true,
+    "final": "https://radioneuraarica.cl/",
+    "titulo": "Radio Neura Arica | Bienvenidos::::",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://radioneuraarica.cl/feed/",
+    "fecha_por": "google_noticias",
+    "ultima": "2026-12-01",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "radio_neura88.5",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "neuraarica",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "sientearica",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": "2026-12-01",
+   "activa": true
+  },
+  {
+   "id": "ig:Isapres de Chile",
+   "nicho": "Salud y bienestar",
+   "nombre": "Isapres de Chile",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "isapresdechile.cl",
+    "responde": true,
+    "final": "https://isapresdechile.cl/",
+    "titulo": "Isapres de Chile - Compara Planes de Salud en Chile",
+    "site_name": "Isapres de Chile",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Observatorio Chileno de Salud Pública",
+   "nicho": "Salud y bienestar",
+   "nombre": "Observatorio Chileno de Salud Pública",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "ochisap.cl",
+    "responde": true,
+    "final": "https://www.ochisap.cl/",
+    "titulo": "Ochisap.cl - Observatorio Chileno de Salud Pública",
+    "site_name": "Observatorio Chileno de Salud Pública - Observatorio Chileno de Salud Pública.",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://www.ochisap.cl/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-02",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ultima": "2026-12-02",
+   "activa": true
+  },
+  {
+   "id": "ig:Emol Economía",
+   "nicho": "Finanzas y emprendimiento",
+   "nombre": "Emol Economía",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [
+    "sitio emol.com/noticias/economia (planilla): ConnectionError"
+   ],
+   "instagram": {
+    "handle": "emolcom",
+    "nombre": "Emol",
+    "seguidores": 109193,
+    "publicaciones": 2586,
+    "ultima": "2026-12-03",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "ig:Fundación ChileMujeres",
+   "nicho": "Finanzas y emprendimiento",
+   "nombre": "Fundación ChileMujeres",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "chilemujeres.cl",
+    "responde": true,
+    "final": "https://www.chilemujeres.cl/",
+    "titulo": "Inicio - ChileMujeres",
+    "site_name": "ChileMujeres",
+    "ig_enlazados": [
+     "fundacion_chilemujeres"
+    ],
+    "yt_enlazados": [
+     "channel/UCDnBBiq7Ya_Qzt9PXxey63g"
+    ],
+    "rss": "https://www.chilemujeres.cl/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "fundacion_chilemujeres",
+    "nombre": "Fundación ChileMujeres",
+    "seguidores": 38093,
+    "publicaciones": 1485,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UCDnBBiq7Ya_Qzt9PXxey63g",
+    "cid": "UCDnBBiq7Ya_Qzt9PXxey63g",
+    "titulo": "Fundación Chile Mujeres",
+    "ultima": "2026-10-29"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Defensoría de la Niñez",
+   "nicho": "Hogar, familia y consumo",
+   "nombre": "Defensoría de la Niñez",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q75762360",
+     "label": "Defensoría de la Niñez",
+     "desc": "organismo público de Chile"
+    }
+   ],
+   "web": {
+    "dominio": "defensorianinez.cl",
+    "responde": true,
+    "final": "https://www.defensorianinez.cl/",
+    "titulo": "Defensoría de la Niñez: por el resguardo de los derechos de niños, niñas y adolescentes",
+    "site_name": "Defensoría de la Niñez",
+    "ig_enlazados": [
+     "defensoria_ninez"
+    ],
+    "yt_enlazados": [
+     "channel/UCx0-Me_cUt8Tk23qHs-Xh_w"
+    ],
+    "rss": "https://www.defensorianinez.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-03",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "defensoria_ninez",
+    "nombre": "Defensoria de La Niñez Chile",
+    "seguidores": 120488,
+    "publicaciones": 3583,
+    "ultima": "2026-12-10",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UCx0-Me_cUt8Tk23qHs-Xh_w",
+    "cid": "UCx0-Me_cUt8Tk23qHs-Xh_w",
+    "titulo": "Defensoría de la Niñez Chile",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Sur",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Sur",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q5352213",
+     "label": "El Sur",
+     "desc": "periódico chileno"
+    }
+   ],
+   "web": {
+    "dominio": "elsur.cl",
+    "responde": true,
+    "final": "https://www.elsur.cl/impresa/2026/12/10/papel/",
+    "titulo": "El Sur",
+    "site_name": "http://www.elsur.cl/",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Mercurio de Valparaíso",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Mercurio de Valparaíso",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q3050097",
+     "label": "El Mercurio de Valparaíso",
+     "desc": "períodico de circulación en la ciudad de Valparaíso, Chile"
+    }
+   ],
+   "web": {
+    "dominio": "mercuriovalpo.cl",
+    "responde": true,
+    "final": "https://www.mercuriovalpo.cl/impresa/2026/12/10/papel/",
+    "titulo": "El Mercurio de Valparaíso",
+    "site_name": "http://www.mercuriovalpo.cl/",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Austral de Temuco",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Austral de Temuco",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q5820903",
+     "label": "El Austral de Temuco",
+     "desc": "diario publicado en Temuco, Chile"
+    }
+   ],
+   "web": {
+    "dominio": "australtemuco.cl",
+    "responde": true,
+    "final": "https://www.australtemuco.cl/impresa/2026/12/10/papel/",
+    "titulo": "australtemuco.cl - El Austral de Temuco - Temuco, Chile",
+    "site_name": "http://www.australtemuco.cl/",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:La Prensa Austral",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "La Prensa Austral",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q5964920",
+     "label": "La Prensa Austral",
+     "desc": "periódico chileno"
+    }
+   ],
+   "web": {
+    "dominio": "laprensaaustral.cl",
+    "responde": true,
+    "final": "https://laprensaaustral.cl/",
+    "titulo": "La Prensa Austral",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://laprensaaustral.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Mercurio de Antofagasta",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Mercurio de Antofagasta",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "mercurioantofagasta.cl",
+    "responde": true,
+    "final": "https://www.mercurioantofagasta.cl/impresa/2026/12/10/papel/",
+    "titulo": "El Mercurio de Antofagasta",
+    "site_name": "http://www.mercurioantofagasta.cl/",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Braga (El Mostrador)",
+   "nicho": "Hogar, familia y consumo",
+   "nombre": "Braga (El Mostrador)",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "elmostrador.cl/braga",
+    "responde": true,
+    "final": "https://www.elmostrador.cl/braga/",
+    "titulo": "Braga",
+    "site_name": "Braga",
+    "ig_enlazados": [
+     "el_mostrador",
+     "embed.js"
+    ],
+    "yt_enlazados": [
+     "channel/UCAOZvFm0xSBcom35r6-mcEA"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "el_mostrador",
+    "nombre": "Diario El Mostrador",
+    "seguidores": 669342,
+    "publicaciones": 58217,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 0.5
+   },
+   "youtube": {
+    "ref": "channel/UCAOZvFm0xSBcom35r6-mcEA",
+    "cid": "UCAOZvFm0xSBcom35r6-mcEA",
+    "titulo": "El Mostrador",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Redagrícola",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Redagrícola",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "redagricola.com",
+    "responde": true,
+    "final": "https://redagricola.com/",
+    "titulo": "Redagrícola",
+    "site_name": "Redagrícola",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://redagricola.com/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Jaime Mañalich",
+   "nicho": "Salud y bienestar",
+   "nombre": "Jaime Mañalich",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q3486821",
+     "label": "Jaime Mañalich",
+     "desc": "médico y político chileno"
+    }
+   ],
+   "notas": [
+    "sitio manalich.cl (planilla): TooManyRedirects"
+   ],
+   "ig_descartados": [
+    {
+     "handle": "j.manalichsenador",
+     "error": "110: Invalid user id",
+     "origen": "wikidata"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "ig:La Estrella de Arica",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "La Estrella de Arica",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "estrellaarica.cl",
+    "responde": true,
+    "final": "https://www.estrellaarica.cl/impresa/2026/12/10/papel/",
+    "titulo": "La Estrella de Arica",
+    "site_name": "http://www.estrellaarica.cl/",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Morrocotudo",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Morrocotudo",
+   "accion": "corregir",
+   "wikidata": [],
+   "notas": [
+    "sitio elmorrocotudo.cl (planilla): HTTP 403"
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "ig:La Estrella de Iquique",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "La Estrella de Iquique",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q6460023",
+     "label": "La Estrella de Iquique",
+     "desc": ""
+    }
+   ],
+   "web": {
+    "dominio": "estrellaiquique.cl",
+    "responde": true,
+    "final": "https://www.estrellaiquique.cl/impresa/2026/12/10/papel/",
+    "titulo": "La Estrella de Iquique",
+    "site_name": "http://www.estrellaiquique.cl/",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Ladera Sur Fauna",
+   "nicho": "Mascotas y animales",
+   "nombre": "Ladera Sur Fauna",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "laderasur.com/fauna",
+    "responde": true,
+    "final": "https://laderasur.com/articulo/fauna-chilena-magica-traves-de-ilustraciones-y-relatos/",
+    "titulo": "Fauna chilena “mágica” a través de ilustraciones y relatos | Ladera Sur",
+    "site_name": "Ladera Sur",
+    "ig_enlazados": [
+     "elviscelanius",
+     "laderasur"
+    ],
+    "yt_enlazados": [
+     "channel/UCQ-gQTzv3XhoFdVnrdJXAdg"
+    ],
+    "ultima": null,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "elviscelanius",
+    "nombre": "𝐞𝐥𝐯𝐢𝐬𝐜𝐞𝐥𝐚𝐧𝐢𝐮𝐬",
+    "seguidores": 52089,
+    "publicaciones": 210,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 0.0
+   },
+   "youtube": {
+    "ref": "UCQ-gQTzv3XhoFdVnrdJXAdg",
+    "cid": "UCQ-gQTzv3XhoFdVnrdJXAdg",
+    "titulo": "Ladera Sur",
+    "ultima": "2026-12-07"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Corporación Miles",
+   "nicho": "Salud y bienestar",
+   "nombre": "Corporación Miles",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "mileschile.cl",
+    "responde": true,
+    "final": "https://mileschile.cl/",
+    "titulo": "Miles Chile – Por los Derechos Sexuales y Reproductivos",
+    "site_name": "",
+    "ig_enlazados": [
+     "mileschile"
+    ],
+    "yt_enlazados": [
+     "user/MilesChile"
+    ],
+    "rss": "https://mileschile.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-01-15",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "mileschile",
+    "nombre": "Miles Chile",
+    "seguidores": 134580,
+    "publicaciones": 2143,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "user/MilesChile",
+    "cid": "UCAp0AyFD48QlkLchAxxGkGQ",
+    "titulo": "MILES Chile",
+    "ultima": "2018-10-16"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Mercurio de Calama",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Mercurio de Calama",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q5822460",
+     "label": "El Mercurio de Calama",
+     "desc": "newspaper"
+    }
+   ],
+   "web": {
+    "dominio": "mercuriocalama.cl",
+    "responde": true,
+    "final": "https://www.mercuriocalama.cl/impresa/2026/12/10/papel/",
+    "titulo": "El Mercurio de Calama",
+    "site_name": "http://www.mercuriocalama.cl/",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:La Estrella de Antofagasta",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "La Estrella de Antofagasta",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "estrellaantofagasta.cl",
+    "responde": true,
+    "final": "https://www.estrellaantofagasta.cl/impresa/2026/12/10/papel/",
+    "titulo": "La Estrella de Antofagasta",
+    "site_name": "http://www.estrellaantofagasta.cl/",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Soy Antofagasta",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Soy Antofagasta",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "soychile.cl/antofagasta",
+    "responde": true,
+    "final": "https://soychile.cl/antofagasta",
+    "titulo": "Antofagasta - Región de Antofagasta | soyantofagasta.cl | Soychile.cl",
+    "site_name": "SoyChile.cl - Noticias de todo nuestro país",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.5,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Radio Bío-Bío",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Radio Bío-Bío",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q6096198",
+     "label": "Radio Bío-Bío",
+     "desc": "estación de radio chilena"
+    }
+   ],
+   "web": {
+    "dominio": "biobiochile.cl",
+    "responde": true,
+    "final": "https://www.biobiochile.cl/",
+    "titulo": "BioBioChile - La Red de Prensa MÃ¡s Grande de Chile",
+    "site_name": "BioBioChile",
+    "ig_enlazados": [
+     "biobiochile",
+     "embed.js"
+    ],
+    "yt_enlazados": [
+     "channel/UCuvM3c8rmdApmk-g22shZ7w"
+    ],
+    "rss": "https://feeds.feedburner.com/radiobiobio/NNeJ",
+    "fecha_por": "google_noticias",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "biobiochile",
+    "nombre": "BioBioChile",
+    "seguidores": 2610553,
+    "publicaciones": 45931,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 0.0
+   },
+   "youtube": {
+    "ref": "channel/UCuvM3c8rmdApmk-g22shZ7w",
+    "cid": "UCuvM3c8rmdApmk-g22shZ7w",
+    "titulo": "Bio Bio",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Diario de Atacama",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Diario de Atacama",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q5821736",
+     "label": "El Diario de Atacama",
+     "desc": ""
+    }
+   ],
+   "web": {
+    "dominio": "diarioatacama.cl",
+    "responde": true,
+    "final": "https://www.diarioatacama.cl/impresa/2026/12/10/papel/",
+    "titulo": "El Diario de Atacama",
+    "site_name": "http://www.diarioatacama.cl/",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Fedefruta",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Fedefruta",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "fedefruta.cl",
+    "responde": true,
+    "final": "https://fedefruta.cl/",
+    "titulo": "",
+    "site_name": "",
+    "ig_enlazados": [
+     "fedefrutafg"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://fedefruta.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "fedefrutafg",
+    "nombre": "Fedefruta",
+    "seguidores": 12921,
+    "publicaciones": 767,
+    "ultima": "2026-12-02",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Sociedad Nacional de Agricultura",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Sociedad Nacional de Agricultura",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "sna.cl",
+    "responde": true,
+    "final": "https://www.sna.cl/",
+    "titulo": "SNA | Sociedad Nacional de Agricultura",
+    "site_name": "SNA | Sociedad Nacional de Agricultura",
+    "ig_enlazados": [
+     "sna_chile"
+    ],
+    "yt_enlazados": [
+     "channel/UCfnRrXwHTFHCuvyZYPgUWjw"
+    ],
+    "rss": "https://www.sna.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-07",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "sna_chile",
+    "nombre": "Sociedad Nacional Agricultura",
+    "seguidores": 32346,
+    "publicaciones": 3424,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UCfnRrXwHTFHCuvyZYPgUWjw",
+    "cid": "UCfnRrXwHTFHCuvyZYPgUWjw",
+    "titulo": "Sociedad Nacional de Agricultura",
+    "ultima": "2026-10-23"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:La Estrella de Valparaíso",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "La Estrella de Valparaíso",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q5963322",
+     "label": "La Estrella de Valparaíso",
+     "desc": ""
+    }
+   ],
+   "web": {
+    "dominio": "estrellavalpo.cl",
+    "responde": true,
+    "final": "https://www.estrellavalpo.cl/impresa/2026/12/10/papel/",
+    "titulo": "La Estrella de Valparaíso",
+    "site_name": "http://www.estrellavalpo.cl/",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Longino",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Longino",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "diariolongino.cl",
+    "responde": true,
+    "final": "https://diariolongino.cl/",
+    "titulo": "Inicio | Diario El Longino",
+    "site_name": "Diario El Longino",
+    "ig_enlazados": [
+     "diariolongino"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://diariolongino.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "diariolongino",
+     "error": "110: Invalid user id",
+     "origen": "sitio"
+    }
+   ],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Edición Cero Iquique",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Edición Cero Iquique",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "edicioncero.cl",
+    "responde": true,
+    "final": "https://edicioncero.cl/",
+    "titulo": "Edición Cero | Medio de comunicación independiente del norte de Chile, comprometido con el cambio social y los derechos humanos.",
+    "site_name": "Edición Cero",
+    "ig_enlazados": [
+     "edicioncerocomunicaciones"
+    ],
+    "yt_enlazados": [
+     "@edicionceroedcero"
+    ],
+    "rss": "https://edicioncero.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.67
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "edicioncerocomunicaciones",
+    "nombre": "Edición Cero",
+    "seguidores": 985,
+    "publicaciones": 58,
+    "ultima": "2026-11-19",
+    "origen": "sitio",
+    "parecido": 0.67
+   },
+   "youtube": {
+    "ref": "@edicionceroedcero",
+    "cid": "UC_meGlhYV7xC484S5633N3Q",
+    "titulo": "Edición Cero ed cero",
+    "ultima": "2026-12-02"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Diario Chañarcillo",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Diario Chañarcillo",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "chanarcillo.cl",
+    "responde": true,
+    "final": "https://www.chanarcillo.cl/",
+    "titulo": "Diario Chañarcillo – Único Diario Auténticamente Regional",
+    "site_name": "",
+    "ig_enlazados": [
+     "diariochanarcillo"
+    ],
+    "yt_enlazados": [
+     "@chanarcillotv"
+    ],
+    "rss": "https://www.chanarcillo.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "diariochanarcillo",
+    "nombre": "Diario Chañarcillo",
+    "seguidores": 43764,
+    "publicaciones": 13458,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@chanarcillotv",
+    "cid": "UCNhRs1QvzhS6hLrrpgbE97g",
+    "titulo": "Chañarcillo Tv",
+    "ultima": "2026-12-05"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Día La Serena",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Día La Serena",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "diarioeldia.cl",
+    "responde": true,
+    "final": "https://www.diarioeldia.cl/",
+    "titulo": "Diario El Día · Últimas Noticias en la Región de Coquimbo y Chile",
+    "site_name": "Diario El Día",
+    "ig_enlazados": [
+     "diarioeldia"
+    ],
+    "yt_enlazados": [
+     "@diarioeldia"
+    ],
+    "rss": "https://www.diarioeldia.cl/rss.xml",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "diarioeldia",
+     "error": "110: Invalid user id",
+     "origen": "sitio"
+    }
+   ],
+   "youtube": {
+    "ref": "@diarioeldia",
+    "cid": "UC3jROWp2spc8TX-KalWDtCg",
+    "titulo": "diarioeldia",
+    "ultima": "2007-11-12"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Diario El Ovallino",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Diario El Ovallino",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "elovallino.cl",
+    "responde": true,
+    "final": "https://www.elovallino.cl/",
+    "titulo": "Homepage - El Ovallino - Pasion por el Limarí",
+    "site_name": "El Ovallino - Pasion por el Limarí",
+    "ig_enlazados": [
+     "elovallino"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://www.elovallino.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "elovallino",
+    "nombre": "Diario El Ovallino",
+    "seguidores": 12105,
+    "publicaciones": 5117,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:G5noticias",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "G5noticias",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "g5noticias.cl",
+    "responde": true,
+    "final": "https://g5noticias.cl/",
+    "titulo": "G5noticias – Noticias, opinión e interacción multiplataforma",
+    "site_name": "G5noticias",
+    "ig_enlazados": [
+     "g5.noticias"
+    ],
+    "yt_enlazados": [
+     "channel/UCtszXUKB6A3mvjVzGDsd9jw"
+    ],
+    "rss": "https://g5noticias.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "g5.noticias",
+    "nombre": "G5 Noticias",
+    "seguidores": 12572,
+    "publicaciones": 47823,
+    "ultima": "2026-12-07",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UCtszXUKB6A3mvjVzGDsd9jw",
+    "cid": "UCtszXUKB6A3mvjVzGDsd9jw",
+    "titulo": "G5 Noticias",
+    "ultima": "2026-12-07"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Observador Quillota",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Observador Quillota",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "observador.cl",
+    "responde": true,
+    "final": "https://www.observador.cl/",
+    "titulo": "El Observador | El Observador",
+    "site_name": "El Observador",
+    "ig_enlazados": [
+     "bekho.quillota",
+     "eo_enlinea"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://www.observador.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "bekho.quillota",
+    "nombre": "Bekho Quillotacentro",
+    "seguidores": 990,
+    "publicaciones": 622,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Crónica Chillán",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Crónica Chillán",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q5792753",
+     "label": "Crónica Chillán",
+     "desc": ""
+    }
+   ],
+   "web": {
+    "dominio": "cronicachillan.cl",
+    "responde": true,
+    "final": "https://www.cronicachillan.cl/impresa/2026/12/10/papel/",
+    "titulo": "Crónica Chillán",
+    "site_name": "http://www.cronicachillan.cl/",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-09",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "ig:El Rancagüino",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Rancagüino",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q5351973",
+     "label": "El Rancagüino",
+     "desc": "a Chilean newspaper, based on Rancagua"
+    }
+   ],
+   "web": {
+    "dominio": "elrancaguino.cl",
+    "responde": true,
+    "final": "https://www.elrancaguino.cl/",
+    "titulo": "Portada - El Rancagüino",
+    "site_name": "El Rancagüino",
+    "ig_enlazados": [
+     "diarioelrancaguino"
+    ],
+    "yt_enlazados": [
+     "channel/UCwhz7cLT5rH74cKcKmFs4-A"
+    ],
+    "rss": "https://www.elrancaguino.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "diarioelrancaguino",
+    "nombre": "Diario El Rancagüino",
+    "seguidores": 86949,
+    "publicaciones": 8933,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UCwhz7cLT5rH74cKcKmFs4-A",
+    "cid": "UCwhz7cLT5rH74cKcKmFs4-A",
+    "titulo": "El Rancagüino TV",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Tipógrafo",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Tipógrafo",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "eltipografo.cl",
+    "responde": true,
+    "final": "https://eltipografo.cl/",
+    "titulo": "El Tipógrafo - Portada",
+    "site_name": "El Tipógrafo",
+    "ig_enlazados": [
+     "el.tipografo"
+    ],
+    "yt_enlazados": [
+     "@diarioeltipografo"
+    ],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "el.tipografo",
+    "nombre": "El Tipógrafo",
+    "seguidores": 77328,
+    "publicaciones": 14074,
+    "ultima": "2026-12-09",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@diarioeltipografo",
+    "cid": "UCu-4GtC4jCWb35sGctTUWSA",
+    "titulo": "El Tipógrafo",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Diario El Centro Talca",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Diario El Centro Talca",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "diarioelcentro.cl",
+    "responde": true,
+    "final": "https://www.diarioelcentro.cl/",
+    "titulo": "Diario El Centro - Diario El Centro",
+    "site_name": "Diario El Centro",
+    "ig_enlazados": [
+     "diarioelcentro.cl",
+     "sultandemexico"
+    ],
+    "yt_enlazados": [
+     "@elcentro-tv"
+    ],
+    "rss": "https://www.diarioelcentro.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "diarioelcentro.cl",
+    "nombre": "Diario El Centro",
+    "seguidores": 226499,
+    "publicaciones": 24640,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 0.0
+   },
+   "youtube": {
+    "ref": "@elcentro-tv",
+    "cid": "UCyJK1FWfycJ5QOAUwylw1Kw",
+    "titulo": "El Centro TV",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Diario Austral de Valdivia",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Diario Austral de Valdivia",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "australvaldivia.cl",
+    "responde": true,
+    "final": "https://www.australvaldivia.cl/impresa/2026/12/10/papel/",
+    "titulo": "australvaldivia.cl - El Austral de Los Ríos - Valdivia, Chile",
+    "site_name": "https://www.australvaldivia.cl/",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": null,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "ig:El Austral de Osorno",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Austral de Osorno",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q5820901",
+     "label": "El Austral de Osorno",
+     "desc": "periódico publicado en Osorno, Chile"
+    }
+   ],
+   "web": {
+    "dominio": "australosorno.cl",
+    "responde": true,
+    "final": "https://www.australosorno.cl/impresa/2026/12/10/papel/",
+    "titulo": "australosorno.cl - El Austral de Osorno - Osorno, Chile",
+    "site_name": "http://www.australosorno.cl/",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:La Estrella de Chiloé",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "La Estrella de Chiloé",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q5963306",
+     "label": "La Estrella de Chiloé",
+     "desc": ""
+    }
+   ],
+   "web": {
+    "dominio": "laestrellachiloe.cl",
+    "responde": true,
+    "final": "https://www.laestrellachiloe.cl/impresa/2026/12/10/papel/",
+    "titulo": "La Estrella de Chiloé",
+    "site_name": "http://www.laestrellachiloe.cl/",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Diario Talca",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Diario Talca",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "diariotalca.cl",
+    "responde": true,
+    "final": "https://diariotalca.cl/",
+    "titulo": "Diario Talca - Noticias de la Región del Maule y Chile",
+    "site_name": "Diario Talca",
+    "ig_enlazados": [
+     "diariotalca"
+    ],
+    "yt_enlazados": [
+     "channel/UCjmNL-f3dz0i1T1FJc6lfkg"
+    ],
+    "rss": "https://diariotalca.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "diariotalca",
+    "nombre": "DiarioTalca",
+    "seguidores": 22479,
+    "publicaciones": 10911,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "channel/UCjmNL-f3dz0i1T1FJc6lfkg",
+    "cid": "UCjmNL-f3dz0i1T1FJc6lfkg",
+    "titulo": "Diario Talca",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Diario de Aysén",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Diario de Aysén",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "diarioaysen.cl",
+    "responde": true,
+    "final": "https://www.diarioaysen.cl/",
+    "titulo": "Aysén Chile: Préstamos, Seguros, Salud, Vivienda y Servicios - Guías, comparativas y noticias para encontrar servicios, oportunidades y soluciones en ",
+    "site_name": "Puerto aysen",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://www.diarioaysen.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-11-29",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ultima": "2026-11-29",
+   "activa": true
+  },
+  {
+   "id": "ig:La Discusión Chillán",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "La Discusión Chillán",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "ladiscusion.cl",
+    "responde": true,
+    "final": "https://ladiscusion.cl/",
+    "titulo": "La Discusión – El Diario de la Región de Ñuble",
+    "site_name": "La Discusión",
+    "ig_enlazados": [
+     "ladiscusion.cl"
+    ],
+    "yt_enlazados": [
+     "channel/UCqbwbvBtHPmrgbvVkSSpuqw"
+    ],
+    "rss": "https://ladiscusion.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "ladiscusion.cl",
+    "nombre": "La Discusión",
+    "seguidores": 75948,
+    "publicaciones": 17279,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 0.5
+   },
+   "youtube": {
+    "ref": "channel/UCqbwbvBtHPmrgbvVkSSpuqw",
+    "cid": "UCqbwbvBtHPmrgbvVkSSpuqw",
+    "titulo": "La Discusión",
+    "ultima": "2025-12-19"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Soy Chile (red regional)",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Soy Chile (red regional)",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "soychile.cl",
+    "responde": true,
+    "final": "https://soychile.cl/",
+    "titulo": "soychile.cl - Noticias de todo nuestro país | Soychile.cl",
+    "site_name": "SoyChile.cl - Noticias de todo nuestro país",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Diario Concepción",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Diario Concepción",
+   "accion": "corregir",
+   "wikidata": [
+    {
+     "qid": "Q5805251",
+     "label": "Diario Concepción",
+     "desc": "periódico chileno de la provincia de Concepción"
+    }
+   ],
+   "web": {
+    "dominio": "diarioconcepcion.cl",
+    "responde": true,
+    "final": "https://www.diarioconcepcion.cl/",
+    "titulo": "Diario ConcepciÃ³n. El Valor de la OpiniÃ³n.",
+    "site_name": "",
+    "ig_enlazados": [
+     "diarioconcepcion"
+    ],
+    "yt_enlazados": [],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "diarioconcepcion",
+    "nombre": "Diario Concepción",
+    "seguidores": 163943,
+    "publicaciones": 30042,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:Sabes.cl",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "Sabes.cl",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "sabes.cl",
+    "responde": true,
+    "final": "https://sabes.cl/",
+    "titulo": "Noticias - Sabes El Diario digital del Gran ConcepciÃ³n",
+    "site_name": "Sabes",
+    "ig_enlazados": [
+     "sabes.cl"
+    ],
+    "yt_enlazados": [
+     "@sabescl"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "sabes.cl",
+    "nombre": "Sabes",
+    "seguidores": 267526,
+    "publicaciones": 32278,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:La Tribuna Los Ángeles",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "La Tribuna Los Ángeles",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "latribuna.cl",
+    "responde": true,
+    "final": "https://www.latribuna.cl/",
+    "titulo": "La Tribuna: El Diario de la provincia de biobio | La Tribuna",
+    "site_name": "La Tribuna",
+    "ig_enlazados": [
+     "latribuna.cl"
+    ],
+    "yt_enlazados": [
+     "@latribuna_cl"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "latribuna.cl",
+    "nombre": "Diario La Tribuna",
+    "seguidores": 106236,
+    "publicaciones": 25184,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 0.5
+   },
+   "youtube": {
+    "ref": "@latribuna_cl",
+    "cid": "UC76bvYpowAoxJAmkI7R_eRA",
+    "titulo": "Diario La Tribuna Los Ángeles",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Divisadero",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Divisadero",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "eldivisadero.cl",
+    "responde": true,
+    "final": "https://eldivisadero.cl/home",
+    "titulo": "El Divisadero - Noticias y Actualidad de Coyhaique y Aysén Patagonia",
+    "site_name": "",
+    "ig_enlazados": [
+     "eldivisadero.cl"
+    ],
+    "yt_enlazados": [
+     "c/ElDivisaderoTV"
+    ],
+    "ultima": null,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "eldivisadero.cl",
+    "nombre": "Diario El Divisadero",
+    "seguidores": 21846,
+    "publicaciones": 754,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "c/ElDivisaderoTV",
+    "cid": "UCnD5bmhuKxdF5pTtTofY-8A",
+    "titulo": "El Divisadero TV",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "ig:El Pingüino",
+   "nicho": "Regiones y mundo rural",
+   "nombre": "El Pingüino",
+   "accion": "corregir",
+   "wikidata": [],
+   "web": {
+    "dominio": "elpinguino.com",
+    "responde": true,
+    "final": "https://www.elpinguino.com/",
+    "titulo": "El Pingüino",
+    "site_name": "",
+    "ig_enlazados": [
+     "elpinguinomultimedia",
+     "toyotapuntaarenas"
+    ],
+    "yt_enlazados": [
+     "user/pinguinomultimedia"
+    ],
+    "ultima": "2026-12-10",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "elpinguinomultimedia",
+    "nombre": "El Pingüino",
+    "seguidores": 107806,
+    "publicaciones": 36669,
+    "ultima": "2026-12-10",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "user/pinguinomultimedia",
+    "cid": "UC65KUOe02xSJ_uxbTTz0dMQ",
+    "titulo": "Pingüino Multimedia",
+    "ultima": "2026-12-10"
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  }
+ ]
+}
