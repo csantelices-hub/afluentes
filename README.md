@@ -8,7 +8,7 @@ Solo usa datos agregados y fuentes públicas. Nunca identifica ni sigue a person
 
 Una acción de GitHub (`.github/workflows/diario.yml`) corre todos los días:
 
-1. **Recolecta publicaciones** de las fuentes de cada nicho (`config/nichos.yaml`): sitios web (RSS propio, Google Noticias o GDELT como respaldo), canales de YouTube y cuentas públicas de Instagram. La cuenta propia de @siguealchungungo solo se lee si `cuenta_propia: true` en `config/ajustes.yaml` (viene apagada, ver «Seguridad»).
+1. **Recolecta publicaciones** de las fuentes de cada nicho (`config/nichos.yaml`): sitios web (RSS propio, Google Noticias o, como respaldo, el feed o sitemap del propio sitio; GDELT queda solo para reconstruir el histórico), canales de YouTube y cuentas públicas de Instagram. La cuenta propia de @siguealchungungo solo se lee si `cuenta_propia: true` en `config/ajustes.yaml` (viene apagada, ver «Seguridad»).
 2. **Agrupa titulares** parecidos de la última semana en narrativas (TF-IDF + agrupamiento jerárquico).
 3. **Nombra y clasifica** cada narrativa (nombre, término de búsqueda, marco) con la API de Claude. Sin clave, usa palabras clave.
 4. **Consulta Google Trends** para Chile y por región (narrativas y temas fijos).
