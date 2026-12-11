@@ -9,7 +9,13 @@ import re
 import unicodedata
 from pathlib import Path
 
+import threading
+import time
+
+import requests
 import yaml
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 RAIZ = Path(__file__).resolve().parent.parent
 CONFIG = RAIZ / "config"
@@ -47,9 +53,42 @@ def hoy() -> dt.date:
 
 
 def escribir_json(ruta: Path, datos) -> None:
+    """Escribe en un archivo temporal y lo reemplaza de una vez: si la corrida se corta a mitad,
+    el archivo anterior queda intacto en vez de quedar a medio escribir."""
     ruta.parent.mkdir(parents=True, exist_ok=True)
-    with open(ruta, "w", encoding="utf-8") as f:
+    tmp = ruta.with_name(ruta.name + ".tmp")
+    with open(tmp, "w", encoding="utf-8") as f:
         json.dump(datos, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, ruta)
+
+
+# ---------- red ----------
+_hilo = threading.local()
+
+
+def sesion() -> requests.Session:
+    """Una sesión HTTP por hilo, con conexiones reutilizadas y reintentos ante fallas pasajeras
+    (cortes de conexión y errores 500/502/503/504). Los 429 (demasiadas consultas) no se reintentan
+    aquí: cada recolector decide cuánto esperar."""
+    s = getattr(_hilo, "s", None)
+    if s is None:
+        s = requests.Session()
+        reintentos = Retry(total=3, connect=3, read=2, status=2, backoff_factor=1.5,
+                           status_forcelist=(500, 502, 503, 504), allowed_methods=("GET", "HEAD"),
+                           respect_retry_after_header=True, raise_on_status=False)
+        adaptador = HTTPAdapter(max_retries=reintentos, pool_connections=16, pool_maxsize=16)
+        s.mount("https://", adaptador)
+        s.mount("http://", adaptador)
+        _hilo.s = s
+    return s
+
+
+def espera_429(r: requests.Response, intento: int) -> float:
+    """Segundos a esperar tras un 429: lo que pida el servidor (Retry-After) o 20 s, 60 s, 120 s."""
+    try:
+        return min(float(r.headers.get("Retry-After", "")), 180.0)
+    except ValueError:
+        return (20.0, 60.0, 120.0)[min(intento, 2)]
 
 
 def leer_json(ruta: Path, defecto=None):
