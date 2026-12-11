@@ -115,7 +115,10 @@ def leer_jsonl(ruta: Path) -> list[dict]:
 _MEDIDA = re.compile(r"\b\d+([.,]\d+)?(cm|mm|mts?|kg|grs?|lts?|ml|cc|gb|tb|mah)\b|\b\d+([.,]\d+)?\s?x\s?\d+([.,]\d+)?\s?(cm|mm|m|mts)?\b|\d+([.,]\d+)?/\d+\"", re.I)
 _CODIGO = re.compile(r"\b(?=[A-Z0-9-]*\d{3,})(?=[A-Z0-9-]*[A-Z]{2,})[A-Z0-9-]{6,}\b")
 _BASURA = re.compile(r"\.pdf\b|^b[uú]squeda:|results? with digital objects|\bpage \d+ of \d+|todos los derechos reservados|"
-                     r"^untitled$|iniciar sesi[oó]n|^cerrar$|^suscr[ií]bete$|^suscribirse$|compra online|^edici[oó]n impresa$", re.I)
+                     r"^untitled$|iniciar sesi[oó]n|^cerrar$|^suscr[ií]bete$|^suscribirse$|compra online|^edici[oó]n impresa$|"
+                     # avisos de empleo y concursos (no son opinión)
+                     r"^se (busca|necesita|requiere)n? |proceso de (selecci[oó]n|admisi[oó]n)|^oferta(s)? (de )?(empleo|trabajo)|"
+                     r"llamado a concurso|^concurso p[uú]blico", re.I)
 _CANALES_WEB = ("google", "rss", "gdelt", "sitio")
 
 

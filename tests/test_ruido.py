@@ -23,3 +23,12 @@ def test_titulares_reales_no_son_ruido():
 
 def test_instagram_no_se_filtra():
     assert r("¿Regresa el Peluca? 😱", canal="instagram") is None
+
+
+def test_avisos_de_empleo_son_ruido():
+    from afluentes.comun import es_ruido
+    for t in ("Se busca médico/a cirujano/a para atención de urgencia en Los Ángeles",
+              "Hospital Santiago Oriente invita a su proceso de selección para dos cargos"):
+        assert es_ruido({"titulo": t, "canal": "sitio", "fuente": "Colegio Médico"})
+    assert not es_ruido({"titulo": "COLMED y FONASA acuerdan mesa de trabajo para revisar aranceles",
+                         "canal": "sitio", "fuente": "Colegio Médico"})
