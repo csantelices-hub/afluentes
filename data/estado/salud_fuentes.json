@@ -3,14 +3,14 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "instagram": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": "4: (#4) Application request limit reached",
+    "error": null,
     "ultimo_dato": "2026-12-08"
    }
   }
@@ -19,21 +19,21 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "4: (#4) Application request limit reached",
-    "ultimo_dato": "2026-12-10"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -41,15 +41,15 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 14,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 13,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": "4: (#4) Application request limit reached"
+    "error": null
    }
   }
  },
@@ -57,7 +57,7 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -67,10 +67,16 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -78,16 +84,16 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 19,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 18,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "4: (#4) Application request limit reached",
-    "ultimo_dato": "2026-12-10"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 6,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -95,16 +101,16 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 9,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "4: (#4) Application request limit reached",
-    "ultimo_dato": "2026-12-10"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 9,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -112,10 +118,16 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 9,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aes.mongabay.com%20OR%20site%3Awwf.cl%20OR%20site%3Achile.oceana.org%20OR%20site%3Amodatima.cl%20OR%20site%3A",
     "ultimo_dato": "2026-12-10"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 6,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -123,21 +135,21 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aes.mongabay.com%20OR%20site%3Awwf.cl%20OR%20site%3Achile.oceana.org%20OR%20site%3Amodatima.cl%20OR%20site%3A"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "4: (#4) Application request limit reached",
-    "ultimo_dato": "2026-12-10"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -145,15 +157,15 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aes.mongabay.com%20OR%20site%3Awwf.cl%20OR%20site%3Achile.oceana.org%20OR%20site%3Amodatima.cl%20OR%20site%3A"
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "4: (#4) Application request limit reached",
-    "ultimo_dato": "2026-12-10"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -161,15 +173,15 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aes.mongabay.com%20OR%20site%3Awwf.cl%20OR%20site%3Achile.oceana.org%20OR%20site%3Amodatima.cl%20OR%20site%3A"
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "4: (#4) Application request limit reached",
-    "ultimo_dato": "2026-12-10"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 3,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -177,15 +189,15 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aes.mongabay.com%20OR%20site%3Awwf.cl%20OR%20site%3Achile.oceana.org%20OR%20site%3Amodatima.cl%20OR%20site%3A"
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "4: (#4) Application request limit reached",
-    "ultimo_dato": "2026-12-10"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -193,20 +205,20 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aes.mongabay.com%20OR%20site%3Awwf.cl%20OR%20site%3Achile.oceana.org%20OR%20site%3Amodatima.cl%20OR%20site%3A"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "4: (#4) Application request limit reached",
-    "ultimo_dato": "2026-12-10"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -267,7 +279,12 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Asistemab.org%20OR%20site%3Aaccionempresas.cl%20OR%20site%3Aescazuahora.cl%20OR%20site%3Aendemico.org%20OR%20"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -277,9 +294,15 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Asistemab.org%20OR%20site%3Aaccionempresas.cl%20OR%20site%3Aescazuahora.cl%20OR%20site%3Aendemico.org%20OR%20"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -319,15 +342,15 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Asistemab.org%20OR%20site%3Aaccionempresas.cl%20OR%20site%3Aescazuahora.cl%20OR%20site%3Aendemico.org%20OR%20"
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "4: (#4) Application request limit reached",
-    "ultimo_dato": "2026-12-10"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -434,10 +457,16 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Asistemab.org%20OR%20site%3Aaccionempresas.cl%20OR%20site%3Aescazuahora.cl%20OR%20site%3Aendemico.org%20OR%20",
+    "ultimo_dato": "2026-12-10"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -445,10 +474,15 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 2,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Asistemab.org%20OR%20site%3Aaccionempresas.cl%20OR%20site%3Aescazuahora.cl%20OR%20site%3Aendemico.org%20OR%20",
     "ultimo_dato": "2026-12-10"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
    }
   }
  },
@@ -456,7 +490,12 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Asistemab.org%20OR%20site%3Aaccionempresas.cl%20OR%20site%3Aescazuahora.cl%20OR%20site%3Aendemico.org%20OR%20"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -466,14 +505,14 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "instagram": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": "4: (#4) Application request limit reached"
+    "error": null
    }
   }
  },
@@ -582,17 +621,17 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "instagram": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06"
@@ -603,17 +642,17 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "instagram": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -623,19 +662,19 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "instagram": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "4: (#4) Application request limit reached"
    }
   }
  },
@@ -643,12 +682,17 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -658,14 +702,14 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "instagram": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "4: (#4) Application request limit reached",
     "ultimo_dato": "2026-12-06"
    }
   }
@@ -750,19 +794,19 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aecosistemas.cl%20OR%20site%3Aredgol.cl%20OR%20site%3Aencancha.cl%20OR%20site%3Asifup.cl%20OR%20site%3Aalaire"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "4: (#4) Application request limit reached",
     "ultimo_dato": "2026-12-10"
    }
   }
@@ -771,15 +815,15 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 100,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aecosistemas.cl%20OR%20site%3Aredgol.cl%20OR%20site%3Aencancha.cl%20OR%20site%3Asifup.cl%20OR%20site%3Aalaire",
     "ultimo_dato": "2026-12-10"
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 25,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "4: (#4) Application request limit reached",
     "ultimo_dato": "2026-12-10"
    }
   }
@@ -788,21 +832,21 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 100,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aecosistemas.cl%20OR%20site%3Aredgol.cl%20OR%20site%3Aencancha.cl%20OR%20site%3Asifup.cl%20OR%20site%3Aalaire",
     "ultimo_dato": "2026-12-10"
    },
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 15,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 8,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 25,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "4: (#4) Application request limit reached",
     "ultimo_dato": "2026-12-10"
    }
   }
@@ -828,15 +872,15 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 59,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aecosistemas.cl%20OR%20site%3Aredgol.cl%20OR%20site%3Aencancha.cl%20OR%20site%3Asifup.cl%20OR%20site%3Aalaire",
     "ultimo_dato": "2026-12-10"
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "4: (#4) Application request limit reached",
     "ultimo_dato": "2026-12-10"
    }
   }
@@ -845,15 +889,15 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 31,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aecosistemas.cl%20OR%20site%3Aredgol.cl%20OR%20site%3Aencancha.cl%20OR%20site%3Asifup.cl%20OR%20site%3Aalaire",
     "ultimo_dato": "2026-12-10"
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 25,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "4: (#4) Application request limit reached",
     "ultimo_dato": "2026-12-10"
    }
   }
@@ -862,15 +906,15 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 100,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Alosfanaticos.cl%20when%3A2d&hl=es-419&gl=CL&ceid=CL:es",
     "ultimo_dato": "2026-12-10"
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 8,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "4: (#4) Application request limit reached",
     "ultimo_dato": "2026-12-10"
    }
   }
@@ -879,21 +923,21 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 10,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Alosfanaticos.cl%20when%3A2d&hl=es-419&gl=CL&ceid=CL:es",
     "ultimo_dato": "2026-12-10"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 25,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "4: (#4) Application request limit reached",
     "ultimo_dato": "2026-12-10"
    }
   }
@@ -1319,7 +1363,7 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-08"
@@ -1428,16 +1472,16 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -1474,16 +1518,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -1497,16 +1541,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -1520,16 +1564,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 15,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 14,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -1543,16 +1587,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 61,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 71,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -1566,10 +1610,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -1583,13 +1627,13 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -1605,10 +1649,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 64,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 69,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 6,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -1616,10 +1666,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 25,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 26,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -1632,10 +1682,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -1649,15 +1699,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -1671,10 +1721,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 25,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -1682,10 +1738,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 32,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 39,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 22,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -1693,10 +1755,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 23,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 22,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 25,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -1704,10 +1772,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 10,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -1715,10 +1789,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 55,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 67,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 25,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -1726,10 +1806,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 29,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 36,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 25,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -1737,10 +1823,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 29,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 28,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 24,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -1748,9 +1840,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 13,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -1758,10 +1856,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 26,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 29,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 17,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -1769,10 +1873,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 96,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 25,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -1780,10 +1890,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 10,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 11,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 25,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -1791,9 +1907,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 11,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -1915,7 +2037,7 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -1930,16 +2052,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -1953,10 +2075,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 8,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 13,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -1970,16 +2092,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 38,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 45,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -1992,16 +2114,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 11,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2015,16 +2137,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2038,7 +2160,7 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -2054,10 +2176,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 22,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 21,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2070,7 +2192,7 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -2086,10 +2208,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 53,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 52,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2102,7 +2224,7 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -2112,10 +2234,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 14,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -2123,10 +2245,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 12,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 9,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2139,10 +2261,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
    }
   }
  },
@@ -2161,10 +2288,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2177,16 +2304,22 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 25,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -2194,16 +2327,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2232,10 +2365,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 26,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 24,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 25,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -2243,12 +2382,12 @@
   "nicho": "humor",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -2264,16 +2403,16 @@
   "nicho": "humor",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2287,16 +2426,16 @@
   "nicho": "humor",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2310,7 +2449,7 @@
   "nicho": "humor",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -2326,10 +2465,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2403,10 +2542,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 47,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 53,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2419,10 +2558,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 39,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 42,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -2430,10 +2569,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -2441,15 +2580,15 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -2457,13 +2596,13 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 29,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 27,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -2607,12 +2746,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -2627,14 +2766,15 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": null
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2647,10 +2787,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2663,10 +2803,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2679,7 +2819,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -2694,12 +2834,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -2714,12 +2854,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -2756,16 +2896,16 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2779,13 +2919,13 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -2811,7 +2951,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06"
@@ -2828,16 +2968,16 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:cepchile.cl+OR+site:espaciopublico.cl+OR+site:pauta.cl+OR+site:ccs.cl+OR+site:abif.cl+OR+site:aafp.cl)+when:2d&h",
     "ultimo_dato": "2026-12-06"
    },
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2850,16 +2990,16 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:cepchile.cl+OR+site:espaciopublico.cl+OR+site:pauta.cl+OR+site:ccs.cl+OR+site:abif.cl+OR+site:aafp.cl)+when:2d&h",
     "ultimo_dato": "2026-12-10"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2911,13 +3051,13 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -2933,9 +3073,9 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 5,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:cepchile.cl+OR+site:espaciopublico.cl+OR+site:pauta.cl+OR+site:ccs.cl+OR+site:abif.cl+OR+site:aafp.cl)+when:2d&h",
     "ultimo_dato": "2026-12-10"
    },
    "instagram": {
@@ -2949,9 +3089,9 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:cepchile.cl+OR+site:espaciopublico.cl+OR+site:pauta.cl+OR+site:ccs.cl+OR+site:abif.cl+OR+site:aafp.cl)+when:2d&h"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2964,9 +3104,9 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:cepchile.cl+OR+site:espaciopublico.cl+OR+site:pauta.cl+OR+site:ccs.cl+OR+site:abif.cl+OR+site:aafp.cl)+when:2d&h"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -2979,12 +3119,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -2999,7 +3139,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -3014,16 +3154,16 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 24,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 23,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -3036,7 +3176,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -3051,7 +3191,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -3066,10 +3206,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -3082,9 +3222,15 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 8,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -3092,7 +3238,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -3107,10 +3253,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -3134,13 +3280,13 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06"
@@ -3156,14 +3302,20 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -3203,16 +3355,16 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -3252,10 +3404,10 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -3269,7 +3421,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -3307,16 +3459,16 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -3329,12 +3481,12 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -3371,10 +3523,10 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -3409,7 +3561,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -3425,10 +3577,10 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -3462,7 +3614,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -3477,7 +3629,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06"
@@ -3493,10 +3645,16 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-08"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 6,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -3560,7 +3718,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -3576,12 +3734,12 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -3608,10 +3766,10 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -3624,10 +3782,16 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-08"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 3,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -3742,9 +3906,10 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": null
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -3892,7 +4057,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -3930,7 +4095,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -4063,7 +4228,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -4126,7 +4291,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -4141,12 +4306,12 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -4162,7 +4327,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -4177,12 +4342,12 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -4197,7 +4362,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-08"
@@ -4214,10 +4379,10 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -4230,10 +4395,10 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -4246,8 +4411,8 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-10"
    },
@@ -4262,10 +4427,10 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -4278,7 +4443,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -4303,7 +4468,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -4313,7 +4478,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -4328,12 +4493,12 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -4392,12 +4557,12 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -4510,13 +4675,13 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -4613,10 +4778,10 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -4667,7 +4832,7 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -4822,12 +4987,12 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-08"
@@ -4942,12 +5107,12 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -4962,7 +5127,7 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -5320,10 +5485,10 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -5337,12 +5502,17 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Autalca.cl%20OR%20site%3Aucm.cl%20OR%20site%3Auaysen.cl%20OR%20site%3Aelpuclitico.cl%20OR%20site%3Asolidarida"
+    "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -5352,10 +5522,16 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:biobiochile.cl+when:2d&hl=es-419&gl=CL&ceid=CL:es-419",
-    "ultimo_dato": "2026-12-10"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 100,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 25,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5363,10 +5539,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:biobiochile.cl+when:2d&hl=es-419&gl=CL&ceid=CL:es-419",
-    "ultimo_dato": "2026-12-10"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 11,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5374,10 +5550,15 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 28,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:biobiochile.cl+when:2d&hl=es-419&gl=CL&ceid=CL:es-419",
-    "ultimo_dato": "2026-12-10"
+    "error": null
    }
   }
  },
@@ -5385,10 +5566,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:biobiochile.cl+when:2d&hl=es-419&gl=CL&ceid=CL:es-419",
-    "ultimo_dato": "2026-12-10"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 31,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5396,10 +5577,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:biobiochile.cl+when:2d&hl=es-419&gl=CL&ceid=CL:es-419",
-    "ultimo_dato": "2026-12-10"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 67,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5407,10 +5588,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:biobiochile.cl+when:2d&hl=es-419&gl=CL&ceid=CL:es-419",
-    "ultimo_dato": "2026-12-10"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 24,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5418,10 +5599,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5429,10 +5610,16 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-10"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5440,7 +5627,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -5467,10 +5659,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 21,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 26,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5478,10 +5670,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5489,10 +5681,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:estrellaiquique.cl+OR+site:edicioncero.cl+OR+site:mercuriocalama.cl+OR+site:estrellaantofagasta.cl+OR+site:chana",
-    "ultimo_dato": "2026-12-10"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 27,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5500,10 +5692,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5511,10 +5703,15 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 13,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:estrellaiquique.cl+OR+site:edicioncero.cl+OR+site:mercuriocalama.cl+OR+site:estrellaantofagasta.cl+OR+site:chana",
-    "ultimo_dato": "2026-12-10"
+    "error": null
    }
   }
  },
@@ -5522,10 +5719,15 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 36,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:estrellaiquique.cl+OR+site:edicioncero.cl+OR+site:mercuriocalama.cl+OR+site:estrellaantofagasta.cl+OR+site:chana",
-    "ultimo_dato": "2026-12-10"
+    "error": null
    }
   }
  },
@@ -5533,10 +5735,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:estrellaiquique.cl+OR+site:edicioncero.cl+OR+site:mercuriocalama.cl+OR+site:estrellaantofagasta.cl+OR+site:chana",
-    "ultimo_dato": "2026-12-10"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 29,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5544,10 +5746,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 41,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 42,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5555,10 +5757,16 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:estrellaiquique.cl+OR+site:edicioncero.cl+OR+site:mercuriocalama.cl+OR+site:estrellaantofagasta.cl+OR+site:chana",
-    "ultimo_dato": "2026-12-10"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 37,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 25,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5566,10 +5774,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:estrellaiquique.cl+OR+site:edicioncero.cl+OR+site:mercuriocalama.cl+OR+site:estrellaantofagasta.cl+OR+site:chana",
-    "ultimo_dato": "2026-12-10"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 28,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5577,10 +5785,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 88,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 89,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5588,10 +5796,16 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 14,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 13,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 16,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5599,10 +5813,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 43,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 41,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5610,10 +5824,15 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
    }
   }
  },
@@ -5621,10 +5840,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 62,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5632,10 +5851,16 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 50,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 57,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 4,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5643,10 +5868,16 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 43,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 44,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 13,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5654,10 +5885,16 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 38,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 42,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 24,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5665,10 +5902,16 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 40,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 31,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 11,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5676,10 +5919,16 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 71,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 72,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 14,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5687,10 +5936,16 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 13,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5698,10 +5953,16 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 58,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 62,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 25,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5709,10 +5970,16 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 75,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 79,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 25,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5720,10 +5987,16 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 66,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 78,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 15,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5731,10 +6004,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 34,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 32,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5742,10 +6015,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 33,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5753,10 +6026,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 34,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 33,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5764,10 +6037,16 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 38,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 42,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 3,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5775,7 +6054,7 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -5785,10 +6064,16 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 51,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 55,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 24,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5796,10 +6081,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5807,10 +6092,16 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 25,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5818,15 +6109,15 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 8,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -5840,7 +6131,7 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -5855,10 +6146,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5866,10 +6157,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5877,10 +6168,16 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5888,10 +6185,16 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5899,9 +6202,15 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 3,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5953,10 +6262,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 37,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 39,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5964,10 +6273,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 27,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -5975,13 +6284,18 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-08"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -5991,9 +6305,15 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6012,12 +6332,12 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -6088,7 +6408,12 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -6130,10 +6455,15 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
    }
   }
  },
@@ -6141,10 +6471,15 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
    }
   }
  },
@@ -6162,9 +6497,9 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amapuchediario.cl%20OR%20site%3Aconsejodepueblos.cl%20OR%20site%3Apueblokawesqar.org%20OR%20site%3Aestudiosin",
     "ultimo_dato": "2026-12-06"
    },
    "instagram": {
@@ -6178,9 +6513,9 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amapuchediario.cl%20OR%20site%3Aconsejodepueblos.cl%20OR%20site%3Apueblokawesqar.org%20OR%20site%3Aestudiosin"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -6194,9 +6529,9 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amapuchediario.cl%20OR%20site%3Aconsejodepueblos.cl%20OR%20site%3Apueblokawesqar.org%20OR%20site%3Aestudiosin"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -6210,12 +6545,12 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amapuchediario.cl%20OR%20site%3Aconsejodepueblos.cl%20OR%20site%3Apueblokawesqar.org%20OR%20site%3Aestudiosin"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -6251,10 +6586,16 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 44,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amapuchediario.cl%20OR%20site%3Aconsejodepueblos.cl%20OR%20site%3Apueblokawesqar.org%20OR%20site%3Aestudiosin",
     "ultimo_dato": "2026-12-10"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 3,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6273,10 +6614,10 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6284,10 +6625,15 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 8,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amapuchediario.cl%20OR%20site%3Aconsejodepueblos.cl%20OR%20site%3Apueblokawesqar.org%20OR%20site%3Aestudiosin",
     "ultimo_dato": "2026-12-10"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
    }
   }
  },
@@ -6295,9 +6641,15 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6336,10 +6688,16 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6358,10 +6716,16 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 3,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6421,7 +6785,12 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -6431,9 +6800,15 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 3,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6441,10 +6816,16 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 65,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 60,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 11,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6452,10 +6833,10 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 16,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 28,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6463,10 +6844,10 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 15,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 12,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6601,13 +6982,13 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -6623,10 +7004,16 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 4,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6634,16 +7021,16 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -6657,12 +7044,12 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -6677,10 +7064,16 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 5,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6688,15 +7081,15 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -6710,9 +7103,15 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 5,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6720,10 +7119,10 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6731,9 +7130,15 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 6,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6741,7 +7146,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -6751,10 +7156,10 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6762,10 +7167,10 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -6779,16 +7184,16 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -6802,10 +7207,10 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6813,10 +7218,16 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 6,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6824,10 +7235,16 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-10"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 6,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6835,10 +7252,16 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6846,10 +7269,10 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 14,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 17,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -6874,10 +7297,15 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-10"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
    }
   }
  },
@@ -6885,13 +7313,13 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-10"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -6907,12 +7335,12 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -6927,7 +7355,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -6943,15 +7371,15 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -6965,7 +7393,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -6975,7 +7403,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -6991,7 +7419,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7006,7 +7434,12 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -7026,15 +7459,21 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7042,10 +7481,15 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
    }
   }
  },
@@ -7053,10 +7497,10 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -7070,14 +7514,14 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-10"
    },
@@ -7093,7 +7537,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7109,7 +7553,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -7119,7 +7563,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -7129,10 +7573,16 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 73,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 86,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 14,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7140,10 +7590,16 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 9,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7151,10 +7607,16 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-08"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 8,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7162,12 +7624,12 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7183,13 +7645,13 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-08"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7204,7 +7666,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7220,7 +7682,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7236,7 +7698,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7252,7 +7714,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7268,12 +7730,12 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-08"
@@ -7290,10 +7752,10 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7301,7 +7763,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-10"
@@ -7312,15 +7774,15 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -7334,7 +7796,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -7344,7 +7806,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-10"
@@ -7355,10 +7817,16 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 25,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7366,10 +7834,15 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
    }
   }
  },
@@ -7377,9 +7850,9 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amultigremialaraucania.cl%20OR%20site%3Aideapais.cl%20OR%20site%3Apartidodelagente.cl%20OR%20site%3Adiputados"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -7393,10 +7866,16 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amultigremialaraucania.cl%20OR%20site%3Aideapais.cl%20OR%20site%3Apartidodelagente.cl%20OR%20site%3Adiputados",
+    "ultimo_dato": "2026-12-10"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7404,13 +7883,13 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amultigremialaraucania.cl%20OR%20site%3Aideapais.cl%20OR%20site%3Apartidodelagente.cl%20OR%20site%3Adiputados"
    },
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-10"
    },
@@ -7426,15 +7905,15 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amultigremialaraucania.cl%20OR%20site%3Aideapais.cl%20OR%20site%3Apartidodelagente.cl%20OR%20site%3Adiputados"
    },
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -7447,12 +7926,12 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amultigremialaraucania.cl%20OR%20site%3Aideapais.cl%20OR%20site%3Apartidodelagente.cl%20OR%20site%3Adiputados"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7468,10 +7947,16 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 94,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amultigremialaraucania.cl%20OR%20site%3Aideapais.cl%20OR%20site%3Apartidodelagente.cl%20OR%20site%3Adiputados",
     "ultimo_dato": "2026-12-10"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 25,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7479,10 +7964,15 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 23,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 22,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
    }
   }
  },
@@ -7490,10 +7980,16 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 3,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7501,12 +7997,12 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06"
@@ -7522,13 +8018,13 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06"
@@ -7544,10 +8040,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -7560,10 +8056,16 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 9,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 9,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7571,12 +8073,12 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7591,12 +8093,12 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7611,9 +8113,15 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7621,10 +8129,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7632,10 +8140,16 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 74,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 71,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 10,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7643,10 +8157,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 75,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 86,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7654,10 +8168,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 17,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 20,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7665,7 +8179,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06"
@@ -7676,7 +8190,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -7686,10 +8200,16 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 8,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7697,7 +8217,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06"
@@ -7708,10 +8228,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 62,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 65,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7719,7 +8239,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -7729,7 +8249,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7744,10 +8264,16 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:movilh.cl+OR+site:londres38.cl+OR+site:ukamau.cl+OR+site:cl.boell.org+OR+site:chile.fes.de+OR+site:frenteamplioc",
     "ultimo_dato": "2026-12-10"
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7755,13 +8281,13 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7776,9 +8302,9 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:movilh.cl+OR+site:londres38.cl+OR+site:ukamau.cl+OR+site:cl.boell.org+OR+site:chile.fes.de+OR+site:frenteamplioc",
     "ultimo_dato": "2026-12-10"
    }
   }
@@ -7798,9 +8324,9 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:movilh.cl+OR+site:londres38.cl+OR+site:ukamau.cl+OR+site:cl.boell.org+OR+site:chile.fes.de+OR+site:frenteamplioc"
    }
   }
  },
@@ -7808,9 +8334,9 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:movilh.cl+OR+site:londres38.cl+OR+site:ukamau.cl+OR+site:cl.boell.org+OR+site:chile.fes.de+OR+site:frenteamplioc"
    }
   }
  },
@@ -7818,12 +8344,12 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:movilh.cl+OR+site:londres38.cl+OR+site:ukamau.cl+OR+site:cl.boell.org+OR+site:chile.fes.de+OR+site:frenteamplioc"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7838,12 +8364,12 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-08"
@@ -7854,16 +8380,16 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 9,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -7871,13 +8397,13 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:movilh.cl+OR+site:londres38.cl+OR+site:ukamau.cl+OR+site:cl.boell.org+OR+site:chile.fes.de+OR+site:frenteamplioc",
     "ultimo_dato": "2026-12-08"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7902,10 +8428,10 @@
   "nicho": "farandula",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 8,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -7919,7 +8445,7 @@
   "nicho": "humor",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7952,10 +8478,10 @@
   "nicho": "hogar",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -7969,7 +8495,7 @@
   "nicho": "mascotas",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -7979,8 +8505,8 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-10"
    },
@@ -7996,10 +8522,10 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -8013,7 +8539,7 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -8029,7 +8555,7 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -8045,7 +8571,7 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -8060,10 +8586,10 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -8076,10 +8602,10 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -8087,7 +8613,7 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -8102,10 +8628,10 @@
   "nicho": "regiones",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-06"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -8113,7 +8639,7 @@
   "nicho": "tecnologia",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -8123,7 +8649,7 @@
   "nicho": "izquierda",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -8138,10 +8664,10 @@
   "nicho": "izquierda",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -8154,9 +8680,9 @@
   "nicho": "ambientalismo",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": "4: (#4) Application request limit reached"
+    "error": null
    }
   }
  },
@@ -9024,20 +9550,20 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aecosistemas.cl%20OR%20site%3Aredgol.cl%20OR%20site%3Aencancha.cl%20OR%20site%3Asifup.cl%20OR%20site%3Aalaire"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 5,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "4: (#4) Application request limit reached",
     "ultimo_dato": "2026-12-10"
    }
   }
@@ -9046,20 +9572,20 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "4: (#4) Application request limit reached",
     "ultimo_dato": "2026-12-10"
    }
   }
@@ -9068,21 +9594,21 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 100,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Alosfanaticos.cl%20when%3A2d&hl=es-419&gl=CL&ceid=CL:es",
     "ultimo_dato": "2026-12-10"
    },
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 25,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "4: (#4) Application request limit reached",
     "ultimo_dato": "2026-12-10"
    }
   }
@@ -9091,15 +9617,15 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 2,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Alosfanaticos.cl%20when%3A2d&hl=es-419&gl=CL&ceid=CL:es",
     "ultimo_dato": "2026-12-10"
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "4: (#4) Application request limit reached",
     "ultimo_dato": "2026-12-10"
    }
   }
@@ -9108,14 +9634,14 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Alosfanaticos.cl%20when%3A2d&hl=es-419&gl=CL&ceid=CL:es"
    },
    "instagram": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "4: (#4) Application request limit reached"
    }
   }
  },
@@ -9123,14 +9649,14 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Alosfanaticos.cl%20when%3A2d&hl=es-419&gl=CL&ceid=CL:es"
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "4: (#4) Application request limit reached",
     "ultimo_dato": "2026-12-10"
    }
   }
@@ -9139,21 +9665,21 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 16,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 13,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "4: (#4) Application request limit reached",
     "ultimo_dato": "2026-12-10"
    }
   }
@@ -9162,19 +9688,19 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": "404 Client Error: Not Found for url: https://www.youtube.com/%40revistaboxeadores"
    },
    "instagram": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "4: (#4) Application request limit reached"
    }
   }
  },
@@ -9182,7 +9708,7 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9197,7 +9723,7 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9213,10 +9739,10 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -9224,7 +9750,7 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9239,10 +9765,10 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 6,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -9256,7 +9782,7 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9271,10 +9797,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 63,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 66,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -9288,10 +9814,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 43,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 48,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -9305,10 +9831,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -9316,12 +9842,13 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": null
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9336,16 +9863,16 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 19,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 21,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -9359,10 +9886,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -9375,8 +9902,8 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-10"
    }
@@ -9386,12 +9913,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9406,16 +9933,16 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 73,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:cepchile.cl+OR+site:espaciopublico.cl+OR+site:pauta.cl+OR+site:ccs.cl+OR+site:abif.cl+OR+site:aafp.cl)+when:2d&h",
     "ultimo_dato": "2026-12-10"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -9428,7 +9955,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -9438,12 +9965,12 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9458,7 +9985,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -9468,10 +9995,10 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 6,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -9479,10 +10006,10 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 86,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -9495,12 +10022,12 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9515,12 +10042,12 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9535,12 +10062,12 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": "404 Client Error: Not Found for url: https://www.youtube.com/%40Fundacioncrianzacompartidacl"
    },
@@ -9555,7 +10082,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9570,7 +10097,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9585,7 +10112,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9600,7 +10127,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -9610,7 +10137,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -9620,7 +10147,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9635,7 +10162,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9650,9 +10177,15 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -9660,12 +10193,12 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9680,15 +10213,15 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -9701,12 +10234,12 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9721,10 +10254,10 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 54,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 68,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -9737,7 +10270,7 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9752,10 +10285,10 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 6,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 9,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -9768,9 +10301,14 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "110: Invalid user id"
    }
   }
  },
@@ -9778,15 +10316,21 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 16,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -9794,14 +10338,21 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 0,
-    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Autalca.cl%20OR%20site%3Aucm.cl%20OR%20site%3Auaysen.cl%20OR%20site%3Aelpuclitico.cl%20OR%20site%3Asolidarida"
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 3,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 3,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -9809,9 +10360,14 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Autalca.cl%20OR%20site%3Aucm.cl%20OR%20site%3Auaysen.cl%20OR%20site%3Aelpuclitico.cl%20OR%20site%3Asolidarida"
+    "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
    }
   }
  },
@@ -9819,15 +10375,21 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-10"
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 12,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -9835,14 +10397,20 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -9850,12 +10418,17 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
+   },
+   "instagram": {
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -9865,10 +10438,10 @@
   "nicho": "futbol",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -9876,7 +10449,7 @@
   "nicho": "futbol",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9892,10 +10465,10 @@
   "nicho": "futbol",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -9909,10 +10482,10 @@
   "nicho": "farandula",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -9925,10 +10498,10 @@
   "nicho": "finanzas",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    },
    "instagram": {
     "revisado": "2026-12-10",
@@ -9941,10 +10514,10 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-11"
    }
   }
  },
@@ -9952,9 +10525,9 @@
   "nicho": "futbol",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "4: (#4) Application request limit reached"
    }
   }
  },
@@ -9962,9 +10535,9 @@
   "nicho": "futbol",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "4: (#4) Application request limit reached"
    }
   }
  },
@@ -9972,9 +10545,9 @@
   "nicho": "futbol",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "4: (#4) Application request limit reached"
    }
   }
  },
@@ -9982,9 +10555,9 @@
   "nicho": "futbol",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "4: (#4) Application request limit reached"
    }
   }
  },
@@ -9992,9 +10565,9 @@
   "nicho": "futbol",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "4: (#4) Application request limit reached"
    }
   }
  },
@@ -10002,9 +10575,9 @@
   "nicho": "futbol",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-10",
-    "ultimo_conteo": 1,
-    "error": null,
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "4: (#4) Application request limit reached",
     "ultimo_dato": "2026-12-10"
    }
   }
@@ -10013,9 +10586,9 @@
   "nicho": "futbol",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "4: (#4) Application request limit reached"
    }
   }
  },
@@ -10023,9 +10596,9 @@
   "nicho": "futbol",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "4: (#4) Application request limit reached"
    }
   }
  },
@@ -10033,9 +10606,9 @@
   "nicho": "futbol",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-11",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "4: (#4) Application request limit reached"
    }
   }
  },
@@ -10467,6 +11040,108 @@
     "revisado": "2026-12-10",
     "ultimo_conteo": 0,
     "error": "4: (#4) Application request limit reached"
+   }
+  }
+ },
+ "Ana Tijoux": {
+  "nicho": "jovenes",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
+   }
+  }
+ },
+ "Denise Rosenthal": {
+  "nicho": "jovenes",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
+   }
+  }
+ },
+ "Camila Moreno": {
+  "nicho": "jovenes",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
+   }
+  }
+ },
+ "Movimiento Original": {
+  "nicho": "jovenes",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
+   }
+  }
+ },
+ "FEC (Federación de Estudiantes Universidad de Concepción)": {
+  "nicho": "jovenes",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
+   }
+  }
+ },
+ "FEUACh Valdivia (Federación de Estudiantes U. Austral)": {
+  "nicho": "jovenes",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-11"
+   }
+  }
+ },
+ "ACES (Asamblea Coordinadora de Estudiantes Secundarios)": {
+  "nicho": "jovenes",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
+   }
+  }
+ },
+ "Movimiento Gremial UC": {
+  "nicho": "jovenes",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "110: Invalid user id"
+   }
+  }
+ },
+ "Elisa Loncon": {
+  "nicho": "pueblos",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": "110: Invalid user id"
+   }
+  }
+ },
+ "Comunidad de Historia Mapuche": {
+  "nicho": "pueblos",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-11",
+    "ultimo_conteo": 0,
+    "error": null
    }
   }
  }
