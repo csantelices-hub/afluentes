@@ -21,7 +21,7 @@ class Saturado(Exception):
     """GDELT respondió 429 (demasiadas consultas) incluso después de esperar."""
 
 
-def consultar(dominio: str, desde: dt.date, hasta: dt.date) -> list[dict]:
+def consultar(dominio: str, desde: dt.date, hasta: dt.date, esperas: tuple = (15, 45)) -> list[dict]:
     base, _, ruta = dominio.partition("/")
     params = {
         "query": f"domain:{base}",
@@ -33,7 +33,7 @@ def consultar(dominio: str, desde: dt.date, hasta: dt.date) -> list[dict]:
     }
     # GDELT pide una consulta cada 5 segundos y a veces limita las IP compartidas de GitHub:
     # ante un 429 espera y reintenta dos veces antes de rendirse.
-    for espera in (15, 45, None):
+    for espera in (*esperas, None):
         r = requests.get(URL, params=params, headers=CABECERAS, timeout=60)
         if r.status_code != 429:
             break

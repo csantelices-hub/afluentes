@@ -24,7 +24,7 @@ import time
 
 import requests
 
-from .comun import DATOS, ajustes, escribir_json, hoy, leer_json, log
+from .comun import sesion, DATOS, ajustes, escribir_json, hoy, leer_json, log
 from .recolectar_medios import anotar_salud, con_fuente, guardar, todas_las_fuentes, SALUD
 
 CAMPOS_MEDIA = "caption,like_count,comments_count,timestamp,permalink,media_type,media_product_type"
@@ -53,10 +53,29 @@ class Graph:
             raise SinToken("faltan los secretos IG_TOKEN e IG_USER_ID")
         self.base = f"https://graph.facebook.com/{ajustes().get('version_graph', 'v23.0')}"
 
+    uso = 0  # % del tope de consultas usado, según las cabeceras que manda Meta
+
+    def _anotar_uso(self, r) -> None:
+        """Meta informa en cada respuesta qué porcentaje del tope lleva la app (X-App-Usage)
+        y la cuenta (X-Business-Use-Case-Usage). Se guarda el mayor."""
+        import json as _json
+        vals = []
+        for cab in ("X-App-Usage", "X-Business-Use-Case-Usage"):
+            try:
+                d = _json.loads(r.headers.get(cab) or "{}")
+            except ValueError:
+                continue
+            for v in (d.values() if cab == "X-Business-Use-Case-Usage" else [d]):
+                for x in (v if isinstance(v, list) else [v]):
+                    vals += [x.get(k, 0) for k in ("call_count", "total_cputime", "total_time") if isinstance(x, dict)]
+        if vals:
+            self.uso = max(vals)
+
     def get(self, ruta: str, **params) -> dict:
         params["access_token"] = self.token
         try:
-            r = requests.get(f"{self.base}/{ruta}", params=params, timeout=30)
+            r = sesion().get(f"{self.base}/{ruta}", params=params, timeout=30)
+            self._anotar_uso(r)
             datos = r.json()
         except (requests.RequestException, ValueError) as exc:
             # El mensaje original trae la dirección con el token: se descarta y queda solo el tipo de error.
@@ -75,20 +94,42 @@ def _texto(caption: str | None) -> str:
     return t[:220]
 
 
+LIMITE_META = re.compile(r"^(4|17|32|613|80001|80002|80008):")
+USO_MAXIMO = 85  # % del tope: al llegar aquí se para, para no quedar bloqueados
+
+
 def referentes(dias: int = 2, g: Graph | None = None) -> dict:
+    """Lee las cuentas de referentes con Business Discovery, dentro del tope de la API.
+
+    Meta permite pocas consultas por hora (en esta cuenta, unas 90). Cada corrida gasta como máximo
+    `instagram_consultas_por_corrida`, empieza por las cuentas revisadas hace más tiempo y se detiene
+    si Meta avisa que se acerca al tope. Así las cuentas se turnan entre corridas y a cada una se le
+    piden las publicaciones desde su última revisión (hasta 10 días). Las cuentas que no se pueden leer
+    (personales o inexistentes) se dejan de consultar por 14 días."""
     g = g or Graph()
     salud = leer_json(SALUD, {})
     todo, caidas = [], []
-    # Meta permite ~200 consultas por hora: cada día se revisan primero las cuentas revisadas hace más tiempo,
-    # y a cada una se le piden las publicaciones desde su última revisión.
+    hoy_iso = hoy().isoformat()
+    canal = lambda f: salud.get(f["nombre"], {}).get("canales", {}).get("instagram", {})
     cuentas = [(nid, f) for nid, f in todas_las_fuentes() if f.get("instagram")]
-    revisado = lambda f: salud.get(f["nombre"], {}).get("canales", {}).get("instagram", {}).get("revisado") or ""
-    cuentas.sort(key=lambda x: revisado(x[1]))
-    for nid, f in cuentas[: ajustes().get("instagram_max_cuentas", 150)]:
+    pausadas = [x for x in cuentas if (canal(x[1]).get("pausa_hasta") or "") > hoy_iso
+                and canal(x[1]).get("cuenta") == x[1]["instagram"]]
+    cuentas = [x for x in cuentas if x not in pausadas]
+    cuentas.sort(key=lambda x: canal(x[1]).get("revisado") or "")
+    presupuesto = ajustes().get("instagram_consultas_por_corrida", 80)
+    usadas, parada = 0, None
+    for nid, f in cuentas:
+        if usadas >= presupuesto:
+            parada = f"presupuesto de {presupuesto} consultas"
+            break
+        if g.uso >= USO_MAXIMO:
+            parada = f"Meta informa {g.uso}% del tope usado"
+            break
         cuenta = f["instagram"]
-        ultima = revisado(f)
-        desde = max(ultima, (hoy() - dt.timedelta(days=7)).isoformat()) if ultima else (hoy() - dt.timedelta(days=dias)).isoformat()
+        ultima = canal(f).get("revisado") or ""
+        desde = max(ultima, (hoy() - dt.timedelta(days=10)).isoformat()) if ultima else (hoy() - dt.timedelta(days=dias)).isoformat()
         limite = min(desde, (hoy() - dt.timedelta(days=dias)).isoformat())
+        usadas += 1
         try:
             d = g.get(g.yo, fields=f"business_discovery.username({cuenta}){{followers_count,media.limit(25){{{CAMPOS_MEDIA}}}}}")
             bd = d["business_discovery"]
@@ -104,17 +145,30 @@ def referentes(dias: int = 2, g: Graph | None = None) -> dict:
             anotar_salud(salud, f, nid, "instagram", len(items))
             todo += con_fuente(items, nid, f, "instagram")
         except Exception as exc:
-            log.warning("Instagram de %s (@%s): %s", f["nombre"], cuenta, limpiar(exc))
-            anotar_salud(salud, f, nid, "instagram", 0, limpiar(exc)[:200])
+            msg = limpiar(exc)
+            if LIMITE_META.match(msg):
+                parada = f"Meta cortó por tope ({msg[:60]})"
+                break  # no se anota como error de la cuenta: se retoma en la próxima corrida
+            log.warning("Instagram de %s (@%s): %s", f["nombre"], cuenta, msg)
+            anotar_salud(salud, f, nid, "instagram", 0, msg[:200])
+            if msg.startswith("110:") or "does not exist" in msg or "cannot be found" in msg:
+                c = salud.setdefault(f["nombre"], {}).setdefault("canales", {}).setdefault("instagram", {})
+                c["pausa_hasta"] = (hoy() + dt.timedelta(days=14)).isoformat()
+                c["cuenta"] = cuenta
             caidas.append({"fuente": f["nombre"], "nicho": nid, "canal": "instagram", "motivo": "error"})
         time.sleep(1)
+    pendientes = len(cuentas) - usadas + (1 if parada and parada.startswith("Meta cortó") else 0)
+    if parada:
+        log.info("Instagram: se detiene (%s). %s cuentas quedan para la próxima corrida.", parada, max(pendientes, 0))
     nuevos = guardar(todo)
     escribir_json(SALUD, salud)
     estado = leer_json(DATOS / "estado" / "fuentes.json", {"fuentes_sin_datos": []})
     estado["fuentes_sin_datos"] = [c for c in estado.get("fuentes_sin_datos", []) if c.get("canal") != "instagram"] + caidas
-    estado["instagram"] = {"publicaciones": nuevos, "cuentas_con_error": len(caidas)}
+    estado["instagram"] = {"publicaciones": nuevos, "cuentas_con_error": len(caidas), "consultas": usadas,
+                           "pendientes": max(pendientes, 0), "en_pausa": len(pausadas), "parada": parada}
     escribir_json(DATOS / "estado" / "fuentes.json", estado)
-    log.info("Instagram referentes: %s publicaciones nuevas, %s cuentas con error", nuevos, len(caidas))
+    log.info("Instagram referentes: %s publicaciones nuevas · %s consultas · %s cuentas con error · %s en pausa",
+             nuevos, usadas, len(caidas), len(pausadas))
     return estado
 
 
@@ -195,3 +249,11 @@ def correr(dias: int = 2) -> dict:
         propia.unlink()
     escribir_json(DATOS / "estado" / "instagram.json", {"fecha": hoy().isoformat(), **{k: v for k, v in res.items() if k != "referentes"}})
     return res
+
+
+if __name__ == "__main__":
+    # Corrida solo de Instagram (workflow «Instagram»): suma una tanda de cuentas entre corridas diarias.
+    try:
+        referentes()
+    except SinToken as exc:
+        log.info("Instagram: %s", exc)

@@ -14,13 +14,17 @@ from __future__ import annotations
 
 import datetime as dt
 import re
+import threading
 import time
 import urllib.parse
 
 import feedparser
 import requests
 
-from .comun import DATOS, ajustes, anexar_jsonl, es_ruido, escribir_json, hoy, leer_json, leer_jsonl, log, nichos, sitios_tienda
+from concurrent.futures import ThreadPoolExecutor
+
+from .comun import (DATOS, ajustes, anexar_jsonl, es_ruido, escribir_json, espera_429, hoy, leer_json, leer_jsonl, log,
+                    nichos, sesion, sitios_tienda)
 
 URL_GN = "https://news.google.com/rss/search?q={q}&hl={hl}&gl={gl}&ceid={gl}:{lang}"
 URL_YT = "https://www.youtube.com/feeds/videos.xml?channel_id={cid}"
@@ -51,16 +55,28 @@ def _fecha(e) -> str:
     return (dt.date(*p[:3]) if p else hoy()).isoformat()
 
 
-def _feed(url: str) -> feedparser.FeedParserDict:
-    r = requests.get(url, headers=CABECERAS, timeout=30)
-    r.raise_for_status()
-    return feedparser.parse(r.content)
+class Limitado(Exception):
+    """El servidor respondió 429 (demasiadas consultas) incluso después de esperar."""
+
+
+def _feed(url: str, esperas_429: int = 0) -> feedparser.FeedParserDict:
+    """Descarga y lee un feed. Con esperas_429 > 0, ante un 429 espera y reintenta esas veces."""
+    for intento in range(esperas_429 + 1):
+        r = sesion().get(url, headers=CABECERAS, timeout=30)
+        if r.status_code != 429:
+            r.raise_for_status()
+            return feedparser.parse(r.content)
+        if intento < esperas_429:
+            pausa = espera_429(r, intento)
+            log.info("429 de %s: espera de %.0f s", urllib.parse.urlparse(url).netloc, pausa)
+            time.sleep(pausa)
+    raise Limitado(f"429 de {urllib.parse.urlparse(url).netloc}")
 
 
 def google_noticias(dominio: str, dias: int = 2) -> list[dict]:
     cfg = ajustes()
     q = urllib.parse.quote(f"site:{dominio} when:{dias}d")
-    feed = _feed(URL_GN.format(q=q, hl=cfg["idioma"], gl=cfg["pais"], lang=cfg["idioma"].split("-")[0]))
+    feed = _feed(URL_GN.format(q=q, hl=cfg["idioma"], gl=cfg["pais"], lang=cfg["idioma"].split("-")[0]), esperas_429=2)
     salida = []
     for e in feed.entries:
         titulo = e.get("title", "").strip()
@@ -81,7 +97,7 @@ def google_lote(dominios: list[str], dias: int = 2) -> dict[str, list[dict]]:
     """Una consulta para varios dominios. Si viene llena (Google corta en ~100), se consulta uno por uno."""
     cfg = ajustes()
     q = urllib.parse.quote("(" + " OR ".join(f"site:{d}" for d in dominios) + f") when:{dias}d")
-    feed = _feed(URL_GN.format(q=q, hl=cfg["idioma"], gl=cfg["pais"], lang=cfg["idioma"].split("-")[0]))
+    feed = _feed(URL_GN.format(q=q, hl=cfg["idioma"], gl=cfg["pais"], lang=cfg["idioma"].split("-")[0]), esperas_429=2)
     if len(feed.entries) >= 90 and len(dominios) > 1:
         salida = {}
         for d in dominios:
@@ -119,25 +135,31 @@ def rss_propio(url: str, dias: int = 2) -> list[dict]:
 
 def gdelt_reciente(dominio: str, dias: int = 2) -> list[dict]:
     from .historico_gdelt import consultar
-    return consultar(dominio, hoy() - dt.timedelta(days=dias), hoy())
+    return consultar(dominio, hoy() - dt.timedelta(days=dias), hoy(), esperas=())
+
+
+_yt_lock = threading.Lock()
 
 
 def canal_youtube(handle: str) -> str:
     """Convierte @nombre en el id del canal (UC...), con caché."""
-    cache = leer_json(DATOS / "estado" / "youtube_ids.json", {})
+    with _yt_lock:
+        cache = leer_json(DATOS / "estado" / "youtube_ids.json", {})
     if handle in cache:
         return cache[handle]
     if re.fullmatch(r"(channel/)?UC[\w-]{22}", handle):
         return handle.split("/")[-1]
     h = handle if handle.startswith(("@", "c/", "user/")) else "@" + handle
-    r = requests.get(f"https://www.youtube.com/{urllib.parse.quote(h)}", headers=CABECERAS | {"Accept-Language": "es-CL"},
+    r = sesion().get(f"https://www.youtube.com/{urllib.parse.quote(h)}", headers=CABECERAS | {"Accept-Language": "es-CL"},
                      cookies={"CONSENT": "YES+1"}, timeout=30)
     r.raise_for_status()
     m = re.search(r'"(?:channelId|externalId)":"(UC[\w-]{22})"', r.text) or re.search(r"channel/(UC[\w-]{22})", r.text)
     if not m:
         raise ValueError("no se encontró el canal")
-    cache[handle] = m.group(1)
-    escribir_json(DATOS / "estado" / "youtube_ids.json", cache)
+    with _yt_lock:
+        cache = leer_json(DATOS / "estado" / "youtube_ids.json", {})
+        cache[handle] = m.group(1)
+        escribir_json(DATOS / "estado" / "youtube_ids.json", cache)
     return m.group(1)
 
 
@@ -188,64 +210,78 @@ def anotar_salud(salud: dict, f: dict, nid: str, canal: str, n: int | None, erro
         c["ultimo_dato"] = hoy().isoformat()
 
 
+HILOS = 8  # feeds de sitios distintos: se pueden pedir a la vez sin arriesgar bloqueos
+
+
+def _en_paralelo(fn, tareas: list) -> list:
+    """Aplica fn a cada tarea con varios hilos; devuelve (resultado, error) en el mismo orden."""
+    def uno(t):
+        try:
+            return fn(t), None
+        except Exception as exc:
+            return None, f"{type(exc).__name__}: {exc}"[:200]
+    with ThreadPoolExecutor(max_workers=HILOS) as ex:
+        return list(ex.map(uno, tareas))
+
+
 def recolectar(dias: int = 2) -> dict:
     cfg = ajustes()
     salud = leer_json(SALUD, {})
-    todo, caidas, sin_web = [], [], []
+    todo, caidas = [], []
     fuentes = list(todas_las_fuentes())
+    t0 = time.time()
 
-    # 1. RSS propios
+    # 1. RSS propios, en paralelo
     resultados: dict[str, tuple[list[dict], str, str | None]] = {}
-    for nid, f in fuentes:
-        if f.get("rss"):
-            try:
-                resultados[f["nombre"]] = (rss_propio(f["rss"], dias), "rss", None)
-            except Exception as exc:
-                resultados[f["nombre"]] = ([], "rss", str(exc)[:200])
+    con_rss = [(nid, f) for nid, f in fuentes if f.get("rss")]
+    for (nid, f), (items, error) in zip(con_rss, _en_paralelo(lambda x: rss_propio(x[1]["rss"], dias), con_rss)):
+        resultados[f["nombre"]] = (items or [], "rss", error)
+    log.info("RSS: %s feeds en %.0f s", len(con_rss), time.time() - t0)
 
-    # 2. Google Noticias en lotes (los dominios con ruta, como unicef.org/chile, van solos)
+    # 2. Google Noticias en lotes, de a uno (un solo servidor: en paralelo nos bloquea).
+    #    Si responde 429, _feed espera y reintenta; además se alarga la pausa entre consultas.
+    t1 = time.time()
     pendientes = [(nid, f) for nid, f in fuentes if f.get("dominio") and not resultados.get(f["nombre"], ([],))[0]]
     simples = [x for x in pendientes if "/" not in x[1]["dominio"]]
     con_ruta = [x for x in pendientes if "/" in x[1]["dominio"]]
     n = cfg.get("google_por_consulta", 6)
-    for i in range(0, len(simples), n):
-        lote = simples[i:i + n]
+    pausa = 1.5
+    lotes = [simples[i:i + n] for i in range(0, len(simples), n)] + [[x] for x in con_ruta]
+    for k, lote in enumerate(lotes):
         try:
-            por_dom = google_lote([f["dominio"] for _, f in lote], dias)
+            if len(lote) == 1 and "/" in lote[0][1]["dominio"]:
+                por_dom = {lote[0][1]["dominio"]: google_noticias(lote[0][1]["dominio"], dias)}
+            else:
+                por_dom = google_lote([f["dominio"] for _, f in lote], dias)
             for _, f in lote:
                 resultados[f["nombre"]] = (por_dom.get(f["dominio"], []), "google", None)
+            pausa = max(1.5, pausa * 0.8)
         except Exception as exc:
-            log.warning("Google Noticias (lote %s): %s", i // n, exc)
+            if isinstance(exc, Limitado):
+                pausa = min(pausa * 2, 15)
+            log.warning("Google Noticias (lote %s): %s", k, exc)
             for _, f in lote:
                 resultados[f["nombre"]] = ([], "google", str(exc)[:200])
-        time.sleep(1.5)
-    for _, f in con_ruta:
-        try:
-            resultados[f["nombre"]] = (google_noticias(f["dominio"], dias), "google", None)
-        except Exception as exc:
-            resultados[f["nombre"]] = ([], "google", str(exc)[:200])
-        time.sleep(1)
+        time.sleep(pausa)
+    log.info("Google Noticias: %s consultas en %.0f s", len(lotes), time.time() - t1)
 
-    # 3. GDELT como respaldo, para las que llevan más tiempo sin datos
+    # 3. GDELT como respaldo, para las que llevan más tiempo sin datos (sin reintentos: si limita, se deja)
+    t2 = time.time()
     vacias = [(nid, f) for nid, f in fuentes if f.get("dominio") and not resultados.get(f["nombre"], ([],))[0]]
     vacias.sort(key=lambda x: (salud.get(x[1]["nombre"], {}).get("canales", {}).get("web", {}).get("ultimo_dato") or ""))
     from .historico_gdelt import Saturado
-    saturado = 0
     for nid, f in vacias[: cfg.get("gdelt_max_respaldo", 40)]:
         try:
             items = gdelt_reciente(f["dominio"], dias)
-            saturado = 0
             if items:
                 resultados[f["nombre"]] = (items, "gdelt", None)
         except Saturado:
-            saturado += 1
-            if saturado >= 2:
-                # Si GDELT bloquea, seguir insistiendo solo alarga la corrida: se retoma mañana.
-                log.warning("GDELT está limitando las consultas: se salta el respaldo por hoy.")
-                break
+            log.warning("GDELT está limitando las consultas: se salta el respaldo por hoy.")
+            break
         except Exception as exc:
             log.warning("GDELT de %s: %s", f["nombre"], exc)
         time.sleep(5.5)
+    log.info("GDELT: %.0f s", time.time() - t2)
 
     for nid, f in fuentes:
         if f["nombre"] in resultados:
@@ -255,26 +291,22 @@ def recolectar(dias: int = 2) -> dict:
                 caidas.append({"fuente": f["nombre"], "nicho": nid, "canal": "web", "motivo": "error" if error else "sin titulares"})
             todo += con_fuente(items, nid, f, via)
 
-    # 4. YouTube
-    for nid, f in fuentes:
-        if not f.get("youtube"):
-            continue
-        items, error = [], None
-        try:
-            items = youtube(f["youtube"], dias)
-        except Exception as exc:
-            error = str(exc)[:200]
+    # 4. YouTube, en paralelo
+    t3 = time.time()
+    con_yt = [(nid, f) for nid, f in fuentes if f.get("youtube")]
+    for (nid, f), (items, error) in zip(con_yt, _en_paralelo(lambda x: youtube(x[1]["youtube"], dias), con_yt)):
+        if error:
             caidas.append({"fuente": f["nombre"], "nicho": nid, "canal": "youtube", "motivo": "error"})
-        anotar_salud(salud, f, nid, "youtube", len(items), error)
-        todo += con_fuente(items, nid, f, "youtube")
-        time.sleep(0.5)
+        anotar_salud(salud, f, nid, "youtube", len(items or []), error)
+        todo += con_fuente(items or [], nid, f, "youtube")
+    log.info("YouTube: %s canales en %.0f s", len(con_yt), time.time() - t3)
 
     nuevos = guardar(todo)
     podar(cfg.get("dias_guardados", 120))
     escribir_json(SALUD, salud)
     estado = {"fecha": hoy().isoformat(), "titulares": nuevos, "fuentes_sin_datos": caidas}
     escribir_json(DATOS / "estado" / "fuentes.json", estado)
-    log.info("Publicaciones nuevas: %s · canales sin datos: %s", nuevos, len(caidas))
+    log.info("Publicaciones nuevas: %s · canales sin datos: %s · medios en %.0f s", nuevos, len(caidas), time.time() - t0)
     return estado
 
 
