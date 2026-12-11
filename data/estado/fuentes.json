@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-11",
- "titulares": 1135,
+ "titulares": 1403,
  "fuentes_sin_datos": [
   {
    "fuente": "FIMA",
@@ -21,76 +21,70 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Mongabay Latam",
+   "fuente": "OLCA",
    "nicho": "ambientalismo",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "WWF Chile",
    "nicho": "ambientalismo",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Oceana Chile",
    "nicho": "ambientalismo",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Modatima",
    "nicho": "ambientalismo",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Fundación Basura",
    "nicho": "ambientalismo",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Codeff",
    "nicho": "ambientalismo",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Sistema B Chile",
    "nicho": "ambientalismo",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Acción Empresas",
    "nicho": "ambientalismo",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Escazú Ahora",
    "nicho": "ambientalismo",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Endémico",
    "nicho": "ambientalismo",
    "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Chile Desarrollo Sustentable",
-   "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Ecoceanos",
    "nicho": "ambientalismo",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Fundación Relaves",
@@ -132,73 +126,25 @@
    "fuente": "ONG Ecosistemas",
    "nicho": "ambientalismo",
    "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Redgol",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "En Cancha",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Sifup (Sindicato de Futbolistas Profesionales)",
    "nicho": "futbol",
    "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Al Aire Libre",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Dale Albo",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "ESPN Chile",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "TNT Sports Chile",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "PrensaFútbol",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Los Fanáticos",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "La Nota Deportiva (Iquique)",
    "nicho": "futbol",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "ANJUF (Sindicato de Jugadoras de Fútbol Profesional, ex ANJUFF)",
    "nicho": "futbol",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Revista Boxeadores",
@@ -345,40 +291,16 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "CEP Centro de Estudios Públicos",
-   "nicho": "finanzas",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Espacio Público",
-   "nicho": "finanzas",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Pauta",
-   "nicho": "finanzas",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Cámara de Comercio de Santiago",
-   "nicho": "finanzas",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
    "fuente": "Asociación de Bancos",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Asociación de AFP",
    "nicho": "finanzas",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Coordinadora No+AFP",
@@ -425,12 +347,6 @@
   {
    "fuente": "CNDC Confederación Nacional de Dueños de Camiones",
    "nicho": "finanzas",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Educación 2020",
-   "nicho": "hogar",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -711,12 +627,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Sociedad Nacional de Agricultura",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Fedefruta",
    "nicho": "regiones",
    "canal": "web",
@@ -736,12 +646,6 @@
   },
   {
    "fuente": "SOCABIO Biobío",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Asociación Chilena de Municipalidades",
    "nicho": "regiones",
    "canal": "web",
    "motivo": "sin titulares"
@@ -795,40 +699,34 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Moe Varua Rapa Nui",
+   "nicho": "pueblos",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Diario Mapuche",
    "nicho": "pueblos",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Consejo de Pueblos Atacameños",
    "nicho": "pueblos",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Fundación Pueblo Kawésqar",
    "nicho": "pueblos",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Instituto de Estudios Indígenas e Interculturales UFRO",
    "nicho": "pueblos",
    "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "FayerWayer",
-   "nicho": "tecnologia",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "TrendTIC",
-   "nicho": "tecnologia",
-   "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "País Digital",
@@ -969,12 +867,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Fundación para el Progreso",
-   "nicho": "derecha",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Instituto de Estudios de la Sociedad",
    "nicho": "derecha",
    "canal": "web",
@@ -1050,37 +942,25 @@
    "fuente": "Multigremial de La Araucanía",
    "nicho": "derecha",
    "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "IdeaPaís",
-   "nicho": "derecha",
-   "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Partido de la Gente",
    "nicho": "derecha",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Diputados Republicanos",
    "nicho": "derecha",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Javier Macaya",
    "nicho": "derecha",
    "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "El Desconcierto",
-   "nicho": "izquierda",
-   "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Chile 21",
@@ -1137,34 +1017,22 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Movilh",
-   "nicho": "izquierda",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Londres 38",
-   "nicho": "izquierda",
-   "canal": "web",
-   "motivo": "error"
-  },
-  {
    "fuente": "Ukamau",
    "nicho": "izquierda",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Fundación Heinrich Böll Cono Sur",
    "nicho": "izquierda",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Fundación Friedrich Ebert Chile",
    "nicho": "izquierda",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Resumen Concepción",
@@ -1176,7 +1044,7 @@
    "fuente": "Frente Amplio Chile",
    "nicho": "izquierda",
    "canal": "web",
-   "motivo": "error"
+   "motivo": "sin titulares"
   },
   {
    "fuente": "Revista Boxeadores",
@@ -1191,182 +1059,42 @@
    "motivo": "error"
   },
   {
-   "fuente": "Corporación ACLAS (Animalistas Coquimbo-La Serena)",
-   "nicho": "mascotas",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Movimiento Gremial UC",
-   "nicho": "jovenes",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Elisa Loncon",
-   "nicho": "pueblos",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Costa Humboldt",
-   "nicho": "ambientalismo",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Fundación Glaciares Chilenos",
-   "nicho": "ambientalismo",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "ONG Ecosistemas",
-   "nicho": "ambientalismo",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Redgol",
+   "fuente": "Francisca Zúñiga (tenis playa)",
    "nicho": "futbol",
    "canal": "instagram",
    "motivo": "error"
   },
   {
-   "fuente": "En Cancha",
+   "fuente": "Cristóbal Henríquez (ajedrez, gran maestro)",
    "nicho": "futbol",
    "canal": "instagram",
    "motivo": "error"
   },
   {
-   "fuente": "Sifup (Sindicato de Futbolistas Profesionales)",
+   "fuente": "Juan Cristóbal Guarello (periodista)",
    "nicho": "futbol",
    "canal": "instagram",
    "motivo": "error"
   },
   {
-   "fuente": "Al Aire Libre",
-   "nicho": "futbol",
+   "fuente": "TVenserio",
+   "nicho": "farandula",
    "canal": "instagram",
    "motivo": "error"
   },
   {
-   "fuente": "Dale Albo",
-   "nicho": "futbol",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "ESPN Chile",
-   "nicho": "futbol",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "TNT Sports Chile",
-   "nicho": "futbol",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Balong / El Podcast de Manoel (Manuel de Tezanos Pinto)",
-   "nicho": "futbol",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "PrensaFútbol",
-   "nicho": "futbol",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Los Fanáticos",
-   "nicho": "futbol",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Yasmani Acosta (lucha grecorromana)",
-   "nicho": "futbol",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Esteban Grimalt (vóleibol playa)",
-   "nicho": "futbol",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Makarena Pinto (gimnasia artística)",
-   "nicho": "futbol",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Chris Vorpahl (vóleibol)",
-   "nicho": "futbol",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "La Nota Deportiva (Iquique)",
-   "nicho": "futbol",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "ANJUF (Sindicato de Jugadoras de Fútbol Profesional, ex ANJUFF)",
-   "nicho": "futbol",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Martina Weil (atletismo)",
-   "nicho": "futbol",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Tomás González (gimnasia artística)",
-   "nicho": "futbol",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Tu Deporte Radio (TDR Conce)",
-   "nicho": "futbol",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Emilio Shea (rugby, Los Cóndores)",
-   "nicho": "futbol",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Manuela Urroz (hockey césped, capitana de las Diablas)",
-   "nicho": "futbol",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Revista Boxeadores",
-   "nicho": "futbol",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Eduardo \"Nazareno\" Zuleta (boxeo, Copiapó)",
-   "nicho": "futbol",
+   "fuente": "Expertas en Nada",
+   "nicho": "farandula",
    "canal": "instagram",
    "motivo": "error"
   }
  ],
  "instagram": {
-  "publicaciones": 815,
-  "cuentas_con_error": 29
+  "publicaciones": 419,
+  "cuentas_con_error": 5,
+  "consultas": 80,
+  "pendientes": 349,
+  "en_pausa": 0,
+  "parada": "presupuesto de 80 consultas"
  }
 }
