@@ -265,6 +265,7 @@ def recolectar(dias: int = 2) -> dict:
     t2 = time.time()
     from . import sitio_propio
     memoria = leer_json(DATOS / "estado" / "sitios_propios.json", {})
+    sitio_propio.reiniciar_cupo()
     vacias = [(nid, f) for nid, f in fuentes if f.get("dominio") and not f.get("rss")
               and not resultados.get(f["nombre"], ([],))[0]]
     for (nid, f), (res, error) in zip(vacias, _en_paralelo(

@@ -15,12 +15,15 @@ from __future__ import annotations
 import datetime as dt
 import html
 import re
+import threading
+import time
 import urllib.parse
 import xml.etree.ElementTree as ET
 
 import feedparser
+import requests
 
-from .comun import hoy, sesion
+from .comun import hoy
 
 CABECERAS = {"User-Agent": "Mozilla/5.0 (compatible; Afluentes/1.0; observatorio de narrativas)"}
 RUTAS_FEED = ("/feed/", "/rss", "/rss.xml", "/feed.xml", "/index.xml", "/atom.xml", "/?feed=rss2")
@@ -29,11 +32,28 @@ RUTAS_SITEMAP = ("/news-sitemap.xml", "/sitemap_news.xml", "/sitemap-news.xml", 
 NO_POSTS = re.compile(r"(page|categor|tag|author|autor|product|producto|attachment|taxonom|user)", re.I)
 MAX_PAGINAS = 5
 REINTENTAR_DIAS = 14
+TIEMPO = (6, 15)          # segundos para conectar y para recibir: un sitio lento no frena la corrida
+TOPE_BUSQUEDA = 40        # segundos como máximo buscando el feed o sitemap de un sitio
+MAX_BUSQUEDAS = 60        # sitios nuevos que se buscan por corrida (el resto, en las siguientes)
 NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9", "n": "http://www.google.com/schemas/sitemap-news/0.9"}
 
 
-def _get(url: str, timeout: int = 20):
-    return sesion().get(url, headers=CABECERAS, timeout=timeout, allow_redirects=True)
+_hilo = threading.local()
+
+
+class SinTiempo(Exception):
+    pass
+
+
+def _get(url: str, timeout=None):
+    """GET sin reintentos (aquí un sitio caído se deja para otra corrida) y con plazo por sitio."""
+    fin = getattr(_hilo, "fin", None)
+    if fin and time.time() > fin:
+        raise SinTiempo(url)
+    s = getattr(_hilo, "s", None)
+    if s is None:
+        s = _hilo.s = requests.Session()
+    return s.get(url, headers=CABECERAS, timeout=TIEMPO, allow_redirects=True)
 
 
 def _es_feed(url: str) -> bool:
@@ -83,6 +103,8 @@ def descubrir(dominio: str) -> dict:
                         url = urllib.parse.urljoin(r.url, html.unescape(href.group(1)))
                         if _es_feed(url):
                             return {"feed": url}
+    except (requests.ConnectionError, requests.Timeout, SinTiempo):
+        return {}
     except Exception:
         pass
     # 2. rutas habituales de feed (primero dentro de la sección, si la hay)
@@ -169,6 +191,22 @@ def _leer_feed(url: str, limite: str) -> list[dict]:
     return salida
 
 
+_busquedas = {"n": 0}
+_cupo_lock = threading.Lock()
+
+
+def _cupo() -> bool:
+    with _cupo_lock:
+        if _busquedas["n"] >= MAX_BUSQUEDAS:
+            return False
+        _busquedas["n"] += 1
+        return True
+
+
+def reiniciar_cupo() -> None:
+    _busquedas["n"] = 0
+
+
 def leer(dominio: str, dias: int, memoria: dict | None) -> tuple[list[dict], dict]:
     """Publicaciones de los últimos `dias` leídas del propio sitio.
     `memoria` es lo que se encontró antes para este sitio; devuelve (publicaciones, memoria actualizada)."""
@@ -176,14 +214,27 @@ def leer(dominio: str, dias: int, memoria: dict | None) -> tuple[list[dict], dic
     memoria = dict(memoria or {})
     hace = (hoy() - dt.date.fromisoformat(memoria["buscado"])).days if memoria.get("buscado") else None
     if not (memoria.get("feed") or memoria.get("sitemap")) and (hace is None or hace >= REINTENTAR_DIAS):
-        memoria = descubrir(dominio) | {"buscado": hoy().isoformat()}
+        if not _cupo():
+            return [], memoria
+        _hilo.fin = time.time() + TOPE_BUSQUEDA
+        try:
+            memoria = descubrir(dominio) | {"buscado": hoy().isoformat()}
+        finally:
+            _hilo.fin = None
+        if not (memoria.get("feed") or memoria.get("sitemap")):
+            return [], memoria
     _, ruta = _bases(dominio)
+    _hilo.fin = time.time() + TOPE_BUSQUEDA
     try:
         if memoria.get("feed"):
             return _leer_feed(memoria["feed"], limite), memoria
         if memoria.get("sitemap"):
             return _leer_sitemap(memoria["sitemap"], limite, ruta), memoria
+    except (requests.ConnectionError, requests.Timeout, SinTiempo):
+        return [], memoria  # falla pasajera: se intenta de nuevo mañana con lo mismo
     except Exception:
         # el feed o sitemap guardado dejó de funcionar: se vuelve a buscar en la próxima corrida
         return [], {"buscado": (hoy() - dt.timedelta(days=REINTENTAR_DIAS)).isoformat()}
+    finally:
+        _hilo.fin = None
     return [], memoria
