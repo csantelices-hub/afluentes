@@ -99,36 +99,36 @@
   "soluciones": "Soluciones"
  },
  "kpis": {
-  "narrativas": 312,
+  "narrativas": 315,
   "narrativas_previas": null,
   "trascendieron": 2,
-  "nuevas_creciendo": 5,
+  "nuevas_creciendo": 6,
   "nichos": 15,
   "fuentes": 504,
-  "fuentes_activas": 483,
-  "titulares": 17517,
+  "fuentes_activas": 487,
+  "titulares": 19097,
   "minimos_nicho": {
-   "salud": 3,
-   "derecha": 2,
+   "farandula": 4,
+   "hogar": 3,
+   "ambientalismo": 3,
+   "finanzas": 3,
+   "tecnologia": 2,
    "regiones": 3,
+   "fe": 2,
    "jovenes": 3,
    "mascotas": 2,
-   "farandula": 4,
-   "finanzas": 3,
-   "ambientalismo": 3,
-   "futbol": 4,
-   "hogar": 3,
-   "tecnologia": 2,
-   "humor": 2,
-   "fe": 2,
    "pueblos": 2,
-   "izquierda": 2
+   "derecha": 2,
+   "futbol": 4,
+   "izquierda": 2,
+   "salud": 3,
+   "humor": 2
   }
  },
  "avisos": [
   {
    "tipo": "fuentes",
-   "texto": "209 de 504 fuentes no trajeron datos en algún canal en la última recolección (detalle en «Estado de las fuentes»). Entre ellas, medios regionales (ANAMURI (mujeres rurales e indígenas), Asociación Chilena de Municipalidades, Asociación de Municipalidades de Chile (AMUCH), El Diario de Aysén): los resultados por región pueden estar subestimados.",
+   "texto": "179 de 504 fuentes no trajeron datos en algún canal en la última recolección (detalle en «Estado de las fuentes»). Entre ellas, medios regionales (ANAMURI (mujeres rurales e indígenas), Asociación de Municipalidades de Chile (AMUCH), El Diario de Aysén, Fedefruta): los resultados por región pueden estar subestimados.",
    "detalle": [
     {
      "fuente": "FIMA",
@@ -149,76 +149,70 @@
      "motivo": "sin titulares"
     },
     {
-     "fuente": "Mongabay Latam",
+     "fuente": "OLCA",
      "nicho": "ambientalismo",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "WWF Chile",
      "nicho": "ambientalismo",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Oceana Chile",
      "nicho": "ambientalismo",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Modatima",
      "nicho": "ambientalismo",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Fundación Basura",
      "nicho": "ambientalismo",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Codeff",
      "nicho": "ambientalismo",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Sistema B Chile",
      "nicho": "ambientalismo",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Acción Empresas",
      "nicho": "ambientalismo",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Escazú Ahora",
      "nicho": "ambientalismo",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Endémico",
      "nicho": "ambientalismo",
      "canal": "web",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Chile Desarrollo Sustentable",
-     "nicho": "ambientalismo",
-     "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Ecoceanos",
      "nicho": "ambientalismo",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Fundación Relaves",
@@ -260,73 +254,25 @@
      "fuente": "ONG Ecosistemas",
      "nicho": "ambientalismo",
      "canal": "web",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Redgol",
-     "nicho": "futbol",
-     "canal": "web",
-     "motivo": "error"
-    },
-    {
-     "fuente": "En Cancha",
-     "nicho": "futbol",
-     "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Sifup (Sindicato de Futbolistas Profesionales)",
      "nicho": "futbol",
      "canal": "web",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Al Aire Libre",
-     "nicho": "futbol",
-     "canal": "web",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Dale Albo",
-     "nicho": "futbol",
-     "canal": "web",
-     "motivo": "error"
-    },
-    {
-     "fuente": "ESPN Chile",
-     "nicho": "futbol",
-     "canal": "web",
-     "motivo": "error"
-    },
-    {
-     "fuente": "TNT Sports Chile",
-     "nicho": "futbol",
-     "canal": "web",
-     "motivo": "error"
-    },
-    {
-     "fuente": "PrensaFútbol",
-     "nicho": "futbol",
-     "canal": "web",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Los Fanáticos",
-     "nicho": "futbol",
-     "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "La Nota Deportiva (Iquique)",
      "nicho": "futbol",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "ANJUF (Sindicato de Jugadoras de Fútbol Profesional, ex ANJUFF)",
      "nicho": "futbol",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Revista Boxeadores",
@@ -473,40 +419,16 @@
      "motivo": "sin titulares"
     },
     {
-     "fuente": "CEP Centro de Estudios Públicos",
-     "nicho": "finanzas",
-     "canal": "web",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Espacio Público",
-     "nicho": "finanzas",
-     "canal": "web",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Pauta",
-     "nicho": "finanzas",
-     "canal": "web",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Cámara de Comercio de Santiago",
-     "nicho": "finanzas",
-     "canal": "web",
-     "motivo": "error"
-    },
-    {
      "fuente": "Asociación de Bancos",
      "nicho": "finanzas",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Asociación de AFP",
      "nicho": "finanzas",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Coordinadora No+AFP",
@@ -553,12 +475,6 @@
     {
      "fuente": "CNDC Confederación Nacional de Dueños de Camiones",
      "nicho": "finanzas",
-     "canal": "web",
-     "motivo": "sin titulares"
-    },
-    {
-     "fuente": "Educación 2020",
-     "nicho": "hogar",
      "canal": "web",
      "motivo": "sin titulares"
     },
@@ -839,12 +755,6 @@
      "motivo": "sin titulares"
     },
     {
-     "fuente": "Sociedad Nacional de Agricultura",
-     "nicho": "regiones",
-     "canal": "web",
-     "motivo": "sin titulares"
-    },
-    {
      "fuente": "Fedefruta",
      "nicho": "regiones",
      "canal": "web",
@@ -864,12 +774,6 @@
     },
     {
      "fuente": "SOCABIO Biobío",
-     "nicho": "regiones",
-     "canal": "web",
-     "motivo": "sin titulares"
-    },
-    {
-     "fuente": "Asociación Chilena de Municipalidades",
      "nicho": "regiones",
      "canal": "web",
      "motivo": "sin titulares"
@@ -923,40 +827,34 @@
      "motivo": "sin titulares"
     },
     {
+     "fuente": "Moe Varua Rapa Nui",
+     "nicho": "pueblos",
+     "canal": "web",
+     "motivo": "sin titulares"
+    },
+    {
      "fuente": "Diario Mapuche",
      "nicho": "pueblos",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Consejo de Pueblos Atacameños",
      "nicho": "pueblos",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Fundación Pueblo Kawésqar",
      "nicho": "pueblos",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Instituto de Estudios Indígenas e Interculturales UFRO",
      "nicho": "pueblos",
      "canal": "web",
-     "motivo": "error"
-    },
-    {
-     "fuente": "FayerWayer",
-     "nicho": "tecnologia",
-     "canal": "web",
-     "motivo": "error"
-    },
-    {
-     "fuente": "TrendTIC",
-     "nicho": "tecnologia",
-     "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "País Digital",
@@ -1097,12 +995,6 @@
      "motivo": "sin titulares"
     },
     {
-     "fuente": "Fundación para el Progreso",
-     "nicho": "derecha",
-     "canal": "web",
-     "motivo": "sin titulares"
-    },
-    {
      "fuente": "Instituto de Estudios de la Sociedad",
      "nicho": "derecha",
      "canal": "web",
@@ -1178,37 +1070,25 @@
      "fuente": "Multigremial de La Araucanía",
      "nicho": "derecha",
      "canal": "web",
-     "motivo": "error"
-    },
-    {
-     "fuente": "IdeaPaís",
-     "nicho": "derecha",
-     "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Partido de la Gente",
      "nicho": "derecha",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Diputados Republicanos",
      "nicho": "derecha",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Javier Macaya",
      "nicho": "derecha",
      "canal": "web",
-     "motivo": "error"
-    },
-    {
-     "fuente": "El Desconcierto",
-     "nicho": "izquierda",
-     "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Chile 21",
@@ -1265,34 +1145,22 @@
      "motivo": "sin titulares"
     },
     {
-     "fuente": "Movilh",
-     "nicho": "izquierda",
-     "canal": "web",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Londres 38",
-     "nicho": "izquierda",
-     "canal": "web",
-     "motivo": "error"
-    },
-    {
      "fuente": "Ukamau",
      "nicho": "izquierda",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Fundación Heinrich Böll Cono Sur",
      "nicho": "izquierda",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Fundación Friedrich Ebert Chile",
      "nicho": "izquierda",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Resumen Concepción",
@@ -1304,7 +1172,7 @@
      "fuente": "Frente Amplio Chile",
      "nicho": "izquierda",
      "canal": "web",
-     "motivo": "error"
+     "motivo": "sin titulares"
     },
     {
      "fuente": "Revista Boxeadores",
@@ -1319,176 +1187,32 @@
      "motivo": "error"
     },
     {
-     "fuente": "Corporación ACLAS (Animalistas Coquimbo-La Serena)",
-     "nicho": "mascotas",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Movimiento Gremial UC",
-     "nicho": "jovenes",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Elisa Loncon",
-     "nicho": "pueblos",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Costa Humboldt",
-     "nicho": "ambientalismo",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Fundación Glaciares Chilenos",
-     "nicho": "ambientalismo",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "ONG Ecosistemas",
-     "nicho": "ambientalismo",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Redgol",
+     "fuente": "Francisca Zúñiga (tenis playa)",
      "nicho": "futbol",
      "canal": "instagram",
      "motivo": "error"
     },
     {
-     "fuente": "En Cancha",
+     "fuente": "Cristóbal Henríquez (ajedrez, gran maestro)",
      "nicho": "futbol",
      "canal": "instagram",
      "motivo": "error"
     },
     {
-     "fuente": "Sifup (Sindicato de Futbolistas Profesionales)",
+     "fuente": "Juan Cristóbal Guarello (periodista)",
      "nicho": "futbol",
      "canal": "instagram",
      "motivo": "error"
     },
     {
-     "fuente": "Al Aire Libre",
-     "nicho": "futbol",
+     "fuente": "TVenserio",
+     "nicho": "farandula",
      "canal": "instagram",
      "motivo": "error"
     },
     {
-     "fuente": "Dale Albo",
-     "nicho": "futbol",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "ESPN Chile",
-     "nicho": "futbol",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "TNT Sports Chile",
-     "nicho": "futbol",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Balong / El Podcast de Manoel (Manuel de Tezanos Pinto)",
-     "nicho": "futbol",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "PrensaFútbol",
-     "nicho": "futbol",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Los Fanáticos",
-     "nicho": "futbol",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Yasmani Acosta (lucha grecorromana)",
-     "nicho": "futbol",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Esteban Grimalt (vóleibol playa)",
-     "nicho": "futbol",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Makarena Pinto (gimnasia artística)",
-     "nicho": "futbol",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Chris Vorpahl (vóleibol)",
-     "nicho": "futbol",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "La Nota Deportiva (Iquique)",
-     "nicho": "futbol",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "ANJUF (Sindicato de Jugadoras de Fútbol Profesional, ex ANJUFF)",
-     "nicho": "futbol",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Martina Weil (atletismo)",
-     "nicho": "futbol",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Tomás González (gimnasia artística)",
-     "nicho": "futbol",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Tu Deporte Radio (TDR Conce)",
-     "nicho": "futbol",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Emilio Shea (rugby, Los Cóndores)",
-     "nicho": "futbol",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Manuela Urroz (hockey césped, capitana de las Diablas)",
-     "nicho": "futbol",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Revista Boxeadores",
-     "nicho": "futbol",
-     "canal": "instagram",
-     "motivo": "error"
-    },
-    {
-     "fuente": "Eduardo \"Nazareno\" Zuleta (boxeo, Copiapó)",
-     "nicho": "futbol",
+     "fuente": "Expertas en Nada",
+     "nicho": "farandula",
      "canal": "instagram",
      "motivo": "error"
     }
@@ -1555,619 +1279,6 @@
  },
  "narrativas": [
   {
-   "id": "9c744a27c2",
-   "nombre": "Navidad llenará de actividades las comunas de Los Ríos",
-   "resumen": "",
-   "busqueda": "navidad",
-   "marco": "humano",
-   "clasificado_por": "palabras",
-   "palabras": [
-    "navidad",
-    "plan",
-    "arbol",
-    "aguinaldo",
-    "regalos",
-    "aguinaldo navidad"
-   ],
-   "nichos": [
-    "derecha",
-    "farandula",
-    "fe",
-    "finanzas",
-    "hogar",
-    "humor",
-    "izquierda",
-    "jovenes",
-    "mascotas",
-    "regiones"
-   ],
-   "n_nichos": 10,
-   "nichos_mencion": [
-    "ambientalismo",
-    "derecha",
-    "farandula",
-    "fe",
-    "finanzas",
-    "futbol",
-    "hogar",
-    "humor",
-    "izquierda",
-    "jovenes",
-    "mascotas",
-    "regiones",
-    "salud",
-    "tecnologia"
-   ],
-   "nichos_previos": 0,
-   "busquedas": 53,
-   "busquedas_previas": 46,
-   "busquedas_viejas": false,
-   "intensidad": 257,
-   "intensidad_previa": 4,
-   "interacciones": 48053,
-   "interacciones_previas": 27191,
-   "vistas": 4828,
-   "canales": {
-    "web": 194,
-    "youtube": 16,
-    "instagram": 47
-   },
-   "cuentas": [
-    {
-     "fuente": "Netflix Latinoamérica",
-     "nicho": "farandula",
-     "interacciones": 10296,
-     "posts": 2,
-     "enlace": "https://www.instagram.com/p/DgtPfZ2n4DO/"
-    },
-    {
-     "fuente": "Radio Bío-Bío",
-     "nicho": "regiones",
-     "interacciones": 9015,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/p/Dgxv1fRjIPn/"
-    },
-    {
-     "fuente": "Princesa Alba",
-     "nicho": "jovenes",
-     "interacciones": 5811,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/reel/Dgpu_jARYSe/"
-    },
-    {
-     "fuente": "Coyhaique Posting",
-     "nicho": "humor",
-     "interacciones": 4744,
-     "posts": 5,
-     "enlace": "https://www.instagram.com/reel/DglnPsXN0Kx/"
-    }
-   ],
-   "fuentes": 100,
-   "lista_fuentes": [
-    "24 Horas",
-    "Antofagasta TV",
-    "Arzobispado de Santiago",
-    "Banco Estado",
-    "Bloomberg Línea",
-    "Buin Zoo",
-    "Canal 13",
-    "Canal 2 San Antonio",
-    "Canal 9 Biobío Televisión",
-    "Caritas Chile",
-    "Chilevisión",
-    "Chocale",
-    "Club de Perros y Gatos",
-    "Comedy Central Latinoamérica",
-    "Conferencia Episcopal de Chile",
-    "Contivisión Maule",
-    "Coyhaique Posting",
-    "Cámara Nacional de Comercio",
-    "Deportes Concepción",
-    "Deportes Puerto Montt",
-    "Diario Chañarcillo",
-    "Diario Concepción",
-    "Diario El Centro Talca",
-    "Diario El Ovallino",
-    "Diario Financiero",
-    "Diario Talca",
-    "Edición Cero Iquique",
-    "El Ciudadano",
-    "El Desconcierto",
-    "El Divisadero",
-    "El Día La Serena",
-    "El Dínamo",
-    "El Longino",
-    "El Morrocotudo",
-    "El Observador Quillota",
-    "El Pingüino",
-    "El Rancagüino",
-    "El Tipógrafo",
-    "Emol Economía",
-    "FECH",
-    "FayerWayer",
-    "Fonasa",
-    "Fundación Diabetes Juvenil",
-    "Fundación Vida de Gatos",
-    "Fundación para el Progreso",
-    "G5noticias",
-    "ITV Patagonia",
-    "Iglesia de Jesucristo de los Santos de los Últimos Días Chile",
-    "La Discusión Chillán",
-    "La Prensa Austral",
-    "La Tribuna Los Ángeles",
-    "Ladera Sur",
-    "Mega",
-    "Meganoticias",
-    "Ministerio de Economía",
-    "Ministerio de Vivienda",
-    "Netflix Latinoamérica",
-    "Obispado de Chillán",
-    "Obispado de Talca",
-    "Pamela Leiva",
-    "Pauta",
-    "Pontificia Universidad Católica",
-    "Princesa Alba",
-    "Publimetro",
-    "Pulso (La Tercera)",
-    "Página 7",
-    "Radio Activa",
-    "Radio Agricultura",
-    "Radio Bío-Bío",
-    "Radio Carolina",
-    "Radio Concierto",
-    "Radio Cooperativa Regiones",
-    "Radio El Conquistador",
-    "Radio Futuro",
-    "Radio Madero Iquique",
-    "Radio Polar Noticias",
-    "Radio Polar Punta Arenas",
-    "Radio Sago Osorno",
-    "Radio Santa María Aysén",
-    "Rankia Chile",
-    "Recetas Gourmet (Revista)",
-    "Revista Mensaje (jesuitas)",
-    "Revista Paula",
-    "Rockaxis",
-    "Sabes.cl",
-    "Sociedad Protectora de Animales Benjamín Vicuña Mackenna",
-    "Soy Antofagasta",
-    "Soy Chile (red regional)",
-    "Soy Puerto Montt",
-    "Soy Valparaíso",
-    "T13",
-    "TVN",
-    "TVU Concepción",
-    "Techo Chile",
-    "Timeline Antofagasta",
-    "Universidad Adolfo Ibáñez",
-    "Universidad Católica del Norte",
-    "Universidad de Chile (club)",
-    "Universidad de Concepción",
-    "WWF Chile"
-   ],
-   "confianza": "Alta",
-   "cuadrante": "trascendio",
-   "cuadrante_previo": "busca",
-   "entrada": "farandula",
-   "recorrido": [
-    {
-     "nicho": "farandula",
-     "fecha": "2026-12-05"
-    },
-    {
-     "nicho": "finanzas",
-     "fecha": "2026-12-05"
-    },
-    {
-     "nicho": "humor",
-     "fecha": "2026-12-05"
-    },
-    {
-     "nicho": "izquierda",
-     "fecha": "2026-12-05"
-    },
-    {
-     "nicho": "mascotas",
-     "fecha": "2026-12-05"
-    },
-    {
-     "nicho": "regiones",
-     "fecha": "2026-12-05"
-    },
-    {
-     "nicho": "derecha",
-     "fecha": "2026-12-06"
-    },
-    {
-     "nicho": "fe",
-     "fecha": "2026-12-06"
-    },
-    {
-     "nicho": "hogar",
-     "fecha": "2026-12-06"
-    },
-    {
-     "nicho": "jovenes",
-     "fecha": "2026-12-07"
-    }
-   ],
-   "nueva": false,
-   "tendencia": "Sube",
-   "regiones": {
-    "Atacama": 93,
-    "La Araucanía": 80,
-    "Metropolitana": 95,
-    "Antofagasta": 86,
-    "Arica y Parinacota": 71,
-    "Coquimbo": 100,
-    "Magallanes": 93,
-    "Tarapacá": 85,
-    "Valparaíso": 90,
-    "Los Ríos": 91,
-    "Biobío": 97,
-    "O'Higgins": 92,
-    "Maule": 93,
-    "Los Lagos": 90,
-    "Aysén": 80
-   },
-   "medios_regionales": {
-    "Magallanes": 19,
-    "Ñuble": 6,
-    "Metropolitana": 8,
-    "Tarapacá": 3,
-    "Antofagasta": 7,
-    "Valparaíso": 17,
-    "O'Higgins": 6,
-    "Biobío": 15,
-    "Maule": 8,
-    "Arica y Parinacota": 10,
-    "Coquimbo": 10,
-    "Atacama": 1,
-    "Los Lagos": 5,
-    "Aysén": 14
-   },
-   "titulares": [
-    {
-     "titulo": "Porvenir inicia este viernes sus celebraciones navideñas con encendido del árbol de Edelmag",
-     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPal9ndHBTTUxxSTBqMmcwMnVlV2tVclVEeXNaSFZvTUs2MmZJVE1aR1dwa016NXd5SHNUM2NKRTg1UzRJMTlQdjR3UzJXRzdfMWVsVE8tTDJxeVhxdmVMQU9pMV85a012Wkl2cXhkQm9RY21YZGVvYzdwTzJoQ1lLTGwtLXNicXM4djVuTFNHdmZaUUc2ZkhYa3hnYlVpbUlLRzdYdTFWRnZsNERWdloyUUI2MDMzU0htSVV1NHlqREtDbUpacnRXLUxvYWVVemhZTFVHUHFFOWplVHJaaHd4UVNRTjI?oc=5",
-     "fuente": "ITV Patagonia",
-     "nicho": "farandula",
-     "fecha": "2026-12-11",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Ballet Clásico de San Petersburgo llega esta noche con un clásico de Navidad: “El Cascanueces”",
-     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLS1rYWY1S2h1SF8zcXRhYTdUMzVuWnJkdW9fRUx0RU5zQW9EdUJCSWU4bFRnRTg0N1VSdlE5UG8tNEpoYzZibW9seGtOTnNTcUVmam9tdy01QWZVSjRodm1KYXJPRjlFSGdqSmR6VjFVcWIyLWdCclZrRzhiTlhmV2R5Sk9SX25ZTjA4TU9DOG9ySTZDZHQ1MkZIU3FyVERKby0wRTVFN1hSZHI2QVpkcFVxeEdOdw?oc=5",
-     "fuente": "La Discusión Chillán",
-     "nicho": "regiones",
-     "fecha": "2026-12-11",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Premiere Teatro presenta \"Los duendes y un regalo para Santa\", una alternativa cultural para disfrutar en familia la Navidad",
-     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeDV3SWZRWVlIZ1c1MlM0TVVrVlN5a0ktWXZGcjRaZVlMcFFiS1B5Q19GVWhONWc5LXB2V0o5VjE0RzREU2FsZG40Rm0xMG8xWERTWXBkWVY5WlBsVjVMRkhOTUdGby1UT0szZVFkaWpRcFNseXR6MmNaaGtMdGExZVBRTlZvUUk1V2N3NWFNUDBkMVRsM1ZHN1F0UG1saWNaN01YbVZ0S1YyQzdPYUo1UVM1ampfdXMzY3p3cmhoOTNDdTMzUmVFZDRzUkc3c2dJbUpsdFhva0F6NHd3ZzlfcTY3eDF3MHlmQzlla1JZSUFKbHBYQ3FJNFI5ajhSdw?oc=5",
-     "fuente": "El Ciudadano",
-     "nicho": "izquierda",
-     "fecha": "2026-12-11",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Movimiento de profesionales católicos invita a concierto de navidad.",
-     "enlace": "https://diocesisdechillan.cl/movimiento-de-profesionales-catolicos-invita-a-concierto-de-navidad/",
-     "fuente": "Obispado de Chillán",
-     "nicho": "fe",
-     "fecha": "2026-12-10",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Avance en efectivo de Scotiabank en Navidad: ¿conviene más que pagar en cuotas sin interés?",
-     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbzFkbmFRWEVtTVVUZThJeDFvY21ZbWdwdFZhUjlrSUh6YmktSXdRUmNSSDNGRGFJLUw3aVhKSVJqS2ZxbGl2U0I1VjVIZEpudUQzc1FpN0lpd21wdjdCQU5aY0pJeG9mVVMtZmFKeDlzamUzWmJCTWZTaGY1V1lqWXp2b051VjR1ZllTYzlqQVdFS21Kb2lxTmgzVTFHckdITmloX0UzQVg?oc=5",
-     "fuente": "Rankia Chile",
-     "nicho": "finanzas",
-     "fecha": "2026-12-10",
-     "canal": "web",
-     "interacciones": null
-    }
-   ]
-  },
-  {
-   "id": "bacb066918",
-   "nombre": "¿Habrá racionamiento de agua potable?: autoridades detallan lo que…",
-   "resumen": "",
-   "busqueda": "agua",
-   "marco": "seguridad",
-   "clasificado_por": "palabras",
-   "palabras": [
-    "agua",
-    "rio",
-    "mapocho",
-    "potable",
-    "agua potable",
-    "bronces"
-   ],
-   "nichos": [
-    "ambientalismo",
-    "derecha",
-    "farandula",
-    "finanzas",
-    "futbol",
-    "izquierda",
-    "jovenes",
-    "regiones",
-    "tecnologia"
-   ],
-   "n_nichos": 9,
-   "nichos_mencion": [
-    "ambientalismo",
-    "derecha",
-    "farandula",
-    "finanzas",
-    "futbol",
-    "hogar",
-    "humor",
-    "izquierda",
-    "jovenes",
-    "mascotas",
-    "regiones",
-    "tecnologia"
-   ],
-   "nichos_previos": 0,
-   "busquedas": 84,
-   "busquedas_previas": 88,
-   "busquedas_viejas": false,
-   "intensidad": 205,
-   "intensidad_previa": 4,
-   "interacciones": 17564,
-   "interacciones_previas": 0,
-   "vistas": 2914,
-   "canales": {
-    "web": 171,
-    "instagram": 25,
-    "youtube": 9
-   },
-   "cuentas": [
-    {
-     "fuente": "Radio Bío-Bío",
-     "nicho": "regiones",
-     "interacciones": 6272,
-     "posts": 2,
-     "enlace": "https://www.instagram.com/reel/DgyOwK8NwVZ/"
-    },
-    {
-     "fuente": "Ladera Sur",
-     "nicho": "ambientalismo",
-     "interacciones": 2235,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/p/DgxokYikXY2/"
-    },
-    {
-     "fuente": "The Clinic",
-     "nicho": "humor",
-     "interacciones": 1982,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/p/DgnAv9pIy1N/"
-    },
-    {
-     "fuente": "Modatima",
-     "nicho": "ambientalismo",
-     "interacciones": 1941,
-     "posts": 2,
-     "enlace": "https://www.instagram.com/reel/DgxiajgxuSH/"
-    }
-   ],
-   "fuentes": 80,
-   "lista_fuentes": [
-    "24 Horas",
-    "ADN Radio",
-    "Agrimundo",
-    "Antofagasta TV",
-    "Bloomberg Línea",
-    "CONAF Fauna",
-    "Canal 2 San Antonio",
-    "Canal 9 Biobío Televisión",
-    "Centro de Investigación en Ecosistemas de la Patagonia",
-    "Chilevisión",
-    "Chocale",
-    "Cobresal",
-    "Comisión para el Mercado Financiero",
-    "Deportes Antofagasta",
-    "Diario El Centro Talca",
-    "Diario El Ovallino",
-    "Diario Financiero",
-    "Diario Talca",
-    "ESPN Chile",
-    "El Ciudadano",
-    "El Desconcierto",
-    "El Divisadero",
-    "El Día La Serena",
-    "El Dínamo",
-    "El Líbero",
-    "El Morrocotudo",
-    "El Rancagüino",
-    "El Tipógrafo",
-    "Emol Economía",
-    "En Cancha",
-    "Fundación Basura",
-    "Fundación Terram",
-    "G5noticias",
-    "ITV Patagonia",
-    "La Cuarta",
-    "La Discusión Chillán",
-    "La Prensa Austral",
-    "La Tribuna Los Ángeles",
-    "Ladera Sur",
-    "Mega",
-    "Meganoticias",
-    "Modatima",
-    "Mongabay Latam",
-    "OLCA",
-    "ONG Ecosistemas",
-    "Primera B de Chile",
-    "Publimetro",
-    "Pulso (La Tercera)",
-    "Página 7",
-    "Radio Agricultura",
-    "Radio Bío-Bío",
-    "Radio Concierto",
-    "Radio Cooperativa Regiones",
-    "Radio El Conquistador",
-    "Radio Futuro",
-    "Radio Infinita",
-    "Radio Madero Iquique",
-    "Radio Polar Punta Arenas",
-    "Radio Rock & Pop",
-    "Radio Sago Osorno",
-    "Radio Santa María Aysén",
-    "Radio Universidad de Chile",
-    "Reporte Minero",
-    "Resumen Chile",
-    "Revista Capital",
-    "Revista Nueva Minería y Energía",
-    "Sabes.cl",
-    "Soy Antofagasta",
-    "Soy Chile (red regional)",
-    "Soy Puerto Montt",
-    "Soy Valparaíso",
-    "Superintendencia del Medio Ambiente",
-    "T13",
-    "TVN",
-    "TVU Concepción",
-    "The Clinic",
-    "Tribunal Ambiental de Santiago",
-    "Universidad de Chile",
-    "Universidad de Concepción",
-    "Universidad de Valparaíso"
-   ],
-   "confianza": "Alta",
-   "cuadrante": "trascendio",
-   "cuadrante_previo": "busca",
-   "entrada": "farandula",
-   "recorrido": [
-    {
-     "nicho": "ambientalismo",
-     "fecha": "2026-12-05"
-    },
-    {
-     "nicho": "derecha",
-     "fecha": "2026-12-05"
-    },
-    {
-     "nicho": "farandula",
-     "fecha": "2026-12-05"
-    },
-    {
-     "nicho": "regiones",
-     "fecha": "2026-12-05"
-    },
-    {
-     "nicho": "futbol",
-     "fecha": "2026-12-06"
-    },
-    {
-     "nicho": "izquierda",
-     "fecha": "2026-12-06"
-    },
-    {
-     "nicho": "jovenes",
-     "fecha": "2026-12-06"
-    },
-    {
-     "nicho": "finanzas",
-     "fecha": "2026-12-07"
-    },
-    {
-     "nicho": "tecnologia",
-     "fecha": "2026-12-07"
-    }
-   ],
-   "nueva": false,
-   "tendencia": "Sube",
-   "regiones": {
-    "Atacama": 96,
-    "La Araucanía": 81,
-    "Metropolitana": 69,
-    "Antofagasta": 74,
-    "Arica y Parinacota": 100,
-    "Coquimbo": 85,
-    "Magallanes": 59,
-    "Tarapacá": 75,
-    "Valparaíso": 74,
-    "Los Ríos": 79,
-    "Biobío": 77,
-    "O'Higgins": 77,
-    "Maule": 81,
-    "Los Lagos": 86,
-    "Aysén": 82
-   },
-   "medios_regionales": {
-    "Aysén": 10,
-    "Magallanes": 8,
-    "Biobío": 9,
-    "Coquimbo": 3,
-    "Valparaíso": 6,
-    "Maule": 3,
-    "Ñuble": 8,
-    "Antofagasta": 5,
-    "Metropolitana": 2,
-    "O'Higgins": 2,
-    "Atacama": 1,
-    "Arica y Parinacota": 1,
-    "Los Lagos": 2,
-    "Tarapacá": 1
-   },
-   "titulares": [
-    {
-     "titulo": "Muere Don McLean, el cantautor que convirtió \"American Pie\" en un himno de la música estadounidense",
-     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbGJWMUpxd0EyVnE4cWNuaEE2TGotTVBOUVROOTBMbVBlczZHUnVJbS1IY200VXo0M3MyV1E0eEJmdV9wbkgyUjM3UElkTFVaaEZ3NEdjN25sR2FBRGxwTXBJcGM3eEp2ZnoyaFJXVGNncjVxU2FHVWJ0amQzc0hFWFhFRXdKc3lzdHBNT3lCOThyUHZad3Ixb1Nac3c3UF9aRVlFUGdPZVppdU1IQWhVOFFMWndqVUdPZ2IxcElQTmo4RXJqMVBKeDlR0gHPAUFVX3lxTE91N2g3ZXpGMXNaZkdubkVFeVhJaFRidWNNZlhveXRVSGVpeVNldGhrbWpnUUNubElCMDB6TjRQS09vSGxXZDZOUGZ4bkpEbXBJRVdBSzNmNzRYSEpycWxFOEMtazBDRDlnczNXQldUbXlSY0lWcmlkUmV0NDZaV3Q3VnBfWTZqMFQtMWxieHlONExWTWlVU3V4ZTlQOFFUU0dJX0Rab3ZnZWF0WDVVaGFhRmR3cGkyQ0R2NFJHYjV0V09OM3c2QTUwMFlyTk5uRQ?oc=5",
-     "fuente": "Radio Concierto",
-     "nicho": "farandula",
-     "fecha": "2026-12-11",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "#Actualidad | El cantautor estadounidense Don McLean, reconocido mundialmente por interpretar “American Pie”, falleció este jueves 10 de diciembre a los 81 años, en California.",
-     "enlace": "https://www.instagram.com/p/DgylMNEDD9e/",
-     "fuente": "Radio Agricultura",
-     "nicho": "derecha",
-     "fecha": "2026-12-11",
-     "canal": "instagram",
-     "interacciones": 56
-    },
-    {
-     "titulo": "Inversión de $3.350 millones: Inauguran en Quirihue tranque de agua cruda",
-     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcmVSSlZfVWxCMjVGTnNZLU9sSy1lcFQtQU5QakdkMzlVQjJuVmVBTGE1OHU0azRCRTVyMHpUWkp5TFRGRU8yZmRIdUpsQUJVeHdwM0lBaEVKa1RveE5wQ29CbzhyTjc5dFh2SldNV3I3dXRqNXV2Qm0zYkZSMjhzWWdfa21INkNWNGVYejJIV3lIbF9ydUNYUkZybw?oc=5",
-     "fuente": "La Discusión Chillán",
-     "nicho": "regiones",
-     "fecha": "2026-12-11",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Brasil advierte represalias a UE si bloquea venta de níquel de Anglo American a MMG",
-     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUnRwQkpMR3ZyNzg0d2ZiclAzTjBmTFoxaGsyZlp5OHRMWVBsbXJPQmM4dDN2VWR5cjRzWjAzaEZNbmFwSnBKbGVtdDVESnhoY0hfNTBqZG1Hd19zeTQ2Zk9MUzItdV92NXlvYVVTOURLUlhfYUFlWll0eHFsUEdGQmdWT2s0aVVrOUZSc1V4dE9jaHJIM2xIMk54VVdsNkZPUWcwYm5semh3QzNQaG9pWmJ2S3ZKWk1jMGc?oc=5",
-     "fuente": "Reporte Minero",
-     "nicho": "tecnologia",
-     "fecha": "2026-12-10",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "⛏️ El fin de las descargas de aguas mineras con altas concentraciones de manganeso desde Los Bronces al río San Francisco, afluente del Mapocho, no ha despejado todas las preocupaciones de la ciudadanía y las autoridades",
-     "enlace": "https://www.instagram.com/p/Dgv1Or_jdeM/",
-     "fuente": "Diario Financiero",
-     "nicho": "finanzas",
-     "fecha": "2026-12-10",
-     "canal": "instagram",
-     "interacciones": 92
-    }
-   ]
-  },
-  {
    "id": "a2631a8b5d",
    "nombre": "La lección polaca sobre la protección de la vida",
    "resumen": "",
@@ -2183,6 +1294,7 @@
     "toda vida"
    ],
    "nichos": [
+    "ambientalismo",
     "derecha",
     "farandula",
     "fe",
@@ -2195,7 +1307,7 @@
     "regiones",
     "tecnologia"
    ],
-   "n_nichos": 11,
+   "n_nichos": 12,
    "nichos_mencion": [
     "ambientalismo",
     "derecha",
@@ -2212,17 +1324,17 @@
     "tecnologia"
    ],
    "nichos_previos": 0,
-   "busquedas": 12,
-   "busquedas_previas": 13,
+   "busquedas": 73,
+   "busquedas_previas": 77,
    "busquedas_viejas": false,
-   "intensidad": 124,
+   "intensidad": 132,
    "intensidad_previa": 0,
-   "interacciones": 79449,
+   "interacciones": 81984,
    "interacciones_previas": 0,
-   "vistas": 7863,
+   "vistas": 6351,
    "canales": {
-    "web": 84,
-    "instagram": 36,
+    "web": 88,
+    "instagram": 40,
     "youtube": 4
    },
    "cuentas": [
@@ -2255,7 +1367,7 @@
      "enlace": "https://www.instagram.com/p/Dgu67zoiIxR/"
     }
    ],
-   "fuentes": 74,
+   "fuentes": 76,
    "lista_fuentes": [
     "24 Horas",
     "ACERA Energías Renovables",
@@ -2285,6 +1397,7 @@
     "El Rancagüino",
     "Everton de Viña del Mar",
     "Fundación Ayuda Callejeros",
+    "Fundación Terram",
     "Fundación Vida de Gatos",
     "G5noticias",
     "Hogar de Cristo",
@@ -2314,6 +1427,7 @@
     "Radio Polar Noticias",
     "Radio Pudahuel",
     "Radio Rock & Pop",
+    "Radio Sago Osorno",
     "RedSalud",
     "Reporte Minero",
     "Rockaxis",
@@ -2333,10 +1447,14 @@
     "WWF Chile"
    ],
    "confianza": "Alta",
-   "cuadrante": "conversa",
+   "cuadrante": "trascendio",
    "cuadrante_previo": null,
    "entrada": "farandula",
    "recorrido": [
+    {
+     "nicho": "ambientalismo",
+     "fecha": "2026-12-05"
+    },
     {
      "nicho": "farandula",
      "fecha": "2026-12-05"
@@ -2386,27 +1504,27 @@
    "tendencia": "Nueva",
    "regiones": {
     "Atacama": 100,
-    "La Araucanía": 83,
-    "Metropolitana": 90,
-    "Antofagasta": 91,
-    "Arica y Parinacota": 76,
-    "Coquimbo": 85,
-    "Magallanes": 86,
-    "Tarapacá": 90,
-    "Valparaíso": 90,
+    "La Araucanía": 81,
+    "Metropolitana": 87,
+    "Antofagasta": 94,
+    "Arica y Parinacota": 98,
+    "Coquimbo": 92,
+    "Magallanes": 84,
+    "Tarapacá": 89,
+    "Valparaíso": 92,
     "Los Ríos": 85,
-    "Biobío": 90,
-    "O'Higgins": 75,
-    "Maule": 82,
-    "Los Lagos": 83,
-    "Aysén": 77
+    "Biobío": 88,
+    "O'Higgins": 82,
+    "Maule": 86,
+    "Los Lagos": 74,
+    "Aysén": 78
    },
    "medios_regionales": {
+    "Los Lagos": 2,
     "La Araucanía": 1,
     "Metropolitana": 7,
     "Valparaíso": 5,
-    "Biobío": 11,
-    "Los Lagos": 1,
+    "Biobío": 13,
     "Magallanes": 5,
     "Maule": 2,
     "Antofagasta": 3,
@@ -2426,6 +1544,33 @@
      "interacciones": null
     },
     {
+     "titulo": "[Cooperativa Ciencia] La vida secreta del huiro gigante, al descubierto gracias a estudio chileno",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbUUxdXJFTzJTbkdLQzRQc3p0bkhhWkVMMXE4RjlMaUdsMHpsS2NJdU9KRVM1VVA5bmVnMkNyd2NCczZtZ1B1OXBDYWs0MTlabHZpaVgxQkRKakUzZkJTcUVMcWp2SkdtQnVZUWlVREpyekZUbjlUYkJ4UjFlMEVUcVpNVmN2N2VnZDdxbFUwd3RDdXJDZXBJM2tsOGwwTXhNRDBqdXEyUDlUQkt5X3AwOVZyUzFTUnU2?oc=5",
+     "fuente": "Fundación Terram",
+     "nicho": "ambientalismo",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Quién es el CEO de Anthropic: datos y vida de Dario Amodei, la persona más influyente del 2026, según TIME",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUURHVkFZbU8tcEROSnZ2YkVpUWxuTHZYdFdPUGdZVk5ISl9xMzhnR0J6eDV2QmF3dHY0M0gtZEdSS0I1S3JRQ1ZUTEpES2lrenRDV29CUkdBRmxSTGtiMkN0OGRmNU5MTUxVVkJvZnRqckRtNV9ueU1jd0lscTU4T3ljWklDbmRUQmJVM3JoaUFmdGJRdm1tSUlLZkxsWWFSQV9GMEM4TWdJa0pwYmItVy1oYi0tX3pOeVQ5NlBPNDJPQ21jSkh4NHRkNVdrZzlubGhPSUlwdTI4X3hHdmRMTWRyQkXSAfgBQVVfeXFMT1Z1M2M2YmFxWUVoeGhReVFDcFFWUkRoekZmODEwZzdxd2t2eTJ1RUZEOFNKNUJudnlfd1lETm9COE9FWkdVMGN2VE1CR21GaTJpSy1vM3FRMVFaOVZRY1U2VDlNUEgzbmNVVnFjYU4xSnBueURuWWdXWnY5NnkzaHcxSGRBdldXUHhob3pub0N0V3lQby1zYm8tNHg4OXJXY0xLS25EcnREc3dURDlBcHlzbXkyZDMtcXVEaTNQRkp1dURCczc5Ym80bTlwSlBXSHpjQWhGd0lCcnpqOEpwYUsybXhCbjE4WW5KZzRaUFNJYzkyd216ZlU?oc=5",
+     "fuente": "Bloomberg Línea",
+     "nicho": "finanzas",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Faltan 90 días para el \"cambio radical en la calidad de vida\" de los chilenos",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY3BNY3JGakM1WlVDcVJLTzMtcmFIZ1VpVzVMNlNSMUpkQ1BWTmlwVnBMMzlrWW9SNlpNLXZWb1JQN0NOSlRVMzFjcVlmUFBGOFEwc1FtUjhNN1pJa3A4STVCbkxSRzZMSEtVZHQ5bDA4SFdZYm8waV9tZTl2R01TUGZLOHgzbFhOYmRxZWxabVJ0NEpyWXJIdlptZWw5UmxpbTFZX2dDbm5RSGk1RWxZQVpaLWFfQzYzazRMSzQtTDl4V0c3Z2NucXRzNlphbDA0VW05Y2thY0dJOHJNdnNj0gGMAUFVX3lxTE95MC1uRnZFSU1hbjBzQnU0dXhmNEQ5V1JubFlFTXFSUU81QkxLaHFLVlhlbGZzaVdiV1dOTXpFMkYxcnpJOWNYV3puT3ZBSTlldnZPcE1xTk4wTWRzRDBEVkpIdkltaE1qRHB5clBxVE5GU3NhWHYzUUcweUZyazRfazJvUms3V0xkZUFL?oc=5",
+     "fuente": "Radio Cooperativa Regiones",
+     "nicho": "regiones",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
      "titulo": "🤍💚 ¡Bienvenido al Albiverde!",
      "enlace": "https://www.instagram.com/p/Dgv102fsOLI/",
      "fuente": "Deportes Temuco",
@@ -2433,31 +1578,326 @@
      "fecha": "2026-12-10",
      "canal": "instagram",
      "interacciones": 1136
+    }
+   ]
+  },
+  {
+   "id": "eec273ace5",
+   "nombre": "Navidad llenará de actividades las comunas de Los Ríos",
+   "resumen": "",
+   "busqueda": "navidad",
+   "marco": "humano",
+   "clasificado_por": "palabras",
+   "palabras": [
+    "navidad",
+    "plan",
+    "regalos",
+    "aguinaldo",
+    "aguinaldo navidad",
+    "navidad segura"
+   ],
+   "nichos": [
+    "farandula",
+    "fe",
+    "finanzas",
+    "hogar",
+    "humor",
+    "izquierda",
+    "jovenes",
+    "mascotas",
+    "regiones",
+    "tecnologia"
+   ],
+   "n_nichos": 10,
+   "nichos_mencion": [
+    "ambientalismo",
+    "derecha",
+    "farandula",
+    "fe",
+    "finanzas",
+    "futbol",
+    "hogar",
+    "humor",
+    "izquierda",
+    "jovenes",
+    "mascotas",
+    "regiones",
+    "salud",
+    "tecnologia"
+   ],
+   "nichos_previos": 0,
+   "busquedas": 54,
+   "busquedas_previas": 46,
+   "busquedas_viejas": false,
+   "intensidad": 259,
+   "intensidad_previa": 2,
+   "interacciones": 133665,
+   "interacciones_previas": 27191,
+   "vistas": 3975,
+   "canales": {
+    "web": 203,
+    "youtube": 13,
+    "instagram": 43
+   },
+   "cuentas": [
+    {
+     "fuente": "Juan Pablo López",
+     "nicho": "humor",
+     "interacciones": 82678,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/DgxPngSNagT/"
     },
     {
-     "titulo": "Taller \"Enfoca tu propósito para mejorar tu vida y tu carrera\"",
-     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQclM4MTNDc2MxbHgyeFQtaWFVSHZSSklYWWx6UTJySjhEY0UyZV9rMFFQNjlEUGpzak9tY2V1NzFRWWVMYUh0MFZEbFFYcE10aXNNcXpoSGhfQ1hVZUdpS2J2NWdfWHpOZHhMTVZBMFJCQUlzLVhIT2F4OTRPM0NYSE5fUjZrOGhCVER2TzEzZWRRNWI1TDJz?oc=5",
-     "fuente": "Universidad de Chile",
-     "nicho": "jovenes",
-     "fecha": "2026-12-10",
-     "canal": "web",
-     "interacciones": null
+     "fuente": "Fundación Ayuda Callejeros",
+     "nicho": "mascotas",
+     "interacciones": 15045,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/DgtJLeZtwW2/"
     },
     {
-     "titulo": "Baterías de segunda vida podrían rescatar la energía solar que hoy se desperdicia",
-     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOHN1ZDQtVXhLakxlUGJja09kemdDeENzS2F1M01DTUlld0tSMlRNWC1UTGhsS0FmTURFS2pydENMaW1BZUhDS0lGbGtZb25Lb3R2TEZEb3d0WWhUVTNyNkU1OTRxZHJQdmdMOXZOOTFQNVZBX2dhU3h2WHFVb1d2dGlMUld1bVNTQ25EN1lweHEwWmRwLWNCbXIzeEJmYTdHNmZRcTUxTWlSeWppMi00clJNN0tfQQ?oc=5",
-     "fuente": "G5noticias",
+     "fuente": "Radio Bío-Bío",
      "nicho": "regiones",
-     "fecha": "2026-12-10",
+     "interacciones": 9015,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/Dgxv1fRjIPn/"
+    },
+    {
+     "fuente": "Netflix Latinoamérica",
+     "nicho": "farandula",
+     "interacciones": 6449,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DgtPfZ2n4DO/"
+    }
+   ],
+   "fuentes": 102,
+   "lista_fuentes": [
+    "24 Horas",
+    "Antofagasta TV",
+    "Arzobispado de Santiago",
+    "Banco Estado",
+    "Bloomberg Línea",
+    "Buin Zoo",
+    "Canal 13",
+    "Canal 9 Biobío Televisión",
+    "Caritas Chile",
+    "Chilevisión",
+    "Chocale",
+    "Club de Perros y Gatos",
+    "Comedy Central Latinoamérica",
+    "Conferencia Episcopal de Chile",
+    "Contivisión Maule",
+    "Coyhaique Posting",
+    "Cámara Nacional de Comercio",
+    "Deportes Concepción",
+    "Diario Chañarcillo",
+    "Diario Concepción",
+    "Diario El Centro Talca",
+    "Diario El Ovallino",
+    "Diario Financiero",
+    "Diario Talca",
+    "ESPN Chile",
+    "El Ciudadano",
+    "El Desconcierto",
+    "El Divisadero",
+    "El Día La Serena",
+    "El Dínamo",
+    "El Longino",
+    "El Morrocotudo",
+    "El Observador Quillota",
+    "El Pingüino",
+    "El Rancagüino",
+    "El Tipógrafo",
+    "Emol Economía",
+    "FECH",
+    "FayerWayer",
+    "Fonasa",
+    "Fundación Ayuda Callejeros",
+    "Fundación Diabetes Juvenil",
+    "Fundación Vida de Gatos",
+    "G5noticias",
+    "Hermann Heim",
+    "ITV Patagonia",
+    "Iglesia de Jesucristo de los Santos de los Últimos Días Chile",
+    "Juan Pablo López",
+    "La Discusión Chillán",
+    "La Prensa Austral",
+    "La Tribuna Los Ángeles",
+    "Ladera Sur",
+    "Mega",
+    "Meganoticias",
+    "Ministerio de Economía",
+    "Ministerio de Vivienda",
+    "Netflix Latinoamérica",
+    "Obispado de Chillán",
+    "Obispado de Talca",
+    "Pauta",
+    "Pontificia Universidad Católica",
+    "Princesa Alba",
+    "Publimetro",
+    "Pulso (La Tercera)",
+    "Página 7",
+    "Radio Activa",
+    "Radio Agricultura",
+    "Radio Bío-Bío",
+    "Radio Carolina",
+    "Radio Concierto",
+    "Radio Cooperativa Regiones",
+    "Radio El Conquistador",
+    "Radio Futuro",
+    "Radio Madero Iquique",
+    "Radio Polar Noticias",
+    "Radio Polar Punta Arenas",
+    "Radio Sago Osorno",
+    "Radio Santa María Aysén",
+    "Rankia Chile",
+    "Recetas Gourmet (Revista)",
+    "Reporte Minero",
+    "Revista Mensaje (jesuitas)",
+    "Revista Nueva Minería y Energía",
+    "Revista Paula",
+    "Rockaxis",
+    "Sabes.cl",
+    "Sociedad Protectora de Animales Benjamín Vicuña Mackenna",
+    "Soy Antofagasta",
+    "Soy Chile (red regional)",
+    "Soy Puerto Montt",
+    "Soy Valparaíso",
+    "T13",
+    "TVN",
+    "TVU Concepción",
+    "Techo Chile",
+    "The Clinic",
+    "Timeline Antofagasta",
+    "Universidad Adolfo Ibáñez",
+    "Universidad Católica del Norte",
+    "Universidad de Chile (club)",
+    "Universidad de Concepción",
+    "WWF Chile"
+   ],
+   "confianza": "Alta",
+   "cuadrante": "trascendio",
+   "cuadrante_previo": "busca",
+   "entrada": "farandula",
+   "recorrido": [
+    {
+     "nicho": "farandula",
+     "fecha": "2026-12-05"
+    },
+    {
+     "nicho": "finanzas",
+     "fecha": "2026-12-05"
+    },
+    {
+     "nicho": "humor",
+     "fecha": "2026-12-05"
+    },
+    {
+     "nicho": "mascotas",
+     "fecha": "2026-12-05"
+    },
+    {
+     "nicho": "regiones",
+     "fecha": "2026-12-05"
+    },
+    {
+     "nicho": "fe",
+     "fecha": "2026-12-06"
+    },
+    {
+     "nicho": "hogar",
+     "fecha": "2026-12-06"
+    },
+    {
+     "nicho": "izquierda",
+     "fecha": "2026-12-07"
+    },
+    {
+     "nicho": "jovenes",
+     "fecha": "2026-12-07"
+    },
+    {
+     "nicho": "tecnologia",
+     "fecha": "2026-12-09"
+    }
+   ],
+   "nueva": false,
+   "tendencia": "Sube",
+   "regiones": {
+    "Atacama": 93,
+    "La Araucanía": 87,
+    "Metropolitana": 100,
+    "Antofagasta": 88,
+    "Arica y Parinacota": 71,
+    "Coquimbo": 95,
+    "Magallanes": 95,
+    "Tarapacá": 85,
+    "Valparaíso": 91,
+    "Los Ríos": 93,
+    "Biobío": 98,
+    "O'Higgins": 95,
+    "Maule": 96,
+    "Los Lagos": 92,
+    "Aysén": 80
+   },
+   "medios_regionales": {
+    "Magallanes": 18,
+    "Ñuble": 4,
+    "Arica y Parinacota": 10,
+    "Metropolitana": 8,
+    "Biobío": 15,
+    "Antofagasta": 7,
+    "Valparaíso": 14,
+    "O'Higgins": 6,
+    "Maule": 8,
+    "Tarapacá": 2,
+    "Atacama": 1,
+    "Coquimbo": 8,
+    "Los Lagos": 5,
+    "Aysén": 10
+   },
+   "titulares": [
+    {
+     "titulo": "Navidad en Punta Arenas: opciones de regalos y ofertas para las compras de última hora en Zona Franca",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQWNwTEFTRXN5TEQzRGpiNHB5SjZVTjcyQ3NvYjNubDdtSmNicmFrWTlzY3gyYXVkUDNzZ2FDRGdqSGFHaVhRbzYzdnVfZUZ5SmYtUFhrWUo2a0hWRTY0SG83ZFVJeVNaZFR3NGlfaXRnYzBSQ2VKSDFMTlQ3Qk5qeGtQTmcxRWJvckZ5OGFTVFhxdGNpZGhKeHMtTm9OZEJiNDF4TzJUUDRpeUpPZ01JM3Fid3NpVjJfNDdVdXVGTktPNnNoMWNMTnBocmMxSGpQTFEzMTMtNGY3OG93U09ZRExHMl8ydjBqRFE0VVdEV2c?oc=5",
+     "fuente": "ITV Patagonia",
+     "nicho": "farandula",
+     "fecha": "2026-12-11",
      "canal": "web",
      "interacciones": null
     },
     {
-     "titulo": "IPC Noviembre: ¿Cómo impacta el desempeño de la minería en el costo de vida del norte de Chile?",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcmQ5R3ZjU2JDY2VRY2tyekRwV2Y1WFlGc2l2Nm9oWng3V1FNUmhDcHdURWJiYlE0bWFsSnpSbFo1RTJ3RWRUMTNJMHphV29qOV91bmE2cHRjTWljcFNtMTVCN1dCT05TT211UG5iTXBsRl9UMDd3bHFhNW55QnFyR290WEtYWjJaS19XSzFMSExBR01sdEctZHhzR0pLOWJnS1B6bjFVQTJfdElYTE5hemJ1d2YwNEVEMW5KSmtvNnNIT1A3SjdZZA?oc=5",
-     "fuente": "Reporte Minero",
-     "nicho": "tecnologia",
-     "fecha": "2026-12-10",
+     "titulo": "Ballet Clásico de San Petersburgo llega esta noche con un clásico de Navidad: “El Cascanueces”",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLS1rYWY1S2h1SF8zcXRhYTdUMzVuWnJkdW9fRUx0RU5zQW9EdUJCSWU4bFRnRTg0N1VSdlE5UG8tNEpoYzZibW9seGtOTnNTcUVmam9tdy01QWZVSjRodm1KYXJPRjlFSGdqSmR6VjFVcWIyLWdCclZrRzhiTlhmV2R5Sk9SX25ZTjA4TU9DOG9ySTZDZHQ1MkZIU3FyVERKby0wRTVFN1hSZHI2QVpkcFVxeEdOdw?oc=5",
+     "fuente": "La Discusión Chillán",
+     "nicho": "regiones",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Premiere Teatro presenta \"Los duendes y un regalo para Santa\", una alternativa cultural para disfrutar en familia la Navidad",
+     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeDV3SWZRWVlIZ1c1MlM0TVVrVlN5a0ktWXZGcjRaZVlMcFFiS1B5Q19GVWhONWc5LXB2V0o5VjE0RzREU2FsZG40Rm0xMG8xWERTWXBkWVY5WlBsVjVMRkhOTUdGby1UT0szZVFkaWpRcFNseXR6MmNaaGtMdGExZVBRTlZvUUk1V2N3NWFNUDBkMVRsM1ZHN1F0UG1saWNaN01YbVZ0S1YyQzdPYUo1UVM1ampfdXMzY3p3cmhoOTNDdTMzUmVFZDRzUkc3c2dJbUpsdFhva0F6NHd3ZzlfcTY3eDF3MHlmQzlla1JZSUFKbHBYQ3FJNFI5ajhSdw?oc=5",
+     "fuente": "El Ciudadano",
+     "nicho": "izquierda",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "“Una juguetería para grandes”: Wood and Music, la tienda de cajitas musicales que cada año despierta la magia de la Navidad en Providencia",
+     "enlace": "https://www.theclinic.cl/2026/12/11/una-jugueteria-para-grandes-wood-and-music-la-tienda-de-cajitas-musicales-que-cada-ano-despierta-la-magia-de-la-navidad-en-providencia/",
+     "fuente": "The Clinic",
+     "nicho": "humor",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Navidad 2026: Advierten riesgos de comprar en comercio informal",
+     "enlace": "https://chocale.cl/2026/12/navidad-2026-advierten-riesgos-de-comprar-en-comercio-informal/",
+     "fuente": "Chocale",
+     "nicho": "finanzas",
+     "fecha": "2026-12-11",
      "canal": "web",
      "interacciones": null
     }
@@ -2468,15 +1908,15 @@
    "nombre": "En vivo: la UC cierra la Liga de Primera visitando a Universidad…",
    "resumen": "",
    "busqueda": "primera",
-   "marco": "economia",
+   "marco": "humano",
    "clasificado_por": "palabras",
    "palabras": [
     "primera",
-    "liga",
     "vez",
+    "liga",
     "liga primera",
-    "division",
-    "primera vez"
+    "primera vez",
+    "division"
    ],
    "nichos": [
     "derecha",
@@ -2485,11 +1925,12 @@
     "finanzas",
     "futbol",
     "hogar",
+    "izquierda",
     "jovenes",
     "regiones",
     "tecnologia"
    ],
-   "n_nichos": 9,
+   "n_nichos": 10,
    "nichos_mencion": [
     "ambientalismo",
     "derecha",
@@ -2504,25 +1945,25 @@
     "tecnologia"
    ],
    "nichos_previos": 0,
-   "busquedas": 35,
-   "busquedas_previas": 31,
+   "busquedas": 34,
+   "busquedas_previas": 32,
    "busquedas_viejas": false,
-   "intensidad": 285,
+   "intensidad": 267,
    "intensidad_previa": 1,
-   "interacciones": 148290,
+   "interacciones": 152576,
    "interacciones_previas": 0,
-   "vistas": 43928,
+   "vistas": 42963,
    "canales": {
-    "web": 205,
-    "instagram": 59,
-    "youtube": 21
+    "web": 184,
+    "instagram": 64,
+    "youtube": 19
    },
    "cuentas": [
     {
      "fuente": "Chilevisión",
      "nicho": "farandula",
-     "interacciones": 28386,
-     "posts": 3,
+     "interacciones": 29244,
+     "posts": 4,
      "enlace": "https://www.instagram.com/reel/DgrGXjLOSaH/"
     },
     {
@@ -2547,7 +1988,7 @@
      "enlace": "https://www.instagram.com/reel/Dgv0TS2Torn/"
     }
    ],
-   "fuentes": 91,
+   "fuentes": 92,
    "lista_fuentes": [
     "24 Horas",
     "ADN Radio",
@@ -2562,9 +2003,9 @@
     "Caritas Chile",
     "Chile Desarrollo Sustentable",
     "Chilevisión",
+    "Cobresal",
     "Comité Olímpico de Chile",
     "Conferencia Episcopal de Chile",
-    "Contivisión Maule",
     "Dale Albo",
     "Deportes Antofagasta",
     "Deportes Concepción",
@@ -2576,6 +2017,7 @@
     "Edición Cero Iquique",
     "El Desconcierto",
     "El Dínamo",
+    "El Longino",
     "El Líbero",
     "El Pingüino",
     "El Rancagüino",
@@ -2584,8 +2026,8 @@
     "En Cancha",
     "Everton de Viña del Mar",
     "Ex-Ante",
-    "FayerWayer",
     "Fotech",
+    "Fundación Rumbo Colectivo",
     "G5noticias",
     "INE Chile",
     "ITV Patagonia",
@@ -2599,7 +2041,9 @@
     "Meganoticias",
     "Movistar Arena",
     "Netflix Latinoamérica",
+    "Obispado de Valparaíso",
     "Palestino",
+    "Pauta",
     "Pontificia Universidad Católica",
     "Primera B de Chile",
     "Página 7",
@@ -2618,16 +2062,13 @@
     "Radio Rock & Pop",
     "Rangers de Talca",
     "Redgol",
-    "Reporte Minero",
     "Revista Electricidad",
     "Revista Nueva Minería y Energía",
     "Revista Paula",
     "Romina Capetillo",
     "Sabes.cl",
     "Santiago a Mil",
-    "Soy Antofagasta",
     "Soy Chile (red regional)",
-    "Soy Valparaíso",
     "T13",
     "TNT Sports Chile",
     "TV+",
@@ -2639,6 +2080,7 @@
     "Universidad de Chile (club)",
     "Universidad de Concepción",
     "Universidad de Valparaíso",
+    "WWF Chile",
     "Álvaro Barrientos"
    ],
    "confianza": "Alta",
@@ -2681,37 +2123,41 @@
     {
      "nicho": "tecnologia",
      "fecha": "2026-12-07"
+    },
+    {
+     "nicho": "izquierda",
+     "fecha": "2026-12-08"
     }
    ],
    "nueva": true,
    "tendencia": "Nueva",
    "regiones": {
-    "Atacama": 71,
-    "La Araucanía": 49,
-    "Metropolitana": 51,
+    "Atacama": 72,
+    "La Araucanía": 50,
+    "Metropolitana": 56,
     "Antofagasta": 100,
-    "Arica y Parinacota": 41,
-    "Coquimbo": 90,
-    "Magallanes": 50,
+    "Arica y Parinacota": 44,
+    "Coquimbo": 95,
+    "Magallanes": 51,
     "Tarapacá": 66,
-    "Valparaíso": 75,
-    "Los Ríos": 49,
-    "Biobío": 61,
-    "O'Higgins": 70,
-    "Maule": 61,
-    "Los Lagos": 52,
-    "Aysén": 49
+    "Valparaíso": 74,
+    "Los Ríos": 50,
+    "Biobío": 63,
+    "O'Higgins": 73,
+    "Maule": 64,
+    "Los Lagos": 51,
+    "Aysén": 48
    },
    "medios_regionales": {
-    "Biobío": 23,
-    "Valparaíso": 9,
+    "Biobío": 22,
+    "Tarapacá": 3,
+    "Valparaíso": 8,
     "Magallanes": 11,
-    "Metropolitana": 10,
+    "Metropolitana": 8,
     "Ñuble": 2,
-    "Maule": 3,
-    "Antofagasta": 6,
-    "Atacama": 2,
-    "Tarapacá": 1,
+    "Maule": 2,
+    "Antofagasta": 5,
+    "Atacama": 5,
     "O'Higgins": 4
    },
    "titulares": [
@@ -2734,36 +2180,36 @@
      "interacciones": null
     },
     {
-     "titulo": "La inflación mensual de EE.UU. da un respiro y cae por primera vez desde junio",
-     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONHdPLUFLQ1hKUHBRQUVhYUlHQW15SGxBTlFxNEdPTE9LTGVaRXZfM2ZHZE5uMThNNTFEUENuT19BLW5zbEJPel9BZWx3SS00QTFoUG80S1NKamtYUllhVk4zUVpMYlpvWmV6cGZoU0l6MHZHNFpEakdzbEtMNlhiQ0lnWG91TnZCdkp0eGNCRE9PQQ?oc=5",
-     "fuente": "Emol Economía",
+     "titulo": "Petróleo Brent cae hasta 6,1% y perfora los US$85 por barril por primera vez desde agosto",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS3lESXZGT0I0ZjJiV3IxeDNUV0J6a1VkaG9EdWpEWm50U0F6cmN6YlJ4YlQyeEFZVE5VX1JxakRfa2ZDU0dQS25qXzBmUmxmM3Q4eHdNN3g3OHNySHVNQUZsd0t1ZXQwcGN2b2w0S1NHbXlobmRRVi1UR1NMazZrOFVoRTNiOTRvVUNrX3F5NWtDNG1MZ3lGZ1lEN182cG9fMG9pMTVuYkhEbmZsWEJ4NFcwa0wtcXNTdHNFN3NfTzRQV0dvREZSX1FRZFRyQVpiSllMOGdvOXJGZ9IB2gFBVV95cUxPS3lESXZGT0I0ZjJiV3IxeDNUV0J6a1VkaG9EdWpEWm50U0F6cmN6YlJ4YlQyeEFZVE5VX1JxakRfa2ZDU0dQS25qXzBmUmxmM3Q4eHdNN3g3OHNySHVNQUZsd0t1ZXQwcGN2b2w0S1NHbXlobmRRVi1UR1NMazZrOFVoRTNiOTRvVUNrX3F5NWtDNG1MZ3lGZ1lEN182cG9fMG9pMTVuYkhEbmZsWEJ4NFcwa0wtcXNTdHNFN3NfTzRQV0dvREZSX1FRZFRyQVpiSllMOGdvOXJGZw?oc=5",
+     "fuente": "Bloomberg Línea",
      "nicho": "finanzas",
-     "fecha": "2026-12-10",
+     "fecha": "2026-12-11",
      "canal": "web",
      "interacciones": null
     },
     {
-     "titulo": "BYD firmará protocolo para planta de baterías en Minas Gerais en enero",
-     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTXVwbl9uQXAzUEpLallIeDVHYnUweDRibVlfZ2RGVlQ0ZDNYd2E3MUVWQ185WTkyYkxuWUVUWkh1aF9TNkV1OVU4d1hhaUpGVmdkemRRay1OWUFTeWcxV0pMeS10S1lhLVZCUTRMQmNfQUV3ZnVHUzlXQWNNOWtiUHBmamlaTDVJVzdMVzhIZGJ4TmhYcTNVbm4tUkN1azZSeThfQg?oc=5",
-     "fuente": "Reporte Minero",
-     "nicho": "tecnologia",
+     "titulo": "#Opinión | Ernesto Silva: “Cada vez que alguien quiere cambiar las normas de urbanismo y construcción, se arma un gran lío. En esta oportunidad el lío fue generado por la dictación del DS N°68 que introduce ajustes a la ",
+     "enlace": "https://www.instagram.com/p/Dgxw-v3FW2_/",
+     "fuente": "El Líbero",
+     "nicho": "derecha",
      "fecha": "2026-12-10",
-     "canal": "web",
-     "interacciones": null
+     "canal": "instagram",
+     "interacciones": 22
     },
     {
-     "titulo": "Cobreloa aborda por primera vez la opción de fichar a Charles Aránguiz: “Vivimos del humo”",
-     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0JYb2RhRDBxdVdyY0FkcDl4dXhrdGdUaTV5Y0RxUWRVRjBURFkwOTA1SmQyQkZBOVpudk5JNW55Ql9vcl9hVVlDUEJYcVZhWlBQUy1YSmVlME11Ml95Mk9KbjVyS1pMdDlLYUNZQlZVTExmNzZEUkl3d0lGbHZDTFdGenU3dV9tOGN4YUY0emkxZ1RVQVFJZlR0NkV1WlQtMG9aUHZweUo3OTNOMVIwc2hpYUxFVlhvSTRhQVVjX2piWDDSAcgBQVVfeXFMTmRTNU40Vjd4V0lKVzZhbG5wYnAxa3phdVk4c3E4elRyb2kxQm1KVURZeHNCWG1yb2lROWxnMlg0QUc1aFBEMXBBLVFNVGt2clNnMVBYeFpOZ05YY3ZqOWs3XzJkVjBWWC0tQml1OG91OHM4eVB6cTBLNE9ZZi01eGswUG8teGpYZVU0TjJkZE1xOTFnYVpCenJFaEtaYjBLZ2dxYVVPQWc4LWN6U0dSNk1vRUdwWThlYzVfWWlSR0hXWnlXejMzU2U?oc=5",
-     "fuente": "Redgol",
-     "nicho": "futbol",
+     "titulo": "🕊️ En 1948, el mundo acordó por primera vez derechos para todas las personas, sin distinción, y un chileno, Hernán Santa Cruz, estuvo entre quienes los redactaron. Cada 10 de diciembre se conmemora el Día Internacional d",
+     "enlace": "https://www.instagram.com/p/DgxFozyBqGw/",
+     "fuente": "Fundación Rumbo Colectivo",
+     "nicho": "izquierda",
      "fecha": "2026-12-10",
-     "canal": "web",
-     "interacciones": null
+     "canal": "instagram",
+     "interacciones": 291
     }
    ]
   },
   {
-   "id": "4ebe243355",
+   "id": "aa3d38e38c",
    "nombre": "Luis Miguel regresa a Chile con concierto en el Estadio Nacional:…",
    "resumen": "",
    "busqueda": "nacional",
@@ -2772,10 +2218,10 @@
    "palabras": [
     "nacional",
     "entradas",
+    "concierto",
     "venta",
-    "orgullo",
-    "luis miguel",
-    "miguel"
+    "campeonato",
+    "orgullo"
    ],
    "nichos": [
     "derecha",
@@ -2806,18 +2252,18 @@
     "tecnologia"
    ],
    "nichos_previos": 0,
-   "busquedas": 21,
+   "busquedas": 22,
    "busquedas_previas": 22,
    "busquedas_viejas": false,
-   "intensidad": 197,
+   "intensidad": 237,
    "intensidad_previa": 2,
-   "interacciones": 120514,
+   "interacciones": 133191,
    "interacciones_previas": 428,
-   "vistas": 17740,
+   "vistas": 18640,
    "canales": {
-    "web": 133,
-    "youtube": 9,
-    "instagram": 55
+    "web": 164,
+    "youtube": 10,
+    "instagram": 63
    },
    "cuentas": [
     {
@@ -2828,34 +2274,33 @@
      "enlace": "https://www.instagram.com/p/DgnzJRKGAVI/"
     },
     {
+     "fuente": "Canal 13",
+     "nicho": "farandula",
+     "interacciones": 10724,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/DgyogNmk1Rh/"
+    },
+    {
+     "fuente": "Chilevisión",
+     "nicho": "farandula",
+     "interacciones": 5660,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/Dgy2AYrNYb8/"
+    },
+    {
      "fuente": "Netflix Latinoamérica",
      "nicho": "farandula",
-     "interacciones": 10989,
-     "posts": 2,
-     "enlace": "https://www.instagram.com/reel/DgsK617jgwS/"
-    },
-    {
-     "fuente": "Comité Olímpico de Chile",
-     "nicho": "futbol",
-     "interacciones": 3232,
-     "posts": 2,
-     "enlace": "https://www.instagram.com/reel/Dgm6Y94xPuX/"
-    },
-    {
-     "fuente": "Diario Financiero",
-     "nicho": "finanzas",
-     "interacciones": 2624,
-     "posts": 2,
-     "enlace": "https://www.instagram.com/p/DgpT8RuCO5R/"
+     "interacciones": 4484,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/DgqWnDaBsDU/"
     }
    ],
-   "fuentes": 94,
+   "fuentes": 98,
    "lista_fuentes": [
     "24 Horas",
     "ADN Radio",
     "ANAMURI (mujeres rurales e indígenas)",
     "ANEF",
-    "Al Aire Libre",
     "Banco Estado",
     "Bloomberg Línea",
     "Bolavip Chile",
@@ -2897,6 +2342,7 @@
     "ITV Patagonia",
     "Instituto de Salud Pública",
     "Junaeb",
+    "La Cuarta",
     "La Discusión Chillán",
     "La Prensa Austral",
     "Magallanes Deportes (noticias)",
@@ -2913,8 +2359,10 @@
     "Publimetro",
     "Página 7",
     "Radio Agricultura",
+    "Radio Bío-Bío",
     "Radio Concierto",
     "Radio Cooperativa Regiones",
+    "Radio Corazón",
     "Radio El Conquistador",
     "Radio FM Dos",
     "Radio Futuro",
@@ -2924,14 +2372,16 @@
     "Radio Polar Punta Arenas",
     "Radio Pudahuel",
     "Radio Rock & Pop",
-    "Radio Universidad de Chile",
     "Redgol",
     "Renovación Nacional",
     "Reporte Minero",
     "Revista Capital",
     "Revista Mensaje (jesuitas)",
+    "Rockaxis",
     "Sabes.cl",
+    "Soy Antofagasta",
     "Soy Puerto Montt",
+    "Soy Valparaíso",
     "Subdere",
     "T13",
     "TVN",
@@ -2991,37 +2441,37 @@
    "nueva": false,
    "tendencia": "Sube",
    "regiones": {
-    "Atacama": 68,
-    "La Araucanía": 62,
+    "Atacama": 66,
+    "La Araucanía": 54,
     "Metropolitana": 100,
-    "Antofagasta": 64,
-    "Arica y Parinacota": 43,
-    "Coquimbo": 69,
-    "Magallanes": 87,
-    "Tarapacá": 55,
-    "Valparaíso": 72,
+    "Antofagasta": 63,
+    "Arica y Parinacota": 49,
+    "Coquimbo": 67,
+    "Magallanes": 85,
+    "Tarapacá": 53,
+    "Valparaíso": 70,
     "Los Ríos": 65,
-    "Biobío": 66,
-    "O'Higgins": 85,
-    "Maule": 64,
-    "Los Lagos": 59,
-    "Aysén": 92
+    "Biobío": 60,
+    "O'Higgins": 94,
+    "Maule": 62,
+    "Los Lagos": 62,
+    "Aysén": 93
    },
    "medios_regionales": {
-    "Biobío": 11,
-    "Magallanes": 19,
-    "Coquimbo": 3,
+    "Biobío": 13,
+    "Magallanes": 20,
+    "Los Lagos": 3,
+    "Coquimbo": 4,
     "Aysén": 2,
     "La Araucanía": 1,
     "Los Ríos": 2,
-    "Los Lagos": 2,
-    "Maule": 5,
-    "Antofagasta": 3,
-    "Valparaíso": 8,
+    "Maule": 7,
+    "Valparaíso": 10,
+    "Antofagasta": 4,
     "O'Higgins": 4,
     "Atacama": 2,
     "Ñuble": 1,
-    "Metropolitana": 7,
+    "Metropolitana": 6,
     "Arica y Parinacota": 4,
     "Tarapacá": 1
    },
@@ -3075,7 +2525,7 @@
   },
   {
    "id": "984ba64665",
-   "nombre": "EN VIVO | Presidente Kast realiza su tercer cambio de gabinete…",
+   "nombre": "Guillermo Rolando será el nuevo ministro de Vivienda tras salida…",
    "resumen": "",
    "busqueda": "poduje",
    "marco": "soluciones",
@@ -3114,35 +2564,29 @@
     "mascotas",
     "pueblos",
     "regiones",
-    "salud"
+    "salud",
+    "tecnologia"
    ],
    "nichos_previos": 2,
    "busquedas": 14,
    "busquedas_previas": 2,
    "busquedas_viejas": false,
-   "intensidad": 740,
+   "intensidad": 792,
    "intensidad_previa": 23,
-   "interacciones": 191073,
+   "interacciones": 174257,
    "interacciones_previas": 4594,
-   "vistas": 518277,
+   "vistas": 533001,
    "canales": {
-    "web": 591,
-    "youtube": 62,
-    "instagram": 87
+    "web": 627,
+    "youtube": 65,
+    "instagram": 100
    },
    "cuentas": [
     {
-     "fuente": "Chilevisión",
-     "nicho": "farandula",
-     "interacciones": 55058,
-     "posts": 4,
-     "enlace": "https://www.instagram.com/reel/DgsExoYok3j/"
-    },
-    {
      "fuente": "The Clinic",
      "nicho": "humor",
-     "interacciones": 32962,
-     "posts": 12,
+     "interacciones": 36155,
+     "posts": 14,
      "enlace": "https://www.instagram.com/p/DgkbSzLmLVG/"
     },
     {
@@ -3153,6 +2597,13 @@
      "enlace": "https://www.instagram.com/reel/Dgxe_vUgxPj/"
     },
     {
+     "fuente": "Universidad de Chile (club)",
+     "nicho": "futbol",
+     "interacciones": 30024,
+     "posts": 2,
+     "enlace": "https://www.instagram.com/p/Dgn_uo4B0Na/"
+    },
+    {
      "fuente": "ADN Radio",
      "nicho": "farandula",
      "interacciones": 21697,
@@ -3160,7 +2611,7 @@
      "enlace": "https://www.instagram.com/p/DgxiL8bm7Pv/"
     }
    ],
-   "fuentes": 105,
+   "fuentes": 110,
    "lista_fuentes": [
     "24 Horas",
     "ADN Radio",
@@ -3198,6 +2649,7 @@
     "Emol Economía",
     "En Cancha",
     "Ex-Ante",
+    "Fotech",
     "Fundación Ayuda Callejeros",
     "G5noticias",
     "ITV Patagonia",
@@ -3218,6 +2670,7 @@
     "Mujer (La Tercera)",
     "PPD",
     "Palestino",
+    "Paralelo 33 (Rodrigo Prenafeta)",
     "Partido Republicano",
     "Partido de la Gente",
     "Pauta",
@@ -3233,6 +2686,7 @@
     "Radio Bío-Bío",
     "Radio Concierto",
     "Radio Cooperativa Regiones",
+    "Radio Corazón",
     "Radio El Conquistador",
     "Radio FM Dos",
     "Radio Futuro",
@@ -3249,16 +2703,17 @@
     "RedSalud",
     "Redgol",
     "Revista Capital",
+    "Revista Nueva Minería y Energía",
     "Revista Paula",
     "Rockaxis",
     "Sabes.cl",
     "Servicio de Impuestos Internos",
+    "Sociedad Chilena de Pediatría",
     "Soy Antofagasta",
     "Soy Chile (red regional)",
     "Soy Valparaíso",
     "T13",
     "TNT Sports Chile",
-    "TV+",
     "TVN",
     "TVU Concepción",
     "The Clinic",
@@ -3266,6 +2721,7 @@
     "Tu Deporte Radio (TDR Conce)",
     "Turno",
     "Universidad de Chile",
+    "Universidad de Chile (club)",
     "Universidad de Valparaíso"
    ],
    "confianza": "Alta",
@@ -3313,39 +2769,48 @@
    "nueva": false,
    "tendencia": "Sube",
    "regiones": {
-    "Atacama": 60,
-    "La Araucanía": 92,
-    "Metropolitana": 96,
+    "Atacama": 62,
+    "La Araucanía": 86,
+    "Metropolitana": 95,
     "Antofagasta": 59,
-    "Arica y Parinacota": 47,
+    "Arica y Parinacota": 36,
     "Coquimbo": 73,
-    "Magallanes": 92,
+    "Magallanes": 94,
     "Tarapacá": 60,
-    "Valparaíso": 100,
-    "Los Ríos": 98,
-    "Biobío": 99,
-    "O'Higgins": 76,
-    "Maule": 75,
+    "Valparaíso": 96,
+    "Los Ríos": 100,
+    "Biobío": 100,
+    "O'Higgins": 77,
+    "Maule": 78,
     "Los Lagos": 82,
-    "Aysén": 88
+    "Aysén": 95
    },
    "medios_regionales": {
-    "Ñuble": 8,
-    "Valparaíso": 21,
-    "Biobío": 73,
+    "Biobío": 75,
+    "Valparaíso": 26,
+    "Ñuble": 9,
     "Magallanes": 19,
+    "Metropolitana": 25,
     "La Araucanía": 1,
-    "Metropolitana": 22,
     "Antofagasta": 10,
+    "Maule": 5,
     "Arica y Parinacota": 16,
     "Coquimbo": 10,
-    "O'Higgins": 4,
-    "Maule": 5,
-    "Atacama": 3,
-    "Los Lagos": 5,
+    "O'Higgins": 6,
+    "Los Lagos": 6,
+    "Atacama": 4,
     "Tarapacá": 1
    },
    "titulares": [
+    {
+     "titulo": "Quiroz defiende a la Dipres y descarta choques con Poduje: “No tuvimos nunca diferencias de ejecución”",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQLWMwOHB2SWduOGFpb05jRTVQMlZVc3FrOVhNcUdtTTNYQXhLMjM2YnNfZm9Iby1nTjhITmFaOHlOOXNGOTZrVDNRVjB5Q2dRb2x3ZjN6NmVHYzZLWUY4c2tneWZYQlgzaFZRM1NnYktyT0ZSNW1yVlZ2VDJRZnozaGozQUVXWEtqM3lGSXVTQTNhZ1FYZmRIV2VKamdSS0dJZHpWdUVubDdoN2lrS2FLTkNUaGlMWjlfMU1wWVhBdUZsa19TWkdCcVBEdkdIY08xSEZoajVzdzFEcnFv?oc=5",
+     "fuente": "El Dínamo",
+     "nicho": "hogar",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
     {
      "titulo": "La Moneda busca ordenar gabinete y despejar dudas sobre la reducción del Estado tras salida de Poduje",
      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNmpTYmkyNmZrRFFiS1hlVENldGhrazg3Q0VlTDgxYWJYZlVmTHVNaXZaRTM1dXZac3VhMXpiM3dQanNoeXVuZW5UUHAyV0U3MXR1amlqSEhMbnNrUmV1QlVRTWJkMzJzNjhnTGJiRjl2S3E2SVBvWGxRbm1CUlpHTU1IR0JsLUg0VmFDS3RCNzd3S29adkpWbXNwdlhIa05TQ0FfRl9xZDlBa3VYcmRHTEtpM1E3SlJ2UTE5T21CLVZCTVBPRE5wbVV5NWRGbUUza19DeFBkWUlMWE9OdmNyM0JiMnQyVWY2N2NhN0VaaTVobjMzaXg3b1BnM1YyQQ?oc=5",
@@ -3356,38 +2821,29 @@
      "interacciones": null
     },
     {
-     "titulo": "Cambio de gabinete en La Moneda tras salida de Iván Poduje",
-     "enlace": "https://www.youtube.com/watch?v=6dGEj74EvVc",
-     "fuente": "The Clinic",
-     "nicho": "humor",
-     "fecha": "2026-12-10",
-     "canal": "youtube",
-     "interacciones": null
-    },
-    {
-     "titulo": "La senadora por la Región de Valparaíso, Karol Cariola, llamó al Gobierno a transparentar los avances reales del proceso de reconstrucción del megaincendio de febrero de 2024, luego de la salida de Iván Poduje del Minist",
-     "enlace": "https://www.instagram.com/p/Dgv33Z3Bqql/",
-     "fuente": "Canal 2 San Antonio",
+     "titulo": "Nuevos Sonidos Chilenos: Piedra Colgada, Vale Zapata, Jambo Huracanboy y más",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ2Q2dDNTbndkLWM3cEpzN0Fmb0F6d2JNa05KT3N3ZnNhUW5jSmw1cXFfc1pMLURUeEdGRmxhWUVfXy14NVJLTTZsT3ZMUC1TSjh0dEVPUm9UM3EyTEJ2TWh2Vy1VNlRBaHQ3OVctbERWdFpzd0lBZG1FMzNrbTN4N3lOYWFQaU1CZUVlamhldjEwbHVwMHRxbzNiRzBCS0l6TWhXa2tjMnBSWlY1dndmQ1l2M2M5dw?oc=5",
+     "fuente": "Rockaxis",
      "nicho": "farandula",
-     "fecha": "2026-12-10",
-     "canal": "instagram",
-     "interacciones": 14
-    },
-    {
-     "titulo": "Palestino anunció la salida de Ronnie Fernández",
-     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcUEtV2xtLWRxekR3LTcwaDlkNkFlbEFSTDRGdGVfbm5jS0hZVmRoMWNzeDZpMkJUNkpFcFdLT0M3RkQtblh4ZkY0b2lsN3h5d0IwQk1pUUx3bzNBb0t5WUd3YlY1bXhLbFFqTTllcW4zbXFMRUU3Q29xdU1hYmJIQWdyS05QSV9xcHJBcng5ME1KVnhOdWxJc2lyb2x2a1ZPelRTM2tjall5a18waWNlNUpUbFFkM3Mz?oc=5",
-     "fuente": "En Cancha",
-     "nicho": "futbol",
-     "fecha": "2026-12-10",
+     "fecha": "2026-12-11",
      "canal": "web",
      "interacciones": null
     },
     {
-     "titulo": "Pepe Auth: “Poduje le va a competir a Parisi” - El Líbero",
-     "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN3VYam9weXpvSHkwTlNXQVVIeTNDV2JOeXdocGhXRjB4TDNudVJDRVNZNXRhdms0Tm5iTGtkSHQ5WERGSjY5N2swODBJUTNsSG1QWEpMT0h1LS1qTE1KZEhieXdEbjJJNDJMUnRtS3ExUm9rS2xSVE9oQUhFWG5NR0p2MDBpdzJx?oc=5",
-     "fuente": "El Líbero",
-     "nicho": "derecha",
-     "fecha": "2026-12-10",
+     "titulo": "La rutina más política de Kramer en “Vértigo”: imitó a Jorge Quiroz, bromeó sobre la salida de Poduje y fantaseó con La Moneda",
+     "enlace": "https://www.theclinic.cl/2026/12/11/la-rutina-mas-politica-de-kramer-en-vertigo-imito-a-jorge-quiroz-y-disparo-contra-el-gobierno/",
+     "fuente": "The Clinic",
+     "nicho": "humor",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Iván Poduje figura como imputado en investigación por reconstrucción de El Olivar",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS3N1ZzhDNjJWX1Nsd082TXZ1cVl5UkJteldWbGs0MTJyOWQ2M0RXengtMktUS2c1VXFZcnRoWHlUa3RLcWxBTFJxaHRvbGNObE1SeTFlajBlN2wza3Iwb1hqSTdKS3UwUjZTc0wxWVJtREdnZDRjMW9pRmdWaGQtWHcwem15eFQ0LXBfRFhvdmt2dEFHNjVwZ18wbVVWNU5GMFlrZWJfcVd2blpKS1JRSGJoN29QSUNV?oc=5",
+     "fuente": "El Desconcierto",
+     "nicho": "izquierda",
+     "fecha": "2026-12-11",
      "canal": "web",
      "interacciones": null
     }
@@ -3395,7 +2851,7 @@
   },
   {
    "id": "563c04af70",
-   "nombre": "San Luis y Antofagasta ya tienen programación para la final de la…",
+   "nombre": "¡San Luis está en la final de la liguilla y sueña con el ascenso!",
    "resumen": "",
    "busqueda": "san luis",
    "marco": "identidad",
@@ -3406,7 +2862,7 @@
     "san luis",
     "ascenso",
     "liguilla",
-    "final"
+    "jimenez"
    ],
    "nichos": [
     "ambientalismo",
@@ -3430,22 +2886,21 @@
     "humor",
     "izquierda",
     "jovenes",
-    "regiones",
-    "tecnologia"
+    "regiones"
    ],
    "nichos_previos": 0,
    "busquedas": 13,
    "busquedas_previas": 4,
    "busquedas_viejas": false,
-   "intensidad": 216,
+   "intensidad": 305,
    "intensidad_previa": 1,
-   "interacciones": 282204,
+   "interacciones": 292393,
    "interacciones_previas": 0,
-   "vistas": 144173,
+   "vistas": 149475,
    "canales": {
-    "web": 146,
-    "instagram": 51,
-    "youtube": 19
+    "web": 224,
+    "instagram": 58,
+    "youtube": 23
    },
    "cuentas": [
     {
@@ -3458,9 +2913,16 @@
     {
      "fuente": "Canal 2 San Antonio",
      "nicho": "farandula",
-     "interacciones": 6422,
-     "posts": 13,
+     "interacciones": 6897,
+     "posts": 15,
      "enlace": "https://www.instagram.com/reel/Dgus7_WRGc3/"
+    },
+    {
+     "fuente": "Glamorama",
+     "nicho": "farandula",
+     "interacciones": 6617,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/DgwGU6KTuUs/"
     },
     {
      "fuente": "Felipe Avello",
@@ -3468,28 +2930,22 @@
      "interacciones": 5480,
      "posts": 1,
      "enlace": "https://www.instagram.com/p/DgobCJJgDPt/"
-    },
-    {
-     "fuente": "Deportes Antofagasta",
-     "nicho": "futbol",
-     "interacciones": 1696,
-     "posts": 3,
-     "enlace": "https://www.instagram.com/p/DgvgnLkljh5/"
     }
    ],
-   "fuentes": 72,
+   "fuentes": 85,
    "lista_fuentes": [
     "24 Horas",
     "ADN Radio",
     "Al Aire Libre",
     "Antofagasta TV",
-    "Arzobispado de Santiago",
     "Balong / El Podcast de Manoel (Manuel de Tezanos Pinto)",
+    "Bloomberg Línea",
     "Bolavip Chile",
+    "Canal 13",
     "Canal 2 San Antonio",
     "Canal 9 Biobío Televisión",
     "Chilevisión",
-    "Comité Olímpico de Chile",
+    "Claudio Michaux",
     "Contivisión Maule",
     "Coyhaique Posting",
     "Deportes Antofagasta",
@@ -3498,6 +2954,7 @@
     "Diario Talca",
     "Diócesis de Linares",
     "ESPN Chile",
+    "Edición Cero Iquique",
     "El Desconcierto",
     "El Día La Serena",
     "El Longino",
@@ -3506,10 +2963,12 @@
     "El Rancagüino",
     "El Tipógrafo",
     "En Cancha",
+    "Everton de Viña del Mar",
     "Ex-Ante",
     "Felipe Avello",
     "Fundación Mi Parque",
     "G5noticias",
+    "Glamorama",
     "La Cuarta",
     "La Discusión Chillán",
     "La Prensa Austral",
@@ -3526,36 +2985,45 @@
     "Obispado de Rancagua",
     "Obispado de Temuco",
     "Obispado de Valparaíso",
+    "País Circular",
+    "Pontificia Universidad Católica",
     "PrensaFútbol",
     "Primera B de Chile",
     "Página 7",
+    "Radio Activa",
     "Radio Agricultura",
     "Radio Bienvenida Temuco",
     "Radio Bío-Bío",
     "Radio Cooperativa Regiones",
+    "Radio Corazón",
     "Radio El Conquistador",
+    "Radio FM Dos",
     "Radio Infinita",
     "Radio Madero Iquique",
     "Radio María Chile",
+    "Radio Pudahuel",
     "Radio Sago Osorno",
+    "Radio Universidad de Chile",
     "Radio Ñuble",
     "Redgol",
     "Revista Capital",
-    "Revista Electricidad",
     "Sabes.cl",
     "Servicio de Evaluación Ambiental",
     "Soy Antofagasta",
     "Soy Chile (red regional)",
     "T13",
     "TNT Sports Chile",
+    "TV+",
+    "TVN",
     "Timeline Antofagasta",
+    "Universidad Católica del Maule",
     "Universidad Diego Portales",
     "Universidad de Concepción"
    ],
    "confianza": "Alta",
    "cuadrante": "conversa",
    "cuadrante_previo": null,
-   "entrada": "ambientalismo",
+   "entrada": "futbol",
    "recorrido": [
     {
      "nicho": "ambientalismo",
@@ -3574,6 +3042,10 @@
      "fecha": "2026-12-05"
     },
     {
+     "nicho": "jovenes",
+     "fecha": "2026-12-05"
+    },
+    {
      "nicho": "regiones",
      "fecha": "2026-12-05"
     },
@@ -3588,10 +3060,6 @@
     {
      "nicho": "izquierda",
      "fecha": "2026-12-06"
-    },
-    {
-     "nicho": "jovenes",
-     "fecha": "2026-12-06"
     }
    ],
    "nueva": true,
@@ -3599,34 +3067,34 @@
    "regiones": {
     "Atacama": 31,
     "La Araucanía": 13,
-    "Metropolitana": 16,
+    "Metropolitana": 17,
     "Antofagasta": 100,
     "Arica y Parinacota": 21,
     "Coquimbo": 26,
-    "Magallanes": 12,
+    "Magallanes": 11,
     "Tarapacá": 23,
-    "Valparaíso": 68,
+    "Valparaíso": 67,
     "Los Ríos": 12,
     "Biobío": 17,
-    "O'Higgins": 18,
+    "O'Higgins": 19,
     "Maule": 17,
     "Los Lagos": 13,
-    "Aysén": 12
+    "Aysén": 11
    },
    "medios_regionales": {
-    "Tarapacá": 3,
-    "Valparaíso": 32,
-    "Antofagasta": 17,
+    "Tarapacá": 6,
+    "Antofagasta": 20,
     "O'Higgins": 10,
+    "Los Lagos": 5,
+    "Valparaíso": 36,
     "Ñuble": 2,
-    "Biobío": 13,
+    "Biobío": 15,
     "La Araucanía": 2,
-    "Arica y Parinacota": 1,
+    "Arica y Parinacota": 3,
     "Coquimbo": 1,
-    "Magallanes": 6,
-    "Maule": 4,
-    "Los Lagos": 3,
+    "Maule": 7,
     "Metropolitana": 2,
+    "Magallanes": 5,
     "Aysén": 1
    },
    "titulares": [
@@ -3658,6 +3126,15 @@
      "interacciones": 16
     },
     {
+     "titulo": "San Luis y D. Antofagasta se enfrentan para definir al campeón",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbGZNcTBHWVltWjFBQUJBVlFYWDEzaWN0Vl9FTDhKMkM1czVkaER3SWgzTzdjdjR5aUtpcXRWb0FoR0ZsTU90aUUyNE9Rb3laVVNwNE5Eb2hHVGVrS2hvNzYzNVBZOXdBMHdta2ZzNTZ5WW9MZW1BNVYzZDhGUUVSaWtBYVFXWW1QSTlHa0t2ZHpvRFlfZVNUMzE2dGlVV0stblpZUmJjX0lWTFFPM2xhQThrdU5janBLbnhraXRqTG1tVDN2WmdJ?oc=5",
+     "fuente": "El Rancagüino",
+     "nicho": "regiones",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
      "titulo": "🔥San Luis dio el primer golpe al derrotar como forastero 2-1 a Deportes Antofagasta en la primera final por el ascenso. Pastenes y González anotaron para los Canarios, mientras que Díaz convirtió para Los Pumas.",
      "enlace": "https://www.instagram.com/p/Dgv6_kHiJW5/",
      "fuente": "Redgol",
@@ -3665,42 +3142,326 @@
      "fecha": "2026-12-10",
      "canal": "instagram",
      "interacciones": 246
-    },
-    {
-     "titulo": "Finaliza proyecto FPA que promueve la valorización de residuos orgánicos en San Clemente",
-     "enlace": "https://mma.gob.cl/finaliza-proyecto-fpa-que-promueve-la-valorizacion-de-residuos-organicos-en-san-clemente/",
-     "fuente": "Ministerio del Medio Ambiente",
-     "nicho": "ambientalismo",
-     "fecha": "2026-12-10",
-     "canal": "web",
-     "interacciones": null
     }
    ]
   },
   {
-   "id": "93b5dde92a",
-   "nombre": "Lo que nos queda después del Mes de María",
+   "id": "63c76b931d",
+   "nombre": "Cuenta La Historia Domingo 6 Diciembre 2026.",
    "resumen": "",
-   "busqueda": "maria",
-   "marco": "identidad",
+   "busqueda": "historia",
+   "marco": "humano",
    "clasificado_por": "palabras",
    "palabras": [
-    "maria",
-    "inmaculada",
-    "mes",
-    "virgen",
-    "fieles",
-    "vista"
+    "historia",
+    "favor",
+    "lucieron",
+    "historia detras",
+    "historia mujeres",
+    "detras"
    ],
    "nichos": [
-    "derecha",
     "farandula",
     "fe",
     "finanzas",
+    "futbol",
+    "humor",
     "izquierda",
     "jovenes",
     "mascotas",
     "regiones"
+   ],
+   "n_nichos": 9,
+   "nichos_mencion": [
+    "ambientalismo",
+    "derecha",
+    "farandula",
+    "fe",
+    "finanzas",
+    "futbol",
+    "hogar",
+    "humor",
+    "izquierda",
+    "jovenes",
+    "mascotas",
+    "regiones",
+    "salud"
+   ],
+   "nichos_previos": 0,
+   "busquedas": 8,
+   "busquedas_previas": 9,
+   "busquedas_viejas": false,
+   "intensidad": 146,
+   "intensidad_previa": 2,
+   "interacciones": 54356,
+   "interacciones_previas": 0,
+   "vistas": 31457,
+   "canales": {
+    "web": 91,
+    "instagram": 39,
+    "youtube": 16
+   },
+   "cuentas": [
+    {
+     "fuente": "Universidad Católica (club)",
+     "nicho": "futbol",
+     "interacciones": 12391,
+     "posts": 3,
+     "enlace": "https://www.instagram.com/p/DgndFsRBXAi/"
+    },
+    {
+     "fuente": "Canal 13",
+     "nicho": "farandula",
+     "interacciones": 7413,
+     "posts": 2,
+     "enlace": "https://www.instagram.com/reel/DgsNwkmk5SA/"
+    },
+    {
+     "fuente": "The Clinic",
+     "nicho": "humor",
+     "interacciones": 4545,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DgyBeDpz8yN/"
+    },
+    {
+     "fuente": "24 Horas",
+     "nicho": "farandula",
+     "interacciones": 3767,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/DgyCGHFAelp/"
+    }
+   ],
+   "fuentes": 78,
+   "lista_fuentes": [
+    "24 Horas",
+    "ANAMURI (mujeres rurales e indígenas)",
+    "Bloomberg Línea",
+    "Bolavip Chile",
+    "Canal 13",
+    "Canal 9 Biobío Televisión",
+    "Caritas Chile",
+    "Chilevisión",
+    "Club de Perros y Gatos",
+    "Conferencia Episcopal de Chile",
+    "Deportes Iquique",
+    "Deportes La Serena",
+    "Deportes Puerto Montt",
+    "Diario Chañarcillo",
+    "Diario Talca",
+    "Diócesis de Linares",
+    "ESPN Chile",
+    "El Ciudadano",
+    "El Desconcierto",
+    "El Divisadero",
+    "El Día La Serena",
+    "El Morrocotudo",
+    "El Rancagüino",
+    "El Tipógrafo",
+    "Emol Economía",
+    "En Cancha",
+    "Ex-Ante",
+    "Fundación Ayuda Callejeros",
+    "Fundación Esperanza Animal",
+    "Fundación Vida de Gatos",
+    "G5noticias",
+    "Greenpeace Chile",
+    "Hogar de Cristo",
+    "ITV Patagonia",
+    "Juventud Socialista",
+    "La Cuarta",
+    "La Discusión Chillán",
+    "La Prensa Austral",
+    "La Tribuna Los Ángeles",
+    "Lollapalooza Chile",
+    "Mega",
+    "Meganoticias",
+    "Ministerio de Salud",
+    "Movistar Arena",
+    "Primera B de Chile",
+    "Página 7",
+    "Radio Activa",
+    "Radio Agricultura",
+    "Radio Bío-Bío",
+    "Radio Concierto",
+    "Radio Corazón",
+    "Radio Disney Chile",
+    "Radio El Conquistador",
+    "Radio FM Dos",
+    "Radio Futuro",
+    "Radio Madero Iquique",
+    "Radio Polar Punta Arenas",
+    "Radio Pudahuel",
+    "Radio Rock & Pop",
+    "Radio Sago Osorno",
+    "Revista Paula",
+    "Rockaxis",
+    "Rodrigo Villegas",
+    "Sabes.cl",
+    "Sifup (Sindicato de Futbolistas Profesionales)",
+    "Soy Antofagasta",
+    "Soy Chile (red regional)",
+    "Soy Valparaíso",
+    "TVN",
+    "Teletón",
+    "The Clinic",
+    "Timeline Antofagasta",
+    "Universidad Adolfo Ibáñez",
+    "Universidad Austral de Chile",
+    "Universidad Católica (club)",
+    "Universidad de Chile",
+    "Universidad de Concepción",
+    "Universidad de Valparaíso"
+   ],
+   "confianza": "Alta",
+   "cuadrante": "conversa",
+   "cuadrante_previo": "burbuja",
+   "entrada": "futbol",
+   "recorrido": [
+    {
+     "nicho": "farandula",
+     "fecha": "2026-12-05"
+    },
+    {
+     "nicho": "fe",
+     "fecha": "2026-12-05"
+    },
+    {
+     "nicho": "futbol",
+     "fecha": "2026-12-05"
+    },
+    {
+     "nicho": "regiones",
+     "fecha": "2026-12-05"
+    },
+    {
+     "nicho": "finanzas",
+     "fecha": "2026-12-06"
+    },
+    {
+     "nicho": "jovenes",
+     "fecha": "2026-12-06"
+    },
+    {
+     "nicho": "mascotas",
+     "fecha": "2026-12-06"
+    },
+    {
+     "nicho": "humor",
+     "fecha": "2026-12-08"
+    },
+    {
+     "nicho": "izquierda",
+     "fecha": "2026-12-08"
+    }
+   ],
+   "nueva": false,
+   "tendencia": "Sube",
+   "regiones": {
+    "Atacama": 80,
+    "La Araucanía": 88,
+    "Metropolitana": 87,
+    "Antofagasta": 83,
+    "Arica y Parinacota": 91,
+    "Coquimbo": 87,
+    "Magallanes": 84,
+    "Tarapacá": 91,
+    "Valparaíso": 98,
+    "Los Ríos": 100,
+    "Biobío": 90,
+    "O'Higgins": 89,
+    "Maule": 78,
+    "Los Lagos": 84,
+    "Aysén": 91
+   },
+   "medios_regionales": {
+    "Antofagasta": 3,
+    "Arica y Parinacota": 3,
+    "Los Ríos": 2,
+    "Valparaíso": 6,
+    "O'Higgins": 3,
+    "Metropolitana": 6,
+    "Magallanes": 5,
+    "Atacama": 1,
+    "Biobío": 7,
+    "Tarapacá": 3,
+    "Coquimbo": 2,
+    "Los Lagos": 2,
+    "Ñuble": 1,
+    "Aysén": 2,
+    "Maule": 1
+   },
+   "titulares": [
+    {
+     "titulo": "La peculiar historia del fan que viajó desde Lima para ver a Slayer en Chile con un objetivo en especifico: ojo a su reacción",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUzRkaEZWZ1huUlRJWl9PNnZLU2txRFBRQkZRU2VKaENReFFBUVpDMEh5VFdyUzFYZ2RUZFpaQV9iRTZ4NGtMR0JRRkJOakhCRndjRHVaUkt1SF9YRG1aTlNZc1NSVVF4d2p6cWVvQlY0RUo5bHBCS1JGZmhlelR6d1F1SnJLRkhrdTFfOGVTeGw0VW1kMXloaHBGNzlYclhETWRUNUQ1WTYtLS0wb09ILTlDdTB5OVVqSXpzVGM4MDdDV1A0Z2h6NlpsTVMtMU0zTENBTG54U1QtZTdiVFpkSkx6UlVWOGMyUXRseXBlZUHSAfABQVVfeXFMTlM0ZGhGVmdYblJUSVpfTzZ2S1NrcURQUUJGUVNlSmhDUXhRQVFaQzBIeVRXclMxWGdkVGRaWkFfYkU2eDRrTEdCUUZCTmpIQkZ3Y0R1WlJLdUhfWERtWk5TWXNTUlVReHdqenFlb0JWNEVKOWxwQktSRmZoZXpUendRdUpyS0ZIa3UxXzhlU3hsNFVtZDF5aGhwRjc5WHJYRE1kVDVENVk2LS0tMG9PSC05Q3UweTlVakl6c1RjODA3Q1dQNGdoejZabE1TLTFNM0xDQUxueFNULWU3YlRaZEpMelJVVjhjMlF0bHlwZWVB?oc=5",
+     "fuente": "Radio Futuro",
+     "nicho": "farandula",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Conoce la biodiversidad marina que se está recuperando en los refugios submarinos de Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSHJqMU0xZ3dkMTR3Y3prYlI5V3djVmhmOGJuMkVxRlUtWXI0aC0zeDZ5NF9sQWtQMnpPNXl2MmhEY3ZkOVdjemxGd3ctVmdtZlZvV2pWMk1mRXgxWmVpY3dJbG81dU05SFhydFI5YTV3akg2SFBHUUdtVTlLYmIzZkNoOV9wb1ZGaDI1OFVUUWtTTTYwSjNPWmhUSnpKcWlpVU1tZGFsbEQ1UldIbmZNRzJhU0x1MlFHREE0andSaU1EY2lDNXgtUUk4NENjMFE?oc=5",
+     "fuente": "El Desconcierto",
+     "nicho": "izquierda",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "El historia de Juan Zanelli, el primer piloto chileno y sudamericano en ganar un GP en Europa",
+     "enlace": "https://www.youtube.com/watch?v=bihG9NSPDBI",
+     "fuente": "Revista Paula",
+     "nicho": "hogar",
+     "fecha": "2026-12-11",
+     "canal": "youtube",
+     "interacciones": null
+    },
+    {
+     "titulo": "Más de 10 años nosotros sacando risas, tirando pasos y haciendo historia en cada rincón de Chile. Heterosexuales por opción 🇨🇱🕺✨",
+     "enlace": "https://www.instagram.com/p/Dgz4fWom3Su/",
+     "fuente": "Rodrigo Villegas",
+     "nicho": "humor",
+     "fecha": "2026-12-11",
+     "canal": "instagram",
+     "interacciones": 197
+    },
+    {
+     "titulo": "😲Vivió en la sede de Valdivia y logró dos ascensos: la historia de José Gandarillas, quien llegaría a Deportes Temuco ⚪️🟢.",
+     "enlace": "https://www.instagram.com/p/Dgv0sD3iVwd/",
+     "fuente": "Primera B de Chile",
+     "nicho": "futbol",
+     "fecha": "2026-12-10",
+     "canal": "instagram",
+     "interacciones": 47
+    }
+   ]
+  },
+  {
+   "id": "5fd7ece7ca",
+   "nombre": "Paciente con ELA realizó su matrimonio en Hospital Regional de…",
+   "resumen": "",
+   "busqueda": "regional",
+   "marco": "salud",
+   "clasificado_por": "palabras",
+   "palabras": [
+    "regional",
+    "hospital",
+    "desarrollo",
+    "proyectos",
+    "agricultura",
+    "cancer"
+   ],
+   "nichos": [
+    "ambientalismo",
+    "farandula",
+    "finanzas",
+    "izquierda",
+    "jovenes",
+    "regiones",
+    "salud",
+    "tecnologia"
    ],
    "n_nichos": 8,
    "nichos_mencion": [
@@ -3711,138 +3472,434 @@
     "finanzas",
     "futbol",
     "hogar",
+    "humor",
     "izquierda",
     "jovenes",
     "mascotas",
+    "pueblos",
     "regiones",
-    "salud"
+    "salud",
+    "tecnologia"
    ],
    "nichos_previos": 0,
-   "busquedas": 26,
-   "busquedas_previas": 28,
+   "busquedas": 1,
+   "busquedas_previas": 2,
    "busquedas_viejas": false,
-   "intensidad": 173,
-   "intensidad_previa": 2,
-   "interacciones": 12431,
+   "intensidad": 187,
+   "intensidad_previa": 1,
+   "interacciones": 18293,
    "interacciones_previas": 0,
-   "vistas": 364,
+   "vistas": 192,
    "canales": {
-    "web": 133,
-    "instagram": 32,
-    "youtube": 8
+    "web": 144,
+    "youtube": 5,
+    "instagram": 38
    },
    "cuentas": [
     {
-     "fuente": "Radio Rock & Pop",
-     "nicho": "farandula",
-     "interacciones": 3361,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/reel/DgxjtRLxcKX/"
-    },
-    {
-     "fuente": "Universidad Católica (club)",
-     "nicho": "futbol",
-     "interacciones": 1371,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/p/Dgm_d14hdUC/"
-    },
-    {
-     "fuente": "Arzobispado de Concepción",
-     "nicho": "fe",
-     "interacciones": 1329,
-     "posts": 3,
-     "enlace": "https://www.instagram.com/reel/DgtiBRiMG5q/"
+     "fuente": "The Clinic",
+     "nicho": "humor",
+     "interacciones": 9254,
+     "posts": 2,
+     "enlace": "https://www.instagram.com/p/DgyYrjnFD06/"
     },
     {
      "fuente": "Canal 9 Biobío Televisión",
      "nicho": "farandula",
-     "interacciones": 1018,
+     "interacciones": 2337,
      "posts": 1,
-     "enlace": "https://www.instagram.com/reel/Dgs3r1gto9e/"
+     "enlace": "https://www.instagram.com/p/DgxeAhVtnam/"
+    },
+    {
+     "fuente": "Radio Rock & Pop",
+     "nicho": "farandula",
+     "interacciones": 1104,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DgxVDorReAc/"
+    },
+    {
+     "fuente": "Diario Talca",
+     "nicho": "regiones",
+     "interacciones": 1021,
+     "posts": 2,
+     "enlace": "https://www.instagram.com/p/Dgu7Zs3xR27/"
     }
    ],
-   "fuentes": 76,
+   "fuentes": 82,
    "lista_fuentes": [
-    "Arzobispado de Concepción",
-    "Arzobispado de Puerto Montt",
-    "Arzobispado de Santiago",
+    "24 Horas",
+    "Antofagasta TV",
+    "Asociación de Industriales de Antofagasta",
     "Bloomberg Línea",
-    "Caballo y Rodeo",
+    "Canal 2 San Antonio",
     "Canal 9 Biobío Televisión",
-    "Caritas Chile",
+    "Chocale",
+    "Clínica Indisa",
     "Clínica Santa María",
-    "Comisión para el Mercado Financiero",
-    "Conferencia Episcopal de Chile",
-    "Deportes Concepción",
+    "Colegio Médico Veterinario",
+    "Contivisión Maule",
+    "Deportes Provincial Osorno",
+    "Deportes Temuco",
+    "Diario Chañarcillo",
     "Diario Concepción",
+    "Diario El Centro Talca",
     "Diario Financiero",
     "Diario Talca",
-    "Diócesis de Linares",
-    "Diócesis de Los Ángeles",
-    "Diócesis de San Felipe",
-    "ESPN Chile",
-    "Edición Cero Iquique",
+    "Duoc UC",
+    "ESO Chile",
     "El Ciudadano",
     "El Desconcierto",
-    "El Dínamo",
-    "El Longino",
-    "El Líbero",
-    "El Morrocotudo",
+    "El Divisadero",
+    "El Día La Serena",
     "El Pingüino",
     "El Rancagüino",
-    "Ex-Ante",
-    "Fundación Adopta",
+    "El Tipógrafo",
+    "Endémico",
+    "Fonasa",
     "G5noticias",
-    "Hogar de Cristo",
-    "Horizontal",
+    "Gobierno Regional de Biobío",
+    "Gobierno Regional de Magallanes",
+    "Hospital Carlos Van Buren",
+    "Hospital Clínico Regional de Concepción",
+    "Hospital Clínico Universidad de Chile",
+    "Hospital Regional de Antofagasta",
     "INDAP",
     "ITV Patagonia",
-    "Junaeb",
-    "Juventud Republicana",
+    "La Discusión Chillán",
+    "La Prensa Austral",
+    "La Tribuna Los Ángeles",
+    "Ladera Sur",
+    "Meganoticias",
+    "Ministerio del Medio Ambiente",
+    "PPD",
+    "Pauta",
+    "País Circular",
+    "Pontificia Universidad Católica",
+    "Pontificia Universidad Católica de Valparaíso",
+    "Primera B de Chile",
+    "Programa de Pueblos Indígenas PNUD Chile",
+    "Pulso (La Tercera)",
+    "Radio Agricultura",
+    "Radio Bienvenida Temuco",
+    "Radio Bío-Bío",
+    "Radio Concierto",
+    "Radio El Conquistador",
+    "Radio Estrella del Mar",
+    "Radio Polar Noticias",
+    "Radio Polar Punta Arenas",
+    "Radio Rock & Pop",
+    "Radio Sago Osorno",
+    "Reporte Minero",
+    "Revista Electricidad",
+    "Revista Nueva Minería y Energía",
+    "Revista Paula",
+    "Sabes.cl",
+    "Servicio de Evaluación Ambiental",
+    "Soy Antofagasta",
+    "Soy Chile (red regional)",
+    "Soy Valparaíso",
+    "Superintendencia de Salud",
+    "The Clinic",
+    "Timeline Antofagasta",
+    "Universidad Católica del Maule",
+    "Universidad Diego Portales",
+    "Universidad de Chile",
+    "Universidad de Concepción",
+    "Universidad de La Frontera",
+    "Universidad de Valparaíso",
+    "Universidad del Bío-Bío",
+    "Universidad del Desarrollo"
+   ],
+   "confianza": "Alta",
+   "cuadrante": "conversa",
+   "cuadrante_previo": null,
+   "entrada": "farandula",
+   "recorrido": [
+    {
+     "nicho": "farandula",
+     "fecha": "2026-12-05"
+    },
+    {
+     "nicho": "jovenes",
+     "fecha": "2026-12-05"
+    },
+    {
+     "nicho": "regiones",
+     "fecha": "2026-12-05"
+    },
+    {
+     "nicho": "salud",
+     "fecha": "2026-12-05"
+    },
+    {
+     "nicho": "tecnologia",
+     "fecha": "2026-12-05"
+    },
+    {
+     "nicho": "izquierda",
+     "fecha": "2026-12-06"
+    },
+    {
+     "nicho": "ambientalismo",
+     "fecha": "2026-12-07"
+    },
+    {
+     "nicho": "finanzas",
+     "fecha": "2026-12-07"
+    }
+   ],
+   "nueva": true,
+   "tendencia": "Nueva",
+   "regiones": {
+    "Atacama": 44,
+    "La Araucanía": 45,
+    "Metropolitana": 17,
+    "Antofagasta": 47,
+    "Arica y Parinacota": 0,
+    "Coquimbo": 27,
+    "Magallanes": 41,
+    "Tarapacá": 41,
+    "Valparaíso": 22,
+    "Los Ríos": 59,
+    "Biobío": 51,
+    "O'Higgins": 41,
+    "Maule": 36,
+    "Los Lagos": 30,
+    "Aysén": 100
+   },
+   "medios_regionales": {
+    "Magallanes": 27,
+    "Coquimbo": 8,
+    "O'Higgins": 8,
+    "Antofagasta": 16,
+    "Valparaíso": 17,
+    "Maule": 14,
+    "Biobío": 21,
+    "Los Lagos": 3,
+    "Metropolitana": 7,
+    "Atacama": 4,
+    "Aysén": 4,
+    "La Araucanía": 3,
+    "Ñuble": 1
+   },
+   "titulares": [
+    {
+     "titulo": "DELEGACIÓN PRESIDENCIAL E INACH IMPULSAN INICIATIVAS PARA FORTALECER LA IDENTIDAD ANTÁRTICA EN PUERTO WILLIAMS",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaUtJdTdBaXNqYWNxZnRIMjdXa2VmSEFtUTRncU90dHdKZkZGcHd3TUNqQTRBMXRWalpua0FxOWtGZ1FRZ2xSUy1TekNMREZIa0NHeUl6cTBpOXljalFDa0pVTW9Cbk9BWEFEbVFDblk2aE9rZlc5aDNmQ1pRQWdYNU9LWWRRSXc1VkliSUk2WTlpdjI1RE9xVVM3bFlXRW11Z3JKc2lzV2pvSFlLLVF4ZXNkUTZWQTFMZ1BpZ1o3WTYydw?oc=5",
+     "fuente": "Radio Polar Punta Arenas",
+     "nicho": "farandula",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "CIDERE celebró sus 50 años y proyecta una nueva etapa para impulsar el desarrollo regional",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNLTRzTzV1c2oxRmNjZjY5dThMN0RJX21mSWhKQzNHdTRHeUtBUDM5N1FlMnhLeGRoSUc3SHRHYzNSRm9yZlJZd1BDZlNpODlLaXRwQTF3UTZIMXduVEhZOHl6bkxUM3FqWDloY3d6YzFKVVhaNjNzeG1Fa3cyalBoSXhZcW00ckR0OHVUQVIzMUU3OW1zdGpNSTZXZnkyLUk5SnRvb0o1X1NlNnZmSXU1R1plci00VjlIUElJcW1JRTl4ZVcxNzFDWjdzTnN1UmxzVGZ2QnJqTGlRVWZK?oc=5",
+     "fuente": "El Día La Serena",
+     "nicho": "regiones",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "II Seminario Aula Natural propone integrar el contrafuerte cordillerano a la planificación urbana de Santiago",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNM3ZUWWVXZWdHaW5HUVVhSUFrT2J5d2pLbTVtRTIzOFZncndNRUpLXzlVLWRIckhoYkM0NGhYWjlCWjJUT0VTeUl5UnYtWVFjQkpDZlkzTWhIRW1oRzhUZno1V3BxdVdjb2RqZzlfWS1KcW5kVjdMbTB3T21menJ5aVBBaC1CQ0ZjZkJTMVRndGlVTW1obVpxVlVoV3B2dWJiR2pudGxnRTMyMnhhOWhNbDhEOEtoNi04eDh5d08waGhtLVZyQXR2YjhwYVVKTHRzT1NfNWZ3VFlGQkdFLVkyWkNR?oc=5",
+     "fuente": "Ladera Sur",
+     "nicho": "ambientalismo",
+     "fecha": "2026-12-10",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "ExpoVivienda 2027 reunirá más de 150 proyectos",
+     "enlace": "https://chocale.cl/2026/12/expovivienda-2027-reunira-mas-de-150-proyectos/",
+     "fuente": "Chocale",
+     "nicho": "finanzas",
+     "fecha": "2026-12-10",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Seminario \"Extorsión y control territorial: el fenómeno de las 'vacunas' en Chile\"",
+     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xVnNuQ28yQlRaaUVab0R6S0d4ckZPVlVFU1hfc2VDakZDTmJWQ1htZDB1cGRQcFJKd2E3bTlNd2k5WFB1c1o2bkZ2Z1o2WXFHU0xXdnVzRGttUVFQT3pVeVE1eUF1OEc2cFhNeXBScF8wMHpmWUV1MXFDTnVnUQ?oc=5",
+     "fuente": "Universidad de Chile",
+     "nicho": "jovenes",
+     "fecha": "2026-12-10",
+     "canal": "web",
+     "interacciones": null
+    }
+   ]
+  },
+  {
+   "id": "74da05a3c4",
+   "nombre": "¿Habrá racionamiento de agua potable?: autoridades detallan lo que…",
+   "resumen": "",
+   "busqueda": "agua potable",
+   "marco": "seguridad",
+   "clasificado_por": "palabras",
+   "palabras": [
+    "agua",
+    "rio",
+    "agua potable",
+    "potable",
+    "mapocho",
+    "bronces"
+   ],
+   "nichos": [
+    "ambientalismo",
+    "derecha",
+    "farandula",
+    "finanzas",
+    "izquierda",
+    "jovenes",
+    "regiones",
+    "tecnologia"
+   ],
+   "n_nichos": 8,
+   "nichos_mencion": [
+    "ambientalismo",
+    "derecha",
+    "farandula",
+    "finanzas",
+    "futbol",
+    "hogar",
+    "humor",
+    "izquierda",
+    "jovenes",
+    "mascotas",
+    "regiones",
+    "tecnologia"
+   ],
+   "nichos_previos": 0,
+   "busquedas": 1,
+   "busquedas_previas": 1,
+   "busquedas_viejas": false,
+   "intensidad": 200,
+   "intensidad_previa": 4,
+   "interacciones": 14552,
+   "interacciones_previas": 0,
+   "vistas": 2807,
+   "canales": {
+    "web": 166,
+    "instagram": 26,
+    "youtube": 8
+   },
+   "cuentas": [
+    {
+     "fuente": "Radio Bío-Bío",
+     "nicho": "regiones",
+     "interacciones": 6272,
+     "posts": 2,
+     "enlace": "https://www.instagram.com/reel/DgyOwK8NwVZ/"
+    },
+    {
+     "fuente": "Ladera Sur",
+     "nicho": "ambientalismo",
+     "interacciones": 2235,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DgxokYikXY2/"
+    },
+    {
+     "fuente": "Modatima",
+     "nicho": "ambientalismo",
+     "interacciones": 1941,
+     "posts": 2,
+     "enlace": "https://www.instagram.com/reel/DgxiajgxuSH/"
+    },
+    {
+     "fuente": "El Desconcierto",
+     "nicho": "izquierda",
+     "interacciones": 1313,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/DgxyxAiNMXP/"
+    }
+   ],
+   "fuentes": 80,
+   "lista_fuentes": [
+    "24 Horas",
+    "ADN Radio",
+    "Agrimundo",
+    "Antofagasta TV",
+    "Bloomberg Línea",
+    "CONAF Fauna",
+    "Canal 2 San Antonio",
+    "Canal 9 Biobío Televisión",
+    "Centro de Investigación en Ecosistemas de la Patagonia",
+    "Chilevisión",
+    "Chocale",
+    "Cobresal",
+    "Contivisión Maule",
+    "Deportes Antofagasta",
+    "Diario Chañarcillo",
+    "Diario El Centro Talca",
+    "Diario El Ovallino",
+    "Diario Financiero",
+    "Diario Talca",
+    "ESPN Chile",
+    "El Ciudadano",
+    "El Desconcierto",
+    "El Divisadero",
+    "El Día La Serena",
+    "El Dínamo",
+    "El Líbero",
+    "El Morrocotudo",
+    "El Rancagüino",
+    "El Tipógrafo",
+    "Emol Economía",
+    "Fundación Terram",
+    "G5noticias",
+    "ITV Patagonia",
+    "La Cuarta",
     "La Discusión Chillán",
     "La Prensa Austral",
     "La Tribuna Los Ángeles",
     "Ladera Sur",
     "Mega",
     "Meganoticias",
-    "Obispado de Chillán",
-    "Obispado de Iquique",
-    "Obispado de Punta Arenas",
-    "Obispado de Rancagua",
-    "Obispado de Talca",
-    "Obispado de Valparaíso",
+    "Modatima",
+    "Mongabay Latam",
+    "OLCA",
+    "ONG Ecosistemas",
+    "Pontificia Universidad Católica",
+    "Publimetro",
+    "Pulso (La Tercera)",
+    "Página 7",
     "Radio Agricultura",
     "Radio Bío-Bío",
+    "Radio Concierto",
+    "Radio Cooperativa Regiones",
     "Radio El Conquistador",
-    "Radio FM Dos",
     "Radio Infinita",
-    "Radio María Chile",
-    "Radio Polar Noticias",
+    "Radio Madero Iquique",
     "Radio Polar Punta Arenas",
-    "Radio Pudahuel",
     "Radio Rock & Pop",
     "Radio Sago Osorno",
     "Radio Santa María Aysén",
     "Radio Universidad de Chile",
+    "Reporte Minero",
+    "Resumen Chile",
     "Revista Capital",
+    "Revista Nueva Minería y Energía",
+    "Rockaxis",
     "Sabes.cl",
-    "Sociedad Chilena de Enfermedades Respiratorias",
     "Soy Antofagasta",
     "Soy Chile (red regional)",
+    "Soy Puerto Montt",
+    "Soy Valparaíso",
+    "Superintendencia del Medio Ambiente",
     "T13",
     "TVN",
+    "TVU Concepción",
+    "The Clinic",
     "Timeline Antofagasta",
-    "Universidad Católica (club)",
-    "Universidad Católica del Maule",
-    "Universidad Católica del Norte",
+    "Tribunal Ambiental de Santiago",
+    "Universidad de Chile",
     "Universidad de Concepción",
-    "Universidad de La Serena",
-    "Universidad de Valparaíso",
-    "Universidad de los Andes"
+    "Universidad de Valparaíso"
    ],
    "confianza": "Alta",
    "cuadrante": "conversa",
-   "cuadrante_previo": null,
+   "cuadrante_previo": "burbuja",
    "entrada": "farandula",
    "recorrido": [
     {
@@ -3854,106 +3911,107 @@
      "fecha": "2026-12-05"
     },
     {
-     "nicho": "fe",
-     "fecha": "2026-12-05"
-    },
-    {
-     "nicho": "finanzas",
+     "nicho": "regiones",
      "fecha": "2026-12-05"
     },
     {
      "nicho": "izquierda",
-     "fecha": "2026-12-05"
-    },
-    {
-     "nicho": "regiones",
-     "fecha": "2026-12-05"
+     "fecha": "2026-12-06"
     },
     {
      "nicho": "jovenes",
      "fecha": "2026-12-06"
     },
     {
-     "nicho": "mascotas",
-     "fecha": "2026-12-09"
+     "nicho": "ambientalismo",
+     "fecha": "2026-12-07"
+    },
+    {
+     "nicho": "finanzas",
+     "fecha": "2026-12-07"
+    },
+    {
+     "nicho": "tecnologia",
+     "fecha": "2026-12-07"
     }
    ],
-   "nueva": true,
-   "tendencia": "Nueva",
+   "nueva": false,
+   "tendencia": "Sube",
    "regiones": {
-    "Atacama": 50,
-    "La Araucanía": 51,
-    "Metropolitana": 100,
-    "Antofagasta": 61,
-    "Arica y Parinacota": 47,
-    "Coquimbo": 62,
-    "Magallanes": 83,
-    "Tarapacá": 59,
-    "Valparaíso": 82,
-    "Los Ríos": 60,
-    "Biobío": 61,
-    "O'Higgins": 60,
-    "Maule": 59,
-    "Los Lagos": 53,
-    "Aysén": 65
+    "Atacama": 51,
+    "La Araucanía": 64,
+    "Metropolitana": 56,
+    "Antofagasta": 49,
+    "Arica y Parinacota": 0,
+    "Coquimbo": 68,
+    "Magallanes": 60,
+    "Tarapacá": 49,
+    "Valparaíso": 55,
+    "Los Ríos": 100,
+    "Biobío": 59,
+    "O'Higgins": 62,
+    "Maule": 77,
+    "Los Lagos": 85,
+    "Aysén": 75
    },
    "medios_regionales": {
-    "Magallanes": 10,
-    "Tarapacá": 6,
-    "Ñuble": 6,
-    "Valparaíso": 6,
-    "Antofagasta": 7,
-    "Metropolitana": 4,
-    "Biobío": 23,
-    "O'Higgins": 9,
-    "Los Lagos": 3,
-    "Aysén": 1,
+    "Ñuble": 10,
+    "Valparaíso": 7,
     "Maule": 6,
+    "Antofagasta": 6,
+    "Aysén": 11,
+    "Biobío": 9,
+    "Coquimbo": 2,
+    "Magallanes": 8,
     "Arica y Parinacota": 1,
-    "Coquimbo": 2
+    "O'Higgins": 2,
+    "Los Lagos": 2,
+    "Tarapacá": 1,
+    "Metropolitana": 3,
+    "Atacama": 2
    },
    "titulares": [
     {
-     "titulo": "BENDICIÓN DE UN NUEVO PESEBRE EN LA PARROQUIA CATEDRAL",
-     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaEJpTkFJckVyMmFJR1V0aEcwWDl3eWgtemkwWFY1QmZLcV9saTUtcDNkQnVOR3pwaVJjWE5UNUJkVDBOcmcwRUhOWktrRU95U2hBVWlCX0FsOFQ4RVJrcXlMZkRvZUJNcVZFWmFvNVRnQ3Npc28zTkN5Q2RQTEpGN29MYWk0YUtuZGJnc1dVQQ?oc=5",
-     "fuente": "Obispado de Punta Arenas",
-     "nicho": "fe",
+     "titulo": "Inversión de $3.350 millones: Inauguran en Quirihue tranque de agua cruda",
+     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcmVSSlZfVWxCMjVGTnNZLU9sSy1lcFQtQU5QakdkMzlVQjJuVmVBTGE1OHU0azRCRTVyMHpUWkp5TFRGRU8yZmRIdUpsQUJVeHdwM0lBaEVKa1RveE5wQ29CbzhyTjc5dFh2SldNV3I3dXRqNXV2Qm0zYkZSMjhzWWdfa21INkNWNGVYejJIV3lIbF9ydUNYUkZybw?oc=5",
+     "fuente": "La Discusión Chillán",
+     "nicho": "regiones",
      "fecha": "2026-12-11",
      "canal": "web",
      "interacciones": null
     },
     {
-     "titulo": "Cátedra de la UTA aborda raíces históricas del baile tradicional del cachimbo en comunidades tarapaqueñas",
-     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ0dMRUtRdVRUMUFrTVo0OWlzOFRNWkl6Q0p1ZEx1WnFQajhlZzVTSy1haTkxMXotSExEcTJpdTRpNWN0bGFTOGx2d1JySXNWNGFPcm45V3BTdlAtR2x6RlR1YXpaU1NpeVFXZHhJOVZob3NDVEhYS0FHS19rNjJFWl93VnBFUkxwMTJzalQxWF8xNFZtNUhyZEdWY0hFbGZSNHdYM0VPSGZERnc2ZE9pM1V4OFlyNHVuRl9sbmRVTlJYNEh6a3FLWDkzYWFZd2JoWVpF?oc=5",
-     "fuente": "Edición Cero Iquique",
-     "nicho": "regiones",
-     "fecha": "2026-12-10",
+     "titulo": "[Mongabay] El Niño en Latinoamérica: Perú y Ecuador bajo el agua mientras se advierten sequías en Colombia, Centroamérica y la Amazonía – Fundación Terram",
+     "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRndwekdXSW5sT3d1TFgwY1o4a3NSMmgtRF9vbkVMTnJydnJ2WHc0VEdNQzFKRXZOS0tqZ1lfRndRLXVNS0dGbDlWMUp2ZkNfNUNRc29Qck1pS05nWVVGMFZqWWJKSmtUdE5rNXdVZ1B6bklFS25HNnpwMjZsdnZIby1welE1azlaMV8yUUM3TGxxdG15cURDUkVOc2ZVRGd4Z1lIeG9xbVRMZ2xCM2J6cmFxdE1ZR054SjBfcWxKTm9SYVFXalo1czd6YktzYkhjMURPdmRKNDFPVnpkWmdaYTZORmpjX0x0blE?oc=5",
+     "fuente": "Fundación Terram",
+     "nicho": "ambientalismo",
+     "fecha": "2026-12-11",
      "canal": "web",
      "interacciones": null
     },
     {
-     "titulo": "¡Sigue en vivo la celebración de los 5 años de Aster!",
-     "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVzVFRnB1UUlZNzE4WHllWmdxcnpndWFBb2VTdjBpcUhsVC0tdFlLZnd0X0JvWUxKVjdHMDFyX01ENkw5RV9iRHlocUVvUllkdHl4VDhYMHRZdWZpYndwX2pIb2Q2Z1ZXcWt1blJ6emppM0ttQV9GTEhLU0hucHR5S2lB?oc=5",
+     "titulo": "#UnDíaMenos | “El Vertedero Municipal tendrá el diseño de un parque, va a tener mucha vegetación y juegos de agua”",
+     "enlace": "https://www.instagram.com/reel/DgyaRy7hXVv/",
      "fuente": "Timeline Antofagasta",
      "nicho": "farandula",
-     "fecha": "2026-12-10",
+     "fecha": "2026-12-11",
+     "canal": "instagram",
+     "interacciones": 144
+    },
+    {
+     "titulo": "Contaminación del Mapocho con metales en 2025 quedó sin investigar: Informe de DGA apuntaba a Los Bronces",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQURCSWZOYjNsZFdKNF9pVUt5RUNTZlY3THl0dFlQZGZMN0RhNVR0TmllQlBQbnljWGdZa0VMLTdRdkVFV3hxaXdYclo4RXFXbHdGR3BURnRkWTlJZUEweEh5NGhCeEYzTFFmTVpjUWUxWUhXekNEVzVTRU5vR2lpNDJ0Z3Zjb1VyU3NrdEVENEZoc0RYS0lqbE15Vk5lQ241cjREY0tXS29QZlF5RWJZUTNpd3FGUElXMHhQQzdlSHFjRnFDYUdMSDBYOFozZmFrbGRQNQ?oc=5",
+     "fuente": "El Desconcierto",
+     "nicho": "izquierda",
+     "fecha": "2026-12-11",
      "canal": "web",
      "interacciones": null
     },
     {
-     "titulo": "CMF ajusta calendario de las APIs de requerimiento y envío de consentimientos del REDEC",
-     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRTRZOHA1OVFWOHltalhKSHREQm85TWg5OEtmcEtKSElmcHJKR1MyNlJuTUdTNEJseXBSQVRXOVViVUMwc085VTJFNi1lX2tqaE5zbkNBS09KZU42MlJJSklHcHhaWnpVbUxvOXVFZHJiVzBhdjYzbFBWOWF2dzJ2cF9qcXQxMHNVU0QyYVhGZzcxSFp2bGlSNDJEa3pTbTJnckFKeDF0Q0RCVnI3bFpLX21EWEZFck9nSWdCbmgtajZFMFdkQ2IwcnpXTkstRUZ6MXA2V2ppY2I?oc=5",
-     "fuente": "Comisión para el Mercado Financiero",
+     "titulo": "OpenAI estima que 30 millones de consultas a ChatGPT consumen la misma cantidad de agua que una ducha",
+     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSE80NjNnbEVGWTQ3VGljRjZzQkUxcDVsLVBhZU9JYXJCU2dFRzFDNGFlS2I1TzZ2RXVIM19mdkxnaWxVdTN6dVpHLVpvQnhrXzZ5Ykp2SU9BY1NEUEd3RzdNZHRMek5neFVrVjlWOXA4cldfaUYxbEhXNXp3SGx3YTQ0UlBNZU54UU5LbEFVTGJyNTRWTGVmOHBOclhXbHFuZ25Jbnl1eFBJeUw5bGJQVXFpSGpyVGNIWmdCQXdiZ2kxY1lLalVub1BwbmJaYlVEXzNONjB2UzNIeHZlOHBFcmk3aTduUzdCV0tmLXRB0gHuAUFVX3lxTFBITzQ2M2dsRUZZNDdUaWNGNnNCRTFwNWwtUGFlT0lhckJTZ0VHMUM0YWVLYjVPNnZFdUgzX2Z2TGdpbFV1M3p1WkctWm9CeGtfNnliSnZJT0FjU0RQR3dHN01kdEx6Tmd4VWtWOVY5cDhyV19pRjFsSFc1endIbHdhNDRSUE1lTnhRTktsQVVMYnI1NFZMZWY4cE5yWFdscW5nbklueXV4UEl5TDlsYlBVcWlIanJUY0haZ0JBd2JnaTFjWUtqVW5vUHBuYlpiVURfM042MHZTM0h4dmU4cEVyaTdpN25TN0JXS2YtdEE?oc=5",
+     "fuente": "Bloomberg Línea",
      "nicho": "finanzas",
-     "fecha": "2026-12-10",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Economista María Cristina Betancour: “Evidentemente, la minería no es un lastre”",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdk5UanhQc0R5MEZwQ2dmRlJhODJKNGNhZ0Q1YUVOVmZXdTM4dS03THBuUktCV2V3cFpMaFNsaE5oRV9FNGdGby16bnY2OEdTajh5TXNTQjdLZU5zVUFTT08xempkODFnOTV4aXRqWV9sclU0WXFPY0h5RDlXZDJRZXpXUGoxWVR4d2hsOHZkOU9aNzNuSzNFQVdQOFpGMnFnTXQ0aVZWQjVIbVNzZXdSa2UwWFhXdkxfeEN3cm9IbGVkSDBXSXc?oc=5",
-     "fuente": "El Dínamo",
-     "nicho": "hogar",
      "fecha": "2026-12-10",
      "canal": "web",
      "interacciones": null
@@ -3973,7 +4031,7 @@
     "personas mayores",
     "mayores",
     "mil personas",
-    "cerca mil"
+    "situacion"
    ],
    "nichos": [
     "farandula",
@@ -4003,19 +4061,19 @@
     "salud",
     "tecnologia"
    ],
-   "nichos_previos": 0,
+   "nichos_previos": 1,
    "busquedas": 0,
    "busquedas_previas": 0,
    "busquedas_viejas": false,
-   "intensidad": 211,
-   "intensidad_previa": 2,
-   "interacciones": 19868,
+   "intensidad": 225,
+   "intensidad_previa": 4,
+   "interacciones": 22521,
    "interacciones_previas": 0,
-   "vistas": 5468,
+   "vistas": 5469,
    "canales": {
-    "web": 172,
-    "instagram": 29,
-    "youtube": 10
+    "web": 178,
+    "instagram": 36,
+    "youtube": 11
    },
    "cuentas": [
     {
@@ -4047,7 +4105,7 @@
      "enlace": "https://www.instagram.com/reel/Dgu9-_jtD48/"
     }
    ],
-   "fuentes": 88,
+   "fuentes": 90,
    "lista_fuentes": [
     "24 Horas",
     "ADN Radio",
@@ -4093,6 +4151,7 @@
     "La Prensa Austral",
     "La Rata",
     "La Tribuna Los Ángeles",
+    "Mega",
     "Meganoticias",
     "Ministerio de Desarrollo Social y Familia",
     "Ministerio de Salud",
@@ -4131,6 +4190,7 @@
     "TVN",
     "The Clinic",
     "Timeline Antofagasta",
+    "Turno",
     "Universidad Adolfo Ibáñez",
     "Universidad de Atacama",
     "Universidad de Chile",
@@ -4180,34 +4240,34 @@
    "tendencia": "Sube",
    "regiones": {
     "Atacama": 0,
-    "La Araucanía": 64,
-    "Metropolitana": 66,
-    "Antofagasta": 33,
+    "La Araucanía": 68,
+    "Metropolitana": 67,
+    "Antofagasta": 40,
     "Arica y Parinacota": 0,
-    "Coquimbo": 70,
+    "Coquimbo": 73,
     "Magallanes": 0,
-    "Tarapacá": 87,
-    "Valparaíso": 85,
-    "Los Ríos": 55,
+    "Tarapacá": 80,
+    "Valparaíso": 86,
+    "Los Ríos": 51,
     "Biobío": 100,
-    "O'Higgins": 70,
-    "Maule": 58,
-    "Los Lagos": 35,
+    "O'Higgins": 54,
+    "Maule": 60,
+    "Los Lagos": 65,
     "Aysén": 0
    },
    "medios_regionales": {
-    "O'Higgins": 7,
-    "Biobío": 17,
+    "O'Higgins": 6,
+    "Biobío": 16,
+    "Arica y Parinacota": 5,
+    "Atacama": 4,
     "Metropolitana": 8,
-    "Magallanes": 14,
-    "Antofagasta": 8,
-    "Valparaíso": 23,
+    "Magallanes": 16,
+    "Antofagasta": 9,
+    "Valparaíso": 24,
     "La Araucanía": 1,
-    "Atacama": 3,
-    "Arica y Parinacota": 4,
+    "Maule": 6,
     "Aysén": 1,
-    "Ñuble": 1,
-    "Maule": 5,
+    "Ñuble": 2,
     "Los Lagos": 2,
     "Tarapacá": 2,
     "Coquimbo": 2
@@ -4232,63 +4292,62 @@
      "interacciones": null
     },
     {
-     "titulo": "Lanzamiento del informe \"Situación animal en Latinoamérica 2026\"",
-     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSTMwYU5WbmtUcms5ckNtWGtvM0REOXZVUFJzSURYLUpDNFRtQ0N3WWt3aDJUc3FkdV9JcVA3cDY5dTBKaGVBWG03V1BKVjA4S1J0YjdJWW96YWhvZmNsXzZFZG9KdnlNYktqNkpINnVaU21WWDFBdTcycDVBdlctRFRTZ085S3E1Q3BZcWlDY2xKVGVXWGx2UzVwcTRpMGc2RjMtNw?oc=5",
-     "fuente": "Universidad de Chile",
-     "nicho": "jovenes",
-     "fecha": "2026-12-10",
+     "titulo": "Contraloría detecta más de 109 mil casos de riesgo en asignación de gratuidad universitaria",
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNnk5QXI4ZEY5TGVXMHlaaFZ3M3h3U1R6SmpUTTVyRGQxbXFoamZpTExzQnc5a0d4UEZmMTliVUl6eUR5c1FWMUpsY2RlMHM4azd1X0RKdC1wYlZaR1l3eGhvSnplZ3lla1QtbG1fUWxONDRyWWU5enNRdldrY094Rl9ObVRMeEdLMURRQl9nV1VyRU91M1VoZHhxSDVrTE9VYVJpRkJlZ2ZYS09faVNNcWpHVHJoTTJGbFRDcGVaeGNidzRrVkhsaG03ZkJUSHRBR0hmMGpR?oc=5",
+     "fuente": "Pauta",
+     "nicho": "finanzas",
+     "fecha": "2026-12-11",
      "canal": "web",
      "interacciones": null
     },
     {
-     "titulo": "Una nueva píldora experimental denominada HMS1005 podría facilitar el tratamiento de las personas con diabetes tipo 2, enfermedad que impide al organismo utilizar la insulina correctamente y provoca niveles elevados de a",
-     "enlace": "https://www.instagram.com/p/Dgv8QCSm_4z/",
-     "fuente": "Mujer (La Tercera)",
-     "nicho": "hogar",
-     "fecha": "2026-12-10",
-     "canal": "instagram",
-     "interacciones": 126
+     "titulo": "El Bosque: cinco detenidos tras robo de camión de cigarrillos y recuperación de 80 mil cajetillas",
+     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOUhwT2YtVTBxU25qeVJjUWJvcWFyNHU2ZkIyYUw2WnNoREFsLWRnUl8tYmpweWM2aE1Cc3J0MGN4clZCWnUxZkN2cXJrajVDSXhpZHg4Mks5N0R2Q0RmeDVvZUZ3NXpIZDM2QnlhQ00yT1JQbDBoODJfNlptUHplUFJfOGZKajJuVVVwTF90U2ZiazM2MUd4clAzeGJZZHc0NHBHU0U4amhDQ1VxUS16eG4wQmZhVGZ3ZWV5LVNrZWpsbkhuSEVwZjVpY1V1OXVsYWpUTlRBVmd2VHYyUDZKUmdUVFBxN0FILWxVbg?oc=5",
+     "fuente": "Radio Agricultura",
+     "nicho": "derecha",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
     },
     {
-     "titulo": "Estamos mirando la vejez como realmente es o seguimos metiendo a todas las personas mayores en el mismo saco?",
-     "enlace": "https://www.instagram.com/p/Dgxas8hFzhZ/",
-     "fuente": "Hogar de Cristo",
-     "nicho": "fe",
-     "fecha": "2026-12-10",
-     "canal": "instagram",
-     "interacciones": 25
+     "titulo": "Argentina: En 3 años de Milei perdieron 468 mil empleos y cerraron más de 32 mil empresas",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORUpHVEhSOU1DVjV2NjFURjlRTTZZZE5rSjV3bTlkQ0lCT2NRNGF5cEJxaVlqS2NNWDdIOEZkWGVXUEJ0ejRBZ2pMa296aVZxZnc5eW1NNExlWVJjZElyeDRqZVBLeTZ5ektwcGtpSUVYbktrdmpfc2ptYV9Pcnhld1VsTEI3RXhJamhka3R6SDFOLTNzcC1qX2hPenN2UkFtTlR1LXE2VTNmajVlbUk4ZnV0UnJuZmNo?oc=5",
+     "fuente": "Resumen Chile",
+     "nicho": "izquierda",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
     }
    ]
   },
   {
-   "id": "0f4e0cefde",
-   "nombre": "Cuenta La Historia Domingo 6 Diciembre 2026.",
+   "id": "64b92ab006",
+   "nombre": "Caso estudiantes UC: Las siete incógnitas que la investigación aún…",
    "resumen": "",
-   "busqueda": "historia detras",
-   "marco": "humano",
+   "busqueda": "caso estudiantes",
+   "marco": "soluciones",
    "clasificado_por": "palabras",
    "palabras": [
-    "historia",
-    "lucieron",
-    "historia detras",
-    "historia mujeres",
-    "detras",
-    "armo"
+    "estudiantes",
+    "escolar",
+    "caso estudiantes",
+    "colegio",
+    "derecho",
+    "uach"
    ],
    "nichos": [
     "farandula",
     "fe",
     "finanzas",
-    "futbol",
+    "hogar",
     "izquierda",
     "jovenes",
-    "mascotas",
-    "regiones"
+    "regiones",
+    "tecnologia"
    ],
    "n_nichos": 8,
    "nichos_mencion": [
     "ambientalismo",
-    "derecha",
     "farandula",
     "fe",
     "finanzas",
@@ -4298,138 +4357,139 @@
     "izquierda",
     "jovenes",
     "mascotas",
+    "pueblos",
     "regiones",
-    "salud"
+    "salud",
+    "tecnologia"
    ],
    "nichos_previos": 0,
    "busquedas": 0,
    "busquedas_previas": 0,
    "busquedas_viejas": false,
-   "intensidad": 140,
-   "intensidad_previa": 2,
-   "interacciones": 53054,
+   "intensidad": 171,
+   "intensidad_previa": 1,
+   "interacciones": 12570,
    "interacciones_previas": 0,
-   "vistas": 31625,
+   "vistas": 46,
    "canales": {
-    "web": 83,
-    "instagram": 40,
-    "youtube": 17
+    "web": 147,
+    "instagram": 21,
+    "youtube": 3
    },
    "cuentas": [
     {
-     "fuente": "Universidad Católica (club)",
-     "nicho": "futbol",
-     "interacciones": 12391,
-     "posts": 3,
-     "enlace": "https://www.instagram.com/p/DgndFsRBXAi/"
+     "fuente": "The Clinic",
+     "nicho": "humor",
+     "interacciones": 4914,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DgqGIPGTJR-/"
     },
     {
-     "fuente": "Canal 13",
-     "nicho": "farandula",
-     "interacciones": 7413,
+     "fuente": "Mujer (La Tercera)",
+     "nicho": "hogar",
+     "interacciones": 4653,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/Dgp_waOiagG/"
+    },
+    {
+     "fuente": "Ministerio de Educación",
+     "nicho": "hogar",
+     "interacciones": 838,
      "posts": 2,
-     "enlace": "https://www.instagram.com/reel/DgsNwkmk5SA/"
+     "enlace": "https://www.instagram.com/p/DgoF7OiAsSC/"
     },
     {
-     "fuente": "24 Horas",
+     "fuente": "Antofagasta TV",
      "nicho": "farandula",
-     "interacciones": 3767,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/reel/DgyCGHFAelp/"
-    },
-    {
-     "fuente": "Deportes Iquique",
-     "nicho": "futbol",
-     "interacciones": 3169,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/p/DgvqEtXxhyd/"
+     "interacciones": 568,
+     "posts": 2,
+     "enlace": "https://www.instagram.com/reel/DgycoMWBEwe/"
     }
    ],
-   "fuentes": 79,
+   "fuentes": 78,
    "lista_fuentes": [
     "24 Horas",
-    "ANAMURI (mujeres rurales e indígenas)",
-    "Banco de Chile",
+    "Acción Educar",
+    "Antofagasta TV",
+    "Arzobispado de Puerto Montt",
     "Bloomberg Línea",
+    "Braga (El Mostrador)",
+    "CONAF",
+    "CUT Central Unitaria de Trabajadores",
     "Canal 13",
-    "Canal 9 Biobío Televisión",
-    "Caritas Chile",
-    "Chilevisión",
-    "Club de Perros y Gatos",
-    "Conferencia Episcopal de Chile",
-    "Deportes Iquique",
-    "Deportes La Serena",
-    "Deportes Puerto Montt",
-    "Diario Chañarcillo",
-    "Diario Talca",
-    "Diócesis de Linares",
+    "Canal 2 San Antonio",
+    "Chocale",
+    "Colegio Médico Veterinario",
+    "Crónica Chillán",
+    "DEMRE (PAES)",
+    "Desafío Levantemos Chile",
+    "Diario Concepción",
+    "Diario El Ovallino",
+    "Duoc UC",
     "El Ciudadano",
-    "El Desconcierto",
     "El Divisadero",
     "El Día La Serena",
     "El Morrocotudo",
     "El Observador Quillota",
+    "El Pingüino",
     "El Rancagüino",
     "El Tipógrafo",
-    "Emol Economía",
-    "En Cancha",
-    "Everton de Viña del Mar",
     "Ex-Ante",
-    "Fundación Ayuda Callejeros",
-    "Fundación Esperanza Animal",
-    "Fundación Vida de Gatos",
+    "Fenpruss",
+    "Fundación Cristo Vive",
+    "Fundación Familias Primero",
     "G5noticias",
-    "Greenpeace Chile",
-    "Hogar de Cristo",
+    "INDAP",
     "ITV Patagonia",
-    "Juventud Socialista",
-    "La Cuarta",
+    "Inacap",
+    "Instituto Nacional de Deportes",
+    "Instituto Nacional de Derechos Humanos",
     "La Discusión Chillán",
     "La Prensa Austral",
-    "La Rata",
     "La Tribuna Los Ángeles",
-    "Lollapalooza Chile",
-    "Mega",
-    "Meganoticias",
-    "Ministerio de Salud",
-    "Movistar Arena",
-    "Primera B de Chile",
-    "Página 7",
-    "Radio Activa",
-    "Radio Agricultura",
+    "Ministerio de Educación",
+    "Ministerio de las Culturas",
+    "Ministerio del Medio Ambiente",
+    "Mujer (La Tercera)",
+    "Pontificia Universidad Católica",
+    "Pontificia Universidad Católica de Valparaíso",
     "Radio Bío-Bío",
-    "Radio Carolina",
-    "Radio Concierto",
+    "Radio Cooperativa Regiones",
     "Radio Corazón",
-    "Radio Disney Chile",
     "Radio El Conquistador",
-    "Radio FM Dos",
-    "Radio Futuro",
-    "Radio Madero Iquique",
+    "Radio Polar Noticias",
     "Radio Polar Punta Arenas",
-    "Radio Pudahuel",
-    "Radio Rock & Pop",
-    "Radio Sago Osorno",
-    "Revista Paula",
-    "Rockaxis",
+    "Reporte Minero",
+    "Revista Electricidad",
+    "SEREMI Educación Biobío",
+    "SEREMI Educación Los Lagos",
     "Sabes.cl",
-    "Sifup (Sindicato de Futbolistas Profesionales)",
+    "Servicio de Salud Magallanes",
     "Soy Antofagasta",
+    "Soy Chile (red regional)",
+    "Soy Puerto Montt",
     "Soy Valparaíso",
-    "TVN",
-    "Teletón",
+    "T13",
     "The Clinic",
-    "Turno",
-    "Universidad Adolfo Ibáñez",
+    "Timeline Antofagasta",
+    "Universidad Arturo Prat",
     "Universidad Austral de Chile",
-    "Universidad Católica (club)",
+    "Universidad Católica del Maule",
+    "Universidad Católica del Norte",
+    "Universidad Diego Portales",
+    "Universidad de Atacama",
     "Universidad de Chile",
     "Universidad de Concepción",
-    "Universidad de Valparaíso"
+    "Universidad de Los Lagos",
+    "Universidad de Magallanes",
+    "Universidad de O'Higgins",
+    "Universidad de Tarapacá",
+    "Universidad de Valparaíso",
+    "Universidad del Desarrollo"
    ],
    "confianza": "Alta",
    "cuadrante": "conversa",
-   "cuadrante_previo": "burbuja",
+   "cuadrante_previo": null,
    "entrada": "farandula",
    "recorrido": [
     {
@@ -4437,11 +4497,15 @@
      "fecha": "2026-12-05"
     },
     {
-     "nicho": "fe",
+     "nicho": "finanzas",
      "fecha": "2026-12-05"
     },
     {
-     "nicho": "futbol",
+     "nicho": "hogar",
+     "fecha": "2026-12-05"
+    },
+    {
+     "nicho": "jovenes",
      "fecha": "2026-12-05"
     },
     {
@@ -4449,377 +4513,98 @@
      "fecha": "2026-12-05"
     },
     {
-     "nicho": "finanzas",
-     "fecha": "2026-12-06"
-    },
-    {
-     "nicho": "jovenes",
-     "fecha": "2026-12-06"
-    },
-    {
-     "nicho": "mascotas",
-     "fecha": "2026-12-06"
-    },
-    {
      "nicho": "izquierda",
-     "fecha": "2026-12-08"
+     "fecha": "2026-12-06"
+    },
+    {
+     "nicho": "fe",
+     "fecha": "2026-12-07"
+    },
+    {
+     "nicho": "tecnologia",
+     "fecha": "2026-12-09"
     }
    ],
-   "nueva": false,
-   "tendencia": "Sube",
+   "nueva": true,
+   "tendencia": "Nueva",
    "regiones": {
     "Atacama": 0,
-    "La Araucanía": 0,
-    "Metropolitana": 36,
+    "La Araucanía": 70,
+    "Metropolitana": 92,
     "Antofagasta": 0,
     "Arica y Parinacota": 0,
-    "Coquimbo": 0,
+    "Coquimbo": 100,
     "Magallanes": 0,
     "Tarapacá": 0,
-    "Valparaíso": 100,
+    "Valparaíso": 48,
     "Los Ríos": 0,
-    "Biobío": 0,
-    "O'Higgins": 0,
-    "Maule": 0,
+    "Biobío": 28,
+    "O'Higgins": 59,
+    "Maule": 57,
     "Los Lagos": 0,
     "Aysén": 0
    },
    "medios_regionales": {
-    "Arica y Parinacota": 3,
-    "Antofagasta": 1,
-    "Los Ríos": 2,
-    "Valparaíso": 8,
-    "O'Higgins": 3,
-    "Metropolitana": 6,
-    "Magallanes": 5,
-    "Atacama": 1,
-    "Biobío": 7,
-    "Tarapacá": 3,
-    "Coquimbo": 2,
-    "Los Lagos": 2,
-    "Ñuble": 1,
-    "Aysén": 2,
-    "Maule": 1
-   },
-   "titulares": [
-    {
-     "titulo": "La peculiar historia del fan que viajó desde Lima para ver a Slayer en Chile con un objetivo en especifico: ojo a su reacción",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUzRkaEZWZ1huUlRJWl9PNnZLU2txRFBRQkZRU2VKaENReFFBUVpDMEh5VFdyUzFYZ2RUZFpaQV9iRTZ4NGtMR0JRRkJOakhCRndjRHVaUkt1SF9YRG1aTlNZc1NSVVF4d2p6cWVvQlY0RUo5bHBCS1JGZmhlelR6d1F1SnJLRkhrdTFfOGVTeGw0VW1kMXloaHBGNzlYclhETWRUNUQ1WTYtLS0wb09ILTlDdTB5OVVqSXpzVGM4MDdDV1A0Z2h6NlpsTVMtMU0zTENBTG54U1QtZTdiVFpkSkx6UlVWOGMyUXRseXBlZUHSAfABQVVfeXFMTlM0ZGhGVmdYblJUSVpfTzZ2S1NrcURQUUJGUVNlSmhDUXhRQVFaQzBIeVRXclMxWGdkVGRaWkFfYkU2eDRrTEdCUUZCTmpIQkZ3Y0R1WlJLdUhfWERtWk5TWXNTUlVReHdqenFlb0JWNEVKOWxwQktSRmZoZXpUendRdUpyS0ZIa3UxXzhlU3hsNFVtZDF5aGhwRjc5WHJYRE1kVDVENVk2LS0tMG9PSC05Q3UweTlVakl6c1RjODA3Q1dQNGdoejZabE1TLTFNM0xDQUxueFNULWU3YlRaZEpMelJVVjhjMlF0bHlwZWVB?oc=5",
-     "fuente": "Radio Futuro",
-     "nicho": "farandula",
-     "fecha": "2026-12-11",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "😲Vivió en la sede de Valdivia y logró dos ascensos: la historia de José Gandarillas, quien llegaría a Deportes Temuco ⚪️🟢.",
-     "enlace": "https://www.instagram.com/p/Dgv0sD3iVwd/",
-     "fuente": "Primera B de Chile",
-     "nicho": "futbol",
-     "fecha": "2026-12-10",
-     "canal": "instagram",
-     "interacciones": 47
-    },
-    {
-     "titulo": "Comida asiática en 15 minutos: La historia de Wok Estación, el negocio que nació frente a los trenes de Puerto Varas",
-     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTUVHcjk0RkUwQ0xIc2lCZW5yMWM2eDlrTWd5aDJtdmFNOFhJRXk1MEFNUVNuenpNYnpLUHpQMHRJZGJyWmZ4bk5CTXJ0bVVXQWt2eXAxTnNIcG9ick53M09hVzFSMDdkNlF1ZUJBMTJOUUpwakp2eE9jU3c2S1VpM2Rkdm5OcWNEcTZZR2htMHh0c0UxNGUxZ1ZiNjVaSDdPRklxR21mWWVkNW9kYkE?oc=5",
-     "fuente": "Emol Economía",
-     "nicho": "finanzas",
-     "fecha": "2026-12-10",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "¿Qué ver antes de Avengers: Doomsday? Las películas y series clave para entender la nueva historia de Marvel",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOXZ4QzhCQ2hyUUpjTk9zeEl2WXNNZm5XUHJiSWVwWUtvdXVtZ2ZIY3B6MHRfR0NobHJXTF84aWptZU1lRGpnWk1tSVh6ejJzRDJ5MTAwa2E4cUFQSGJjSDRJV19nUDF5QUhQeGZaQ0xFNmFQUU56WUxBbWNObnVVVE9QcVVBLVlZelVxblhFVnYwcHRUcWhEOXAxMlJtckdWZ25KQ0J6RzZuUnF1Rk42bnlQRlRkeHEyR1ljVG00UUhwNDVHcWFtYQ?oc=5",
-     "fuente": "El Morrocotudo",
-     "nicho": "regiones",
-     "fecha": "2026-12-10",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Donación de Órganos y Tejidos: La historia de Juan",
-     "enlace": "https://www.youtube.com/watch?v=j3pyaylS_-4",
-     "fuente": "Ministerio de Salud",
-     "nicho": "salud",
-     "fecha": "2026-12-10",
-     "canal": "youtube",
-     "interacciones": null
-    }
-   ]
-  },
-  {
-   "id": "485745bda1",
-   "nombre": "Tras 20 años Los Simpsons están de regreso: el primer tráiler de…",
-   "resumen": "",
-   "busqueda": "primer",
-   "marco": "identidad",
-   "clasificado_por": "palabras",
-   "palabras": [
-    "primer",
-    "lugar",
-    "trailer",
-    "primer lugar",
-    "pelicula",
-    "primer click"
-   ],
-   "nichos": [
-    "farandula",
-    "finanzas",
-    "futbol",
-    "humor",
-    "izquierda",
-    "jovenes",
-    "regiones"
-   ],
-   "n_nichos": 7,
-   "nichos_mencion": [
-    "ambientalismo",
-    "derecha",
-    "farandula",
-    "finanzas",
-    "futbol",
-    "hogar",
-    "humor",
-    "izquierda",
-    "jovenes",
-    "regiones",
-    "tecnologia"
-   ],
-   "nichos_previos": 0,
-   "busquedas": 15,
-   "busquedas_previas": 15,
-   "busquedas_viejas": false,
-   "intensidad": 138,
-   "intensidad_previa": 2,
-   "interacciones": 127198,
-   "interacciones_previas": 0,
-   "vistas": 9086,
-   "canales": {
-    "web": 105,
-    "youtube": 5,
-    "instagram": 28
-   },
-   "cuentas": [
-    {
-     "fuente": "Universidad de Chile (club)",
-     "nicho": "futbol",
-     "interacciones": 31088,
-     "posts": 2,
-     "enlace": "https://www.instagram.com/p/Dgn9cOGmAml/"
-    },
-    {
-     "fuente": "Netflix Latinoamérica",
-     "nicho": "farandula",
-     "interacciones": 27253,
-     "posts": 2,
-     "enlace": "https://www.instagram.com/p/DgplzHQF5d2/"
-    },
-    {
-     "fuente": "ESPN Chile",
-     "nicho": "futbol",
-     "interacciones": 19849,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/reel/Dgs1VCywmUY/"
-    },
-    {
-     "fuente": "Radio Bío-Bío",
-     "nicho": "regiones",
-     "interacciones": 14711,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/p/DgxiGkdIMF2/"
-    }
-   ],
-   "fuentes": 74,
-   "lista_fuentes": [
-    "ADN Radio",
-    "Al Aire Libre",
-    "Bolavip Chile",
-    "Canal 13",
-    "Canal 9 Biobío Televisión",
-    "Chilevisión",
-    "Comedy Central Latinoamérica",
-    "Contivisión Maule",
-    "Cámara Nacional de Comercio",
-    "Diario Chañarcillo",
-    "Diario Concepción",
-    "Diario El Centro Talca",
-    "Diario El Ovallino",
-    "Diario Financiero",
-    "ESPN Chile",
-    "El Desconcierto",
-    "El Día La Serena",
-    "El Dínamo",
-    "El Morrocotudo",
-    "El Rancagüino",
-    "El Tipógrafo",
-    "En Cancha",
-    "Everton de Viña del Mar",
-    "Fotech",
-    "Fundación Plantae",
-    "G5noticias",
-    "Huachipato",
-    "La Cuarta",
-    "La Discusión Chillán",
-    "La Prensa Austral",
-    "La Tribuna Los Ángeles",
-    "Ladera Sur",
-    "Le Monde Diplomatique Chile",
-    "Meganoticias",
-    "Mujer (La Tercera)",
-    "Netflix Latinoamérica",
-    "Pauta",
-    "Picado TV Chile",
-    "Pontificia Universidad Católica",
-    "Página 7",
-    "Radio Activa",
-    "Radio Agricultura",
-    "Radio Bío-Bío",
-    "Radio Concierto",
-    "Radio Cooperativa Regiones",
-    "Radio Corazón",
-    "Radio El Conquistador",
-    "Radio FM Dos",
-    "Radio Futuro",
-    "Radio Polar Punta Arenas",
-    "Radio Pudahuel",
-    "Radio Rock & Pop",
-    "Ramón Navarro (surf de olas grandes, Pichilemu)",
-    "Redgol",
-    "Reporte Minero",
-    "Revista Capital",
-    "Rockaxis",
-    "Sabes.cl",
-    "Sociedad Agrícola y Ganadera de Osorno SAGO",
-    "Soy Chile (red regional)",
-    "Soy Puerto Montt",
-    "Soy Valparaíso",
-    "T13",
-    "TNT Sports Chile",
-    "TVN",
-    "The Clinic",
-    "Universidad Austral de Chile",
-    "Universidad Católica (club)",
-    "Universidad de Chile",
-    "Universidad de Chile (club)",
-    "Universidad de Concepción",
-    "Universidad de La Frontera",
-    "Universidad de La Serena",
-    "Universidad del Bío-Bío"
-   ],
-   "confianza": "Alta",
-   "cuadrante": "conversa",
-   "cuadrante_previo": "burbuja",
-   "entrada": "ambientalismo",
-   "recorrido": [
-    {
-     "nicho": "farandula",
-     "fecha": "2026-12-05"
-    },
-    {
-     "nicho": "finanzas",
-     "fecha": "2026-12-05"
-    },
-    {
-     "nicho": "futbol",
-     "fecha": "2026-12-05"
-    },
-    {
-     "nicho": "humor",
-     "fecha": "2026-12-05"
-    },
-    {
-     "nicho": "jovenes",
-     "fecha": "2026-12-05"
-    },
-    {
-     "nicho": "regiones",
-     "fecha": "2026-12-05"
-    },
-    {
-     "nicho": "izquierda",
-     "fecha": "2026-12-06"
-    }
-   ],
-   "nueva": false,
-   "tendencia": "Sube",
-   "regiones": {
-    "Atacama": 93,
-    "La Araucanía": 95,
-    "Metropolitana": 89,
-    "Antofagasta": 86,
-    "Arica y Parinacota": 68,
-    "Coquimbo": 100,
-    "Magallanes": 85,
-    "Tarapacá": 88,
-    "Valparaíso": 99,
-    "Los Ríos": 92,
-    "Biobío": 95,
-    "O'Higgins": 90,
-    "Maule": 91,
-    "Los Lagos": 92,
-    "Aysén": 91
-   },
-   "medios_regionales": {
-    "Biobío": 12,
-    "Metropolitana": 10,
-    "Valparaíso": 6,
-    "O'Higgins": 3,
-    "La Araucanía": 1,
-    "Ñuble": 3,
-    "Los Lagos": 2,
-    "Los Ríos": 2,
-    "Magallanes": 3,
+    "Coquimbo": 5,
+    "Biobío": 16,
+    "Aysén": 1,
+    "Magallanes": 19,
+    "Arica y Parinacota": 5,
+    "Antofagasta": 8,
+    "Valparaíso": 16,
+    "Ñuble": 4,
+    "Metropolitana": 11,
+    "O'Higgins": 6,
+    "Los Ríos": 11,
+    "Los Lagos": 5,
+    "Tarapacá": 4,
     "Atacama": 2,
-    "Maule": 3,
-    "Arica y Parinacota": 3,
-    "Coquimbo": 4
+    "Maule": 2
    },
    "titulares": [
     {
-     "titulo": "Universidad de Chile está muy cerca de cerrar a su primer refuerzo para 2027: “Muy encaminado”",
-     "enlace": "https://bolavip.com/cl/udechile/universidad-de-chile-esta-muy-cerca-de-cerrar-a-su-primer-refuerzo-para-2027-muy-encaminado",
-     "fuente": "Bolavip Chile",
-     "nicho": "futbol",
-     "fecha": "2026-12-11",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Pastelería Bristelia conquista el primer lugar en el concurso del mejor pan de Pascua de Los Ángeles",
-     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTWVWQTNOdGxiUHh4eUZOTXZ5U1FtWVdIbUZOX3pmS3VBSHp4V3NyV0NreWVjMlpsTWxjWHVZLWRxVUxsc0Zrek1iTFpPRUJBVDJ4dS1ER1ZSdDd0MG1xWnBiWkRiRzg2SWEyMVRsODNVX3V3Z2VhdXNmOXlUNk1ydmdxd3NfcFpuZW9nYXRlbWV1UVMxaFJQNTktdU80cDAyNS1BSGFScC1GOEhqdjRTdnRRTTIwcGJqcFMyWllDLTIwRUFZdk9OMUdwZ2IwTlJzVTh1eHM4U1QyLUo1MnhXbDdYcldRbU5TY0lVetIB9AFBVV95cUxNSG5MNFVaOGQyQVJSMXpVWXlKYTJ3bnZjcld1UXc2SzlyaE9kS09TRE1KcDR4U3FyLVRsREhoRDF1QlQ3TU1YS01CMmp0bE5IZ0d6ck5sb1F0MWxXaC01WUxBeW9LbS1JVDNLZW02d1NtbXA1Y2xRUl9vY3hPMXJaS1huTkx6WUdKNFVKR2lzWk83T3JiUTlsSThGOHZVei0zUUltbGN0OWNhYWdCUllLeENObHBHRzJTRjhNTXhDVjFKQ0hieGFETjUzVzhLR2VRa19YWjVBZ1ZlMmExOGk1TnJlbl9kWTNjeE5TcklKbTc3UXVG?oc=5",
-     "fuente": "La Tribuna Los Ángeles",
+     "titulo": "Colegio Amalia Errázuriz despide a directora que dedicó 31 años a la formación de estudiantes",
+     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcU1xV0VtUk85dDJFX09tVDJvNUk1a2s2MkNuT25RN2R5WDJ0a0tPZDhXNUE3WDNZbUNHc0Q1Z3NyNjV0N05IeElUOXp2VVZTbFpobDRjWHlKREtKc3NlVmhhMjlDMzBiQksxTHBVWllveDZIVUUtQkpEV2R6aEJ4UHVQQVlvekhiU29FU1dmN3hCelA5SWhyM1NEOUlFM1RzSDBQZFhYSWpHQkZSYlhzTkxsY3ZoZTFwcW5HMlRCTlZhajZzMmo5dDZXLVJLMDR5MXM5ZDVCX0gzdDZBQlZVWg?oc=5",
+     "fuente": "El Día La Serena",
      "nicho": "regiones",
      "fecha": "2026-12-11",
      "canal": "web",
      "interacciones": null
     },
     {
-     "titulo": "Filtran nombre de primer participante de Gran Hermano: es influencer, hijo de recordado actor y expareja de conocida actriz porno",
-     "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONXE0c0YxSGhWMHhUVkdGU3dWUUtiekRJaWxjb1JtVWZBaE81UEJicXZWWTRuM1gyb2ZSdkRKMUllNzlOeTNyZkc1OHJKVTlicDgzbTVXN29wLVJwS0I2T2JIZ2FOME11SkMtcHEyQnhTYWJkT25MUkpMVmNTVFZQci14MGtSbWJQN2JBWUYyWENVdlhGZVZkWGw3N2dQY1JBazMwQ19YSWNMaWRwc3pRRmFZYWtmdmxfb1hwX18wSE9MV3MxczdpZGVSendHbzFHd253bUhaZmVKaHFkYjNqa3hqa1V0OEYyQlJqcTRuMVUyZ3Q5RTAwZ1I0NDBWNUdLQTdvWtIBpgJBVV95cUxQMFphZklZU3lRRGRyRWhWMS11NWEwdldwY3pNcnB3VlNScHFvc1BHWkVkQXdZNTBKMF94Yk1OSEViQmtOUFk3ajNGYkd2RmVzMkZLd0xWMGZBN1N3UUhqdndnU3NWR29lbzRqZzc4RmIzRDAyT1BZT2E5M1UyUWZnUTA2OUkzLVVHdDdqVWExOV9KczQzVDMzUVE2ZWtIdXFQNmZTTnFiVDhPS3Z6WkRqc25CbWItYWhZRmdMdnhJa05WRTFiUXp4Sk5jNkZFTjl2dUp2QlpxOGtlU3IxRXNVNFF0WEJsV0J3UWcxelNFMzcyb1FDYUFSdGlwRHVwQ0JkWWNMck92UEVkdWZReVYxQ2JKOWcxWDNoNmNIa0owQXlXaEVhYmc?oc=5",
-     "fuente": "La Cuarta",
-     "nicho": "farandula",
-     "fecha": "2026-12-10",
+     "titulo": "Contraloría detecta que más de 109 mil estudiantes cambiaron su evaluación socioeconómica para obtener gratuidad",
+     "enlace": "https://www.theclinic.cl/2026/12/11/contraloria-detecta-que-mas-de-109-mil-estudiantes-cambiaron-su-evaluacion-socioeconomica-para-obtener-gratuidad/",
+     "fuente": "The Clinic",
+     "nicho": "humor",
+     "fecha": "2026-12-11",
      "canal": "web",
      "interacciones": null
     },
     {
-     "titulo": "Cuento sobre el Alzheimer y la memoria gana el primer lugar del Concurso John Maxwell Coetzee",
-     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMWU1Z2NhVnRKSVpSNW5Cc1ZBVmI5QUdYbmlhMzVOcms4ekNDMHJfSFQzc29PTjhtUHhOTk9sRU55WjBzM29NdHdKMGVKV3Bzc3BRSWFlS2Iya1Y0a0ZUOTk5alZuUkFIbVdHS0ZaeXp1VHZBaWRQTFdKcU8yR1JaMlRDM3ZWaVRLbGdYN0RUT09pSGNIUERPS1d1LTMxV3JNaHdBSU1wOEFCRkZwM09Qdw?oc=5",
-     "fuente": "Pontificia Universidad Católica",
+     "titulo": "Docentes, estudiantes y apoderados de la Escuela D-121 denuncian despidos y se mantienen en \"paro de brazos caídos\".",
+     "enlace": "https://www.instagram.com/reel/DgycoMWBEwe/",
+     "fuente": "Antofagasta TV",
+     "nicho": "farandula",
+     "fecha": "2026-12-11",
+     "canal": "instagram",
+     "interacciones": 535
+    },
+    {
+     "titulo": "Formación integral en la UDP: estudiantes de Psicología son reconocidos en deporte y cultura",
+     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOGNHRlFhT3B2aEstMVc3UERBcmtNb1JSa29Lc3NSb2I5Z3drUXBJcmRlU3JkeUxBS0VUQ0haWVRUaF9QR1RZU24zM3hnWk9EVS1XV0VSM25PaklhbHZlVUhVcjBtLVNqS2pBc0E1VHl0Y3dsVVlfb3ZPWjVyVzFkWUhsbTdqcXdaQUtGOFhLZ0hhR0RxR1RhSUJBTXo3by1sNnZBZUZ3RVFnMk9EbU1OYXdsZGlxU1YwT0E?oc=5",
+     "fuente": "Universidad Diego Portales",
      "nicho": "jovenes",
      "fecha": "2026-12-10",
      "canal": "web",
      "interacciones": null
     },
     {
-     "titulo": "¿Cómo se mandó el primer mail de Chile?",
-     "enlace": "https://www.youtube.com/shorts/9dhdPCxmXvU",
-     "fuente": "Revista Capital",
-     "nicho": "finanzas",
+     "titulo": "Medicina y deporte de resistencia: docentes y estudiantes de la UACh comparten su experiencia en el Ironman",
+     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNX0ZFbVJ0UHFYSndlQUtVc2tfRjQ5WjZRTVBiOVZ2M0oybjRrZmtyZDUwNUkzMUxDRjQ2eXpRT0pzZm1Yb2pNdHhkd0IzYmhCUG9QUG1aSFNfeXNTRTRSQmdnczZiVmtoTEJHa3UwalEtSlFtVUh2cTVhaFVNM3ZITjN3Q05JM29Zb2luTDFWY0k4di1ibWdsTzJRWXk5Q3hTY3FIT3RGYjFRVWRWcmljckthWm1RRloyUEtkUmpjY2g3X3NmWUhFeXhIU25XcjNOd1ZoVDAtTHEwTlREMzU1MVFXaHNZMXc?oc=5",
+     "fuente": "El Ciudadano",
+     "nicho": "izquierda",
      "fecha": "2026-12-10",
-     "canal": "youtube",
+     "canal": "web",
      "interacciones": null
     }
    ]
@@ -4836,13 +4621,13 @@
     "mental",
     "salud mental",
     "servicio",
-    "prevencion",
+    "seremi salud",
     "servicio salud"
    ],
    "nichos": [
+    "ambientalismo",
     "derecha",
     "farandula",
-    "hogar",
     "izquierda",
     "jovenes",
     "regiones",
@@ -4860,23 +4645,31 @@
     "izquierda",
     "jovenes",
     "regiones",
-    "salud"
+    "salud",
+    "tecnologia"
    ],
    "nichos_previos": 0,
    "busquedas": 1,
-   "busquedas_previas": 2,
+   "busquedas_previas": 1,
    "busquedas_viejas": false,
-   "intensidad": 154,
+   "intensidad": 157,
    "intensidad_previa": 1,
-   "interacciones": 5478,
+   "interacciones": 7978,
    "interacciones_previas": 0,
-   "vistas": 5788,
+   "vistas": 939,
    "canales": {
-    "web": 113,
-    "youtube": 11,
-    "instagram": 30
+    "web": 110,
+    "youtube": 9,
+    "instagram": 38
    },
    "cuentas": [
+    {
+     "fuente": "La Cuarta",
+     "nicho": "farandula",
+     "interacciones": 2263,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/Dgxq6J4KjVg/"
+    },
     {
      "fuente": "Servicio de Salud Biobío",
      "nicho": "salud",
@@ -4897,22 +4690,16 @@
      "interacciones": 694,
      "posts": 3,
      "enlace": "https://www.instagram.com/p/DgyBvogOyLO/"
-    },
-    {
-     "fuente": "The Clinic",
-     "nicho": "humor",
-     "interacciones": 573,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/p/DgsMcyzz6Hu/"
     }
    ],
-   "fuentes": 82,
+   "fuentes": 81,
    "lista_fuentes": [
     "24 Horas",
     "ADN Radio",
     "Antofagasta TV",
     "Bolavip Chile",
     "Braga (El Mostrador)",
+    "CEDEUS",
     "Canal 13",
     "Canal 9 Biobío Televisión",
     "Chilevisión",
@@ -4945,7 +4732,6 @@
     "La Cuarta",
     "La Discusión Chillán",
     "La Tribuna Los Ángeles",
-    "Libertad y Desarrollo",
     "Mega",
     "Meganoticias",
     "Ministerio de Salud",
@@ -4955,19 +4741,20 @@
     "PPD",
     "Publimetro",
     "Pulso (La Tercera)",
-    "Página 7",
     "Radio Activa",
     "Radio Agricultura",
     "Radio Bío-Bío",
     "Radio Cooperativa Regiones",
     "Radio El Conquistador",
-    "Radio Polar Noticias",
+    "Radio Madero Iquique",
     "Radio Polar Punta Arenas",
     "Radio Pudahuel",
     "Radio Sago Osorno",
+    "Radio Ñuble",
+    "Red de Salud UC Christus",
+    "Reporte Minero",
     "Revista Capital",
     "Revista Paula",
-    "Sabes.cl",
     "Servicio de Salud Atacama",
     "Servicio de Salud Aysén",
     "Servicio de Salud Biobío",
@@ -4980,9 +4767,7 @@
     "TVU Concepción",
     "The Clinic",
     "Timeline Antofagasta",
-    "UNICEF Chile",
     "Universidad Austral de Chile",
-    "Universidad Diego Portales",
     "Universidad de Antofagasta",
     "Universidad de Atacama",
     "Universidad de Chile",
@@ -4997,11 +4782,11 @@
    "entrada": "ambientalismo",
    "recorrido": [
     {
-     "nicho": "farandula",
+     "nicho": "ambientalismo",
      "fecha": "2026-12-05"
     },
     {
-     "nicho": "hogar",
+     "nicho": "farandula",
      "fecha": "2026-12-05"
     },
     {
@@ -5028,38 +4813,38 @@
    "nueva": true,
    "tendencia": "Nueva",
    "regiones": {
-    "Atacama": 83,
-    "La Araucanía": 90,
-    "Metropolitana": 83,
-    "Antofagasta": 84,
+    "Atacama": 61,
+    "La Araucanía": 88,
+    "Metropolitana": 84,
+    "Antofagasta": 81,
     "Arica y Parinacota": 0,
     "Coquimbo": 83,
-    "Magallanes": 56,
+    "Magallanes": 64,
     "Tarapacá": 100,
-    "Valparaíso": 93,
-    "Los Ríos": 83,
+    "Valparaíso": 92,
+    "Los Ríos": 88,
     "Biobío": 84,
-    "O'Higgins": 71,
-    "Maule": 90,
-    "Los Lagos": 71,
-    "Aysén": 0
+    "O'Higgins": 63,
+    "Maule": 85,
+    "Los Lagos": 72,
+    "Aysén": 68
    },
    "medios_regionales": {
-    "Magallanes": 10,
-    "Metropolitana": 3,
+    "Magallanes": 12,
+    "Ñuble": 8,
+    "Metropolitana": 2,
+    "Antofagasta": 9,
     "Valparaíso": 11,
-    "Maule": 11,
-    "Biobío": 16,
+    "Maule": 12,
+    "Biobío": 15,
     "O'Higgins": 3,
-    "Aysén": 6,
-    "Antofagasta": 8,
+    "Aysén": 7,
     "Los Ríos": 2,
     "Coquimbo": 4,
+    "Los Lagos": 2,
     "Atacama": 2,
-    "Ñuble": 5,
-    "Arica y Parinacota": 2,
-    "Los Lagos": 1,
-    "Tarapacá": 1
+    "Tarapacá": 2,
+    "Arica y Parinacota": 2
    },
    "titulares": [
     {
@@ -5067,6 +4852,24 @@
      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT0tYVFdvT1FuWGdKbW1taDUzYzBsZzVySEQ5RG9xQ3JxTnUzanhadmNZZENwVkxNUkZIRGJ3R3FnSUZJY1AwZ3JoYUo2Y0Uwa2hiNmVQRktXNjRhU05Kc3FHZFR1U3FkXzZ3X294YVB1aUV4QmlUcjZURXQ0V3BLRmNQZ1p5bnB5NHc3ejVLcUdlT0pFZUQ3WlRBRlJNV1dRTmdGYmRfNF93WGc5eVFMSTRUYXJnZlZUUXNIbXMzLU90UkJYZVZHS2RuZExiSVRuaUp4c05qeWw0RTVxbFhjQkZrMzlodw?oc=5",
      "fuente": "Chilevisión",
      "nicho": "farandula",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Hospital de San Carlos realiza primera cirugía artroscópica de codo en la red de salud de Ñuble",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUzg2OUpYYWVCdHc4cEtFT1o1YWFVcWJQNUUwYlhjcExtLVR2clNRQmNsUmxKR1pKME5jN09WNzVIN3NxOVRmMkZvVFhhbENnT3lmUl9pQzVpMVBFLWZkRGYzVmUxdUxCTzhPQXZ2cnpVQmdFT2RXb3ZFNmtyWDNLajRUYmhrV25iek85SmI0ZHR3UGFiaXNPUkkwQnpUc0hxTF96dDBENm9jSHFpSmNTN0Y5b2YwMHBwZjRj?oc=5",
+     "fuente": "La Discusión Chillán",
+     "nicho": "regiones",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Sierra Gorda SCM presenta segundo estudio social con prioridades comunitarias en salud, educación y empleo",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa2pxUXNJYnlrVFc3aUFkY1Bjc2ZoSS1wLWJwbld6Szlrd0djdHU5Mm83X0cydm5tOFFTUGpYM3RsOHpzdTV0M09DdzZPQ3FLZDY2M20tWkR1OTZvLXYwTXFGVnNNeDZ6LXBSSjM3MXJtSzctbnpUdFBBaEV2TlBmVDBqSm1XckloMGxackt0LVp2djNndWg4RGlNeTBqUkRObnNvaWhfVXRZaFp3V0kxUDg3NA?oc=5",
+     "fuente": "Reporte Minero",
+     "nicho": "tecnologia",
      "fecha": "2026-12-11",
      "canal": "web",
      "interacciones": null
@@ -5081,15 +4884,6 @@
      "interacciones": null
     },
     {
-     "titulo": "Más allá de las aulas: salud mental y consumo de drogas en la vida universitaria. Por Gregorio Calderón Riquelme, Estudiante de Sociología, Universidad de Playa Ancha | Terapeuta en Adicciones y Salud Mental USACH",
-     "enlace": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQTHhyVnZ0WkpKUzBlb2U1N1hnVnpMQlFEZWhxT2VLOHlNaExnSUlUcm5xLXNJNWU1OVJ6SEhnTzhPanNaaV9MbW9iRHk3TUcyY3ZTWkM1OVdMZFljUmRxRFExNHpSTVVZU3IySy1JZ2w1OGM5a2tHQVZkenZGWTFPOWEzbUdTS1daZXYyOUhUQ1JHQXNxVVBPZzBERDctelZBWXBaaTdvTXl0dkdjNmdSaXVpX1VGR3NvUzV0TzJPX0lac05wc29saDd3bmZQc0NRWFRZWnFyVHRlM1Rybmo4VnZmS3owb3JZUWkxaDZsUUpVUFVHVDk1ZW9KUmNNS1RwemtjZlRQUDdWVk9yemJwTlNRLWRON0JlUEZ4Uks5QmZ1ZkNjSzdReGpiQ1JQcEVaTk9aX0JWOTQxNEg0RFI3ZlN0dV9Hc25aeVRnMQ?oc=5",
-     "fuente": "G5noticias",
-     "nicho": "regiones",
-     "fecha": "2026-12-10",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
      "titulo": "La cultura como política de salud",
      "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VNGVYVkc1dG1GTkdwWEFlVnFQY3pzaDdpczk5YWdsWDM5R1I4bzdncklQb0ZmZkQ3bmJTNFBJWG1lTTc0NUc3cVZoaFZkVG9TWlBOb2Y0YVBDUzEzQ2duZ2Y4bXJGUHVxNmN3YTVvUQ?oc=5",
      "fuente": "El Líbero",
@@ -5097,15 +4891,6 @@
      "fecha": "2026-12-10",
      "canal": "web",
      "interacciones": null
-    },
-    {
-     "titulo": "En el marco de la Semana de Prevención del Cáncer Oral, el Programa Odontológico de la Unidad de Programas Transversales de APS del Servicio de Salud Biobío realizó una actividad informativa en la Feria de Plaza Pinto de",
-     "enlace": "https://www.instagram.com/p/DgxIpCpmxDv/",
-     "fuente": "Servicio de Salud Biobío",
-     "nicho": "salud",
-     "fecha": "2026-12-10",
-     "canal": "instagram",
-     "interacciones": 134
     }
    ]
   }
@@ -5135,7 +4920,7 @@
     0,
     0,
     2,
-    52
+    58
    ],
    "nichos": [
     "derecha",
@@ -5143,17 +4928,17 @@
     "izquierda",
     "regiones"
    ],
-   "titulares": 52,
+   "titulares": 58,
    "regiones": {
     "Atacama": 0,
     "La Araucanía": 0,
-    "Metropolitana": 17,
+    "Metropolitana": 25,
     "Antofagasta": 0,
     "Arica y Parinacota": 0,
-    "Coquimbo": 100,
+    "Coquimbo": 0,
     "Magallanes": 0,
     "Tarapacá": 0,
-    "Valparaíso": 38,
+    "Valparaíso": 100,
     "Los Ríos": 0,
     "Biobío": 0,
     "O'Higgins": 0,
@@ -5173,19 +4958,19 @@
      "interacciones": null
     },
     {
-     "titulo": "Codina se enfrenta a Orrego: lo acusó de generar “alarma pública” por eventual racionamiento de agua en Santiago",
-     "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSF9hV0pKU2tjUDBMTmJvOGRkcU9MX1pvYWxhQTNEdjItNW8xVS1RaFlfc3VxNDZZYnNjNlMwSUtVYWZYOGcxeF9vZjdlZl9Yb3loWHdiOVFmdy1oODJJQ1RYS0duR05NTU1pc3FIbjgyMW1PZWVXR2pjNHgyUklBQ0tDdHE5WTdLX3dUUV9uMWdqWXNRX09IbGo5Q3hRZ3hjcU9UdWh1Qy04ZmlOQU0tVHdiZ2d6Z1N3cnlUcGlyQUtYUjgyTU9iRE1ERkZfY2V4aGdyajFFYnI4R3l3YUw2UDVsMzkxVWRzSnc?oc=5",
-     "fuente": "El Dínamo",
-     "nicho": "hogar",
-     "fecha": "2026-12-10",
+     "titulo": "Lluvias en Santiago: Aguas Andinas activa plan preventivo y asegura autonomía de 37 horas de agua potable",
+     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUUJYbnkxTEZRblJlWWhiX1dmSWtIVWlVZDR3QTZaSE40QmttdnR6QTNpMmhvVlAzSWlMZjk4UkU4YjU5aXV1akQzbnUtUm50N1QxUGtfd21ocjZaZV9SRExyQmswZ2NULU5PdllLWGRKTmNlLWN4TUpiYUtGVldfOUN1eWc3VlJiWkhQcXVDaVpWTnFyMmFmZng2WUdDMW5QeVB4UjV3TFpHaGZsc1BCckpUakV0UWNrNHp4eG9pV2RvbWIzWU1mU0ZnNzJXZTN2bVNEd3BlaUh3RWRaSWZDeVhyc3BvLWc?oc=5",
+     "fuente": "Pauta",
+     "nicho": "finanzas",
+     "fecha": "2026-12-11",
      "canal": "web",
      "interacciones": null
     },
     {
-     "titulo": "EMPRESA DE AGUA POTABLE IZARRA DE LO AGUIRRE S.A. \"AVISO DE DISMINUCIÓN DE CAPITAL\"",
-     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVF95bFFTOEhyOU5icFNQSC1laUY3NzZXeWxrOEx4SUt1Q3hMZDM4Y19sWWxxMGJGb0FUYW9zMEx1REM4dkFqamJCZ3JTV0drdFlrSEtZR2JGMzlCdHlEV3AyTUdXQ01YQm9odmVQOUJOdjRhVkZjZXM0T3YzUTRMWEdHQUFWbXdqUWthWnFHQjk4OG5sYTRpTEhaYkUxcVpQT0phSFhaZ2NZTjRlT2N4OUFRUU5sZw?oc=5",
-     "fuente": "El Líbero",
-     "nicho": "derecha",
+     "titulo": "Codina se enfrenta a Orrego: lo acusó de generar “alarma pública” por eventual racionamiento de agua en Santiago",
+     "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSF9hV0pKU2tjUDBMTmJvOGRkcU9MX1pvYWxhQTNEdjItNW8xVS1RaFlfc3VxNDZZYnNjNlMwSUtVYWZYOGcxeF9vZjdlZl9Yb3loWHdiOVFmdy1oODJJQ1RYS0duR05NTU1pc3FIbjgyMW1PZWVXR2pjNHgyUklBQ0tDdHE5WTdLX3dUUV9uMWdqWXNRX09IbGo5Q3hRZ3hjcU9UdWh1Qy04ZmlOQU0tVHdiZ2d6Z1N3cnlUcGlyQUtYUjgyTU9iRE1ERkZfY2V4aGdyajFFYnI4R3l3YUw2UDVsMzkxVWRzSnc?oc=5",
+     "fuente": "El Dínamo",
+     "nicho": "hogar",
      "fecha": "2026-12-10",
      "canal": "web",
      "interacciones": null
@@ -5216,7 +5001,7 @@
     0,
     1,
     14,
-    198
+    207
    ],
    "nichos": [
     "ambientalismo",
@@ -5224,22 +5009,22 @@
     "fe",
     "regiones"
    ],
-   "titulares": 198,
+   "titulares": 207,
    "regiones": {
     "Atacama": 100,
-    "La Araucanía": 50,
-    "Metropolitana": 22,
+    "La Araucanía": 43,
+    "Metropolitana": 21,
     "Antofagasta": 0,
     "Arica y Parinacota": 0,
-    "Coquimbo": 33,
+    "Coquimbo": 43,
     "Magallanes": 0,
     "Tarapacá": 0,
-    "Valparaíso": 32,
+    "Valparaíso": 17,
     "Los Ríos": 0,
-    "Biobío": 43,
-    "O'Higgins": 0,
-    "Maule": 34,
-    "Los Lagos": 28,
+    "Biobío": 37,
+    "O'Higgins": 25,
+    "Maule": 40,
+    "Los Lagos": 40,
     "Aysén": 0
    },
    "viejo": false,
@@ -5254,19 +5039,19 @@
      "interacciones": null
     },
     {
-     "titulo": "Apicultores de O’Higgins abordan cómo proteger sus colmenas frente a cambios de temperatura y los incendios",
-     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd3A2SFRCMzRTV1ZLakhVRkViVHg4VzQzd2t6RUhIcU5BUnlnQ0RjSHB2MTJ0ODlCbTlUVFYxb2V0TlVsSEN4MTNVbUZRSlpwMkpadkoxNTB1dHFnX29LUlZhbV9OR1haaUpTeVBBRzl3MGc2TU5RTS1tbHh4UXFXVy1ZUWVpXzlWU3puWUxOTUF6aVZtMXZZZDZ1eFBacnJ3Tl96dGRDX0huMEE1V05TS25iODgtLTlnWDhqUnN3YTM?oc=5",
-     "fuente": "Universidad de O'Higgins",
-     "nicho": "jovenes",
-     "fecha": "2026-12-10",
+     "titulo": "Dos incendios simultáneos en Lota: uno corresponde al inmueble del imputado por homicidio de joven de 22 años",
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX1E3NWktQl8xcmlqMGJlN2k0Mi1IWU1iZjVUNVM0YkZGUVdBTHlHYjZaR2tRU0t3bVdnNVM0d09QLUZ4U0xJZ19ZdC11OENpSFZkQzFCc0NBYUh3Z1IzT1ppODh2ckROWGFNX1RvZjkyQ2xMb0Q2dmQxNndZNHdkcFlaTmlPU3dYOHVpWmUzR040ZFJscEM5Und5dk9yMHJ4YUZfOEVyd0tIX05GRXQwSFM2RUVRNUxDTkhUTmFJcGw5NDBGcVloTE05bUJDamV0RkUyaVlR?oc=5",
+     "fuente": "Canal 9 Biobío Televisión",
+     "nicho": "farandula",
+     "fecha": "2026-12-11",
      "canal": "web",
      "interacciones": null
     },
     {
-     "titulo": "Juntos Prevenimos: la campaña de Caritas Chile para la temporada de incendios forestales.",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWUwxSm5KMDVScUNUc09seDRKODEyQWVHdW1HdS1IWEJ5US00Q3lhazRMWjFLY2prdm5Gb1ppcTZDUjByUG5yVnFpZDlLSk9tNDgxSms5dDA4dDIzZWRURkJTTGQ5OVRxZFduZmRzWU5SNXFpYzlia3dqWDZKYTBhM3d0S1BsN3haRW42a1ZoazVXUmxTTXlsdW9GUXd4dWhTVWtNMGFpNHUzcjlLbGxqeDFod2lVSXFlbGtWMTVn?oc=5",
-     "fuente": "Conferencia Episcopal de Chile",
-     "nicho": "fe",
+     "titulo": "Apicultores de O’Higgins abordan cómo proteger sus colmenas frente a cambios de temperatura y los incendios",
+     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd3A2SFRCMzRTV1ZLakhVRkViVHg4VzQzd2t6RUhIcU5BUnlnQ0RjSHB2MTJ0ODlCbTlUVFYxb2V0TlVsSEN4MTNVbUZRSlpwMkpadkoxNTB1dHFnX29LUlZhbV9OR1haaUpTeVBBRzl3MGc2TU5RTS1tbHh4UXFXVy1ZUWVpXzlWU3puWUxOTUF6aVZtMXZZZDZ1eFBacnJ3Tl96dGRDX0huMEE1V05TS25iODgtLTlnWDhqUnN3YTM?oc=5",
+     "fuente": "Universidad de O'Higgins",
+     "nicho": "jovenes",
      "fecha": "2026-12-10",
      "canal": "web",
      "interacciones": null
@@ -5285,7 +5070,7 @@
     0,
     0,
     0,
-    0,
+    1,
     0,
     0
    ],
@@ -5297,21 +5082,21 @@
     0,
     0,
     3,
-    31
+    33
    ],
    "nichos": [
     "ambientalismo",
     "farandula",
     "regiones"
    ],
-   "titulares": 31,
+   "titulares": 33,
    "regiones": {
     "Atacama": 0,
     "La Araucanía": 0,
-    "Metropolitana": 9,
+    "Metropolitana": 8,
     "Antofagasta": 100,
     "Arica y Parinacota": 0,
-    "Coquimbo": 40,
+    "Coquimbo": 0,
     "Magallanes": 0,
     "Tarapacá": 0,
     "Valparaíso": 0,
@@ -5334,20 +5119,20 @@
      "interacciones": 228
     },
     {
+     "titulo": "Temperaturas récord en el mar frente al Biobío alertan sobre efectos de El Niño",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSF9hRElDV1B0LW9JYnFmMVRaZU5MS24wcUNVRldBdUVtMW9xSEYyQVRlUTcwcExPNHJqZFJ4cG9nd3ZmTTZDMXZ6UXIzZEhfLUpiTGk5QWNIQ1RUbkJLaTkwb1doWm1hRFNZQjMxeUp3SUJmMmNMTTVBbWVvZF8wUjdod0xMMkZ5WXJqazJhbEZzVklFRHNXUDhEbll1ci03LUhha1ZvaGhPUTdSbmlOU3lMTzQ?oc=5",
+     "fuente": "Interferencia",
+     "nicho": "izquierda",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
      "titulo": "El cambio climático eleva hasta 6.5 veces la probabilidad de más fenómenos extremos de El Niño | ESTUDIO",
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZDJyOEJpOVlGLWxUN2c0NzJlSFlfS05NR3k3QVN3UU1GZjlCbFhvcjV5Qk56eUpMRVp4TUtuUUc5QTc1b0JHOVFkN1J5WWRnc2JwSjVqTm5iY0NVN3A5TFJaNUlBMVZCNG1uQ3VFajlYaGp1cEtRTEU1SGV3emtZaTF2YnVDNTNnOXFnNXAzSGJzRUduSkVFcldVOGtueS0xYWwyNW9wZHdGOUlyU0RMMHR5OWxkMml0?oc=5",
      "fuente": "Mongabay Latam",
      "nicho": "ambientalismo",
      "fecha": "2026-12-10",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "El Niño marcaría el verano 2027: dónde subirían las temperaturas y qué pasaría con las lluvias",
-     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS2pRdUktakRqa3NnVnBEbHlCRngwVGVVMWVqZ1NtR3ZPaVZTY0lOVV9Zd1FpXzBIOFM2SjJ0T0Z0MEdHSUhuTnZDN0l2NmRHME0zX1lEbEp4eEllYVBCUjU5dlB4WHJTdGZrSF9KV0F5VUNTV25uc1J0MlRRVXp6eHB4TEhNVURHOXA3Y1JYc1Z4STRxaEVMSGFQdTQtSVpyclhZdmNrVDRxSjExS0lScnB4VUsxbnJMNTJRWURhM1hpT0o3c2ZR0gHMAUFVX3lxTE13NzFwRlZmenFWRmJIdHZndUpUeVR6UUo5S1ZqQzU1MmQ3QjJDUHJIczUtS0JOX1BEYkFNcWkzOG1nNnBUSlNpWnpXeENJU21BZktnX0Vvc1pTMldUY01vd1NKcjFTbHRWTjRFTjYtdkp5U3dmdldyUC1ucHJQVEp1OVZ6OTM3SHgzSkkyRHFWZE9fTEdwc196ejB3QkJ0X0RsRGVnNzVCVlo2d3BKWUNydERSVnFrNWxmeU53U1dZdHA3TklkOVBTeGpwNg?oc=5",
-     "fuente": "Radio Rock & Pop",
-     "nicho": "farandula",
-     "fecha": "2026-12-09",
      "canal": "web",
      "interacciones": null
     }
@@ -5357,17 +5142,17 @@
    "id": "aire",
    "nombre": "Aire y leña",
    "busqueda": "leña",
-   "indice": 35,
-   "anterior": 34,
+   "indice": 27,
+   "anterior": 27,
    "semanas_busqueda": [
-    47,
-    43,
-    41,
-    41,
-    47,
-    42,
-    34,
-    35
+    33,
+    33,
+    27,
+    32,
+    29,
+    31,
+    27,
+    27
    ],
    "semanas_titulares": [
     0,
@@ -5377,26 +5162,26 @@
     0,
     0,
     1,
-    4
+    5
    ],
    "nichos": [],
-   "titulares": 4,
+   "titulares": 5,
    "regiones": {
     "Atacama": 0,
-    "La Araucanía": 83,
+    "La Araucanía": 87,
     "Metropolitana": 15,
     "Antofagasta": 13,
     "Arica y Parinacota": 0,
-    "Coquimbo": 15,
-    "Magallanes": 45,
-    "Tarapacá": 9,
-    "Valparaíso": 18,
+    "Coquimbo": 19,
+    "Magallanes": 37,
+    "Tarapacá": 0,
+    "Valparaíso": 17,
     "Los Ríos": 100,
-    "Biobío": 46,
-    "O'Higgins": 25,
-    "Maule": 42,
-    "Los Lagos": 96,
-    "Aysén": 100
+    "Biobío": 45,
+    "O'Higgins": 26,
+    "Maule": 43,
+    "Los Lagos": 98,
+    "Aysén": 83
    },
    "viejo": false,
    "muestra": [
@@ -5441,7 +5226,7 @@
     0,
     0,
     0,
-    7,
+    0,
     0,
     0
    ],
@@ -5462,8 +5247,8 @@
    "regiones": {
     "Atacama": 0,
     "La Araucanía": 0,
-    "Metropolitana": 100,
-    "Antofagasta": 0,
+    "Metropolitana": 0,
+    "Antofagasta": 100,
     "Arica y Parinacota": 0,
     "Coquimbo": 0,
     "Magallanes": 0,
@@ -5511,17 +5296,17 @@
    "id": "litio",
    "nombre": "Litio y minería",
    "busqueda": "litio",
-   "indice": 47,
-   "anterior": 51,
+   "indice": 36,
+   "anterior": 39,
    "semanas_busqueda": [
-    58,
-    60,
-    68,
-    58,
-    66,
-    58,
-    51,
-    47
+    44,
+    45,
+    50,
+    45,
+    52,
+    44,
+    39,
+    36
    ],
    "semanas_titulares": [
     1,
@@ -5531,7 +5316,7 @@
     0,
     0,
     6,
-    125
+    135
    ],
    "nichos": [
     "ambientalismo",
@@ -5543,50 +5328,50 @@
     "regiones",
     "tecnologia"
    ],
-   "titulares": 125,
+   "titulares": 135,
    "regiones": {
-    "Atacama": 84,
+    "Atacama": 82,
     "La Araucanía": 49,
-    "Metropolitana": 49,
+    "Metropolitana": 50,
     "Antofagasta": 100,
     "Arica y Parinacota": 0,
     "Coquimbo": 63,
-    "Magallanes": 51,
-    "Tarapacá": 85,
-    "Valparaíso": 51,
-    "Los Ríos": 50,
+    "Magallanes": 58,
+    "Tarapacá": 87,
+    "Valparaíso": 53,
+    "Los Ríos": 46,
     "Biobío": 50,
-    "O'Higgins": 44,
-    "Maule": 62,
-    "Los Lagos": 52,
-    "Aysén": 54
+    "O'Higgins": 48,
+    "Maule": 67,
+    "Los Lagos": 56,
+    "Aysén": 61
    },
    "viejo": false,
    "muestra": [
     {
-     "titulo": "Mujeres de Perú crean un herbolario para proteger sus plantas medicinales amenazadas por la minería",
-     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS2R1ekVQTU9nYWlOS29pX3M2LVdyTU9TQ3JKZ3c1dmE2UG1EaHhzY0NtQlRXQnA1bkFqNThTQ0k4NjRUVmFPWmN2Z0ktZ2RuSmd6LWNlbDh4M2FIeEQ5eUo1bnBENjBGb3JpR1FhYndCWWhQNDFVMUttUjlKOF85b0J5a2owV05RaUNxZ1FZSWx2R2tETzFXLTgzWm9wcEFfQjh1SHRyMkVfaUdrYXBzdzhkdUR4WGpRd25JMzhOVzg4LVpFVUdOOVZMLUhjRmJteVFQNA?oc=5",
-     "fuente": "Mongabay Latam",
-     "nicho": "ambientalismo",
-     "fecha": "2026-12-10",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Con millonario bono: BHP confirma acuerdo con sindicato de minera Spence",
-     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWmxqSjFxUE9PSDRsZFB3d2J4M3JKZEtNZ0JYZVNBOWFfSktnS2FKbmwxdnZPUmxoMnJ4QUp6ckszWW5nNDZnY3FHdVViZlczX2k1bzZkSE9vaVBpNWtNWWt5aGhFVXFpbnNSV0UtcHo5QnZtMmRycWxsVFFfU1MzYnZxY9IBiAFBVV95cUxPck9HTElHZ09mNUNsRjl1MDhtZDRnUi1Db0k2WlN1Z3B5VWstLVVfS08taGFhZXpKUGk4ME5BdkxxTFhUTDgxYUxlbTZrSVY2U3B5dklGblYwRHVIRUNIa1pGYnVhQl8xaklFdjVGNF9rTXZpVjRlRkRtd3NsZk1qSU5WSHBlV21S?oc=5",
-     "fuente": "24 Horas",
-     "nicho": "farandula",
-     "fecha": "2026-12-10",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Jorge Cantallops, de Cesco, por producción minera: “Así como hoy explica la caída del Imacec, va a explicar su recuperación en 2027”",
-     "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOa2gyR1EyaUZ1NFVmcjZVQU81RVZxeXVhb0I4TDdYWl9fODliUVhkNFlWRGR0c01qd2oweUxkem9GM1FHeS1rZ0tYZzlZSWY0TzFNaHRrX0EwOF85UmhWY21CWTh2VDhHbG5QU2pRRHhhU2I1SzJqeWxQZUlIa0RidUdUeVRMZi12b3ktTU1hVE9LYno1X0FZcXRkSWJiaS1OUEhVRDdVMmlaa3JPZkFqdDkzTEEwMG54QVZ2VHFsOHFhOFktcGFVOWFUbkRETVRrUzZNY2NKMENQQ0c3NXlEUm9IWUlaWFVmOHNGZWpUTmhOX0FGN2FtMlRZcw?oc=5",
-     "fuente": "Pulso (La Tercera)",
+     "titulo": "Ex CMS Carey & Allende aterriza en Ruscica Abogados para liderar área minera",
+     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUnZjdmowckhVVGdRM3ZZdTE0WDFvaXhwTW1JWTA0QXVaVXJ6MjUtVWdROGZ2YVlUVzRES3N6MF92VU1Iam1vRERwc3NXN0dqMnNwVlBHRzh0SFJoakdFX1lJS3ZyQ0Z6em5ES1hQQm9wVDdvMHYzOTgwZGdUbHRSa0YzQ284MXNwRFNMZUxPUmZ1OHVLOU9FNVFpVUZkNXhNWDVQRWw0Y2xUWXFK?oc=5",
+     "fuente": "Diario Financiero",
      "nicho": "finanzas",
-     "fecha": "2026-12-10",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Sernageomin amplía el acceso público a la información geológica y minera de Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVFI2MjFQX1RYWmZsMEZNZUtmaTc3N01YR1RrUzI2YV9sRUNVNkhHWUNKZk5SQVlLLUdTU3lySjduOVJ5dlJsVU5CT0kyMzJnVlBfb3ZSVGJaamxwMEdTNWdNaFd4UnNDTTZOTEttcVR0LXRCZ1A0YVd3dnVYZlJKSzJlU2h2UXB0NGhZSzdONldSNUtnd29iWExGQUJtbGpjcFBZ?oc=5",
+     "fuente": "Soy Antofagasta",
+     "nicho": "regiones",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Bacterias recuperan 94% de cobalto en relaves mineros mediante biolixiviación",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRDVRLXdfWEZDTkZzTEIyTE11T1JmQ1A5XzhDc2c2M2w0WU5mdjJ1R3NjdlljT1N1OHRZS2xBRVM5TUJ3alZ3ZVAzQ1Q1WFc3dFE2MHFnQmJ6X2VZcGtZLTloN09BN1BYd2lLdkJWRlFodWpJNDBtU3pHdENtTzNNd0JKWEh1ay1DVFMtZ2owUHVIdGJ1ZllkbEp6RkFBU1VKMTdCcURLRE11MUJ2MEE?oc=5",
+     "fuente": "Reporte Minero",
+     "nicho": "tecnologia",
+     "fecha": "2026-12-11",
      "canal": "web",
      "interacciones": null
     }
@@ -5597,15 +5382,15 @@
    "nombre": "Mar y salmonicultura",
    "busqueda": "salmoneras",
    "indice": 2,
-   "anterior": 3,
+   "anterior": 2,
    "semanas_busqueda": [
     0,
     0,
     0,
     0,
+    2,
     0,
-    0,
-    3,
+    2,
     2
    ],
    "semanas_titulares": [
@@ -5623,9 +5408,9 @@
    ],
    "titulares": 7,
    "regiones": {
-    "Atacama": 79,
+    "Atacama": 0,
     "La Araucanía": 0,
-    "Metropolitana": 5,
+    "Metropolitana": 8,
     "Antofagasta": 0,
     "Arica y Parinacota": 0,
     "Coquimbo": 0,
@@ -5674,17 +5459,17 @@
    "id": "basura",
    "nombre": "Basura y reciclaje",
    "busqueda": "reciclaje",
-   "indice": 34,
-   "anterior": 38,
+   "indice": 27,
+   "anterior": 30,
    "semanas_busqueda": [
-    47,
-    53,
-    46,
-    58,
-    50,
-    42,
     38,
-    34
+    42,
+    40,
+    43,
+    39,
+    29,
+    30,
+    27
    ],
    "semanas_titulares": [
     0,
@@ -5694,28 +5479,28 @@
     0,
     0,
     0,
-    7
+    9
    ],
    "nichos": [
     "ambientalismo"
    ],
-   "titulares": 7,
+   "titulares": 9,
    "regiones": {
-    "Atacama": 28,
-    "La Araucanía": 68,
-    "Metropolitana": 82,
-    "Antofagasta": 37,
+    "Atacama": 23,
+    "La Araucanía": 53,
+    "Metropolitana": 67,
+    "Antofagasta": 34,
     "Arica y Parinacota": 0,
-    "Coquimbo": 66,
-    "Magallanes": 94,
-    "Tarapacá": 45,
-    "Valparaíso": 61,
-    "Los Ríos": 56,
-    "Biobío": 55,
-    "O'Higgins": 56,
-    "Maule": 100,
-    "Los Lagos": 64,
-    "Aysén": 85
+    "Coquimbo": 59,
+    "Magallanes": 71,
+    "Tarapacá": 33,
+    "Valparaíso": 53,
+    "Los Ríos": 51,
+    "Biobío": 45,
+    "O'Higgins": 43,
+    "Maule": 74,
+    "Los Lagos": 52,
+    "Aysén": 100
    },
    "viejo": false,
    "muestra": [
@@ -5729,20 +5514,20 @@
      "interacciones": null
     },
     {
+     "titulo": "Un proyecto de Bío Bío convierte plásticos desechables en ecoladrillos y llega a Dubái",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ2lPU0h4cFZ6OVFHQk5mcVVtT1RNY0NoOUF5WmVNbkpLcVFuMVZ6UE95NjJtQUl5Q2xBZ2tiWUZCVnlDbElVbm9yRXVILVZ1NmJhVVUwbTFOVmJTSjR5Q0dBMVdPZS12ekRYUUEwWWlOTHllaE9iNzg1c0F5M194cXctcGZaeFlJekRac3plRXRrblEzZHF2cjd5cFBGMklXWmZvcF9UZFFXVzNUSG9mMENia0NDTzNta3IwNmFmMjE3X3NTNGRDWUdPc3c?oc=5",
+     "fuente": "Canal 9 Biobío Televisión",
+     "nicho": "farandula",
+     "fecha": "2026-12-11",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
      "titulo": "SMA formula cargos contra tres sistemas de gestión por incumplimiento de metas de neumáticos en el marco de la Ley REP",
      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRXYyQkNaYWpGaU4xNkVDSEFWZzVGMGZ5NzZ3Mms4MmlaUVZjdktXb1o2WjN4SlVoLVFIWGJScXVsY0FLa085SmgxMmdMV1FOUlZqQVNzaGw2SFU4ZlZXTjdaSTVzY1JNdmNXR0lTTVpiYUJiYVoycm5ZXzYwMzVLUnE1ZTQtemxkZDJEN3B5V3VoMFlja1JBSjVVY01tdVJPSnpvUFRrMXJCVGlrY0paY2syRHNXcmJsVGlMTUFKNmZZa0RyX2VFQ05QQzJyOE1VZEZaYXVocFJZZjlQOVp2QkREN3o0dWF0OUNB?oc=5",
      "fuente": "Superintendencia del Medio Ambiente",
      "nicho": "ambientalismo",
      "fecha": "2026-12-10",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Reducimos nuestra huella de carbono en un 7,2% y aumentamos el reciclaje en un 65%",
-     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWU9BcUVZQl9fU1hvN1RCdjMzVUJsMEtHZFFkd3ZORzNaNFU1VG92RnEzRFJPRzUyV084OV9GQ19meXd6cXdtMXFPWmt6NHVZRXhTTlZUdlhWcXN1TUVqcklJVHM3c19SUDJSNU8xQlQ2dnFoUnVZS0Z3Yy1GRHNna2hxcVdmTmNKTG1pZ3QyMEs2bHVRbmZiTW9hWFVDdmJueUFwSC1TRXhxSEhDTXRxdWR6RlhZTGdNYXc?oc=5",
-     "fuente": "Duoc UC",
-     "nicho": "jovenes",
-     "fecha": "2026-12-09",
      "canal": "web",
      "interacciones": null
     }
@@ -5756,38 +5541,38 @@
    "grupo": "referencia",
    "fuentes_canasta": 27,
    "fuentes_activas": 34,
-   "fuentes_caidas": 22,
-   "titulares": 189,
+   "fuentes_caidas": 21,
+   "titulares": 199,
    "temas": [
     {
-     "id": "bacb066918",
+     "id": "74da05a3c4",
      "nombre": "¿Habrá racionamiento de agua potable?: autoridades detallan lo que…",
      "marco": "seguridad",
-     "menciones": 18
+     "menciones": 17
     },
     {
-     "id": "4ebe243355",
+     "id": "5fd7ece7ca",
+     "nombre": "Paciente con ELA realizó su matrimonio en Hospital Regional de…",
+     "marco": "salud",
+     "menciones": 6
+    },
+    {
+     "id": "aa3d38e38c",
      "nombre": "Luis Miguel regresa a Chile con concierto en el Estadio Nacional:…",
      "marco": "economia",
      "menciones": 5
     },
     {
-     "id": "984ba64665",
-     "nombre": "EN VIVO | Presidente Kast realiza su tercer cambio de gabinete…",
-     "marco": "soluciones",
-     "menciones": 4
-    },
-    {
      "id": "563c04af70",
-     "nombre": "San Luis y Antofagasta ya tienen programación para la final de la…",
+     "nombre": "¡San Luis está en la final de la liguilla y sueña con el ascenso!",
      "marco": "identidad",
-     "menciones": 4
+     "menciones": 5
     },
     {
      "id": "a2631a8b5d",
      "nombre": "La lección polaca sobre la protección de la vida",
      "marco": "economia",
-     "menciones": 3
+     "menciones": 4
     }
    ]
   },
@@ -5797,38 +5582,38 @@
    "grupo": "masivo",
    "fuentes_canasta": 49,
    "fuentes_activas": 52,
-   "fuentes_caidas": 28,
-   "titulares": 2665,
+   "fuentes_caidas": 12,
+   "titulares": 2882,
    "temas": [
     {
      "id": "4e2c23f915",
      "nombre": "En vivo: la UC cierra la Liga de Primera visitando a Universidad…",
-     "marco": "economia",
-     "menciones": 109
+     "marco": "humano",
+     "menciones": 95
     },
     {
      "id": "563c04af70",
-     "nombre": "San Luis y Antofagasta ya tienen programación para la final de la…",
+     "nombre": "¡San Luis está en la final de la liguilla y sueña con el ascenso!",
      "marco": "identidad",
-     "menciones": 69
+     "menciones": 71
     },
     {
-     "id": "4ebe243355",
+     "id": "aa3d38e38c",
      "nombre": "Luis Miguel regresa a Chile con concierto en el Estadio Nacional:…",
      "marco": "economia",
-     "menciones": 29
+     "menciones": 31
     },
     {
      "id": "984ba64665",
-     "nombre": "EN VIVO | Presidente Kast realiza su tercer cambio de gabinete…",
+     "nombre": "Guillermo Rolando será el nuevo ministro de Vivienda tras salida…",
      "marco": "soluciones",
-     "menciones": 26
+     "menciones": 31
     },
     {
-     "id": "485745bda1",
-     "nombre": "Tras 20 años Los Simpsons están de regreso: el primer tráiler de…",
-     "marco": "identidad",
-     "menciones": 24
+     "id": "63c76b931d",
+     "nombre": "Cuenta La Historia Domingo 6 Diciembre 2026.",
+     "marco": "humano",
+     "menciones": 15
     }
    ]
   },
@@ -5837,39 +5622,39 @@
    "nombre": "Farándula y entretenimiento",
    "grupo": "masivo",
    "fuentes_canasta": 51,
-   "fuentes_activas": 54,
-   "fuentes_caidas": 8,
-   "titulares": 5983,
+   "fuentes_activas": 55,
+   "fuentes_caidas": 10,
+   "titulares": 6737,
    "temas": [
     {
      "id": "984ba64665",
-     "nombre": "EN VIVO | Presidente Kast realiza su tercer cambio de gabinete…",
+     "nombre": "Guillermo Rolando será el nuevo ministro de Vivienda tras salida…",
      "marco": "soluciones",
-     "menciones": 270
+     "menciones": 280
+    },
+    {
+     "id": "563c04af70",
+     "nombre": "¡San Luis está en la final de la liguilla y sueña con el ascenso!",
+     "marco": "identidad",
+     "menciones": 129
     },
     {
      "id": "4e2c23f915",
      "nombre": "En vivo: la UC cierra la Liga de Primera visitando a Universidad…",
+     "marco": "humano",
+     "menciones": 87
+    },
+    {
+     "id": "aa3d38e38c",
+     "nombre": "Luis Miguel regresa a Chile con concierto en el Estadio Nacional:…",
      "marco": "economia",
-     "menciones": 86
+     "menciones": 87
     },
     {
      "id": "1ab20cb281",
      "nombre": "Cerca de 8 mil personas llegan a gruta de Lourdes en Temuco",
      "marco": "economia",
-     "menciones": 67
-    },
-    {
-     "id": "bacb066918",
-     "nombre": "¿Habrá racionamiento de agua potable?: autoridades detallan lo que…",
-     "marco": "seguridad",
-     "menciones": 65
-    },
-    {
-     "id": "563c04af70",
-     "nombre": "San Luis y Antofagasta ya tienen programación para la final de la…",
-     "marco": "identidad",
-     "menciones": 63
+     "menciones": 78
     }
    ]
   },
@@ -5878,21 +5663,21 @@
    "nombre": "Humor y memes",
    "grupo": "masivo",
    "fuentes_canasta": 25,
-   "fuentes_activas": 17,
+   "fuentes_activas": 20,
    "fuentes_caidas": 2,
-   "titulares": 279,
+   "titulares": 326,
    "temas": [
     {
      "id": "984ba64665",
-     "nombre": "EN VIVO | Presidente Kast realiza su tercer cambio de gabinete…",
+     "nombre": "Guillermo Rolando será el nuevo ministro de Vivienda tras salida…",
      "marco": "soluciones",
-     "menciones": 27
+     "menciones": 30
     },
     {
-     "id": "9c744a27c2",
+     "id": "eec273ace5",
      "nombre": "Navidad llenará de actividades las comunas de Los Ríos",
      "marco": "humano",
-     "menciones": 12
+     "menciones": 9
     },
     {
      "id": "a2631a8b5d",
@@ -5901,15 +5686,15 @@
      "menciones": 5
     },
     {
-     "id": "bacb066918",
-     "nombre": "¿Habrá racionamiento de agua potable?: autoridades detallan lo que…",
-     "marco": "seguridad",
-     "menciones": 4
+     "id": "563c04af70",
+     "nombre": "¡San Luis está en la final de la liguilla y sueña con el ascenso!",
+     "marco": "identidad",
+     "menciones": 3
     },
     {
-     "id": "485745bda1",
-     "nombre": "Tras 20 años Los Simpsons están de regreso: el primer tráiler de…",
-     "marco": "identidad",
+     "id": "63c76b931d",
+     "nombre": "Cuenta La Historia Domingo 6 Diciembre 2026.",
+     "marco": "humano",
      "menciones": 3
     }
    ]
@@ -5920,38 +5705,38 @@
    "grupo": "vida_cotidiana",
    "fuentes_canasta": 40,
    "fuentes_activas": 40,
-   "fuentes_caidas": 22,
-   "titulares": 1166,
+   "fuentes_caidas": 18,
+   "titulares": 1282,
    "temas": [
     {
      "id": "984ba64665",
-     "nombre": "EN VIVO | Presidente Kast realiza su tercer cambio de gabinete…",
+     "nombre": "Guillermo Rolando será el nuevo ministro de Vivienda tras salida…",
      "marco": "soluciones",
      "menciones": 86
     },
     {
-     "id": "9c744a27c2",
+     "id": "eec273ace5",
      "nombre": "Navidad llenará de actividades las comunas de Los Ríos",
      "marco": "humano",
-     "menciones": 26
+     "menciones": 31
     },
     {
-     "id": "bacb066918",
+     "id": "74da05a3c4",
      "nombre": "¿Habrá racionamiento de agua potable?: autoridades detallan lo que…",
      "marco": "seguridad",
-     "menciones": 19
+     "menciones": 16
     },
     {
      "id": "4e2c23f915",
      "nombre": "En vivo: la UC cierra la Liga de Primera visitando a Universidad…",
-     "marco": "economia",
-     "menciones": 11
+     "marco": "humano",
+     "menciones": 12
     },
     {
-     "id": "4ebe243355",
+     "id": "aa3d38e38c",
      "nombre": "Luis Miguel regresa a Chile con concierto en el Estadio Nacional:…",
      "marco": "economia",
-     "menciones": 11
+     "menciones": 12
     }
    ]
   },
@@ -5961,20 +5746,26 @@
    "grupo": "vida_cotidiana",
    "fuentes_canasta": 37,
    "fuentes_activas": 39,
-   "fuentes_caidas": 18,
-   "titulares": 310,
+   "fuentes_caidas": 17,
+   "titulares": 322,
    "temas": [
     {
      "id": "984ba64665",
-     "nombre": "EN VIVO | Presidente Kast realiza su tercer cambio de gabinete…",
+     "nombre": "Guillermo Rolando será el nuevo ministro de Vivienda tras salida…",
      "marco": "soluciones",
-     "menciones": 34
+     "menciones": 36
     },
     {
-     "id": "9c744a27c2",
+     "id": "64b92ab006",
+     "nombre": "Caso estudiantes UC: Las siete incógnitas que la investigación aún…",
+     "marco": "soluciones",
+     "menciones": 10
+    },
+    {
+     "id": "eec273ace5",
      "nombre": "Navidad llenará de actividades las comunas de Los Ríos",
      "marco": "humano",
-     "menciones": 7
+     "menciones": 8
     },
     {
      "id": "1ab20cb281",
@@ -5983,15 +5774,9 @@
      "menciones": 6
     },
     {
-     "id": "4ebe243355",
+     "id": "aa3d38e38c",
      "nombre": "Luis Miguel regresa a Chile con concierto en el Estadio Nacional:…",
      "marco": "economia",
-     "menciones": 5
-    },
-    {
-     "id": "02b6678ba4",
-     "nombre": "Análogos de GLP-1 y salud mental: cómo actúan en el cerebro",
-     "marco": "salud",
      "menciones": 5
     }
    ]
@@ -6003,7 +5788,7 @@
    "fuentes_canasta": 50,
    "fuentes_activas": 35,
    "fuentes_caidas": 21,
-   "titulares": 143,
+   "titulares": 145,
    "temas": [
     {
      "id": "02b6678ba4",
@@ -6012,25 +5797,25 @@
      "menciones": 21
     },
     {
-     "id": "93b5dde92a",
-     "nombre": "Lo que nos queda después del Mes de María",
-     "marco": "identidad",
-     "menciones": 7
-    },
-    {
-     "id": "9c744a27c2",
-     "nombre": "Navidad llenará de actividades las comunas de Los Ríos",
-     "marco": "humano",
-     "menciones": 3
+     "id": "5fd7ece7ca",
+     "nombre": "Paciente con ELA realizó su matrimonio en Hospital Regional de…",
+     "marco": "salud",
+     "menciones": 11
     },
     {
      "id": "1ab20cb281",
      "nombre": "Cerca de 8 mil personas llegan a gruta de Lourdes en Temuco",
      "marco": "economia",
+     "menciones": 4
+    },
+    {
+     "id": "eec273ace5",
+     "nombre": "Navidad llenará de actividades las comunas de Los Ríos",
+     "marco": "humano",
      "menciones": 3
     },
     {
-     "id": "0f4e0cefde",
+     "id": "63c76b931d",
      "nombre": "Cuenta La Historia Domingo 6 Diciembre 2026.",
      "marco": "humano",
      "menciones": 3
@@ -6044,13 +5829,13 @@
    "fuentes_canasta": 10,
    "fuentes_activas": 21,
    "fuentes_caidas": 4,
-   "titulares": 158,
+   "titulares": 165,
    "temas": [
     {
-     "id": "9c744a27c2",
+     "id": "eec273ace5",
      "nombre": "Navidad llenará de actividades las comunas de Los Ríos",
      "marco": "humano",
-     "menciones": 9
+     "menciones": 8
     },
     {
      "id": "a2631a8b5d",
@@ -6059,21 +5844,21 @@
      "menciones": 6
     },
     {
-     "id": "0f4e0cefde",
+     "id": "63c76b931d",
      "nombre": "Cuenta La Historia Domingo 6 Diciembre 2026.",
      "marco": "humano",
      "menciones": 5
     },
     {
-     "id": "4ebe243355",
+     "id": "aa3d38e38c",
      "nombre": "Luis Miguel regresa a Chile con concierto en el Estadio Nacional:…",
      "marco": "economia",
      "menciones": 3
     },
     {
-     "id": "93b5dde92a",
-     "nombre": "Lo que nos queda después del Mes de María",
-     "marco": "identidad",
+     "id": "64b92ab006",
+     "nombre": "Caso estudiantes UC: Las siete incógnitas que la investigación aún…",
+     "marco": "soluciones",
      "menciones": 2
     }
    ]
@@ -6084,38 +5869,38 @@
    "grupo": "identitario",
    "fuentes_canasta": 32,
    "fuentes_activas": 48,
-   "fuentes_caidas": 5,
+   "fuentes_caidas": 4,
    "titulares": 1059,
    "temas": [
     {
-     "id": "984ba64665",
-     "nombre": "EN VIVO | Presidente Kast realiza su tercer cambio de gabinete…",
+     "id": "64b92ab006",
+     "nombre": "Caso estudiantes UC: Las siete incógnitas que la investigación aún…",
      "marco": "soluciones",
-     "menciones": 24
+     "menciones": 50
+    },
+    {
+     "id": "984ba64665",
+     "nombre": "Guillermo Rolando será el nuevo ministro de Vivienda tras salida…",
+     "marco": "soluciones",
+     "menciones": 27
+    },
+    {
+     "id": "5fd7ece7ca",
+     "nombre": "Paciente con ELA realizó su matrimonio en Hospital Regional de…",
+     "marco": "salud",
+     "menciones": 18
     },
     {
      "id": "02b6678ba4",
      "nombre": "Análogos de GLP-1 y salud mental: cómo actúan en el cerebro",
      "marco": "salud",
-     "menciones": 16
+     "menciones": 15
     },
     {
-     "id": "4ebe243355",
+     "id": "aa3d38e38c",
      "nombre": "Luis Miguel regresa a Chile con concierto en el Estadio Nacional:…",
      "marco": "economia",
-     "menciones": 14
-    },
-    {
-     "id": "93b5dde92a",
-     "nombre": "Lo que nos queda después del Mes de María",
-     "marco": "identidad",
-     "menciones": 14
-    },
-    {
-     "id": "1ab20cb281",
-     "nombre": "Cerca de 8 mil personas llegan a gruta de Lourdes en Temuco",
-     "marco": "economia",
-     "menciones": 12
+     "menciones": 13
     }
    ]
   },
@@ -6125,38 +5910,38 @@
    "grupo": "identitario",
    "fuentes_canasta": 54,
    "fuentes_activas": 47,
-   "fuentes_caidas": 7,
-   "titulares": 3928,
+   "fuentes_caidas": 5,
+   "titulares": 4226,
    "temas": [
     {
      "id": "984ba64665",
-     "nombre": "EN VIVO | Presidente Kast realiza su tercer cambio de gabinete…",
+     "nombre": "Guillermo Rolando será el nuevo ministro de Vivienda tras salida…",
      "marco": "soluciones",
-     "menciones": 177
+     "menciones": 191
     },
     {
-     "id": "9c744a27c2",
+     "id": "eec273ace5",
      "nombre": "Navidad llenará de actividades las comunas de Los Ríos",
      "marco": "humano",
-     "menciones": 97
+     "menciones": 93
     },
     {
      "id": "1ab20cb281",
      "nombre": "Cerca de 8 mil personas llegan a gruta de Lourdes en Temuco",
      "marco": "economia",
-     "menciones": 86
+     "menciones": 89
+    },
+    {
+     "id": "5fd7ece7ca",
+     "nombre": "Paciente con ELA realizó su matrimonio en Hospital Regional de…",
+     "marco": "salud",
+     "menciones": 72
     },
     {
      "id": "563c04af70",
-     "nombre": "San Luis y Antofagasta ya tienen programación para la final de la…",
+     "nombre": "¡San Luis está en la final de la liguilla y sueña con el ascenso!",
      "marco": "identidad",
-     "menciones": 59
-    },
-    {
-     "id": "4e2c23f915",
-     "nombre": "En vivo: la UC cierra la Liga de Primera visitando a Universidad…",
-     "marco": "economia",
-     "menciones": 52
+     "menciones": 71
     }
    ]
   },
@@ -6171,14 +5956,26 @@
    "temas": [
     {
      "id": "984ba64665",
-     "nombre": "EN VIVO | Presidente Kast realiza su tercer cambio de gabinete…",
+     "nombre": "Guillermo Rolando será el nuevo ministro de Vivienda tras salida…",
      "marco": "soluciones",
+     "menciones": 1
+    },
+    {
+     "id": "5fd7ece7ca",
+     "nombre": "Paciente con ELA realizó su matrimonio en Hospital Regional de…",
+     "marco": "salud",
      "menciones": 1
     },
     {
      "id": "1ab20cb281",
      "nombre": "Cerca de 8 mil personas llegan a gruta de Lourdes en Temuco",
      "marco": "economia",
+     "menciones": 1
+    },
+    {
+     "id": "64b92ab006",
+     "nombre": "Caso estudiantes UC: Las siete incógnitas que la investigación aún…",
+     "marco": "soluciones",
      "menciones": 1
     }
    ]
@@ -6189,17 +5986,17 @@
    "grupo": "identitario",
    "fuentes_canasta": 12,
    "fuentes_activas": 16,
-   "fuentes_caidas": 5,
-   "titulares": 232,
+   "fuentes_caidas": 3,
+   "titulares": 264,
    "temas": [
     {
-     "id": "4e2c23f915",
-     "nombre": "En vivo: la UC cierra la Liga de Primera visitando a Universidad…",
-     "marco": "economia",
+     "id": "5fd7ece7ca",
+     "nombre": "Paciente con ELA realizó su matrimonio en Hospital Regional de…",
+     "marco": "salud",
      "menciones": 7
     },
     {
-     "id": "bacb066918",
+     "id": "74da05a3c4",
      "nombre": "¿Habrá racionamiento de agua potable?: autoridades detallan lo que…",
      "marco": "seguridad",
      "menciones": 6
@@ -6211,16 +6008,16 @@
      "menciones": 5
     },
     {
-     "id": "9c744a27c2",
+     "id": "eec273ace5",
      "nombre": "Navidad llenará de actividades las comunas de Los Ríos",
      "marco": "humano",
-     "menciones": 2
+     "menciones": 5
     },
     {
-     "id": "4ebe243355",
-     "nombre": "Luis Miguel regresa a Chile con concierto en el Estadio Nacional:…",
-     "marco": "economia",
-     "menciones": 1
+     "id": "4e2c23f915",
+     "nombre": "En vivo: la UC cierra la Liga de Primera visitando a Universidad…",
+     "marco": "humano",
+     "menciones": 4
     }
    ]
   },
@@ -6231,25 +6028,25 @@
    "fuentes_canasta": 35,
    "fuentes_activas": 28,
    "fuentes_caidas": 20,
-   "titulares": 262,
+   "titulares": 270,
    "temas": [
     {
-     "id": "93b5dde92a",
-     "nombre": "Lo que nos queda después del Mes de María",
-     "marco": "identidad",
-     "menciones": 66
-    },
-    {
-     "id": "9c744a27c2",
+     "id": "eec273ace5",
      "nombre": "Navidad llenará de actividades las comunas de Los Ríos",
      "marco": "humano",
      "menciones": 10
     },
     {
      "id": "563c04af70",
-     "nombre": "San Luis y Antofagasta ya tienen programación para la final de la…",
+     "nombre": "¡San Luis está en la final de la liguilla y sueña con el ascenso!",
      "marco": "identidad",
-     "menciones": 8
+     "menciones": 7
+    },
+    {
+     "id": "4e2c23f915",
+     "nombre": "En vivo: la UC cierra la Liga de Primera visitando a Universidad…",
+     "marco": "humano",
+     "menciones": 6
     },
     {
      "id": "1ab20cb281",
@@ -6258,9 +6055,9 @@
      "menciones": 6
     },
     {
-     "id": "4e2c23f915",
-     "nombre": "En vivo: la UC cierra la Liga de Primera visitando a Universidad…",
-     "marco": "economia",
+     "id": "63c76b931d",
+     "nombre": "Cuenta La Historia Domingo 6 Diciembre 2026.",
+     "marco": "humano",
      "menciones": 5
     }
    ]
@@ -6271,37 +6068,37 @@
    "grupo": "politico",
    "fuentes_canasta": 30,
    "fuentes_activas": 19,
-   "fuentes_caidas": 18,
-   "titulares": 494,
+   "fuentes_caidas": 16,
+   "titulares": 521,
    "temas": [
     {
      "id": "984ba64665",
-     "nombre": "EN VIVO | Presidente Kast realiza su tercer cambio de gabinete…",
+     "nombre": "Guillermo Rolando será el nuevo ministro de Vivienda tras salida…",
      "marco": "soluciones",
-     "menciones": 28
+     "menciones": 35
     },
     {
-     "id": "bacb066918",
-     "nombre": "¿Habrá racionamiento de agua potable?: autoridades detallan lo que…",
-     "marco": "seguridad",
-     "menciones": 12
-    },
-    {
-     "id": "9c744a27c2",
+     "id": "eec273ace5",
      "nombre": "Navidad llenará de actividades las comunas de Los Ríos",
      "marco": "humano",
-     "menciones": 11
+     "menciones": 10
     },
     {
-     "id": "4ebe243355",
+     "id": "aa3d38e38c",
      "nombre": "Luis Miguel regresa a Chile con concierto en el Estadio Nacional:…",
      "marco": "economia",
-     "menciones": 9
+     "menciones": 10
     },
     {
-     "id": "02b6678ba4",
-     "nombre": "Análogos de GLP-1 y salud mental: cómo actúan en el cerebro",
-     "marco": "salud",
+     "id": "74da05a3c4",
+     "nombre": "¿Habrá racionamiento de agua potable?: autoridades detallan lo que…",
+     "marco": "seguridad",
+     "menciones": 8
+    },
+    {
+     "id": "1ab20cb281",
+     "nombre": "Cerca de 8 mil personas llegan a gruta de Lourdes en Temuco",
+     "marco": "economia",
      "menciones": 4
     }
    ]
@@ -6312,37 +6109,37 @@
    "grupo": "politico",
    "fuentes_canasta": 36,
    "fuentes_activas": 21,
-   "fuentes_caidas": 17,
-   "titulares": 605,
+   "fuentes_caidas": 14,
+   "titulares": 655,
    "temas": [
     {
      "id": "984ba64665",
-     "nombre": "EN VIVO | Presidente Kast realiza su tercer cambio de gabinete…",
+     "nombre": "Guillermo Rolando será el nuevo ministro de Vivienda tras salida…",
      "marco": "soluciones",
-     "menciones": 59
+     "menciones": 65
     },
     {
-     "id": "bacb066918",
+     "id": "74da05a3c4",
      "nombre": "¿Habrá racionamiento de agua potable?: autoridades detallan lo que…",
      "marco": "seguridad",
-     "menciones": 17
+     "menciones": 16
     },
     {
-     "id": "4ebe243355",
+     "id": "aa3d38e38c",
      "nombre": "Luis Miguel regresa a Chile con concierto en el Estadio Nacional:…",
      "marco": "economia",
-     "menciones": 12
+     "menciones": 13
+    },
+    {
+     "id": "eec273ace5",
+     "nombre": "Navidad llenará de actividades las comunas de Los Ríos",
+     "marco": "humano",
+     "menciones": 7
     },
     {
      "id": "1ab20cb281",
      "nombre": "Cerca de 8 mil personas llegan a gruta de Lourdes en Temuco",
      "marco": "economia",
-     "menciones": 8
-    },
-    {
-     "id": "9c744a27c2",
-     "nombre": "Navidad llenará de actividades las comunas de Los Ríos",
-     "marco": "humano",
      "menciones": 7
     }
    ]
@@ -6354,7 +6151,22 @@
  },
  "fuentes_puente": [
   {
+   "fuente": "24 Horas",
+   "nicho": "farandula",
+   "narrativas": 12
+  },
+  {
+   "fuente": "G5noticias",
+   "nicho": "regiones",
+   "narrativas": 12
+  },
+  {
    "fuente": "La Discusión Chillán",
+   "nicho": "regiones",
+   "narrativas": 12
+  },
+  {
+   "fuente": "Radio Bío-Bío",
    "nicho": "regiones",
    "narrativas": 12
   },
@@ -6364,33 +6176,18 @@
    "narrativas": 12
   },
   {
-   "fuente": "Radio Agricultura",
-   "nicho": "derecha",
-   "narrativas": 12
-  },
-  {
-   "fuente": "Sabes.cl",
-   "nicho": "regiones",
-   "narrativas": 12
-  },
-  {
-   "fuente": "G5noticias",
-   "nicho": "regiones",
-   "narrativas": 12
-  },
-  {
    "fuente": "El Rancagüino",
    "nicho": "regiones",
    "narrativas": 12
   },
   {
-   "fuente": "Meganoticias",
-   "nicho": "farandula",
+   "fuente": "Radio Agricultura",
+   "nicho": "derecha",
    "narrativas": 11
   },
   {
-   "fuente": "Universidad de Concepción",
-   "nicho": "jovenes",
+   "fuente": "La Tribuna Los Ángeles",
+   "nicho": "regiones",
    "narrativas": 11
   }
  ],
@@ -6430,35 +6227,35 @@
    "nicho": "ambientalismo",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aes.mongabay.com%20OR%20site%3Awwf.cl%20OR%20site%3Achile.oceana.org%20OR%20site%3Amodatima.cl%20OR%20site%3A"
+   "error": null
   },
   {
    "fuente": "Oceana Chile",
    "nicho": "ambientalismo",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aes.mongabay.com%20OR%20site%3Awwf.cl%20OR%20site%3Achile.oceana.org%20OR%20site%3Amodatima.cl%20OR%20site%3A"
+   "error": null
   },
   {
    "fuente": "Modatima",
    "nicho": "ambientalismo",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aes.mongabay.com%20OR%20site%3Awwf.cl%20OR%20site%3Achile.oceana.org%20OR%20site%3Amodatima.cl%20OR%20site%3A"
+   "error": null
   },
   {
    "fuente": "Fundación Basura",
    "nicho": "ambientalismo",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aes.mongabay.com%20OR%20site%3Awwf.cl%20OR%20site%3Achile.oceana.org%20OR%20site%3Amodatima.cl%20OR%20site%3A"
+   "error": null
   },
   {
    "fuente": "Codeff",
    "nicho": "ambientalismo",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aes.mongabay.com%20OR%20site%3Awwf.cl%20OR%20site%3Achile.oceana.org%20OR%20site%3Amodatima.cl%20OR%20site%3A"
+   "error": null
   },
   {
    "fuente": "Codeff",
@@ -6500,7 +6297,7 @@
    "nicho": "ambientalismo",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Asistemab.org%20OR%20site%3Aaccionempresas.cl%20OR%20site%3Aescazuahora.cl%20OR%20site%3Aendemico.org%20OR%20"
+   "error": null
   },
   {
    "fuente": "Sistema B Chile",
@@ -6514,7 +6311,7 @@
    "nicho": "ambientalismo",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Asistemab.org%20OR%20site%3Aaccionempresas.cl%20OR%20site%3Aescazuahora.cl%20OR%20site%3Aendemico.org%20OR%20"
+   "error": null
   },
   {
    "fuente": "TriCiclos",
@@ -6535,7 +6332,7 @@
    "nicho": "ambientalismo",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Asistemab.org%20OR%20site%3Aaccionempresas.cl%20OR%20site%3Aescazuahora.cl%20OR%20site%3Aendemico.org%20OR%20"
+   "error": null
   },
   {
    "fuente": "Centro UC de Cambio Global",
@@ -6556,7 +6353,7 @@
    "nicho": "ambientalismo",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Asistemab.org%20OR%20site%3Aaccionempresas.cl%20OR%20site%3Aescazuahora.cl%20OR%20site%3Aendemico.org%20OR%20"
+   "error": null
   },
   {
    "fuente": "Ecoceanos",
@@ -6745,7 +6542,7 @@
    "nicho": "ambientalismo",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aecosistemas.cl%20OR%20site%3Aredgol.cl%20OR%20site%3Aencancha.cl%20OR%20site%3Asifup.cl%20OR%20site%3Aalaire"
+   "error": null
   },
   {
    "fuente": "ONG Ecosistemas",
@@ -6993,13 +6790,6 @@
    "error": null
   },
   {
-   "fuente": "ITV Patagonia",
-   "nicho": "farandula",
-   "canal": "instagram",
-   "ultimo_dato": null,
-   "error": "4: (#4) Application request limit reached"
-  },
-  {
    "fuente": "Contivisión Maule",
    "nicho": "farandula",
    "canal": "web",
@@ -7007,25 +6797,11 @@
    "error": null
   },
   {
-   "fuente": "Radio Sago Osorno",
-   "nicho": "farandula",
-   "canal": "instagram",
-   "ultimo_dato": null,
-   "error": "4: (#4) Application request limit reached"
-  },
-  {
    "fuente": "Radio Bienvenida Temuco",
    "nicho": "farandula",
    "canal": "web",
    "ultimo_dato": null,
    "error": null
-  },
-  {
-   "fuente": "Radio Polar Punta Arenas",
-   "nicho": "farandula",
-   "canal": "instagram",
-   "ultimo_dato": null,
-   "error": "4: (#4) Application request limit reached"
   },
   {
    "fuente": "Radio Neura Arica",
@@ -7039,7 +6815,7 @@
    "nicho": "farandula",
    "canal": "instagram",
    "ultimo_dato": null,
-   "error": "4: (#4) Application request limit reached"
+   "error": null
   },
   {
    "fuente": "Radio El Conquistador",
@@ -7047,20 +6823,6 @@
    "canal": "instagram",
    "ultimo_dato": null,
    "error": null
-  },
-  {
-   "fuente": "Meganoticias",
-   "nicho": "farandula",
-   "canal": "instagram",
-   "ultimo_dato": null,
-   "error": "4: (#4) Application request limit reached"
-  },
-  {
-   "fuente": "T13",
-   "nicho": "farandula",
-   "canal": "instagram",
-   "ultimo_dato": null,
-   "error": "4: (#4) Application request limit reached"
   },
   {
    "fuente": "Puntoticket",
@@ -7122,13 +6884,6 @@
    "fuente": "Revista Capital",
    "nicho": "finanzas",
    "canal": "web",
-   "ultimo_dato": null,
-   "error": null
-  },
-  {
-   "fuente": "Ex-Ante",
-   "nicho": "finanzas",
-   "canal": "youtube",
    "ultimo_dato": null,
    "error": null
   },
@@ -7305,7 +7060,7 @@
    "nicho": "finanzas",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:cepchile.cl+OR+site:espaciopublico.cl+OR+site:pauta.cl+OR+site:ccs.cl+OR+site:abif.cl+OR+site:aafp.cl)+when:2d&h"
+   "error": null
   },
   {
    "fuente": "Asociación de Bancos",
@@ -7319,7 +7074,7 @@
    "nicho": "finanzas",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:cepchile.cl+OR+site:espaciopublico.cl+OR+site:pauta.cl+OR+site:ccs.cl+OR+site:abif.cl+OR+site:aafp.cl)+when:2d&h"
+   "error": null
   },
   {
    "fuente": "Asociación de AFP",
@@ -7479,13 +7234,6 @@
    "fuente": "Banco de Chile",
    "nicho": "finanzas",
    "canal": "youtube",
-   "ultimo_dato": null,
-   "error": null
-  },
-  {
-   "fuente": "Educación 2020",
-   "nicho": "hogar",
-   "canal": "web",
    "ultimo_dato": null,
    "error": null
   },
@@ -8376,21 +8124,21 @@
    "nicho": "pueblos",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amapuchediario.cl%20OR%20site%3Aconsejodepueblos.cl%20OR%20site%3Apueblokawesqar.org%20OR%20site%3Aestudiosin"
+   "error": null
   },
   {
    "fuente": "Fundación Pueblo Kawésqar",
    "nicho": "pueblos",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amapuchediario.cl%20OR%20site%3Aconsejodepueblos.cl%20OR%20site%3Apueblokawesqar.org%20OR%20site%3Aestudiosin"
+   "error": null
   },
   {
    "fuente": "Instituto de Estudios Indígenas e Interculturales UFRO",
    "nicho": "pueblos",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amapuchediario.cl%20OR%20site%3Aconsejodepueblos.cl%20OR%20site%3Apueblokawesqar.org%20OR%20site%3Aestudiosin"
+   "error": null
   },
   {
    "fuente": "Instituto de Estudios Indígenas e Interculturales UFRO",
@@ -8817,21 +8565,21 @@
    "nicho": "derecha",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amultigremialaraucania.cl%20OR%20site%3Aideapais.cl%20OR%20site%3Apartidodelagente.cl%20OR%20site%3Adiputados"
+   "error": null
   },
   {
    "fuente": "Partido de la Gente",
    "nicho": "derecha",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amultigremialaraucania.cl%20OR%20site%3Aideapais.cl%20OR%20site%3Apartidodelagente.cl%20OR%20site%3Adiputados"
+   "error": null
   },
   {
    "fuente": "Diputados Republicanos",
    "nicho": "derecha",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amultigremialaraucania.cl%20OR%20site%3Aideapais.cl%20OR%20site%3Apartidodelagente.cl%20OR%20site%3Adiputados"
+   "error": null
   },
   {
    "fuente": "Diputados Republicanos",
@@ -8845,7 +8593,7 @@
    "nicho": "derecha",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Amultigremialaraucania.cl%20OR%20site%3Aideapais.cl%20OR%20site%3Apartidodelagente.cl%20OR%20site%3Adiputados"
+   "error": null
   },
   {
    "fuente": "Javier Macaya",
@@ -8985,21 +8733,21 @@
    "nicho": "izquierda",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:movilh.cl+OR+site:londres38.cl+OR+site:ukamau.cl+OR+site:cl.boell.org+OR+site:chile.fes.de+OR+site:frenteamplioc"
+   "error": null
   },
   {
    "fuente": "Fundación Heinrich Böll Cono Sur",
    "nicho": "izquierda",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:movilh.cl+OR+site:londres38.cl+OR+site:ukamau.cl+OR+site:cl.boell.org+OR+site:chile.fes.de+OR+site:frenteamplioc"
+   "error": null
   },
   {
    "fuente": "Fundación Friedrich Ebert Chile",
    "nicho": "izquierda",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:movilh.cl+OR+site:londres38.cl+OR+site:ukamau.cl+OR+site:cl.boell.org+OR+site:chile.fes.de+OR+site:frenteamplioc"
+   "error": null
   },
   {
    "fuente": "Fundación Friedrich Ebert Chile",
@@ -9219,13 +8967,6 @@
    "error": null
   },
   {
-   "fuente": "Chiqui Aguayo",
-   "nicho": "humor",
-   "canal": "instagram",
-   "ultimo_dato": null,
-   "error": null
-  },
-  {
    "fuente": "Pato Pimienta",
    "nicho": "humor",
    "canal": "instagram",
@@ -9363,7 +9104,7 @@
    "nicho": "futbol",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Aecosistemas.cl%20OR%20site%3Aredgol.cl%20OR%20site%3Aencancha.cl%20OR%20site%3Asifup.cl%20OR%20site%3Aalaire"
+   "error": null
   },
   {
    "fuente": "Balong / El Podcast de Manoel (Manuel de Tezanos Pinto)",
@@ -9377,7 +9118,7 @@
    "nicho": "futbol",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Alosfanaticos.cl%20when%3A2d&hl=es-419&gl=CL&ceid=CL:es"
+   "error": null
   },
   {
    "fuente": "La Nota Deportiva (Iquique)",
@@ -9391,7 +9132,7 @@
    "nicho": "futbol",
    "canal": "web",
    "ultimo_dato": null,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Alosfanaticos.cl%20when%3A2d&hl=es-419&gl=CL&ceid=CL:es"
+   "error": null
   },
   {
    "fuente": "Revista Boxeadores",
@@ -9405,7 +9146,7 @@
    "nicho": "futbol",
    "canal": "youtube",
    "ultimo_dato": null,
-   "error": "404 Client Error: Not Found for url: https://www.youtube.com/%40revistaboxeadores"
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.youtube.com/%40revistaboxeadores"
   },
   {
    "fuente": "Revista Boxeadores",
@@ -9608,7 +9349,7 @@
    "nicho": "hogar",
    "canal": "youtube",
    "ultimo_dato": null,
-   "error": "404 Client Error: Not Found for url: https://www.youtube.com/%40Fundacioncrianzacompartidacl"
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.youtube.com/%40Fundacioncrianzacompartidacl"
   },
   {
    "fuente": "Fundación Crianza Compartida",
@@ -9877,20 +9618,6 @@
    "error": null
   },
   {
-   "fuente": "Ramón Navarro (surf de olas grandes, Pichilemu)",
-   "nicho": "futbol",
-   "canal": "youtube",
-   "ultimo_dato": null,
-   "error": null
-  },
-  {
-   "fuente": "Turno",
-   "nicho": "farandula",
-   "canal": "instagram",
-   "ultimo_dato": null,
-   "error": "4: (#4) Application request limit reached"
-  },
-  {
    "fuente": "Economía en tres minutos (Felipe Salce)",
    "nicho": "finanzas",
    "canal": "instagram",
@@ -10001,20 +9728,6 @@
    "canal": "instagram",
    "ultimo_dato": null,
    "error": null
-  },
-  {
-   "fuente": "Hermann Heim",
-   "nicho": "farandula",
-   "canal": "instagram",
-   "ultimo_dato": null,
-   "error": "4: (#4) Application request limit reached"
-  },
-  {
-   "fuente": "Claudio Michaux",
-   "nicho": "humor",
-   "canal": "instagram",
-   "ultimo_dato": null,
-   "error": "4: (#4) Application request limit reached"
   },
   {
    "fuente": "Conupia (Confederación Nacional de la Pequeña Industria y Artesanado)",
