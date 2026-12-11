@@ -116,7 +116,7 @@ _MEDIDA = re.compile(r"\b\d+([.,]\d+)?(cm|mm|mts?|kg|grs?|lts?|ml|cc|gb|tb|mah)\
 _CODIGO = re.compile(r"\b(?=[A-Z0-9-]*\d{3,})(?=[A-Z0-9-]*[A-Z]{2,})[A-Z0-9-]{6,}\b")
 _BASURA = re.compile(r"\.pdf\b|^b[uú]squeda:|results? with digital objects|\bpage \d+ of \d+|todos los derechos reservados|"
                      r"^untitled$|iniciar sesi[oó]n|^cerrar$|^suscr[ií]bete$|^suscribirse$|compra online|^edici[oó]n impresa$", re.I)
-_CANALES_WEB = ("google", "rss", "gdelt")
+_CANALES_WEB = ("google", "rss", "gdelt", "sitio")
 
 
 def _sin_sufijo(titulo: str, fuente: str = "", dominio: str = "") -> str:

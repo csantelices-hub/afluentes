@@ -2,7 +2,7 @@
 
 Por fuente, en este orden:
   - sitio web: su RSS propio si lo tiene; si no, Google Noticias filtrado por
-    dominio; si Google no trae nada, GDELT como red de respaldo.
+    dominio; si Google no trae nada, el feed o el sitemap del propio sitio (sitio_propio.py).
   - YouTube: el feed público del canal (títulos y vistas).
   - Instagram: lo hace instagram.py (necesita el secreto IG_TOKEN).
 
@@ -133,11 +133,6 @@ def rss_propio(url: str, dias: int = 2) -> list[dict]:
             for e in _feed(url).entries if e.get("title") and _fecha(e) >= limite]
 
 
-def gdelt_reciente(dominio: str, dias: int = 2) -> list[dict]:
-    from .historico_gdelt import consultar
-    return consultar(dominio, hoy() - dt.timedelta(days=dias), hoy(), esperas=())
-
-
 _yt_lock = threading.Lock()
 
 
@@ -265,23 +260,24 @@ def recolectar(dias: int = 2) -> dict:
         time.sleep(pausa)
     log.info("Google Noticias: %s consultas en %.0f s", len(lotes), time.time() - t1)
 
-    # 3. GDELT como respaldo, para las que llevan más tiempo sin datos (sin reintentos: si limita, se deja)
+    # 3. Respaldo: leer el propio sitio (su feed o su sitemap) de las que Google no trajo. En paralelo:
+    #    son sitios distintos. Lo encontrado en cada sitio se recuerda en estado/sitios_propios.json.
     t2 = time.time()
-    vacias = [(nid, f) for nid, f in fuentes if f.get("dominio") and not resultados.get(f["nombre"], ([],))[0]]
-    vacias.sort(key=lambda x: (salud.get(x[1]["nombre"], {}).get("canales", {}).get("web", {}).get("ultimo_dato") or ""))
-    from .historico_gdelt import Saturado
-    for nid, f in vacias[: cfg.get("gdelt_max_respaldo", 40)]:
-        try:
-            items = gdelt_reciente(f["dominio"], dias)
-            if items:
-                resultados[f["nombre"]] = (items, "gdelt", None)
-        except Saturado:
-            log.warning("GDELT está limitando las consultas: se salta el respaldo por hoy.")
-            break
-        except Exception as exc:
-            log.warning("GDELT de %s: %s", f["nombre"], exc)
-        time.sleep(5.5)
-    log.info("GDELT: %.0f s", time.time() - t2)
+    from . import sitio_propio
+    memoria = leer_json(DATOS / "estado" / "sitios_propios.json", {})
+    vacias = [(nid, f) for nid, f in fuentes if f.get("dominio") and not f.get("rss")
+              and not resultados.get(f["nombre"], ([],))[0]]
+    for (nid, f), (res, error) in zip(vacias, _en_paralelo(
+            lambda x: sitio_propio.leer(x[1]["dominio"], dias, memoria.get(x[1]["dominio"])), vacias)):
+        if res is None:
+            continue
+        items, memoria[f["dominio"]] = res
+        if items:
+            resultados[f["nombre"]] = (items, "sitio", None)
+    escribir_json(DATOS / "estado" / "sitios_propios.json", memoria)
+    con_algo = sum(1 for v in memoria.values() if v.get("feed") or v.get("sitemap"))
+    log.info("Sitio propio: %s sitios revisados en %.0f s (%s con feed o sitemap conocido)",
+             len(vacias), time.time() - t2, con_algo)
 
     for nid, f in fuentes:
         if f["nombre"] in resultados:

@@ -70,7 +70,6 @@ sitios_tienda:
   - racional.cl
   - tenpo.cl
 
-gdelt_max_respaldo: 40          # fuentes sin datos que se reintentan con GDELT
 instagram_consultas_por_corrida: 80   # Meta deja ~90 por hora a esta cuenta; dos corridas al día (diario + instagram.yml)
 dias_guardados: 120             # días de publicaciones que se guardan en data/
 # Segunda pasada: junta grupos que son la misma noticia contada con otras palabras.
