@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-11",
- "titulares": 1403,
+ "titulares": 586,
  "fuentes_sin_datos": [
   {
    "fuente": "FIMA",
@@ -63,19 +63,7 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Acción Empresas",
-   "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Escazú Ahora",
-   "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Endémico",
    "nicho": "ambientalismo",
    "canal": "web",
    "motivo": "sin titulares"
@@ -129,12 +117,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Sifup (Sindicato de Futbolistas Profesionales)",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "La Nota Deportiva (Iquique)",
    "nicho": "futbol",
    "canal": "web",
@@ -172,12 +154,6 @@
   },
   {
    "fuente": "Ciclismo Laboral",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Bajo el Cesto",
    "nicho": "futbol",
    "canal": "web",
    "motivo": "sin titulares"
@@ -321,12 +297,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Cámara de la Producción y del Comercio de Concepción",
-   "nicho": "finanzas",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Corproa Atacama",
    "nicho": "finanzas",
    "canal": "web",
@@ -358,12 +328,6 @@
   },
   {
    "fuente": "Elige Educar",
-   "nicho": "hogar",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Comunidad Mujer",
    "nicho": "hogar",
    "canal": "web",
    "motivo": "sin titulares"
@@ -405,12 +369,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Asociación Yo Cuido",
-   "nicho": "hogar",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Movimiento Solidario Vida Digna",
    "nicho": "hogar",
    "canal": "web",
@@ -441,20 +399,8 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Criar sin morir en el intento (Emilia Aguilera)",
-   "nicho": "hogar",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Red Chilena de Crianza Respetuosa",
    "nicho": "hogar",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Colegio Médico",
-   "nicho": "salud",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -580,12 +526,6 @@
   },
   {
    "fuente": "Fundación Derecho y Defensa Animal",
-   "nicho": "mascotas",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Animal Libre",
    "nicho": "mascotas",
    "canal": "web",
    "motivo": "sin titulares"
@@ -921,12 +861,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Instituto Res Pública",
-   "nicho": "derecha",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Observatorio Judicial",
    "nicho": "derecha",
    "canal": "web",
@@ -1059,42 +993,48 @@
    "motivo": "error"
   },
   {
-   "fuente": "Francisca Zúñiga (tenis playa)",
-   "nicho": "futbol",
+   "fuente": "Cámara de Comercio y Turismo de Valparaíso",
+   "nicho": "finanzas",
    "canal": "instagram",
    "motivo": "error"
   },
   {
-   "fuente": "Cristóbal Henríquez (ajedrez, gran maestro)",
-   "nicho": "futbol",
+   "fuente": "Asociación de Industriales de Antofagasta",
+   "nicho": "finanzas",
    "canal": "instagram",
    "motivo": "error"
   },
   {
-   "fuente": "Juan Cristóbal Guarello (periodista)",
-   "nicho": "futbol",
+   "fuente": "Conupia (Confederación Nacional de la Pequeña Industria y Artesanado)",
+   "nicho": "finanzas",
    "canal": "instagram",
    "motivo": "error"
   },
   {
-   "fuente": "TVenserio",
-   "nicho": "farandula",
+   "fuente": "Sobrevivientes Megaincendio (Viña del Mar)",
+   "nicho": "hogar",
    "canal": "instagram",
    "motivo": "error"
   },
   {
-   "fuente": "Expertas en Nada",
-   "nicho": "farandula",
+   "fuente": "Carolina Herrera (Dra.)",
+   "nicho": "salud",
+   "canal": "instagram",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Marcia Otto (matrona)",
+   "nicho": "salud",
    "canal": "instagram",
    "motivo": "error"
   }
  ],
  "instagram": {
-  "publicaciones": 419,
-  "cuentas_con_error": 5,
+  "publicaciones": 269,
+  "cuentas_con_error": 6,
   "consultas": 80,
-  "pendientes": 349,
-  "en_pausa": 0,
+  "pendientes": 344,
+  "en_pausa": 5,
   "parada": "presupuesto de 80 consultas"
  }
 }
