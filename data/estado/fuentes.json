@@ -985,20 +985,14 @@
    "nicho": "hogar",
    "canal": "youtube",
    "motivo": "error"
-  },
-  {
-   "fuente": "Ginecólogas Chile",
-   "nicho": "salud",
-   "canal": "instagram",
-   "motivo": "error"
   }
  ],
  "instagram": {
-  "publicaciones": 46,
-  "cuentas_con_error": 1,
-  "consultas": 45,
-  "pendientes": 373,
-  "en_pausa": 11,
-  "parada": "Meta informa 85% del tope usado"
+  "publicaciones": 168,
+  "cuentas_con_error": 0,
+  "consultas": 80,
+  "pendientes": 337,
+  "en_pausa": 12,
+  "parada": "presupuesto de 80 consultas"
  }
 }
