@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-11",
- "titulares": 586,
+ "fecha": "2026-12-12",
+ "titulares": 1919,
  "fuentes_sin_datos": [
   {
    "fuente": "FIMA",
@@ -16,12 +16,6 @@
   },
   {
    "fuente": "Chile Sustentable",
-   "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "OLCA",
    "nicho": "ambientalismo",
    "canal": "web",
    "motivo": "sin titulares"
@@ -63,7 +57,19 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Acción Empresas",
+   "nicho": "ambientalismo",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Escazú Ahora",
+   "nicho": "ambientalismo",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Endémico",
    "nicho": "ambientalismo",
    "canal": "web",
    "motivo": "sin titulares"
@@ -117,6 +123,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "TNT Sports Chile",
+   "nicho": "futbol",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "La Nota Deportiva (Iquique)",
    "nicho": "futbol",
    "canal": "web",
@@ -153,12 +165,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Ciclismo Laboral",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Glamorama",
    "nicho": "farandula",
    "canal": "web",
@@ -183,12 +189,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "UCV TV",
-   "nicho": "farandula",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Contivisión Maule",
    "nicho": "farandula",
    "canal": "web",
@@ -201,13 +201,13 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Radio Neura Arica",
-   "nicho": "farandula",
+   "fuente": "Edo Caroe",
+   "nicho": "humor",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Edo Caroe",
+   "fuente": "Felipe Avello",
    "nicho": "humor",
    "canal": "web",
    "motivo": "sin titulares"
@@ -261,6 +261,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Fundación Sol",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Observatorio del Contexto Económico",
    "nicho": "finanzas",
    "canal": "web",
@@ -309,14 +315,8 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Fundación ChileMujeres",
-   "nicho": "finanzas",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "CNDC Confederación Nacional de Dueños de Camiones",
-   "nicho": "finanzas",
+   "fuente": "Revista Paula",
+   "nicho": "hogar",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -328,6 +328,12 @@
   },
   {
    "fuente": "Elige Educar",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Acción Educar",
    "nicho": "hogar",
    "canal": "web",
    "motivo": "sin titulares"
@@ -394,6 +400,12 @@
   },
   {
    "fuente": "Mi Derecho a Educar",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Criar sin morir en el intento (Emilia Aguilera)",
    "nicho": "hogar",
    "canal": "web",
    "motivo": "sin titulares"
@@ -525,6 +537,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Fundación Diabetes Juvenil",
+   "nicho": "salud",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Fundación Derecho y Defensa Animal",
    "nicho": "mascotas",
    "canal": "web",
@@ -563,12 +581,6 @@
   {
    "fuente": "Polimá Westcoast",
    "nicho": "jovenes",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Fedefruta",
-   "nicho": "regiones",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -717,7 +729,7 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Revista Mensaje (jesuitas)",
+   "fuente": "Arzobispado de Puerto Montt",
    "nicho": "fe",
    "canal": "web",
    "motivo": "sin titulares"
@@ -777,12 +789,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Comunidad y Justicia",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Salesianos Chile",
    "nicho": "fe",
    "canal": "web",
@@ -803,12 +809,6 @@
   {
    "fuente": "Instituto de Pastoral Juvenil",
    "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Instituto de Estudios de la Sociedad",
-   "nicho": "derecha",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -849,13 +849,13 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Instituto Libertad",
+   "fuente": "Fundación Jaime Guzmán",
    "nicho": "derecha",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Horizontal",
+   "fuente": "Instituto Libertad",
    "nicho": "derecha",
    "canal": "web",
    "motivo": "sin titulares"
@@ -874,6 +874,12 @@
   },
   {
    "fuente": "Multigremial de La Araucanía",
+   "nicho": "derecha",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "IdeaPaís",
    "nicho": "derecha",
    "canal": "web",
    "motivo": "sin titulares"
@@ -921,31 +927,19 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Revista Rosa",
-   "nicho": "izquierda",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Radio Nuevo Mundo",
    "nicho": "izquierda",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "CUT Central Unitaria de Trabajadores",
-   "nicho": "izquierda",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Juventudes Comunistas (política)",
-   "nicho": "izquierda",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Coordinadora Feminista 8M",
+   "nicho": "izquierda",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Fundación Iguales",
    "nicho": "izquierda",
    "canal": "web",
    "motivo": "sin titulares"
@@ -993,48 +987,18 @@
    "motivo": "error"
   },
   {
-   "fuente": "Cámara de Comercio y Turismo de Valparaíso",
-   "nicho": "finanzas",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Asociación de Industriales de Antofagasta",
-   "nicho": "finanzas",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Conupia (Confederación Nacional de la Pequeña Industria y Artesanado)",
-   "nicho": "finanzas",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Sobrevivientes Megaincendio (Viña del Mar)",
-   "nicho": "hogar",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Carolina Herrera (Dra.)",
-   "nicho": "salud",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Marcia Otto (matrona)",
+   "fuente": "Ginecólogas Chile",
    "nicho": "salud",
    "canal": "instagram",
    "motivo": "error"
   }
  ],
  "instagram": {
-  "publicaciones": 269,
-  "cuentas_con_error": 6,
-  "consultas": 80,
-  "pendientes": 344,
-  "en_pausa": 5,
-  "parada": "presupuesto de 80 consultas"
+  "publicaciones": 46,
+  "cuentas_con_error": 1,
+  "consultas": 45,
+  "pendientes": 373,
+  "en_pausa": 11,
+  "parada": "Meta informa 85% del tope usado"
  }
 }

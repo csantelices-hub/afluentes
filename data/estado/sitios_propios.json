@@ -218,62 +218,228 @@
   "feed": "https://todomejora.org/feed/",
   "buscado": "2026-12-11"
  },
- "fundacionjoseignacio.org": {},
- "gobierno.udd.cl/cips": {},
- "memuevo.cl": {},
- "mileschile.cl": {},
- "ovochile.cl": {},
- "chileunido.cl": {},
- "corfapes.cl": {},
- "fundaciondyda.com": {},
- "corporacionaclas.com": {},
- "laderasur.com/fauna": {},
- "losbunkers.cl": {},
- "solidaridaduc.cl": {},
- "polimawestcoast.com": {},
- "fedefruta.cl": {},
- "diarioaysen.cl": {},
- "socabio.cl": {},
- "amuch.cl": {},
- "mapuexpress.org": {},
- "observatorio.cl": {},
- "radiokurruf.org": {},
- "radioayni.cl": {},
- "kimeltuwe.cl": {},
- "pueblokawesqar.org": {},
- "paisdigital.org": {},
- "generadoras.cl": {},
- "acera.cl": {},
- "imp.cl": {},
- "obispadodevalparaiso.cl": {},
- "obispadodetemuco.cl": {},
- "iglesiadeiquique.cl": {},
- "arzobispadodelaserena.cl": {},
- "mensaje.cl": {},
- "jesuitas.cl": {},
- "opusdei.org/es-cl": {},
- "iglesiadejesucristo.cl": {},
- "sbch.cl": {},
- "radioarmonia.cl": {},
- "templo.bahai.cl": {},
- "comunidadyjusticia.cl": {},
- "salesianos.cl": {},
- "obispadolosangeles.cl": {},
- "institutopastoraljuvenil.cl": {},
- "ieschile.cl": {},
- "udi.cl": {},
- "evopoli.cl": {},
- "partidolibertario.cl": {},
- "institutolibertad.cl": {},
+ "fundacionjoseignacio.org": {
+  "buscado": "2026-12-12"
+ },
+ "gobierno.udd.cl/cips": {
+  "feed": "https://gobierno.udd.cl/cips/feed/",
+  "buscado": "2026-12-12"
+ },
+ "memuevo.cl": {
+  "feed": "https://memuevo.cl/feed/",
+  "buscado": "2026-12-12"
+ },
+ "mileschile.cl": {
+  "feed": "https://mileschile.cl/feed/",
+  "buscado": "2026-12-12"
+ },
+ "ovochile.cl": {
+  "feed": "https://ovochile.cl/feed/",
+  "buscado": "2026-12-12"
+ },
+ "chileunido.cl": {
+  "feed": "https://www.chileunido.cl/feed/",
+  "buscado": "2026-12-12"
+ },
+ "corfapes.cl": {
+  "buscado": "2026-12-12"
+ },
+ "fundaciondyda.com": {
+  "sitemap": "https://fundaciondyda.com/sitemap_index.xml",
+  "buscado": "2026-12-12"
+ },
+ "corporacionaclas.com": {
+  "buscado": "2026-12-12"
+ },
+ "laderasur.com/fauna": {
+  "sitemap": "https://laderasur.com/wp-sitemap.xml",
+  "buscado": "2026-12-12"
+ },
+ "losbunkers.cl": {
+  "buscado": "2026-12-12"
+ },
+ "solidaridaduc.cl": {
+  "buscado": "2026-12-12"
+ },
+ "polimawestcoast.com": {
+  "buscado": "2026-12-12"
+ },
+ "fedefruta.cl": {
+  "feed": "https://fedefruta.cl/feed/",
+  "buscado": "2026-12-12"
+ },
+ "diarioaysen.cl": {
+  "feed": "https://www.diarioaysen.cl/feed/",
+  "buscado": "2026-12-12"
+ },
+ "socabio.cl": {
+  "buscado": "2026-12-12"
+ },
+ "amuch.cl": {
+  "sitemap": "https://amuch.cl/post-sitemap.xml",
+  "buscado": "2026-12-12"
+ },
+ "mapuexpress.org": {
+  "feed": "https://www.mapuexpress.org/feed/",
+  "buscado": "2026-12-12"
+ },
+ "observatorio.cl": {
+  "feed": "https://observatorio.cl/feed/",
+  "buscado": "2026-12-12"
+ },
+ "radiokurruf.org": {
+  "feed": "https://radiokurruf.org/feed/",
+  "buscado": "2026-12-12"
+ },
+ "radioayni.cl": {
+  "feed": "https://radioayni.cl/feed/",
+  "buscado": "2026-12-12"
+ },
+ "kimeltuwe.cl": {
+  "buscado": "2026-12-12"
+ },
+ "pueblokawesqar.org": {
+  "sitemap": "https://www.pueblokawesqar.org/news-sitemap.xml",
+  "buscado": "2026-12-12"
+ },
+ "paisdigital.org": {
+  "feed": "https://paisdigital.org/feed/",
+  "buscado": "2026-12-12"
+ },
+ "generadoras.cl": {
+  "buscado": "2026-12-12"
+ },
+ "acera.cl": {
+  "sitemap": "https://www.acera.cl/post-sitemap.xml",
+  "buscado": "2026-12-12"
+ },
+ "imp.cl": {
+  "buscado": "2026-12-12"
+ },
+ "obispadodevalparaiso.cl": {
+  "sitemap": "https://obispadodevalparaiso.cl/post-sitemap.xml",
+  "buscado": "2026-12-12"
+ },
+ "obispadodetemuco.cl": {
+  "buscado": "2026-12-12"
+ },
+ "iglesiadeiquique.cl": {
+  "sitemap": "https://www.iglesiadeiquique.cl/news-sitemap.xml",
+  "buscado": "2026-12-12"
+ },
+ "arzobispadodelaserena.cl": {
+  "buscado": "2026-12-12"
+ },
+ "mensaje.cl": {
+  "feed": "https://www.mensaje.cl/feed/",
+  "buscado": "2026-12-12"
+ },
+ "jesuitas.cl": {
+  "feed": "https://jesuitas.cl/feed/",
+  "buscado": "2026-12-12"
+ },
+ "opusdei.org/es-cl": {
+  "feed": "https://opusdei.org/es-cl/lastarticles.xml",
+  "buscado": "2026-12-12"
+ },
+ "iglesiadejesucristo.cl": {
+  "buscado": "2026-12-12"
+ },
+ "sbch.cl": {
+  "buscado": "2026-12-12"
+ },
+ "radioarmonia.cl": {
+  "buscado": "2026-12-12"
+ },
+ "templo.bahai.cl": {
+  "sitemap": "https://bahai.cl/sitemap_index.xml",
+  "buscado": "2026-12-12"
+ },
+ "comunidadyjusticia.cl": {
+  "feed": "https://comunidadyjusticia.cl/feed/",
+  "buscado": "2026-12-12"
+ },
+ "salesianos.cl": {
+  "buscado": "2026-12-12"
+ },
+ "obispadolosangeles.cl": {
+  "buscado": "2026-12-12"
+ },
+ "institutopastoraljuvenil.cl": {
+  "buscado": "2026-12-12"
+ },
+ "ieschile.cl": {
+  "sitemap": "https://ieschile.cl/sitemap.xml",
+  "buscado": "2026-12-12"
+ },
+ "udi.cl": {
+  "feed": "https://udi.cl/feed/",
+  "buscado": "2026-12-12"
+ },
+ "evopoli.cl": {
+  "feed": "https://evopoli.cl/feed/",
+  "buscado": "2026-12-12"
+ },
+ "partidolibertario.cl": {
+  "sitemap": "https://www.plib.cl/sitemap.xml",
+  "buscado": "2026-12-12"
+ },
+ "institutolibertad.cl": {
+  "feed": "https://institutolibertad.cl/rss.xml",
+  "buscado": "2026-12-12"
+ },
  "horizontalchile.cl": {},
- "observatoriojudicial.org": {},
- "fundacionpiensa.cl": {},
- "rumbocolectivo.cl": {},
+ "observatoriojudicial.org": {
+  "feed": "https://observatoriojudicial.org/feed/",
+  "buscado": "2026-12-12"
+ },
+ "fundacionpiensa.cl": {
+  "sitemap": "https://fundacionpiensa.cl/post-sitemap.xml",
+  "buscado": "2026-12-12"
+ },
+ "rumbocolectivo.cl": {
+  "feed": "https://rumbocolectivo.cl/feed/",
+  "buscado": "2026-12-12"
+ },
  "revistarosa.cl": {},
  "cut.cl": {},
  "jjcc.cl": {},
- "ukamau.cl": {},
- "cl.boell.org": {},
- "chile.fes.de": {},
- "resumen.cl/concepcion": {}
+ "ukamau.cl": {
+  "feed": "https://ukamau.cl/feed/",
+  "buscado": "2026-12-12"
+ },
+ "cl.boell.org": {
+  "feed": "https://cl.boell.org/rss.xml",
+  "buscado": "2026-12-12"
+ },
+ "chile.fes.de": {
+  "buscado": "2026-12-12"
+ },
+ "resumen.cl/concepcion": {
+  "sitemap": "https://resumen.cl/sitemap_news.xml",
+  "buscado": "2026-12-12"
+ },
+ "accionempresas.cl": {
+  "feed": "https://accionempresas.cl/feed/",
+  "buscado": "2026-12-12"
+ },
+ "tntsports.cl": {
+  "buscado": "2026-12-12"
+ },
+ "fundacionsol.cl": {
+  "sitemap": "https://fundacionsol.cl/sitemap.xml",
+  "buscado": "2026-12-12"
+ },
+ "fjguzman.cl": {
+  "feed": "https://www.fjguzman.cl/feed/",
+  "buscado": "2026-12-12"
+ },
+ "ideapais.cl": {
+  "sitemap": "https://www.ideapais.cl/sitemap.xml",
+  "buscado": "2026-12-12"
+ },
+ "nodoxxi.cl": {
+  "feed": "https://www.nodoxxi.cl/feed/",
+  "buscado": "2026-12-12"
+ }
 }
