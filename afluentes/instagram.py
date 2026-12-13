@@ -225,7 +225,10 @@ def cuenta_propia(g: Graph | None = None) -> dict:
 
 def correr(dias: int = 2) -> dict:
     """Referentes siempre; cuenta propia solo si `cuenta_propia: true` en config/ajustes.yaml.
-    Si no hay token, no hace nada y lo informa."""
+    Si no hay token, o si `instagram_activo: false`, no hace nada y lo informa."""
+    if not ajustes().get("instagram_activo", True):
+        log.info("Instagram: pausado (instagram_activo: false en config/ajustes.yaml)")
+        return {"activo": False, "motivo": "pausado"}
     try:
         g = Graph()
     except SinToken as exc:
@@ -254,6 +257,9 @@ def correr(dias: int = 2) -> dict:
 if __name__ == "__main__":
     # Corrida solo de Instagram (workflow «Instagram»): suma una tanda de cuentas entre corridas diarias.
     try:
-        referentes()
+        if ajustes().get("instagram_activo", True):
+            referentes()
+        else:
+            log.info("Instagram: pausado (instagram_activo: false en config/ajustes.yaml)")
     except SinToken as exc:
         log.info("Instagram: %s", exc)
