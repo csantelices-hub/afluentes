@@ -388,7 +388,10 @@
   "feed": "https://institutolibertad.cl/rss.xml",
   "buscado": "2026-12-12"
  },
- "horizontalchile.cl": {},
+ "horizontalchile.cl": {
+  "sitemap": "https://horizontalchile.cl/sitemap_index.xml",
+  "buscado": "2026-12-13"
+ },
  "observatoriojudicial.org": {
   "feed": "https://observatoriojudicial.org/feed/",
   "buscado": "2026-12-12"
@@ -402,7 +405,10 @@
   "buscado": "2026-12-12"
  },
  "revistarosa.cl": {},
- "cut.cl": {},
+ "cut.cl": {
+  "feed": "https://cut.cl/web/feed/",
+  "buscado": "2026-12-13"
+ },
  "jjcc.cl": {},
  "ukamau.cl": {
   "feed": "https://ukamau.cl/feed/",
@@ -441,5 +447,58 @@
  "nodoxxi.cl": {
   "feed": "https://www.nodoxxi.cl/feed/",
   "buscado": "2026-12-12"
+ },
+ "chiledesarrollosustentable.cl": {
+  "feed": "https://www.chiledesarrollosustentable.cl/feed/",
+  "buscado": "2026-12-13"
+ },
+ "bajoelcesto.cl": {
+  "feed": "https://bajoelcesto.cl/feed/",
+  "buscado": "2026-12-13"
+ },
+ "tvenserio.com": {
+  "feed": "https://tvenserio.com/feed/",
+  "buscado": "2026-12-13"
+ },
+ "cnc.cl": {
+  "feed": "https://cnc.cl/feed/",
+  "buscado": "2026-12-13"
+ },
+ "espaciopublico.cl": {
+  "feed": "https://espaciopublico.cl/feed/",
+  "buscado": "2026-12-13"
+ },
+ "sonami.cl": {
+  "feed": "https://www.sonami.cl/v2/feed/",
+  "buscado": "2026-12-13"
+ },
+ "unicef.org/chile": {
+  "sitemap": "https://www.unicef.org/sitemap.xml",
+  "buscado": "2026-12-13"
+ },
+ "educacion2020.cl": {
+  "buscado": "2026-12-13"
+ },
+ "ensenachile.cl": {
+  "feed": "https://ensenachile.cl/feed/",
+  "buscado": "2026-12-13"
+ },
+ "fenpruss.cl": {
+  "feed": "https://web2.fenpruss.cl/feed/",
+  "buscado": "2026-12-13"
+ },
+ "asoex.cl": {
+  "buscado": "2026-12-13"
+ },
+ "derechosdigitales.org": {
+  "feed": "https://www.derechosdigitales.org/feed/",
+  "buscado": "2026-12-13"
+ },
+ "iglesiadeconcepcion.cl": {
+  "feed": "https://iglesiadeconcepcion.cl/feed/",
+  "buscado": "2026-12-13"
+ },
+ "diocesisdesanfelipe.cl": {
+  "buscado": "2026-12-13"
  }
 }

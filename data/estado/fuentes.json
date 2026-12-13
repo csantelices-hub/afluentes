@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-12",
- "titulares": 1919,
+ "fecha": "2026-12-13",
+ "titulares": 2148,
  "fuentes_sin_datos": [
   {
    "fuente": "FIMA",
@@ -22,12 +22,6 @@
   },
   {
    "fuente": "WWF Chile",
-   "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Oceana Chile",
    "nicho": "ambientalismo",
    "canal": "web",
    "motivo": "sin titulares"
@@ -123,7 +117,7 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "TNT Sports Chile",
+   "fuente": "Sifup (Sindicato de Futbolistas Profesionales)",
    "nicho": "futbol",
    "canal": "web",
    "motivo": "sin titulares"
@@ -165,6 +159,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Bajo el Cesto",
+   "nicho": "futbol",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Glamorama",
    "nicho": "farandula",
    "canal": "web",
@@ -178,6 +178,18 @@
   },
   {
    "fuente": "Radio Disney Chile",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "TVenserio",
+   "nicho": "farandula",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Expertas en Nada",
    "nicho": "farandula",
    "canal": "web",
    "motivo": "sin titulares"
@@ -243,6 +255,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Cámara Nacional de Comercio",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Conapyme",
    "nicho": "finanzas",
    "canal": "web",
@@ -268,6 +286,12 @@
   },
   {
    "fuente": "Observatorio del Contexto Económico",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Espacio Público",
    "nicho": "finanzas",
    "canal": "web",
    "motivo": "sin titulares"
@@ -303,6 +327,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Cámara de la Producción y del Comercio de Concepción",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Corproa Atacama",
    "nicho": "finanzas",
    "canal": "web",
@@ -311,6 +341,36 @@
   {
    "fuente": "Consejo Minero",
    "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Sonami",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Fundación ChileMujeres",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "CNDC Confederación Nacional de Dueños de Camiones",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "UNICEF Chile",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Educación 2020",
+   "nicho": "hogar",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -381,6 +441,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Enseña Chile",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Amanda Céspedes (Fundación Educacional Amanda)",
    "nicho": "hogar",
    "canal": "web",
@@ -400,12 +466,6 @@
   },
   {
    "fuente": "Mi Derecho a Educar",
-   "nicho": "hogar",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Criar sin morir en el intento (Emilia Aguilera)",
    "nicho": "hogar",
    "canal": "web",
    "motivo": "sin titulares"
@@ -459,7 +519,7 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Sociedad Chilena de Enfermedades Respiratorias",
+   "fuente": "Fenpruss",
    "nicho": "salud",
    "canal": "web",
    "motivo": "sin titulares"
@@ -579,6 +639,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Juventud Socialista",
+   "nicho": "jovenes",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Polimá Westcoast",
    "nicho": "jovenes",
    "canal": "web",
@@ -598,6 +664,12 @@
   },
   {
    "fuente": "SOCABIO Biobío",
+   "nicho": "regiones",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Asociación de Exportadores de Frutas ASOEX",
    "nicho": "regiones",
    "canal": "web",
    "motivo": "sin titulares"
@@ -687,6 +759,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Derechos Digitales",
+   "nicho": "tecnologia",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Generadoras de Chile",
    "nicho": "tecnologia",
    "canal": "web",
@@ -700,6 +778,12 @@
   },
   {
    "fuente": "Iglesia Metodista Pentecostal de Chile",
+   "nicho": "fe",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Arzobispado de Concepción",
    "nicho": "fe",
    "canal": "web",
    "motivo": "sin titulares"
@@ -789,7 +873,19 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Comunidad y Justicia",
+   "nicho": "fe",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Salesianos Chile",
+   "nicho": "fe",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Diócesis de San Felipe",
    "nicho": "fe",
    "canal": "web",
    "motivo": "sin titulares"
@@ -861,6 +957,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Horizontal",
+   "nicho": "derecha",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Observatorio Judicial",
    "nicho": "derecha",
    "canal": "web",
@@ -903,7 +1005,19 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Fundación Nodo XXI",
+   "nicho": "izquierda",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Chile 21",
+   "nicho": "izquierda",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Partido Socialista",
    "nicho": "izquierda",
    "canal": "web",
    "motivo": "sin titulares"
@@ -928,6 +1042,12 @@
   },
   {
    "fuente": "Radio Nuevo Mundo",
+   "nicho": "izquierda",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "CUT Central Unitaria de Trabajadores",
    "nicho": "izquierda",
    "canal": "web",
    "motivo": "sin titulares"
@@ -986,13 +1106,5 @@
    "canal": "youtube",
    "motivo": "error"
   }
- ],
- "instagram": {
-  "publicaciones": 168,
-  "cuentas_con_error": 0,
-  "consultas": 80,
-  "pendientes": 337,
-  "en_pausa": 12,
-  "parada": "presupuesto de 80 consultas"
- }
+ ]
 }
