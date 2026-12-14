@@ -404,12 +404,17 @@
   "feed": "https://rumbocolectivo.cl/feed/",
   "buscado": "2026-12-12"
  },
- "revistarosa.cl": {},
+ "revistarosa.cl": {
+  "buscado": "2026-12-14"
+ },
  "cut.cl": {
   "feed": "https://cut.cl/web/feed/",
   "buscado": "2026-12-13"
  },
- "jjcc.cl": {},
+ "jjcc.cl": {
+  "feed": "https://jjcc.cl/feed/",
+  "buscado": "2026-12-14"
+ },
  "ukamau.cl": {
   "feed": "https://ukamau.cl/feed/",
   "buscado": "2026-12-12"
@@ -500,5 +505,73 @@
  },
  "diocesisdesanfelipe.cl": {
   "buscado": "2026-12-13"
+ },
+ "terram.cl": {
+  "buscado": "2026-12-14"
+ },
+ "elmostrador.cl/mercados": {
+  "sitemap": "https://www.elmostrador.cl/sitemap_news.xml",
+  "buscado": "2026-12-14"
+ },
+ "clapesuc.cl": {
+  "sitemap": "https://clapesuc.cl/sitemap.xml",
+  "buscado": "2026-12-14"
+ },
+ "conadecus.cl": {
+  "feed": "https://www.conadecus.cl/feed/",
+  "buscado": "2026-12-14"
+ },
+ "saludpublica.uchile.cl": {
+  "buscado": "2026-12-14"
+ },
+ "colegioveterinario.cl": {
+  "buscado": "2026-12-14"
+ },
+ "animallibre.org": {
+  "buscado": "2026-12-14"
+ },
+ "larata.cl": {
+  "feed": "https://www.larata.cl/feed/",
+  "buscado": "2026-12-14"
+ },
+ "redagricola.com": {
+  "buscado": "2026-12-14"
+ },
+ "sna.cl": {
+  "feed": "https://www.sna.cl/feed/",
+  "buscado": "2026-12-14"
+ },
+ "achm.cl": {
+  "feed": "https://www.achm.cl/feed.xml",
+  "buscado": "2026-12-14"
+ },
+ "emol.com/noticias/Tecnologia": {
+  "buscado": "2026-12-14"
+ },
+ "trendtic.cl": {
+  "buscado": "2026-12-14"
+ },
+ "acti.cl": {
+  "buscado": "2026-12-14"
+ },
+ "revistaei.cl": {
+  "buscado": "2026-12-14"
+ },
+ "iglesiademagallanes.cl": {
+  "feed": "https://iglesiademagallanes.cl/feed/",
+  "buscado": "2026-12-14"
+ },
+ "obispadoderancagua.cl": {
+  "buscado": "2026-12-14"
+ },
+ "diocesisdetalca.cl": {
+  "buscado": "2026-12-14"
+ },
+ "respublica.cl": {
+  "buscado": "2026-12-14"
+ },
+ "movilh.cl": {
+  "feed": "https://www.movilh.cl/feed/",
+  "buscado": "2026-12-14"
  }
 }
