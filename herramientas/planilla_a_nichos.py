@@ -8,6 +8,9 @@ Uso:
     python herramientas/planilla_a_nichos.py filas.json            # escribe config/nichos.yaml
     python herramientas/planilla_a_nichos.py filas.json --revisar  # solo informa, no escribe
 
+Las filas con estado «Propuesta…» no se copian hasta que alguien cambie su estado
+(por ejemplo, a «Nueva, por verificar»).
+
 `filas.json` es una lista de filas (listas), la primera con los encabezados, tal
 como se leen de la planilla. Las columnas se reconocen por su encabezado, así que
 se pueden reordenar; las que no se reconocen (por ejemplo "Notas") se ignoran.
@@ -91,6 +94,8 @@ def convertir(filas: list[list], actual_texto: str) -> tuple[str, dict]:
 
     cab = [_texto(c).lower() for c in filas[0]]
     idx = {COLUMNAS[c]: i for i, c in enumerate(cab) if c in COLUMNAS}
+    # Las filas cuyo estado empieza con «Propuesta» esperan que el equipo las apruebe: no se copian.
+    i_estado = next((i for i, c in enumerate(cab) if c.startswith("estado")), None)
     if "nicho" not in idx or "nombre" not in idx:
         raise SystemExit("La planilla debe tener las columnas «Nicho» y «Fuente».")
 
@@ -100,6 +105,9 @@ def convertir(filas: list[list], actual_texto: str) -> tuple[str, dict]:
     for n_fila, fila in enumerate(filas[1:], start=2):
         celdas = {campo: _limpiar(campo, _texto(fila[i]) if i < len(fila) else "") for campo, i in idx.items()}
         if not any(celdas.values()):
+            continue
+        if i_estado is not None and i_estado < len(fila) and _texto(fila[i_estado]).lower().startswith("propuesta"):
+            avisos.append(f"Fila {n_fila} ({celdas.get('nombre', '')}): propuesta sin aprobar; no se copió.")
             continue
         nicho_txt, nombre = celdas.pop("nicho"), celdas.get("nombre", "")
         nid = por_nombre.get(nicho_txt.lower()) or por_id.get(nicho_txt.lower())
