@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-15",
- "titulares": 2256,
+ "titulares": 260,
  "fuentes_sin_datos": [
   {
    "fuente": "Greenpeace Chile",
@@ -705,12 +705,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Obispado de Talca",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Radio María Chile",
    "nicho": "fe",
    "canal": "web",
@@ -730,12 +724,6 @@
   },
   {
    "fuente": "Iglesia de Jesucristo de los Santos de los Últimos Días Chile",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Sociedad Bíblica Chilena",
    "nicho": "fe",
    "canal": "web",
    "motivo": "sin titulares"
@@ -955,26 +943,14 @@
    "nicho": "hogar",
    "canal": "youtube",
    "motivo": "error"
-  },
-  {
-   "fuente": "Axel Kaiser",
-   "nicho": "derecha",
-   "canal": "instagram",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Teresa Marinovic",
-   "nicho": "derecha",
-   "canal": "instagram",
-   "motivo": "error"
   }
  ],
  "instagram": {
-  "publicaciones": 204,
-  "cuentas_con_error": 2,
-  "consultas": 39,
-  "pendientes": 383,
-  "en_pausa": 12,
+  "publicaciones": 13,
+  "cuentas_con_error": 0,
+  "consultas": 2,
+  "pendientes": 418,
+  "en_pausa": 14,
   "parada": "Meta informa 85% del tope usado"
  }
 }

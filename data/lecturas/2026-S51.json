@@ -1,90 +1,92 @@
 {
  "puntos": [
-  "Deporte y espectáculos fue el tema con más peso: 7,9 % de lo publicado (+0,7 puntos).",
-  "Gobierno / La Moneda fue el actor más nombrado (519 publicaciones).",
-  "En la agenda de cada lado, la derecha digital dedica proporcionalmente más a seguridad y delincuencia; la izquierda digital, a internacional, medio ambiente y clima, probidad y justicia."
+  "Deporte y espectáculos lidera la agenda con 13,3% del total y sube 6,1 puntos, con mayor peso en la derecha digital (5,8%).",
+  "Gobierno y política ocupa 6,5% del total, con 16,5% en izquierda y 11,9% en derecha, y la izquierda la cubre más.",
+  "Medio ambiente y clima tiene solo 2,2% del total, pero 31,7% de lo que publica el ambientalismo, con inclinación -0,67.",
+  "Seguridad y delincuencia y Economía y costo de vida aparecen en tercer y cuarto lugar, con inclinación leve hacia la derecha en seguridad.",
+  "Los datos son agregados y una parte importante de las publicaciones quedó sin clasificar por tema, por lo que las cifras son orientativas."
  ],
  "temas": [
   {
    "id": "deporte_espectaculos",
    "tema": "Deporte y espectáculos",
-   "peso": 7.9,
-   "cambio": 0.7,
-   "inclinacion": 0.47,
+   "peso": 13.3,
+   "cambio": 6.1,
+   "inclinacion": 0.43,
    "lado": "pesa más en la derecha",
    "actor": "Municipalidades"
   },
   {
    "id": "gobierno_politica",
    "tema": "Gobierno y política",
-   "peso": 6.7,
-   "cambio": 1.1,
-   "inclinacion": -0.17,
+   "peso": 6.5,
+   "cambio": 0.9,
+   "inclinacion": -0.16,
    "lado": "parejo entre derecha e izquierda",
-   "actor": "Gobierno / La Moneda"
+   "actor": "José Antonio Kast"
   },
   {
    "id": "seguridad",
    "tema": "Seguridad y delincuencia",
-   "peso": 4.9,
-   "cambio": 1.3,
-   "inclinacion": 0.41,
+   "peso": 5.6,
+   "cambio": 2.0,
+   "inclinacion": 0.46,
    "lado": "pesa más en la derecha",
    "actor": "Carabineros"
   },
   {
-   "id": "educacion",
-   "tema": "Educación",
-   "peso": 3.5,
-   "cambio": 0.2,
-   "inclinacion": -0.11,
+   "id": "economia",
+   "tema": "Economía y costo de vida",
+   "peso": 3.4,
+   "cambio": 1.0,
+   "inclinacion": 0.16,
    "lado": "parejo entre derecha e izquierda",
-   "actor": "Contraloría"
+   "actor": "Gobierno / La Moneda"
   },
   {
-   "id": "internacional",
-   "tema": "Internacional",
+   "id": "educacion",
+   "tema": "Educación",
    "peso": 3.4,
-   "cambio": -0.1,
-   "inclinacion": -0.51,
-   "lado": "pesa más en la izquierda",
-   "actor": "Cancillería"
+   "cambio": 0.1,
+   "inclinacion": -0.14,
+   "lado": "parejo entre derecha e izquierda",
+   "actor": "Contraloría"
   }
  ],
  "analisis": [
   {
    "titulo": "Los temas de la semana",
-   "texto": "Los cinco temas con más peso: Deporte y espectáculos (7,9 %, sube 0,7 pts; pesa más en la derecha); Gobierno y política (6,7 %, sube 1,1 pts; parejo entre derecha e izquierda); Seguridad y delincuencia (4,9 %, sube 1,3 pts; pesa más en la derecha); Educación (3,5 %, estable; parejo entre derecha e izquierda); Internacional (3,4 %, estable; pesa más en la izquierda)."
+   "texto": "La agenda de la semana está dominada por deporte y espectáculos (13,3%), seguido por gobierno y política (6,5%) y seguridad y delincuencia (5,6%). Economía y costo de vida (3,4%), educación (3,4%) e internacional (3,4%) siguen detrás, y medio ambiente y clima con 2,2%. Salud cierra la lista con 2,1%. El tema que más creció es deporte y espectáculos, con 6,1 puntos más que la semana anterior, mientras que seguridad sube 2,0 puntos."
   },
   {
    "titulo": "Quién los empuja",
-   "texto": "Los más nombrados en todos los nichos: Gobierno / La Moneda (519), José Antonio Kast (420), Carabineros (200), Iván Poduje (199), Municipalidades (194). Suben con fuerza respecto de la semana anterior: Comunidades y vecinos (+60 %), Senado (+96 %), Gabriel Boric (+70 %). Por tema: en deporte y espectáculos, Municipalidades; en gobierno y política, Gobierno / La Moneda; en seguridad y delincuencia, Carabineros."
+   "texto": "En deporte y espectáculos, los actores más nombrados son Franco Parisi y el Gobierno o La Moneda, además de municipalidades y comunidades. En gobierno y política, las menciones se concentran en José Antonio Kast, el Gobierno, la Cámara de Diputados y Michelle Bachelet en el lado de izquierda. En seguridad aparecen Carabineros, PDI y Fiscalía como actores centrales. En medio ambiente, Anglo American, la Superintendencia del Medio Ambiente y las comunidades son los protagonistas."
   },
   {
    "titulo": "Cómo lo cuenta cada lado",
-   "texto": "En la agenda de cada lado, la derecha digital dedica proporcionalmente más a seguridad y delincuencia; la izquierda digital, a internacional, medio ambiente y clima, probidad y justicia. Gobierno y política: 12,3 % de lo que publicó la derecha digital y 17,2 % de la izquierda (más nombrado: derecha, José Antonio Kast; izquierda, Gobierno / La Moneda). Ejemplos: «A un año de su triunfo electoral: Kast reconoce errores y anuncia cuatro compromisos para los próximos 88 días» (Radio Agricultura) / «Peras y manzanas: movimientos sociales y elecciones» (El Ciudadano). Seguridad y delincuencia: 6,4 % de lo que publicó la derecha digital y 2,7 % de la izquierda (más nombrado: derecha, Carabineros; izquierda, Fiscalía). Ejemplos: «Balance de seguridad 2026: homicidios disminuyen un 16,7% y robos violentos caen un 19,1% en Chile» (Radio Agricultura) / «Soldado de tropa profesional quedó detenido tras brutal agresión a conscripto» (El Ciudadano). Educación: 2,7 % de lo que publicó la derecha digital y 3,4 % de la izquierda (más nombrado: derecha, CPC; izquierda, José Antonio Kast). Ejemplos: «LYD Y ACCIÓN EDUCAR REALIZARON EL SEMINARIO “A 10 AÑOS DE LA GRATUIDAD” | Libertad y Desarrollo» (Libertad y Desarrollo) / «¿Puede la música hacer que los niños quieran volver a la escuela? Un nuevo podcast busca la respuesta» (El Ciudadano)."
+   "texto": "Por las muestras de titulares, la derecha digital cubre deporte y espectáculos con eventos de entretenimiento y programas de televisión, y en gobierno enfatiza balances y errores del Ejecutivo. La izquierda digital publica más sobre gobierno y política, con temas como el reajuste fiscal, y en seguridad destaca casos de uniformados detenidos. Estas son solo muestras de titulares y no permiten generalizar el tratamiento de cada tema."
   },
   {
    "titulo": "El ángulo ambiental",
-   "texto": "Energía y minería pesa 4,0 % en el ambientalismo y 1,7 % en el total; parejo entre derecha e izquierda; fuera del ambientalismo, donde más pesa es Tecnología y gaming (25,5 %), Finanzas y emprendimiento (4,0 %), Hogar, familia y consumo (2,1 %); actor más nombrado: Codelco. Medio ambiente y clima pesa 21,5 % en el ambientalismo y 1,6 % en el total; pesa más en la izquierda; fuera del ambientalismo, donde más pesa es Pueblos originarios (5,4 %), Tecnología y gaming (5,3 %), Izquierda digital (5,1 %); actor más nombrado: Anglo American. Narrativas grandes afuera que el ambientalismo no tocó: Un verano para descubrir Chile: anuncian nueva edición del Día del…."
+   "texto": "El ambientalismo concentra su atención en medio ambiente y clima, donde 31,7% de sus publicaciones se dirige a ese tema. Los titulares se refieren a la contaminación del río Mapocho, con citaciones a ejecutivos de Los Bronces y una investigación penal contra Anglo American. También aparecen temas de pueblos indígenas, metales pesados en Perú y festivales de reciclaje. En el total de la agenda, sin embargo, el medio ambiente tiene un peso reducido."
   },
   {
    "titulo": "Qué mirar la próxima semana",
-   "texto": "Temas que suben: seguridad y delincuencia (+1,3 pts), gobierno y política (+1,1 pts), energía y minería (+0,8 pts). Trascendieron (cruzan nichos y suben en Google): Jesús y los quijotes en Navidad; Gadi Eisenkot: de general a primer ministro de Israel."
+   "texto": "Conviene observar si el peso de deporte y espectáculos se mantiene o si la agenda vuelve hacia gobierno y política y seguridad. También será relevante ver si el caso del Mapocho sigue apareciendo en la cobertura ambiental y si economía mantiene su presencia con el debate sobre desempleo cerca de 10%."
   },
   {
    "titulo": "Con cautela",
-   "texto": "159 de 514 fuentes no trajeron datos en algún canal en la última recolección (detalle en «Estado de las fuentes»). Entre ellas, medios regionales (ANAMURI (mujeres rurales e indígenas), Asociación de Municipalidades de Chile (AMUCH), El Diario de Aysén, Fedefruta): los resultados por región pueden estar subestimados. 12 narrativas se nombraron y clasificaron por palabras clave, sin IA; pueden ser menos precisas. Los temas de agenda se asignaron por palabras clave: 58 % de las publicaciones quedó en «otros». Con la clave de Claude baja mucho."
+   "texto": "Los porcentajes miden la agenda de cada nicho y no posturas políticas. La inclinación resume la mezcla de derecha e izquierda en cada tema. Los titulares son ejemplos y no una muestra completa. Además, 155 de 514 fuentes no trajeron datos en algún canal, y 48% de las publicaciones quedó en «otros», por lo que las cifras por región y por tema pueden estar subestimadas."
   }
  ],
- "por": "plantilla",
+ "por": "ia",
  "semana": "2026-S51",
  "fecha": "2026-12-15",
  "titulares": [
   {
-   "titulo": "A un año de su triunfo electoral: Kast reconoce errores y anuncia cuatro compromisos para los próximos 88 días",
-   "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcnlWQ2hpYjFqbW9hNTN0bUt1bzRHSU91VXlkMjYxQ0pEWEpINUdhbVdWS21YblNzbV92ekxjLTEyYjcxWWZGcnQ5U0RtZS1fT21OMWFfaTNZcWlob1F2Qk03TTBSOTNja2U1TEJsU1k5bElod2JIYzBZUmhzbzEtVFpGbmUzTnJrX0Rra25tTlJ0V0FVNm85X1NxV18yYWFybC1LbktXSW43R1pDbUhZY2RWbTZyd2liSTEzUEk2WjM3R2tBUUJudFo5U1NQcF9QMEw5R2VFS2c5TnFkOVNNalJ4S0hzcS1NSXZyNFNNMHdHdmpvaFVxSHZ4ajF3UQ?oc=5",
-   "fuente": "Radio Agricultura",
+   "titulo": "Seguir haciendo lo que no funciona - El Líbero",
+   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLTZRUmtBYnZkV0Eya011RFUxTHc2bFRmeG45VDR4N1p5czZPZkZ0VnFvSS1iWUFZUU8xaXhxdE85UXVYUXFJRHY3N0E5MUhNTkRzVmp1TkQ3bmQ3TFYwZkxLU1d5UkU0amdQeVc3MWptb2FBQi13N2hwSkJFTkV4NA?oc=5",
+   "fuente": "El Líbero",
    "fecha": "2026-12-15",
    "lado": "derecha",
    "tema": "Gobierno y política"
@@ -98,9 +100,9 @@
    "tema": "Gobierno y política"
   },
   {
-   "titulo": "Balance de seguridad 2026: homicidios disminuyen un 16,7% y robos violentos caen un 19,1% en Chile",
-   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWHl5eS1XZnBvVWJOSklWMkRtaFhWS3RQM0xCaTdPakpfekZEMkEyUVY5QlJWZmxGa3JZT1ZicC1LZUk3VlBNSURfRjVkNU9nRWpoWEwxNERCLW9hNmZCeDFpc1paRGlLcFBCcTJnbGhMV2JQNHhsVWtPNnljVTRPUFNuLXhES2psVm1yZTlSWDlJMnd4VlFuMlA4eXhsMWJ1ZnBpUWhnSmttT291cHNodzIya0NPempGc0tQRDhlS0dOZFNvYlFKZlNHbF9VTmNRSm5teUFjMDVFeXRLdzdvelpiSTlaOFlf?oc=5",
-   "fuente": "Radio Agricultura",
+   "titulo": "Indicador de Violencia e Impunidad - El Líbero",
+   "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUHEtUWI3MmgxVUFRbWNjVURMUlRaNUlSYXBpeFp3ZV9OREliWEtQZVE4cWhLcEc5SlFRQTBXUVlxRWZDMkNYdFVKS09sWEdSNmQycThyckFnRjhSUWN2ZjYybU50WGtEWkpqOV9wb3NRSzF6VW5wNGQ5YU9EQVRCRGlGMms5TXMtTGgtQ3BpcnVEYlI5N25kMWZOY05qZ3JzNWw2eFNtWGQwcjJWUE5SZmtaUHBmSElsY3RpQlF2ZFdsclNqN3BFLTk4UkpsbU5CcThDRHU2V2xubzI1czV6WGRhYVBZNDFOV2I0NkJoSmxybFZ0?oc=5",
+   "fuente": "El Líbero",
    "fecha": "2026-12-15",
    "lado": "derecha",
    "tema": "Seguridad y delincuencia"

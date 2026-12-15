@@ -1,0 +1,32 @@
+{
+ "corridas": [
+  {
+   "fecha": "2026-12-15",
+   "por_tarea": {
+    "fusion": {
+     "llamadas": 1,
+     "entrada": 3865,
+     "salida": 398
+    },
+    "narrativas": {
+     "llamadas": 12,
+     "entrada": 15131,
+     "salida": 1794
+    },
+    "agenda": {
+     "llamadas": 55,
+     "entrada": 209914,
+     "salida": 53287
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 8898,
+     "salida": 1355
+    }
+   },
+   "entrada": 237808,
+   "salida": 56834,
+   "llamadas": 69
+  }
+ ]
+}
