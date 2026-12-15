@@ -19,7 +19,7 @@ import os
 import re
 from collections import Counter, defaultdict
 
-from .comun import DATOS, ajustes, articulos_recientes, escribir_json, leer_json, leer_yaml, log, normalizar
+from .comun import DATOS, ajustes, registrar_uso, articulos_recientes, escribir_json, leer_json, leer_yaml, log, normalizar
 
 OTROS = "otros"
 
@@ -66,6 +66,7 @@ def _con_claude(lote: list[dict]) -> list[str]:
               "Responde solo con un objeto JSON {\"número\": \"id_del_tema\"} para todos los titulares.")
     r = anthropic.Anthropic().messages.create(model=ajustes()["modelo_ia"], max_tokens=40 * len(lote) + 100,
                                               messages=[{"role": "user", "content": prompt}])
+    registrar_uso("agenda", r)
     texto = r.content[0].text
     res = json.loads(texto[texto.find("{"): texto.rfind("}") + 1])
     validos = set(ids) | {OTROS}

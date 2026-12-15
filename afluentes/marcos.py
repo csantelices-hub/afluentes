@@ -11,7 +11,7 @@ import json
 import os
 from collections import Counter
 
-from .comun import DATOS, ajustes, contiene, escribir_json, leer_json, log, marcos
+from .comun import DATOS, registrar_uso, ajustes, contiene, escribir_json, leer_json, log, marcos
 
 CACHE = DATOS / "estado" / "marcos_cache.json"
 
@@ -50,6 +50,7 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
         '"resumen": una frase neutra de qué trata.'
     )
     r = cliente.messages.create(model=modelo, max_tokens=300, messages=[{"role": "user", "content": prompt}])
+    registrar_uso("narrativas", r)
     texto = r.content[0].text
     datos = json.loads(texto[texto.find("{"): texto.rfind("}") + 1])
     if datos.get("marco") not in ids:
@@ -82,6 +83,7 @@ def fusionar(narrativas: list[dict], maximo: int = 30) -> list[dict]:
     try:
         r = cliente.messages.create(model=ajustes()["modelo_ia"], max_tokens=400,
                                     messages=[{"role": "user", "content": prompt}])
+        registrar_uso("fusion", r)
         texto = r.content[0].text
         uniones = json.loads(texto[texto.find("["): texto.rfind("]") + 1])
     except Exception as exc:

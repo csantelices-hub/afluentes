@@ -203,3 +203,33 @@ def normalizar(texto: str) -> str:
 def contiene(texto: str, palabras: list[str]) -> bool:
     t = " " + re.sub(r"[^a-z0-9ñ ]", " ", normalizar(texto)) + " "
     return any(f" {normalizar(p)} " in t for p in palabras)
+
+
+# ---------------- uso de la API de Claude ----------------
+
+USO_IA: dict[str, dict[str, int]] = {}
+
+
+def registrar_uso(tarea: str, respuesta) -> None:
+    """Suma los tokens de una llamada a Claude (para el registro de gasto de la corrida)."""
+    u = getattr(respuesta, "usage", None)
+    d = USO_IA.setdefault(tarea, {"llamadas": 0, "entrada": 0, "salida": 0})
+    d["llamadas"] += 1
+    d["entrada"] += int(getattr(u, "input_tokens", 0) or 0)
+    d["salida"] += int(getattr(u, "output_tokens", 0) or 0)
+
+
+def guardar_uso(fecha: str) -> dict:
+    """Agrega la corrida a data/estado/uso_ia.json (últimas 90) y devuelve el resumen para el dashboard."""
+    ruta = DATOS / "estado" / "uso_ia.json"
+    hist = leer_json(ruta, {"corridas": []})
+    corrida = {"fecha": fecha, "por_tarea": dict(USO_IA),
+               "entrada": sum(d["entrada"] for d in USO_IA.values()), "salida": sum(d["salida"] for d in USO_IA.values()),
+               "llamadas": sum(d["llamadas"] for d in USO_IA.values())}
+    hist["corridas"] = (hist.get("corridas", []) + [corrida])[-90:]
+    escribir_json(ruta, hist)
+    mes = fecha[:7]
+    del_mes = [c for c in hist["corridas"] if c["fecha"].startswith(mes)]
+    return {"corrida": corrida, "mes": mes, "mes_entrada": sum(c["entrada"] for c in del_mes),
+            "mes_salida": sum(c["salida"] for c in del_mes), "mes_llamadas": sum(c["llamadas"] for c in del_mes),
+            "corridas_mes": len(del_mes)}

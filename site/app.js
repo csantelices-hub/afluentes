@@ -59,7 +59,7 @@
     $("actualizado").textContent = fechaLarga(d.generado);
     document.querySelectorAll(".js-minn").forEach((e) => (e.textContent = d.ajustes.trasciende.min_nichos));
     document.querySelectorAll(".js-minb").forEach((e) => (e.textContent = d.ajustes.trasciende.min_busquedas));
-    pintarAvisos(); pintarKpis(); pintarLectura(); pintarAgenda(); pintarMatriz(); pintarTabla(); pintarDetalle(); pintarTemas(); pintarNichos(); pintarBrechas(); pintarCuenta(); pintarSalud();
+    pintarAvisos(); pintarKpis(); pintarLectura(); pintarAgenda(); pintarActores(); pintarMatriz(); pintarTabla(); pintarDetalle(); pintarTemas(); pintarNichos(); pintarBrechas(); pintarCuenta(); pintarSalud(); pintarUsoIA();
   }
 
   function elegir(id, ir) {
@@ -297,8 +297,7 @@
         ${tablaActores(t.actores)}
         ${grafSerie(t.id)}
         <details class="analisis"><summary>Peso del tema en los 15 nichos</summary><div class="barras" style="margin-top:10px">${nichosOrden.map(([n, v]) => `<span>${esc(nNicho(n))}</span><span class="b" style="width:${(100 * v) / max}%;background:${color(n)}"></span><span>${pct(v)}</span>`).join("")}</div></details>
-      </div>` : ""}
-      ${actoresSemana()}`;
+      </div>` : ""}`;
     $("agenda").querySelectorAll("tr[data-t]").forEach((tr) => {
       const ir = () => { S.tema = tr.dataset.t; pintarAgenda(); };
       tr.onclick = ir; tr.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ir(); } };
@@ -315,6 +314,23 @@
       <p class="xs muted" style="margin:6px 0 0">En todos los nichos: ${a.total.map((x) => `${esc(x.nombre)} (${x.menciones})`).join(" · ")}</p></div>`;
   }
 
+  function pintarActores() {
+    const html = actoresSemana();
+    $("actores").style.display = html ? "" : "none";
+    $("actores").innerHTML = html;
+  }
+
+  function pintarUsoIA() {
+    const u = S.datos.uso_ia;
+    if (!u) { $("usoia").innerHTML = ""; return; }
+    const c = u.corrida || {}, NOM = { agenda: "temas de agenda", narrativas: "nombres de narrativas", fusion: "juntar narrativas", lectura: "minuta semanal" };
+    const filas = Object.entries(c.por_tarea || {}).map(([k, v]) => `<li>${esc(NOM[k] || k)}: ${num(v.llamadas)} llamadas, ${num(v.entrada)} tokens de entrada y ${num(v.salida)} de salida</li>`).join("");
+    $("usoia").innerHTML = `<summary>Uso de IA (${num(u.mes_entrada + u.mes_salida)} tokens en ${esc(u.mes)})</summary>
+      <p>Última corrida: ${num(c.llamadas || 0)} llamadas a Claude, ${num(c.entrada || 0)} tokens de entrada y ${num(c.salida || 0)} de salida.${filas ? "" : " Sin uso de IA (falta la clave o no hubo nada nuevo que clasificar)."}</p>
+      ${filas ? `<ul style="font-size:13px;color:var(--ink2)">${filas}</ul>` : ""}
+      <p>En el mes: ${num(u.corridas_mes)} corridas, ${num(u.mes_llamadas)} llamadas. El costo en dinero se ve en la Consola de Claude (Facturación).</p>`;
+  }
+
   function actoresSemana() {
     const xs = S.datos.actores || [];
     if (!xs.length) return "";
@@ -326,8 +342,8 @@
         <td><span style="display:inline-block;height:10px;border-radius:4px;background:var(--blue);width:${Math.max(4, (90 * x.menciones) / max)}px;vertical-align:middle"></span> ${num(x.menciones)}${d == null ? "" : ` <span class="xs ${d >= 0 ? "" : "muted"}" style="${d >= 0 ? "color:var(--blue2)" : ""}">${d >= 0 ? "+" : ""}${d}%</span>`}</td>
         <td>${der}</td><td>${izq}</td><td>${amb}</td></tr>`;
     }).join("");
-    return `<div style="border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:8px">
-      <div class="sobre">Actores más nombrados de la semana${tip("En cuántas publicaciones de la semana aparece cada persona pública o institución, y cuántas de ellas son de fuentes de derecha, de izquierda o ambientalistas. El porcentaje compara con la semana anterior en proporción al total publicado, para que no cuente como alza que haya más fuentes.")}</div>
+    return `<div style="display:flex;flex-direction:column;gap:8px">
+      <h2>Actores más nombrados de la semana${tip("En cuántas publicaciones de la semana aparece cada persona pública o institución, y cuántas de ellas son de fuentes de derecha, de izquierda o ambientalistas. El porcentaje compara con la semana anterior en proporción al total publicado, para que no cuente como alza que haya más fuentes.")}</h2>
       <div class="tabla"><table style="min-width:620px"><thead><tr><th>Actor</th><th>Publicaciones<br><span class="sub">vs. semana anterior</span></th><th>Derecha</th><th>Izquierda</th><th>Ambientalismo</th></tr></thead><tbody>${filas}</tbody></table></div></div>`;
   }
 

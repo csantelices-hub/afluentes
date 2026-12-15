@@ -21,7 +21,7 @@ import datetime as dt
 import json
 import os
 
-from .comun import DATOS, ajustes, escribir_json, leer_json, log, marcos, nichos
+from .comun import DATOS, ajustes, registrar_uso, escribir_json, leer_json, log, marcos, nichos
 
 SECCIONES = ["Los temas de la semana", "Quién los empuja", "Cómo lo cuenta cada lado", "El ángulo ambiental",
              "Qué mirar la próxima semana", "Con cautela"]
@@ -218,6 +218,7 @@ def con_claude(datos: dict) -> dict:
     )
     r = anthropic.Anthropic().messages.create(model=ajustes()["modelo_ia"], max_tokens=2000,
                                               messages=[{"role": "user", "content": prompt}])
+    registrar_uso("lectura", r)
     texto = r.content[0].text
     res = json.loads(texto[texto.find("{"): texto.rfind("}") + 1])
     secs = res.get("secciones") or {}

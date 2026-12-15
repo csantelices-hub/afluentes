@@ -87,3 +87,7 @@ umbral_fusion: 0.85
 # los primeros días pone al día lo ya guardado, después se clasifica solo lo nuevo, unas 3.000 al día).
 agenda_lote_ia: 80
 agenda_max_lotes_ia: 150
+
+# Aviso en el dashboard si el uso de IA del mes pasa este número de tokens (entrada + salida).
+# Referencia: una corrida normal usa del orden de cientos de miles. El costo exacto se ve en la Consola de Claude.
+aviso_tokens_mes: 30000000

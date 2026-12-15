@@ -10,7 +10,7 @@ from __future__ import annotations
 import argparse
 
 from . import actores, agenda, construir_sitio, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, tendencias
-from .comun import DATOS, ajustes, articulos_recientes, hoy, leer_json, log, temas_fijos
+from .comun import DATOS, ajustes, articulos_recientes, guardar_uso, hoy, leer_json, log, temas_fijos
 
 
 def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> dict:
@@ -75,6 +75,11 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> di
         datos["avisos"].append({"tipo": "agenda", "texto": f"Los temas de agenda se asignaron por palabras clave: "
                                 f"{datos['agenda']['otros_pct']:.0f} % de las publicaciones quedó en «otros». Con la clave de Claude baja mucho."})
     datos["lectura"] = lectura.escribir(datos, forzar=forzar_lectura)
+    datos["uso_ia"] = guardar_uso(fecha.isoformat())
+    limite = cfg.get("aviso_tokens_mes")
+    if limite and datos["uso_ia"]["mes_entrada"] + datos["uso_ia"]["mes_salida"] > limite:
+        datos["avisos"].append({"tipo": "gasto", "texto": f"El uso de IA de este mes superó el límite de aviso "
+                                f"({limite:,} tokens). Revisar el gasto en la Consola de Claude.".replace(",", ".")})
     salida = construir_sitio.construir(datos)
     log.info("Listo: %s narrativas (%s trascendieron)", len(narr), datos["kpis"]["trascendieron"])
     return salida
