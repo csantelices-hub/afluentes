@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-15",
- "titulares": 260,
+ "titulares": 819,
  "fuentes_sin_datos": [
   {
    "fuente": "Greenpeace Chile",
@@ -297,12 +297,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Revista Paula",
-   "nicho": "hogar",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "ASOF ferias libres",
    "nicho": "hogar",
    "canal": "web",
@@ -334,12 +328,6 @@
   },
   {
    "fuente": "Desafío Levantemos Chile",
-   "nicho": "hogar",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Déficit Cero",
    "nicho": "hogar",
    "canal": "web",
    "motivo": "sin titulares"
@@ -831,6 +819,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "IdeaPaís",
+   "nicho": "derecha",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Partido de la Gente",
    "nicho": "derecha",
    "canal": "web",
@@ -874,6 +868,12 @@
   },
   {
    "fuente": "Chile 21",
+   "nicho": "izquierda",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Partido Comunista",
    "nicho": "izquierda",
    "canal": "web",
    "motivo": "sin titulares"
@@ -946,11 +946,11 @@
   }
  ],
  "instagram": {
-  "publicaciones": 13,
+  "publicaciones": 619,
   "cuentas_con_error": 0,
-  "consultas": 2,
-  "pendientes": 418,
+  "consultas": 80,
+  "pendientes": 376,
   "en_pausa": 14,
-  "parada": "Meta informa 85% del tope usado"
+  "parada": "presupuesto de 80 consultas"
  }
 }
