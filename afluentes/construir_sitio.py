@@ -58,6 +58,7 @@ def construir(datos: dict) -> dict:
         "cuenta_propia": datos.get("cuenta_propia"),
         "salud_fuentes": datos.get("salud_fuentes", []),
         "agenda": datos.get("agenda"),
+        "actores": datos.get("actores", []),
     }
     escribir_json(DATOS / "historial" / f"{datos['fecha']}.json", salida)
     escribir_json(SITIO / "data" / "latest.json", salida)

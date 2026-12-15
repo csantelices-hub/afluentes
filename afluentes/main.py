@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import argparse
 
-from . import agenda, construir_sitio, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, tendencias
+from . import actores, agenda, construir_sitio, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, tendencias
 from .comun import DATOS, ajustes, articulos_recientes, hoy, leer_json, log, temas_fijos
 
 
@@ -41,6 +41,7 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> di
     narr = metricas.calcular_narrativas(top, trends, cfg, minimos)
     for r in narr:
         r["tema"] = agenda.tema_de(r["_arts"])
+        r["actores"] = actores.resumen(r["_arts"], 5)["total"]
     total_fuentes = sum(1 for _ in recolectar_medios.todas_las_fuentes())
     previo = leer_json(DATOS / "historial" / f"{fecha.fromordinal(fecha.toordinal() - 7).isoformat()}.json", {})
 
@@ -56,6 +57,8 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> di
         "salud_fuentes": recolectar_medios.silenciosas(7),
         "agenda": agenda.calcular(arts, previos, minimos),
     }
+    datos["agenda"]["series"] = agenda.series(fecha)
+    datos["actores"] = actores.semana(arts, previos)
     datos["kpis"] = {
         "narrativas": len(todas),
         "narrativas_previas": (previo.get("kpis") or {}).get("narrativas"),

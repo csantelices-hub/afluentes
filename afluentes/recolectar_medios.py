@@ -173,7 +173,10 @@ def youtube(handle: str, dias: int = 2) -> list[dict]:
 def guardar(items: list[dict]) -> int:
     """Anexa por fecha de publicación, sin repetir enlaces ya guardados. Devuelve cuántos eran nuevos."""
     por_dia: dict[str, list[dict]] = {}
+    manana = (hoy() + dt.timedelta(days=1)).isoformat()
     for it in items:
+        if it["fecha"] > manana:  # feeds mal fechados (a veces traen años futuros)
+            it["fecha"] = hoy().isoformat()
         por_dia.setdefault(it["fecha"], []).append(it)
     nuevos = 0
     for dia in list(por_dia):

@@ -193,6 +193,7 @@
           <div class="caja" style="font-size:14px"><strong>Lectura:</strong> ${nota}</div>
           <div style="display:flex;flex-direction:column;gap:10px"><div style="font-weight:600">Recorrido entre nichos${tip("Día en que la narrativa apareció por primera vez en cada nicho alcanzado. El primero es el nicho de entrada.")}</div>
             <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px">${pasos || '<span class="vacio">Todavía no alcanza ningún nicho con 2 fuentes.</span>'}</div>
+            ${(n.actores || []).length ? `<p class="small" style="margin:0"><strong>De quién se habla:</strong> ${n.actores.map((a) => `${esc(a.nombre)} (${a.menciones})`).join(" · ")}</p>` : ""}
             <p class="small muted" style="margin:0">Entró por ${esc(nNicho(n.entrada))}. ${n.fuentes} fuentes distintas, ${n.intensidad} titulares esta semana (${n.intensidad_previa} la anterior).</p></div>
           <div style="display:flex;flex-direction:column;gap:8px"><div style="font-weight:600">Titulares</div><ul style="margin:0;padding-left:18px;font-size:14px;display:flex;flex-direction:column;gap:4px">${tits}</ul></div>
           <div class="grid2"><div style="display:flex;flex-direction:column;gap:8px"><div style="font-weight:600">Cuentas principales en Instagram${tip("Cuentas públicas de las canastas que más interacción tuvieron con esta narrativa. Nunca personas comunes.")}</div>
@@ -287,12 +288,59 @@
           <div class="lado"><h3>Izquierda digital · ${pct(t.peso.izquierda)}</h3>${lista(t.ejemplos.izquierda)}</div>
           <div class="lado"><h3>Ambientalismo · ${pct(t.peso.ambientalismo)}</h3>${lista(t.ejemplos.ambientalismo)}</div>
         </div>
+        ${tablaActores(t.actores)}
+        ${grafSerie(t.id)}
         <details class="analisis"><summary>Peso del tema en los 15 nichos</summary><div class="barras" style="margin-top:10px">${nichosOrden.map(([n, v]) => `<span>${esc(nNicho(n))}</span><span class="b" style="width:${(100 * v) / max}%;background:${color(n)}"></span><span>${pct(v)}</span>`).join("")}</div></details>
-      </div>` : ""}`;
+      </div>` : ""}
+      ${actoresSemana()}`;
     $("agenda").querySelectorAll("tr[data-t]").forEach((tr) => {
       const ir = () => { S.tema = tr.dataset.t; pintarAgenda(); };
       tr.onclick = ir; tr.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ir(); } };
     });
+  }
+
+  const TIPOS = { persona: "persona", gobierno: "gobierno", congreso_justicia: "Congreso / justicia", servicio: "servicio público", partido: "partido", empresa: "empresa", organizacion: "organización" };
+
+  function tablaActores(a) {
+    if (!a || !a.total || !a.total.length) return "";
+    const col = (xs) => (xs && xs.length ? `<ol style="margin:0;padding-left:20px;font-size:13px">${xs.map((x) => `<li>${esc(x.nombre)} <span class="muted">(${x.menciones})</span></li>`).join("")}</ol>` : '<span class="xs muted">Nadie destacado</span>');
+    return `<div><div style="font-weight:600;font-size:14px;margin-bottom:6px">De quién se habla${tip("Personas públicas e instituciones nombradas en los titulares del tema, con cuántas publicaciones las mencionan. Solo actores de la lista config/actores.yaml; nunca personas comunes.")}</div>
+      <div class="lados"><div class="lado"><h3>Derecha digital</h3>${col(a.derecha)}</div><div class="lado"><h3>Izquierda digital</h3>${col(a.izquierda)}</div><div class="lado"><h3>Ambientalismo</h3>${col(a.ambientalismo)}</div></div>
+      <p class="xs muted" style="margin:6px 0 0">En todos los nichos: ${a.total.map((x) => `${esc(x.nombre)} (${x.menciones})`).join(" · ")}</p></div>`;
+  }
+
+  function actoresSemana() {
+    const xs = S.datos.actores || [];
+    if (!xs.length) return "";
+    const max = Math.max(1, ...xs.map((x) => x.menciones));
+    const filas = xs.map((x) => {
+      const der = (x.lados || {}).derecha || 0, izq = (x.lados || {}).izquierda || 0, amb = (x.lados || {}).ambientalismo || 0;
+      const d = x.cambio_pct == null ? null : x.cambio_pct;
+      return `<tr><td style="font-weight:600">${esc(x.nombre)}<br><span class="xs muted">${esc(TIPOS[x.tipo] || x.tipo)}</span></td>
+        <td><span style="display:inline-block;height:10px;border-radius:4px;background:var(--blue);width:${Math.max(4, (90 * x.menciones) / max)}px;vertical-align:middle"></span> ${num(x.menciones)}${d == null ? "" : ` <span class="xs ${d >= 0 ? "" : "muted"}" style="${d >= 0 ? "color:var(--blue2)" : ""}">${d >= 0 ? "+" : ""}${d}%</span>`}</td>
+        <td>${der}</td><td>${izq}</td><td>${amb}</td></tr>`;
+    }).join("");
+    return `<div style="border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:8px">
+      <div class="sobre">Actores más nombrados de la semana${tip("En cuántas publicaciones de la semana aparece cada persona pública o institución, y cuántas de ellas son de fuentes de derecha, de izquierda o ambientalistas. El porcentaje compara con la semana anterior en proporción al total publicado, para que no cuente como alza que haya más fuentes.")}</div>
+      <div class="tabla"><table style="min-width:620px"><thead><tr><th>Actor</th><th>Publicaciones<br><span class="sub">vs. semana anterior</span></th><th>Derecha</th><th>Izquierda</th><th>Ambientalismo</th></tr></thead><tbody>${filas}</tbody></table></div></div>`;
+  }
+
+  // Evolución semanal del peso de un tema: total y en derecha, izquierda y ambientalismo.
+  function grafSerie(tid) {
+    const se = (S.datos.agenda || {}).series;
+    if (!se || !se.temas || !se.temas[tid]) return "";
+    const d = se.temas[tid], n = se.semanas.length;
+    const lineas = [["total", "Todos los nichos", "#5B6672"], ["derecha", "Derecha", color("derecha")], ["izquierda", "Izquierda", color("izquierda")], ["ambientalismo", "Ambientalismo", color("ambientalismo")]];
+    const vals = lineas.flatMap(([k]) => (d[k] || []).filter((v) => v != null));
+    const conDato = (d.total || []).filter((v) => v != null).length;
+    if (conDato < 2) return '<p class="xs muted" style="margin:0">La evolución semanal aparece cuando haya al menos dos semanas con datos (se completa al correr el histórico de 3 meses).</p>';
+    const max = Math.max(5, ...vals), W = 600, H = 160, x = (i) => 30 + (i * (W - 40)) / Math.max(1, n - 1), y = (v) => H - 20 - (v / max) * (H - 30);
+    const path = (arr) => { let p = "", abierto = false; (arr || []).forEach((v, i) => { if (v == null) { abierto = false; return; } p += `${abierto ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`; abierto = true; }); return p; };
+    const fechas = [[0, "start"], [Math.floor((n - 1) / 2), "middle"], [n - 1, "end"]].map(([i, ancla]) => `<text x="${x(i)}" y="${H - 4}" font-size="10" fill="#4F5B67" text-anchor="${ancla}">${esc(fechaLarga(se.semanas[i]))}</text>`).join("");
+    const ejes = [0, max / 2, max].map((v) => `<line x1="30" x2="${W - 10}" y1="${y(v)}" y2="${y(v)}" stroke="#EEF0F3"/><text x="26" y="${y(v) + 3}" font-size="10" fill="#4F5B67" text-anchor="end">${Math.round(v)}%</text>`).join("");
+    return `<div><div style="font-weight:600;font-size:14px;margin-bottom:4px">Evolución semanal del peso del tema${tip("Qué parte de lo publicado cada semana trata de este tema, en todos los nichos y en cada lado. Las semanas sin suficientes publicaciones quedan en blanco.")}</div>
+      <svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:640px;height:auto" role="img" aria-label="Evolución semanal del tema">${ejes}${lineas.map(([k, , c]) => `<path d="${path(d[k])}" fill="none" stroke="${c}" stroke-width="${k === "total" ? 1.5 : 2.5}" ${k === "total" ? 'stroke-dasharray="4 3"' : ""} stroke-linejoin="round" stroke-linecap="round"/>`).join("")}${fechas}</svg>
+      <div class="leyenda" style="border:0;padding:0">${lineas.map(([, nom, c]) => `<span class="p"><i style="background:${c}"></i>${esc(nom)}</span>`).join("")}</div></div>`;
   }
 
   function pintarCuenta() {

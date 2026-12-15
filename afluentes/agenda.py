@@ -19,7 +19,7 @@ import os
 import re
 from collections import Counter, defaultdict
 
-from .comun import DATOS, ajustes, escribir_json, leer_json, leer_yaml, log, normalizar
+from .comun import DATOS, ajustes, articulos_recientes, escribir_json, leer_json, leer_yaml, log, normalizar
 
 OTROS = "otros"
 
@@ -131,9 +131,11 @@ def _ejemplos(arts: list[dict], nicho: str, tema: str, k: int = 3) -> list[dict]
 
 def calcular(arts: list[dict], previos: list[dict], minimos: dict | None = None) -> dict:
     """Resumen de agenda de la semana para el dashboard."""
+    from . import actores
     cuenta, total = _pesos(arts)
     cuenta_p, total_p = _pesos(previos)
     minimos = minimos or {}
+    actores_tema = actores.por_tema(arts)
     filas = []
     for t in temas() + [{"id": OTROS, "nombre": "Otros temas"}]:
         tid = t["id"]
@@ -156,6 +158,7 @@ def calcular(arts: list[dict], previos: list[dict], minimos: dict | None = None)
             "inclinacion": inclinacion,
             "ejemplos": {"derecha": _ejemplos(arts, "derecha", tid), "izquierda": _ejemplos(arts, "izquierda", tid),
                          "ambientalismo": _ejemplos(arts, "ambientalismo", tid, 2)},
+            "actores": actores_tema.get(tid, {}),
         })
     filas.sort(key=lambda f: (f["id"] == OTROS, -f["peso_total"]))
     clasificados_ia = sum(1 for a in arts if a.get("tema_por") == "ia")
@@ -170,3 +173,31 @@ def tema_de(arts: list[dict]) -> str:
         if tema != OTROS:
             return tema
     return OTROS
+
+
+LADOS = ("derecha", "izquierda", "ambientalismo")
+
+
+def series(hasta: dt.date, semanas: int = 13, minimo: int = 150) -> dict:
+    """Peso semanal de cada tema (total y en derecha, izquierda y ambientalismo) en las últimas `semanas`.
+
+    Las semanas con menos de `minimo` publicaciones quedan vacías (None): sin histórico suficiente
+    el porcentaje no es confiable. Usa la IA solo si la publicación ya fue clasificada antes (caché).
+    """
+    fechas, por_tema = [], defaultdict(lambda: {k: [] for k in ("total",) + LADOS})
+    ids = [t["id"] for t in temas()] + [OTROS]
+    for k in range(semanas - 1, -1, -1):
+        fin = hasta - dt.timedelta(days=7 * k)
+        arts = articulos_recientes(7, fin)
+        clasificar(arts, con_ia=False)
+        fechas.append(fin.isoformat())
+        cuenta, total = _pesos(arts)
+        n_total = len(arts)
+        por_tema_total = Counter(a.get("tema", OTROS) for a in arts)
+        for tid in ids:
+            s = por_tema[tid]
+            s["total"].append(round(100 * por_tema_total[tid] / n_total, 1) if n_total >= minimo else None)
+            for lado in LADOS:
+                ok = total[lado] >= max(20, minimo // 10)
+                s[lado].append(round(100 * cuenta[lado][tid] / total[lado], 1) if ok else None)
+    return {"semanas": fechas, "temas": dict(por_tema)}

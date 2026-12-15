@@ -54,6 +54,8 @@ Las cuentas de referentes se leen con "Business Discovery": solo funcionan las c
 | `config/nichos.yaml` | **No se edita a mano:** se copia cada día desde la planilla [Fuentes de Afluentes](https://claude.ai/artifact/JEUBe3zuNQ7LTZRmXmwQLf) con `herramientas/planilla_a_nichos.py`. Nichos y sus canastas (unas 700 fuentes, con región y, cuando corresponde, postura política). Las que no traen datos aparecen en "Estado de las fuentes". |
 | `config/temas_fijos.yaml` | Los 8 temas que se siguen siempre. |
 | `config/marcos.yaml` | Los 7 marcos narrativos. |
+| `config/agenda.yaml` | Los 18 temas de agenda y sus palabras clave (respaldo cuando no hay IA). |
+| `config/actores.yaml` | Personas públicas e instituciones que se cuentan como actores. Solo figuras públicas, nunca personas comunes. |
 | `config/ajustes.yaml` | Umbrales: fuentes mínimas por nicho (absoluto y proporcional), nichos y búsquedas para "trascender", confianza, agrupación y límites de recolección por servicio. |
 
 ## Probar sin internet

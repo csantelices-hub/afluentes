@@ -1,8 +1,11 @@
 """Reconstruye unos 3 meses de titulares con el archivo público de GDELT.
 
 Se corre una sola vez (o cuando se agregan fuentes nuevas) desde la acción
-"Histórico" de GitHub. GDELT pide no más de una consulta cada 5 segundos, así
-que puede tardar alrededor de una hora.
+"Histórico" de GitHub, repartida en un trabajo por nicho. GDELT pide no más de
+una consulta cada 5 segundos por IP.
+
+GDELT entrega hasta 250 notas por consulta: en los medios grandes es una muestra,
+no todo lo publicado. Para la agenda basta, porque compara proporciones.
 """
 from __future__ import annotations
 
@@ -54,11 +57,13 @@ def consultar(dominio: str, desde: dt.date, hasta: dt.date, esperas: tuple = (15
     return salida
 
 
-def reconstruir(dias: int = 90, tramo: int = 14) -> None:
+def reconstruir(dias: int = 90, tramo: int = 14, nicho: str | None = None) -> None:
     fin = hoy()
     inicio = fin - dt.timedelta(days=dias)
     seguidas = 0
     for nid, f in fuentes_web():
+        if nicho and nid != nicho:
+            continue
         desde = inicio
         while desde < fin:
             hasta = min(desde + dt.timedelta(days=tramo - 1), fin)
@@ -81,7 +86,7 @@ def reconstruir(dias: int = 90, tramo: int = 14) -> None:
                 if not it["titulo"]:
                     continue
                 it.update({"fuente": f["nombre"], "dominio": f["dominio"], "nicho": nid,
-                           "secundario": f.get("secundario"), "region": f.get("region"), "origen": "gdelt"})
+                           "secundario": f.get("secundario"), "region": f.get("region"), "origen": "gdelt", "canal": "gdelt"})
                 por_dia.setdefault(it["fecha"], []).append(it)
             for dia, filas in por_dia.items():
                 ruta = DATOS / "articulos" / f"{dia}.jsonl"
@@ -93,4 +98,5 @@ def reconstruir(dias: int = 90, tramo: int = 14) -> None:
 
 
 if __name__ == "__main__":
-    reconstruir()
+    import sys
+    reconstruir(int(sys.argv[1]) if len(sys.argv) > 1 else 90, nicho=sys.argv[2] if len(sys.argv) > 2 else None)

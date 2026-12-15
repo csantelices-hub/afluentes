@@ -1,6 +1,8 @@
 name: Histórico (3 meses)
 
-# Se corre a mano una vez, desde la pestaña Actions. Tarda alrededor de una hora.
+# Se corre a mano desde la pestaña Actions (o cuando se agregan fuentes nuevas).
+# Reparte el trabajo en un trabajo por nicho, de a 5 a la vez, y al final une
+# todo y lo guarda en data/articulos. Tarda alrededor de una hora.
 on:
   workflow_dispatch:
     inputs:
@@ -16,9 +18,17 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  historico:
+  nicho:
     runs-on: ubuntu-latest
     timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        nicho: [ambientalismo, futbol, farandula, humor, finanzas, hogar, salud, mascotas, jovenes, regiones,
+                pueblos, tecnologia, fe, derecha, izquierda]
+    env:
+      AFLUENTES_DATOS: ${{ github.workspace }}/hist
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,11 +36,29 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python -c "from afluentes.historico_gdelt import reconstruir; reconstruir(int('${{ inputs.dias }}'))"
+      - run: python -m afluentes.historico_gdelt "${{ inputs.dias }}" "${{ matrix.nicho }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hist-${{ matrix.nicho }}
+          path: hist/articulos
+          if-no-files-found: ignore
+          retention-days: 3
+
+  unir:
+    needs: nicho
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: hist-*
+          path: descargas
+      - run: python herramientas/unir_historico.py descargas
       - run: |
           git config user.name "afluentes-bot"
           git config user.email "afluentes-bot@users.noreply.github.com"
-          git pull --rebase
-          git add data
-          git diff --cached --quiet || git commit -m "Histórico de titulares (GDELT)"
-          git push
+          git add data/articulos
+          git diff --cached --quiet && exit 0
+          git commit -m "Histórico de titulares (GDELT)"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 10; done

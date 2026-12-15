@@ -24,3 +24,11 @@ def test_umbral_politico():
     arts = [{"fuente": f"F{i}", "nicho": "derecha"} for i in range(30)] + [{"fuente": f"G{i}", "nicho": "hogar"} for i in range(30)]
     m = metricas.minimos_por_nicho(arts, cfg)
     assert m["derecha"] == 5 and m["hogar"] == 2
+
+
+def test_actores():
+    from afluentes import actores
+    assert actores.en_titulo("Felipe Kast critica al presidente Kast por Los Bronces") == {"Felipe Kast", "José Antonio Kast", "Anglo American"}
+    arts = [{"titulo": "FIMA presenta recurso contra Los Bronces", "fuente": "FIMA", "nicho": "ambientalismo"}]
+    actores.marcar(arts)
+    assert arts[0]["actores"] == ["Anglo American"]  # FIMA no se cuenta a sí misma

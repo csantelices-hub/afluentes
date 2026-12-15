@@ -52,6 +52,10 @@ def _agenda_puntos(datos: dict) -> tuple[list[str], list[dict]]:
         if izq:
             partes.append("en la izquierda digital, " + ", ".join(izq))
         analisis.append({"titulo": "Derecha e izquierda", "texto": "Comparando lo que publica cada lado, " + "; ".join(partes) + "."})
+    act = (datos.get("actores") or [])[:3]
+    if act:
+        analisis.append({"titulo": "Actores", "texto": "Los más nombrados fueron " + ", ".join(
+            f'{a["nombre"]} ({a["menciones"]} publicaciones)' for a in act) + "."})
     amb = next((t for t in filas if t["id"] == "medio_ambiente"), None)
     if amb:
         fuera = sorted(((n, v) for n, v in amb["peso"].items() if n != "ambientalismo"), key=lambda kv: -kv[1])[:3]
@@ -110,6 +114,7 @@ def con_claude(datos: dict) -> dict:
         "temas_fijos": [{k: t[k] for k in ("nombre", "indice", "anterior", "nichos", "titulares")} for t in datos["temas_fijos"]],
         "brechas": datos["brechas"], "avisos": datos.get("avisos", []),
         "agenda": _agenda_resumen(datos),
+        "actores_mas_mencionados": [{k: x[k] for k in ("nombre", "menciones", "previas", "lados")} for x in (datos.get("actores") or [])[:10]],
         "cuenta_propia_top": [{k: p[k] for k in ("texto", "interacciones", "tema", "narrativa")}
                               for p in ((datos.get("cuenta_propia") or {}).get("posts") or [])[:3]],
         "nombres_nichos": {k: v["nombre"] for k, v in nichos().items()},
@@ -123,7 +128,7 @@ def con_claude(datos: dict) -> dict:
         f"{json.dumps(resumen, ensure_ascii=False)}\n\n"
         "Responde solo con un objeto JSON: {\"puntos\": [3 a 5 frases breves], \"analisis\": [{\"titulo\": ..., "
         "\"texto\": ...}] con 3 o 4 párrafos cortos sobre qué temas de agenda pesaron más y cómo cambiaron, qué temas pesan más "
-        "en la derecha y cuáles en la izquierda (la inclinación va de -1, solo izquierda, a +1, solo derecha), recorrido entre nichos, cómo lo contaron derecha e izquierda "
+        "en la derecha y cuáles en la izquierda (la inclinación va de -1, solo izquierda, a +1, solo derecha), qué actores públicos protagonizaron la semana y en qué lado se les nombró más, recorrido entre nichos, cómo lo contaron derecha e izquierda "
         "si aparece, regiones, cómo le fue a nuestra cuenta de Instagram si hay datos, y datos a mirar con cautela}."
     )
     r = anthropic.Anthropic().messages.create(model=ajustes()["modelo_ia"], max_tokens=1500,

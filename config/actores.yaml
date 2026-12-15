@@ -1,0 +1,132 @@
+# Actores: de quién se habla en lo publicado (no quién publica).
+#
+# Se cuentan solo personas públicas (autoridades, figuras políticas) e
+# instituciones. Nunca personas comunes. Cada actor se reconoce por su nombre
+# y sus `alias` (palabras o frases completas, sin tildes ni mayúsculas).
+# Un apellido solo se usa como alias cuando no se confunde con otra cosa.
+#
+# Las personas se anotan por nombre, sin cargo: los cargos cambian y las
+# menciones siguen siendo de la misma persona. Agregar o corregir aquí.
+
+actores:
+  # --- Personas públicas ---
+  - {nombre: José Antonio Kast, tipo: persona, alias: [jose antonio kast, presidente kast, kast]}
+  - {nombre: Felipe Kast, tipo: persona, alias: [felipe kast]}
+  - {nombre: Gabriel Boric, tipo: persona, alias: [gabriel boric, boric]}
+  - {nombre: Michelle Bachelet, tipo: persona, alias: [michelle bachelet, bachelet]}
+  - {nombre: Evelyn Matthei, tipo: persona, alias: [evelyn matthei, matthei]}
+  - {nombre: Jeannette Jara, tipo: persona, alias: [jeannette jara]}
+  - {nombre: Johannes Kaiser, tipo: persona, alias: [johannes kaiser]}
+  - {nombre: Axel Kaiser, tipo: persona, alias: [axel kaiser]}
+  - {nombre: Franco Parisi, tipo: persona, alias: [franco parisi, parisi]}
+  - {nombre: Claudio Alvarado, tipo: persona, alias: [claudio alvarado]}
+  - {nombre: Gonzalo Arenas, tipo: persona, alias: [gonzalo arenas]}
+  - {nombre: Guillermo Rolando, tipo: persona, alias: [guillermo rolando]}
+  - {nombre: Iván Poduje, tipo: persona, alias: [ivan poduje, poduje]}
+  - {nombre: Trinidad Steinert, tipo: persona, alias: [trinidad steinert, steinert]}
+  - {nombre: Francisco Pérez Mackenna, tipo: persona, alias: [francisco perez mackenna, perez mackenna]}
+  - {nombre: Jorge Quiroz, tipo: persona, alias: [jorge quiroz]}
+  - {nombre: Carolina Tohá, tipo: persona, alias: [carolina toha, toha]}
+  - {nombre: Camila Vallejo, tipo: persona, alias: [camila vallejo]}
+  - {nombre: Tomás Vodanovic, tipo: persona, alias: [tomas vodanovic, vodanovic]}
+  - {nombre: Mario Desbordes, tipo: persona, alias: [mario desbordes, desbordes]}
+  - {nombre: Claudio Orrego, tipo: persona, alias: [claudio orrego]}
+  - {nombre: Papa León XIV, tipo: persona, alias: [papa leon, leon xiv]}
+
+  # --- Gobierno ---
+  - {nombre: Gobierno / La Moneda, tipo: gobierno, alias: [gobierno, la moneda, el ejecutivo, palacio de gobierno]}
+  - {nombre: Ministerio del Interior, tipo: gobierno, alias: [ministerio del interior, ministro del interior, ministra del interior]}
+  - {nombre: Ministerio de Hacienda, tipo: gobierno, alias: [hacienda, ministro de hacienda, ministra de hacienda]}
+  - {nombre: Ministerio de Seguridad Pública, tipo: gobierno, alias: [ministerio de seguridad, ministra de seguridad, ministro de seguridad]}
+  - {nombre: Ministerio del Medio Ambiente, tipo: gobierno, alias: [ministerio del medio ambiente, ministra del medio ambiente, ministro del medio ambiente]}
+  - {nombre: Ministerio de Minería, tipo: gobierno, alias: [ministerio de mineria, ministro de mineria, ministra de mineria]}
+  - {nombre: Ministerio de Energía, tipo: gobierno, alias: [ministerio de energia, ministro de energia, ministra de energia]}
+  - {nombre: Ministerio de Vivienda, tipo: gobierno, alias: [minvu, ministerio de vivienda, ministro de vivienda, ministra de vivienda]}
+  - {nombre: Ministerio de Salud, tipo: gobierno, alias: [minsal, ministerio de salud, ministro de salud, ministra de salud]}
+  - {nombre: Ministerio de Educación, tipo: gobierno, alias: [mineduc, ministerio de educacion, ministro de educacion, ministra de educacion]}
+  - {nombre: Ministerio del Trabajo, tipo: gobierno, alias: [ministerio del trabajo, ministro del trabajo, ministra del trabajo]}
+  - {nombre: Ministerio de Obras Públicas, tipo: gobierno, alias: [mop, ministerio de obras publicas, ministro de obras publicas, ministra de obras publicas]}
+  - {nombre: Ministerio de Agricultura, tipo: gobierno, alias: [ministerio de agricultura, ministro de agricultura, ministra de agricultura]}
+  - {nombre: Cancillería, tipo: gobierno, alias: [cancilleria, canciller]}
+  - {nombre: Vocería de Gobierno (Segegob), tipo: gobierno, alias: [segegob, vocero de gobierno, vocera de gobierno]}
+  - {nombre: Gobiernos regionales y delegaciones, tipo: gobierno, alias: [gobernador regional, gobernadora regional, delegado presidencial, delegada presidencial, gore]}
+  - {nombre: Municipalidades, tipo: gobierno, alias: [municipalidad, municipio, alcalde, alcaldesa, concejo municipal]}
+
+  # --- Congreso y justicia ---
+  - {nombre: Congreso, tipo: congreso_justicia, alias: [congreso, parlamento, parlamentarios]}
+  - {nombre: Senado, tipo: congreso_justicia, alias: [senado, senador, senadora, senadores]}
+  - {nombre: Cámara de Diputados, tipo: congreso_justicia, alias: [camara de diputados, diputado, diputada, diputados, diputadas]}
+  - {nombre: Fiscalía, tipo: congreso_justicia, alias: [fiscalia, ministerio publico, fiscal nacional]}
+  - {nombre: Corte Suprema, tipo: congreso_justicia, alias: [corte suprema, suprema]}
+  - {nombre: Tribunal Constitucional, tipo: congreso_justicia, alias: [tribunal constitucional]}
+  - {nombre: Contraloría, tipo: congreso_justicia, alias: [contraloria, contralora, contralor]}
+  - {nombre: Tribunales ambientales, tipo: congreso_justicia, alias: [tribunal ambiental, tribunales ambientales]}
+
+  # --- Servicios públicos y reguladores ---
+  - {nombre: Superintendencia del Medio Ambiente (SMA), tipo: servicio, alias: [sma, superintendencia del medio ambiente]}
+  - {nombre: Servicio de Evaluación Ambiental (SEA), tipo: servicio, alias: [servicio de evaluacion ambiental, seia]}
+  - {nombre: Dirección General de Aguas (DGA), tipo: servicio, alias: [dga, direccion general de aguas]}
+  - {nombre: Conaf, tipo: servicio, alias: [conaf]}
+  - {nombre: SAG, tipo: servicio, alias: [sag, servicio agricola y ganadero]}
+  - {nombre: Sernapesca, tipo: servicio, alias: [sernapesca]}
+  - {nombre: Sernageomin, tipo: servicio, alias: [sernageomin]}
+  - {nombre: Banco Central, tipo: servicio, alias: [banco central]}
+  - {nombre: Carabineros, tipo: servicio, alias: [carabineros, carabinero]}
+  - {nombre: PDI, tipo: servicio, alias: [pdi, policia de investigaciones]}
+  - {nombre: Gendarmería, tipo: servicio, alias: [gendarmeria]}
+  - {nombre: Fuerzas Armadas, tipo: servicio, alias: [fuerzas armadas, ejercito, armada, fuerza aerea]}
+  - {nombre: INDH, tipo: servicio, alias: [indh, instituto nacional de derechos humanos]}
+  - {nombre: Servel, tipo: servicio, alias: [servel]}
+  - {nombre: Senapred, tipo: servicio, alias: [senapred]}
+
+  # --- Partidos y coaliciones ---
+  - {nombre: Partido Republicano, tipo: partido, alias: [partido republicano, republicanos]}
+  - {nombre: UDI, tipo: partido, alias: [udi]}
+  - {nombre: Renovación Nacional, tipo: partido, alias: [renovacion nacional, rn]}
+  - {nombre: Evópoli, tipo: partido, alias: [evopoli]}
+  - {nombre: Partido Nacional Libertario, tipo: partido, alias: [partido nacional libertario, libertarios, pnl]}
+  - {nombre: Partido Social Cristiano, tipo: partido, alias: [partido social cristiano, psc]}
+  - {nombre: Chile Vamos, tipo: partido, alias: [chile vamos]}
+  - {nombre: Demócratas, tipo: partido, alias: [democratas]}
+  - {nombre: Amarillos, tipo: partido, alias: [amarillos por chile, amarillos]}
+  - {nombre: Partido de la Gente, tipo: partido, alias: [partido de la gente, pdg]}
+  - {nombre: Democracia Cristiana, tipo: partido, alias: [democracia cristiana]}
+  - {nombre: PPD, tipo: partido, alias: [ppd, partido por la democracia]}
+  - {nombre: Partido Socialista, tipo: partido, alias: [partido socialista, socialistas]}
+  - {nombre: Partido Comunista, tipo: partido, alias: [partido comunista, comunistas]}
+  - {nombre: Frente Amplio, tipo: partido, alias: [frente amplio]}
+  - {nombre: Partido Liberal, tipo: partido, alias: [partido liberal]}
+  - {nombre: Partido Radical, tipo: partido, alias: [partido radical]}
+  - {nombre: Oposición / oficialismo, tipo: partido, alias: [oposicion, oficialismo]}
+
+  # --- Empresas ---
+  - {nombre: Codelco, tipo: empresa, alias: [codelco]}
+  - {nombre: SQM, tipo: empresa, alias: [sqm]}
+  - {nombre: Anglo American, tipo: empresa, alias: [anglo american, los bronces]}
+  - {nombre: Albemarle, tipo: empresa, alias: [albemarle]}
+  - {nombre: BHP / Escondida, tipo: empresa, alias: [bhp, minera escondida]}
+  - {nombre: Antofagasta Minerals, tipo: empresa, alias: [antofagasta minerals, los pelambres]}
+  - {nombre: Enap, tipo: empresa, alias: [enap]}
+  - {nombre: Enel, tipo: empresa, alias: [enel]}
+  - {nombre: Colbún, tipo: empresa, alias: [colbun]}
+  - {nombre: AES Andes, tipo: empresa, alias: [aes andes, aes gener]}
+  - {nombre: Aguas Andinas, tipo: empresa, alias: [aguas andinas]}
+  - {nombre: Esval, tipo: empresa, alias: [esval]}
+  - {nombre: Essbio, tipo: empresa, alias: [essbio]}
+  - {nombre: Arauco, tipo: empresa, alias: [arauco celulosa, celulosa arauco]}
+  - {nombre: CMPC, tipo: empresa, alias: [cmpc]}
+  - {nombre: Salmoneras, tipo: empresa, alias: [salmonera, salmoneras, salmonicultura, industria salmonera]}
+  - {nombre: Latam, tipo: empresa, alias: [latam airlines]}
+
+  # --- Organizaciones ---
+  - {nombre: CUT, tipo: organizacion, alias: [cut, central unitaria de trabajadores]}
+  - {nombre: Colegio de Profesores, tipo: organizacion, alias: [colegio de profesores]}
+  - {nombre: Colegio Médico, tipo: organizacion, alias: [colegio medico]}
+  - {nombre: CPC, tipo: organizacion, alias: [cpc, confederacion de la produccion y del comercio]}
+  - {nombre: Sofofa, tipo: organizacion, alias: [sofofa]}
+  - {nombre: Greenpeace, tipo: organizacion, alias: [greenpeace]}
+  - {nombre: FIMA, tipo: organizacion, alias: [fima]}
+  - {nombre: Fundación Terram, tipo: organizacion, alias: [terram]}
+  - {nombre: Modatima, tipo: organizacion, alias: [modatima]}
+  - {nombre: Comunidades y vecinos, tipo: organizacion, alias: [vecinos, comunidades, pobladores]}
+  - {nombre: ONU, tipo: organizacion, alias: [onu, naciones unidas]}
