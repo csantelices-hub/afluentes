@@ -1,54 +1,117 @@
 {
  "puntos": [
-  "\"Guillermo Rolando es el nuevo ministro de Vivienda: Reemplaza a…\" fue la narrativa que más cruzó: apareció en 12 nichos, sobre todo Ambientalismo, Derecha digital, Farándula y entretenimiento, con marco de identidad local.",
-  "Trascendieron: Jesús y los quijotes en Navidad.",
-  "Lo que más subió en Google fue \"Jesús y los quijotes en Navidad\" (índice 83).",
-  "Entre los temas fijos, bajó litio y minería."
+  "Deporte y espectáculos fue el tema con más peso: 7,9 % de lo publicado (+0,7 puntos).",
+  "Gobierno / La Moneda fue el actor más nombrado (519 publicaciones).",
+  "En la agenda de cada lado, la derecha digital dedica proporcionalmente más a seguridad y delincuencia; la izquierda digital, a internacional, medio ambiente y clima, probidad y justicia."
+ ],
+ "temas": [
+  {
+   "id": "deporte_espectaculos",
+   "tema": "Deporte y espectáculos",
+   "peso": 7.9,
+   "cambio": 0.7,
+   "inclinacion": 0.47,
+   "lado": "pesa más en la derecha",
+   "actor": "Municipalidades"
+  },
+  {
+   "id": "gobierno_politica",
+   "tema": "Gobierno y política",
+   "peso": 6.7,
+   "cambio": 1.1,
+   "inclinacion": -0.17,
+   "lado": "parejo entre derecha e izquierda",
+   "actor": "Gobierno / La Moneda"
+  },
+  {
+   "id": "seguridad",
+   "tema": "Seguridad y delincuencia",
+   "peso": 4.9,
+   "cambio": 1.3,
+   "inclinacion": 0.41,
+   "lado": "pesa más en la derecha",
+   "actor": "Carabineros"
+  },
+  {
+   "id": "educacion",
+   "tema": "Educación",
+   "peso": 3.5,
+   "cambio": 0.2,
+   "inclinacion": -0.11,
+   "lado": "parejo entre derecha e izquierda",
+   "actor": "Contraloría"
+  },
+  {
+   "id": "internacional",
+   "tema": "Internacional",
+   "peso": 3.4,
+   "cambio": -0.1,
+   "inclinacion": -0.51,
+   "lado": "pesa más en la izquierda",
+   "actor": "Cancillería"
+  }
  ],
  "analisis": [
   {
-   "titulo": "Recorrido",
-   "texto": "Guillermo Rolando es el nuevo ministro de Vivienda: Reemplaza a…: Derecha digital → Farándula y entretenimiento → Finanzas y emprendimiento → Fútbol y deportes → Humor y memes → Izquierda digital → Jóvenes y cultura urbana → Regiones y mundo rural → Ambientalismo → Hogar, familia y consumo → Tecnología y gaming → Mascotas y animales."
+   "titulo": "Los temas de la semana",
+   "texto": "Los cinco temas con más peso: Deporte y espectáculos (7,9 %, sube 0,7 pts; pesa más en la derecha); Gobierno y política (6,7 %, sube 1,1 pts; parejo entre derecha e izquierda); Seguridad y delincuencia (4,9 %, sube 1,3 pts; pesa más en la derecha); Educación (3,5 %, estable; parejo entre derecha e izquierda); Internacional (3,4 %, estable; pesa más en la izquierda)."
   },
   {
-   "titulo": "Regiones",
-   "texto": "Las búsquedas de \"Guillermo Rolando es el nuevo ministro de Vivienda: Reemplaza a…\" pesaron más en Valparaíso y Biobío."
+   "titulo": "Quién los empuja",
+   "texto": "Los más nombrados en todos los nichos: Gobierno / La Moneda (519), José Antonio Kast (420), Carabineros (200), Iván Poduje (199), Municipalidades (194). Suben con fuerza respecto de la semana anterior: Comunidades y vecinos (+60 %), Senado (+96 %), Gabriel Boric (+70 %). Por tema: en deporte y espectáculos, Municipalidades; en gobierno y política, Gobierno / La Moneda; en seguridad y delincuencia, Carabineros."
+  },
+  {
+   "titulo": "Cómo lo cuenta cada lado",
+   "texto": "En la agenda de cada lado, la derecha digital dedica proporcionalmente más a seguridad y delincuencia; la izquierda digital, a internacional, medio ambiente y clima, probidad y justicia. Gobierno y política: 12,3 % de lo que publicó la derecha digital y 17,2 % de la izquierda (más nombrado: derecha, José Antonio Kast; izquierda, Gobierno / La Moneda). Ejemplos: «A un año de su triunfo electoral: Kast reconoce errores y anuncia cuatro compromisos para los próximos 88 días» (Radio Agricultura) / «Peras y manzanas: movimientos sociales y elecciones» (El Ciudadano). Seguridad y delincuencia: 6,4 % de lo que publicó la derecha digital y 2,7 % de la izquierda (más nombrado: derecha, Carabineros; izquierda, Fiscalía). Ejemplos: «Balance de seguridad 2026: homicidios disminuyen un 16,7% y robos violentos caen un 19,1% en Chile» (Radio Agricultura) / «Soldado de tropa profesional quedó detenido tras brutal agresión a conscripto» (El Ciudadano). Educación: 2,7 % de lo que publicó la derecha digital y 3,4 % de la izquierda (más nombrado: derecha, CPC; izquierda, José Antonio Kast). Ejemplos: «LYD Y ACCIÓN EDUCAR REALIZARON EL SEMINARIO “A 10 AÑOS DE LA GRATUIDAD” | Libertad y Desarrollo» (Libertad y Desarrollo) / «¿Puede la música hacer que los niños quieran volver a la escuela? Un nuevo podcast busca la respuesta» (El Ciudadano)."
+  },
+  {
+   "titulo": "El ángulo ambiental",
+   "texto": "Energía y minería pesa 4,0 % en el ambientalismo y 1,7 % en el total; parejo entre derecha e izquierda; fuera del ambientalismo, donde más pesa es Tecnología y gaming (25,5 %), Finanzas y emprendimiento (4,0 %), Hogar, familia y consumo (2,1 %); actor más nombrado: Codelco. Medio ambiente y clima pesa 21,5 % en el ambientalismo y 1,6 % en el total; pesa más en la izquierda; fuera del ambientalismo, donde más pesa es Pueblos originarios (5,4 %), Tecnología y gaming (5,3 %), Izquierda digital (5,1 %); actor más nombrado: Anglo American. Narrativas grandes afuera que el ambientalismo no tocó: Un verano para descubrir Chile: anuncian nueva edición del Día del…."
+  },
+  {
+   "titulo": "Qué mirar la próxima semana",
+   "texto": "Temas que suben: seguridad y delincuencia (+1,3 pts), gobierno y política (+1,1 pts), energía y minería (+0,8 pts). Trascendieron (cruzan nichos y suben en Google): Jesús y los quijotes en Navidad; Gadi Eisenkot: de general a primer ministro de Israel."
   },
   {
    "titulo": "Con cautela",
-   "texto": "204 de 504 fuentes no trajeron datos en algún canal en la última recolección (detalle en «Estado de las fuentes»). Entre ellas, medios regionales (ANAMURI (mujeres rurales e indígenas), Asociación Chilena de Municipalidades, Asociación de Exportadores de Frutas ASOEX, Asociación de Municipalidades de Chile (AMUCH)): los resultados por región pueden estar subestimados. 12 narrativas se nombraron y clasificaron por palabras clave, sin IA; pueden ser menos precisas."
+   "texto": "159 de 514 fuentes no trajeron datos en algún canal en la última recolección (detalle en «Estado de las fuentes»). Entre ellas, medios regionales (ANAMURI (mujeres rurales e indígenas), Asociación de Municipalidades de Chile (AMUCH), El Diario de Aysén, Fedefruta): los resultados por región pueden estar subestimados. 12 narrativas se nombraron y clasificaron por palabras clave, sin IA; pueden ser menos precisas. Los temas de agenda se asignaron por palabras clave: 58 % de las publicaciones quedó en «otros». Con la clave de Claude baja mucho."
   }
  ],
  "por": "plantilla",
  "semana": "2026-S51",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "titulares": [
   {
-   "titulo": "¡Armamos el arbolito de navidad en el react!",
-   "enlace": "https://www.youtube.com/shorts/rfbOpKN_teA",
-   "fuente": "Mega",
-   "nicho": "farandula",
-   "fecha": "2026-12-14",
-   "canal": "youtube",
-   "interacciones": null
+   "titulo": "A un año de su triunfo electoral: Kast reconoce errores y anuncia cuatro compromisos para los próximos 88 días",
+   "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcnlWQ2hpYjFqbW9hNTN0bUt1bzRHSU91VXlkMjYxQ0pEWEpINUdhbVdWS21YblNzbV92ekxjLTEyYjcxWWZGcnQ5U0RtZS1fT21OMWFfaTNZcWlob1F2Qk03TTBSOTNja2U1TEJsU1k5bElod2JIYzBZUmhzbzEtVFpGbmUzTnJrX0Rra25tTlJ0V0FVNm85X1NxV18yYWFybC1LbktXSW43R1pDbUhZY2RWbTZyd2liSTEzUEk2WjM3R2tBUUJudFo5U1NQcF9QMEw5R2VFS2c5TnFkOVNNalJ4S0hzcS1NSXZyNFNNMHdHdmpvaFVxSHZ4ajF3UQ?oc=5",
+   "fuente": "Radio Agricultura",
+   "fecha": "2026-12-15",
+   "lado": "derecha",
+   "tema": "Gobierno y política"
   },
   {
-   "titulo": "Cadem: aprobación del Presidente Kast baja 10 puntos en la derecha y cae a un mínimo histórico de 22%",
-   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHpyOE5SZkp5YUZBNlpoTUhtMU9RMkYxM2JYdnd3aUd0LUN1emFCUUVrcUxiM0xPZk8tZ2ZXanRMYWszYzBlOENWWGlzcUN6M1BYY0Y1YllwWEE2ZXZMZXFQNkhUMDVDWVc1ZW5KUVFJQ1BBMFBDV2N5Mm8tQWV5bHk1ZjVGaTRjRTZiMTE4X2Yxam5aMl9zbFlCLW01bjdiM3JqWm41V3RHZ0NWT3NuRFB2ZXdNMmFTOW52MGVFUzhfdmlXc0tqYktLaGRKd1Rx0gHkAUFVX3lxTFB1RWJ6UW1WNWRpWEdYY1I5d1dXUXhjOUowVlpISFVKNVZ4TUtKQzBxaFF2cUV2aHptYTg2YmRBRjBzMFp0c3Voc2NVMkFuaFBwNGlhcHJzTU9QM3cza050SGRsNjYyRXVvcWtEUHhsMy14UmlhemRxaTRvQldyclVTUXUtYnNXdk9fZTR0TF9NU3lTMHU5YU15UGxuQUcweEJIajRQbXkzNXdCOVZnbl9PcnFPbE12WXdPVTNNclVvXy1VV3RoTjB1NzZEX3BfZldteGFuVnREb2Y4VmhTU2J1OExXLQ?oc=5",
-   "fuente": "ADN Radio",
-   "nicho": "farandula",
-   "fecha": "2026-12-14",
-   "canal": "web",
-   "interacciones": null
+   "titulo": "Peras y manzanas: movimientos sociales y elecciones",
+   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUm5RbEVVamdZQlpGTTlSOVpSaGFhTV8zNGlOSklJYlBWY0xiVlBKVTVuUVFCQk9CLXU3RmxYS2ktYkVyQXVoWUc0MU55bDVQeHoxUUVHUzlzeVpvVy1Dd2RmMFVYS0tIU0IzUG9LeVdrbDZOSDF0c0U2U0stWmFQTzQxVU9VWWVuWU5sdzNqRVdnU0NrZGh3Uy1R?oc=5",
+   "fuente": "El Ciudadano",
+   "fecha": "2026-12-15",
+   "lado": "izquierda",
+   "tema": "Gobierno y política"
   },
   {
-   "titulo": "Punta Arenas recibirá a cerca de 5.000 cruceristas con intervenciones artísticas gratuitas",
-   "enlace": "https://www.youtube.com/watch?v=BNWc9w2_mVs",
-   "fuente": "ITV Patagonia",
-   "nicho": "farandula",
-   "fecha": "2026-12-13",
-   "canal": "youtube",
-   "interacciones": null
+   "titulo": "Balance de seguridad 2026: homicidios disminuyen un 16,7% y robos violentos caen un 19,1% en Chile",
+   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWHl5eS1XZnBvVWJOSklWMkRtaFhWS3RQM0xCaTdPakpfekZEMkEyUVY5QlJWZmxGa3JZT1ZicC1LZUk3VlBNSURfRjVkNU9nRWpoWEwxNERCLW9hNmZCeDFpc1paRGlLcFBCcTJnbGhMV2JQNHhsVWtPNnljVTRPUFNuLXhES2psVm1yZTlSWDlJMnd4VlFuMlA4eXhsMWJ1ZnBpUWhnSmttT291cHNodzIya0NPempGc0tQRDhlS0dOZFNvYlFKZlNHbF9VTmNRSm5teUFjMDVFeXRLdzdvelpiSTlaOFlf?oc=5",
+   "fuente": "Radio Agricultura",
+   "fecha": "2026-12-15",
+   "lado": "derecha",
+   "tema": "Seguridad y delincuencia"
+  },
+  {
+   "titulo": "Soldado de tropa profesional quedó detenido tras brutal agresión a conscripto",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHNLbnJaa2xUMDVRRHZKRTd2RzE3aE12V2hnQnZJa085VkRnNXd3Nkk2N2VTM29WaUFfZ2tTcGtoZUFBSlg3emx4VDVDVkEzRldWSzRZaWJJOVlDa3dpYWs4NTNoSEI2R2lTSjNYRHZOSTZsdlZxYjdUQUZ0Mjk4aUhKLVVxcHpoTG1jcEhaR3VtckFPTVRXU2ZwS2cwTUQtM3RCM1NGTEVYZFhqWnZOeThtQkVmdHlCLWc?oc=5",
+   "fuente": "El Ciudadano",
+   "fecha": "2026-12-15",
+   "lado": "izquierda",
+   "tema": "Seguridad y delincuencia"
   }
  ]
 }

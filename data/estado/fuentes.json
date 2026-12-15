@@ -1,13 +1,7 @@
 {
  "fecha": "2026-12-15",
- "titulares": 3205,
+ "titulares": 2256,
  "fuentes_sin_datos": [
-  {
-   "fuente": "FIMA",
-   "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
   {
    "fuente": "Greenpeace Chile",
    "nicho": "ambientalismo",
@@ -57,6 +51,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Acción Empresas",
+   "nicho": "ambientalismo",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Escazú Ahora",
    "nicho": "ambientalismo",
    "canal": "web",
@@ -82,12 +82,6 @@
   },
   {
    "fuente": "WCS Chile",
-   "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Costa Humboldt",
    "nicho": "ambientalismo",
    "canal": "web",
    "motivo": "sin titulares"
@@ -147,12 +141,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Ciclismo Laboral",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Bajo el Cesto",
    "nicho": "futbol",
    "canal": "web",
@@ -165,12 +153,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Radio Carolina",
-   "nicho": "farandula",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Radio Imagina",
    "nicho": "farandula",
    "canal": "web",
@@ -178,30 +160,6 @@
   },
   {
    "fuente": "Radio Disney Chile",
-   "nicho": "farandula",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Expertas en Nada",
-   "nicho": "farandula",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Bombastic con Cecilia Gutiérrez",
-   "nicho": "farandula",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "UCV TV",
-   "nicho": "farandula",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Canal 2 San Antonio",
    "nicho": "farandula",
    "canal": "web",
    "motivo": "sin titulares"
@@ -233,12 +191,6 @@
   {
    "fuente": "Teresa Paneque",
    "nicho": "humor",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "El Mostrador Mercados",
-   "nicho": "finanzas",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -303,6 +255,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "El Mercurio Inversiones",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Cámara de Comercio y Turismo de Valparaíso",
    "nicho": "finanzas",
    "canal": "web",
@@ -339,13 +297,13 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "ASOF ferias libres",
+   "fuente": "Revista Paula",
    "nicho": "hogar",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Colegio de Profesores",
+   "fuente": "ASOF ferias libres",
    "nicho": "hogar",
    "canal": "web",
    "motivo": "sin titulares"
@@ -483,6 +441,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Sociedad Chilena de Enfermedades Respiratorias",
+   "nicho": "salud",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Centro de Políticas Públicas UC (Salud)",
    "nicho": "salud",
    "canal": "web",
@@ -543,19 +507,7 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Fundación Chile Unido",
-   "nicho": "salud",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Corfapes (familiares de personas con esquizofrenia)",
-   "nicho": "salud",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Fundación Diabetes Juvenil",
    "nicho": "salud",
    "canal": "web",
    "motivo": "sin titulares"
@@ -603,20 +555,8 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Juventud Socialista",
-   "nicho": "jovenes",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Polimá Westcoast",
    "nicho": "jovenes",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Sociedad Nacional de Agricultura",
-   "nicho": "regiones",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -640,18 +580,6 @@
   },
   {
    "fuente": "SOCABIO Biobío",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Asociación de Exportadores de Frutas ASOEX",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Asociación Chilena de Municipalidades",
    "nicho": "regiones",
    "canal": "web",
    "motivo": "sin titulares"
@@ -741,12 +669,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Arzobispado de Santiago",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Iglesia Metodista Pentecostal de Chile",
    "nicho": "fe",
    "canal": "web",
@@ -795,12 +717,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Schoenstatt Chile",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Ejército de Salvación Chile",
    "nicho": "fe",
    "canal": "web",
@@ -837,19 +753,7 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Comunidad y Justicia",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Salesianos Chile",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Radio Estrella del Mar",
    "nicho": "fe",
    "canal": "web",
    "motivo": "sin titulares"
@@ -863,12 +767,6 @@
   {
    "fuente": "Instituto de Pastoral Juvenil",
    "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Fundación para el Progreso",
-   "nicho": "derecha",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -945,12 +843,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "IdeaPaís",
-   "nicho": "derecha",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Partido de la Gente",
    "nicho": "derecha",
    "canal": "web",
@@ -964,6 +856,24 @@
   },
   {
    "fuente": "Javier Macaya",
+   "nicho": "derecha",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Partido Social Cristiano",
+   "nicho": "derecha",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Demócratas",
+   "nicho": "derecha",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Amarillos por Chile",
    "nicho": "derecha",
    "canal": "web",
    "motivo": "sin titulares"
@@ -1011,24 +921,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Movilh",
-   "nicho": "izquierda",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Fundación Iguales",
-   "nicho": "izquierda",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Ukamau",
-   "nicho": "izquierda",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Fundación Heinrich Böll Cono Sur",
    "nicho": "izquierda",
    "canal": "web",
@@ -1053,386 +945,8 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Greenpeace Chile",
-   "nicho": "ambientalismo",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "WWF Chile",
-   "nicho": "ambientalismo",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Codeff",
-   "nicho": "ambientalismo",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Cultiva",
-   "nicho": "ambientalismo",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "WCS Chile",
-   "nicho": "ambientalismo",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Costa Humboldt",
-   "nicho": "ambientalismo",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Escenarios Hídricos 2030",
-   "nicho": "ambientalismo",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "ONG Ecosistemas",
-   "nicho": "ambientalismo",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "En Cancha",
-   "nicho": "futbol",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Sifup (Sindicato de Futbolistas Profesionales)",
-   "nicho": "futbol",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "TNT Sports Chile",
-   "nicho": "futbol",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Balong / El Podcast de Manoel (Manuel de Tezanos Pinto)",
-   "nicho": "futbol",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "PrensaFútbol",
-   "nicho": "futbol",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Chuncho TV",
-   "nicho": "futbol",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Tu Deporte Radio (TDR Conce)",
-   "nicho": "futbol",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
    "fuente": "Revista Boxeadores",
    "nicho": "futbol",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Ramón Navarro (surf de olas grandes, Pichilemu)",
-   "nicho": "futbol",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Picado TV Chile",
-   "nicho": "futbol",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Bolavip Chile",
-   "nicho": "futbol",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "La Cuarta",
-   "nicho": "farandula",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Mega",
-   "nicho": "farandula",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Chilevisión",
-   "nicho": "farandula",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Canal 13",
-   "nicho": "farandula",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "La Red",
-   "nicho": "farandula",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Glamorama",
-   "nicho": "farandula",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "TVenserio",
-   "nicho": "farandula",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Timeline Antofagasta",
-   "nicho": "farandula",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Canal 9 Biobío Televisión",
-   "nicho": "farandula",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "ITV Patagonia",
-   "nicho": "farandula",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Antofagasta TV",
-   "nicho": "farandula",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Canal 2 San Antonio",
-   "nicho": "farandula",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Radio Madero Iquique",
-   "nicho": "farandula",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Turno",
-   "nicho": "farandula",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "24 Horas",
-   "nicho": "farandula",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "T13",
-   "nicho": "farandula",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Edo Caroe",
-   "nicho": "humor",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Stefan Kramer",
-   "nicho": "humor",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "The Clinic",
-   "nicho": "humor",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Felipe Avello",
-   "nicho": "humor",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Multigremial Nacional de Emprendedores",
-   "nicho": "finanzas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Revista Capital",
-   "nicho": "finanzas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Ex-Ante",
-   "nicho": "finanzas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "CPC Confederación de la Producción y del Comercio",
-   "nicho": "finanzas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Sofofa",
-   "nicho": "finanzas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Asech Asociación de Emprendedores",
-   "nicho": "finanzas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Endeavor Chile",
-   "nicho": "finanzas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Fundación Sol",
-   "nicho": "finanzas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Clapes UC",
-   "nicho": "finanzas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Economía en tres minutos (Felipe Salce)",
-   "nicho": "finanzas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "CEP Centro de Estudios Públicos",
-   "nicho": "finanzas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Espacio Público",
-   "nicho": "finanzas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Pauta",
-   "nicho": "finanzas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Mujeres Empresarias",
-   "nicho": "finanzas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Rankia Chile",
-   "nicho": "finanzas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Chocale",
-   "nicho": "finanzas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Fundación ChileMujeres",
-   "nicho": "finanzas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Bloomberg Línea",
-   "nicho": "finanzas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Revista Paula",
-   "nicho": "hogar",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "ASOF ferias libres",
-   "nicho": "hogar",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Desafío Levantemos Chile",
-   "nicho": "hogar",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Déficit Cero",
-   "nicho": "hogar",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Movimiento Solidario Vida Digna",
-   "nicho": "hogar",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Mujer (La Tercera)",
-   "nicho": "hogar",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Amanda Céspedes (Fundación Educacional Amanda)",
-   "nicho": "hogar",
    "canal": "youtube",
    "motivo": "error"
   },
@@ -1443,358 +957,24 @@
    "motivo": "error"
   },
   {
-   "fuente": "Colegio de Psicólogos",
-   "nicho": "salud",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Colegio de Químicos Farmacéuticos",
-   "nicho": "salud",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Fundación José Ignacio",
-   "nicho": "salud",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Médichi (UChile)",
-   "nicho": "salud",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "OVO Chile (Observatorio de Violencia Obstétrica)",
-   "nicho": "salud",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Fundación Chile Unido",
-   "nicho": "salud",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Corfapes (familiares de personas con esquizofrenia)",
-   "nicho": "salud",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Fundación Diabetes Juvenil",
-   "nicho": "salud",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Mascotas Online",
-   "nicho": "mascotas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Ladera Sur Fauna",
-   "nicho": "mascotas",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "La Rata",
-   "nicho": "jovenes",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Jere Klein",
-   "nicho": "jovenes",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "FloyyMenor",
-   "nicho": "jovenes",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Nico Borie",
-   "nicho": "jovenes",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Princesa Alba",
-   "nicho": "jovenes",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Mon Laferte",
-   "nicho": "jovenes",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Los Bunkers",
-   "nicho": "jovenes",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Germán Garmendia (HolaSoyGerman)",
-   "nicho": "jovenes",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "JuegaGerman",
-   "nicho": "jovenes",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "El PUClítico",
-   "nicho": "jovenes",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Polimá Westcoast",
-   "nicho": "jovenes",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "DrefQuila",
-   "nicho": "jovenes",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "ANAMURI (mujeres rurales e indígenas)",
-   "nicho": "regiones",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Agrimundo",
-   "nicho": "regiones",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Mapuexpress",
-   "nicho": "pueblos",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Radio Kurruf",
-   "nicho": "pueblos",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Centro de Estudios Interculturales e Indígenas CIIR",
-   "nicho": "pueblos",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Radio AYNI",
-   "nicho": "pueblos",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Kimeltuwe",
-   "nicho": "pueblos",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Instituto de Estudios Indígenas e Interculturales UFRO",
-   "nicho": "pueblos",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "ZeeMods",
-   "nicho": "tecnologia",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Conferencia Episcopal de Chile",
-   "nicho": "fe",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Hogar de Cristo",
-   "nicho": "fe",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Iglesia Metodista Pentecostal de Chile",
-   "nicho": "fe",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Obispado de Valparaíso",
-   "nicho": "fe",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Obispado de Chillán",
-   "nicho": "fe",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Schoenstatt Chile",
-   "nicho": "fe",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Ejército de Salvación Chile",
-   "nicho": "fe",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Iglesia de Jesucristo de los Santos de los Últimos Días Chile",
-   "nicho": "fe",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Salesianos Chile",
-   "nicho": "fe",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Diócesis de Linares",
-   "nicho": "fe",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Instituto de Estudios de la Sociedad",
+   "fuente": "Axel Kaiser",
    "nicho": "derecha",
-   "canal": "youtube",
+   "canal": "instagram",
    "motivo": "error"
   },
   {
-   "fuente": "Partido Republicano",
+   "fuente": "Teresa Marinovic",
    "nicho": "derecha",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Ideas Republicanas",
-   "nicho": "derecha",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Horizontal",
-   "nicho": "derecha",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Partido de la Gente",
-   "nicho": "derecha",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Diputados Republicanos",
-   "nicho": "derecha",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Javier Macaya",
-   "nicho": "derecha",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Chile 21",
-   "nicho": "izquierda",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Partido Comunista",
-   "nicho": "izquierda",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Democracia Cristiana",
-   "nicho": "izquierda",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Instituto Igualdad",
-   "nicho": "izquierda",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Fundación Iguales",
-   "nicho": "izquierda",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Fundación Friedrich Ebert Chile",
-   "nicho": "izquierda",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Resumen Concepción",
-   "nicho": "izquierda",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "La Voz de los que Sobran",
-   "nicho": "izquierda",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Frente Amplio Chile",
-   "nicho": "izquierda",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Karol Cariola",
-   "nicho": "izquierda",
-   "canal": "youtube",
-   "motivo": "error"
-  },
-  {
-   "fuente": "Gael Yeomans",
-   "nicho": "izquierda",
-   "canal": "youtube",
+   "canal": "instagram",
    "motivo": "error"
   }
- ]
+ ],
+ "instagram": {
+  "publicaciones": 204,
+  "cuentas_con_error": 2,
+  "consultas": 39,
+  "pendientes": 383,
+  "en_pausa": 12,
+  "parada": "Meta informa 85% del tope usado"
+ }
 }

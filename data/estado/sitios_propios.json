@@ -50,8 +50,7 @@
   "buscado": "2026-12-11"
  },
  "fernandogonzalez.cl": {
-  "feed": "https://fernandogonzalez.cl/feed/",
-  "buscado": "2026-12-11"
+  "buscado": "2026-12-01"
  },
  "septimogame.cl": {
   "feed": "https://www.septimogame.cl/blog-feed.xml",
@@ -595,6 +594,19 @@
  },
  "fppchile.org": {
   "feed": "https://fppchile.org/feed/",
+  "buscado": "2026-12-15"
+ },
+ "partidosocialcristiano.cl": {
+  "buscado": "2026-12-15"
+ },
+ "partidodemocratas.cl": {
+  "buscado": "2026-12-15"
+ },
+ "amarillosporchile.cl": {
+  "buscado": "2026-12-15"
+ },
+ "rnm.cl": {
+  "feed": "https://cimasalud.cl/feed/",
   "buscado": "2026-12-15"
  }
 }
