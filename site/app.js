@@ -87,13 +87,19 @@
 
   function pintarLectura() {
     const l = S.datos.lectura || {};
-    const tit = (l.titulares || []).map((t) => `<li><a class="ext" href="${url(t.enlace)}" target="_blank" rel="noopener noreferrer">${esc(t.titulo)}${EXT}</a> <span class="muted">· ${esc(t.fuente)}</span></li>`).join("");
-    const an = (l.analisis || []).map((p) => `<p><strong>${esc(p.titulo)}:</strong> ${esc(p.texto)}</p>`).join("");
+    const LADO = { derecha: "Derecha", izquierda: "Izquierda" };
+    const tit = (l.titulares || []).map((t) => `<li>${t.lado ? `<span class="xs" style="font-weight:600;color:${color(t.lado)}">${esc(LADO[t.lado] || t.lado)}${t.tema ? " · " + esc(t.tema) : ""}</span><br>` : ""}<a class="ext" href="${url(t.enlace)}" target="_blank" rel="noopener noreferrer">${esc(t.titulo)}${EXT}</a> <span class="muted">· ${esc(t.fuente)}</span></li>`).join("");
+    const temas = (l.temas || []).map((t) => {
+      const d = t.cambio == null ? "" : Math.abs(t.cambio) < 0.3 ? '<span class="xs muted">=</span>' : `<span class="xs" style="color:${t.cambio > 0 ? "var(--blue2)" : "var(--warn)"}">${t.cambio > 0 ? "▲" : "▼"} ${Math.abs(t.cambio).toFixed(1)}</span>`;
+      return `<tr><td style="font-weight:600">${esc(t.tema)}</td><td>${Number(t.peso).toLocaleString("es-CL", { maximumFractionDigits: 1 })} % ${d}</td><td class="small">${esc(t.lado)}</td><td class="small">${esc(t.actor || "—")}</td></tr>`;
+    }).join("");
+    const an = (l.analisis || []).map((p) => `<h3 style="font-size:15px;margin:14px 0 4px">${esc(p.titulo)}</h3><p style="margin:0">${esc(p.texto)}</p>`).join("");
     $("lectura").innerHTML = `
       <div class="fila"><h2>Lectura de la semana</h2><span class="xs muted">${l.por === "ia" ? "Redactada con IA a partir de los datos" : "Lectura automática a partir de los datos"}${l.fecha ? " · " + esc(fechaLarga(l.fecha)) : ""}</span></div>
       ${(l.puntos || []).length ? `<ol>${l.puntos.map((p) => `<li>${esc(p)}</li>`).join("")}</ol>` : '<p class="vacio">Aún no hay lectura para esta semana.</p>'}
-      ${tit ? `<div class="caja"><div class="small muted" style="font-weight:600;margin-bottom:6px">Titulares de ejemplo</div><ul>${tit}</ul></div>` : ""}
-      ${an ? `<details class="analisis"><summary>Ver análisis completo</summary>${an}</details>` : ""}`;
+      ${temas ? `<div class="tabla"><table style="min-width:560px"><thead><tr><th>Tema de la semana</th><th>Peso<br><span class="sub">vs. semana anterior</span></th><th>Entre lados</th><th>Actor más nombrado</th></tr></thead><tbody>${temas}</tbody></table></div>` : ""}
+      ${tit ? `<div class="caja"><div class="small muted" style="font-weight:600;margin-bottom:6px">Cómo lo titula cada lado</div><ul>${tit}</ul></div>` : ""}
+      ${an ? `<details class="analisis"><summary>Ver minuta completa</summary>${an}</details>` : ""}`;
   }
 
   // Posición en la matriz: los umbrales quedan justo en la mitad de cada eje.

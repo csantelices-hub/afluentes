@@ -32,3 +32,16 @@ def test_actores():
     arts = [{"titulo": "FIMA presenta recurso contra Los Bronces", "fuente": "FIMA", "nicho": "ambientalismo"}]
     actores.marcar(arts)
     assert arts[0]["actores"] == ["Anglo American"]  # FIMA no se cuenta a sí misma
+
+
+def test_lectura_minuta():
+    from afluentes import lectura
+    t = lambda tid, nombre, total, der, izq, incl: {"id": tid, "nombre": nombre, "peso_total": total, "peso_total_previo": total - 1,
+        "peso": {"derecha": der, "izquierda": izq, "ambientalismo": 20 if tid == "medio_ambiente" else 1},
+        "inclinacion": incl, "actores": {"total": [{"nombre": "SMA", "menciones": 3}]}, "ejemplos": {}}
+    datos = {"agenda": {"temas": [t("seguridad", "Seguridad", 5, 7, 2, 0.55), t("medio_ambiente", "Medio ambiente", 2, 1, 5, -0.67)]},
+             "actores": [{"nombre": "Gobierno", "menciones": 40, "cambio_pct": 10}], "narrativas": [], "avisos": [], "brechas": {}}
+    r = lectura.plantilla(datos)
+    titulos = [a["titulo"] for a in r["analisis"]]
+    assert titulos[0] == "Los temas de la semana" and "El ángulo ambiental" in titulos and titulos[-1] == "Con cautela"
+    assert r["temas"][0]["lado"] == "pesa más en la derecha"
