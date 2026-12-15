@@ -1,0 +1,2689 @@
+{
+ "fecha": "2026-12-15",
+ "dias": 30,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 151,
+  "motores": {
+   "yahoo": {
+    "ok": 84,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "bing": {
+    "ok": 4,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "individual:Ambientalismo:Flavia Liberona",
+   "nicho": "Ambientalismo",
+   "nombre": "Flavia Liberona",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Maisa Rojas",
+   "nicho": "Ambientalismo",
+   "nombre": "Maisa Rojas",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q47538727",
+     "label": "Maisa Rojas",
+     "desc": "política y física chilena"
+    }
+   ],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Sara Larraín",
+   "nicho": "Ambientalismo",
+   "nombre": "Sara Larraín",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Matías Asún",
+   "nicho": "Ambientalismo",
+   "nombre": "Matías Asún",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q131759604",
+     "label": "Matías Asún",
+     "desc": "Psicólogo chileno, activista y defensor del medioambiente."
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "matiasasun",
+    "nombre": "Matias Asun",
+    "seguidores": 7729,
+    "publicaciones": 2834,
+    "ultima": "2026-10-25",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-10-25",
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Rodrigo Mundaca",
+   "nicho": "Ambientalismo",
+   "nombre": "Rodrigo Mundaca",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "rodrigo.mundaca.cabrera",
+    "nombre": "Rodrigo Mundaca Cabrera",
+    "seguidores": 58379,
+    "publicaciones": 3120,
+    "ultima": "2026-12-14",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-14",
+   "activa": true
+  },
+  {
+   "id": "individual:Ambientalismo:Marcelo Mena",
+   "nicho": "Ambientalismo",
+   "nombre": "Marcelo Mena",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "marcelomenab",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "mena_marcelo",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Estefanía González",
+   "nicho": "Ambientalismo",
+   "nombre": "Estefanía González",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "_estefaniaglz",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "estefaniagglez",
+    "nombre": "Estefanía González",
+    "seguidores": 6701,
+    "publicaciones": 286,
+    "ultima": "2026-07-18",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-07-18",
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Patricio Segura",
+   "nicho": "Ambientalismo",
+   "nombre": "Patricio Segura",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "_patricio.segura",
+    "nombre": "patricio",
+    "seguidores": 405,
+    "publicaciones": 5,
+    "ultima": "2026-07-08",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-07-08",
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Ezio Costa",
+   "nicho": "Ambientalismo",
+   "nombre": "Ezio Costa",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q134397726",
+     "label": "Ezio Costa Cordella",
+     "desc": "Abogado y académico chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ezio_costa_",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "ezioabcosta",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "dreziocosta",
+    "nombre": "Ezio Costa MD DDS",
+    "seguidores": 1821,
+    "publicaciones": 99,
+    "ultima": "2026-12-09",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "individual:Ambientalismo:Dominique Hervé",
+   "nicho": "Ambientalismo",
+   "nombre": "Dominique Hervé",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "dominique_herve",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "hervee_dominique",
+    "nombre": "Hervée-Dominique",
+    "seguidores": 15789,
+    "publicaciones": 201,
+    "ultima": "2026-12-14",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-14",
+   "activa": true
+  },
+  {
+   "id": "individual:Ambientalismo:Juan Pablo Orrego",
+   "nicho": "Ambientalismo",
+   "nombre": "Juan Pablo Orrego",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "juanorrego",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "pablo_orrego_",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "juan.pablo.orrego55",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Pilar Moraga",
+   "nicho": "Ambientalismo",
+   "nombre": "Pilar Moraga",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q135467627",
+     "label": "Pilar Moraga Sariego",
+     "desc": "abogada, académica e investigadora chilena"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "pilarmoraga_",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "pilarmoraga_m",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Laura Gallardo",
+   "nicho": "Ambientalismo",
+   "nombre": "Laura Gallardo",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q58313432",
+     "label": "Laura Gallardo",
+     "desc": "científica, docente y académica chilena"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "lauragallardo",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "_.lauragallardo",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Raúl Cordero",
+   "nicho": "Ambientalismo",
+   "nombre": "Raúl Cordero",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "raul_cordero_studio",
+    "nombre": "RAÚL CORDERO",
+    "seguidores": 20811,
+    "publicaciones": 1238,
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "individual:Ambientalismo:Juan Carlos Castilla",
+   "nicho": "Ambientalismo",
+   "nombre": "Juan Carlos Castilla",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q11929269",
+     "label": "Juan Carlos Castilla Zenobi",
+     "desc": "biólogo marino chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "juancarlos_castillac",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Roberto Rondanelli",
+   "nicho": "Ambientalismo",
+   "nombre": "Roberto Rondanelli",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "robertorondanelli",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "rondinelli.roberto",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "roberto_barbarondanelli",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Pablo Marquet",
+   "nicho": "Ambientalismo",
+   "nombre": "Pablo Marquet",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q42693104",
+     "label": "Pablo A. Marquet",
+     "desc": "zoólogo chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "pablo_marquet",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "pablomarqueslife",
+    "nombre": "Pablo Marqués",
+    "seguidores": 37742,
+    "publicaciones": 331,
+    "ultima": "2026-12-11",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-11",
+   "activa": true
+  },
+  {
+   "id": "individual:Ambientalismo:Liesbeth van der Meer",
+   "nicho": "Ambientalismo",
+   "nombre": "Liesbeth van der Meer",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "liesbethvandermeer",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "liesbeth.vdmeer",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Gabriel León",
+   "nicho": "Ambientalismo",
+   "nombre": "Gabriel León",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "gabrielleon_p",
+    "nombre": "Gabriel Leon",
+    "seguidores": 189041,
+    "publicaciones": 321,
+    "ultima": "2026-12-14",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-14",
+   "activa": true
+  },
+  {
+   "id": "individual:Ambientalismo:José Maza",
+   "nicho": "Ambientalismo",
+   "nombre": "José Maza",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q16583573",
+     "label": "José Maza Sancho",
+     "desc": "astrofísico y astrónomo chileno"
+    },
+    {
+     "qid": "Q681553",
+     "label": "José Maza Fernández",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "therealprofemaza",
+    "nombre": "José Maza",
+    "seguidores": 256647,
+    "publicaciones": 1093,
+    "ultima": "2026-12-15",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "individual:Ambientalismo:Bárbara Saavedra",
+   "nicho": "Ambientalismo",
+   "nombre": "Bárbara Saavedra",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q107095720",
+     "label": "Bárbara Saavedra",
+     "desc": "científica chilena"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "bsaavedrap",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "barbara_saavedra_",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "barbara.saavedraa",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Katta Alonso",
+   "nicho": "Ambientalismo",
+   "nombre": "Katta Alonso",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q123517038",
+     "label": "Katta Alonso Raggio",
+     "desc": "activista ambiental chilena"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "kattaalonso",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "katty_alonso",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "kataalonso",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Carolina Schmidt",
+   "nicho": "Ambientalismo",
+   "nombre": "Carolina Schmidt",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q734056",
+     "label": "Carolina Schmidt",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "carolinaschmidt_",
+    "nombre": "Carolina Schmidt",
+    "seguidores": 11689,
+    "publicaciones": 87,
+    "ultima": "2026-09-17",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-09-17",
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Sebastián Ureta",
+   "nicho": "Ambientalismo",
+   "nombre": "Sebastián Ureta",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "sebastianur3ta",
+    "nombre": "Sebastián Ureta",
+    "seguidores": 11051,
+    "publicaciones": 0,
+    "ultima": null,
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Félix González",
+   "nicho": "Ambientalismo",
+   "nombre": "Félix González",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q18620679",
+     "label": "Félix González Gatica",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "felix.gonzalez_",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "felixgonzalez",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "felixgon_",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Chiara Barchiesi",
+   "nicho": "Derecha digital",
+   "nombre": "Chiara Barchiesi",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q111258328",
+     "label": "Chiara Barchiesi",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "barchiesi.diputada",
+    "nombre": "Chiara",
+    "seguidores": 56713,
+    "publicaciones": 2981,
+    "ultima": "2026-12-15",
+    "origen": "wikidata",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "individual:Derecha digital:Gloria Naveillán",
+   "nicho": "Derecha digital",
+   "nombre": "Gloria Naveillán",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q104843076",
+     "label": "Gloria Naveillán",
+     "desc": "activista y política chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "diputadanaveillan",
+    "nombre": "Diputada Gloria Naveillan",
+    "seguidores": 4195,
+    "publicaciones": 212,
+    "ultima": "2022-10-25",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2022-10-25",
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Luis Sánchez",
+   "nicho": "Derecha digital",
+   "nombre": "Luis Sánchez",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "therealluissanchez",
+    "nombre": "𝐿𝑢𝑖𝑠 𝑆𝑎́𝑛𝑐ℎ𝑒𝑧",
+    "seguidores": 16763,
+    "publicaciones": 114,
+    "ultima": "2026-12-11",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-11",
+   "activa": true
+  },
+  {
+   "id": "individual:Ambientalismo:Rodrigo Catalán",
+   "nicho": "Ambientalismo",
+   "nombre": "Rodrigo Catalán",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "rodrigo_catalan_",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "rodrigo.catalan",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "rodrigo.catalan1",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Jorge Alessandri",
+   "nicho": "Derecha digital",
+   "nombre": "Jorge Alessandri",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q576",
+     "label": "Jorge Alessandri",
+     "desc": "presidente de Chile"
+    },
+    {
+     "qid": "Q19844249",
+     "label": "Jorge Alessandri Vergara",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "jorge_alessandri",
+    "nombre": "Jorge Alessandri Vergara",
+    "seguidores": 95588,
+    "publicaciones": 3834,
+    "ultima": "2026-12-11",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-11",
+   "activa": true
+  },
+  {
+   "id": "individual:Ambientalismo:Constanza San Juan",
+   "nicho": "Ambientalismo",
+   "nombre": "Constanza San Juan",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q108042927",
+     "label": "Constanza San Juan",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "constanzasanjuanstanden",
+     "error": "110: Invalid user id",
+     "origen": "wikidata"
+    },
+    {
+     "handle": "constanza_sanjuan",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "constanzasanjuan",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Lucio Cuenca",
+   "nicho": "Ambientalismo",
+   "nombre": "Lucio Cuenca",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "luciocuencaa",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "luciocuenca_",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "lucio_cuenca",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Andrés Longton",
+   "nicho": "Derecha digital",
+   "nombre": "Andrés Longton",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q47067675",
+     "label": "Andrés Longton",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "andreslongton",
+    "nombre": "Andres Longton",
+    "seguidores": 103613,
+    "publicaciones": 2135,
+    "ultima": "2026-12-12",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-12",
+   "activa": true
+  },
+  {
+   "id": "individual:Derecha digital:Camila Flores",
+   "nicho": "Derecha digital",
+   "nombre": "Camila Flores",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q55410029",
+     "label": "Camila Flores",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "camilaflores_o",
+    "nombre": "Camila Flores",
+    "seguidores": 99447,
+    "publicaciones": 3706,
+    "ultima": "2026-12-14",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-14",
+   "activa": true
+  },
+  {
+   "id": "individual:Derecha digital:Juan Antonio Coloma",
+   "nicho": "Derecha digital",
+   "nombre": "Juan Antonio Coloma",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q5947246",
+     "label": "Juan Antonio Coloma",
+     "desc": "político chileno"
+    },
+    {
+     "qid": "Q16295677",
+     "label": "Juan Antonio Coloma Álamos",
+     "desc": "abogado y político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "juanantoniocoloma",
+    "nombre": "Juan Antonio Coloma Alamos",
+    "seguidores": 17709,
+    "publicaciones": 2535,
+    "ultima": "2026-09-26",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-09-26",
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Manuel José Ossandón",
+   "nicho": "Derecha digital",
+   "nombre": "Manuel José Ossandón",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q5993948",
+     "label": "Manuel Ossandón",
+     "desc": "político chileno"
+    },
+    {
+     "qid": "Q108434890",
+     "label": "Manuel José Ossandón Lira",
+     "desc": "abogado y político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "manueljoseossandon",
+    "nombre": "Manuel José Ossandón",
+    "seguidores": 44315,
+    "publicaciones": 1836,
+    "ultima": "2026-12-12",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-12",
+   "activa": true
+  },
+  {
+   "id": "individual:Derecha digital:Cristián Araya",
+   "nicho": "Derecha digital",
+   "nombre": "Cristián Araya",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q111310241",
+     "label": "Cristián Araya",
+     "desc": "político chileno"
+    },
+    {
+     "qid": "Q1140267",
+     "label": "Cristian Araya",
+     "desc": "badmintonista chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cristianarayal",
+     "error": "110: Invalid user id",
+     "origen": "wikidata"
+    },
+    {
+     "handle": "_cristian_araya_",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "cristian.araya12",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Francisco Orrego",
+   "nicho": "Derecha digital",
+   "nombre": "Francisco Orrego",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q130719002",
+     "label": "Francisco Orrego Gutiérrez",
+     "desc": "personalidad televisiva y político chileno"
+    },
+    {
+     "qid": "Q1261146",
+     "label": "Francisco Orrego Vicuña",
+     "desc": "abogado, académico, diplomático y árbitro chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "pancho.orregog",
+    "nombre": "Francisco Orrego Gutiérrez",
+    "seguidores": 270019,
+    "publicaciones": 911,
+    "ultima": "2026-12-15",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "individual:Derecha digital:María José Hoffmann",
+   "nicho": "Derecha digital",
+   "nombre": "María José Hoffmann",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q6004050",
+     "label": "María José Hoffmann",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "hoffmannmariajose",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Mario Desbordes",
+   "nicho": "Derecha digital",
+   "nombre": "Mario Desbordes",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q5998614",
+     "label": "Mario Desbordes",
+     "desc": "alcalde de Santiago, Chile"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "diputadodesbordes",
+     "error": "110: Invalid user id",
+     "origen": "wikidata"
+    }
+   ],
+   "instagram": {
+    "handle": "mariodesbordes_",
+    "nombre": "Mario Desbordes",
+    "seguidores": 93946,
+    "publicaciones": 2507,
+    "ultima": "2026-12-14",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-14",
+   "activa": true
+  },
+  {
+   "id": "individual:Derecha digital:Cristián Valenzuela",
+   "nicho": "Derecha digital",
+   "nombre": "Cristián Valenzuela",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q5186272",
+     "label": "Cristian Valenzuela Guzmán",
+     "desc": "Atleta paralímpico chileno"
+    },
+    {
+     "qid": "Q139574146",
+     "label": "Cristian Valenzuela Bustos",
+     "desc": "abogado chileno"
+    }
+   ],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Iván Moreira",
+   "nicho": "Derecha digital",
+   "nombre": "Iván Moreira",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q5788711",
+     "label": "Iván Moreira",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ivan__moreira",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "moreiraivan",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "ivanmoreira63",
+    "nombre": "Ivan Moreira",
+    "seguidores": 15657,
+    "publicaciones": 878,
+    "ultima": "2026-07-23",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-07-23",
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Joaquín Lavín",
+   "nicho": "Derecha digital",
+   "nombre": "Joaquín Lavín",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q1274258",
+     "label": "Joaquín Lavín",
+     "desc": "político chileno"
+    },
+    {
+     "qid": "Q16301053",
+     "label": "Joaquín Lavín León",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "joaquinlavin",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "lavinjoaquin",
+    "nombre": "Joaquin Lavin Infante",
+    "seguidores": 125249,
+    "publicaciones": 2248,
+    "ultima": "2026-12-14",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-14",
+   "activa": true
+  },
+  {
+   "id": "individual:Derecha digital:Daniel Mansuy",
+   "nicho": "Derecha digital",
+   "nombre": "Daniel Mansuy",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q120804857",
+     "label": "Daniel Mansuy",
+     "desc": "escritor y filósofo chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "danielmansuy",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "mansuydaniel",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Fernando Villegas",
+   "nicho": "Derecha digital",
+   "nombre": "Fernando Villegas",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q5860402",
+     "label": "Fernando Villegas",
+     "desc": "escritor chileno"
+    }
+   ],
+   "web": {
+    "dominio": "elvillegas.cl",
+    "responde": true,
+    "final": "https://elvillegas.cl/",
+    "titulo": "El Villegas – Actualidad y esas cosas",
+    "site_name": "El Villegas",
+    "ig_enlazados": [
+     "elvillegaschile"
+    ],
+    "yt_enlazados": [
+     "@elvillegaschile"
+    ],
+    "rss": "https://elvillegas.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-14",
+    "origen": "wikidata",
+    "parecido": 0.5
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "elvillegaschile",
+    "nombre": "Fernando Villegas Darrouy",
+    "seguidores": 102916,
+    "publicaciones": 528,
+    "ultima": "2026-12-12",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UCsd-Te5QvIEqzm8PCCHbXig",
+    "cid": "UCsd-Te5QvIEqzm8PCCHbXig",
+    "titulo": "El Villegas",
+    "ultima": "2026-12-15"
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "individual:Derecha digital:Gonzalo Cordero",
+   "nicho": "Derecha digital",
+   "nombre": "Gonzalo Cordero",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "gon_cordero07",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "gonzalo_cordero_",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "gonzalocorderos",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Pablo Ortúzar",
+   "nicho": "Derecha digital",
+   "nombre": "Pablo Ortúzar",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q114443240",
+     "label": "Pablo Ortúzar",
+     "desc": "antropólogo chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ortuzar.p",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "pabloortuzar",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "pablortuzar",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Max Colodro",
+   "nicho": "Derecha digital",
+   "nombre": "Max Colodro",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q139409856",
+     "label": "Max Colodro",
+     "desc": "1967-"
+    },
+    {
+     "qid": "Q135687531",
+     "label": "Max Colodro",
+     "desc": "Chilean scholar"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "maxcolodro",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "maxicolodro_",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Marcela Cubillos",
+   "nicho": "Derecha digital",
+   "nombre": "Marcela Cubillos",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q5995504",
+     "label": "Marcela Cubillos",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Sergio Melnick",
+   "nicho": "Derecha digital",
+   "nombre": "Sergio Melnick",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q5489127",
+     "label": "Sergio Melnick",
+     "desc": "economista y político chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "melnick9012",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Gerardo Varela",
+   "nicho": "Derecha digital",
+   "nombre": "Gerardo Varela",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q55767801",
+     "label": "Gerardo Varela",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "gerardo.varela._",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "varela.bpm",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Trinidad Steinert",
+   "nicho": "Derecha digital",
+   "nombre": "Trinidad Steinert",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q137831949",
+     "label": "Trinidad Steinert",
+     "desc": "jurista chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "ministrasteinert",
+    "nombre": "Trinidad Steinert",
+    "seguidores": 34134,
+    "publicaciones": 71,
+    "ultima": "2026-05-19",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-05-19",
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Sebastián Sichel",
+   "nicho": "Derecha digital",
+   "nombre": "Sebastián Sichel",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q55640611",
+     "label": "Sebastián Sichel",
+     "desc": "alcalde de Ñuñoa"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "sebastiansichel",
+    "nombre": "Sebastián Sichel",
+    "seguidores": 297284,
+    "publicaciones": 5229,
+    "ultima": "2026-12-15",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "individual:Derecha digital:Hernán Larraín Matte",
+   "nicho": "Derecha digital",
+   "nombre": "Hernán Larraín Matte",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q54799925",
+     "label": "Hernan Larraín Matte",
+     "desc": "politico chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "hernanlarrain",
+    "nombre": "Hernán Larraín M.",
+    "seguidores": 19920,
+    "publicaciones": 597,
+    "ultima": "2026-11-19",
+    "origen": "buscador",
+    "parecido": 0.67
+   },
+   "ultima": "2026-11-19",
+   "activa": true
+  },
+  {
+   "id": "individual:Derecha digital:Alfredo Moreno",
+   "nicho": "Derecha digital",
+   "nombre": "Alfredo Moreno",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q58293",
+     "label": "Alfredo Moreno",
+     "desc": "empresario y político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "moreno_alfredo_",
+    "nombre": "Alfredo Moreno",
+    "seguidores": 236968,
+    "publicaciones": 93,
+    "ultima": "2026-11-30",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-30",
+   "activa": true
+  },
+  {
+   "id": "individual:Derecha digital:Rodrigo Ubilla",
+   "nicho": "Derecha digital",
+   "nombre": "Rodrigo Ubilla",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q6110819",
+     "label": "Rodrigo Ubilla",
+     "desc": "sociólogo y político chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "rodrigo.ubilla",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "rodrigol_ubilla",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Gonzalo Blumel",
+   "nicho": "Derecha digital",
+   "nombre": "Gonzalo Blumel",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q50532720",
+     "label": "Gonzalo Blumel",
+     "desc": "ingeniero civil y político chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "gonzalo.blumel",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "gblumel__",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Derecha digital:Ximena Ossandón",
+   "nicho": "Derecha digital",
+   "nombre": "Ximena Ossandón",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q55843078",
+     "label": "Ximena Ossandón",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "ximenaossandon.oficial",
+    "nombre": "Ximena Ossandón",
+    "seguidores": 19070,
+    "publicaciones": 2535,
+    "ultima": "2026-12-14",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-14",
+   "activa": true
+  },
+  {
+   "id": "individual:Derecha digital:Pablo Zeballos",
+   "nicho": "Derecha digital",
+   "nombre": "Pablo Zeballos",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "pablozeballos10",
+    "nombre": "Pablo Zeballos",
+    "seguidores": 115978,
+    "publicaciones": 656,
+    "ultima": "2026-12-07",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-07",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Camila Vallejo",
+   "nicho": "Izquierda digital",
+   "nombre": "Camila Vallejo",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q242230",
+     "label": "Camila Vallejo",
+     "desc": "política chilena"
+    }
+   ],
+   "web": {
+    "dominio": "camilavallejodowling.blogspot.com",
+    "responde": true,
+    "final": "http://camilavallejodowling.blogspot.com/",
+    "titulo": "Camila Vallejo Dowling",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "http://camilavallejodowling.blogspot.com/feeds/posts/default",
+    "fecha_por": "feed",
+    "ultima": "2013-12-18",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "camilantoniamaranta",
+    "nombre": "Camila Vallejo Dowling",
+    "seguidores": 917194,
+    "publicaciones": 5025,
+    "ultima": "2026-12-14",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-14",
+   "activa": true
+  },
+  {
+   "id": "individual:Derecha digital:Ruth Hurtado",
+   "nicho": "Derecha digital",
+   "nombre": "Ruth Hurtado",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q108435591",
+     "label": "Ruth Hurtado",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ruthconstituyente",
+     "error": "110: Invalid user id",
+     "origen": "wikidata"
+    },
+    {
+     "handle": "ruth_hurtado__",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "ruthurtado_",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Izquierda digital:Jeannette Jara",
+   "nicho": "Izquierda digital",
+   "nombre": "Jeannette Jara",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q110103620",
+     "label": "Jeannette Jara",
+     "desc": "administradora pública, abogada y política chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "jeannettejararoman",
+    "nombre": "Jeannette Jara",
+    "seguidores": 805541,
+    "publicaciones": 3113,
+    "ultima": "2026-12-10",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-10",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Carolina Tohá",
+   "nicho": "Izquierda digital",
+   "nombre": "Carolina Tohá",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q3660574",
+     "label": "Carolina Tohá",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "carolina_toha",
+    "nombre": "Carolina Tohá",
+    "seguidores": 102017,
+    "publicaciones": 2618,
+    "ultima": "2026-12-09",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-09",
+   "activa": true
+  },
+  {
+   "id": "individual:Derecha digital:Cristián Larroulet",
+   "nicho": "Derecha digital",
+   "nombre": "Cristián Larroulet",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q5186413",
+     "label": "Cristián Larroulet",
+     "desc": "economista chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cristian_larroulet",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "cristian88larroulet",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Izquierda digital:Gonzalo Winter",
+   "nicho": "Izquierda digital",
+   "nombre": "Gonzalo Winter",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q54826295",
+     "label": "Gonzalo Winter",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "gonzalo.winter",
+    "nombre": "Gonzalo Winter",
+    "seguidores": 480983,
+    "publicaciones": 2669,
+    "ultima": "2026-12-15",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Karol Cariola",
+   "nicho": "Izquierda digital",
+   "nombre": "Karol Cariola",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q510917",
+     "label": "Karol Cariola",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "karolcariolaoliva",
+    "nombre": "Karol Cariola Oliva",
+    "seguidores": 316012,
+    "publicaciones": 3802,
+    "ultima": "2026-12-15",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UCfN8lrUpIFrxMlaETOUrCIg",
+    "cid": "UCfN8lrUpIFrxMlaETOUrCIg",
+    "titulo": "Karol Cariola",
+    "ultima": "2026-06-05"
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Daniel Jadue",
+   "nicho": "Izquierda digital",
+   "nombre": "Daniel Jadue",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q5798454",
+     "label": "Daniel Jadue",
+     "desc": "arquitecto, sociólogo y político chileno"
+    }
+   ],
+   "web": {
+    "dominio": "danieljadue.cl",
+    "responde": true,
+    "final": "https://danieljadue.cl/",
+    "titulo": "Inicio - Daniel Jadue Jadue | Daniel Jadue Jadue",
+    "site_name": "Daniel Jadue Jadue",
+    "ig_enlazados": [
+     "danieljaduejadue"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://danieljadue.cl/feed/",
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-15",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "danieljaduejadue",
+    "nombre": "Daniel Jadue",
+    "seguidores": 227771,
+    "publicaciones": 5172,
+    "ultima": "2026-12-12",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "individual:Derecha digital:Andrés Chadwick",
+   "nicho": "Derecha digital",
+   "nombre": "Andrés Chadwick",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q4760169",
+     "label": "Andrés Chadwick",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "andrespbch",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "andreschadwickp",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "andres_chadwick35",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Izquierda digital:Giorgio Jackson",
+   "nicho": "Izquierda digital",
+   "nombre": "Giorgio Jackson",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q5880050",
+     "label": "Giorgio Jackson",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "giorgiodiputado",
+     "error": "110: Invalid user id",
+     "origen": "wikidata"
+    }
+   ],
+   "instagram": {
+    "handle": "giorgiojackson",
+    "nombre": "Giorgio Jackson",
+    "seguidores": 294944,
+    "publicaciones": 876,
+    "ultima": "2026-12-13",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UCMVi6_lXJUFTnzxtMRJd59g",
+    "cid": "UCMVi6_lXJUFTnzxtMRJd59g",
+    "titulo": "equipojackson",
+    "ultima": "2022-03-13"
+   },
+   "ultima": "2026-12-13",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Tomás Vodanovic",
+   "nicho": "Izquierda digital",
+   "nombre": "Tomás Vodanovic",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q106892691",
+     "label": "Tomás Vodanovic",
+     "desc": "sociólogo y político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "tomasvodanovic",
+    "nombre": "Tomás Vodanovic",
+    "seguidores": 501518,
+    "publicaciones": 4071,
+    "ultima": "2026-12-15",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Claudio Orrego",
+   "nicho": "Izquierda digital",
+   "nombre": "Claudio Orrego",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q5772063",
+     "label": "Claudio Orrego",
+     "desc": "político chileno"
+    },
+    {
+     "qid": "Q5772067",
+     "label": "Claudio Orrego Vicuña",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "orregocl",
+    "nombre": "Claudio Orrego L",
+    "seguidores": 129273,
+    "publicaciones": 5872,
+    "ultima": "2026-12-15",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Paulina Vodanovic",
+   "nicho": "Izquierda digital",
+   "nombre": "Paulina Vodanovic",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q108173736",
+     "label": "Paulina Vodanovic Rojas",
+     "desc": "abogada y política chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "paulinavodanovic",
+    "nombre": "Paulina Vodanovic",
+    "seguidores": 24233,
+    "publicaciones": 3648,
+    "ultima": "2026-12-14",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-14",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Michelle Bachelet",
+   "nicho": "Izquierda digital",
+   "nombre": "Michelle Bachelet",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q320",
+     "label": "Michelle Bachelet",
+     "desc": "presidenta de Chile (2006-2010 y 2014-2018)"
+    }
+   ],
+   "web": {
+    "dominio": "michellebachelet.cl",
+    "responde": true,
+    "final": "https://michellebachelet.cl/",
+    "titulo": "Michelle Bachelet â Noticias y actividad pÃºblica",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "fecha_por": "sitemap",
+    "ultima": "2026-10-21",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "michellebacheletpdta",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "michelle__bachelet",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "michelle_bachelet",
+    "nombre": "michelle bachelet",
+    "seguidores": 8,
+    "publicaciones": 5,
+    "ultima": "2024-12-06",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-10-21",
+   "activa": false
+  },
+  {
+   "id": "individual:Izquierda digital:Fabiola Campillai",
+   "nicho": "Izquierda digital",
+   "nombre": "Fabiola Campillai",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q109648773",
+     "label": "Fabiola Campillai",
+     "desc": "activista y política chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "fabiolacampillai_senadora",
+    "nombre": "Fabiola Campillai Rojas",
+    "seguidores": 105375,
+    "publicaciones": 1893,
+    "ultima": "2026-12-14",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-14",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Irací Hassler",
+   "nicho": "Izquierda digital",
+   "nombre": "Irací Hassler",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q106866749",
+     "label": "Irací Hassler",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [
+    "sitio iracihassler.cl (wikidata): ConnectionError"
+   ],
+   "ig_descartados": [
+    {
+     "handle": "iracixstgo",
+     "error": "110: Invalid user id",
+     "origen": "wikidata"
+    }
+   ],
+   "instagram": {
+    "handle": "iraci.hassler",
+    "nombre": "Irací Hassler Jacob",
+    "seguidores": 184023,
+    "publicaciones": 5583,
+    "ultima": "2026-12-15",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Constanza Martínez",
+   "nicho": "Izquierda digital",
+   "nombre": "Constanza Martínez",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q112226569",
+     "label": "Constanza Paz Martínez Gil",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "constanzamartinezg",
+    "nombre": "Constanza Martinez Photographer",
+    "seguidores": 16620,
+    "publicaciones": 635,
+    "ultima": "2026-12-15",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Vlado Mirosevic",
+   "nicho": "Izquierda digital",
+   "nombre": "Vlado Mirosevic",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q16302060",
+     "label": "Vlado Mirosevic",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [
+    "sitio vlado.cl (wikidata): HTTP 404"
+   ],
+   "instagram": {
+    "handle": "vladomirosevic",
+    "nombre": "Vlado Mirosevic",
+    "seguidores": 116462,
+    "publicaciones": 4152,
+    "ultima": "2026-12-15",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Francisco Vidal",
+   "nicho": "Izquierda digital",
+   "nombre": "Francisco Vidal",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q1630031",
+     "label": "Francisco Vidal",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "franciscofvidal",
+    "nombre": "Francisco Vidal",
+    "seguidores": 245,
+    "publicaciones": 739,
+    "ultima": "2026-10-15",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-10-15",
+   "activa": false
+  },
+  {
+   "id": "individual:Izquierda digital:Ricardo Lagos Weber",
+   "nicho": "Izquierda digital",
+   "nombre": "Ricardo Lagos Weber",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q3430265",
+     "label": "Ricardo Lagos Weber",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "lagosweber",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "prensa_lagosweber",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Izquierda digital:Beatriz Sánchez",
+   "nicho": "Izquierda digital",
+   "nombre": "Beatriz Sánchez",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q30348857",
+     "label": "Beatriz Sánchez",
+     "desc": "periodista y política chilena"
+    }
+   ],
+   "notas": [
+    "sitio beatrizsanchez.cl (wikidata): ConnectionError"
+   ],
+   "instagram": {
+    "handle": "labeasanchez_",
+    "nombre": "Beatriz Sánchez",
+    "seguidores": 95056,
+    "publicaciones": 2016,
+    "ultima": "2026-12-15",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Lautaro Carmona",
+   "nicho": "Izquierda digital",
+   "nombre": "Lautaro Carmona",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q4215484",
+     "label": "Lautaro Carmona",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "lautaro.carmona.soto",
+    "nombre": "Lautaro Carmona",
+    "seguidores": 8737,
+    "publicaciones": 1125,
+    "ultima": "2026-11-14",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-14",
+   "activa": false
+  },
+  {
+   "id": "individual:Izquierda digital:Gael Yeomans",
+   "nicho": "Izquierda digital",
+   "nombre": "Gael Yeomans",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "gaelyeomans",
+    "nombre": "Gael Fernanda Yeomans Araya",
+    "seguidores": 101961,
+    "publicaciones": 2673,
+    "ultima": "2026-12-15",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Daniel Matamala",
+   "nicho": "Izquierda digital",
+   "nombre": "Daniel Matamala",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q5798530",
+     "label": "Daniel Matamala",
+     "desc": "periodista, escritor y columnista chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "daniel_m_t",
+    "nombre": "Daniel Matamala",
+    "seguidores": 634007,
+    "publicaciones": 1155,
+    "ultima": "2026-12-13",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-13",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Mónica Rincón",
+   "nicho": "Izquierda digital",
+   "nombre": "Mónica Rincón",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q6036254",
+     "label": "Mónica Rincón",
+     "desc": "periodista chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "monicarincon2017",
+    "nombre": "Mónica Rincón González",
+    "seguidores": 267172,
+    "publicaciones": 1958,
+    "ultima": "2026-12-05",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-05",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Fernando Atria",
+   "nicho": "Izquierda digital",
+   "nombre": "Fernando Atria",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q27975168",
+     "label": "Fernando Atria",
+     "desc": "académico, abogado y político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "fernandoatrial",
+    "nombre": "Fernando Atria",
+    "seguidores": 61735,
+    "publicaciones": 897,
+    "ultima": "2026-08-12",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-08-12",
+   "activa": false
+  },
+  {
+   "id": "individual:Izquierda digital:Alberto Mayol",
+   "nicho": "Izquierda digital",
+   "nombre": "Alberto Mayol",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q16145090",
+     "label": "Alberto Mayol",
+     "desc": "politólogo y político chileno"
+    }
+   ],
+   "notas": [
+    "sitio albertomayol.cl (wikidata): ConnectTimeout"
+   ],
+   "instagram": {
+    "handle": "albertomayolcs",
+    "nombre": "Alberto Mayol Miranda",
+    "seguidores": 36966,
+    "publicaciones": 377,
+    "ultima": "2026-11-18",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-18",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Mirna Schindler",
+   "nicho": "Izquierda digital",
+   "nombre": "Mirna Schindler",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q6018235",
+     "label": "Mirna Schindler",
+     "desc": "periodista chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "mirnaschindler",
+    "nombre": "Mirna Schindler",
+    "seguidores": 207594,
+    "publicaciones": 2712,
+    "ultima": "2026-12-15",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Rafael Cavada",
+   "nicho": "Izquierda digital",
+   "nombre": "Rafael Cavada",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q6097157",
+     "label": "Rafael Cavada",
+     "desc": "periodista chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "rafa_cavada",
+    "nombre": "Rafael Cavada",
+    "seguidores": 215287,
+    "publicaciones": 293,
+    "ultima": "2026-11-09",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-09",
+   "activa": false
+  },
+  {
+   "id": "individual:Izquierda digital:Javiera Arce",
+   "nicho": "Izquierda digital",
+   "nombre": "Javiera Arce",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "javieraarce",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "jaaviarcee",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Izquierda digital:Lucía Dammert",
+   "nicho": "Izquierda digital",
+   "nombre": "Lucía Dammert",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "ldammert",
+    "nombre": "Lucia Dammert",
+    "seguidores": 13670,
+    "publicaciones": 792,
+    "ultima": "2026-12-14",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-14",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Jaime Quintana",
+   "nicho": "Izquierda digital",
+   "nombre": "Jaime Quintana",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q5925286",
+     "label": "Jaime Quintana",
+     "desc": "político chileno"
+    },
+    {
+     "qid": "Q6123650",
+     "label": "Jaime Alfonso Quintana",
+     "desc": "abogado chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "quintanajm",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "jaimequintana",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "jaimequinza",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Izquierda digital:Luis Cordero",
+   "nicho": "Izquierda digital",
+   "nombre": "Luis Cordero",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "luiscorderocr",
+    "nombre": "Luis Cordero",
+    "seguidores": 129681,
+    "publicaciones": 607,
+    "ultima": "2024-06-08",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2024-06-08",
+   "activa": false
+  },
+  {
+   "id": "individual:Izquierda digital:Mauricio Duce",
+   "nicho": "Izquierda digital",
+   "nombre": "Mauricio Duce",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "mauricioduque",
+    "nombre": "Mauricio Duque Zuluaga",
+    "seguidores": 127454,
+    "publicaciones": 4600,
+    "ultima": "2026-12-07",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-07",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Ignacio Achurra",
+   "nicho": "Izquierda digital",
+   "nombre": "Ignacio Achurra",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q10976963",
+     "label": "Ignacio Achurra",
+     "desc": "actor y político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "ignacioachurra",
+    "nombre": "Ignacio Achurra",
+    "seguidores": 202142,
+    "publicaciones": 675,
+    "ultima": "2026-12-14",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-14",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Maya Fernández",
+   "nicho": "Izquierda digital",
+   "nombre": "Maya Fernández",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q5818156",
+     "label": "Maya Fernández",
+     "desc": "bióloga, veterinaria y política chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "mayamariefernandez",
+    "nombre": "Maya Fernandez",
+    "seguidores": 1517,
+    "publicaciones": 147,
+    "ultima": "2026-12-04",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-04",
+   "activa": true
+  },
+  {
+   "id": "individual:Izquierda digital:Claudia Heiss",
+   "nicho": "Izquierda digital",
+   "nombre": "Claudia Heiss",
+   "accion": "agregar",
+   "wikidata": [
+    {
+     "qid": "Q140044793",
+     "label": "Claudia Heiss",
+     "desc": "periodista politóloga académica chilena"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "claudia_heiss",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "claudia.heiss",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "claudiaheiss79",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "individual:Ambientalismo:Diego Lillo",
+   "nicho": "Ambientalismo",
+   "nombre": "Diego Lillo",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "diego_.lillo",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "diegolilloci",
+    "nombre": "Diego Lillo",
+    "seguidores": 4116,
+    "publicaciones": 122,
+    "ultima": "2026-12-08",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-08",
+   "activa": true
+  },
+  {
+   "id": "individual:Ambientalismo:Ricardo Bosshard",
+   "nicho": "Ambientalismo",
+   "nombre": "Ricardo Bosshard",
+   "accion": "agregar",
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ricardobosshard",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    },
+    {
+     "handle": "__bosshard__",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "ricardobosch",
+    "nombre": "Ricardo Bosch",
+    "seguidores": 2768,
+    "publicaciones": 1270,
+    "ultima": "2026-12-13",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-13",
+   "activa": true
+  }
+ ]
+}
