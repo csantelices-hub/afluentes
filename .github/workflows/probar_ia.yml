@@ -24,7 +24,14 @@ jobs:
           if not os.environ.get("ANTHROPIC_API_KEY"):
               sys.exit("No hay secreto ANTHROPIC_API_KEY en el repositorio.")
           modelo = yaml.safe_load(open("config/ajustes.yaml"))["modelo_ia"]
-          r = anthropic.Anthropic().messages.create(model=modelo, max_tokens=20,
-                messages=[{"role": "user", "content": "Responde solo: funciona"}])
-          print("Modelo:", modelo, "| respuesta:", r.content[0].text.strip(), "| tokens:", r.usage.input_tokens, r.usage.output_tokens)
+          c = anthropic.Anthropic()
+          prompt = "Clasifica en un tema (seguridad, economia, medio_ambiente) y responde solo JSON {\"0\": tema, \"1\": tema}: 0. Detienen banda de narcos en Antofagasta 1. Sequía en Petorca deja sin agua a vecinos"
+          r = c.messages.create(model=modelo, max_tokens=300, messages=[{"role": "user", "content": prompt}])
+          print("Normal -> bloques:", [b.type for b in r.content], "| uso:", r.usage.input_tokens, r.usage.output_tokens)
+          print("Texto:", " ".join(b.text for b in r.content if b.type == "text")[:200])
+          try:
+              r2 = c.messages.create(model=modelo, max_tokens=300, thinking={"type": "disabled"}, messages=[{"role": "user", "content": prompt}])
+              print("Sin razonamiento -> bloques:", [b.type for b in r2.content], "| uso:", r2.usage.input_tokens, r2.usage.output_tokens)
+          except Exception as exc:
+              print("Sin razonamiento no se acepta:", str(exc)[:200])
           PY
