@@ -11,7 +11,7 @@ import json
 import os
 from collections import Counter
 
-from .comun import DATOS, registrar_uso, ajustes, contiene, escribir_json, leer_json, log, marcos
+from .comun import DATOS, preguntar_claude, ajustes, contiene, escribir_json, leer_json, log, marcos
 
 CACHE = DATOS / "estado" / "marcos_cache.json"
 
@@ -49,9 +49,7 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
         f'"marco": el marco principal con que se cuenta, uno de {list(ids)} ({json.dumps(ids, ensure_ascii=False)});\n'
         '"resumen": una frase neutra de qué trata.'
     )
-    r = cliente.messages.create(model=modelo, max_tokens=300, messages=[{"role": "user", "content": prompt}])
-    registrar_uso("narrativas", r)
-    texto = r.content[0].text
+    texto = preguntar_claude("narrativas", prompt, 300, cliente)
     datos = json.loads(texto[texto.find("{"): texto.rfind("}") + 1])
     if datos.get("marco") not in ids:
         datos["marco"] = por_palabras([a["titulo"] for a in n["articulos"]])
@@ -81,10 +79,7 @@ def fusionar(narrativas: list[dict], maximo: int = 30) -> list[dict]:
               "mismo tema o noticia. Responde solo con JSON: una lista de listas con los números que deben unirse, "
               "por ejemplo [[0, 4], [2, 7, 9]]. No incluyas grupos que quedan solos.\n\n" + lista)
     try:
-        r = cliente.messages.create(model=ajustes()["modelo_ia"], max_tokens=400,
-                                    messages=[{"role": "user", "content": prompt}])
-        registrar_uso("fusion", r)
-        texto = r.content[0].text
+        texto = preguntar_claude("fusion", prompt, 400, cliente)
         uniones = json.loads(texto[texto.find("["): texto.rfind("]") + 1])
     except Exception as exc:
         log.warning("Claude no pudo juntar grupos: %s", exc)

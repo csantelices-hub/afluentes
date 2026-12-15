@@ -19,7 +19,7 @@ import os
 import re
 from collections import Counter, defaultdict
 
-from .comun import DATOS, ajustes, registrar_uso, articulos_recientes, escribir_json, leer_json, leer_yaml, log, normalizar
+from .comun import DATOS, ajustes, preguntar_claude, articulos_recientes, escribir_json, leer_json, leer_yaml, log, normalizar
 
 OTROS = "otros"
 
@@ -58,16 +58,12 @@ def _ruta_cache(fecha: str):
 
 
 def _con_claude(lote: list[dict]) -> list[str]:
-    import anthropic
     ids = {t["id"]: t["nombre"] for t in temas()}
     lista = "\n".join(f"{i}. {a['titulo'][:200]}" for i, a in enumerate(lote))
     prompt = ("Clasifica cada titular chileno en UN tema de agenda. Temas: "
               f"{json.dumps(ids, ensure_ascii=False)}. Usa \"{OTROS}\" si no calza en ninguno.\n\n{lista}\n\n"
               "Responde solo con un objeto JSON {\"número\": \"id_del_tema\"} para todos los titulares.")
-    r = anthropic.Anthropic().messages.create(model=ajustes()["modelo_ia"], max_tokens=40 * len(lote) + 100,
-                                              messages=[{"role": "user", "content": prompt}])
-    registrar_uso("agenda", r)
-    texto = r.content[0].text
+    texto = preguntar_claude("agenda", prompt, 40 * len(lote) + 100)
     res = json.loads(texto[texto.find("{"): texto.rfind("}") + 1])
     validos = set(ids) | {OTROS}
     return [res.get(str(i)) if res.get(str(i)) in validos else por_palabras(a["titulo"]) for i, a in enumerate(lote)]

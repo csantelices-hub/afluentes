@@ -233,3 +233,17 @@ def guardar_uso(fecha: str) -> dict:
     return {"corrida": corrida, "mes": mes, "mes_entrada": sum(c["entrada"] for c in del_mes),
             "mes_salida": sum(c["salida"] for c in del_mes), "mes_llamadas": sum(c["llamadas"] for c in del_mes),
             "corridas_mes": len(del_mes)}
+
+
+def preguntar_claude(tarea: str, prompt: str, max_tokens: int, cliente=None) -> str:
+    """Llama a Claude sin razonamiento extendido (más barato) y devuelve solo el texto de la respuesta.
+
+    Algunos modelos devuelven primero un bloque de razonamiento: se ignoran los bloques que no son texto.
+    """
+    if cliente is None:
+        import anthropic
+        cliente = anthropic.Anthropic()
+    r = cliente.messages.create(model=ajustes()["modelo_ia"], max_tokens=max_tokens, thinking={"type": "disabled"},
+                                messages=[{"role": "user", "content": prompt}])
+    registrar_uso(tarea, r)
+    return "".join(getattr(b, "text", "") for b in r.content if getattr(b, "type", "") == "text")

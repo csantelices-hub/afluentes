@@ -21,7 +21,7 @@ import datetime as dt
 import json
 import os
 
-from .comun import DATOS, ajustes, registrar_uso, escribir_json, leer_json, log, marcos, nichos
+from .comun import DATOS, ajustes, preguntar_claude, escribir_json, leer_json, log, marcos, nichos
 
 SECCIONES = ["Los temas de la semana", "Quién los empuja", "Cómo lo cuenta cada lado", "El ángulo ambiental",
              "Qué mirar la próxima semana", "Con cautela"]
@@ -202,7 +202,6 @@ def _datos_para_ia(datos: dict) -> dict:
 
 
 def con_claude(datos: dict) -> dict:
-    import anthropic
     prompt = (
         "Eres analista de Afluentes, observatorio interno de Sigue al Chungungo (FIMA) que mira qué temas y narrativas "
         "circulan en Chile y cómo los cubren distintos nichos, en especial la derecha digital, la izquierda digital y el "
@@ -216,10 +215,7 @@ def con_claude(datos: dict) -> dict:
         "Responde solo con un objeto JSON: {\"puntos\": [3 a 5 frases de una línea con lo principal], \"secciones\": "
         "{" + ", ".join(f'"{s}": "1 párrafo corto"' for s in SECCIONES) + "}}."
     )
-    r = anthropic.Anthropic().messages.create(model=ajustes()["modelo_ia"], max_tokens=2000,
-                                              messages=[{"role": "user", "content": prompt}])
-    registrar_uso("lectura", r)
-    texto = r.content[0].text
+    texto = preguntar_claude("lectura", prompt, 2000)
     res = json.loads(texto[texto.find("{"): texto.rfind("}") + 1])
     secs = res.get("secciones") or {}
     return {"puntos": [str(p) for p in res.get("puntos", [])][:5], "temas": resumen_temas(datos),
