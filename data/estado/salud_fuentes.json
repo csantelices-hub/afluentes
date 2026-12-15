@@ -3,7 +3,7 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -19,15 +19,15 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCiCV6gIkG9wtUHLz6Km7jxA"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -41,10 +41,10 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-13"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -57,7 +57,7 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -67,10 +67,10 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -84,10 +84,10 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 10,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 8,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -101,10 +101,10 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -118,10 +118,10 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 9,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -135,14 +135,14 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCr_se1yX6hPcnzHIL0SC5Sg",
     "ultimo_dato": "2026-12-12"
    },
    "instagram": {
@@ -157,8 +157,8 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-14"
    },
@@ -174,7 +174,7 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -190,7 +190,7 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -206,14 +206,14 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC7V2W1aGDGzul8NeZJ7HGAQ"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -280,7 +280,7 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -295,10 +295,10 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -344,7 +344,7 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -459,10 +459,10 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-11"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -476,10 +476,10 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-13"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -492,7 +492,7 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -507,7 +507,7 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -623,14 +623,14 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC0FnLQh8ByoqYBpMBamDEMA"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -644,14 +644,14 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UChLiifOyNUzu9j-8PcpJ82Q"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -664,14 +664,14 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHx2dOvYS6iq9ZLh-YoolqA"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -684,14 +684,14 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCQ-0KsduhYWzYl1rUtgw5nA"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -704,7 +704,7 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -796,14 +796,14 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCvmEGVOGnQiESOs0nf-74Qw"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -817,10 +817,10 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 74,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -834,15 +834,15 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 15,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCnORp4rDqesXKp3PMy3JR-w",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -874,10 +874,10 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 50,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 49,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -891,10 +891,10 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 33,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 49,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -908,10 +908,10 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -925,15 +925,15 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 20,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 21,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 15,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UChCovZlgNh2x6Z57MJ5fhFw",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -1365,7 +1365,7 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-08"
@@ -1474,15 +1474,15 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 15,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC3o-mBCo9MWgXy0kxTgQLbw",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -1520,15 +1520,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 49,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 97,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCscNDmuI-wwAYFfeQ3Gn0GA",
     "ultimo_dato": "2026-12-12"
    },
    "instagram": {
@@ -1543,15 +1543,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 15,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCEpId-jtRABuZyX6D2z6FZQ",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -1566,15 +1566,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 93,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 14,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8EdTmyUaFIfZvVttJ9lgIA",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -1589,15 +1589,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 48,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 72,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 14,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCd4D3LfXC_9MY2zSv_3gMgw",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -1612,10 +1612,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 99,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -1629,15 +1629,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-13"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCO_X-fuUzKLzm-AAVjU5nrA"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -1651,10 +1651,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 18,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 24,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -1668,10 +1668,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 16,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -1684,10 +1684,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -1701,14 +1701,14 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCscNDmuI-wwAYFfeQ3Gn0GA",
     "ultimo_dato": "2026-12-12"
    },
    "instagram": {
@@ -1723,10 +1723,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -1740,10 +1740,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 21,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 30,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -1757,10 +1757,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 32,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 35,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -1774,8 +1774,8 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-14"
    },
@@ -1791,10 +1791,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 23,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 37,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -1808,10 +1808,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 17,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 22,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -1825,10 +1825,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 20,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 32,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -1842,7 +1842,7 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -1858,10 +1858,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 14,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 23,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -1875,10 +1875,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 54,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 84,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -1892,10 +1892,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 12,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -1909,7 +1909,7 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -2039,7 +2039,7 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13"
@@ -2055,15 +2055,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 81,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 15,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCUyXwD-J--EZlv90KHyqOUg",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -2078,10 +2078,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 9,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 12,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -2095,15 +2095,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 18,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 33,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 15,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrzab0S4lNqFjmv4fQArnTA",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -2118,15 +2118,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 3,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCPPF9v9ISzU_wp8ao2SBfpg",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -2141,15 +2141,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 13,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC5fAKnDU5IVlR854N2jBzaw",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -2164,7 +2164,7 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -2180,10 +2180,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 15,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 25,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -2197,7 +2197,7 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -2213,10 +2213,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 42,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 44,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -2230,7 +2230,7 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13"
@@ -2241,10 +2241,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 6,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -2252,10 +2252,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 6,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 8,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -2268,10 +2268,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -2295,10 +2295,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -2312,15 +2312,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 15,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCTXNz3gjAypWp3EhlIATEJQ",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -2335,15 +2335,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 14,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCd4D3LfXC_9MY2zSv_3gMgw",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -2374,10 +2374,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 16,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -2391,14 +2391,14 @@
   "nicho": "humor",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCzXEqVSE2phyCXGneGE2DmQ"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -2412,15 +2412,15 @@
   "nicho": "humor",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 3,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCKr6ve0z-_k1bC_jW3TAWtA",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -2435,15 +2435,15 @@
   "nicho": "humor",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
-    "error": null,
-    "ultimo_dato": "2026-12-11"
-   },
-   "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 1,
     "error": null,
+    "ultimo_dato": "2026-12-15"
+   },
+   "youtube": {
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCUjqnFDVMt9t4_V4bUYHTnw",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -2458,7 +2458,7 @@
   "nicho": "humor",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -2474,10 +2474,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 38,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -2551,10 +2551,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 15,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 36,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -2567,10 +2567,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 6,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 18,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -2578,7 +2578,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13"
@@ -2589,14 +2589,14 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 3,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UClsjSNCR-0KAFw0v5uVMCHQ",
     "ultimo_dato": "2026-12-14"
    }
   }
@@ -2605,15 +2605,15 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 20,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 19,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 2,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UChjwgLHnGrlxdsFRkiUWn1Q",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -2757,14 +2757,14 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCqgXwMtcfTCw_5rTzIU0n_A"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -2778,14 +2778,14 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC1XfCJ4Fc7TXW8KTpArzzOw",
     "ultimo_dato": "2026-12-12"
    },
    "instagram": {
@@ -2800,10 +2800,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -2817,10 +2817,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-12"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -2834,7 +2834,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -2849,14 +2849,14 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCxXIECOlduJGm6TTiwTxd3g"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -2870,14 +2870,14 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCaYxZXT8rNou8c0Iq32sVRA"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -2912,15 +2912,15 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 9,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 2,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCfUApk-idUSz0Nzc8qn0bOg",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -2935,15 +2935,15 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-13"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC_i6X4OS_vOuBr_Ap_eivPQ"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -2967,7 +2967,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06"
@@ -2984,15 +2984,15 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCBNm3ldq_kNdQexDGJDWOeQ",
     "ultimo_dato": "2026-12-13"
    },
    "instagram": {
@@ -3007,15 +3007,15 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-12"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC-bt4iumZ1kbt2CO_9FY4AQ",
     "ultimo_dato": "2026-12-11"
    },
    "instagram": {
@@ -3069,15 +3069,15 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-13"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCG8oyhtt967Gi9mD7RuWqhg",
     "ultimo_dato": "2026-12-13"
    },
    "instagram": {
@@ -3092,10 +3092,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -3109,7 +3109,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -3125,7 +3125,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -3140,12 +3140,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -3160,9 +3160,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
-    "error": null
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -3176,15 +3177,15 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 11,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCxwDS42IiN65LNBVtnSPhOA",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -3199,8 +3200,8 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-14"
    },
@@ -3217,10 +3218,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-12"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -3233,10 +3234,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -3251,9 +3252,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
-    "error": null
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -3267,9 +3269,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
-    "error": null
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -3283,7 +3286,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12"
@@ -3311,15 +3314,15 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 9,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCuD3OzD_aNcTJ5M_epEewYA",
     "ultimo_dato": "2026-12-13"
    },
    "instagram": {
@@ -3334,15 +3337,15 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCDnBBiq7Ya_Qzt9PXxey63g"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -3388,15 +3391,15 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 55,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 93,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 7,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCt4iMhUHxnKfxJXIW36Y4Rw",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -3438,7 +3441,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12"
@@ -3455,7 +3458,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12"
@@ -3495,15 +3498,15 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 7,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCEQ_IiWGNvyvwSF3Sd-aQFA",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -3518,14 +3521,14 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCgKdL5IxsM6NtnaVZVyAClg"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -3560,8 +3563,8 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-14"
    },
@@ -3599,7 +3602,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -3615,10 +3618,10 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -3653,10 +3656,10 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-13"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -3670,7 +3673,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06"
@@ -3687,7 +3690,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-08"
@@ -3760,7 +3763,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -3776,14 +3779,14 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCXLtmboiaUUBdQ8mea4YITw"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -3808,10 +3811,10 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-13"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -3825,10 +3828,10 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-08"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -3949,7 +3952,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12"
@@ -4101,7 +4104,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -4140,10 +4143,10 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -4275,7 +4278,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -4338,7 +4341,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -4354,14 +4357,14 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UClReJyLU6-5sMiFuM5YX0CQ"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -4375,7 +4378,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -4390,14 +4393,14 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHGVsUV73bYVD8F_obJeskg"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -4410,7 +4413,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-08"
@@ -4427,7 +4430,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12"
@@ -4444,10 +4447,10 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -4461,10 +4464,10 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -4477,10 +4480,10 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-13"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -4494,7 +4497,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -4519,7 +4522,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -4529,7 +4532,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -4545,14 +4548,14 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCiwDDM--NZbEbUtmzn1CY8w"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -4609,14 +4612,14 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCp0XNkZWUMW55QDo57EzUyg"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -4727,15 +4730,15 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC7emhrbOGEIDl_N1hEGNsOA",
     "ultimo_dato": "2026-12-13"
    },
    "instagram": {
@@ -4831,10 +4834,10 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-13"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -4886,7 +4889,7 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13"
@@ -5042,14 +5045,14 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCQ-gQTzv3XhoFdVnrdJXAdg",
     "ultimo_dato": "2026-12-13"
    }
   }
@@ -5162,14 +5165,14 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCAp6F0mXIBHdxCGyO3nM7Tw"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -5182,7 +5185,7 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -5540,7 +5543,7 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12"
@@ -5557,14 +5560,14 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC3I-O6cct7Ipesr2-mON-DA"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -5577,10 +5580,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -5594,10 +5597,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 16,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 19,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -5605,10 +5608,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 43,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -5621,10 +5624,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 38,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 26,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -5632,10 +5635,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 82,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 71,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -5643,10 +5646,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 32,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -5654,10 +5657,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-13"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -5665,7 +5668,7 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13"
@@ -5682,7 +5685,7 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13"
@@ -5715,10 +5718,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 25,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -5726,10 +5729,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 88,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -5737,10 +5740,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 40,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 33,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -5748,10 +5751,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 21,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -5759,10 +5762,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -5775,10 +5778,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 38,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 33,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -5791,10 +5794,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -5802,10 +5805,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 18,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -5813,10 +5816,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 30,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 36,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -5830,10 +5833,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 34,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 20,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -5841,10 +5844,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 50,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 60,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -5852,10 +5855,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 12,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 23,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -5869,10 +5872,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 15,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 33,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -5880,10 +5883,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -5896,10 +5899,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 37,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 59,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -5907,10 +5910,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 50,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 67,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -5924,10 +5927,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 21,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 29,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -5941,10 +5944,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 25,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 38,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -5958,10 +5961,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 32,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 38,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -5975,10 +5978,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 35,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 46,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -5992,10 +5995,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 11,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -6009,10 +6012,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 37,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 56,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -6026,10 +6029,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 29,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 53,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -6043,10 +6046,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 37,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 53,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -6060,10 +6063,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 32,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 27,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -6071,10 +6074,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 34,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 44,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -6082,10 +6085,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 30,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 35,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -6093,10 +6096,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 19,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 32,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -6110,7 +6113,7 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -6120,10 +6123,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 18,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 47,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -6137,10 +6140,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 91,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -6148,10 +6151,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -6165,14 +6168,14 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCO2Nah4b9C8U8JERZ8GU0uA",
     "ultimo_dato": "2026-12-11"
    },
    "instagram": {
@@ -6187,7 +6190,7 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -6202,10 +6205,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -6213,7 +6216,7 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12"
@@ -6224,10 +6227,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -6241,7 +6244,7 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13"
@@ -6258,7 +6261,7 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -6318,10 +6321,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 20,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 28,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -6329,10 +6332,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 13,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -6340,15 +6343,15 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-08"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCO0_bngFnol353IcoIVbkGA"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -6361,7 +6364,7 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -6388,14 +6391,14 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCcxz6cvflEqzCoYevuKmU-Q"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -6464,7 +6467,7 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -6511,10 +6514,10 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -6527,7 +6530,7 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-11"
@@ -6553,7 +6556,7 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06"
@@ -6570,7 +6573,7 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -6586,7 +6589,7 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -6602,14 +6605,14 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC1r3rR0lF0198Sil7QCyk1g"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -6643,10 +6646,10 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 11,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -6671,7 +6674,7 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13"
@@ -6682,10 +6685,10 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-13"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -6698,9 +6701,10 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
-    "error": null
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -6745,10 +6749,10 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-13"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -6773,10 +6777,10 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-12"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -6842,7 +6846,7 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -6857,7 +6861,7 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -6873,10 +6877,10 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 45,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -6890,10 +6894,10 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-13"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -6901,10 +6905,10 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -7039,15 +7043,15 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 62,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8Yyn7R57ueYxF2tcZQ6X9A"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -7061,8 +7065,8 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-14"
    },
@@ -7078,15 +7082,15 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 6,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCX5FvxmwUPYl3cx7kbbrz1w",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -7101,15 +7105,15 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-14"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCBQfJOU3qy5tbrHLGaCF0PA"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -7122,10 +7126,10 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-12"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -7139,14 +7143,14 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCTTev3tz-oZnhLo1kiFf9vg",
     "ultimo_dato": "2026-12-13"
    },
    "instagram": {
@@ -7161,7 +7165,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7177,7 +7181,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13"
@@ -7188,7 +7192,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7204,7 +7208,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -7214,10 +7218,10 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-13"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -7225,7 +7229,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13"
@@ -7242,15 +7246,15 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC_jr5rMoImbfn6t4acIoyVQ",
     "ultimo_dato": "2026-12-11"
    },
    "instagram": {
@@ -7265,10 +7269,10 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-11"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -7276,8 +7280,8 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-14"
    },
@@ -7293,10 +7297,10 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -7310,10 +7314,10 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-06"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -7327,10 +7331,10 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -7355,10 +7359,10 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -7371,15 +7375,15 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-10"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCdiE-nNvZfStlNVS9wnehGA"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -7393,14 +7397,14 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCRDmXQAzYkqXZJmWdjZmy5Q"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -7413,7 +7417,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7429,14 +7433,14 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCKAckcSgMEzDiSpRmd_2MZA",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -7451,7 +7455,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -7461,7 +7465,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7477,7 +7481,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7492,7 +7496,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12"
@@ -7518,14 +7522,14 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCoYp65GMNUBNGOstWBN1kAw",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -7540,8 +7544,8 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-14"
    },
@@ -7556,10 +7560,10 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -7573,15 +7577,15 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-13"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC_76P4z_sE5xzXEJjPDwp9Q",
     "ultimo_dato": "2026-12-10"
    },
    "instagram": {
@@ -7596,7 +7600,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7612,10 +7616,10 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -7623,7 +7627,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -7633,10 +7637,10 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 79,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 78,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -7650,10 +7654,10 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -7667,8 +7671,8 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-14"
    },
@@ -7684,15 +7688,15 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCE49hneJl2fcUEdppaoFFaw"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -7706,15 +7710,15 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-08"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCVp5edbX4gShxKMHCuwjCrQ"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -7728,7 +7732,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7744,7 +7748,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7760,7 +7764,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7776,7 +7780,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7792,14 +7796,14 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCOVNSiuX4MXDexUAbkgNd0A",
     "ultimo_dato": "2026-12-13"
    },
    "instagram": {
@@ -7814,7 +7818,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-11"
@@ -7825,7 +7829,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-10"
@@ -7836,15 +7840,15 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-12"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCbch51fn9Ho1KLjVYPd6d0g",
     "ultimo_dato": "2026-12-13"
    },
    "instagram": {
@@ -7859,7 +7863,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13"
@@ -7870,7 +7874,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-10"
@@ -7881,10 +7885,10 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -7898,7 +7902,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06"
@@ -7914,7 +7918,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -7930,7 +7934,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-11"
@@ -7947,14 +7951,14 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCcm9SU9GQlnGJgOdb05Kxmg",
     "ultimo_dato": "2026-12-10"
    },
    "instagram": {
@@ -7969,14 +7973,14 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC6qg1DGHb94BJFR8zki_KMA",
     "ultimo_dato": "2026-12-12"
    },
    "instagram": {
@@ -7991,14 +7995,14 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCDtpcJa3G4_hrAEz0RVFenQ"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -8012,10 +8016,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 44,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 73,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -8029,10 +8033,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 20,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 18,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -8045,7 +8049,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12"
@@ -8062,14 +8066,14 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC4y8VKE-JTELeeKjTSefwSg",
     "ultimo_dato": "2026-12-13"
    },
    "instagram": {
@@ -8083,15 +8087,15 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCDsK-sQQrMpWJT3auRQh6BA",
     "ultimo_dato": "2026-12-06"
    },
    "instagram": {
@@ -8106,10 +8110,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -8123,10 +8127,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -8140,14 +8144,14 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCgPXA_wWXFSxOhxYX0sMMFA"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -8161,14 +8165,14 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCazv_2jT21dT5NehBMQet9g"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -8181,7 +8185,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -8197,10 +8201,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 10,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -8208,10 +8212,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 26,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 33,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -8225,10 +8229,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 36,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 42,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -8236,10 +8240,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 14,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 11,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -8247,10 +8251,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-13"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -8258,7 +8262,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -8268,10 +8272,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 9,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -8285,10 +8289,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-12"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -8296,10 +8300,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 59,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 74,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -8307,10 +8311,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-13"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -8318,7 +8322,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -8334,7 +8338,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13"
@@ -8351,15 +8355,15 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-11"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCiyuMVzeoq7Rx6_Pz_teZ_g"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -8373,10 +8377,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -8395,7 +8399,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -8405,7 +8409,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -8415,14 +8419,14 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCp9vxVYEjrlVyEeIq1BdeMg"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -8435,14 +8439,14 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 2,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCo_KXHDLnBe1kF42eAy3K1w",
     "ultimo_dato": "2026-12-14"
    }
   }
@@ -8451,15 +8455,15 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 13,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 4,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCEnSee5vPeNAm2EFpb_UaRw",
     "ultimo_dato": "2026-12-14"
    }
   }
@@ -8468,15 +8472,15 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-08"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC5dU6BZ7nf4r1gSl2EocW4w"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -8500,9 +8504,9 @@
   "nicho": "farandula",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 3,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCqTs5dbtCcmGDFSCYCFVA0Q",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -8517,9 +8521,9 @@
   "nicho": "humor",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCZLdEVc4-jkuQom8DNS6sqg",
     "ultimo_dato": "2026-12-13"
    },
    "instagram": {
@@ -8551,9 +8555,9 @@
   "nicho": "hogar",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 7,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCEQ_IiWGNvyvwSF3Sd-aQFA",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -8568,9 +8572,9 @@
   "nicho": "mascotas",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCSHvqhH7jizaV7yz9Pm35Aw"
    }
   }
  },
@@ -8578,9 +8582,9 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCcJj2mZoB07p1IxHtXZU7bg",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -8595,9 +8599,9 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCeLRb7mQ1IHhwHrXd4fD5Sw",
     "ultimo_dato": "2026-12-13"
    },
    "instagram": {
@@ -8612,9 +8616,9 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC43jX710ybsyCr9dhm17faw"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -8628,9 +8632,9 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCvaB5uOMnYIwTBQcOTglH1Q"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -8644,9 +8648,9 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCn51E6eKnnLklWOcdFT3w5A"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -8660,9 +8664,9 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 2,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCYiGq8XF7YQD00x7wAd62Zg",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -8676,9 +8680,9 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 2,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCYiGq8XF7YQD00x7wAd62Zg",
     "ultimo_dato": "2026-12-14"
    }
   }
@@ -8687,9 +8691,9 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCCJ0kCaWlCtL6fSaPDr2-_A"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -8703,9 +8707,9 @@
   "nicho": "regiones",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCl1IHIfX-BWf5w2ugA7ClWg",
     "ultimo_dato": "2026-12-12"
    }
   }
@@ -8714,9 +8718,9 @@
   "nicho": "tecnologia",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCJm5h7DFcc76Uv_7aUWUcRQ"
    }
   }
  },
@@ -8724,9 +8728,9 @@
   "nicho": "izquierda",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCfN8lrUpIFrxMlaETOUrCIg"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -8740,9 +8744,9 @@
   "nicho": "izquierda",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 4,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCx1YL2jvAU4dSITDM8UwtqA",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -9636,15 +9640,15 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-12"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCBCCKq-ehgNAaFXH-iKeFig",
     "ultimo_dato": "2026-12-12"
    },
    "instagram": {
@@ -9659,15 +9663,15 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-13"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCZlmguD_wqw2J2CB-FB1lSg"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -9681,15 +9685,15 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 82,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 73,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC54jOVhCPlXVDT1bAStD8qA",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -9704,10 +9708,10 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -9721,7 +9725,7 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9736,7 +9740,7 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9752,15 +9756,15 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 9,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 11,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 2,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCtk05MjF3vOWOhf0dXEeb5A",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -9775,12 +9779,12 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.youtube.com/%40revistaboxeadores"
    },
@@ -9795,7 +9799,7 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9810,7 +9814,7 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -9826,10 +9830,10 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -9837,7 +9841,7 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13"
@@ -9853,10 +9857,10 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 10,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 20,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -9870,7 +9874,7 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12"
@@ -9886,10 +9890,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 65,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 52,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -9903,10 +9907,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 7,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 12,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -9920,10 +9924,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -9931,15 +9935,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 8,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCc_o5qSjjrRDLs3Au83wHAg"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -9954,15 +9958,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 20,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHl9kx1feLN-EKaLd1oCq2w",
     "ultimo_dato": "2026-12-13"
    },
    "instagram": {
@@ -9977,7 +9981,7 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12"
@@ -9995,7 +9999,7 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-10"
@@ -10006,14 +10010,15 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
-    "error": null
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCJml0UcFOs5hYgx0qUcpHOA"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -10026,15 +10031,15 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 65,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 73,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 9,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCiy1wN5P8nYj_oJK1vdZTRw",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -10049,7 +10054,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12"
@@ -10060,14 +10065,14 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8HFaRY_o9rPOJQaLbfC_hg"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -10081,7 +10086,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13"
@@ -10092,10 +10097,10 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },
@@ -10103,10 +10108,10 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 20,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 59,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -10120,14 +10125,14 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCE0iRGDRkVz4Ot5pj4pTl-Q"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -10140,14 +10145,14 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCRVSC14SgqrGjioBNOwANyA"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -10160,12 +10165,12 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.youtube.com/%40Fundacioncrianzacompartidacl"
    },
@@ -10181,7 +10186,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -10196,7 +10201,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -10211,10 +10216,10 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -10227,7 +10232,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -10237,7 +10242,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    }
@@ -10247,7 +10252,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -10263,7 +10268,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -10278,7 +10283,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -10294,14 +10299,14 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCsCqazcLNy92uJ6hdsWXuAQ"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -10315,14 +10320,14 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCCL1aaEylxYXWkpsMCxYhUw",
     "ultimo_dato": "2026-12-11"
    },
    "instagram": {
@@ -10337,14 +10342,14 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCwQc6jjudH8KaKRDi48EY9g"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -10357,10 +10362,10 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 42,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 45,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -10374,7 +10379,7 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -10390,10 +10395,10 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "instagram": {
     "revisado": "2026-12-12",
@@ -10407,7 +10412,7 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -10422,15 +10427,15 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC3N1AlswkkOv2Omcsslking"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -10444,15 +10449,15 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCTVWcUxOHJP_UV9OWJdaz4Q"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -10466,7 +10471,7 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
@@ -10481,15 +10486,15 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-15"
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCTvSUsaQ1rBu5gj2TPXP0Mg"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -10503,14 +10508,14 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCbQurlfQ8Hn1pOrLV_iWZiA"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -10524,14 +10529,14 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
     "error": null
    },
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCDO-4e9OWbbq1dYkrSAf1fQ"
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -10544,9 +10549,9 @@
   "nicho": "futbol",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 4,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC3-SHnLPLErasETUseQMsDQ",
     "ultimo_dato": "2026-12-14"
    }
   }
@@ -10555,9 +10560,9 @@
   "nicho": "futbol",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCidAswcQjAKT8HBXGNbsYLA",
     "ultimo_dato": "2026-12-13"
    },
    "instagram": {
@@ -10572,9 +10577,9 @@
   "nicho": "futbol",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 1,
-    "error": null,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 0,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCpANs3C33Ay49hN2JeCV7FQ",
     "ultimo_dato": "2026-12-14"
    },
    "instagram": {
@@ -10589,9 +10594,9 @@
   "nicho": "farandula",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCoMBIlBDtaxuqUfTLzV6PDQ",
     "ultimo_dato": "2026-12-12"
    },
    "instagram": {
@@ -10606,9 +10611,9 @@
   "nicho": "finanzas",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-15",
     "ultimo_conteo": 0,
-    "error": null,
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCNQPjsm4diJNKXTBiTs0dZw",
     "ultimo_dato": "2026-12-13"
    },
    "instagram": {
@@ -10623,10 +10628,10 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-14",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-15",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-14"
+    "ultimo_dato": "2026-12-15"
    }
   }
  },

@@ -573,5 +573,28 @@
  "movilh.cl": {
   "feed": "https://www.movilh.cl/feed/",
   "buscado": "2026-12-14"
+ },
+ "carolina.cl": {
+  "feed": "https://www.carolina.cl/rss.xml",
+  "buscado": "2026-12-15"
+ },
+ "colegiodeprofesores.cl": {
+  "feed": "https://www.colegiodeprofesores.cl/feed/",
+  "buscado": "2026-12-15"
+ },
+ "sochipe.cl": {
+  "feed": "https://sochipe.cl/rss",
+  "buscado": "2026-12-15"
+ },
+ "iglesiadesantiago.cl": {
+  "feed": "https://iglesiadesantiago.cl/feed/",
+  "buscado": "2026-12-15"
+ },
+ "radiomaria.cl": {
+  "buscado": "2026-12-15"
+ },
+ "fppchile.org": {
+  "feed": "https://fppchile.org/feed/",
+  "buscado": "2026-12-15"
  }
 }
