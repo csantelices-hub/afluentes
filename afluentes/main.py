@@ -66,8 +66,12 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> di
     datos["agenda"]["series"] = agenda.series(fecha)
     datos["actores"] = actores.semana(arts, previos)
     datos["kpis"] = {
-        "narrativas": len(todas),
-        "narrativas_previas": (previo.get("kpis") or {}).get("narrativas"),
+        # Grupos con al menos 5 fuentes distintas (antes se contaban todos los grupos de 3 o más, y con la
+        # agrupación por tema esa cifra dejó de ser comparable: la versión 2 no se compara con la 1).
+        "narrativas": sum(1 for n in todas if len({a["fuente"] for a in n["articulos"]}) >= 5),
+        "narrativas_def": 2,
+        "narrativas_previas": (previo.get("kpis") or {}).get("narrativas")
+        if (previo.get("kpis") or {}).get("narrativas_def") == 2 else None,
         "trascendieron": sum(1 for r in narr if r["cuadrante"] == "trascendio"),
         "nuevas_creciendo": sum(1 for r in narr if r["nueva"] and r["n_nichos"] >= 2),
         "nichos": len(datos["nichos"]),

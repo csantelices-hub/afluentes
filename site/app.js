@@ -77,9 +77,9 @@
 
   function pintarKpis() {
     const k = S.datos.kpis, d = S.datos;
-    const dif = k.narrativas_previas == null ? "primera semana con datos" : `${k.narrativas - k.narrativas_previas >= 0 ? "+" : ""}${k.narrativas - k.narrativas_previas} respecto de la semana anterior`;
+    const dif = k.narrativas_previas == null ? "sin comparación todavía" : `${k.narrativas - k.narrativas_previas >= 0 ? "+" : ""}${k.narrativas - k.narrativas_previas} respecto de la semana anterior`;
     $("kpis").innerHTML = `
-      <div class="kpi"><div class="small muted">Narrativas detectadas${tip("Grupos de titulares sobre un mismo tema que mencionan al menos 3 fuentes distintas. Se muestran las " + d.narrativas.length + " más grandes.")}</div><div class="num">${num(k.narrativas)}</div><div class="xs muted">${esc(dif)}</div></div>
+      <div class="kpi"><div class="small muted">Narrativas detectadas${tip("Grupos de titulares sobre una misma noticia o debate, publicados por al menos 5 fuentes distintas. Se muestran las " + d.narrativas.length + " más grandes, ya revisadas por la IA.")}</div><div class="num">${num(k.narrativas)}</div><div class="xs muted">${esc(dif)}</div></div>
       <div class="kpi dest"><div class="small" style="color:var(--blue2);font-weight:600">Trascendieron</div><div class="num" style="color:var(--blue2)">${num(k.trascendieron)}</div><div class="xs muted">cruzaron ${d.ajustes.trasciende.min_nichos} o más nichos y subieron en búsquedas</div></div>
       <div class="kpi"><div class="small muted">Temas nuevos creciendo</div><div class="num" style="color:var(--warn)">${num(k.nuevas_creciendo)}</div><div class="xs muted">no estaban la semana anterior y ya cruzan 2 o más nichos</div></div>
       <div class="kpi"><div class="small muted">Fuentes analizadas</div><div class="num">${num(k.fuentes_activas)}<span style="font-size:18px" class="muted"> de ${num(k.fuentes)}</span></div><div class="xs muted">${num(k.titulares)} titulares en ${num(k.nichos)} nichos esta semana</div></div>`;

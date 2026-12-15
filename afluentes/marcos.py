@@ -130,9 +130,11 @@ def fusionar(narrativas: list[dict], maximo: int = 30) -> list[dict]:
     lista = "\n".join(f"{i}: " + " / ".join(a["titulo"] for a in n["articulos"][:3]) for i, n in enumerate(cand))
     prompt = ("Cada línea es un grupo de titulares chilenos de esta semana (número: ejemplos). Algunos grupos son el "
               "mismo tema o noticia. Responde solo con JSON: una lista de listas con los números que deben unirse, "
-              "por ejemplo [[0, 4], [2, 7, 9]]. No incluyas grupos que quedan solos.\n\n" + lista)
+              "por ejemplo [[0, 4], [2, 7, 9]]. Une solo grupos sobre la misma noticia o hecho concreto, no por "
+              "compartir área (dos noticias distintas de fútbol no se unen). No incluyas grupos que quedan solos ni "
+              "expliques nada.\n\n" + lista)
     try:
-        texto = preguntar_claude("fusion", prompt, 400, cliente)
+        texto = preguntar_claude("fusion", prompt, 1000, cliente)
         uniones = json.loads(texto[texto.find("["): texto.rfind("]") + 1])
     except Exception as exc:
         log.warning("Claude no pudo juntar grupos: %s", exc)
