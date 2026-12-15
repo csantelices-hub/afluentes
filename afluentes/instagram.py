@@ -127,7 +127,8 @@ def referentes(dias: int = 2, g: Graph | None = None) -> dict:
             break
         cuenta = f["instagram"]
         ultima = canal(f).get("revisado") or ""
-        desde = max(ultima, (hoy() - dt.timedelta(days=10)).isoformat()) if ultima else (hoy() - dt.timedelta(days=dias)).isoformat()
+        # Primera vez (o sin datos todavía): 10 días hacia atrás, para no perder cuentas que publican poco.
+        desde = max(ultima, (hoy() - dt.timedelta(days=10)).isoformat()) if ultima else (hoy() - dt.timedelta(days=10)).isoformat()
         limite = min(desde, (hoy() - dt.timedelta(days=dias)).isoformat())
         usadas += 1
         try:

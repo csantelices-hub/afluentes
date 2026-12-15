@@ -594,7 +594,7 @@ nichos:
       - {nombre: El Ciudadano, dominio: elciudadano.com, postura: izquierda}
       - {nombre: Interferencia, dominio: interferencia.cl, postura: izquierda}
       - {nombre: Revista Rosa, dominio: revistarosa.cl, postura: izquierda}
-      - {nombre: Radio Nuevo Mundo, dominio: rnm.cl, rss: 'https://cimasalud.cl/feed/', postura: izquierda}
+      - {nombre: Radio Nuevo Mundo, dominio: rnm.cl, postura: izquierda}
       - {nombre: Resumen Chile, dominio: resumen.cl, instagram: resumen.cl, postura: izquierda}
       - {nombre: CUT Central Unitaria de Trabajadores, dominio: cut.cl, postura: izquierda}
       - {nombre: ANEF, dominio: anef.cl, postura: izquierda}

@@ -127,7 +127,7 @@ def podar(dias: int) -> None:
             ruta.unlink()
 
 
-def rss_propio(url: str, dias: int = 2) -> list[dict]:
+def rss_propio(url: str, dias: int = 7) -> list[dict]:
     limite = (hoy() - dt.timedelta(days=dias)).isoformat()
     return [{"titulo": e.get("title", "").strip(), "enlace": e.get("link", ""), "fecha": _fecha(e)}
             for e in _feed(url).entries if e.get("title") and _fecha(e) >= limite]
@@ -158,10 +158,29 @@ def canal_youtube(handle: str) -> str:
     return m.group(1)
 
 
-def youtube(handle: str, dias: int = 2) -> list[dict]:
+def youtube(handle: str, dias: int = 7) -> list[dict]:
+    """Últimos videos del canal. El feed de YouTube a veces responde 503 o 404 a las IP de GitHub:
+    se reintenta con pausa y, si sigue fallando, se prueba el feed de la lista «subidas» (UU...) del canal."""
     limite = (hoy() - dt.timedelta(days=dias)).isoformat()
+    cid = canal_youtube(handle)
+    urls = [URL_YT.format(cid=cid), "https://www.youtube.com/feeds/videos.xml?playlist_id=UU" + cid[2:]]
+    feed, ultimo_error = None, None
+    for url in urls:
+        for pausa in (0, 4, 10):
+            time.sleep(pausa)
+            try:
+                feed = _feed(url)
+                break
+            except requests.HTTPError as exc:
+                ultimo_error = exc
+                if exc.response is not None and exc.response.status_code not in (404, 429, 500, 502, 503):
+                    raise
+        if feed is not None:
+            break
+    if feed is None:
+        raise ultimo_error
     salida = []
-    for e in _feed(URL_YT.format(cid=canal_youtube(handle))).entries:
+    for e in feed.entries:
         if _fecha(e) < limite:
             continue
         vistas = (e.get("media_statistics") or {}).get("views")
@@ -211,14 +230,14 @@ def anotar_salud(salud: dict, f: dict, nid: str, canal: str, n: int | None, erro
 HILOS = 8  # feeds de sitios distintos: se pueden pedir a la vez sin arriesgar bloqueos
 
 
-def _en_paralelo(fn, tareas: list) -> list:
+def _en_paralelo(fn, tareas: list, hilos: int | None = None) -> list:
     """Aplica fn a cada tarea con varios hilos; devuelve (resultado, error) en el mismo orden."""
     def uno(t):
         try:
             return fn(t), None
         except Exception as exc:
             return None, f"{type(exc).__name__}: {exc}"[:200]
-    with ThreadPoolExecutor(max_workers=HILOS) as ex:
+    with ThreadPoolExecutor(max_workers=hilos or HILOS) as ex:
         return list(ex.map(uno, tareas))
 
 
@@ -232,7 +251,7 @@ def recolectar(dias: int = 2) -> dict:
     # 1. RSS propios, en paralelo
     resultados: dict[str, tuple[list[dict], str, str | None]] = {}
     con_rss = [(nid, f) for nid, f in fuentes if f.get("rss")]
-    for (nid, f), (items, error) in zip(con_rss, _en_paralelo(lambda x: rss_propio(x[1]["rss"], dias), con_rss)):
+    for (nid, f), (items, error) in zip(con_rss, _en_paralelo(lambda x: rss_propio(x[1]["rss"], max(dias, 7)), con_rss)):
         resultados[f["nombre"]] = (items or [], "rss", error)
     log.info("RSS: %s feeds en %.0f s", len(con_rss), time.time() - t0)
 
@@ -291,10 +310,11 @@ def recolectar(dias: int = 2) -> dict:
                 caidas.append({"fuente": f["nombre"], "nicho": nid, "canal": "web", "motivo": "error" if error else "sin titulares"})
             todo += con_fuente(items, nid, f, via)
 
-    # 4. YouTube, en paralelo
+    # 4. YouTube: de a dos a la vez (más en paralelo y YouTube responde 503). Se piden 7 días:
+    # lo repetido no se guarda dos veces, y así un día con fallas no deja huecos.
     t3 = time.time()
     con_yt = [(nid, f) for nid, f in fuentes if f.get("youtube")]
-    for (nid, f), (items, error) in zip(con_yt, _en_paralelo(lambda x: youtube(x[1]["youtube"], dias), con_yt)):
+    for (nid, f), (items, error) in zip(con_yt, _en_paralelo(lambda x: youtube(x[1]["youtube"], max(dias, 7)), con_yt, hilos=2)):
         if error:
             caidas.append({"fuente": f["nombre"], "nicho": nid, "canal": "youtube", "motivo": "error"})
         anotar_salud(salud, f, nid, "youtube", len(items or []), error)
