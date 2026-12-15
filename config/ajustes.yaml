@@ -83,6 +83,7 @@ dias_guardados: 120             # días de publicaciones que se guardan en data/
 umbral_fusion: 0.85
 
 # Temas de agenda (config/agenda.yaml): con clave de Claude se clasifican con IA,
-# en lotes. Tope por corrida para cuidar los créditos (60 x 80 = 4.800 publicaciones).
+# en lotes. Tope por corrida para cuidar los créditos (150 x 80 = 12.000 publicaciones;
+# los primeros días pone al día lo ya guardado, después se clasifica solo lo nuevo, unas 3.000 al día).
 agenda_lote_ia: 80
-agenda_max_lotes_ia: 60
+agenda_max_lotes_ia: 150
