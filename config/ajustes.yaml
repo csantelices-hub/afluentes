@@ -13,6 +13,12 @@ min_fuentes_por_nicho: 2
 # Con canastas grandes, 2 fuentes es muy fácil: también se exige esta proporción
 # de las fuentes del nicho que publicaron en la semana (0.06 = 6 %, o sea 3 de 50).
 min_proporcion_nicho: 0.06
+# Los medios políticos publican de todo: con 2 o 3 fuentes, casi cualquier noticia
+# "llegaba" a la derecha y a la izquierda. En esos nichos se exige el 15 %
+# de sus fuentes activas (unas 3 de 20 o 5 de 30).
+proporcion_por_nicho:
+  derecha: 0.15
+  izquierda: 0.15
 
 # Umbrales del cuadrante "Trascendió".
 trasciende:
@@ -76,3 +82,8 @@ instagram_consultas_por_corrida: 80   # Meta deja ~90 por hora a esta cuenta; do
 dias_guardados: 120             # días de publicaciones que se guardan en data/
 # Segunda pasada: junta grupos que son la misma noticia contada con otras palabras.
 umbral_fusion: 0.85
+
+# Temas de agenda (config/agenda.yaml): con clave de Claude se clasifican con IA,
+# en lotes. Tope por corrida para cuidar los créditos (60 x 80 = 4.800 publicaciones).
+agenda_lote_ia: 80
+agenda_max_lotes_ia: 60

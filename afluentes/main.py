@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import argparse
 
-from . import construir_sitio, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, tendencias
+from . import agenda, construir_sitio, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, tendencias
 from .comun import DATOS, ajustes, articulos_recientes, hoy, leer_json, log, temas_fijos
 
 
@@ -34,8 +34,13 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> di
     estado_trends = leer_json(DATOS / "estado" / "tendencias.json", {}) if con_red else {}
 
     arts = articulos_recientes(cfg["ventana_dias"], fecha)
+    previos = articulos_recientes(cfg["ventana_dias"], fecha.fromordinal(fecha.toordinal() - cfg["ventana_dias"]))
+    agenda.clasificar(arts + previos)
+    agenda.clasificar([a for n in top for a in n["articulos"]], con_ia=False)  # mismas publicaciones: sale de la caché
     minimos = metricas.minimos_por_nicho(arts, cfg)
     narr = metricas.calcular_narrativas(top, trends, cfg, minimos)
+    for r in narr:
+        r["tema"] = agenda.tema_de(r["_arts"])
     total_fuentes = sum(1 for _ in recolectar_medios.todas_las_fuentes())
     previo = leer_json(DATOS / "historial" / f"{fecha.fromordinal(fecha.toordinal() - 7).isoformat()}.json", {})
 
@@ -49,6 +54,7 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> di
         "cuenta_propia": (metricas.cuenta_propia(leer_json(DATOS / "instagram" / "propia.json"), narr)
                           if cfg.get("cuenta_propia", False) else None),
         "salud_fuentes": recolectar_medios.silenciosas(7),
+        "agenda": agenda.calcular(arts, previos, minimos),
     }
     datos["kpis"] = {
         "narrativas": len(todas),
@@ -62,6 +68,9 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> di
         "minimos_nicho": minimos,
     }
     datos["avisos"] = construir_sitio.avisos(estado_fuentes, estado_trends, uso, len(arts), total_fuentes, estado_ig)
+    if datos["agenda"]["por_ia"] < 50:
+        datos["avisos"].append({"tipo": "agenda", "texto": f"Los temas de agenda se asignaron por palabras clave: "
+                                f"{datos['agenda']['otros_pct']:.0f} % de las publicaciones quedó en «otros». Con la clave de Claude baja mucho."})
     datos["lectura"] = lectura.escribir(datos, forzar=forzar_lectura)
     salida = construir_sitio.construir(datos)
     log.info("Listo: %s narrativas (%s trascendieron)", len(narr), datos["kpis"]["trascendieron"])

@@ -1,0 +1,172 @@
+"""Temas de agenda: de qué habla cada nicho y cómo se reparte entre derecha e izquierda.
+
+Cada publicación recibe un tema de config/agenda.yaml. Con la clave de la API
+de Claude se clasifica con IA, en lotes y una sola vez por publicación (queda
+guardado en data/agenda/); sin clave, por palabras clave.
+
+Para cada tema se calcula:
+- su peso en cada nicho: qué parte de lo que publicó el nicho en la semana es de ese tema;
+- el cambio respecto de la semana anterior;
+- la inclinación política: si pesa más en la derecha o en la izquierda digital
+  (−1 = solo izquierda, +1 = solo derecha, 0 = igual en ambas);
+- titulares de ejemplo de cada lado, para comparar cómo lo cuenta cada uno.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import os
+import re
+from collections import Counter, defaultdict
+
+from .comun import DATOS, ajustes, escribir_json, leer_json, leer_yaml, log, normalizar
+
+OTROS = "otros"
+
+
+def temas() -> list[dict]:
+    return leer_yaml("agenda.yaml")["temas"]
+
+
+def nombres() -> dict[str, str]:
+    return {t["id"]: t["nombre"] for t in temas()} | {OTROS: "Otros temas"}
+
+
+_PALABRAS: list[tuple[str, list[str]]] | None = None
+
+
+def por_palabras(titulo: str) -> str:
+    """El tema con más palabras clave presentes en el titular; 'otros' si ninguna."""
+    global _PALABRAS
+    if _PALABRAS is None:
+        _PALABRAS = [(t["id"], [f" {normalizar(p)} " for p in t["palabras"]]) for t in temas()]
+    texto = " " + re.sub(r"[^a-z0-9ñ ]", " ", normalizar(titulo)) + " "
+    mejor, puntos = OTROS, 0
+    for tid, palabras in _PALABRAS:
+        n = sum(1 for p in palabras if p in texto)
+        if n > puntos:
+            mejor, puntos = tid, n
+    return mejor
+
+
+def _clave(a: dict) -> str:
+    return a.get("enlace") or f"{a['fuente']}|{a['titulo']}"
+
+
+def _ruta_cache(fecha: str):
+    return DATOS / "agenda" / f"{fecha}.json"
+
+
+def _con_claude(lote: list[dict]) -> list[str]:
+    import anthropic
+    ids = {t["id"]: t["nombre"] for t in temas()}
+    lista = "\n".join(f"{i}. {a['titulo'][:200]}" for i, a in enumerate(lote))
+    prompt = ("Clasifica cada titular chileno en UN tema de agenda. Temas: "
+              f"{json.dumps(ids, ensure_ascii=False)}. Usa \"{OTROS}\" si no calza en ninguno.\n\n{lista}\n\n"
+              "Responde solo con un objeto JSON {\"número\": \"id_del_tema\"} para todos los titulares.")
+    r = anthropic.Anthropic().messages.create(model=ajustes()["modelo_ia"], max_tokens=40 * len(lote) + 100,
+                                              messages=[{"role": "user", "content": prompt}])
+    texto = r.content[0].text
+    res = json.loads(texto[texto.find("{"): texto.rfind("}") + 1])
+    validos = set(ids) | {OTROS}
+    return [res.get(str(i)) if res.get(str(i)) in validos else por_palabras(a["titulo"]) for i, a in enumerate(lote)]
+
+
+def clasificar(arts: list[dict], con_ia: bool = True) -> dict:
+    """Pone a.tema y a.tema_por en cada publicación. Devuelve cuántas se clasificaron con IA, caché y palabras."""
+    cfg = ajustes()
+    caches: dict[str, dict] = {}
+    pendientes = []
+    uso = Counter()
+    for a in arts:
+        c = caches.setdefault(a["fecha"], leer_json(_ruta_cache(a["fecha"]), {}))
+        guardado = c.get(_clave(a))
+        if guardado:
+            a["tema"], a["tema_por"] = guardado, "ia"
+            uso["cache"] += 1
+        else:
+            a["tema"], a["tema_por"] = por_palabras(a["titulo"]), "palabras"
+            pendientes.append(a)
+    if con_ia and os.environ.get("ANTHROPIC_API_KEY") and pendientes:
+        tam, maximo = cfg.get("agenda_lote_ia", 80), cfg.get("agenda_max_lotes_ia", 60)
+        pendientes.sort(key=lambda a: a["fecha"], reverse=True)  # primero lo más reciente
+        for i in range(0, min(len(pendientes), tam * maximo), tam):
+            lote = pendientes[i:i + tam]
+            try:
+                for a, tema in zip(lote, _con_claude(lote)):
+                    a["tema"], a["tema_por"] = tema, "ia"
+                    caches[a["fecha"]][_clave(a)] = tema
+                    uso["ia"] += 1
+            except Exception as exc:
+                log.warning("Claude no clasificó un lote de agenda: %s", exc)
+                break
+        for fecha, c in caches.items():
+            if c:
+                escribir_json(_ruta_cache(fecha), c)
+    uso["palabras"] = sum(1 for a in arts if a["tema_por"] == "palabras")
+    return dict(uso)
+
+
+def _pesos(arts: list[dict]) -> tuple[dict, dict]:
+    """(publicaciones por nicho y tema, total por nicho). Una fuente con nicho secundario suma media publicación a ese nicho."""
+    cuenta, total = defaultdict(Counter), Counter()
+    for a in arts:
+        for nicho, w in ((a["nicho"], 1.0), (a.get("secundario"), 0.5)):
+            if nicho:
+                cuenta[nicho][a.get("tema", OTROS)] += w
+                total[nicho] += w
+    return cuenta, total
+
+
+def _ejemplos(arts: list[dict], nicho: str, tema: str, k: int = 3) -> list[dict]:
+    vistos, salida = set(), []
+    for a in sorted(arts, key=lambda a: a["fecha"], reverse=True):
+        if a["nicho"] == nicho and a.get("tema") == tema and a["fuente"] not in vistos:
+            vistos.add(a["fuente"])
+            salida.append({"titulo": a["titulo"], "enlace": a["enlace"], "fuente": a["fuente"], "fecha": a["fecha"]})
+            if len(salida) == k:
+                break
+    return salida
+
+
+def calcular(arts: list[dict], previos: list[dict], minimos: dict | None = None) -> dict:
+    """Resumen de agenda de la semana para el dashboard."""
+    cuenta, total = _pesos(arts)
+    cuenta_p, total_p = _pesos(previos)
+    minimos = minimos or {}
+    filas = []
+    for t in temas() + [{"id": OTROS, "nombre": "Otros temas"}]:
+        tid = t["id"]
+        peso = {n: round(100 * cuenta[n][tid] / total[n], 1) for n in total if total[n]}
+        peso_p = {n: round(100 * cuenta_p[n][tid] / total_p[n], 1) for n in total_p if total_p[n]}
+        fuentes_por_nicho = defaultdict(set)
+        for a in arts:
+            if a.get("tema") == tid:
+                fuentes_por_nicho[a["nicho"]].add(a["fuente"])
+        alcanzados = sorted(n for n, fs in fuentes_por_nicho.items() if len(fs) >= minimos.get(n, 2))
+        der, izq = peso.get("derecha", 0), peso.get("izquierda", 0)
+        inclinacion = round((der - izq) / (der + izq), 2) if der + izq >= 1 else None
+        total_tema = sum(1 for a in arts if a.get("tema") == tid)
+        total_tema_p = sum(1 for a in previos if a.get("tema") == tid)
+        filas.append({
+            "id": tid, "nombre": t["nombre"], "publicaciones": total_tema, "publicaciones_previas": total_tema_p,
+            "peso_total": round(100 * total_tema / max(1, len(arts)), 1),
+            "peso_total_previo": round(100 * total_tema_p / max(1, len(previos)), 1) if previos else None,
+            "peso": peso, "peso_previo": peso_p, "nichos": alcanzados, "n_nichos": len(alcanzados),
+            "inclinacion": inclinacion,
+            "ejemplos": {"derecha": _ejemplos(arts, "derecha", tid), "izquierda": _ejemplos(arts, "izquierda", tid),
+                         "ambientalismo": _ejemplos(arts, "ambientalismo", tid, 2)},
+        })
+    filas.sort(key=lambda f: (f["id"] == OTROS, -f["peso_total"]))
+    clasificados_ia = sum(1 for a in arts if a.get("tema_por") == "ia")
+    return {"temas": filas, "por_ia": round(100 * clasificados_ia / max(1, len(arts))),
+            "publicaciones": len(arts), "otros_pct": next((f["peso_total"] for f in filas if f["id"] == OTROS), 0)}
+
+
+def tema_de(arts: list[dict]) -> str:
+    """Tema más frecuente entre las publicaciones de una narrativa (sin contar 'otros' si hay alternativa)."""
+    c = Counter(a.get("tema", OTROS) for a in arts)
+    for tema, _ in c.most_common():
+        if tema != OTROS:
+            return tema
+    return OTROS

@@ -46,7 +46,8 @@ def minimos_por_nicho(arts: list[dict], cfg: dict) -> dict[str, float]:
     for fuente, nicho in {(a["fuente"], a["nicho"]) for a in arts}:
         activas[nicho] += 1
     prop = cfg.get("min_proporcion_nicho", 0)
-    return {n: max(cfg["min_fuentes_por_nicho"], math.ceil(prop * c)) for n, c in activas.items()}
+    propias = cfg.get("proporcion_por_nicho") or {}
+    return {n: max(cfg["min_fuentes_por_nicho"], math.ceil(propias.get(n, prop) * c)) for n, c in activas.items()}
 
 
 def confianza(n_fuentes: int, cfg: dict) -> str:

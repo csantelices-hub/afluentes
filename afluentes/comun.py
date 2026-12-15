@@ -120,6 +120,12 @@ _BASURA = re.compile(r"\.pdf\b|^b[uú]squeda:|results? with digital objects|\bpa
                      r"^se (busca|necesita|requiere)n? |proceso de (selecci[oó]n|admisi[oó]n)|^oferta(s)? (de )?(empleo|trabajo)|"
                      r"llamado a concurso|^concurso p[uú]blico", re.I)
 _CANALES_WEB = ("google", "rss", "gdelt", "sitio")
+# Episodios de programas y guías de transmisión: se repiten con la fecha y no son narrativas
+_DIA = r"(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo|monday|tuesday|wednesday|thursday|friday|saturday|sunday)"
+_MES = r"(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)"
+_PROGRAMA = re.compile(rf"\b{_DIA},?\s+\d{{1,2}}\s+(de\s+)?{_MES}(\s+(de\s+)?\d{{4}})?\.?\s*$|"
+                       rf"[-–|]\s*{_DIA}?\s*\d{{1,2}}\s+de\s+{_MES}(\s+(de\s+)?\d{{4}})?\.?\s*$|"
+                       r"\b\d{2}-\d{2}-\d{4}\b|^(d[oó]nde|c[oó]mo) ver\b|\bhor[oó]scopo\b|resultados? (del )?(kino|loto)\b", re.I)
 
 
 def _sin_sufijo(titulo: str, fuente: str = "", dominio: str = "") -> str:
@@ -141,9 +147,11 @@ def _sin_sufijo(titulo: str, fuente: str = "", dominio: str = "") -> str:
 
 def es_ruido(a: dict) -> str | None:
     """Motivo si el «titular» no es una noticia (ficha de producto, menú, portada de sección, PDF), o None."""
+    titulo = (a.get("titulo") or "").strip()
+    if _PROGRAMA.search(titulo):
+        return "programa"
     if a.get("canal") not in _CANALES_WEB:
         return None
-    titulo = (a.get("titulo") or "").strip()
     if titulo[:1] in "-–|":  # Google no encontró titular: solo queda el nombre del sitio
         return "vacío"
     base = _sin_sufijo(titulo, a.get("fuente", ""), a.get("dominio") or "")

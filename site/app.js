@@ -10,7 +10,7 @@
   const EXT = '<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M14 4h6v6"/><path d="M10 14 20 4"/><path d="M20 14v6H4V4h6"/></svg>';
   const WARN = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><path d="M12 3 2 21h20L12 3z"/><path d="M12 10v5"/><path d="M12 18h.01"/></svg>';
 
-  const S = { datos: null, sel: null, nicho: null, territorio: "", avisoCerrado: false };
+  const S = { datos: null, sel: null, nicho: null, tema: null, territorio: "", avisoCerrado: false };
   const $ = (id) => document.getElementById(id);
 
   // Todo texto que viene de los datos (titulares, nombres) pasa por aquí antes de ir al HTML.
@@ -59,7 +59,7 @@
     $("actualizado").textContent = fechaLarga(d.generado);
     document.querySelectorAll(".js-minn").forEach((e) => (e.textContent = d.ajustes.trasciende.min_nichos));
     document.querySelectorAll(".js-minb").forEach((e) => (e.textContent = d.ajustes.trasciende.min_busquedas));
-    pintarAvisos(); pintarKpis(); pintarLectura(); pintarMatriz(); pintarTabla(); pintarDetalle(); pintarTemas(); pintarNichos(); pintarBrechas(); pintarCuenta(); pintarSalud();
+    pintarAvisos(); pintarKpis(); pintarLectura(); pintarAgenda(); pintarMatriz(); pintarTabla(); pintarDetalle(); pintarTemas(); pintarNichos(); pintarBrechas(); pintarCuenta(); pintarSalud();
   }
 
   function elegir(id, ir) {
@@ -181,7 +181,7 @@
     const tits = (n.titulares || []).map((t) => `<li><a class="ext" href="${url(t.enlace)}" target="_blank" rel="noopener noreferrer">${esc(t.titulo)}${EXT}</a> <span class="muted">· ${esc(t.fuente)} (${esc(nNicho(t.nicho))})</span></li>`).join("");
     $("detalle").innerHTML = `
       <div class="det-cab"><div style="display:flex;flex-direction:column;gap:4px"><div class="sobre">Detalle de la narrativa</div><h2 style="font-size:26px">${esc(n.nombre)}</h2>
-        <p class="small muted" style="margin:0">${n.resumen ? esc(n.resumen) + " · " : ""}Marco: ${esc(nMarco(n.marco))} · ${CUAD[n.cuadrante]} · búsqueda en Google: «${esc(n.busqueda || "—")}»</p></div>
+        <p class="small muted" style="margin:0">${n.resumen ? esc(n.resumen) + " · " : ""}${n.tema && n.tema !== "otros" ? "Tema: " + esc(((S.datos.agenda || {}).temas || []).find((t) => t.id === n.tema)?.nombre || n.tema) + " · " : ""}Marco: ${esc(nMarco(n.marco))} · ${CUAD[n.cuadrante]} · búsqueda en Google: «${esc(n.busqueda || "—")}»</p></div>
         <label class="campo">Narrativa <select id="selnar">${S.datos.narrativas.map((x) => `<option value="${esc(x.id)}"${x.id === n.id ? " selected" : ""}>${esc(corto(x.nombre))}</option>`).join("")}</select></label></div>
       <div class="det-cuerpo">
         <div style="display:flex;flex-direction:column;gap:8px;flex:none"><div style="font-weight:600">Búsquedas por región${tip("Índice de Google Trends por región en los últimos 7 días, de 0 a 100: 100 es la región donde el tema pesó más dentro de lo que se busca. No es la cantidad de búsquedas ni depende de la población.")}</div>
@@ -249,6 +249,50 @@
     if (!ks.length) return '<span class="xs muted">Sin datos</span>';
     return `<div style="display:flex;height:28px;border-radius:8px;overflow:hidden;font-size:12px;font-weight:600">${ks.map((k, i) => obj[k] >= 1 ? `<span title="${esc(k)}: ${obj[k]}%" style="width:${obj[k]}%;background:${colores[i % colores.length]};color:${i < 3 ? "#fff" : "#15202B"};display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap">${obj[k] >= 8 ? esc(k) : ""}</span>` : "").join("")}</div>
       <div class="xs muted" style="display:flex;flex-wrap:wrap;gap:4px 12px">${ks.map((k) => `<span>${esc(k)}: ${obj[k]}%</span>`).join("")}</div>`;
+  }
+
+  function pintarAgenda() {
+    const ag = S.datos.agenda;
+    if (!ag || !ag.temas) { $("agenda").style.display = "none"; return; }
+    $("agenda").style.display = "";
+    const filas = ag.temas.filter((t) => t.id !== "otros");
+    if (!filas.find((t) => t.id === S.tema)) S.tema = (filas.find((t) => t.id === "medio_ambiente") || filas[0] || {}).id;
+    const pct = (v) => (v == null ? "—" : `${Number(v).toLocaleString("es-CL", { maximumFractionDigits: 1 })} %`);
+    const delta = (t) => {
+      if (t.peso_total_previo == null) return "";
+      const d = t.peso_total - t.peso_total_previo;
+      if (Math.abs(d) < 0.3) return ' <span class="xs muted">=</span>';
+      return ` <span class="xs" style="color:${d > 0 ? "var(--blue2)" : "var(--warn)"}">${d > 0 ? "▲" : "▼"} ${Math.abs(d).toFixed(1)}</span>`;
+    };
+    const barra = (v) => (v == null ? '<span class="xs muted">poco dato</span>' :
+      `<span class="incl" role="img" aria-label="Inclinación ${v}"><i style="left:${(v + 1) * 50}%"></i></span>`);
+    const tabla = filas.map((t) => `<tr class="fila-tema${t.id === S.tema ? " sel" : ""}" data-t="${esc(t.id)}" tabindex="0">
+        <td style="font-weight:600">${esc(t.nombre)}</td><td>${pct(t.peso_total)}${delta(t)}</td>
+        <td>${pct(t.peso.derecha)}</td><td>${pct(t.peso.izquierda)}</td><td>${pct(t.peso.ambientalismo)}</td>
+        <td>${barra(t.inclinacion)}</td><td>${t.n_nichos}</td></tr>`).join("");
+    const t = filas.find((x) => x.id === S.tema);
+    const lista = (xs) => (xs && xs.length ? `<ul>${xs.map((a) => `<li><a class="ext" href="${url(a.enlace)}" target="_blank" rel="noopener noreferrer">${esc(a.titulo)}${EXT}</a> <span class="muted">· ${esc(a.fuente)}</span></li>`).join("")}</ul>` : '<span class="xs muted">Sin publicaciones de este tema esta semana.</span>');
+    const nichosOrden = t ? Object.entries(t.peso).sort((a, b) => b[1] - a[1]) : [];
+    const max = Math.max(1, ...nichosOrden.map(([, v]) => v));
+    const otros = ag.otros_pct || 0;
+    $("agenda").innerHTML = `
+      <div class="fila"><h2>Agenda por nicho${tip("Qué parte de lo que publicó cada nicho esta semana trata de cada tema. La inclinación compara derecha e izquierda digital: a la izquierda de la raya, el tema pesa más en la izquierda; a la derecha, más en la derecha. Mide agenda, no posturas.")}</h2>
+        <span class="small muted">${ag.por_ia >= 50 ? "Temas asignados con IA" : "Temas asignados por palabras clave"} · ${pct(otros)} en «otros»</span></div>
+      <div class="tabla"><table style="min-width:760px"><thead><tr><th>Tema</th><th>Peso total<br><span class="sub">vs. semana anterior</span></th><th>Derecha</th><th>Izquierda</th><th>Ambientalismo</th>
+        <th>Inclinación<br><span class="sub">izq. ← → der.</span></th><th>Nichos${tip("En cuántos nichos el tema aparece en suficientes fuentes distintas.")}</th></tr></thead><tbody>${tabla}</tbody></table></div>
+      ${t ? `<div style="display:flex;flex-direction:column;gap:12px;border-top:1px solid var(--line);padding-top:16px">
+        <div class="sobre">Cómo se cuenta: ${esc(t.nombre)}</div>
+        <div class="lados">
+          <div class="lado"><h3>Derecha digital · ${pct(t.peso.derecha)}</h3>${lista(t.ejemplos.derecha)}</div>
+          <div class="lado"><h3>Izquierda digital · ${pct(t.peso.izquierda)}</h3>${lista(t.ejemplos.izquierda)}</div>
+          <div class="lado"><h3>Ambientalismo · ${pct(t.peso.ambientalismo)}</h3>${lista(t.ejemplos.ambientalismo)}</div>
+        </div>
+        <details class="analisis"><summary>Peso del tema en los 15 nichos</summary><div class="barras" style="margin-top:10px">${nichosOrden.map(([n, v]) => `<span>${esc(nNicho(n))}</span><span class="b" style="width:${(100 * v) / max}%;background:${color(n)}"></span><span>${pct(v)}</span>`).join("")}</div></details>
+      </div>` : ""}`;
+    $("agenda").querySelectorAll("tr[data-t]").forEach((tr) => {
+      const ir = () => { S.tema = tr.dataset.t; pintarAgenda(); };
+      tr.onclick = ir; tr.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ir(); } };
+    });
   }
 
   function pintarCuenta() {

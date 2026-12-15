@@ -23,9 +23,48 @@ def _nombre_marco(mid: str) -> str:
     return next((m["nombre"] for m in marcos() if m["id"] == mid), mid or "sin marco")
 
 
+def _agenda_resumen(datos: dict, k: int = 10) -> list[dict]:
+    filas = [t for t in ((datos.get("agenda") or {}).get("temas") or []) if t["id"] != "otros"][:k]
+    return [{"tema": t["nombre"], "peso_total_pct": t["peso_total"], "peso_semana_anterior_pct": t["peso_total_previo"],
+             "pct_en_derecha": t["peso"].get("derecha", 0), "pct_en_izquierda": t["peso"].get("izquierda", 0),
+             "pct_en_ambientalismo": t["peso"].get("ambientalismo", 0), "inclinacion": t["inclinacion"],
+             "nichos": len(t["nichos"])} for t in filas]
+
+
+def _agenda_puntos(datos: dict) -> tuple[list[str], list[dict]]:
+    filas = [t for t in ((datos.get("agenda") or {}).get("temas") or []) if t["id"] != "otros"]
+    if not filas:
+        return [], []
+    puntos, analisis = [], []
+    top = filas[0]
+    txt = f'En la agenda pesó más {top["nombre"].lower()} ({top["peso_total"]:.0f} % de lo publicado'
+    if top.get("peso_total_previo") is not None:
+        d = top["peso_total"] - top["peso_total_previo"]
+        txt += f', {"+" if d >= 0 else ""}{d:.1f} puntos vs. la semana anterior'
+    puntos.append(txt + ").")
+    con_dato = [t for t in filas if t["inclinacion"] is not None and t["peso"].get("derecha", 0) + t["peso"].get("izquierda", 0) >= 3]
+    der = [t["nombre"].lower() for t in sorted(con_dato, key=lambda t: -t["inclinacion"]) if t["inclinacion"] >= 0.4][:3]
+    izq = [t["nombre"].lower() for t in sorted(con_dato, key=lambda t: t["inclinacion"]) if t["inclinacion"] <= -0.4][:3]
+    if der or izq:
+        partes = []
+        if der:
+            partes.append("en la derecha digital pesaron más " + ", ".join(der))
+        if izq:
+            partes.append("en la izquierda digital, " + ", ".join(izq))
+        analisis.append({"titulo": "Derecha e izquierda", "texto": "Comparando lo que publica cada lado, " + "; ".join(partes) + "."})
+    amb = next((t for t in filas if t["id"] == "medio_ambiente"), None)
+    if amb:
+        fuera = sorted(((n, v) for n, v in amb["peso"].items() if n != "ambientalismo"), key=lambda kv: -kv[1])[:3]
+        if fuera:
+            analisis.append({"titulo": "El medio ambiente fuera de la burbuja",
+                             "texto": "Fuera del ambientalismo, el tema pesó más en " +
+                                      ", ".join(f"{_nombre_nicho(n)} ({v:.1f} %)" for n, v in fuera) + "."})
+    return puntos, analisis
+
+
 def plantilla(datos: dict) -> dict:
     narr, temas = datos["narrativas"], datos["temas_fijos"]
-    puntos, analisis = [], []
+    puntos, analisis = _agenda_puntos(datos)
     if narr:
         top = max(narr, key=lambda r: (r["n_nichos"], r["busquedas"] or 0))
         nn = ", ".join(_nombre_nicho(n) for n in top["nichos"][:3])
@@ -70,6 +109,7 @@ def con_claude(datos: dict) -> dict:
                        for r in datos["narrativas"]],
         "temas_fijos": [{k: t[k] for k in ("nombre", "indice", "anterior", "nichos", "titulares")} for t in datos["temas_fijos"]],
         "brechas": datos["brechas"], "avisos": datos.get("avisos", []),
+        "agenda": _agenda_resumen(datos),
         "cuenta_propia_top": [{k: p[k] for k in ("texto", "interacciones", "tema", "narrativa")}
                               for p in ((datos.get("cuenta_propia") or {}).get("posts") or [])[:3]],
         "nombres_nichos": {k: v["nombre"] for k, v in nichos().items()},
@@ -82,7 +122,8 @@ def con_claude(datos: dict) -> dict:
         "recomendar, sin inventar cifras y sin nombrar personas privadas. Usa los nombres de nichos y marcos, no sus ids.\n\n"
         f"{json.dumps(resumen, ensure_ascii=False)}\n\n"
         "Responde solo con un objeto JSON: {\"puntos\": [3 a 5 frases breves], \"analisis\": [{\"titulo\": ..., "
-        "\"texto\": ...}] con 3 o 4 párrafos cortos sobre recorrido entre nichos, cómo lo contaron derecha e izquierda "
+        "\"texto\": ...}] con 3 o 4 párrafos cortos sobre qué temas de agenda pesaron más y cómo cambiaron, qué temas pesan más "
+        "en la derecha y cuáles en la izquierda (la inclinación va de -1, solo izquierda, a +1, solo derecha), recorrido entre nichos, cómo lo contaron derecha e izquierda "
         "si aparece, regiones, cómo le fue a nuestra cuenta de Instagram si hay datos, y datos a mirar con cautela}."
     )
     r = anthropic.Anthropic().messages.create(model=ajustes()["modelo_ia"], max_tokens=1500,
@@ -101,7 +142,9 @@ def escribir(datos: dict, forzar: bool = False) -> dict:
     semana = f"{d.isocalendar().year}-S{d.isocalendar().week:02d}"
     ruta = DATOS / "lecturas" / f"{semana}.json"
     previa = leer_json(ruta)
-    if previa and not forzar and d.weekday() != 0:
+    # La versión con IA se escribe los lunes (cuida créditos); la de plantilla se rehace cada día
+    # para que no contradiga los números del día.
+    if previa and not forzar and d.weekday() != 0 and previa.get("por") == "ia":
         return previa
     lectura = None
     if os.environ.get("ANTHROPIC_API_KEY"):

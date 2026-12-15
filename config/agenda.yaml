@@ -1,0 +1,93 @@
+# Temas de agenda: categorías fijas para comparar de qué habla cada nicho.
+#
+# Cada publicación se asigna a un solo tema (el que más coincide). Con la
+# clave de la API de Claude se clasifica con IA; sin ella, por estas
+# palabras (se buscan como palabras o frases completas, sin tildes ni
+# mayúsculas). Si nada coincide, queda en "otros".
+#
+# Se pueden agregar palabras o temas; cambiar los `id` corta la serie histórica.
+
+temas:
+  - id: seguridad
+    nombre: Seguridad y delincuencia
+    palabras: [delincuencia, delito, delitos, crimen, crimen organizado, homicidio, homicidios, asesinato, balacera, baleado,
+               narcotrafico, narco, portonazo, encerrona, robo, robos, asalto, secuestro, extorsion, carabineros, carabinero,
+               pdi, carcel, carceles, gendarmeria, tren de aragua, seguridad publica, estado de excepcion, detenido, detenidos]
+  - id: economia
+    nombre: Economía y costo de vida
+    palabras: [inflacion, ipc, costo de la vida, precios, alza de precios, sueldo minimo, salario minimo, desempleo, empleo,
+               cesantia, impuestos, tributaria, reforma tributaria, crecimiento economico, pib, imacec, banco central, tasa de interes,
+               dolar, bencina, combustibles, endeudamiento, deudores, presupuesto, gasto fiscal, recaudacion, inversion]
+  - id: medio_ambiente
+    nombre: Medio ambiente y clima
+    palabras: [medio ambiente, medioambiental, ambiental, cambio climatico, crisis climatica, sequia, escasez hidrica, agua potable,
+               incendio forestal, incendios forestales, contaminacion, glaciar, glaciares, humedal, humedales, zona de sacrificio,
+               reciclaje, residuos, basura, emisiones, biodiversidad, conservacion, area protegida, parque nacional, evaluacion ambiental,
+               seia, servicio de evaluacion ambiental, sma, ola de calor, calor extremo, marea roja, salmoneras, plasticos, ley de glaciares, lena, smog]
+  - id: energia_mineria
+    nombre: Energía y minería
+    palabras: [litio, cobre, mineria, minera, mineras, codelco, sqm, enami, hidrogeno verde, energia, energetico, electricidad,
+               tarifa electrica, cuentas de la luz, termoelectrica, carbon, descarbonizacion, solar, eolico, eolica, gas, petroleo,
+               transmision electrica, royalty]
+  - id: salud
+    nombre: Salud
+    palabras: [salud, fonasa, isapre, isapres, hospital, hospitales, listas de espera, vacuna, vacunacion, virus, influenza,
+               pandemia, salud mental, medicos, cesfam, ges, auge, cancer, tuberculosis, farmacos, medicamentos, licencias medicas]
+  - id: educacion
+    nombre: Educación
+    palabras: [educacion, colegio, colegios, liceo, liceos, escuela, escuelas, profesores, docentes, universidad, universidades,
+               paes, cae, gratuidad, mineduc, slep, matricula, estudiantes, apoderados, clases, jardin infantil, junji]
+  - id: trabajo_pensiones
+    nombre: Trabajo y pensiones
+    palabras: [pensiones, pension, afp, pgu, reforma previsional, jubilacion, jubilados, sindicato, sindicatos, huelga, paro,
+               40 horas, trabajadores, trabajadoras, despidos, despido, codigo del trabajo, teletrabajo, cut]
+  - id: vivienda_ciudad
+    nombre: Vivienda, ciudad y transporte
+    palabras: [vivienda, viviendas, campamento, campamentos, arriendo, arriendos, subsidio habitacional, minvu, deficit habitacional,
+               transporte publico, metro, micro, micros, red movilidad, transantiago, transito, autopista, ciclovia, urbanismo,
+               plan regulador, toma de terreno, tomas de terreno, damnificados, reconstruccion]
+  - id: migracion
+    nombre: Migración
+    palabras: [migracion, migrante, migrantes, inmigrante, inmigrantes, inmigracion, expulsion, expulsiones, frontera, fronteras,
+               paso no habilitado, irregulares, regularizacion, refugiados, extranjeros]
+  - id: gobierno_politica
+    nombre: Gobierno y política
+    palabras: [gobierno, presidente, presidenta, la moneda, ministro, ministra, gabinete, subsecretario, congreso, senado, camara de diputados,
+               diputado, diputada, diputados, senador, senadora, senadores, partidos, partido republicano, partido socialista, partido comunista, frente amplio, elecciones, eleccion, encuesta, cadem,
+               aprobacion presidencial, acusacion constitucional, constitucion, alcalde, alcaldesa, gobernador, gobernadora, municipio,
+               oposicion, oficialismo, republicanos, kast]
+  - id: probidad_justicia
+    nombre: Probidad y justicia
+    palabras: [corrupcion, fraude, cohecho, lavado de activos, fiscalia, fiscal, formalizado, formalizacion, formalizan, querella,
+               tribunal, tribunales, corte suprema, corte de apelaciones, juicio, condena, condenado, sumario, contraloria, investigacion penal,
+               malversacion, caso audios, caso convenios, licencias falsas]
+  - id: genero_derechos
+    nombre: Género, diversidad y derechos humanos
+    palabras: [mujeres, genero, feminismo, feminista, femicidio, violencia de genero, aborto, lgbt, lgbtiq, diversidad sexual,
+               identidad de genero, trans, derechos humanos, sitio de memoria, detenidos desaparecidos, dictadura, inclusion, discapacidad]
+  - id: pueblos_indigenas
+    nombre: Pueblos indígenas
+    palabras: [mapuche, indigena, indigenas, pueblos originarios, pueblo originario, conadi, macrozona sur, comunidad indigena,
+               comunidades indigenas, rapa nui, aymara, lickanantay, atacameno, diaguita, kawesqar, selknam, ley indigena,
+               consulta indigena, tierras indigenas]
+  - id: internacional
+    nombre: Internacional
+    palabras: [estados unidos, ee uu, eeuu, trump, argentina, milei, peru, bolivia, venezuela, maduro, china, rusia, ucrania,
+               israel, gaza, palestina, iran, onu, union europea, brasil, lula, mexico, otan, guerra]
+  - id: deporte_espectaculos
+    nombre: Deporte y espectáculos
+    palabras: [futbol, colo colo, colocolo, la u, universidad de chile, universidad catolica, la roja, seleccion chilena,
+               copa chile, campeonato, libertadores, gol, goles, tenis, festival, concierto, conciertos, teleserie, reality, farandula,
+               pelicula, serie, estreno, cantante, show]
+  - id: tecnologia
+    nombre: Tecnología y ciencia
+    palabras: [inteligencia artificial, ia, chatgpt, ciberseguridad, ciberataque, hackeo, internet, redes sociales, tiktok,
+               aplicacion, app, datos personales, ciencia, cientificos, investigacion cientifica, astronomia, observatorio, 5g]
+  - id: animales
+    nombre: Animales y mascotas
+    palabras: [mascota, mascotas, perro, perros, gato, gatos, perrito, gatito, tenencia responsable, maltrato animal, adopcion
+               de mascotas, fauna, rescate animal, veterinario, veterinaria, zoologico]
+  - id: religion
+    nombre: Religión y fe
+    palabras: [iglesia, papa, papa leon, obispo, obispos, arzobispo, sacerdote, evangelico, evangelicos, pastor, comunidades de fe, misa,
+               te deum, catolico, catolicos, religioso, religiosa]
