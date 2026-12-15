@@ -98,32 +98,83 @@ def agrupar(articulos: list[dict], umbral: float = 0.7, min_fuentes: int = 3, fu
                   and len([w for w in articulos[i]["titulo"].split() if any(c.isalnum() for c in w)]) >= 6]
         central = articulos[(frases or orden_sim)[0]]["titulo"]
         firma = hashlib.sha1("|".join(sorted(top[:4])).encode()).hexdigest()[:10]
-        narrativas.append({"id": firma, "palabras": top, "central": central, "centro": centro, "articulos": arts})
+        narrativas.append({"id": firma, "palabras": top, "central": central, "centro": centro, "articulos": arts, "_vec": vec})
     narrativas.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
     return narrativas, vec
 
 
-def semana_anterior(narrativas: list[dict], vec, hasta: dt.date, dias: int, umbral: float = 0.3) -> None:
-    """Agrega a cada narrativa los titulares parecidos de la semana anterior (para la trayectoria)."""
-    previos = articulos_recientes(dias, hasta - dt.timedelta(days=dias))
+def semana_anterior(narrativas: list[dict], previos: list[dict], umbral: float = 0.3) -> None:
+    """Agrega a cada narrativa los titulares parecidos de la semana anterior (para la trayectoria).
+
+    Cada narrativa se compara con su propio vectorizador (el de su tema de agenda)."""
     for n in narrativas:
         n["articulos_previos"] = []
-    if not previos or vec is None or not narrativas:
+    if not previos or not narrativas:
         return
-    Xp = vec.transform([_limpiar(a["titulo"]) for a in previos])
-    C = np.vstack([n["centro"] for n in narrativas])
-    sims = cosine_similarity(Xp, C)
-    for i, fila in enumerate(sims):
-        j = int(fila.argmax())
-        if fila[j] >= umbral:
-            narrativas[j]["articulos_previos"].append(previos[i])
+    por_vec: dict[int, list[dict]] = {}
+    for n in narrativas:
+        por_vec.setdefault(id(n["_vec"]), []).append(n)
+    for grupo in por_vec.values():
+        vec = grupo[0]["_vec"]
+        tema = grupo[0].get("tema")
+        candidatos = [a for a in previos if tema is None or a.get("tema", "otros") == tema]
+        if not candidatos:
+            continue
+        Xp = vec.transform([_limpiar(a["titulo"]) for a in candidatos])
+        C = np.vstack([n["centro"] for n in grupo])
+        sims = cosine_similarity(Xp, C)
+        for i, fila in enumerate(sims):
+            j = int(fila.argmax())
+            if fila[j] >= umbral:
+                grupo[j]["articulos_previos"].append(candidatos[i])
 
 
-def detectar(hasta: dt.date | None = None) -> list[dict]:
+def detectar(hasta: dt.date | None = None, arts: list[dict] | None = None, previos: list[dict] | None = None) -> list[dict]:
+    """Narrativas de la semana.
+
+    Si las publicaciones ya traen su tema de agenda (a["tema"]), se agrupan dentro de cada tema:
+    así una noticia de seguridad no se mezcla con una de deporte que comparte palabras, y cada tema
+    tiene su propio vocabulario (las palabras comunes de un tema, como «carabineros» en seguridad,
+    pesan menos que las que distinguen a cada noticia).
+    """
     cfg = ajustes()
     hasta = hasta or hoy()
     dias = cfg["ventana_dias"]
-    arts = articulos_recientes(dias, hasta)
-    narrativas, vec = agrupar(arts, umbral=cfg.get("umbral_agrupacion", 0.7), fusion=cfg.get("umbral_fusion", 0.75))
-    semana_anterior(narrativas, vec, hasta, dias)
+    arts = arts if arts is not None else articulos_recientes(dias, hasta)
+    if previos is None:
+        previos = articulos_recientes(dias, hasta - dt.timedelta(days=dias))
+    umbral, fusion = cfg.get("umbral_agrupacion", 0.7), cfg.get("umbral_fusion", 0.75)
+    if not any("tema" in a for a in arts):
+        narrativas, _ = agrupar(arts, umbral=umbral, fusion=fusion)
+    else:
+        grupos: dict[str, list[dict]] = {}
+        for a in arts:
+            grupos.setdefault(a.get("tema", "otros"), []).append(a)
+        narrativas = []
+        for tema, sub in grupos.items():
+            if len(sub) < 15:
+                continue
+            ns, _ = agrupar(sub, umbral=umbral, fusion=fusion)
+            for n in ns:
+                n["tema"] = tema
+                n["id"] = f"{tema[:4]}-{n['id']}"
+            narrativas += ns
+        narrativas.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
+    semana_anterior(narrativas, previos)
     return narrativas
+
+
+def candidatas(narrativas: list[dict], cuantas: int, topes: dict | None = None, tope: int = 3) -> list[dict]:
+    """Elige las narrativas a revisar, de mayor a menor número de fuentes, con un máximo por tema
+    para que el tema residual («otros») o el deporte no copen la lista."""
+    topes = topes or {}
+    elegidas, por_tema = [], {}
+    for n in narrativas:
+        t = n.get("tema")
+        if por_tema.get(t, 0) >= topes.get(t, tope):
+            continue
+        por_tema[t] = por_tema.get(t, 0) + 1
+        elegidas.append(n)
+        if len(elegidas) >= cuantas:
+            break
+    return elegidas

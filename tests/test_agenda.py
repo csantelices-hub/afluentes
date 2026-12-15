@@ -45,3 +45,17 @@ def test_lectura_minuta():
     titulos = [a["titulo"] for a in r["analisis"]]
     assert titulos[0] == "Los temas de la semana" and "El ángulo ambiental" in titulos and titulos[-1] == "Con cautela"
     assert r["temas"][0]["lado"] == "pesa más en la derecha"
+
+
+def test_candidatas_tope_por_tema():
+    from afluentes import narrativas
+    ns = [{"tema": "otros", "articulos": []} for _ in range(5)] + [{"tema": "seguridad", "articulos": []} for _ in range(5)]
+    c = narrativas.candidatas(ns, 6, {"otros": 2}, 3)
+    assert [n["tema"] for n in c] == ["otros", "otros", "seguridad", "seguridad", "seguridad"]
+
+
+def test_depurar_saca_fuera():
+    from afluentes import marcos
+    n = {"articulos": [{"enlace": str(i), "fuente": str(i), "titulo": "t"} for i in range(5)], "articulos_previos": []}
+    marcos.depurar(n, {"1", "3"}, {str(i) for i in range(5)})
+    assert [a["enlace"] for a in n["articulos"]] == ["0", "2", "4"]

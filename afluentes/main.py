@@ -22,9 +22,19 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> di
         estado_ig = instagram.correr()
     estado_fuentes = leer_json(DATOS / "estado" / "fuentes.json", {})
 
-    todas = marcos.fusionar(narrativas.detectar(fecha))
-    top = todas[: cfg["max_narrativas"]]
-    uso = marcos.clasificar(top)
+    # Primero el tema de agenda de cada publicación: las narrativas se buscan dentro de cada tema.
+    arts = articulos_recientes(cfg["ventana_dias"], fecha)
+    previos = articulos_recientes(cfg["ventana_dias"], fecha.fromordinal(fecha.toordinal() - cfg["ventana_dias"]))
+    agenda.clasificar(arts + previos)
+
+    todas = marcos.fusionar(narrativas.detectar(fecha, arts, previos))
+    # Se revisan algunas de más: la IA descarta las que son mezclas sin una noticia común.
+    candidatas = narrativas.candidatas(todas, cfg["max_narrativas"] + cfg.get("narrativas_extra", 8),
+                                       cfg.get("narrativas_tope_tema"), cfg.get("narrativas_tope", 3))
+    uso = marcos.clasificar(candidatas)
+    top = [n for n in candidatas if not n.get("descartar")]
+    top.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
+    top = top[: cfg["max_narrativas"]]
 
     terminos = [n["busqueda"] for n in top if n.get("busqueda")] + [t["busqueda"] for t in temas_fijos()]
     if con_red:
@@ -33,10 +43,6 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> di
         trends = leer_json(DATOS / "tendencias" / "ultimo.json", {"terminos": {}})["terminos"]
     estado_trends = leer_json(DATOS / "estado" / "tendencias.json", {}) if con_red else {}
 
-    arts = articulos_recientes(cfg["ventana_dias"], fecha)
-    previos = articulos_recientes(cfg["ventana_dias"], fecha.fromordinal(fecha.toordinal() - cfg["ventana_dias"]))
-    agenda.clasificar(arts + previos)
-    agenda.clasificar([a for n in top for a in n["articulos"]], con_ia=False)  # mismas publicaciones: sale de la caché
     minimos = metricas.minimos_por_nicho(arts, cfg)
     narr = metricas.calcular_narrativas(top, trends, cfg, minimos)
     for r in narr:
