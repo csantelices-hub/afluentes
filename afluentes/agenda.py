@@ -87,16 +87,27 @@ def clasificar(arts: list[dict], con_ia: bool = True) -> dict:
     if con_ia and os.environ.get("ANTHROPIC_API_KEY") and pendientes:
         tam, maximo = cfg.get("agenda_lote_ia", 80), cfg.get("agenda_max_lotes_ia", 60)
         pendientes.sort(key=lambda a: a["fecha"], reverse=True)  # primero lo más reciente
+        fallas_seguidas = 0
         for i in range(0, min(len(pendientes), tam * maximo), tam):
             lote = pendientes[i:i + tam]
-            try:
-                for a, tema in zip(lote, _con_claude(lote)):
-                    a["tema"], a["tema_por"] = tema, "ia"
-                    caches[a["fecha"]][_clave(a)] = tema
-                    uso["ia"] += 1
-            except Exception as exc:
-                log.warning("Claude no clasificó un lote de agenda: %s", exc)
-                break
+            temas_lote = None
+            for intento in range(2):  # un JSON mal formado de vez en cuando: se reintenta una vez
+                try:
+                    temas_lote = _con_claude(lote)
+                    break
+                except Exception as exc:
+                    log.warning("Claude no clasificó un lote de agenda (intento %s): %s", intento + 1, exc)
+            if temas_lote is None:
+                fallas_seguidas += 1
+                if fallas_seguidas >= 3:  # algo más serio (créditos, límite): se deja para la próxima corrida
+                    log.warning("Tres lotes seguidos sin clasificar: se detiene la clasificación con IA por hoy.")
+                    break
+                continue
+            fallas_seguidas = 0
+            for a, tema in zip(lote, temas_lote):
+                a["tema"], a["tema_por"] = tema, "ia"
+                caches[a["fecha"]][_clave(a)] = tema
+                uso["ia"] += 1
         for fecha, c in caches.items():
             if c:
                 escribir_json(_ruta_cache(fecha), c)
