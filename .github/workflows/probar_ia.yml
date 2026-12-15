@@ -1,0 +1,30 @@
+name: Probar IA
+
+# Comprueba en un minuto que la clave de Claude (secreto ANTHROPIC_API_KEY) funciona y tiene créditos.
+# No escribe nada en el repositorio.
+on:
+  workflow_dispatch:
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install anthropic pyyaml
+      - name: Llamar a Claude
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os, sys, yaml, anthropic
+          if not os.environ.get("ANTHROPIC_API_KEY"):
+              sys.exit("No hay secreto ANTHROPIC_API_KEY en el repositorio.")
+          modelo = yaml.safe_load(open("config/ajustes.yaml"))["modelo_ia"]
+          r = anthropic.Anthropic().messages.create(model=modelo, max_tokens=20,
+                messages=[{"role": "user", "content": "Responde solo: funciona"}])
+          print("Modelo:", modelo, "| respuesta:", r.content[0].text.strip(), "| tokens:", r.usage.input_tokens, r.usage.output_tokens)
+          PY
