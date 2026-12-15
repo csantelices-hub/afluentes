@@ -2,7 +2,9 @@ name: Histórico (3 meses)
 
 # Se corre a mano desde la pestaña Actions (o cuando se agregan fuentes nuevas).
 # Reparte el trabajo en un trabajo por nicho, de a 5 a la vez, y al final une
-# todo y lo guarda en data/articulos. Tarda alrededor de una hora.
+# todo y lo guarda en data/articulos. GDELT limita mucho las consultas desde
+# GitHub, así que puede tardar muchas horas: por eso solo el paso final (unir)
+# espera su turno con la corrida diaria; la recolección no la bloquea.
 on:
   workflow_dispatch:
     inputs:
@@ -12,10 +14,6 @@ on:
 
 permissions:
   contents: write
-
-concurrency:
-  group: afluentes
-  cancel-in-progress: false
 
 jobs:
   nicho:
@@ -36,8 +34,9 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python -m afluentes.historico_gdelt "${{ inputs.dias }}" "${{ matrix.nicho }}"
+      - run: timeout 280m python -m afluentes.historico_gdelt "${{ inputs.dias }}" "${{ matrix.nicho }}" || true
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: hist-${{ matrix.nicho }}
           path: hist/articulos
@@ -48,6 +47,9 @@ jobs:
     needs: nicho
     if: always()
     runs-on: ubuntu-latest
+    concurrency:
+      group: afluentes
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4

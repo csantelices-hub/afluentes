@@ -57,7 +57,7 @@ def consultar(dominio: str, desde: dt.date, hasta: dt.date, esperas: tuple = (15
     return salida
 
 
-def reconstruir(dias: int = 90, tramo: int = 14, nicho: str | None = None) -> None:
+def reconstruir(dias: int = 90, tramo: int = 30, nicho: str | None = None) -> None:
     fin = hoy()
     inicio = fin - dt.timedelta(days=dias)
     seguidas = 0
