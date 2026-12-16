@@ -1,0 +1,484 @@
+PARTE 2 DE 5. No respondas todavía: solo contesta «Recibida la parte 2».
+
+
+"fuente": "El Líbero",
+"fecha": "2026-12-15",
+"lado": "derecha",
+"tema": "Seguridad y delincuencia"
+},
+{
+"titulo": "Soldado de tropa profesional quedó detenido tras brutal agresión a conscripto",
+"fuente": "El Ciudadano",
+"fecha": "2026-12-15",
+"lado": "izquierda",
+"tema": "Seguridad y delincuencia"
+}
+]
+},
+"narrativas": [
+{
+"id": "medi-c7397cd516",
+"nombre": "Contaminación del río Mapocho por Anglo American",
+"resumen": "Anglo American enfrenta denuncias, querellas y acciones legales de municipios y organizaciones por la contaminación del río Mapocho tras un ",
+"busqueda": "contaminación Mapocho Anglo American",
+"marco": "seguridad",
+"clasificado_por": "ia",
+"palabras": [
+"contaminacion",
+"mapocho",
+"anglo american",
+"anglo",
+"… (2 más)"
+],
+"nichos": [
+"ambientalismo",
+"farandula",
+"finanzas",
+"hogar",
+"… (1 más)"
+],
+"n_nichos": 5,
+"nichos_mencion": [
+"ambientalismo",
+"farandula",
+"finanzas",
+"hogar",
+"… (3 más)"
+],
+"nichos_previos": 1,
+"busquedas": 0,
+"busquedas_previas": 0,
+"busquedas_viejas": false,
+"intensidad": 56,
+"intensidad_previa": 21,
+"interacciones": 5834,
+"interacciones_previas": 0,
+"vistas": 38,
+"canales": {
+"web": 51,
+"youtube": 1,
+"instagram": 4
+},
+"cuentas": [
+{
+"fuente": "Radio Infinita",
+"nicho": "farandula",
+"interacciones": 3228,
+"posts": 1
+},
+{
+"fuente": "Modatima",
+"nicho": "ambientalismo",
+"interacciones": 1903,
+"posts": 1
+},
+{
+"fuente": "Claudio Orrego",
+"nicho": "izquierda",
+"interacciones": 362,
+"posts": 1
+},
+{
+"fuente": "T13",
+"nicho": "farandula",
+"interacciones": 341,
+"posts": 1
+}
+],
+"fuentes": 25,
+"confianza": "Media",
+"cuadrante": "conversa",
+"cuadrante_previo": "burbuja",
+"entrada": "ambientalismo",
+"nueva": false,
+"tendencia": "Sube",
+"medios_regionales": {
+"Antofagasta": 1,
+"Valparaíso": 3
+},
+"titulares": [
+{
+"titulo": "Aguas Andinas afirma que Anglo American avisó 12 horas después de contaminación en el Mapocho",
+"fuente": "T13",
+"nicho": "farandula",
+"fecha": "2026-12-16",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Contaminación del Mapocho: Quiénes son los ejecutivos de Anglo American que enfrentan la crisis",
+"fuente": "Emol Economía",
+"nicho": "finanzas",
+"fecha": "2026-12-16",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "¿Cómo se fiscalizó a Anglo American? Contraloría pide antecedentes por contaminación del Mapocho",
+"fuente": "Radio Bío-Bío",
+"nicho": "regiones",
+"fecha": "2026-12-16",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Contaminación del río Mapocho: Greenpeace denuncia a Anglo American ante la SMA",
+"fuente": "El Desconcierto",
+"nicho": "izquierda",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+},
+"… (1 más)"
+],
+"tema": "medio_ambiente",
+"actores": [
+{
+"nombre": "Anglo American",
+"tipo": "empresa",
+"menciones": 46
+},
+{
+"nombre": "Superintendencia del Medio Ambiente (SMA)",
+"tipo": "servicio",
+"menciones": 6
+},
+{
+"nombre": "Comunidades y vecinos",
+"tipo": "organizacion",
+"menciones": 5
+},
+{
+"nombre": "Contraloría",
+"tipo": "congreso_justicia",
+"menciones": 3
+},
+"… (1 más)"
+]
+},
+{
+"id": "trab-fd665e7cfa",
+"nombre": "Debate sobre el IFE para cesantes",
+"resumen": "El Congreso aprobó y luego discutió nuevos Ingresos Familiares de Emergencia para cesantes, con el ministro Quiroz cuestionando su constituc",
+"busqueda": "IFE cesantes",
+"marco": "economia",
+"clasificado_por": "ia",
+"palabras": [
+"ife cesantes",
+"ife",
+"cesantes",
+"quiroz",
+"… (2 más)"
+],
+"nichos": [
+"farandula",
+"finanzas",
+"hogar",
+"regiones"
+],
+"n_nichos": 4,
+"nichos_mencion": [
+"derecha",
+"farandula",
+"finanzas",
+"hogar",
+"… (3 más)"
+],
+"nichos_previos": 0,
+"busquedas": 21,
+"busquedas_previas": 2,
+"busquedas_viejas": false,
+"intensidad": 55,
+"intensidad_previa": 4,
+"interacciones": 4696,
+"interacciones_previas": 3338,
+"vistas": 10347,
+"canales": {
+"web": 42,
+"instagram": 2,
+"youtube": 11
+},
+"cuentas": [
+{
+"fuente": "Página 7",
+"nicho": "farandula",
+"interacciones": 2433,
+"posts": 1
+},
+{
+"fuente": "The Clinic",
+"nicho": "humor",
+"interacciones": 2263,
+"posts": 1
+}
+],
+"fuentes": 33,
+"confianza": "Media",
+"cuadrante": "burbuja",
+"cuadrante_previo": "burbuja",
+"entrada": "izquierda",
+"nueva": false,
+"tendencia": "Sube",
+"medios_regionales": {
+"Magallanes": 1,
+"Biobío": 3,
+"Arica y Parinacota": 1,
+"Ñuble": 1,
+"Antofagasta": 1
+},
+"titulares": [
+{
+"titulo": "IFE para Cesantes archivos",
+"fuente": "Fotech",
+"nicho": "farandula",
+"fecha": "2026-12-16",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "En votación dividida, Comisión de Hacienda del Senado rechaza propuestas de IFE para cesantes",
+"fuente": "Pulso (La Tercera)",
+"nicho": "finanzas",
+"fecha": "2026-12-16",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Comisión de Hacienda elimina el IFE para cesantes",
+"fuente": "El Dínamo",
+"nicho": "hogar",
+"fecha": "2026-12-16",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Comisión de Hacienda del Senado suprimió el IFE para cesantes",
+"fuente": "Radio Cooperativa Regiones",
+"nicho": "regiones",
+"fecha": "2026-12-16",
+"canal": "web",
+"interacciones": null
+},
+"… (1 más)"
+],
+"tema": "trabajo_pensiones",
+"actores": [
+{
+"nombre": "Senado",
+"tipo": "congreso_justicia",
+"menciones": 11
+},
+{
+"nombre": "Gobierno / La Moneda",
+"tipo": "gobierno",
+"menciones": 10
+},
+{
+"nombre": "Ministerio de Hacienda",
+"tipo": "gobierno",
+"menciones": 7
+},
+{
+"nombre": "Oposición / oficialismo",
+"tipo": "partido",
+"menciones": 3
+},
+"… (1 más)"
+]
+},
+{
+"id": "segu-989b25a4b4",
+"nombre": "Traslado y formalización de hermanos Ñanco",
+"resumen": "Los hermanos Ñanco Pérez, imputados por el crimen de Maximiliano Rosas, son trasladados a Santiago tras su captura y expulsión desde Argenti",
+"busqueda": "hermanos Ñanco",
+"marco": "seguridad",
+"clasificado_por": "ia",
+"palabras": [
+"hermanos",
+"nanco",
+"hermanos nanco",
+"perez",
+"… (2 más)"
+],
+"nichos": [
+"farandula",
+"hogar",
+"regiones"
+],
+"n_nichos": 3,
+"nichos_mencion": [
+"farandula",
+"finanzas",
+"hogar",
+"regiones"
+],
+"nichos_previos": 2,
+"busquedas": 12,
+"busquedas_previas": 12,
+"busquedas_viejas": false,
+"intensidad": 72,
+"intensidad_previa": 131,
+"interacciones": 3191,
+"interacciones_previas": 1759,
+"vistas": 104089,
+"canales": {
+"web": 49,
+"youtube": 17,
+"instagram": 6
+},
+"cuentas": [
+{
+"fuente": "24 Horas",
+"nicho": "farandula",
+"interacciones": 1058,
+"posts": 1
+},
+{
+"fuente": "Radio Cooperativa Regiones",
+"nicho": "regiones",
+"interacciones": 933,
+"posts": 1
+},
+{
+"fuente": "Sabes.cl",
+"nicho": "regiones",
+"interacciones": 630,
+"posts": 1
+},
+{
+"fuente": "Ex-Ante",
+"nicho": "finanzas",
+"interacciones": 514,
+"posts": 2
+}
+],
+"fuentes": 25,
+"confianza": "Media",
+"cuadrante": "burbuja",
+"cuadrante_previo": "burbuja",
+"entrada": "farandula",
+"nueva": false,
+"tendencia": "Sube",
+"medios_regionales": {
+"Biobío": 4,
+"Maule": 1,
+"Magallanes": 2,
+"Coquimbo": 1
+},
+"titulares": [
+{
+"titulo": "Hermanos Ñanco habrían robado más de $87 millones entre crimen de Maximiliano Rosas y otro caso",
+"fuente": "Radio Bío-Bío",
+"nicho": "regiones",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Revelan otro asalto donde estarían involucrados hermanos Ñanco: habrían robado más de $80 millones",
+"fuente": "Página 7",
+"nicho": "farandula",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "[En vivo] Formalizan a los hermanos Ñanco a una semana del homicidio de Maximiliano Rosas",
+"fuente": "Ex-Ante",
+"nicho": "finanzas",
+"fecha": "2026-12-11",
+"canal": "youtube",
+"interacciones": null
+},
+{
+"titulo": "Crimen de Maximiliano Rosas: PDI traslada a los hermanos Ñanco en avión a Santiago para su formalización",
+"fuente": "El Dínamo",
+"nicho": "hogar",
+"fecha": "2026-12-10",
+"canal": "web",
+"interacciones": null
+},
+"… (1 más)"
+],
+"tema": "seguridad",
+"actores": [
+{
+"nombre": "PDI",
+"tipo": "servicio",
+"menciones": 15
+}
+]
+},
+{
+"id": "segu-d5d4e2baba",
+"nombre": "Prisión preventiva por crimen de Maximiliano Rosas",
+"resumen": "Los tres imputados por el crimen de Maximiliano Rosas en Bellavista quedaron en prisión preventiva, mientras avanzan las investigaciones sob",
+"busqueda": "crimen Maximiliano Rosas",
+"marco": "seguridad",
+"clasificado_por": "ia",
+"palabras": [
+"maximiliano",
+"maximiliano rosas",
+"rosas",
+"crimen maximiliano",
+"… (2 más)"
+],
+"nichos": [
+"farandula",
+"hogar",
+"regiones"
+],
+"n_nichos": 3,
+"nichos_mencion": [
+"derecha",
+"farandula",
+"finanzas",
+"hogar",
+"… (2 más)"
+],
+"nichos_previos": 2,
+"busquedas": 0,
+"busquedas_previas": 0,
+"busquedas_viejas": false,
+"intensidad": 60,
+"intensidad_previa": 32,
+"interacciones": 1255,
+"interacciones_previas": 369,
+"vistas": 134762,
+"canales": {
+"youtube": 10,
+"web": 47,
+"instagram": 3
+},
+"cuentas": [
+{
+"fuente": "Mujer (La Tercera)",
+"nicho": "hogar",
+"interacciones": 1173,
+"posts": 2
+},
+{
+"fuente": "Página 7",
+"nicho": "farandula",
+"interacciones": 82,
+"posts": 1
+}
+],
+"fuentes": 22,
+"confianza": "Media",
+"cuadrante": "burbuja",
+"cuadrante_previo": "burbuja",
+"entrada": "regiones",
+"nueva": false,
+"tendencia": "Sube",
+"medios_regionales": {
+"Magallanes": 1,
+"Biobío": 3,
+"Valparaíso": 2,
+"Maule": 1,
+"Coquimbo": 2
+},
+"titulares": [
+{
+"titulo": "A dos semanas del crimen de Maximiliano Rosas: La nueva realidad del barrio bohemio",
+"fuente": "24 Horas",

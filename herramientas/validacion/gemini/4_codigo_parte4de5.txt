@@ -1,6 +1,15 @@
-PARTE 2 DE 2. Esta es la última parte. Ya tienes todo el material: ahora responde siguiendo las instrucciones de la parte 1.
+PARTE 4 DE 5. No respondas todavía: solo contesta «Recibida la parte 4».
 
 
+    if len(idx) > 2500:  # muchas publicaciones: se reduce a 150 dimensiones para no agotar la memoria
+        from sklearn.decomposition import TruncatedSVD
+        from sklearn.preprocessing import normalize
+        Z = normalize(TruncatedSVD(n_components=150, random_state=0).fit_transform(X[idx])).astype(np.float32)
+    else:
+        Z = X[idx].toarray()
+    etiquetas = modelo.fit_predict(Z)
+    grupos: dict[int, list[int]] = {}
+    for i, e in zip(idx, etiquetas):
         grupos.setdefault(int(e), []).append(int(i))
 
     grupos = _fusionar(list(grupos.values()), X, fusion)
@@ -194,150 +203,3 @@ def pico_serie(serie: list[tuple[str, int]], tope: float = 20) -> dict:
 
 def semanal(serie: list[tuple[str, int]], semanas: int = 8) -> list[int]:
     vals = [v for _, v in serie]
-    return [round(sum(vals[len(vals) - 7 * (k + 1): len(vals) - 7 * k]) / 7) for k in range(semanas)][::-1] if len(vals) >= 7 * semanas else []
-
-
-def consultar(terminos: list[str], cliente: Trends | None = None, solos: set[str] | None = None) -> dict:
-    """Devuelve {termino: {serie, regiones}} y guarda lo obtenido. Lo que falle se toma del día anterior.
-    Los términos en `solos` se consultan de a uno: si van en grupo, Google pone en 100 al más buscado del
-    grupo y aplasta a los demás."""
-    solos = solos or set()
-    previo = leer_json(CACHE, {"terminos": {}})["terminos"]
-    salida, frescos = {}, 0
-    try:
-        cliente = cliente or Trends()
-    except Exception as exc:
-        log.warning("pytrends no disponible: %s", exc)
-        cliente = None
-    unicos = [t for t in dict.fromkeys(t.strip() for t in terminos) if t]
-    series: dict = {}
-    if cliente:
-        for t in [t for t in unicos if t in solos]:
-            series.update(cliente.serie([t]))
-        grupo = [t for t in unicos if t not in solos]
-        for i in range(0, len(grupo), 5):
-            series.update(cliente.serie(grupo[i:i + 5]))
-    for t in unicos:
-        dato = {"serie": series.get(t), "regiones": cliente.regiones(t) if cliente else {}}
-        if dato["serie"]:
-            frescos += 1
-        else:
-            dato = previo.get(t, {"serie": [], "regiones": {}}) | {"viejo": True}
-        if not dato.get("regiones") and t in previo:
-            dato["regiones"] = previo[t].get("regiones", {})
-        salida[t] = dato
-    escribir_json(CACHE, {"fecha": hoy().isoformat(), "terminos": previo | salida})
-    estado = {"fecha": hoy().isoformat(), "consultados": len(unicos), "frescos": frescos}
-    escribir_json(DATOS / "estado" / "tendencias.json", estado)
-    log.info("Google Trends: %s de %s términos actualizados", frescos, len(unicos))
-    return salida
-
-===== ARCHIVO: config/ajustes.yaml =====
-# Ajustes generales de Afluentes.
-
-pais: CL
-idioma: es-419
-
-# Cuántos días mira cada actualización para detectar narrativas.
-ventana_dias: 7
-
-# Un nicho cuenta como alcanzado solo si el tema aparece en al menos
-# este número de fuentes distintas de ese nicho (evita que una fuente
-# dudosa infle el cruce).
-min_fuentes_por_nicho: 2
-# Con canastas grandes, 2 fuentes es muy fácil: también se exige esta proporción
-# de las fuentes del nicho que publicaron en la semana (0.06 = 6 %, o sea 3 de 50).
-min_proporcion_nicho: 0.06
-# Los medios políticos publican de todo: con 2 o 3 fuentes, casi cualquier noticia
-# "llegaba" a la derecha y a la izquierda. En esos nichos se exige el 15 %
-# de sus fuentes activas (unas 3 de 20 o 5 de 30).
-proporcion_por_nicho:
-  derecha: 0.15
-  izquierda: 0.15
-
-# Umbrales del cuadrante "Trascendió".
-# - Un nicho cuenta como alcanzado por una narrativa si al menos 2 de sus fuentes la publicaron
-#   (3 en derecha e izquierda, que tienen más fuentes). La agenda y los temas fijos usan los
-#   mínimos proporcionales de arriba, porque juntan muchas más publicaciones.
-# - Búsquedas: cuántas veces el pico de la última semana supera el nivel habitual del término
-#   (mediana de las 8 semanas anteriores). Se consulta cada término por separado.
-trasciende:
-  min_nichos: 5
-  min_busquedas: 3
-  max_busquedas: 20
-narrativa_minimo_nicho: 2
-narrativa_minimo_por_nicho: {derecha: 3, izquierda: 3}
-
-# Nivel de confianza según cuántas fuentes distintas mencionaron la narrativa.
-confianza:
-  alta: 40
-  media: 15
-
-# Cuántas narrativas se muestran y se consultan en Google Trends.
-max_narrativas: 12
-# Narrativas: se revisan 8 de más (la IA descarta las que son mezclas) y hay un máximo por tema de agenda.
-narrativas_extra: 8
-narrativas_tope: 3
-narrativas_tope_tema: {otros: 2, deporte_espectaculos: 1, tecnologia: 1, animales: 1}
-# Qué tan parecidos deben ser dos titulares para ir a la misma narrativa
-# (distancia coseno: más alto = grupos más grandes y más mezclados).
-umbral_agrupacion: 0.7
-
-# Modelo de IA para clasificar marcos y escribir la lectura semanal.
-# Se usa solo si existe el secreto ANTHROPIC_API_KEY.
-modelo_ia: claude-haiku-5-5
-
-# Estadísticas internas de @siguealchungungo (alcance, seguidores por edad y género,
-# rendimiento de cada publicación). En false no se leen ni se publican, porque el
-# repositorio y el dashboard son públicos. Se ven igual en el panel de Instagram.
-cuenta_propia: false
-
-# Versión de la API de Meta (Instagram). Meta mantiene cada versión unos 2 años.
-version_graph: v23.0
-
-# Límites de recolección por corrida (para no chocar con los límites de cada servicio).
-google_por_consulta: 6          # dominios por consulta a Google Noticias
-# Tiendas online: no se leen por su sitio web, porque Google devuelve sus fichas de productos
-# («Bomba de agua F150...») como si fueran noticias. Se siguen leyendo por YouTube o Instagram si los tienen.
-sitios_tienda:
-  - lider.cl
-  - jumbo.cl
-  - unimarc.cl
-  - tottus.cl
-  - falabella.com
-  - paris.cl
-  - sodimac.cl
-  - easy.cl
-  - santaisabel.cl
-  - lapolar.cl
-  - mercadolibre.cl
-  - cruzverde.cl
-  - farmaciasahumada.cl
-  - salcobrand.cl
-  - superzoo.cl
-  - wom.cl
-  - entel.cl
-  - movistar.cl
-  - claro.cl
-  - cajalosandes.cl
-  - racional.cl
-  - tenpo.cl
-
-instagram_activo: true
-instagram_consultas_por_corrida: 80   # Meta deja ~90 por hora a esta cuenta; dos corridas al día (diario + instagram.yml)
-dias_guardados: 120             # días de publicaciones que se guardan en data/
-# Segunda pasada: junta grupos que son la misma noticia contada con otras palabras.
-umbral_fusion: 0.85
-
-# Temas de agenda (config/agenda.yaml): con clave de Claude se clasifican con IA,
-# en lotes. Tope por corrida para cuidar los créditos (150 x 80 = 12.000 publicaciones;
-# los primeros días pone al día lo ya guardado, después se clasifica solo lo nuevo, unas 3.000 al día).
-agenda_lote_ia: 80
-agenda_max_lotes_ia: 150
-
-# Aviso en el dashboard si el uso de IA del mes pasa este número de tokens (entrada + salida).
-# Referencia: una corrida normal usa del orden de cientos de miles. El costo exacto se ve en la Consola de Claude.
-aviso_tokens_mes: 30000000
-
-
-No busques en internet ni uses otras fuentes: responde solo con lo que está en este mensaje.

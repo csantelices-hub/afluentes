@@ -1,0 +1,43 @@
+PARTE 5 DE 5. Esta es la última parte. Ya tienes todo el material: ahora responde siguiendo las instrucciones de la parte 1.
+
+
+    return [round(sum(vals[len(vals) - 7 * (k + 1): len(vals) - 7 * k]) / 7) for k in range(semanas)][::-1] if len(vals) >= 7 * semanas else []
+
+
+def consultar(terminos: list[str], cliente: Trends | None = None, solos: set[str] | None = None) -> dict:
+    """Devuelve {termino: {serie, regiones}} y guarda lo obtenido. Lo que falle se toma del día anterior.
+    Los términos en `solos` se consultan de a uno: si van en grupo, Google pone en 100 al más buscado del
+    grupo y aplasta a los demás."""
+    solos = solos or set()
+    previo = leer_json(CACHE, {"terminos": {}})["terminos"]
+    salida, frescos = {}, 0
+    try:
+        cliente = cliente or Trends()
+    except Exception as exc:
+        log.warning("pytrends no disponible: %s", exc)
+        cliente = None
+    unicos = [t for t in dict.fromkeys(t.strip() for t in terminos) if t]
+    series: dict = {}
+    if cliente:
+        for t in [t for t in unicos if t in solos]:
+            series.update(cliente.serie([t]))
+        grupo = [t for t in unicos if t not in solos]
+        for i in range(0, len(grupo), 5):
+            series.update(cliente.serie(grupo[i:i + 5]))
+    for t in unicos:
+        dato = {"serie": series.get(t), "regiones": cliente.regiones(t) if cliente else {}}
+        if dato["serie"]:
+            frescos += 1
+        else:
+            dato = previo.get(t, {"serie": [], "regiones": {}}) | {"viejo": True}
+        if not dato.get("regiones") and t in previo:
+            dato["regiones"] = previo[t].get("regiones", {})
+        salida[t] = dato
+    escribir_json(CACHE, {"fecha": hoy().isoformat(), "terminos": previo | salida})
+    estado = {"fecha": hoy().isoformat(), "consultados": len(unicos), "frescos": frescos}
+    escribir_json(DATOS / "estado" / "tendencias.json", estado)
+    log.info("Google Trends: %s de %s términos actualizados", frescos, len(unicos))
+    return salida
+
+
+No busques en internet ni uses otras fuentes: responde solo con lo que está en este mensaje.

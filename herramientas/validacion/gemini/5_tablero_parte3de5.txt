@@ -1,0 +1,501 @@
+PARTE 3 DE 5. No respondas todavía: solo contesta «Recibida la parte 3».
+
+
+"nicho": "farandula",
+"fecha": "2026-12-15",
+"canal": "youtube",
+"interacciones": null
+},
+{
+"titulo": "Fiscalía Nacional: las cifras tras crimen Maximiliano Rosas",
+"fuente": "Ex-Ante",
+"nicho": "finanzas",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Prisión preventiva para tres imputados por homicidio con características de sicariato en Los Vilos",
+"fuente": "El Día La Serena",
+"nicho": "regiones",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Crimen de Maximiliano Rosas: alertan de otros barrios en que actuarían bandas que drogan a jóvenes",
+"fuente": "El Dínamo",
+"nicho": "hogar",
+"fecha": "2026-12-14",
+"canal": "web",
+"interacciones": null
+},
+"… (1 más)"
+],
+"tema": "seguridad",
+"actores": [
+{
+"nombre": "PDI",
+"tipo": "servicio",
+"menciones": 5
+},
+{
+"nombre": "Fiscalía",
+"tipo": "congreso_justicia",
+"menciones": 2
+},
+{
+"nombre": "Comunidades y vecinos",
+"tipo": "organizacion",
+"menciones": 1
+},
+{
+"nombre": "Gobierno / La Moneda",
+"tipo": "gobierno",
+"menciones": 1
+}
+]
+},
+"… (8 más)"
+],
+"temas_fijos": [
+{
+"id": "agua",
+"nombre": "Agua y sequía",
+"busqueda": "sequía",
+"indice": 0,
+"anterior": 0,
+"semanas_busqueda": [
+0,
+0,
+0,
+0,
+"… (4 más)"
+],
+"semanas_titulares": [
+0,
+0,
+0,
+0,
+"… (4 más)"
+],
+"nichos": [
+"farandula",
+"finanzas",
+"hogar",
+"regiones"
+],
+"titulares": 44,
+"viejo": false,
+"muestra": [
+{
+"titulo": "Crisis en Los Bronces: refuerzan suministro de agua potable",
+"fuente": "24 Horas",
+"nicho": "farandula",
+"fecha": "2026-12-16",
+"canal": "youtube",
+"interacciones": null
+},
+{
+"titulo": "Caso Los Bronces: superintendente de Servicios Sanitarios descarta contaminación de agua potable",
+"fuente": "El Dínamo",
+"nicho": "hogar",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Alerta en APR del Biobío por recorte a estudios en 2027",
+"fuente": "Diario Concepción",
+"nicho": "regiones",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+}
+]
+},
+{
+"id": "incendios",
+"nombre": "Incendios forestales",
+"busqueda": "incendio forestal",
+"indice": 3,
+"anterior": 8,
+"semanas_busqueda": [
+0,
+0,
+0,
+0,
+"… (4 más)"
+],
+"semanas_titulares": [
+0,
+0,
+0,
+0,
+"… (4 más)"
+],
+"nichos": [
+"ambientalismo",
+"farandula",
+"fe",
+"finanzas",
+"… (1 más)"
+],
+"titulares": 170,
+"viejo": false,
+"muestra": [
+{
+"titulo": "Cabras reducen entre 70% y 80% la biomasa que alimenta los incendios forestales ante complejo verano marcado por El Niño",
+"fuente": "ADN Radio",
+"nicho": "farandula",
+"fecha": "2026-12-16",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Cantando \"Alto al Fuego\" de Pablo Herrera: la campaña de CONAF para prevenir incendios",
+"fuente": "The Clinic",
+"nicho": "humor",
+"fecha": "2026-12-16",
+"canal": "youtube",
+"interacciones": null
+},
+{
+"titulo": "Tierras raras: Aclara firmó contrato de compraventa con Forestal Arauco en 2020 para adquirir terrenos en Penco",
+"fuente": "OLCA",
+"nicho": "ambientalismo",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+}
+]
+},
+{
+"id": "calor",
+"nombre": "Calor extremo",
+"busqueda": "ola de calor",
+"indice": 4,
+"anterior": 4,
+"semanas_busqueda": [
+0,
+0,
+5,
+11,
+"… (4 más)"
+],
+"semanas_titulares": [
+0,
+0,
+0,
+0,
+"… (4 más)"
+],
+"nichos": [
+"ambientalismo",
+"farandula",
+"regiones"
+],
+"titulares": 47,
+"viejo": false,
+"muestra": [
+{
+"titulo": "🌡️🌊 Las altas temperaturas que afectan a Iquique han provocado una gran afluencia de personas durante las noches en la playa Cavancha. Así s",
+"fuente": "24 Horas",
+"nicho": "farandula",
+"fecha": "2026-12-16",
+"canal": "instagram",
+"interacciones": 8670
+},
+{
+"titulo": "Altas temperaturas afectarán a zonas del litoral en la Región de Valparaíso",
+"fuente": "Soy Chile (red regional)",
+"nicho": "regiones",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Transforma Cambio Climático reconocerá a empresas que impulsan la transformación productiva sostenible",
+"fuente": "País Circular",
+"nicho": "ambientalismo",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+}
+]
+},
+{
+"id": "aire",
+"nombre": "Aire y leña",
+"busqueda": "leña",
+"indice": 38,
+"anterior": 38,
+"semanas_busqueda": [
+45,
+44,
+45,
+43,
+"… (4 más)"
+],
+"semanas_titulares": [
+0,
+0,
+0,
+0,
+"… (4 más)"
+],
+"nichos": [
+"futbol",
+"regiones"
+],
+"titulares": 9,
+"viejo": false,
+"muestra": [
+{
+"titulo": "Ministerio del Medio Ambiente capacita a 200 funcionarios y usuarios del sistema de salud pública de Concón, Quintero y Puchuncaví, en temas",
+"fuente": "G5noticias",
+"nicho": "regiones",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "🌎 Un centro de datos de inteligencia artificial en Estados Unidos está generando tanta contaminación atmosférica que sus emisiones pueden se",
+"fuente": "Turno",
+"nicho": "farandula",
+"fecha": "2026-12-15",
+"canal": "instagram",
+"interacciones": 232
+},
+{
+"titulo": "Revientan a Marcelo Díaz tras su polémico festejo por el título de la U: “Hasta el final vendiendo humo”",
+"fuente": "Redgol",
+"nicho": "futbol",
+"fecha": "2026-12-14",
+"canal": "web",
+"interacciones": null
+}
+]
+},
+"… (4 más)"
+],
+"nichos": [
+{
+"id": "ambientalismo",
+"nombre": "Ambientalismo",
+"grupo": "referencia",
+"fuentes_canasta": 37,
+"fuentes_activas": 33,
+"fuentes_caidas": 17,
+"titulares": 176,
+"temas": [
+{
+"id": "medi-c7397cd516",
+"nombre": "Contaminación del río Mapocho por Anglo American",
+"marco": "seguridad",
+"menciones": 3
+},
+{
+"id": "gene-2c92ff423f",
+"nombre": "Día Internacional de los Derechos Humanos 2025",
+"marco": "humano",
+"menciones": 1
+}
+]
+},
+{
+"id": "futbol",
+"nombre": "Fútbol y deportes",
+"grupo": "masivo",
+"fuentes_canasta": 49,
+"fuentes_activas": 39,
+"fuentes_caidas": 7,
+"titulares": 2764,
+"temas": []
+},
+{
+"id": "farandula",
+"nombre": "Farándula y entretenimiento",
+"grupo": "masivo",
+"fuentes_canasta": 51,
+"fuentes_activas": 51,
+"fuentes_caidas": 6,
+"titulares": 8002,
+"temas": [
+{
+"id": "segu-989b25a4b4",
+"nombre": "Traslado y formalización de hermanos Ñanco",
+"marco": "seguridad",
+"menciones": 50
+},
+{
+"id": "segu-d5d4e2baba",
+"nombre": "Prisión preventiva por crimen de Maximiliano Rosas",
+"marco": "seguridad",
+"menciones": 38
+},
+{
+"id": "trab-fd665e7cfa",
+"nombre": "Debate sobre el IFE para cesantes",
+"marco": "economia",
+"menciones": 27
+},
+{
+"id": "segu-ea37d34513",
+"nombre": "Búsqueda y hallazgo de carabinero en Machalí",
+"marco": "seguridad",
+"menciones": 27
+},
+"… (1 más)"
+]
+},
+{
+"id": "humor",
+"nombre": "Humor y memes",
+"grupo": "masivo",
+"fuentes_canasta": 25,
+"fuentes_activas": 18,
+"fuentes_caidas": 2,
+"titulares": 260,
+"temas": [
+{
+"id": "trab-fd665e7cfa",
+"nombre": "Debate sobre el IFE para cesantes",
+"marco": "economia",
+"menciones": 3
+},
+{
+"id": "gobi-a86692b8ce",
+"nombre": "Cónclave de la oposición con Bachelet y Boric",
+"marco": "soluciones",
+"menciones": 3
+},
+{
+"id": "medi-c7397cd516",
+"nombre": "Contaminación del río Mapocho por Anglo American",
+"marco": "seguridad",
+"menciones": 2
+},
+{
+"id": "segu-d5d4e2baba",
+"nombre": "Prisión preventiva por crimen de Maximiliano Rosas",
+"marco": "seguridad",
+"menciones": 1
+},
+"… (1 más)"
+]
+},
+"… (11 más)"
+],
+"brechas": {
+"afuera": [
+"Debate sobre el IFE para cesantes"
+],
+"adentro": []
+},
+"fuentes_puente": [],
+"cuenta_propia_activa": false,
+"cuenta_propia": null,
+"salud_fuentes": [
+{
+"fuente": "Greenpeace Chile",
+"nicho": "ambientalismo",
+"canal": "web",
+"ultimo_dato": "2026-12-06",
+"error": null
+},
+{
+"fuente": "Greenpeace Chile",
+"nicho": "ambientalismo",
+"canal": "youtube",
+"ultimo_dato": null,
+"error": null
+},
+{
+"fuente": "Fundación Terram",
+"nicho": "ambientalismo",
+"canal": "instagram",
+"ultimo_dato": null,
+"error": null
+},
+{
+"fuente": "Chile Sustentable",
+"nicho": "ambientalismo",
+"canal": "web",
+"ultimo_dato": null,
+"error": null
+},
+"… (510 más)"
+],
+"agenda": {
+"temas": [
+{
+"id": "deporte_espectaculos",
+"nombre": "Deporte y espectáculos",
+"publicaciones": 7214,
+"publicaciones_previas": 3141,
+"peso_total": 35.8,
+"peso_total_previo": 22.5,
+"peso": {
+"futbol": 94.8,
+"farandula": 40.9,
+"humor": 25.0,
+"finanzas": 5.2,
+"hogar": 10.4,
+"salud": 0.0,
+"fe": 1.3,
+"derecha": 14.7,
+"izquierda": 6.9,
+"ambientalismo": 3.4,
+"mascotas": 17.9,
+"pueblos": 5.0,
+"jovenes": 20.0,
+"tecnologia": 8.1
+},
+"peso_previo": {
+"ambientalismo": 1.7,
+"futbol": 57.2,
+"farandula": 28.3,
+"humor": 16.2,
+"finanzas": 1.8,
+"hogar": 4.8,
+"salud": 1.4,
+"mascotas": 7.8,
+"jovenes": 4.7,
+"pueblos": 0.0,
+"tecnologia": 1.5,
+"fe": 2.0,
+"derecha": 9.9,
+"izquierda": 4.1
+},
+"nichos": [
+"ambientalismo",
+"derecha",
+"farandula",
+"fe",
+"… (8 más)"
+],
+"n_nichos": 12,
+"inclinacion": 0.36,
+"ejemplos": {
+"derecha": [
+{
+"titulo": "¿Cuándo se estrena “Avengers: Doomsday” en Chile? Todo lo que debes saber sobre la nueva película de Marvel",
+"fuente": "Radio Agricultura",
+"fecha": "2026-12-16"
+},
+{
+"titulo": "📻 ZANDRA PARISI EN RADIO INFINITA 📱",
+"fuente": "Partido de la Gente",
+"fecha": "2026-12-15"
+},
+{
+"titulo": "Queremos felicitar a San Luis de Quillota sanluisdequillota por este tremendo logro y por la inmensa alegría que hoy le regalan a nuestra ci",
+"fuente": "Chiara Barchiesi",
+"fecha": "2026-12-14"
+}
+],
+"izquierda": [
+{
+"titulo": "Santiago: La Furia del Libro de Verano presenta su edición más ambiciosa",
+"fuente": "El Ciudadano",

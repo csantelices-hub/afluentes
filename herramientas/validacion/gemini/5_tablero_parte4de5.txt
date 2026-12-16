@@ -1,6 +1,21 @@
-PARTE 2 DE 2. Esta es la última parte. Ya tienes todo el material: ahora responde siguiendo las instrucciones de la parte 1.
+PARTE 4 DE 5. No respondas todavía: solo contesta «Recibida la parte 4».
 
 
+"fecha": "2026-12-15"
+},
+{
+"titulo": "Chile gana por octava vez el premio al mejor destino de turismo aventura del mundo",
+"fuente": "El Desconcierto",
+"fecha": "2026-12-15"
+},
+{
+"titulo": "“Hangar rojo” representará a Chile en los Goya a Mejor Película Iberoamericana",
+"fuente": "Radio Universidad de Chile",
+"fecha": "2026-12-15"
+}
+],
+"ambientalismo": [
+{
 "titulo": "Juan Pablo Orrego S. en Festival Ladera Sur 2026",
 "fuente": "ONG Ecosistemas",
 "fecha": "2026-12-14"
@@ -500,152 +515,3 @@ PARTE 2 DE 2. Esta es la última parte. Ya tienes todo el material: ahora respon
 "menciones": 84
 },
 {
-"nombre": "Superintendencia del Medio Ambiente (SMA)",
-"tipo": "servicio",
-"menciones": 32
-},
-{
-"nombre": "Comunidades y vecinos",
-"tipo": "organizacion",
-"menciones": 27
-},
-{
-"nombre": "Gobierno / La Moneda",
-"tipo": "gobierno",
-"menciones": 23
-},
-"… (2 más)"
-],
-"derecha": [
-{
-"nombre": "Senapred",
-"tipo": "servicio",
-"menciones": 2
-},
-{
-"nombre": "Aguas Andinas",
-"tipo": "empresa",
-"menciones": 1
-},
-{
-"nombre": "Anglo American",
-"tipo": "empresa",
-"menciones": 1
-},
-{
-"nombre": "Conaf",
-"tipo": "servicio",
-"menciones": 1
-},
-"… (1 más)"
-],
-"izquierda": [
-{
-"nombre": "Anglo American",
-"tipo": "empresa",
-"menciones": 13
-},
-{
-"nombre": "Superintendencia del Medio Ambiente (SMA)",
-"tipo": "servicio",
-"menciones": 6
-},
-{
-"nombre": "Comunidades y vecinos",
-"tipo": "organizacion",
-"menciones": 5
-},
-{
-"nombre": "Dirección General de Aguas (DGA)",
-"tipo": "servicio",
-"menciones": 4
-},
-"… (2 más)"
-],
-"ambientalismo": [
-{
-"nombre": "Superintendencia del Medio Ambiente (SMA)",
-"tipo": "servicio",
-"menciones": 7
-},
-{
-"nombre": "Anglo American",
-"tipo": "empresa",
-"menciones": 5
-},
-{
-"nombre": "Comunidades y vecinos",
-"tipo": "organizacion",
-"menciones": 4
-},
-{
-"nombre": "Tribunales ambientales",
-"tipo": "congreso_justicia",
-"menciones": 2
-},
-"… (2 más)"
-]
-}
-},
-"… (15 más)"
-],
-"por_ia": 100,
-"publicaciones": 20174,
-"otros_pct": 8.4
-},
-"actores": [
-{
-"nombre": "Gobierno / La Moneda",
-"tipo": "gobierno",
-"menciones": 491,
-"previas": 338,
-"por_mil": 24.3,
-"cambio_pct": 1,
-"lados": {
-"derecha": 25,
-"izquierda": 73,
-"ambientalismo": 3
-}
-},
-{
-"nombre": "José Antonio Kast",
-"tipo": "persona",
-"menciones": 352,
-"previas": 275,
-"por_mil": 17.4,
-"cambio_pct": -11,
-"lados": {
-"derecha": 21,
-"izquierda": 53
-}
-},
-{
-"nombre": "Carabineros",
-"tipo": "servicio",
-"menciones": 208,
-"previas": 114,
-"por_mil": 10.3,
-"cambio_pct": 27,
-"lados": {
-"derecha": 16,
-"izquierda": 3
-}
-},
-{
-"nombre": "Municipalidades",
-"tipo": "gobierno",
-"menciones": 178,
-"previas": 125,
-"por_mil": 8.8,
-"cambio_pct": -1,
-"lados": {
-"derecha": 5,
-"izquierda": 3,
-"ambientalismo": 1
-}
-},
-"… (11 más)"
-]
-}
-
-No busques en internet ni uses otras fuentes: responde solo con lo que está en este mensaje.

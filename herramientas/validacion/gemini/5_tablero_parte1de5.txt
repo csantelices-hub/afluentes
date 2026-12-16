@@ -1,0 +1,239 @@
+PARTE 1 DE 5. Te voy a enviar el material en 5 partes. No respondas todavía: solo contesta «Recibida la parte 1» y espera la siguiente.
+
+Revisa como lector crítico lo que muestra el tablero de un observatorio chileno de medios. Abajo están (1) los textos fijos del tablero, incluida la sección «Cómo se mide», y (2) los datos que el tablero dibuja hoy (JSON; las listas largas están recortadas a 6 elementos). El equipo de una ONG ambiental usa este tablero para hacer análisis político. Tu trabajo es encontrar lo que puede llevar a una conclusión equivocada.
+
+RESPONDE, con frases cortas y citando el campo o el texto:
+1. Cifras que se contradicen entre secciones o con «Cómo se mide».
+2. Comparaciones que el lector va a hacer y que los datos no permiten (entre nichos de distinto tamaño, entre semanas, entre derecha e izquierda).
+3. Etiquetas, nombres o textos que exageran, son ambiguos o no son neutrales.
+4. Avisos de calidad de datos que faltan (por ejemplo, poca base, cambio de método, datos viejos).
+5. Secciones que no aportan al análisis político o que confunden más de lo que ayudan (por ejemplo temas fijos, brechas, fuentes puente, mapa por región).
+6. Las 3 conclusiones que un lector apurado sacaría hoy de este tablero, y si los datos las sostienen.
+No inventes datos: si te falta uno, dilo.
+
+TEXTOS DEL TABLERO:
+Afluentes · Sigue al Chungungo Afluentes Minuta Agenda Actores Narrativas Detalle Temas fijos Nichos Nuestra cuenta Cómo se mide Afluentes Fase 1 · medios, búsquedas e Instagram Qué narrativas salen de su nicho y llegan a más personas en Chile Semana Territorio Todo Chile Descargar lectura (PDF) Descargar datos (CSV) Copiar enlace Cómo se mide Narrativa: un grupo de titulares sobre una misma noticia
+o debate. El sistema primero asigna a cada publicación su tema de agenda y luego junta los titulares parecidos de la última semana dentro de cada tema, para que no se mezclen noticias distintas que comparten palabras. Después la IA revisa cada grupo: saca los titulares que no calzan y descarta los grupos que son una mezcla sin una noticia común. Se muestran como máximo 3 por tema (2 del tema «otros»
+y 1 de deporte y espectáculos). Trascender: una narrativa trasciende cuando aparece en al menos 5 nichos y además, en la última semana, las búsquedas en Google Chile del término llegan a 3 veces su nivel habitual. Un nicho cuenta como alcanzado si al menos 2 de sus fuentes publicaron la narrativa (3 en derecha e izquierda, que tienen más fuentes). Nichos y canastas: cada nicho se mide con una lista
+de medios, organizaciones y sitios públicos que representan su conversación. Un nicho cuenta solo si al menos 2 fuentes distintas de su canasta mencionan la narrativa, y al menos el 6 % de sus fuentes activas (15 % en derecha e izquierda, cuyos medios publican de todo). Temas de agenda: cada publicación se asigna a un tema fijo (seguridad, economía, medio ambiente, etc.). El peso de un tema en un nicho
+es qué parte de lo que publicó ese nicho en la semana trata de ese tema. La inclinación compara ese peso entre derecha e izquierda digital: −1 es solo izquierda, +1 solo derecha. Habla de agenda, no de posturas. Actores: personas públicas (autoridades y figuras políticas) e instituciones nombradas en los titulares, según una lista revisable. Se cuenta en cuántas publicaciones aparecen y de qué lado.
+Nunca personas comunes, y una organización no cuenta cuando es ella misma la que publica. Intensidad y confianza: en esta fase, la intensidad es la cobertura (cuántos titulares). Desde la Fase 2 se suma la interacción en X. La confianza depende de cuántas fuentes distintas mencionaron la narrativa. Búsquedas: para cada narrativa la IA propone 1 o 2 palabras que la gente escribiría en Google, y se consulta
+Google Trends para ese término por separado. Se compara el día de más búsquedas de la última semana con su nivel habitual (la mediana de las 8 semanas anteriores): «×5» quiere decir que se buscó 5 veces más que lo normal. Google Trends no entrega cantidades exactas, solo comparaciones; cuando un término tiene muy pocas búsquedas aparece como «pocas búsquedas». Instagram: se leen las cuentas públicas
+de empresa o creador de las canastas, con la API oficial de Meta. Solo conteos agregados: nunca quién comentó o dio "me gusta". Privacidad: solo datos agregados y fuentes públicas. Afluentes nunca identifica ni sigue a personas comunes. Datos agregados, sin identificar personas. Fuentes: medios y sitios chilenos (vía Google Noticias, RSS y GDELT), YouTube, Instagram y Google Trends. Actualizado: —
+Cómo se mide
+
+DATOS QUE DIBUJA (JSON):
+{
+"generado": "2026-12-16",
+"ajustes": {
+"min_fuentes_por_nicho": 2,
+"trasciende": {
+"min_nichos": 5,
+"min_busquedas": 40
+},
+"confianza": {
+"alta": 40,
+"media": 15
+},
+"ventana_dias": 7
+},
+"nichos_info": {
+"ambientalismo": {
+"nombre": "Ambientalismo",
+"grupo": "referencia",
+"color": "#2E7D32"
+},
+"futbol": {
+"nombre": "Fútbol y deportes",
+"grupo": "masivo",
+"color": "#0B7A75"
+},
+"farandula": {
+"nombre": "Farándula y entretenimiento",
+"grupo": "masivo",
+"color": "#C2337A"
+},
+"humor": {
+"nombre": "Humor y memes",
+"grupo": "masivo",
+"color": "#D9600F"
+},
+"finanzas": {
+"nombre": "Finanzas y emprendimiento",
+"grupo": "vida_cotidiana",
+"color": "#8E44AD"
+},
+"hogar": {
+"nombre": "Hogar, familia y consumo",
+"grupo": "vida_cotidiana",
+"color": "#1D5FD1"
+},
+"salud": {
+"nombre": "Salud y bienestar",
+"grupo": "vida_cotidiana",
+"color": "#C0392B"
+},
+"mascotas": {
+"nombre": "Mascotas y animales",
+"grupo": "vida_cotidiana",
+"color": "#B9770E"
+},
+"jovenes": {
+"nombre": "Jóvenes y cultura urbana",
+"grupo": "identitario",
+"color": "#E0457B"
+},
+"pueblos": {
+"nombre": "Pueblos originarios",
+"grupo": "identitario",
+"color": "#6D4C41"
+},
+"tecnologia": {
+"nombre": "Tecnología y gaming",
+"grupo": "identitario",
+"color": "#7A4FD6"
+},
+"fe": {
+"nombre": "Comunidades de fe",
+"grupo": "identitario",
+"color": "#5D6D7E"
+},
+"derecha": {
+"nombre": "Derecha digital",
+"grupo": "politico",
+"color": "#1F3A93"
+},
+"izquierda": {
+"nombre": "Izquierda digital",
+"grupo": "politico",
+"color": "#A93226"
+}
+},
+"marcos_info": {
+"economia": "Economía",
+"salud": "Salud",
+"identidad": "Identidad local",
+"seguridad": "Seguridad",
+"humano": "Interés humano",
+"humor": "Humor",
+"soluciones": "Soluciones"
+},
+"kpis": {
+"narrativas": 628,
+"narrativas_def": 2,
+"narrativas_previas": null,
+"trascendieron": 0,
+"nuevas_creciendo": 3,
+"nichos": 15,
+"fuentes": 566,
+"fuentes_activas": 457,
+"titulares": 20174,
+"minimos_nicho": {
+"hogar": 2,
+"futbol": 3,
+"izquierda": 8,
+"finanzas": 3,
+"tecnologia": 2,
+"mascotas": 2,
+"fe": 2,
+"humor": 2,
+"derecha": 6,
+"ambientalismo": 2,
+"farandula": 4,
+"jovenes": 2,
+"salud": 2,
+"pueblos": 2
+}
+},
+"avisos": [
+{
+"tipo": "fuentes",
+"texto": "152 de 566 fuentes no trajeron datos en algún canal en la última recolección (detalle en «Estado de las fuentes»). Entre ellas, medios regio"
+}
+],
+"lectura": {
+"puntos": [
+"Deporte y espectáculos lidera la agenda con 13,3% del total y sube 6,1 puntos, con mayor peso en la derecha digital (5,8%).",
+"Gobierno y política ocupa 6,5% del total, con 16,5% en izquierda y 11,9% en derecha, y la izquierda la cubre más.",
+"Medio ambiente y clima tiene solo 2,2% del total, pero 31,7% de lo que publica el ambientalismo, con inclinación -0,67.",
+"Seguridad y delincuencia y Economía y costo de vida aparecen en tercer y cuarto lugar, con inclinación leve hacia la derecha en seguridad.",
+"… (1 más)"
+],
+"temas": [
+{
+"id": "deporte_espectaculos",
+"tema": "Deporte y espectáculos",
+"peso": 13.3,
+"cambio": 6.1,
+"inclinacion": 0.43,
+"lado": "pesa más en la derecha",
+"actor": "Municipalidades"
+},
+{
+"id": "gobierno_politica",
+"tema": "Gobierno y política",
+"peso": 6.5,
+"cambio": 0.9,
+"inclinacion": -0.16,
+"lado": "parejo entre derecha e izquierda",
+"actor": "José Antonio Kast"
+},
+{
+"id": "seguridad",
+"tema": "Seguridad y delincuencia",
+"peso": 5.6,
+"cambio": 2.0,
+"inclinacion": 0.46,
+"lado": "pesa más en la derecha",
+"actor": "Carabineros"
+},
+{
+"id": "economia",
+"tema": "Economía y costo de vida",
+"peso": 3.4,
+"cambio": 1.0,
+"inclinacion": 0.16,
+"lado": "parejo entre derecha e izquierda",
+"actor": "Gobierno / La Moneda"
+},
+"… (1 más)"
+],
+"analisis": [
+{
+"titulo": "Los temas de la semana",
+"texto": "La agenda de la semana está dominada por deporte y espectáculos (13,3%), seguido por gobierno y política (6,5%) y seguridad y delincuencia ("
+},
+{
+"titulo": "Quién los empuja",
+"texto": "En deporte y espectáculos, los actores más nombrados son Franco Parisi y el Gobierno o La Moneda, además de municipalidades y comunidades. E"
+},
+{
+"titulo": "Cómo lo cuenta cada lado",
+"texto": "Por las muestras de titulares, la derecha digital cubre deporte y espectáculos con eventos de entretenimiento y programas de televisión, y e"
+},
+{
+"titulo": "El ángulo ambiental",
+"texto": "El ambientalismo concentra su atención en medio ambiente y clima, donde 31,7% de sus publicaciones se dirige a ese tema. Los titulares se re"
+},
+"… (2 más)"
+],
+"por": "ia",
+"semana": "2026-S51",
+"fecha": "2026-12-15",
+"titulares": [
+{
+"titulo": "Seguir haciendo lo que no funciona - El Líbero",
+"fuente": "El Líbero",
+"fecha": "2026-12-15",
+"lado": "derecha",
+"tema": "Gobierno y política"
+},
+{
+"titulo": "Peras y manzanas: movimientos sociales y elecciones",
+"fuente": "El Ciudadano",
+"fecha": "2026-12-15",
+"lado": "izquierda",
+"tema": "Gobierno y política"
+},
+{
+"titulo": "Indicador de Violencia e Impunidad - El Líbero",
