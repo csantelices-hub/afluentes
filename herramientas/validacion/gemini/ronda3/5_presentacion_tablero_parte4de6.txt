@@ -1,0 +1,61 @@
+PARTE 4 DE 6. No respondas todavía: solo contesta «Recibida la parte 4».
+
+
+    const pasos = (n.recorrido || []).map((p, i, a) => `<span style="display:inline-flex;align-items:center;gap:8px"><span class="chip${i === a.length - 1 ? " ult" : ""}" style="border-left:6px solid ${color(p.nicho)}"><strong>${esc(fechaLarga(p.fecha))}</strong> ${esc(nNicho(p.nicho))}</span>${i < a.length - 1 ? '<span aria-hidden="true" style="color:#8A96A3">→</span>' : ""}</span>`).join("");
+    const tits = (n.titulares || []).map((t) => `<li><a class="ext" href="${url(t.enlace)}" target="_blank" rel="noopener noreferrer">${esc(t.titulo)}${EXT}</a> <span class="muted">· ${esc(t.fuente)} (${esc(nNicho(t.nicho))})</span></li>`).join("");
+    $("detalle").innerHTML = `
+      <div class="det-cab"><div style="display:flex;flex-direction:column;gap:4px"><div class="sobre">Detalle de la narrativa</div><h2 style="font-size:26px">${esc(n.nombre)}</h2>
+        <p class="small muted" style="margin:0">${n.resumen ? esc(n.resumen) + " · " : ""}${n.tema && n.tema !== "otros" ? "Tema: " + esc(((S.datos.agenda || {}).temas || []).find((t) => t.id === n.tema)?.nombre || n.tema) + " · " : ""}Marco: ${esc(nMarco(n.marco))} · ${CUAD[n.cuadrante]} · búsqueda en Google: «${esc(n.busqueda || "—")}»</p></div>
+        <label class="campo">Narrativa <select id="selnar">${S.datos.narrativas.map((x) => `<option value="${esc(x.id)}"${x.id === n.id ? " selected" : ""}>${esc(corto(x.nombre))}</option>`).join("")}</select></label></div>
+      <div class="det-cuerpo">
+        <div style="display:flex;flex-direction:column;gap:8px;flex:none"><div style="font-weight:600">Búsquedas por región${tip("Índice de Google Trends por región en los últimos 7 días, de 0 a 100: 100 es la región donde el tema pesó más dentro de lo que se busca. No es la cantidad de búsquedas ni depende de la población.")}</div>
+          <div class="xs muted">Mapa esquemático, de norte a sur</div><div class="mapa" role="img" aria-label="Índice de búsqueda por región de norte a sur">${mapa}</div>
+          <div style="display:flex;flex-direction:column;gap:4px;margin-top:8px"><div class="escala">${["#E3ECFB", "#B9CFF4", "#85A9E8", "#4F80DA", "#1D4BA8"].map((c) => `<span style="background:${c}"></span>`).join("")}</div><div class="xs muted" style="display:flex;justify-content:space-between;width:220px"><span>0</span><span>índice</span><span>100</span></div></div></div>
+        <div class="det-der">
+          <div class="grid2"><div><div class="small" style="font-weight:600;color:var(--blue2)">Donde más se buscó</div><div>${conDato.length ? esc(orden.slice(0, 3).map((x) => x[0]).join(" · ")) : "—"}</div></div>
+            <div><div class="small muted" style="font-weight:600">Donde menos se buscó</div><div>${conDato.length ? esc(orden.slice(-3).reverse().map((x) => x[0]).join(" · ")) : "—"}</div></div></div>
+          <div class="caja" style="font-size:14px"><strong>Lectura:</strong> ${nota}</div>
+          <div style="display:flex;flex-direction:column;gap:10px"><div style="font-weight:600">Recorrido entre nichos${tip("Día en que la narrativa apareció por primera vez en cada nicho alcanzado. El primero es el nicho de entrada.")}</div>
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px">${pasos || '<span class="vacio">Todavía no alcanza ningún nicho con 2 fuentes.</span>'}</div>
+            ${(n.actores || []).length ? `<p class="small" style="margin:0"><strong>De quién se habla:</strong> ${n.actores.map((a) => `${esc(a.nombre)} (${a.menciones})`).join(" · ")}</p>` : ""}
+            <p class="small muted" style="margin:0">Entró por ${esc(nNicho(n.entrada))}. ${n.fuentes} fuentes distintas, ${n.intensidad} titulares esta semana (${n.intensidad_previa} la anterior).</p></div>
+          <div style="display:flex;flex-direction:column;gap:8px"><div style="font-weight:600">Titulares</div><ul style="margin:0;padding-left:18px;font-size:14px;display:flex;flex-direction:column;gap:4px">${tits}</ul></div>
+          <div class="grid2"><div style="display:flex;flex-direction:column;gap:8px"><div style="font-weight:600">Cuentas principales en Instagram${tip("Cuentas públicas de las canastas que más interacción tuvieron con esta narrativa. Nunca personas comunes.")}</div>
+            ${(n.cuentas || []).length ? n.cuentas.map((c) => `<div style="display:flex;flex-direction:column;gap:2px;border-bottom:1px solid var(--line2);padding-bottom:8px"><a class="ext" href="${url(c.enlace)}" target="_blank" rel="noopener noreferrer" style="font-weight:600;font-size:14px">${esc(c.fuente)}${EXT}</a><span class="small muted">${esc(nNicho(c.nicho))} · ${num(c.interacciones)} interacciones en ${c.posts} ${c.posts === 1 ? "post" : "posts"}</span></div>`).join("") : '<span class="small muted">Ninguna cuenta de Instagram de las canastas habló de esto esta semana.</span>'}</div>
+            <div class="pronto"><strong>Edad del público</strong><br>La edad de quienes siguen @siguealchungungo está en «Nuestra cuenta». La edad del público general de un tema (TikTok) llega en una fase posterior. Las cuentas de X llegan en la Fase 2.</div></div></div>`;
+    $("selnar").onchange = (e) => elegir(e.target.value, false);
+  }
+
+  function linea(vals, c) {
+    if (!vals || vals.length < 2) return '<div class="xs muted" style="height:40px;display:flex;align-items:center">Sin serie todavía</div>';
+    const max = Math.max(100, ...vals), paso = 144 / (vals.length - 1);
+    const pts = vals.map((v, i) => `${(4 + i * paso).toFixed(1)},${(36 - (v / max) * 32).toFixed(1)}`).join(" ");
+    return `<svg aria-hidden="true" viewBox="0 0 152 40" style="width:100%;height:40px"><polyline points="${pts}" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+  }
+
+  function pintarTemas() {
+    const ts = S.datos.temas_fijos || [];
+    $("temas").innerHTML = `
+      <div class="fila"><h2>Temas fijos${tip("Temas que Afluentes sigue siempre, aunque esa semana nadie hable de ellos. La línea muestra el índice de búsquedas de las últimas 8 semanas; la flecha, el cambio respecto de la semana anterior.")}</h2><span class="small muted">Últimas 8 semanas · índice de búsquedas</span></div>
+      <div class="temas">${ts.map((t) => {
+        const d = t.indice != null && t.anterior != null ? t.indice - t.anterior : null;
+        const tr = d == null ? "flat" : d >= 3 ? "up" : d <= -3 ? "down" : "flat";
+        const c = { up: "#1D5FD1", down: "#B4440B", flat: "#5B6672" }[tr], fl = { up: "▲", down: "▼", flat: "=" }[tr];
+        return `<div class="tema"><div style="font-weight:600;font-size:14px">${esc(t.nombre)}</div>${linea(t.semanas_busqueda && t.semanas_busqueda.length ? t.semanas_busqueda : null, c)}
+          <div class="xs muted" style="display:flex;justify-content:space-between;gap:6px"><span>Índice ${t.indice == null ? "—" : t.indice} ${d == null ? "" : `<strong style="color:${c}">${fl} ${d > 0 ? "+" : ""}${d}</strong>`}</span><span>${t.titulares} titulares · ${t.nichos.length} nichos</span></div></div>`;
+      }).join("")}</div>`;
+  }
+
+  function pintarNichos() {
+    const ns = S.datos.nichos || [], n = ns.find((x) => x.id === S.nicho) || ns[0];
+    if (!n) return;
+    const puente = S.datos.fuentes_puente || [];
+    $("nichos").innerHTML = `
+      <h2>Vista por nicho${tip("Elige un nicho para ver qué narrativas circulan dentro de él esta semana, con qué marco y cuántas fuentes de su canasta se analizaron.")}</h2>
+      <div class="pills" role="group" aria-label="Elegir nicho">${ns.map((x) => `<button type="button" class="pill" data-n="${esc(x.id)}" aria-pressed="${x.id === n.id}">${esc(x.nombre)}</button>`).join("")}</div>
+      <div class="small muted">Fuentes con titulares esta semana: <strong style="color:var(--ink)">${n.fuentes_activas} de ${n.fuentes_canasta}</strong>${n.fuentes_caidas ? ` · ${n.fuentes_caidas} sin datos en la última recolección` : ""} · ${n.titulares} titulares${n.fuentes_canasta === 0 ? " · este nicho aún no tiene fuentes web (se mide desde la Fase 2)" : ""}</div>
+      <div class="tarjetas">${n.temas.length ? n.temas.map((t, i) => `<button type="button" class="tarjeta" data-id="${esc(t.id)}" style="text-align:left;background:#fff;cursor:pointer;font:inherit;color:inherit"><span class="xs muted">#${i + 1}</span><span style="font-weight:600">${esc(t.nombre)}</span><span class="small muted">Marco: ${esc(nMarco(t.marco))} · ${t.menciones} menciones</span></button>`).join("") : '<p class="vacio">Ninguna de las narrativas principales apareció en este nicho.</p>'}</div>
+      ${puente.length ? `<div class="caja"><div class="small" style="font-weight:600;margin-bottom:6px">Fuentes puente${tip("Fuentes que aparecen en varias de las narrativas que cruzaron muchos nichos esta semana. Sirven para ver quién conecta conversaciones.")}</div><div class="small">${puente.map((p) => `${esc(p.fuente)} <span class="muted">(${esc(nNicho(p.nicho))}, ${p.narrativas})</span>`).join(" · ")}</div></div>` : ""}`;
+    $("nichos").querySelectorAll("[data-n]").forEach((b) => (b.onclick = () => { S.nicho = b.dataset.n; pintarNichos(); }));
+    $("nichos").querySelectorAll(".tarjeta[data-id]").forEach((b) => (b.onclick = () => elegir(b.dataset.id, true)));
+  }

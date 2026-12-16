@@ -1,0 +1,220 @@
+PARTE 4 DE 7. No respondas todavía: solo contesta «Recibida la parte 4».
+
+
+        d = g.get(f"{g.yo}/insights", metric=metrica, period="day", metric_type="total_value", since=desde, until=hasta)
+        return d["data"][0]["total_value"]["value"]
+    except Exception as exc:
+        log.warning("Insight %s: %s", metrica, limpiar(exc))
+        return None
+
+
+def _demografia(g: Graph, corte: str) -> dict[str, int]:
+    try:
+        d = g.get(f"{g.yo}/insights", metric="follower_demographics", period="lifetime",
+                  metric_type="total_value", breakdown=corte)
+        res = d["data"][0]["total_value"]["breakdowns"][0]["results"]
+        return {r["dimension_values"][0]: r["value"] for r in res}
+    except Exception as exc:
+        log.warning("Demografía por %s: %s", corte, limpiar(exc))
+        return {}
+
+
+def cuenta_propia(g: Graph | None = None) -> dict:
+    g = g or Graph()
+    perfil = g.get(g.yo, fields="username,followers_count,media_count")
+    ahora = int(time.time())
+    semana, previa = (ahora - 7 * 86400, ahora), (ahora - 14 * 86400, ahora - 7 * 86400)
+    metricas = {}
+    for m in ("reach", "accounts_engaged", "total_interactions", "views"):
+        metricas[m] = {"semana": _total(g, m, *semana), "anterior": _total(g, m, *previa)}
+    edad, genero = _demografia(g, "age"), _demografia(g, "gender")
+
+    posts = []
+    limite = (hoy() - dt.timedelta(days=28)).isoformat()
+    for m in g.get(f"{g.yo}/media", fields="id," + CAMPOS_MEDIA, limit=40).get("data", []):
+        if m["timestamp"][:10] < limite:
+            continue
+        p = {"texto": _texto(m.get("caption"))[:140], "enlace": m.get("permalink", ""), "fecha": m["timestamp"][:10],
+             "tipo": m.get("media_product_type") or m.get("media_type"),
+             "me_gusta": m.get("like_count"), "comentarios": m.get("comments_count"), "caption": m.get("caption") or ""}
+        try:
+            ins = g.get(f"{m['id']}/insights", metric="reach,saved,shares,total_interactions")
+            p.update({x["name"]: (x.get("values") or [{}])[0].get("value", x.get("total_value", {}).get("value")) for x in ins["data"]})
+        except Exception as exc:
+            log.warning("Insights de una publicación propia: %s", limpiar(exc))
+        posts.append(p)
+    salida = {"fecha": hoy().isoformat(), "usuario": perfil.get("username"), "seguidores": perfil.get("followers_count"),
+              "publicaciones": perfil.get("media_count"), "metricas": metricas, "edad": edad, "genero": genero, "posts": posts}
+    escribir_json(DATOS / "instagram" / "propia.json", salida)
+    log.info("Cuenta propia: %s publicaciones de las últimas 4 semanas", len(posts))
+    return salida
+
+
+def correr(dias: int = 2) -> dict:
+    """Referentes siempre; cuenta propia solo si `cuenta_propia: true` en config/ajustes.yaml.
+    Si no hay token, o si `instagram_activo: false`, no hace nada y lo informa."""
+    if not ajustes().get("instagram_activo", True):
+        log.info("Instagram: pausado (instagram_activo: false en config/ajustes.yaml)")
+        return {"activo": False, "motivo": "pausado"}
+    try:
+        g = Graph()
+    except SinToken as exc:
+        log.info("Instagram: %s", exc)
+        return {"activo": False, "motivo": "sin_token"}
+    res = {"activo": True}
+    try:
+        res["referentes"] = referentes(dias, g)
+    except Exception as exc:
+        log.warning("Instagram referentes falló: %s", limpiar(exc))
+        res["error"] = limpiar(exc)[:200]
+    propia = DATOS / "instagram" / "propia.json"
+    if ajustes().get("cuenta_propia", False):
+        try:
+            cuenta_propia(g)
+        except Exception as exc:
+            log.warning("Instagram cuenta propia falló: %s", limpiar(exc))
+            res["error"] = limpiar(exc)[:200]
+    elif propia.exists():
+        # Las estadísticas internas no se publican: si quedó un archivo de antes, se borra.
+        propia.unlink()
+    escribir_json(DATOS / "estado" / "instagram.json", {"fecha": hoy().isoformat(), **{k: v for k, v in res.items() if k != "referentes"}})
+    return res
+
+
+if __name__ == "__main__":
+    # Corrida solo de Instagram (workflow «Instagram»): suma una tanda de cuentas entre corridas diarias.
+    try:
+        if ajustes().get("instagram_activo", True):
+            referentes()
+        else:
+            log.info("Instagram: pausado (instagram_activo: false en config/ajustes.yaml)")
+    except SinToken as exc:
+        log.info("Instagram: %s", exc)
+
+===== ARCHIVO: afluentes/comun.py =====
+"""Utilidades compartidas: rutas, lectura de configuración y archivos de datos."""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import logging
+import os
+import re
+import unicodedata
+from pathlib import Path
+
+import threading
+import time
+
+import requests
+import yaml
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
+
+RAIZ = Path(__file__).resolve().parent.parent
+CONFIG = RAIZ / "config"
+# Se pueden cambiar para pruebas (por ejemplo, con datos de ejemplo en /tmp).
+DATOS = Path(os.environ.get("AFLUENTES_DATOS", RAIZ / "data"))
+SITIO = Path(os.environ.get("AFLUENTES_SITIO", RAIZ / "site"))
+
+logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+log = logging.getLogger("afluentes")
+
+
+def leer_yaml(nombre: str) -> dict:
+    with open(CONFIG / nombre, encoding="utf-8") as f:
+        return yaml.safe_load(f)
+
+
+def ajustes() -> dict:
+    return leer_yaml("ajustes.yaml")
+
+
+def nichos() -> dict:
+    return leer_yaml("nichos.yaml")["nichos"]
+
+
+def temas_fijos() -> list[dict]:
+    return leer_yaml("temas_fijos.yaml")["temas"]
+
+
+def marcos() -> list[dict]:
+    return leer_yaml("marcos.yaml")["marcos"]
+
+
+def hoy() -> dt.date:
+    return dt.datetime.now(dt.timezone.utc).date()
+
+
+def escribir_json(ruta: Path, datos) -> None:
+    """Escribe en un archivo temporal y lo reemplaza de una vez: si la corrida se corta a mitad,
+    el archivo anterior queda intacto en vez de quedar a medio escribir."""
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    tmp = ruta.with_name(ruta.name + ".tmp")
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(datos, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, ruta)
+
+
+# ---------- red ----------
+_hilo = threading.local()
+
+
+def sesion() -> requests.Session:
+    """Una sesión HTTP por hilo, con conexiones reutilizadas y reintentos ante fallas pasajeras
+    (cortes de conexión y errores 500/502/503/504). Los 429 (demasiadas consultas) no se reintentan
+    aquí: cada recolector decide cuánto esperar."""
+    s = getattr(_hilo, "s", None)
+    if s is None:
+        s = requests.Session()
+        reintentos = Retry(total=3, connect=3, read=2, status=2, backoff_factor=1.5,
+                           status_forcelist=(500, 502, 503, 504), allowed_methods=("GET", "HEAD"),
+                           respect_retry_after_header=True, raise_on_status=False)
+        adaptador = HTTPAdapter(max_retries=reintentos, pool_connections=16, pool_maxsize=16)
+        s.mount("https://", adaptador)
+        s.mount("http://", adaptador)
+        _hilo.s = s
+    return s
+
+
+def espera_429(r: requests.Response, intento: int) -> float:
+    """Segundos a esperar tras un 429: lo que pida el servidor (Retry-After) o 20 s, 60 s, 120 s."""
+    try:
+        return min(float(r.headers.get("Retry-After", "")), 180.0)
+    except ValueError:
+        return (20.0, 60.0, 120.0)[min(intento, 2)]
+
+
+def leer_json(ruta: Path, defecto=None):
+    if not ruta.exists():
+        return defecto
+    with open(ruta, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def anexar_jsonl(ruta: Path, filas: list[dict]) -> None:
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    with open(ruta, "a", encoding="utf-8") as f:
+        for fila in filas:
+            f.write(json.dumps(fila, ensure_ascii=False) + "\n")
+
+
+def leer_jsonl(ruta: Path) -> list[dict]:
+    if not ruta.exists():
+        return []
+    with open(ruta, encoding="utf-8") as f:
+        return [json.loads(l) for l in f if l.strip()]
+
+
+_MEDIDA = re.compile(r"\b\d+([.,]\d+)?(cm|mm|mts?|kg|grs?|lts?|ml|cc|gb|tb|mah)\b|\b\d+([.,]\d+)?\s?x\s?\d+([.,]\d+)?\s?(cm|mm|m|mts)?\b|\d+([.,]\d+)?/\d+\"", re.I)
+_CODIGO = re.compile(r"\b(?=[A-Z0-9-]*\d{3,})(?=[A-Z0-9-]*[A-Z]{2,})[A-Z0-9-]{6,}\b")
+_BASURA = re.compile(r"\.pdf\b|^b[uú]squeda:|results? with digital objects|\bpage \d+ of \d+|todos los derechos reservados|"
+                     r"^untitled$|iniciar sesi[oó]n|^cerrar$|^suscr[ií]bete$|^suscribirse$|compra online|^edici[oó]n impresa$|"
+                     # avisos de empleo y concursos (no son opinión)
+                     r"^se (busca|necesita|requiere)n? |proceso de (selecci[oó]n|admisi[oó]n)|^oferta(s)? (de )?(empleo|trabajo)|"
+                     r"llamado a concurso|^concurso p[uú]blico", re.I)
+_CANALES_WEB = ("google", "rss", "gdelt", "sitio")
+# Episodios de programas y guías de transmisión: se repiten con la fecha y no son narrativas
+_DIA = r"(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo|monday|tuesday|wednesday|thursday|friday|saturday|sunday)"
+_MES = r"(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)"
+_PROGRAMA = re.compile(rf"\b{_DIA},?\s+\d{{1,2}}\s+(de\s+)?{_MES}(\s+(de\s+)?\d{{4}})?\.?\s*$|"

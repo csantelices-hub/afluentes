@@ -1,0 +1,260 @@
+PARTE 1 DE 3. Te voy a enviar el material en 3 partes. No respondas todavía: solo contesta «Recibida la parte 1» y espera la siguiente.
+
+Actúa como auditor de operación y confiabilidad de un sistema automático que corre en GitHub Actions y publica un tablero en GitHub Pages desde un repositorio público. Abajo están los flujos de GitHub Actions, el programa principal que orquesta la corrida diaria y el script que junta la reconstrucción histórica. Tu trabajo es encontrar fallas que pasan sin aviso, no aprobar.
+
+HECHOS OBSERVADOS:
+- La reconstrucción histórica de una noche encontró 3.575 titulares en 15 trabajos paralelos; el paso final que los junta chocó con un conflicto de git contra el commit de la corrida diaria, no guardó nada y el flujo terminó marcado como exitoso.
+- Si se acaban los créditos de la IA o la clave falla, el sistema vuelve sin avisar a clasificar por palabras clave, que coincide con la IA solo en el 35 % de los casos.
+- El token de Instagram no tiene renovación automática; no se sabe si vence.
+- La copia diaria de la planilla de fuentes al repositorio estaba pausada sin que nadie lo notara.
+- El tablero publica cada día datos nuevos, pero la minuta escrita por IA se regenera una vez por semana.
+- Google Trends se lee con una librería no oficial y GDELT y Google limitan consultas desde las IP de GitHub.
+
+RESPONDE EN ESTE ORDEN, cada punto con archivo y gravedad:
+1. Fallas que hoy pasan sin aviso (pasos que terminan bien sin haber hecho su trabajo, errores tragados, datos parciales publicados como completos).
+2. Choques entre flujos (concurrencia, commits que se pisan, orden de ejecución) y cómo evitarlos.
+3. Seguridad del repositorio público: secretos, permisos de los flujos, qué queda expuesto.
+4. Qué debería verificar el sistema al final de cada corrida antes de publicar, con condiciones concretas (por ejemplo, porcentaje mínimo clasificado por IA).
+5. Qué avisos debería mostrar el tablero o enviar por correo, y cuándo.
+6. Los 5 cambios que más mejorarían la confiabilidad, en orden.
+No inventes: si algo depende de un archivo que no está aquí, dilo.
+
+===== ARCHIVO: .github/workflows/buscar_fuentes.yml =====
+name: Buscar fuentes
+
+# Busca y verifica fuentes (sitio, Instagram, YouTube, feed) a partir de una lista de entrada.
+# Se corre a mano sobre la rama `busqueda`; el resultado se guarda en esa misma rama.
+on:
+  workflow_dispatch:
+    inputs:
+      entrada:
+        description: "Archivo de entrada (en herramientas/busqueda/)"
+        default: "entrada_1.json"
+      dias:
+        description: "Días hacia atrás"
+        default: "14"
+
+permissions:
+  contents: write
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Buscar y verificar
+        timeout-minutes: 160
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          ENTRADA: ${{ inputs.entrada }}
+          DIAS: ${{ inputs.dias }}
+          AFLUENTES_DATOS: /tmp/datos
+        run: python -m afluentes.buscar_fuentes "herramientas/busqueda/$ENTRADA" "herramientas/busqueda/resultado_$ENTRADA" "$DIAS"
+      - name: Guardar el resultado
+        if: always()
+        run: |
+          git config user.name "afluentes-bot"
+          git config user.email "afluentes-bot@users.noreply.github.com"
+          git add herramientas/busqueda/
+          git commit -m "Resultado de la búsqueda de fuentes ($ENTRADA)" || true
+          git pull --rebase
+          git push
+        env:
+          ENTRADA: ${{ inputs.entrada }}
+
+===== ARCHIVO: .github/workflows/diario.yml =====
+name: Diario
+
+on:
+  schedule:
+    - cron: "17 10 * * *"   # todos los días, 7:17 de la mañana en Chile (verano)
+  workflow_dispatch:
+    inputs:
+      lectura:
+        description: "Reescribir la lectura de la semana"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: afluentes
+  cancel-in-progress: false
+
+jobs:
+  correr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Recolectar y calcular
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python -m afluentes.main ${{ inputs.lectura && '--lectura' || '' }}
+      - name: Guardar datos en el repositorio
+        run: |
+          git config user.name "afluentes-bot"
+          git config user.email "afluentes-bot@users.noreply.github.com"
+          git add data site/data
+          git diff --cached --quiet || git commit -m "Datos del $(date -u +%F)"
+          git pull --rebase
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true   # GitHub a veces no encuentra el paquete recién subido: se reintenta
+      - name: Esperar antes de reintentar
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 90
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+
+===== ARCHIVO: .github/workflows/historico.yml =====
+name: Histórico (3 meses)
+
+# Se corre a mano desde la pestaña Actions (o cuando se agregan fuentes nuevas).
+# Reparte el trabajo en un trabajo por nicho, de a 5 a la vez, y al final une
+# todo y lo guarda en data/articulos. GDELT limita mucho las consultas desde
+# GitHub, así que puede tardar muchas horas: por eso solo el paso final (unir)
+# espera su turno con la corrida diaria; la recolección no la bloquea.
+on:
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Días hacia atrás"
+        default: "90"
+
+permissions:
+  contents: write
+
+jobs:
+  nicho:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        nicho: [ambientalismo, futbol, farandula, humor, finanzas, hogar, salud, mascotas, jovenes, regiones,
+                pueblos, tecnologia, fe, derecha, izquierda]
+    env:
+      AFLUENTES_DATOS: ${{ github.workspace }}/hist
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: timeout 280m python -m afluentes.historico_gdelt "${{ inputs.dias }}" "${{ matrix.nicho }}" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hist-${{ matrix.nicho }}
+          path: hist/articulos
+          if-no-files-found: ignore
+          retention-days: 3
+
+  unir:
+    needs: nicho
+    if: always()
+    runs-on: ubuntu-latest
+    concurrency:
+      group: afluentes
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: hist-*
+          path: descargas
+      - run: python herramientas/unir_historico.py descargas
+      - run: |
+          git config user.name "afluentes-bot"
+          git config user.email "afluentes-bot@users.noreply.github.com"
+          git add data/articulos
+          git diff --cached --quiet && exit 0
+          git commit -m "Histórico de titulares (GDELT)"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 10; done
+
+===== ARCHIVO: .github/workflows/instagram.yml =====
+name: Instagram
+
+# Segunda tanda diaria de cuentas de Instagram. Meta deja unas 90 consultas por hora,
+# así que la corrida diaria lee una parte y esta lee la siguiente; los datos entran
+# a las narrativas en la corrida diaria del día siguiente.
+on:
+  schedule:
+    - cron: "43 19 * * *"   # 16:43 en Chile (verano)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: afluentes
+  cancel-in-progress: false
+
+jobs:
+  instagram:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Leer cuentas
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python -m afluentes.instagram
+      - name: Guardar datos
+        run: |
+          git config user.name "afluentes-bot"
+          git config user.email "afluentes-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Instagram del $(date -u +%F)"
+          git pull --rebase
+          git push
+
+===== ARCHIVO: .github/workflows/probar_ia.yml =====
+name: Probar IA
+
+# Comprueba en un minuto que la clave de Claude (secreto ANTHROPIC_API_KEY) funciona y tiene créditos.
+# No escribe nada en el repositorio.
+on:
+  workflow_dispatch:
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4

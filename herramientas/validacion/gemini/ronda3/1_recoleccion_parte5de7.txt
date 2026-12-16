@@ -1,0 +1,204 @@
+PARTE 5 DE 7. No respondas todavía: solo contesta «Recibida la parte 5».
+
+
+                       rf"[-–|]\s*{_DIA}?\s*\d{{1,2}}\s+de\s+{_MES}(\s+(de\s+)?\d{{4}})?\.?\s*$|"
+                       r"\b\d{2}-\d{2}-\d{4}\b|^(d[oó]nde|c[oó]mo) ver\b|\bhor[oó]scopo\b|resultados? (del )?(kino|loto)\b", re.I)
+
+
+def _sin_sufijo(titulo: str, fuente: str = "", dominio: str = "") -> str:
+    """Quita el « - Nombre del medio» que Google Noticias agrega al final, solo si ese final es el medio."""
+    partes = re.split(r"\s+[-–|]\s+", titulo.strip())
+    if len(partes) < 2:
+        return titulo.strip().lstrip("-–| ").strip()
+    ref = set(normalizar(fuente + " " + dominio.split("/")[0].replace(".", " ")).split()) - {"cl", "com", "www", "de", "la", "el"}
+    compacto = re.sub(r"[^a-z0-9]", "", normalizar(fuente + dominio.split("/")[0]))
+
+    def es_medio(x: str) -> bool:
+        c = re.sub(r"[^a-z0-9]", "", normalizar(x))
+        return bool(set(normalizar(x).replace(".", " ").split()) & ref) or (len(c) >= 4 and (c in compacto or compacto in c))
+
+    while len(partes) > 1 and (not partes[-1] or es_medio(partes[-1])):
+        partes.pop()
+    return " - ".join(partes).strip().lstrip("-–| ").strip()
+
+
+def es_ruido(a: dict) -> str | None:
+    """Motivo si el «titular» no es una noticia (ficha de producto, menú, portada de sección, PDF), o None."""
+    titulo = (a.get("titulo") or "").strip()
+    if _PROGRAMA.search(titulo):
+        return "programa"
+    if a.get("canal") not in _CANALES_WEB:
+        return None
+    if titulo[:1] in "-–|":  # Google no encontró titular: solo queda el nombre del sitio
+        return "vacío"
+    base = _sin_sufijo(titulo, a.get("fuente", ""), a.get("dominio") or "")
+    if not base:
+        return "vacío"
+    ref = set(normalizar(a.get("fuente", "") + " " + (a.get("dominio") or "").replace(".", " ")).split())
+    if set(normalizar(base).split()) <= ref | {"de", "del", "la", "el", "los", "las", "y"}:
+        return "vacío"  # el «titular» es el nombre de la fuente
+    if _BASURA.search(base):
+        return "no es noticia"
+    if _MEDIDA.search(base) or _CODIGO.search(base):
+        return "producto"
+    if len([w for w in base.split() if any(c.isalnum() for c in w)]) < 4:
+        return "corto"
+    partes = [x for x in re.split(r"\s+[-–|]\s+", base) if x]
+    if len(partes) >= 2 and len(partes[0].split()) == 1:
+        return "no es noticia"  # título de página («Vancouver - Revista ... - Universidad»), no un titular
+    return None
+
+
+def sitios_tienda() -> set[str]:
+    return set(ajustes().get("sitios_tienda") or [])
+
+
+def articulos_recientes(dias: int, hasta: dt.date | None = None) -> list[dict]:
+    """Todos los titulares guardados de los últimos `dias` días, sin duplicados ni ruido."""
+    hasta = hasta or hoy()
+    tiendas = sitios_tienda()
+    vistos, salida = set(), []
+    for i in range(dias):
+        dia = hasta - dt.timedelta(days=i)
+        for a in leer_jsonl(DATOS / "articulos" / f"{dia.isoformat()}.jsonl"):
+            if es_ruido(a) or (a.get("canal") in _CANALES_WEB and a.get("dominio") in tiendas):
+                continue
+            clave = a.get("enlace") or (a["fuente"], a["titulo"])
+            if clave in vistos:
+                continue
+            vistos.add(clave)
+            salida.append(a)
+    return salida
+
+
+def normalizar(texto: str) -> str:
+    """Minúsculas y sin tildes, para comparar palabras."""
+    texto = unicodedata.normalize("NFKD", texto.lower())
+    return "".join(c for c in texto if not unicodedata.combining(c))
+
+
+def contiene(texto: str, palabras: list[str]) -> bool:
+    t = " " + re.sub(r"[^a-z0-9ñ ]", " ", normalizar(texto)) + " "
+    return any(f" {normalizar(p)} " in t for p in palabras)
+
+
+# ---------------- uso de la API de Claude ----------------
+
+USO_IA: dict[str, dict[str, int]] = {}
+
+
+def registrar_uso(tarea: str, respuesta) -> None:
+    """Suma los tokens de una llamada a Claude (para el registro de gasto de la corrida)."""
+    u = getattr(respuesta, "usage", None)
+    d = USO_IA.setdefault(tarea, {"llamadas": 0, "entrada": 0, "salida": 0})
+    d["llamadas"] += 1
+    d["entrada"] += int(getattr(u, "input_tokens", 0) or 0)
+    d["salida"] += int(getattr(u, "output_tokens", 0) or 0)
+
+
+def guardar_uso(fecha: str) -> dict:
+    """Agrega la corrida a data/estado/uso_ia.json (últimas 90) y devuelve el resumen para el dashboard."""
+    ruta = DATOS / "estado" / "uso_ia.json"
+    hist = leer_json(ruta, {"corridas": []})
+    corrida = {"fecha": fecha, "por_tarea": dict(USO_IA),
+               "entrada": sum(d["entrada"] for d in USO_IA.values()), "salida": sum(d["salida"] for d in USO_IA.values()),
+               "llamadas": sum(d["llamadas"] for d in USO_IA.values())}
+    hist["corridas"] = (hist.get("corridas", []) + [corrida])[-90:]
+    escribir_json(ruta, hist)
+    mes = fecha[:7]
+    del_mes = [c for c in hist["corridas"] if c["fecha"].startswith(mes)]
+    return {"corrida": corrida, "mes": mes, "mes_entrada": sum(c["entrada"] for c in del_mes),
+            "mes_salida": sum(c["salida"] for c in del_mes), "mes_llamadas": sum(c["llamadas"] for c in del_mes),
+            "corridas_mes": len(del_mes)}
+
+
+def preguntar_claude(tarea: str, prompt: str, max_tokens: int, cliente=None) -> str:
+    """Llama a Claude sin razonamiento extendido (más barato) y devuelve solo el texto de la respuesta.
+
+    Algunos modelos devuelven primero un bloque de razonamiento: se ignoran los bloques que no son texto.
+    """
+    if cliente is None:
+        import anthropic
+        cliente = anthropic.Anthropic()
+    r = cliente.messages.create(model=ajustes()["modelo_ia"], max_tokens=max_tokens, thinking={"type": "disabled"},
+                                messages=[{"role": "user", "content": prompt}])
+    registrar_uso(tarea, r)
+    return "".join(getattr(b, "text", "") for b in r.content if getattr(b, "type", "") == "text")
+
+===== ARCHIVO: afluentes/revisar_fuentes.py =====
+"""Revisión puntual: ¿cada fuente publicó algo en las últimas semanas?
+
+Para cada fuente de config/nichos.yaml busca su publicación más reciente dentro de
+`dias` (14 por defecto) en todos sus canales:
+
+- web: su RSS propio si lo tiene; si no, Google Noticias. Si Google no trae nada,
+  revisa si el sitio responde y si tiene un feed propio (/feed, /rss) con fechas.
+  Un sitio que Google no indexa no está necesariamente inactivo.
+- youtube: el feed público del canal.
+- instagram: Business Discovery (necesita IG_TOKEN; solo cuentas de empresa o creador).
+
+Escribe data/estado/actividad_fuentes.json y .csv con una fila por fuente.
+
+Uso: python -m afluentes.revisar_fuentes [dias]
+"""
+from __future__ import annotations
+
+import csv
+import datetime as dt
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
+
+import requests
+
+from .comun import DATOS, escribir_json, hoy, log
+from .recolectar_medios import CABECERAS, _feed, _fecha, google_lote, google_noticias, todas_las_fuentes, youtube
+
+CANALES = ("web", "instagram", "youtube")
+
+
+def _mas_reciente(items: list[dict]) -> str | None:
+    return max((i["fecha"] for i in items), default=None)
+
+
+def _sitio(dominio: str, limite: str) -> dict:
+    """Para fuentes que Google no trajo: ¿el sitio responde? ¿tiene un feed propio con fechas?"""
+    base = f"https://{dominio.rstrip('/')}"
+    try:
+        r = requests.get(base, headers=CABECERAS, timeout=20, allow_redirects=True)
+        if r.status_code >= 400:
+            return {"estado": f"el sitio responde con error {r.status_code}"}
+    except requests.RequestException as exc:
+        return {"estado": f"el sitio no responde ({type(exc).__name__})"}
+    for ruta in ("/feed/", "/rss", "/feed.xml", "/rss.xml", "/index.xml"):
+        try:
+            feed = _feed(base + ruta)
+        except Exception:
+            continue
+        fechas = [_fecha(e) for e in feed.entries if e.get("published_parsed") or e.get("updated_parsed")]
+        if fechas:
+            ultima = max(fechas)
+            return {"ultima": ultima if ultima >= limite else None, "ultima_vista": ultima, "rss": base + ruta,
+                    "estado": "activa (feed propio)" if ultima >= limite else "sin publicaciones recientes (feed propio)"}
+    return {"estado": "el sitio responde, pero Google Noticias no lo encuentra y no tiene feed"}
+
+
+def revisar(dias: int = 14) -> list[dict]:
+    limite = (hoy() - dt.timedelta(days=dias)).isoformat()
+    fuentes = list(todas_las_fuentes())
+    res = {f["nombre"]: {"nicho": nid, "fuente": f["nombre"]} for nid, f in fuentes}
+
+    # 1. Web: RSS propio
+    for nid, f in fuentes:
+        if f.get("rss"):
+            try:
+                feed = _feed(f["rss"])
+                fechas = [_fecha(e) for e in feed.entries]
+                u = max(fechas, default=None)
+                res[f["nombre"]]["web"] = {"ultima": u if u and u >= limite else None, "ultima_vista": u,
+                                           "estado": "activa (RSS)" if u and u >= limite else "sin publicaciones recientes (RSS)"}
+            except Exception as exc:
+                res[f["nombre"]]["web"] = {"estado": f"el RSS falló ({type(exc).__name__})"}
+
+    # 2. Web: Google Noticias, en lotes
+    pendientes = [(nid, f) for nid, f in fuentes if f.get("dominio") and "web" not in res[f["nombre"]]]

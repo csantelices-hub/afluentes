@@ -1,0 +1,98 @@
+PARTE 3 DE 3. Esta es la última parte. Ya tienes todo el material: ahora responde siguiendo las instrucciones de la parte 1.
+
+
+    datos["actores"] = actores.semana(arts, previos)
+    datos["kpis"] = {
+        # Grupos con al menos 5 fuentes distintas (antes se contaban todos los grupos de 3 o más, y con la
+        # agrupación por tema esa cifra dejó de ser comparable: la versión 2 no se compara con la 1).
+        "narrativas": sum(1 for n in todas if len({a["fuente"] for a in n["articulos"]}) >= 5),
+        "narrativas_def": 2,
+        "narrativas_previas": (previo.get("kpis") or {}).get("narrativas")
+        if (previo.get("kpis") or {}).get("narrativas_def") == 2 else None,
+        "trascendieron": sum(1 for r in narr if r["cuadrante"] == "trascendio"),
+        "nuevas_creciendo": sum(1 for r in narr if r["nueva"] and r["n_nichos"] >= 2),
+        "nichos": len(datos["nichos"]),
+        "fuentes": total_fuentes,
+        "fuentes_activas": len({a["fuente"] for a in arts}),
+        "titulares": len(arts),
+        "minimos_nicho": minimos,
+    }
+    datos["avisos"] = construir_sitio.avisos(estado_fuentes, estado_trends, uso, len(arts), total_fuentes, estado_ig)
+    if datos["agenda"]["por_ia"] < 50:
+        datos["avisos"].append({"tipo": "agenda", "texto": f"Los temas de agenda se asignaron por palabras clave: "
+                                f"{datos['agenda']['otros_pct']:.0f} % de las publicaciones quedó en «otros». Con la clave de Claude baja mucho."})
+    datos["lectura"] = lectura.escribir(datos, forzar=forzar_lectura)
+    datos["uso_ia"] = guardar_uso(fecha.isoformat())
+    limite = cfg.get("aviso_tokens_mes")
+    if limite and datos["uso_ia"]["mes_entrada"] + datos["uso_ia"]["mes_salida"] > limite:
+        datos["avisos"].append({"tipo": "gasto", "texto": f"El uso de IA de este mes superó el límite de aviso "
+                                f"({limite:,} tokens). Revisar el gasto en la Consola de Claude.".replace(",", ".")})
+    salida = construir_sitio.construir(datos)
+    log.info("Listo: %s narrativas (%s trascendieron)", len(narr), datos["kpis"]["trascendieron"])
+    return salida
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--sin-red", action="store_true")
+    ap.add_argument("--lectura", action="store_true")
+    a = ap.parse_args()
+    correr(con_red=not a.sin_red, forzar_lectura=a.lectura)
+
+===== ARCHIVO: herramientas/unir_historico.py =====
+"""Une las carpetas data/articulos que dejó cada trabajo del histórico en la carpeta del repositorio.
+
+    python herramientas/unir_historico.py carpeta1 carpeta2 ...
+
+No repite enlaces que ya estén guardados.
+"""
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+DESTINO = RAIZ / "data" / "articulos"
+
+
+def leer(ruta: Path) -> list[dict]:
+    filas = []
+    if ruta.exists():
+        for linea in ruta.read_text(encoding="utf-8").splitlines():
+            try:
+                filas.append(json.loads(linea))
+            except ValueError:
+                pass
+    return filas
+
+
+def main(carpetas: list[str]) -> None:
+    DESTINO.mkdir(parents=True, exist_ok=True)
+    nuevos = 0
+    por_dia: dict[str, list[dict]] = {}
+    for c in carpetas:
+        for archivo in Path(c).rglob("*.jsonl"):
+            por_dia.setdefault(archivo.name, []).extend(leer(archivo))
+    for nombre, filas in sorted(por_dia.items()):
+        ruta = DESTINO / nombre
+        actuales = leer(ruta)
+        ya = {a.get("enlace") for a in actuales}
+        extra = []
+        for f in filas:
+            if f.get("enlace") and f["enlace"] not in ya:
+                ya.add(f["enlace"])
+                extra.append(f)
+        if extra:
+            with ruta.open("a", encoding="utf-8") as fh:
+                for f in extra:
+                    fh.write(json.dumps(f, ensure_ascii=False) + "\n")
+            nuevos += len(extra)
+    print(f"{nuevos} publicaciones históricas agregadas")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
+
+
+No busques en internet ni uses otras fuentes: responde solo con lo que está en este mensaje.

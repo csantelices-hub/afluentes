@@ -1,0 +1,195 @@
+PARTE 2 DE 7. No respondas todavía: solo contesta «Recibida la parte 2».
+
+
+    r = sesion().get(f"https://www.youtube.com/{urllib.parse.quote(h)}", headers=CABECERAS | {"Accept-Language": "es-CL"},
+                     cookies={"CONSENT": "YES+1"}, timeout=30)
+    r.raise_for_status()
+    m = re.search(r'"(?:channelId|externalId)":"(UC[\w-]{22})"', r.text) or re.search(r"channel/(UC[\w-]{22})", r.text)
+    if not m:
+        raise ValueError("no se encontró el canal")
+    with _yt_lock:
+        cache = leer_json(DATOS / "estado" / "youtube_ids.json", {})
+        cache[handle] = m.group(1)
+        escribir_json(DATOS / "estado" / "youtube_ids.json", cache)
+    return m.group(1)
+
+
+def youtube(handle: str, dias: int = 7) -> list[dict]:
+    """Últimos videos del canal. El feed de YouTube a veces responde 503 o 404 a las IP de GitHub:
+    se reintenta con pausa y, si sigue fallando, se prueba el feed de la lista «subidas» (UU...) del canal."""
+    limite = (hoy() - dt.timedelta(days=dias)).isoformat()
+    cid = canal_youtube(handle)
+    urls = [URL_YT.format(cid=cid), "https://www.youtube.com/feeds/videos.xml?playlist_id=UU" + cid[2:]]
+    feed, ultimo_error = None, None
+    for url in urls:
+        for pausa in (0, 4, 10):
+            time.sleep(pausa)
+            try:
+                feed = _feed(url)
+                break
+            except requests.HTTPError as exc:
+                ultimo_error = exc
+                if exc.response is not None and exc.response.status_code not in (404, 429, 500, 502, 503):
+                    raise
+        if feed is not None:
+            break
+    if feed is None:
+        raise ultimo_error
+    salida = []
+    for e in feed.entries:
+        if _fecha(e) < limite:
+            continue
+        vistas = (e.get("media_statistics") or {}).get("views")
+        salida.append({"titulo": e.get("title", "").strip(), "enlace": e.get("link", ""), "fecha": _fecha(e),
+                       "vistas": int(vistas) if vistas and str(vistas).isdigit() else None})
+    return salida
+
+
+def guardar(items: list[dict]) -> int:
+    """Anexa por fecha de publicación, sin repetir enlaces ya guardados. Devuelve cuántos eran nuevos."""
+    por_dia: dict[str, list[dict]] = {}
+    manana = (hoy() + dt.timedelta(days=1)).isoformat()
+    for it in items:
+        if it["fecha"] > manana:  # feeds mal fechados (a veces traen años futuros)
+            it["fecha"] = hoy().isoformat()
+        por_dia.setdefault(it["fecha"], []).append(it)
+    nuevos = 0
+    for dia in list(por_dia):
+        por_dia[dia] = [it for it in por_dia[dia] if not es_ruido(it)]
+    for dia, filas in por_dia.items():
+        ruta = DATOS / "articulos" / f"{dia}.jsonl"
+        ya = {a.get("enlace") for a in leer_jsonl(ruta)}
+        filas = [f for f in filas if f["enlace"] and f["enlace"] not in ya]
+        anexar_jsonl(ruta, filas)
+        nuevos += len(filas)
+    return nuevos
+
+
+def con_fuente(items: list[dict], nid: str, f: dict, canal: str) -> list[dict]:
+    for it in items:
+        it.update({"fuente": f["nombre"], "nicho": nid, "secundario": f.get("secundario"), "region": f.get("region"),
+                   "dominio": f.get("dominio"), "canal": canal})
+    return items
+
+
+def anotar_salud(salud: dict, f: dict, nid: str, canal: str, n: int | None, error: str | None = None) -> None:
+    s = salud.setdefault(f["nombre"], {"nicho": nid, "canales": {}})
+    s["nicho"] = nid
+    c = s["canales"].setdefault(canal, {})
+    c["revisado"] = hoy().isoformat()
+    c["ultimo_conteo"] = n or 0
+    c["error"] = error
+    if n:
+        c["ultimo_dato"] = hoy().isoformat()
+
+
+HILOS = 8  # feeds de sitios distintos: se pueden pedir a la vez sin arriesgar bloqueos
+
+
+def _en_paralelo(fn, tareas: list, hilos: int | None = None) -> list:
+    """Aplica fn a cada tarea con varios hilos; devuelve (resultado, error) en el mismo orden."""
+    def uno(t):
+        try:
+            return fn(t), None
+        except Exception as exc:
+            return None, f"{type(exc).__name__}: {exc}"[:200]
+    with ThreadPoolExecutor(max_workers=hilos or HILOS) as ex:
+        return list(ex.map(uno, tareas))
+
+
+def recolectar(dias: int = 2) -> dict:
+    cfg = ajustes()
+    salud = leer_json(SALUD, {})
+    todo, caidas = [], []
+    fuentes = list(todas_las_fuentes())
+    t0 = time.time()
+
+    # 1. RSS propios, en paralelo
+    resultados: dict[str, tuple[list[dict], str, str | None]] = {}
+    con_rss = [(nid, f) for nid, f in fuentes if f.get("rss")]
+    for (nid, f), (items, error) in zip(con_rss, _en_paralelo(lambda x: rss_propio(x[1]["rss"], max(dias, 7)), con_rss)):
+        resultados[f["nombre"]] = (items or [], "rss", error)
+    log.info("RSS: %s feeds en %.0f s", len(con_rss), time.time() - t0)
+
+    # 2. Google Noticias en lotes, de a uno (un solo servidor: en paralelo nos bloquea).
+    #    Si responde 429, _feed espera y reintenta; además se alarga la pausa entre consultas.
+    t1 = time.time()
+    pendientes = [(nid, f) for nid, f in fuentes if f.get("dominio") and not resultados.get(f["nombre"], ([],))[0]]
+    simples = [x for x in pendientes if "/" not in x[1]["dominio"]]
+    con_ruta = [x for x in pendientes if "/" in x[1]["dominio"]]
+    n = cfg.get("google_por_consulta", 6)
+    pausa = 1.5
+    lotes = [simples[i:i + n] for i in range(0, len(simples), n)] + [[x] for x in con_ruta]
+    for k, lote in enumerate(lotes):
+        try:
+            if len(lote) == 1 and "/" in lote[0][1]["dominio"]:
+                por_dom = {lote[0][1]["dominio"]: google_noticias(lote[0][1]["dominio"], dias)}
+            else:
+                por_dom = google_lote([f["dominio"] for _, f in lote], dias)
+            for _, f in lote:
+                resultados[f["nombre"]] = (por_dom.get(f["dominio"], []), "google", None)
+            pausa = max(1.5, pausa * 0.8)
+        except Exception as exc:
+            if isinstance(exc, Limitado):
+                pausa = min(pausa * 2, 15)
+            log.warning("Google Noticias (lote %s): %s", k, exc)
+            for _, f in lote:
+                resultados[f["nombre"]] = ([], "google", str(exc)[:200])
+        time.sleep(pausa)
+    log.info("Google Noticias: %s consultas en %.0f s", len(lotes), time.time() - t1)
+
+    # 3. Respaldo: leer el propio sitio (su feed o su sitemap) de las que Google no trajo. En paralelo:
+    #    son sitios distintos. Lo encontrado en cada sitio se recuerda en estado/sitios_propios.json.
+    t2 = time.time()
+    from . import sitio_propio
+    memoria = leer_json(DATOS / "estado" / "sitios_propios.json", {})
+    sitio_propio.reiniciar_cupo()
+    vacias = [(nid, f) for nid, f in fuentes if f.get("dominio") and not f.get("rss")
+              and not resultados.get(f["nombre"], ([],))[0]]
+    for (nid, f), (res, error) in zip(vacias, _en_paralelo(
+            lambda x: sitio_propio.leer(x[1]["dominio"], dias, memoria.get(x[1]["dominio"])), vacias)):
+        if res is None:
+            continue
+        items, memoria[f["dominio"]] = res
+        if items:
+            resultados[f["nombre"]] = (items, "sitio", None)
+    escribir_json(DATOS / "estado" / "sitios_propios.json", memoria)
+    con_algo = sum(1 for v in memoria.values() if v.get("feed") or v.get("sitemap"))
+    log.info("Sitio propio: %s sitios revisados en %.0f s (%s con feed o sitemap conocido)",
+             len(vacias), time.time() - t2, con_algo)
+
+    for nid, f in fuentes:
+        if f["nombre"] in resultados:
+            items, via, error = resultados[f["nombre"]]
+            anotar_salud(salud, f, nid, "web", len(items), error)
+            if not items:
+                caidas.append({"fuente": f["nombre"], "nicho": nid, "canal": "web", "motivo": "error" if error else "sin titulares"})
+            todo += con_fuente(items, nid, f, via)
+
+    # 4. YouTube: de a dos a la vez (más en paralelo y YouTube responde 503). Se piden 7 días:
+    # lo repetido no se guarda dos veces, y así un día con fallas no deja huecos.
+    t3 = time.time()
+    con_yt = [(nid, f) for nid, f in fuentes if f.get("youtube")]
+    for (nid, f), (items, error) in zip(con_yt, _en_paralelo(lambda x: youtube(x[1]["youtube"], max(dias, 7)), con_yt, hilos=2)):
+        if error:
+            caidas.append({"fuente": f["nombre"], "nicho": nid, "canal": "youtube", "motivo": "error"})
+        anotar_salud(salud, f, nid, "youtube", len(items or []), error)
+        todo += con_fuente(items or [], nid, f, "youtube")
+    log.info("YouTube: %s canales en %.0f s", len(con_yt), time.time() - t3)
+
+    nuevos = guardar(todo)
+    podar(cfg.get("dias_guardados", 120))
+    escribir_json(SALUD, salud)
+    estado = {"fecha": hoy().isoformat(), "titulares": nuevos, "fuentes_sin_datos": caidas}
+    escribir_json(DATOS / "estado" / "fuentes.json", estado)
+    log.info("Publicaciones nuevas: %s · canales sin datos: %s · medios en %.0f s", nuevos, len(caidas), time.time() - t0)
+    return estado
+
+
+def silenciosas(dias: int = 7) -> list[dict]:
+    """Canales que no traen nada hace `dias` días o más (o nunca han traído)."""
+    limite = (hoy() - dt.timedelta(days=dias)).isoformat()
+    salida = []
+    for nombre, s in leer_json(SALUD, {}).items():
+        for canal, c in s["canales"].items():
+            if c.get("ultimo_dato", "0000") < limite:

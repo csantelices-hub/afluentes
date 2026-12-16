@@ -1,0 +1,7 @@
+PARTE 7 DE 7. Esta es la última parte. Ya tienes todo el material: ahora responde siguiendo las instrucciones de la parte 1.
+
+
+    reconstruir(int(sys.argv[1]) if len(sys.argv) > 1 else 90, nicho=sys.argv[2] if len(sys.argv) > 2 else None)
+
+
+No busques en internet ni uses otras fuentes: responde solo con lo que está en este mensaje.

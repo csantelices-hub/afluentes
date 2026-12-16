@@ -1,0 +1,265 @@
+Actúa como revisor de privacidad, protección de datos y ética de un observatorio de medios que hace una ONG ambiental chilena. Tu trabajo es encontrar riesgos, no aprobar.
+
+CÓMO SE TRATAN LOS DATOS
+- Se recogen publicaciones públicas de unas 566 fuentes: medios, organizaciones y personas públicas (parlamentarios, columnistas, creadores). Se leen sus sitios web, YouTube e Instagram (con la API Business Discovery de Meta, usando la cuenta de Instagram de la propia ONG).
+- Cada publicación se guarda con fuente, nicho, fecha, titular o texto (en Instagram, hasta 220 caracteres del texto), enlace y, en Instagram, interacciones. Se guardan en un repositorio de GitHub PÚBLICO, junto con el código y la configuración.
+- El tablero (público, en GitHub Pages, aunque solo lo usa el equipo) muestra temas, narrativas con titulares de muestra, actores nombrados (personas públicas e instituciones) y el estado de cada fuente.
+- Reglas declaradas por el equipo: solo datos públicos y agregados; nunca identificar ni seguir a personas comunes; las estadísticas internas de la cuenta de Instagram de la ONG no se publican.
+- Incidentes ya detectados: un titular publicado incluía los nombres de usuario de Instagram de dos personas particulares; un comentario en la configuración pública mencionaba la caída de alcance de la cuenta propia y el nombre de pila de una integrante; los titulares de noticias nombran a víctimas e imputados (por ejemplo, en casos policiales).
+- Chile tiene la Ley 19.628 sobre protección de la vida privada y la Ley 21.719, que la reforma. No necesitas citar artículos: evalúa riesgos y buenas prácticas.
+
+Texto de privacidad que muestra el tablero:
+Privacidad: solo datos agregados y fuentes públicas. Afluentes nunca identifica ni sigue a personas comunes. Datos agregados, sin identificar personas. Fuentes: medios y sitios chilenos (vía Google Noticias, RSS y GDELT), YouTube, Instagram y Google Trends. Actualizado: — Cómo se mide 
+
+Líneas de la configuración relacionadas:
+# Un nicho cuenta como alcanzado solo si el tema aparece en al menos
+# de las fuentes del nicho que publicaron en la semana (0.06 = 6 %, o sea 3 de 50).
+# Los medios políticos publican de todo: con 2 o 3 fuentes, casi cualquier noticia
+# - Un nicho cuenta como alcanzado por una narrativa si al menos 2 de sus fuentes la publicaron
+#   mínimos proporcionales de arriba, porque juntan muchas más publicaciones.
+# rendimiento de cada publicación). En false no se leen ni se publican, porque el
+# repositorio y el dashboard son públicos. Se ven igual en el panel de Instagram.
+cuenta_propia: false
+# Versión de la API de Meta (Instagram). Meta mantiene cada versión unos 2 años.
+# («Bomba de agua F150...») como si fueran noticias. Se siguen leyendo por YouTube o Instagram si los tienen.
+instagram_activo: true
+instagram_consultas_por_corrida: 80   # Meta deja ~90 por hora a esta cuenta; dos corridas al día (diario + instagram.yml)
+dias_guardados: 120             # días de publicaciones que se guardan en data/
+# en lotes. Tope por corrida para cuidar los créditos (150 x 80 = 12.000 publicaciones;
+
+Ejemplo de publicación guardada (web), sin enlace:
+{"titulo": "Tierras raras: Aclara firmó contrato de compraventa con Forestal Arauco en 2020 para adquirir terrenos en Penco", "fecha": "2026-12-15", "fuente": "OLCA", "nicho": "ambientalismo", "secundario": null, "region": null, "dominio": "olca.cl", "canal": "google"}
+Ejemplo de publicación guardada (Instagram), sin enlace:
+{"titulo": "", "fecha": "2026-12-15", "interacciones": 13, "seguidores_fuente": 84589, "fuente": "Mongabay Latam", "nicho": "ambientalismo", "secundario": null, "region": null, "dominio": "es.mongabay.com", "canal": "instagram", "enlace": ""}
+
+RESPONDE EN ESTE ORDEN, con frases cortas y gravedad (alta, media, baja):
+1. Riesgos de privacidad concretos en lo que se guarda y en lo que se publica, incluido el repositorio público.
+2. ¿Cumple el sistema sus propias reglas declaradas? Dónde no.
+3. Riesgos por usar la API de Meta con la cuenta de la ONG para leer cuentas de terceros (términos de uso, reputación).
+4. Riesgos éticos y reputacionales para la ONG: perfilar políticamente a personas, etiquetar fuentes como «derecha» o «izquierda», publicar errores de la IA sobre personas o instituciones.
+5. Medidas mínimas recomendadas, en orden (qué quitar del repositorio, qué anonimizar antes de publicar, qué documentar).
+6. Qué no puedes evaluar con esta información.
+
+ESTRUCTURA DE LOS DATOS QUE PUBLICA EL TABLERO (nombres de campos y cantidad de elementos):
+generado: str
+ajustes: dict (4)
+  min_fuentes_por_nicho: int
+  trasciende: dict (2)
+    min_nichos: int
+    min_busquedas: int
+  confianza: dict (2)
+    alta: int
+    media: int
+  ventana_dias: int
+nichos_info: dict (15)
+  ambientalismo: dict (3)
+    nombre: str
+    grupo: str
+    color: str
+  futbol: dict (3)
+    nombre: str
+    grupo: str
+    color: str
+  farandula: dict (3)
+    nombre: str
+    grupo: str
+    color: str
+  humor: dict (3)
+    nombre: str
+    grupo: str
+    color: str
+  finanzas: dict (3)
+    nombre: str
+    grupo: str
+    color: str
+  hogar: dict (3)
+    nombre: str
+    grupo: str
+    color: str
+  salud: dict (3)
+    nombre: str
+    grupo: str
+    color: str
+  mascotas: dict (3)
+    nombre: str
+    grupo: str
+    color: str
+  jovenes: dict (3)
+    nombre: str
+    grupo: str
+    color: str
+  regiones: dict (3)
+    nombre: str
+    grupo: str
+    color: str
+  pueblos: dict (3)
+    nombre: str
+    grupo: str
+    color: str
+  tecnologia: dict (3)
+    nombre: str
+    grupo: str
+    color: str
+  fe: dict (3)
+    nombre: str
+    grupo: str
+    color: str
+  derecha: dict (3)
+    nombre: str
+    grupo: str
+    color: str
+  izquierda: dict (3)
+    nombre: str
+    grupo: str
+    color: str
+marcos_info: dict (7)
+  economia: str
+  salud: str
+  identidad: str
+  seguridad: str
+  humano: str
+  humor: str
+  soluciones: str
+kpis: dict (10)
+  narrativas: int
+  narrativas_def: int
+  narrativas_previas: NoneType
+  trascendieron: int
+  nuevas_creciendo: int
+  nichos: int
+  fuentes: int
+  fuentes_activas: int
+  titulares: int
+  minimos_nicho: dict (15)
+    regiones: int
+    hogar: int
+    futbol: int
+    izquierda: int
+    finanzas: int
+    tecnologia: int
+    mascotas: int
+    fe: int
+    humor: int
+    derecha: int
+    ambientalismo: int
+    farandula: int
+    jovenes: int
+    salud: int
+    pueblos: int
+avisos: list (1)
+  tipo: str
+  texto: str
+  detalle: list (154)
+    fuente: str
+    nicho: str
+    canal: str
+    motivo: str
+lectura: dict (7)
+  puntos: list (5)
+  temas: list (5)
+    id: str
+    tema: str
+    peso: float
+    cambio: float
+    inclinacion: float
+    lado: str
+    actor: str
+  analisis: list (6)
+    titulo: str
+    texto: str
+  por: str
+  semana: str
+  fecha: str
+  titulares: list (4)
+    titulo: str
+    enlace: str
+    fuente: str
+    fecha: str
+    lado: str
+    tema: str
+narrativas: list (12)
+  id: str
+  nombre: str
+  resumen: str
+  busqueda: str
+  marco: str
+  clasificado_por: str
+  palabras: list (6)
+  nichos: list (5)
+  n_nichos: int
+  nichos_mencion: list (7)
+  nichos_previos: int
+  busquedas: int
+  busquedas_previas: int
+  busquedas_viejas: bool
+  intensidad: int
+  intensidad_previa: int
+  interacciones: int
+  interacciones_previas: int
+  vistas: int
+  canales: dict (3)
+    web: int
+    youtube: int
+    instagram: int
+  cuentas: list (4)
+    fuente: str
+    nicho: str
+    interacciones: int
+    posts: int
+    enlace: str
+  fuentes: int
+  lista_fuentes: list (25)
+  confianza: str
+  cuadrante: str
+  cuadrante_previo: str
+  entrada: str
+  recorrido: list (5)
+    nicho: str
+    fecha: str
+  nueva: bool
+  tendencia: str
+  regiones: dict (15)
+    Atacama: int
+    La Araucanía: int
+    Metropolitana: int
+    Antofagasta: int
+    Arica y Parinacota: int
+    Coquimbo: int
+    Magallanes: int
+    Tarapacá: int
+    Valparaíso: int
+    Los Ríos: int
+    Biobío: int
+    O'Higgins: int
+    Maule: int
+    Los Lagos: int
+    Aysén: int
+  medios_regionales: dict (2)
+    Antofagasta: int
+    Valparaíso: int
+  titulares: list (5)
+    titulo: str
+    enlace: str
+    fuente: str
+    nicho: str
+    fecha: str
+    canal: str
+    interacciones: NoneType
+  tema: str
+  actores: list (5)
+    nombre: str
+    tipo: str
+    menciones: int
+temas_fijos: list (8)
+  id: str
+  nombre: str
+  busqueda: str
+  indice: int
+  anterior: int
+  semanas_busqueda: list (8)
+  semanas_titulares: list (8)
+  nichos: list (4)
+  titulares: int
+  regiones: dict (15)
+
+No busques en internet ni uses otras fuentes: responde solo con lo que está en este mensaje.

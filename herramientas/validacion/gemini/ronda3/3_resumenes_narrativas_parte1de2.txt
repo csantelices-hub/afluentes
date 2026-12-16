@@ -1,0 +1,104 @@
+PARTE 1 DE 2. Te voy a enviar el material en 2 partes. No respondas todavía: solo contesta «Recibida la parte 1» y espera la siguiente.
+
+Una IA lee una muestra de titulares chilenos agrupados como una misma narrativa y escribe un nombre y un resumen de una frase. Esos resúmenes se publican en el tablero de un observatorio y otra IA los usa para escribir una minuta política. Ya vimos un caso donde un resumen afirmaba «desempleo cercano al 10 %» y la minuta lo repitió sin verificar. Revisa si los resúmenes dicen más de lo que los titulares sostienen.
+
+Para cada narrativa responde en una línea por problema:
+- La afirmación del resumen o del nombre que no está respaldada por los titulares de muestra (cifras, causas, responsables, calificativos, hechos).
+- El tipo: cifra sin respaldo / causa o responsabilidad atribuida sin respaldo / generalización / lenguaje no neutral / dato que puede ser cierto pero no está en los titulares.
+- Si el problema podría afectar a una persona o institución nombrada (por ejemplo, atribuirle un delito o una responsabilidad no establecida).
+Si una narrativa no tiene problemas, escribe «Narrativa N: sin problemas».
+Al final: cuántos resúmenes revisaste, cuántos tienen problemas, el patrón que más se repite y una regla concreta para el prompt que los escribe.
+
+NARRATIVA 1: «Contaminación del río Mapocho por Anglo American»
+Resumen escrito por la IA: Anglo American enfrenta denuncias, querellas y acciones legales de municipios y organizaciones por la contaminación del río Mapocho tras un derrame en Los Bronces, con riesgo para el agua potable de la Región Metropolitana.
+Titulares de muestra:
+  - Aguas Andinas afirma que Anglo American avisó 12 horas después de contaminación en el Mapocho
+  - Contaminación del Mapocho: Quiénes son los ejecutivos de Anglo American que enfrentan la crisis
+  - ¿Cómo se fiscalizó a Anglo American? Contraloría pide antecedentes por contaminación del Mapocho
+  - Contaminación del río Mapocho: Greenpeace denuncia a Anglo American ante la SMA
+  - “Nos estamos convirtiendo en una zona de sacrificio”: La preocupación de vecinos de Camino a Farellones por contaminación del río Mapocho
+
+NARRATIVA 2: «Debate sobre el IFE para cesantes»
+Resumen escrito por la IA: El Congreso aprobó y luego discutió nuevos Ingresos Familiares de Emergencia para cesantes, con el ministro Quiroz cuestionando su constitucionalidad y el Gobierno evaluando recurrir al Tribunal Constitucional.
+Titulares de muestra:
+  - IFE para Cesantes archivos
+  - En votación dividida, Comisión de Hacienda del Senado rechaza propuestas de IFE para cesantes
+  - Comisión de Hacienda elimina el IFE para cesantes
+  - Comisión de Hacienda del Senado suprimió el IFE para cesantes
+  - ¿Cómo sería el IFE para cesantes?
+
+NARRATIVA 3: «Traslado y formalización de hermanos Ñanco»
+Resumen escrito por la IA: Los hermanos Ñanco Pérez, imputados por el crimen de Maximiliano Rosas, son trasladados a Santiago tras su captura y expulsión desde Argentina para ser formalizados.
+Titulares de muestra:
+  - Hermanos Ñanco habrían robado más de $87 millones entre crimen de Maximiliano Rosas y otro caso
+  - Revelan otro asalto donde estarían involucrados hermanos Ñanco: habrían robado más de $80 millones
+  - [En vivo] Formalizan a los hermanos Ñanco a una semana del homicidio de Maximiliano Rosas
+  - Crimen de Maximiliano Rosas: PDI traslada a los hermanos Ñanco en avión a Santiago para su formalización
+  - Hermanos Ñanco Pérez señalaron las dos únicas cosas de las que están arrepentidos
+
+NARRATIVA 4: «Prisión preventiva por crimen de Maximiliano Rosas»
+Resumen escrito por la IA: Los tres imputados por el crimen de Maximiliano Rosas en Bellavista quedaron en prisión preventiva, mientras avanzan las investigaciones sobre su participación y antecedentes.
+Titulares de muestra:
+  - A dos semanas del crimen de Maximiliano Rosas: La nueva realidad del barrio bohemio
+  - Fiscalía Nacional: las cifras tras crimen Maximiliano Rosas
+  - Prisión preventiva para tres imputados por homicidio con características de sicariato en Los Vilos
+  - Crimen de Maximiliano Rosas: alertan de otros barrios en que actuarían bandas que drogan a jóvenes
+  - Visitas a Bellavista caen cerca de un 20% tras la muerte de Maximiliano Rosas: las inquietudes de vecinos y comerciantes del sector
+
+NARRATIVA 5: «Cónclave de la oposición con Bachelet y Boric»
+Resumen escrito por la IA: Los expresidentes Michelle Bachelet y Gabriel Boric encabezaron un encuentro de los partidos de oposición para fortalecer la unidad, construir una alternativa al gobierno de Kast y levantar propuestas, en medio de tensiones internas como la crisis PS-PPD y el caso Firmas.
+Titulares de muestra:
+  - NICOLÁS FREIRE analiza el acercamiento entre MICHELLE BACHELET y GABRIEL BORIC
+  - Oposición local busca articularse y fija 100 días para construir una alternativa de gobernanza
+  - Martínez (FA) destaca rol de Bachelet y Boric en oposición: “Deficiencias son culpa de los partidos”
+  - Partido Comunista participa en encuentro ampliado de la oposición con Michelle Bachelet y Gabriel Boric para fortalecer la unidad y construir propuest
+  - Expresidentes Michelle Bachelet y Gabriel Boric realizan balance tras encuentro de la oposición
+
+NARRATIVA 6: «Contraloría detecta irregularidades en gratuidad universitaria»
+Resumen escrito por la IA: La Contraloría detectó estudiantes con gratuidad cuyos padres superan los seis millones de pesos mensuales, más de 109 mil cambios en evaluaciones socioeconómicas y advirtió alto riesgo de asignación indebida del beneficio.
+Titulares de muestra:
+  - El Mercurio: Contraloría detecta a al menos 666 alumnos con gratuidad aunque salario de padres superaba los $6 millones
+  - Contraloría detecta más de 109 mil modificaciones para acceder a la gratuidad
+  - Padres con ingresos superiores a $6 millones: Contraloría advierte riesgos en la asignación de gratuidad
+  - Contraloría detecta estudiantes con gratuidad cuyos padres ganan más de $6 millones al mes: auditarán más de 100 mil casos
+  - Contraloría detecta que más de 109 mil estudiantes cambiaron su evaluación socioeconómica para obtener gratuidad
+
+NARRATIVA 7: «Día Internacional de los Derechos Humanos 2025»
+Resumen escrito por la IA: Múltiples instituciones, organizaciones, partidos y medios chilenos conmemoran el Día Internacional de los Derechos Humanos el 10 de diciembre con actividades, mensajes y reflexiones sobre dignidad, memoria y justicia.
+Titulares de muestra:
+  - INDH DE MAGALLANES CONMEMORARÁ EL DÍA INTERNACIONAL DE LOS DERECHOS HUMANOS CON RECONOCIMIENTO A DEFENSORES Y DEFENSORAS DE LA REGIÓN
+  - En la conmemoración del día internacional de los derechos humanos, javyyy.ds y matias._avila regalan una especial versión de “Tres Flores Blancas” en 
+  - 🌎 10 de diciembre | Día Internacional de los Derechos Humanos
+  - Día Internacional de los Derechos Humanos
+  - Hoy, en el día Internacional de los Derechos Humanos, seguimos luchando por justicia y reparación.
+
+NARRATIVA 8: «Búsqueda y hallazgo de carabinero en Machalí»
+Resumen escrito por la IA: Un carabinero desaparecido tras ser arrastrado por la corriente de un río en Machalí fue hallado muerto en el río Cachapoal, tras días de búsqueda.
+Titulares de muestra:
+  - Encuentran cuerpo en río Cachapoal durante búsqueda de carabinero desaparecido
+  - Hallan cuerpo durante búsqueda de carabinero desaparecido en Machalí: aún no confirman su identidad
+  - Quién era Fabián Valdivia, el carabinero encontrado muerto en el río Cachapoal
+  - Padre de dos hijos y 20 años en la institución: La historia de Fabián Valdivia, el carabinero que murió tras ser arrastrado por el río en Machalí
+  - Encuentran sin vida a carabinero que desapareció tras ser arrastrado por la corriente de un río en Machalí
+
+NARRATIVA 9: «Caída de aprobación del Presidente Kast»
+Resumen escrito por la IA: Las encuestas Cadem y Criteria muestran que la aprobación del Presidente Kast cae a mínimos históricos (entre 19% y 22%) mientras la desaprobación sube a cerca de 72-73%.
+Titulares de muestra:
+  - Cadem: aprobación del Presidente Kast baja 10 puntos en la derecha y cae a un mínimo histórico de 22%
+  - Cadem: Aprobación de Kast es de un 22%, su registro más bajo desde que es Presidente
+  - Cadem: a un año de su elección la aprobación de Kast cae siete puntos y llega al 22%, en tanto que la desaprobación es del 73%
+  - Cadem: aprobación de Kast llega a su nivel más bajo (22%)
+  - Criteria: aprobación del Presidente Kast retrocede al 19%
+
+NARRATIVA 10: «Alertas de marejadas anormales en Chile»
+Resumen escrito por la IA: La Armada y medios chilenos informan sobre avisos de marejadas anormales en distintas zonas costeras del país durante la semana.
+Titulares de muestra:
+  - Continúan las marejadas en la Región de Valparaíso
+  - Marejadas anormales con características destructivas afectará a gran parte de la costa de Chile
+  - Marejadas anormales afectarán gran parte del borde costero: revisa los días y horarios de mayor intensidad
+  - Marejadas anormales llegarán a las costas de Antofagasta desde este lunes
+  - Advierten marejadas anormales en gran parte del país: revisa las zonas afectadas y los días de mayor intensidad
+
+NARRATIVA 11: «Salida de Iván Poduje del gabinete de Kast»
+Resumen escrito por la IA: Noticias sobre la salida de Iván Poduje del gabinete de Kast y sus repercusiones, incluidas encuestas de aprobación y reacciones políticas.
+Titulares de muestra:

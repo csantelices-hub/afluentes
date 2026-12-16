@@ -1,0 +1,101 @@
+PARTE 5 DE 6. No respondas todavía: solo contesta «Recibida la parte 5».
+
+
+  function pintarBrechas() {
+    const b = S.datos.brechas || { afuera: [], adentro: [] };
+    const lista = (xs) => (xs.length ? xs.map(esc).join(" · ") : '<span class="muted">Ninguna esta semana</span>');
+    $("brechas").innerHTML = `<h2 style="font-size:20px">Brechas${tip("Afuera: narrativas que cruzan 4 o más nichos y no aparecen en las fuentes ambientalistas. Adentro: narrativas fuertes en el ambientalismo que no salen de 2 nichos.")}</h2>
+      <div class="grid2" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px">
+        <div><div class="small" style="font-weight:600;color:var(--warn)">Grande afuera, ausente en el ambientalismo</div><div style="font-size:14px;line-height:1.6">${lista(b.afuera)}</div></div>
+        <div><div class="small" style="font-weight:600;color:var(--blue2)">Grande adentro, no sale de la burbuja</div><div style="font-size:14px;line-height:1.6">${lista(b.adentro)}</div></div></div>`;
+  }
+
+  function barra(obj, colores) {
+    const ks = Object.keys(obj || {});
+    if (!ks.length) return '<span class="xs muted">Sin datos</span>';
+    return `<div style="display:flex;height:28px;border-radius:8px;overflow:hidden;font-size:12px;font-weight:600">${ks.map((k, i) => obj[k] >= 1 ? `<span title="${esc(k)}: ${obj[k]}%" style="width:${obj[k]}%;background:${colores[i % colores.length]};color:${i < 3 ? "#fff" : "#15202B"};display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap">${obj[k] >= 8 ? esc(k) : ""}</span>` : "").join("")}</div>
+      <div class="xs muted" style="display:flex;flex-wrap:wrap;gap:4px 12px">${ks.map((k) => `<span>${esc(k)}: ${obj[k]}%</span>`).join("")}</div>`;
+  }
+
+  function pintarAgenda() {
+    const ag = S.datos.agenda;
+    if (!ag || !ag.temas) { $("agenda").style.display = "none"; return; }
+    $("agenda").style.display = "";
+    const filas = ag.temas.filter((t) => t.id !== "otros");
+    if (!filas.find((t) => t.id === S.tema)) S.tema = (filas.find((t) => t.id === "medio_ambiente") || filas[0] || {}).id;
+    const pct = (v) => (v == null ? "—" : `${Number(v).toLocaleString("es-CL", { maximumFractionDigits: 1 })} %`);
+    const delta = (t) => {
+      if (t.peso_total_previo == null) return "";
+      const d = t.peso_total - t.peso_total_previo;
+      if (Math.abs(d) < 0.3) return ' <span class="xs muted">=</span>';
+      return ` <span class="xs" style="color:${d > 0 ? "var(--blue2)" : "var(--warn)"}">${d > 0 ? "▲" : "▼"} ${Math.abs(d).toFixed(1)}</span>`;
+    };
+    const barra = (v) => (v == null ? '<span class="xs muted">poco dato</span>' :
+      `<span class="incl" role="img" aria-label="Inclinación ${v}"><i style="left:${(v + 1) * 50}%"></i></span>`);
+    const tabla = filas.map((t) => `<tr class="fila-tema${t.id === S.tema ? " sel" : ""}" data-t="${esc(t.id)}" tabindex="0">
+        <td style="font-weight:600">${esc(t.nombre)}</td><td>${pct(t.peso_total)}${delta(t)}</td>
+        <td>${pct(t.peso.derecha)}</td><td>${pct(t.peso.izquierda)}</td><td>${pct(t.peso.ambientalismo)}</td>
+        <td>${barra(t.inclinacion)}</td><td>${t.n_nichos}</td></tr>`).join("");
+    const t = filas.find((x) => x.id === S.tema);
+    const lista = (xs) => (xs && xs.length ? `<ul>${xs.map((a) => `<li><a class="ext" href="${url(a.enlace)}" target="_blank" rel="noopener noreferrer">${esc(a.titulo)}${EXT}</a> <span class="muted">· ${esc(a.fuente)}</span></li>`).join("")}</ul>` : '<span class="xs muted">Sin publicaciones de este tema esta semana.</span>');
+    const nichosOrden = t ? Object.entries(t.peso).sort((a, b) => b[1] - a[1]) : [];
+    const max = Math.max(1, ...nichosOrden.map(([, v]) => v));
+    const otros = ag.otros_pct || 0;
+    $("agenda").innerHTML = `
+      <div class="fila"><h2>Agenda por nicho${tip("Qué parte de lo que publicó cada nicho esta semana trata de cada tema. La inclinación compara derecha e izquierda digital: a la izquierda de la raya, el tema pesa más en la izquierda; a la derecha, más en la derecha. Mide agenda, no posturas.")}</h2>
+        <span class="small muted">${ag.por_ia >= 50 ? "Temas asignados con IA" : "Temas asignados por palabras clave"} · ${pct(otros)} en «otros»</span></div>
+      <div class="tabla"><table style="min-width:760px"><thead><tr><th>Tema</th><th>Peso total<br><span class="sub">vs. semana anterior</span></th><th>Derecha</th><th>Izquierda</th><th>Ambientalismo</th>
+        <th>Inclinación<br><span class="sub">izq. ← → der.</span></th><th>Nichos${tip("En cuántos nichos el tema aparece en suficientes fuentes distintas.")}</th></tr></thead><tbody>${tabla}</tbody></table></div>
+      ${t ? `<div style="display:flex;flex-direction:column;gap:12px;border-top:1px solid var(--line);padding-top:16px">
+        <div class="sobre">Cómo se cuenta: ${esc(t.nombre)}</div>
+        <div class="lados">
+          <div class="lado"><h3>Derecha digital · ${pct(t.peso.derecha)}</h3>${lista(t.ejemplos.derecha)}</div>
+          <div class="lado"><h3>Izquierda digital · ${pct(t.peso.izquierda)}</h3>${lista(t.ejemplos.izquierda)}</div>
+          <div class="lado"><h3>Ambientalismo · ${pct(t.peso.ambientalismo)}</h3>${lista(t.ejemplos.ambientalismo)}</div>
+        </div>
+        ${tablaActores(t.actores)}
+        ${grafSerie(t.id)}
+        <details class="analisis"><summary>Peso del tema en los 15 nichos</summary><div class="barras" style="margin-top:10px">${nichosOrden.map(([n, v]) => `<span>${esc(nNicho(n))}</span><span class="b" style="width:${(100 * v) / max}%;background:${color(n)}"></span><span>${pct(v)}</span>`).join("")}</div></details>
+      </div>` : ""}`;
+    $("agenda").querySelectorAll("tr[data-t]").forEach((tr) => {
+      const ir = () => { S.tema = tr.dataset.t; pintarAgenda(); };
+      tr.onclick = ir; tr.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ir(); } };
+    });
+  }
+
+  const TIPOS = { persona: "persona", gobierno: "gobierno", congreso_justicia: "Congreso / justicia", servicio: "servicio público", partido: "partido", empresa: "empresa", organizacion: "organización" };
+
+  function tablaActores(a) {
+    if (!a || !a.total || !a.total.length) return "";
+    const col = (xs) => (xs && xs.length ? `<ol style="margin:0;padding-left:20px;font-size:13px">${xs.map((x) => `<li>${esc(x.nombre)} <span class="muted">(${x.menciones})</span></li>`).join("")}</ol>` : '<span class="xs muted">Nadie destacado</span>');
+    return `<div><div style="font-weight:600;font-size:14px;margin-bottom:6px">De quién se habla${tip("Personas públicas e instituciones nombradas en los titulares del tema, con cuántas publicaciones las mencionan. Solo actores de la lista config/actores.yaml; nunca personas comunes.")}</div>
+      <div class="lados"><div class="lado"><h3>Derecha digital</h3>${col(a.derecha)}</div><div class="lado"><h3>Izquierda digital</h3>${col(a.izquierda)}</div><div class="lado"><h3>Ambientalismo</h3>${col(a.ambientalismo)}</div></div>
+      <p class="xs muted" style="margin:6px 0 0">En todos los nichos: ${a.total.map((x) => `${esc(x.nombre)} (${x.menciones})`).join(" · ")}</p></div>`;
+  }
+
+  function pintarActores() {
+    const html = actoresSemana();
+    $("actores").style.display = html ? "" : "none";
+    $("actores").innerHTML = html;
+  }
+
+  function pintarUsoIA() {
+    const u = S.datos.uso_ia;
+    if (!u) { $("usoia").innerHTML = ""; return; }
+    const c = u.corrida || {}, NOM = { agenda: "temas de agenda", narrativas: "nombres de narrativas", fusion: "juntar narrativas", lectura: "minuta semanal" };
+    const filas = Object.entries(c.por_tarea || {}).map(([k, v]) => `<li>${esc(NOM[k] || k)}: ${num(v.llamadas)} llamadas, ${num(v.entrada)} tokens de entrada y ${num(v.salida)} de salida</li>`).join("");
+    $("usoia").innerHTML = `<summary>Uso de IA (${num(u.mes_entrada + u.mes_salida)} tokens en ${esc(u.mes)})</summary>
+      <p>Última corrida: ${num(c.llamadas || 0)} llamadas a Claude, ${num(c.entrada || 0)} tokens de entrada y ${num(c.salida || 0)} de salida.${filas ? "" : " Sin uso de IA (falta la clave o no hubo nada nuevo que clasificar)."}</p>
+      ${filas ? `<ul style="font-size:13px;color:var(--ink2)">${filas}</ul>` : ""}
+      <p>En el mes: ${num(u.corridas_mes)} corridas, ${num(u.mes_llamadas)} llamadas. El costo en dinero se ve en la Consola de Claude (Facturación).</p>`;
+  }
+
+  function actoresSemana() {
+    const xs = S.datos.actores || [];
+    if (!xs.length) return "";
+    const max = Math.max(1, ...xs.map((x) => x.menciones));
+    const filas = xs.map((x) => {
+      const der = (x.lados || {}).derecha || 0, izq = (x.lados || {}).izquierda || 0, amb = (x.lados || {}).ambientalismo || 0;
+      const d = x.cambio_pct == null ? null : x.cambio_pct;
+      return `<tr><td style="font-weight:600">${esc(x.nombre)}<br><span class="xs muted">${esc(TIPOS[x.tipo] || x.tipo)}</span></td>
+        <td><span style="display:inline-block;height:10px;border-radius:4px;background:var(--blue);width:${Math.max(4, (90 * x.menciones) / max)}px;vertical-align:middle"></span> ${num(x.menciones)}${d == null ? "" : ` <span class="xs ${d >= 0 ? "" : "muted"}" style="${d >= 0 ? "color:var(--blue2)" : ""}">${d >= 0 ? "+" : ""}${d}%</span>`}</td>

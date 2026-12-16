@@ -1,0 +1,107 @@
+PARTE 2 DE 6. No respondas todavía: solo contesta «Recibida la parte 2».
+
+
+  const WARN = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><path d="M12 3 2 21h20L12 3z"/><path d="M12 10v5"/><path d="M12 18h.01"/></svg>';
+
+  const S = { datos: null, sel: null, nicho: null, tema: null, territorio: "", avisoCerrado: false };
+  const $ = (id) => document.getElementById(id);
+
+  // Todo texto que viene de los datos (titulares, nombres) pasa por aquí antes de ir al HTML.
+  const esc = (v) => String(v == null ? "" : v).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const url = (u) => (/^https?:\/\//i.test(u || "") ? esc(u) : "#");
+  const tip = (t) => `<span class="tip" tabindex="0" aria-label="Ayuda: ${esc(t)}">?<span class="tipbox" aria-hidden="true">${esc(t)}</span></span>`;
+  const nNicho = (id) => (S.datos.nichos_info[id] || { nombre: id }).nombre;
+  const color = (id) => (S.datos.nichos_info[id] || { color: "#5B6672" }).color;
+  const nMarco = (id) => S.datos.marcos_info[id] || "—";
+  const fechaLarga = (iso) => { const d = new Date(iso + "T12:00:00"); return `${d.getDate()} de ${MESES[d.getMonth()]}`; };
+  const semanaDe = (iso) => { const d = new Date(iso + "T12:00:00"); const i = new Date(d); i.setDate(d.getDate() - 6); return `${fechaLarga(i.toISOString().slice(0, 10))} al ${fechaLarga(iso)}`; };
+  const num = (v) => (v == null ? "—" : Number(v).toLocaleString("es-CL"));
+
+  async function cargar(fecha) {
+    const ruta = fecha ? `data/historial/${fecha}.json` : "data/latest.json";
+    const r = await fetch(ruta, { cache: "no-store" });
+    if (!r.ok) throw new Error("No se encontró " + ruta);
+    S.datos = await r.json();
+    const lista = S.datos.narrativas;
+    if (!lista.find((n) => n.id === S.sel)) S.sel = lista.length ? lista[0].id : null;
+    if (!S.nicho) S.nicho = "ambientalismo";
+    pintar();
+  }
+
+  async function iniciar() {
+    $("territorio").innerHTML += REGIONES.map(([r]) => `<option value="${esc(r)}">${esc(r)}</option>`).join("");
+    try {
+      const fechas = await (await fetch("data/historial.json", { cache: "no-store" })).json();
+      $("semana").innerHTML = fechas.map((f, i) => `<option value="${i ? esc(f) : ""}">${esc(semanaDe(f))}${i ? "" : " (última)"}</option>`).join("");
+    } catch (e) { $("semana").innerHTML = '<option value="">Última semana</option>'; }
+    $("semana").onchange = (e) => cargar(e.target.value);
+    $("territorio").onchange = (e) => { S.territorio = e.target.value; pintarTabla(); pintarDetalle(); };
+    $("imprimir").onclick = () => { document.querySelectorAll("details").forEach((d) => (d.open = true)); window.print(); };
+    $("copiar").onclick = async () => {
+      try { await navigator.clipboard.writeText(location.href.split("#")[0]); $("copiar").textContent = "Enlace copiado"; }
+      catch (e) { $("copiar").textContent = "No se pudo copiar"; }
+      setTimeout(() => ($("copiar").textContent = "Copiar enlace"), 2000);
+    };
+    $("csv").onclick = descargarCSV;
+    try { await cargar(""); }
+    catch (e) { $("lectura").innerHTML = '<h2>Todavía no hay datos</h2><p class="vacio">La primera corrida diaria aún no termina. Vuelve a mirar en unas horas.</p>'; }
+  }
+
+  function pintar() {
+    const d = S.datos;
+    $("actualizado").textContent = fechaLarga(d.generado);
+    document.querySelectorAll(".js-minn").forEach((e) => (e.textContent = d.ajustes.trasciende.min_nichos));
+    document.querySelectorAll(".js-minb").forEach((e) => (e.textContent = d.ajustes.trasciende.min_busquedas));
+    pintarAvisos(); pintarKpis(); pintarLectura(); pintarAgenda(); pintarActores(); pintarMatriz(); pintarTabla(); pintarDetalle(); pintarTemas(); pintarNichos(); pintarBrechas(); pintarCuenta(); pintarSalud(); pintarUsoIA();
+  }
+
+  function elegir(id, ir) {
+    S.sel = id;
+    pintarMatriz(); pintarTabla(); pintarDetalle();
+    if (ir) $("detalle").scrollIntoView({ behavior: "smooth" });
+  }
+
+  function pintarAvisos() {
+    const a = S.datos.avisos || [];
+    if (!a.length || S.avisoCerrado) { $("avisos").innerHTML = ""; return; }
+    $("avisos").innerHTML = `<div class="aviso" role="status">${WARN}<div style="flex:1;min-width:0;font-size:14px"><strong>Datos incompletos o a mirar con cautela:</strong><ul>${a.map((x) => `<li>${esc(x.texto)}</li>`).join("")}</ul></div><button type="button" class="cerrar" aria-label="Cerrar aviso">×</button></div>`;
+    $("avisos").querySelector(".cerrar").onclick = () => { S.avisoCerrado = true; pintarAvisos(); };
+  }
+
+  function pintarKpis() {
+    const k = S.datos.kpis, d = S.datos;
+    const dif = k.narrativas_previas == null ? "sin comparación todavía" : `${k.narrativas - k.narrativas_previas >= 0 ? "+" : ""}${k.narrativas - k.narrativas_previas} respecto de la semana anterior`;
+    $("kpis").innerHTML = `
+      <div class="kpi"><div class="small muted">Narrativas detectadas${tip("Grupos de titulares sobre una misma noticia o debate, publicados por al menos 5 fuentes distintas. Se muestran las " + d.narrativas.length + " más grandes, ya revisadas por la IA.")}</div><div class="num">${num(k.narrativas)}</div><div class="xs muted">${esc(dif)}</div></div>
+      <div class="kpi dest"><div class="small" style="color:var(--blue2);font-weight:600">Trascendieron</div><div class="num" style="color:var(--blue2)">${num(k.trascendieron)}</div><div class="xs muted">cruzaron ${d.ajustes.trasciende.min_nichos} o más nichos y subieron en búsquedas</div></div>
+      <div class="kpi"><div class="small muted">Temas nuevos creciendo</div><div class="num" style="color:var(--warn)">${num(k.nuevas_creciendo)}</div><div class="xs muted">no estaban la semana anterior y ya cruzan 2 o más nichos</div></div>
+      <div class="kpi"><div class="small muted">Fuentes analizadas</div><div class="num">${num(k.fuentes_activas)}<span style="font-size:18px" class="muted"> de ${num(k.fuentes)}</span></div><div class="xs muted">${num(k.titulares)} titulares en ${num(k.nichos)} nichos esta semana</div></div>`;
+  }
+
+  function pintarLectura() {
+    const l = S.datos.lectura || {};
+    const LADO = { derecha: "Derecha", izquierda: "Izquierda" };
+    const tit = (l.titulares || []).map((t) => `<li>${t.lado ? `<span class="xs" style="font-weight:600;color:${color(t.lado)}">${esc(LADO[t.lado] || t.lado)}${t.tema ? " · " + esc(t.tema) : ""}</span><br>` : ""}<a class="ext" href="${url(t.enlace)}" target="_blank" rel="noopener noreferrer">${esc(t.titulo)}${EXT}</a> <span class="muted">· ${esc(t.fuente)}</span></li>`).join("");
+    const temas = (l.temas || []).map((t) => {
+      const d = t.cambio == null ? "" : Math.abs(t.cambio) < 0.3 ? '<span class="xs muted">=</span>' : `<span class="xs" style="color:${t.cambio > 0 ? "var(--blue2)" : "var(--warn)"}">${t.cambio > 0 ? "▲" : "▼"} ${Math.abs(t.cambio).toFixed(1)}</span>`;
+      return `<tr><td style="font-weight:600">${esc(t.tema)}</td><td>${Number(t.peso).toLocaleString("es-CL", { maximumFractionDigits: 1 })} % ${d}</td><td class="small">${esc(t.lado)}</td><td class="small">${esc(t.actor || "—")}</td></tr>`;
+    }).join("");
+    const an = (l.analisis || []).map((p) => `<h3 style="font-size:15px;margin:14px 0 4px">${esc(p.titulo)}</h3><p style="margin:0">${esc(p.texto)}</p>`).join("");
+    $("lectura").innerHTML = `
+      <div class="fila"><h2>Lectura de la semana</h2><span class="xs muted">${l.por === "ia" ? "Redactada con IA a partir de los datos" : "Lectura automática a partir de los datos"}${l.fecha ? " · " + esc(fechaLarga(l.fecha)) : ""}</span></div>
+      ${(l.puntos || []).length ? `<ol>${l.puntos.map((p) => `<li>${esc(p)}</li>`).join("")}</ol>` : '<p class="vacio">Aún no hay lectura para esta semana.</p>'}
+      ${temas ? `<div class="tabla"><table style="min-width:560px"><thead><tr><th>Tema de la semana</th><th>Peso<br><span class="sub">vs. semana anterior</span></th><th>Entre lados</th><th>Actor más nombrado</th></tr></thead><tbody>${temas}</tbody></table></div>` : ""}
+      ${tit ? `<div class="caja"><div class="small muted" style="font-weight:600;margin-bottom:6px">Cómo lo titula cada lado</div><ul>${tit}</ul></div>` : ""}
+      ${an ? `<details class="analisis"><summary>Ver minuta completa</summary>${an}</details>` : ""}`;
+  }
+
+  // Posición en la matriz: los umbrales quedan justo en la mitad de cada eje.
+  function posX(n) { const m = S.datos.ajustes.trasciende.min_nichos, tot = Object.keys(S.datos.nichos_info).length; const x = n < m ? (n / m) * 50 : 50 + ((n - m) / Math.max(1, tot - m)) * 50; return Math.max(4, Math.min(96, x)); }
+  function posY(b) { const m = S.datos.ajustes.trasciende.min_busquedas, M = S.datos.ajustes.trasciende.max_busquedas || 100; b = b || 0; const y = b < m ? (b / m) * 50 : 50 + ((b - m) / (M - m)) * 50; return 100 - Math.max(5, Math.min(95, y)); }
+
+  function pintarMatriz() {
+    const narr = S.datos.narrativas;
+    const maxI = Math.max(1, ...narr.map((n) => n.intensidad)), maxG = Math.max(1, ...narr.map((n) => n.interacciones || 0));
+    const hayIG = narr.some((n) => n.interacciones > 0);
+    let lineas = "", fantasmas = "", burbujas = "";
+    narr.forEach((n) => {

@@ -1,0 +1,181 @@
+PARTE 1 DE 7. Te voy a enviar el material en 7 partes. No respondas todavía: solo contesta «Recibida la parte 1» y espera la siguiente.
+
+Actúa como auditor técnico de un sistema de recolección de datos públicos para un observatorio de medios chileno. Abajo está el código que recoge las publicaciones (sitios web por Google Noticias y RSS, YouTube, Instagram por la API Business Discovery de Meta y un histórico desde GDELT), el filtro de ruido y la revisión de fuentes. Tu trabajo es encontrar por qué se pierden datos y qué sesgos introduce la recolección, no aprobar.
+
+SÍNTOMAS OBSERVADOS EN UNA SEMANA (9 al 16 de diciembre de 2026):
+- 177 de 566 fuentes no trajeron ninguna publicación.
+- Nueve diarios regionales de la misma cadena (El Sur, El Austral de Temuco, El Mercurio de Antofagasta, La Estrella de Antofagasta, El Diario de Atacama, La Estrella de Valparaíso, Diario Austral de Valdivia, La Estrella de Chiloé, El Diario de Aysén) traen 0; la red Soy Chile, de la misma cadena, trae cerca de 400.
+- Las cuentas de Instagram de José Antonio Kast, Gabriel Boric e Iván Poduje se consultan sin error pero nunca devolvieron publicaciones; otras cuentas de políticos sí funcionan.
+- Instagram: unas 486 cuentas, 80 consultas por corrida y 2 corridas al día; cada consulta pide como máximo 25 publicaciones; 17 cuentas responden «Invalid user id».
+- 3,7 % de publicaciones repetidas (misma fuente y mismo titular), sobre todo en Soy Chile, El Divisadero y Página 7.
+- El filtro de «programas con fecha» descartó 250 publicaciones en la semana y entre ellas hay noticias reales (por ejemplo, el fin de un paro universitario).
+- El 77 % de lo recogido viene de sitios web, 16 % de Instagram y 7 % de YouTube.
+
+Líneas de la configuración de fuentes relevantes para los síntomas:
+411:      - {nombre: El Sur, dominio: elsur.cl, region: Biobío}
+413:      - {nombre: El Austral de Temuco, dominio: australtemuco.cl, region: La Araucanía}
+415:      - {nombre: El Mercurio de Antofagasta, dominio: mercurioantofagasta.cl, region: Antofagasta}
+431:      - {nombre: La Estrella de Valparaíso, dominio: estrellavalpo.cl, region: Valparaíso}
+450:      - {nombre: Soy Chile (red regional), dominio: soychile.cl}
+562:      - {nombre: Radio Agricultura, dominio: radioagricultura.cl, instagram: radioagricultura, postura: derecha}
+576:      - {nombre: Iván Poduje, instagram: ipoduje, postura: derecha}
+577:      - {nombre: José Antonio Kast, instagram: joseantoniokast, postura: derecha}
+645:      - {nombre: Gabriel Boric, instagram: gabrielboric, postura: izquierda}
+
+RESPONDE EN ESTE ORDEN, cada punto con archivo y función, y gravedad (alta, media, baja):
+1. La causa más probable de cada síntoma, separando lo que el código muestra con certeza de lo que es hipótesis, y cómo comprobarla.
+2. Otros lugares donde se pierden datos sin aviso (errores tragados, límites, ventanas de tiempo, deduplicación, filtros).
+3. Sesgos que introduce la recolección: qué tipo de fuentes o publicaciones quedan sobre o subrepresentadas y por qué (Google Noticias, límites de la API, canales).
+4. Riesgos de bloqueo o de violar términos de uso de las plataformas.
+5. Riesgos de privacidad en lo que se guarda.
+6. Los 5 cambios que más mejorarían la cobertura y la confiabilidad, en orden.
+No inventes: si algo depende de un archivo que no está aquí, dilo.
+
+===== ARCHIVO: afluentes/recolectar_medios.py =====
+"""Recolecta lo publicado por cada fuente de las canastas, por todos sus canales.
+
+Por fuente, en este orden:
+  - sitio web: su RSS propio si lo tiene; si no, Google Noticias filtrado por
+    dominio; si Google no trae nada, el feed o el sitemap del propio sitio (sitio_propio.py).
+  - YouTube: el feed público del canal (títulos y vistas).
+  - Instagram: lo hace instagram.py (necesita el secreto IG_TOKEN).
+
+Solo guarda títulos, enlaces, fechas y conteos agregados: nunca datos de personas.
+Cada corrida actualiza data/estado/salud_fuentes.json, que dice qué canal de
+qué fuente no está trayendo datos.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import re
+import threading
+import time
+import urllib.parse
+
+import feedparser
+import requests
+
+from concurrent.futures import ThreadPoolExecutor
+
+from .comun import (DATOS, ajustes, anexar_jsonl, es_ruido, escribir_json, espera_429, hoy, leer_json, leer_jsonl, log,
+                    nichos, sesion, sitios_tienda)
+
+URL_GN = "https://news.google.com/rss/search?q={q}&hl={hl}&gl={gl}&ceid={gl}:{lang}"
+URL_YT = "https://www.youtube.com/feeds/videos.xml?channel_id={cid}"
+CABECERAS = {"User-Agent": "Afluentes/0.2 (observatorio de narrativas; contacto en el repositorio)"}
+SALUD = DATOS / "estado" / "salud_fuentes.json"
+
+
+def todas_las_fuentes():
+    """Cada fuente con su nicho. Las tiendas online (sitios_tienda en ajustes) se leen sin su sitio web:
+    lo que Google devuelve de ellas son fichas de productos, no noticias."""
+    tiendas = sitios_tienda()
+    for nid, nicho in nichos().items():
+        for f in nicho.get("fuentes") or []:
+            if f.get("dominio") in tiendas:
+                f = {k: v for k, v in f.items() if k != "dominio"}
+            yield nid, f
+
+
+def fuentes_web():
+    """Fuentes con sitio web (las que puede reconstruir GDELT)."""
+    for nid, f in todas_las_fuentes():
+        if f.get("dominio"):
+            yield nid, f
+
+
+def _fecha(e) -> str:
+    p = e.get("published_parsed") or e.get("updated_parsed")
+    return (dt.date(*p[:3]) if p else hoy()).isoformat()
+
+
+class Limitado(Exception):
+    """El servidor respondió 429 (demasiadas consultas) incluso después de esperar."""
+
+
+def _feed(url: str, esperas_429: int = 0) -> feedparser.FeedParserDict:
+    """Descarga y lee un feed. Con esperas_429 > 0, ante un 429 espera y reintenta esas veces."""
+    for intento in range(esperas_429 + 1):
+        r = sesion().get(url, headers=CABECERAS, timeout=30)
+        if r.status_code != 429:
+            r.raise_for_status()
+            return feedparser.parse(r.content)
+        if intento < esperas_429:
+            pausa = espera_429(r, intento)
+            log.info("429 de %s: espera de %.0f s", urllib.parse.urlparse(url).netloc, pausa)
+            time.sleep(pausa)
+    raise Limitado(f"429 de {urllib.parse.urlparse(url).netloc}")
+
+
+def google_noticias(dominio: str, dias: int = 2) -> list[dict]:
+    cfg = ajustes()
+    q = urllib.parse.quote(f"site:{dominio} when:{dias}d")
+    feed = _feed(URL_GN.format(q=q, hl=cfg["idioma"], gl=cfg["pais"], lang=cfg["idioma"].split("-")[0]), esperas_429=2)
+    salida = []
+    for e in feed.entries:
+        titulo = e.get("title", "").strip()
+        fuente_rss = (e.get("source") or {}).get("title", "")
+        if fuente_rss and titulo.endswith(" - " + fuente_rss):
+            titulo = titulo[: -len(" - " + fuente_rss)]
+        if titulo:
+            salida.append({"titulo": titulo, "enlace": e.get("link", ""), "fecha": _fecha(e)})
+    return salida
+
+
+def _dominio_de(url: str) -> str:
+    host = urllib.parse.urlparse(url or "").netloc.lower()
+    return host[4:] if host.startswith("www.") else host
+
+
+def google_lote(dominios: list[str], dias: int = 2) -> dict[str, list[dict]]:
+    """Una consulta para varios dominios. Si viene llena (Google corta en ~100), se consulta uno por uno."""
+    cfg = ajustes()
+    q = urllib.parse.quote("(" + " OR ".join(f"site:{d}" for d in dominios) + f") when:{dias}d")
+    feed = _feed(URL_GN.format(q=q, hl=cfg["idioma"], gl=cfg["pais"], lang=cfg["idioma"].split("-")[0]), esperas_429=2)
+    if len(feed.entries) >= 90 and len(dominios) > 1:
+        salida = {}
+        for d in dominios:
+            salida[d] = google_noticias(d, dias)
+            time.sleep(1)
+        return salida
+    salida = {d: [] for d in dominios}
+    for e in feed.entries:
+        fuente = e.get("source") or {}
+        host = _dominio_de(fuente.get("href", ""))
+        destino = next((d for d in dominios if host == d or host.endswith("." + d)), None)
+        if not destino:
+            continue
+        titulo = e.get("title", "").strip()
+        if fuente.get("title") and titulo.endswith(" - " + fuente["title"]):
+            titulo = titulo[: -len(" - " + fuente["title"])]
+        if titulo:
+            salida[destino].append({"titulo": titulo, "enlace": e.get("link", ""), "fecha": _fecha(e)})
+    return salida
+
+
+def podar(dias: int) -> None:
+    """Borra las publicaciones guardadas más antiguas que `dias` (el histórico usa 90)."""
+    limite = (hoy() - dt.timedelta(days=dias)).isoformat()
+    for ruta in (DATOS / "articulos").glob("*.jsonl"):
+        if ruta.stem < limite:
+            ruta.unlink()
+
+
+def rss_propio(url: str, dias: int = 7) -> list[dict]:
+    limite = (hoy() - dt.timedelta(days=dias)).isoformat()
+    return [{"titulo": e.get("title", "").strip(), "enlace": e.get("link", ""), "fecha": _fecha(e)}
+            for e in _feed(url).entries if e.get("title") and _fecha(e) >= limite]
+
+
+_yt_lock = threading.Lock()
+
+
+def canal_youtube(handle: str) -> str:
+    """Convierte @nombre en el id del canal (UC...), con caché."""
+    with _yt_lock:
+        cache = leer_json(DATOS / "estado" / "youtube_ids.json", {})
+    if handle in cache:
+        return cache[handle]
+    if re.fullmatch(r"(channel/)?UC[\w-]{22}", handle):
+        return handle.split("/")[-1]
+    h = handle if handle.startswith(("@", "c/", "user/")) else "@" + handle

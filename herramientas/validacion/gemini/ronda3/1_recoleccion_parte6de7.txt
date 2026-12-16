@@ -1,0 +1,213 @@
+PARTE 6 DE 7. No respondas todavía: solo contesta «Recibida la parte 6».
+
+
+    simples = [x for x in pendientes if "/" not in x[1]["dominio"]]
+    con_ruta = [x for x in pendientes if "/" in x[1]["dominio"]]
+    for i in range(0, len(simples), 6):
+        lote = simples[i:i + 6]
+        try:
+            por_dom = google_lote([f["dominio"] for _, f in lote], dias)
+        except Exception as exc:
+            log.warning("Google Noticias (lote %s): %s", i // 6, exc)
+            por_dom = {}
+        for _, f in lote:
+            u = _mas_reciente(por_dom.get(f["dominio"], []))
+            if u:
+                res[f["nombre"]]["web"] = {"ultima": u, "estado": "activa (Google Noticias)"}
+        time.sleep(1.5)
+    for _, f in con_ruta:
+        try:
+            u = _mas_reciente(google_noticias(f["dominio"], dias))
+            if u:
+                res[f["nombre"]]["web"] = {"ultima": u, "estado": "activa (Google Noticias)"}
+        except Exception as exc:
+            log.warning("Google Noticias %s: %s", f["dominio"], exc)
+        time.sleep(1)
+    log.info("Web: Google Noticias revisado")
+
+    # 3. Web: las que Google no trajo, directo al sitio (en paralelo, son sitios distintos)
+    sin_web = [f for _, f in fuentes if f.get("dominio") and "web" not in res[f["nombre"]]]
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for f, r in zip(sin_web, ex.map(lambda f: _sitio(f["dominio"], limite), sin_web)):
+            res[f["nombre"]]["web"] = r
+    log.info("Web: %s sitios revisados directamente", len(sin_web))
+
+    # 4. YouTube
+    for _, f in fuentes:
+        if not f.get("youtube"):
+            continue
+        try:
+            u = _mas_reciente(youtube(f["youtube"], 3650))  # todo el feed, para saber la última aunque sea antigua
+            res[f["nombre"]]["youtube"] = {"ultima": u if u and u >= limite else None, "ultima_vista": u,
+                                           "estado": "activa" if u and u >= limite else "sin videos recientes"}
+        except Exception as exc:
+            res[f["nombre"]]["youtube"] = {"estado": f"no se encontró el canal ({type(exc).__name__})"}
+        time.sleep(0.5)
+
+    # 5. Instagram
+    try:
+        from .instagram import Graph, limpiar
+        g = Graph()
+    except Exception as exc:
+        g = None
+        log.info("Instagram no se revisa: %s", exc)
+    for _, f in fuentes:
+        if not f.get("instagram"):
+            continue
+        if g is None:
+            res[f["nombre"]]["instagram"] = {"estado": "no revisado (falta el token)"}
+            continue
+        try:
+            d = g.get(g.yo, fields=f"business_discovery.username({f['instagram']}){{media.limit(5){{timestamp}}}}")
+            fechas = [m["timestamp"][:10] for m in (d["business_discovery"].get("media") or {}).get("data", [])]
+            u = max(fechas, default=None)
+            res[f["nombre"]]["instagram"] = {"ultima": u if u and u >= limite else None, "ultima_vista": u,
+                                             "estado": "activa" if u and u >= limite else "sin publicaciones recientes"}
+        except Exception as exc:
+            res[f["nombre"]]["instagram"] = {"estado": "no se pudo leer: cuenta personal, inexistente o con otro nombre "
+                                                       f"({limpiar(exc)[:60]})"}
+        time.sleep(1)
+
+    # Resumen por fuente
+    filas = []
+    for r in res.values():
+        canales = {c: r[c] for c in CANALES if c in r}
+        ultimas = [v["ultima"] for v in canales.values() if v.get("ultima")]
+        vistas = [v.get("ultima_vista") or v.get("ultima") for v in canales.values() if v.get("ultima_vista") or v.get("ultima")]
+        if ultimas:
+            estado = "Activa"
+        elif vistas:
+            estado = f"Sin publicaciones en {dias} días"
+        elif any("Google Noticias no lo encuentra" in v["estado"] for v in canales.values()):
+            estado = "Por revisar a mano"
+        elif canales:
+            estado = "No se encontró"
+        else:
+            estado = "Sin canales"
+        filas.append({"fuente": r["fuente"], "nicho": r["nicho"], "estado": estado,
+                      "ultima_publicacion": max(ultimas or vistas, default=""),
+                      "detalle": " · ".join(f"{c}: {v['estado']}" for c, v in canales.items()),
+                      "rss_encontrado": (canales.get("web") or {}).get("rss", "")})
+    return filas
+
+
+def main() -> None:
+    dias = int(sys.argv[1]) if len(sys.argv) > 1 else 14
+    filas = revisar(dias)
+    salida = DATOS / "estado" / "actividad_fuentes"
+    escribir_json(salida.with_suffix(".json"), {"fecha": hoy().isoformat(), "dias": dias, "fuentes": filas})
+    with open(salida.with_suffix(".csv"), "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(filas[0]))
+        w.writeheader()
+        w.writerows(filas)
+    resumen: dict[str, int] = {}
+    for f in filas:
+        resumen[f["estado"]] = resumen.get(f["estado"], 0) + 1
+    log.info("Revisión de %s fuentes: %s", len(filas), resumen)
+
+
+if __name__ == "__main__":
+    main()
+
+===== ARCHIVO: afluentes/historico_gdelt.py =====
+"""Reconstruye unos 3 meses de titulares con el archivo público de GDELT.
+
+Se corre una sola vez (o cuando se agregan fuentes nuevas) desde la acción
+"Histórico" de GitHub, repartida en un trabajo por nicho. GDELT pide no más de
+una consulta cada 5 segundos por IP.
+
+GDELT entrega hasta 250 notas por consulta: en los medios grandes es una muestra,
+no todo lo publicado. Para la agenda basta, porque compara proporciones.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import time
+
+import requests
+
+from .comun import DATOS, anexar_jsonl, hoy, leer_jsonl, log
+from .recolectar_medios import CABECERAS, fuentes_web
+
+URL = "https://api.gdeltproject.org/api/v2/doc/doc"
+
+
+class Saturado(Exception):
+    """GDELT respondió 429 (demasiadas consultas) incluso después de esperar."""
+
+
+def consultar(dominio: str, desde: dt.date, hasta: dt.date, esperas: tuple = (15, 45)) -> list[dict]:
+    base, _, ruta = dominio.partition("/")
+    params = {
+        "query": f"domain:{base}",
+        "mode": "artlist",
+        "format": "json",
+        "maxrecords": 250,
+        "startdatetime": desde.strftime("%Y%m%d000000"),
+        "enddatetime": hasta.strftime("%Y%m%d235959"),
+    }
+    # GDELT pide una consulta cada 5 segundos y a veces limita las IP compartidas de GitHub:
+    # ante un 429 espera y reintenta dos veces antes de rendirse.
+    for espera in (*esperas, None):
+        r = requests.get(URL, params=params, headers=CABECERAS, timeout=60)
+        if r.status_code != 429:
+            break
+        if espera is None:
+            raise Saturado("GDELT limitó las consultas (429)")
+        time.sleep(espera)
+    r.raise_for_status()
+    try:
+        arts = r.json().get("articles", [])
+    except ValueError:  # GDELT responde texto plano cuando no hay resultados
+        return []
+    salida = []
+    for a in arts:
+        if ruta and f"/{ruta}" not in a.get("url", ""):
+            continue
+        fecha = dt.datetime.strptime(a["seendate"][:8], "%Y%m%d").date()
+        salida.append({"titulo": a.get("title", "").strip(), "enlace": a.get("url", ""), "fecha": fecha.isoformat()})
+    return salida
+
+
+def reconstruir(dias: int = 90, tramo: int = 30, nicho: str | None = None) -> None:
+    fin = hoy()
+    inicio = fin - dt.timedelta(days=dias)
+    seguidas = 0
+    for nid, f in fuentes_web():
+        if nicho and nid != nicho:
+            continue
+        desde = inicio
+        while desde < fin:
+            hasta = min(desde + dt.timedelta(days=tramo - 1), fin)
+            try:
+                items = consultar(f["dominio"], desde, hasta)
+                seguidas = 0
+            except Saturado:
+                seguidas += 1
+                if seguidas >= 10:
+                    log.warning("GDELT sigue limitando las consultas: se detiene el histórico y se guarda lo que hay.")
+                    return
+                log.warning("GDELT limitó las consultas (%s seguidas): pausa de 2 minutos.", seguidas)
+                time.sleep(120)
+                items = []
+            except Exception as exc:
+                log.warning("GDELT falló para %s (%s a %s): %s", f["dominio"], desde, hasta, exc)
+                items = []
+            por_dia: dict[str, list[dict]] = {}
+            for it in items:
+                if not it["titulo"]:
+                    continue
+                it.update({"fuente": f["nombre"], "dominio": f["dominio"], "nicho": nid,
+                           "secundario": f.get("secundario"), "region": f.get("region"), "origen": "gdelt", "canal": "gdelt"})
+                por_dia.setdefault(it["fecha"], []).append(it)
+            for dia, filas in por_dia.items():
+                ruta = DATOS / "articulos" / f"{dia}.jsonl"
+                ya = {a.get("enlace") for a in leer_jsonl(ruta)}
+                anexar_jsonl(ruta, [x for x in filas if x["enlace"] not in ya])
+            log.info("%s %s→%s: %s titulares", f["dominio"], desde, hasta, len(items))
+            desde = hasta + dt.timedelta(days=1)
+            time.sleep(5.5)
+
+
+if __name__ == "__main__":
+    import sys

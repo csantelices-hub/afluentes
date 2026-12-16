@@ -1,0 +1,82 @@
+PARTE 6 DE 6. Esta es la última parte. Ya tienes todo el material: ahora responde siguiendo las instrucciones de la parte 1.
+
+
+        <td>${der}</td><td>${izq}</td><td>${amb}</td></tr>`;
+    }).join("");
+    return `<div style="display:flex;flex-direction:column;gap:8px">
+      <h2>Actores más nombrados de la semana${tip("En cuántas publicaciones de la semana aparece cada persona pública o institución, y cuántas de ellas son de fuentes de derecha, de izquierda o ambientalistas. El porcentaje compara con la semana anterior en proporción al total publicado, para que no cuente como alza que haya más fuentes.")}</h2>
+      <div class="tabla"><table style="min-width:620px"><thead><tr><th>Actor</th><th>Publicaciones<br><span class="sub">vs. semana anterior</span></th><th>Derecha</th><th>Izquierda</th><th>Ambientalismo</th></tr></thead><tbody>${filas}</tbody></table></div></div>`;
+  }
+
+  // Evolución semanal del peso de un tema: total y en derecha, izquierda y ambientalismo.
+  function grafSerie(tid) {
+    const se = (S.datos.agenda || {}).series;
+    if (!se || !se.temas || !se.temas[tid]) return "";
+    const d = se.temas[tid], n = se.semanas.length;
+    const lineas = [["total", "Todos los nichos", "#5B6672"], ["derecha", "Derecha", color("derecha")], ["izquierda", "Izquierda", color("izquierda")], ["ambientalismo", "Ambientalismo", color("ambientalismo")]];
+    const vals = lineas.flatMap(([k]) => (d[k] || []).filter((v) => v != null));
+    const conDato = (d.total || []).filter((v) => v != null).length;
+    if (conDato < 2) return '<p class="xs muted" style="margin:0">La evolución semanal aparece cuando haya al menos dos semanas con datos (se completa al correr el histórico de 3 meses).</p>';
+    const max = Math.max(5, ...vals), W = 600, H = 160, x = (i) => 30 + (i * (W - 40)) / Math.max(1, n - 1), y = (v) => H - 20 - (v / max) * (H - 30);
+    const path = (arr) => { let p = "", abierto = false; (arr || []).forEach((v, i) => { if (v == null) { abierto = false; return; } p += `${abierto ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`; abierto = true; }); return p; };
+    const fechas = [[0, "start"], [Math.floor((n - 1) / 2), "middle"], [n - 1, "end"]].map(([i, ancla]) => `<text x="${x(i)}" y="${H - 4}" font-size="10" fill="#4F5B67" text-anchor="${ancla}">${esc(fechaLarga(se.semanas[i]))}</text>`).join("");
+    const ejes = [0, max / 2, max].map((v) => `<line x1="30" x2="${W - 10}" y1="${y(v)}" y2="${y(v)}" stroke="#EEF0F3"/><text x="26" y="${y(v) + 3}" font-size="10" fill="#4F5B67" text-anchor="end">${Math.round(v)}%</text>`).join("");
+    return `<div><div style="font-weight:600;font-size:14px;margin-bottom:4px">Evolución semanal del peso del tema${tip("Qué parte de lo publicado cada semana trata de este tema, en todos los nichos y en cada lado. Las semanas sin suficientes publicaciones quedan en blanco.")}</div>
+      <svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:640px;height:auto" role="img" aria-label="Evolución semanal del tema">${ejes}${lineas.map(([k, , c]) => `<path d="${path(d[k])}" fill="none" stroke="${c}" stroke-width="${k === "total" ? 1.5 : 2.5}" ${k === "total" ? 'stroke-dasharray="4 3"' : ""} stroke-linejoin="round" stroke-linecap="round"/>`).join("")}${fechas}</svg>
+      <div class="leyenda" style="border:0;padding:0">${lineas.map(([, nom, c]) => `<span class="p"><i style="background:${c}"></i>${esc(nom)}</span>`).join("")}</div></div>`;
+  }
+
+  function pintarCuenta() {
+    const c = S.datos.cuenta_propia;
+    const activa = S.datos.cuenta_propia_activa !== false;
+    $("cuenta").style.display = activa || c ? "" : "none";
+    document.querySelectorAll('a.navlink[href="#cuenta"]').forEach((a) => { a.style.display = activa || c ? "" : "none"; });
+    if (!activa && !c) return;
+    if (!c) {
+      $("cuenta").innerHTML = '<h2>Nuestra cuenta</h2><p class="vacio">Instagram de @siguealchungungo todavía no está conectado (falta el token de la API de Meta).</p>';
+      return;
+    }
+    const m = c.metricas || {};
+    const cifra = (k, etiqueta) => {
+      const v = (m[k] || {}).semana, a = (m[k] || {}).anterior;
+      const d = v != null && a ? Math.round((100 * (v - a)) / a) : null;
+      return `<div class="kpi"><div class="small muted">${etiqueta}</div><div class="num">${num(v)}</div><div class="xs muted">${d == null ? "últimos 7 días" : `${d >= 0 ? "+" : ""}${d}% vs. semana anterior`}</div></div>`;
+    };
+    const GEN = { F: "Mujeres", M: "Hombres", U: "Sin dato" };
+    const genero = Object.fromEntries(Object.entries(c.genero || {}).map(([k, v]) => [GEN[k] || k, v]));
+    const posts = (c.posts || []).map((p) => `<li style="margin-bottom:6px"><a class="ext" href="${url(p.enlace)}" target="_blank" rel="noopener noreferrer">${esc(p.texto || "(sin texto)")}${EXT}</a>
+      <span class="xs muted">· ${esc(fechaLarga(p.fecha))} · ${num(p.interacciones)} interacciones${p.reach ? ` · alcance ${num(p.reach)}` : ""}${p.saved ? ` · ${num(p.saved)} guardados` : ""}${p.shares ? ` · ${num(p.shares)} compartidos` : ""}</span>
+      ${p.tema || p.narrativa ? `<br><span class="xs" style="color:var(--blue2)">${p.tema ? "Tema fijo: " + esc(p.tema) : ""}${p.tema && p.narrativa ? " · " : ""}${p.narrativa ? "Narrativa de la semana: " + esc(corto(p.narrativa)) : ""}</span>` : ""}</li>`).join("");
+    $("cuenta").innerHTML = `
+      <div class="fila"><h2>Nuestra cuenta: @${esc(c.usuario)}${tip("Datos de la cuenta propia de Instagram, como los entrega Meta: alcance, interacción y seguidores por edad y género, siempre agregados.")}</h2><span class="small muted">${num(c.seguidores)} seguidores</span></div>
+      <div class="kpis">${cifra("reach", "Alcance")}${cifra("total_interactions", "Interacciones")}${cifra("accounts_engaged", "Cuentas que interactuaron")}${cifra("views", "Visualizaciones")}</div>
+      <div class="grid2" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px">
+        <div style="display:flex;flex-direction:column;gap:8px"><div style="font-weight:600">Seguidores por edad</div>${barra(c.edad, ["#1D5FD1", "#3D73D6", "#5B87DE", "#7B9EE4", "#A3B8E6", "#C3D1EE", "#DCE5F5"])}</div>
+        <div style="display:flex;flex-direction:column;gap:8px"><div style="font-weight:600">Seguidores por género</div>${barra(genero, ["#1D5FD1", "#5B87DE", "#A3B8E6"])}</div></div>
+      <div><div style="font-weight:600;margin-bottom:6px">Lo que mejor funcionó (últimas 4 semanas)</div>${posts ? `<ol style="margin:0;padding-left:22px;font-size:14px">${posts}</ol>` : '<p class="vacio">Sin publicaciones recientes.</p>'}</div>`;
+  }
+
+  function pintarSalud() {
+    const s = S.datos.salud_fuentes || [];
+    const CAN = { web: "sitio web", youtube: "YouTube", instagram: "Instagram" };
+    $("salud").innerHTML = `<summary>Estado de las fuentes (${s.length ? s.length + " canales sin datos hace 7 días o más" : "todas trayendo datos"})</summary>
+      ${s.length ? `<p>Estos canales no han traído nada en la última semana. Puede ser un dominio o cuenta mal escrita, una cuenta que no es profesional (Instagram) o un sitio que Google no indexa. Se corrigen en <code>config/nichos.yaml</code>.</p>
+      <ul style="font-size:13px;color:var(--ink2)">${s.map((x) => `<li><strong>${esc(x.fuente)}</strong> (${esc(nNicho(x.nicho))}) · ${esc(CAN[x.canal] || x.canal)} · ${x.ultimo_dato ? "último dato " + esc(fechaLarga(x.ultimo_dato)) : "nunca ha traído datos"}${x.error ? ` · <span class="muted">${esc(x.error.slice(0, 90))}</span>` : ""}</li>`).join("")}</ul>` : ""}`;
+  }
+
+  function descargarCSV() {
+    if (!S.datos) return;
+    const cols = ["nombre", "cuadrante", "n_nichos", "nichos", "busquedas", "intensidad", "interacciones", "vistas", "fuentes", "confianza", "marco", "tendencia", "entrada", "busqueda"];
+    const celda = (v) => `"${String(Array.isArray(v) ? v.map(nNicho).join("; ") : v == null ? "" : v).replace(/"/g, '""')}"`;
+    const filas = S.datos.narrativas.map((n) => cols.map((c) => celda(c === "marco" ? nMarco(n.marco) : c === "entrada" ? nNicho(n.entrada) : c === "cuadrante" ? CUAD[n.cuadrante] : n[c])).join(","));
+    const blob = new Blob(["﻿" + [cols.join(","), ...filas].join("\n")], { type: "text/csv;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = `afluentes-${S.datos.generado}.csv`; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+
+  iniciar();
+})();
+
+
+No busques en internet ni uses otras fuentes: responde solo con lo que está en este mensaje.

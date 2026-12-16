@@ -1,0 +1,237 @@
+PARTE 2 DE 3. No respondas todavía: solo contesta «Recibida la parte 2».
+
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install anthropic pyyaml
+      - name: Llamar a Claude
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os, sys, yaml, anthropic
+          if not os.environ.get("ANTHROPIC_API_KEY"):
+              sys.exit("No hay secreto ANTHROPIC_API_KEY en el repositorio.")
+          modelo = yaml.safe_load(open("config/ajustes.yaml"))["modelo_ia"]
+          c = anthropic.Anthropic()
+          prompt = "Clasifica en un tema (seguridad, economia, medio_ambiente) y responde solo JSON {\"0\": tema, \"1\": tema}: 0. Detienen banda de narcos en Antofagasta 1. Sequía en Petorca deja sin agua a vecinos"
+          r = c.messages.create(model=modelo, max_tokens=300, messages=[{"role": "user", "content": prompt}])
+          print("Normal -> bloques:", [b.type for b in r.content], "| uso:", r.usage.input_tokens, r.usage.output_tokens)
+          print("Texto:", " ".join(b.text for b in r.content if b.type == "text")[:200])
+          try:
+              r2 = c.messages.create(model=modelo, max_tokens=300, thinking={"type": "disabled"}, messages=[{"role": "user", "content": prompt}])
+              print("Sin razonamiento -> bloques:", [b.type for b in r2.content], "| uso:", r2.usage.input_tokens, r2.usage.output_tokens)
+          except Exception as exc:
+              print("Sin razonamiento no se acepta:", str(exc)[:200])
+          PY
+
+===== ARCHIVO: .github/workflows/probar_publico.yml =====
+name: Probar asunto público
+
+# Prueba si la IA distingue asuntos públicos de entretención en una muestra de titulares. No escribe nada.
+on:
+  workflow_dispatch:
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python herramientas/probar_publico.py > publico.txt && cat publico.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: publico
+          path: publico.txt
+
+===== ARCHIVO: .github/workflows/pruebas.yml =====
+name: Pruebas
+
+# Corre las pruebas y el flujo completo sin red en cada cambio de código,
+# para enterarse de un error antes de la corrida diaria.
+on:
+  push:
+    paths: ["afluentes/**", "tests/**", "config/**", "herramientas/**", "requirements.txt"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - name: Flujo completo sin red
+        run: |
+          mkdir -p /tmp/datos && cp -r data/. /tmp/datos/
+          AFLUENTES_DATOS=/tmp/datos python -m afluentes.main --sin-red
+
+===== ARCHIVO: .github/workflows/publicar.yml =====
+name: Publicar dashboard
+
+# Publica la página con los datos que ya están en el repositorio, sin volver a recolectar.
+# Sirve cuando «Diario» guardó los datos pero falló la publicación. Tarda un minuto.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: afluentes-publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true   # GitHub a veces no encuentra el paquete recién subido: se reintenta
+      - name: Esperar antes de reintentar
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 90
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+
+===== ARCHIVO: .github/workflows/revisar_fuentes.yml =====
+name: Revisar fuentes
+
+# Revisión puntual: busca la última publicación de cada fuente en las últimas semanas
+# y la guarda en data/estado/actividad_fuentes.csv. Se corre a mano. Tarda unos 30 minutos.
+on:
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Días hacia atrás"
+        default: "14"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: afluentes
+  cancel-in-progress: false
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Revisar cada fuente
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          DIAS: ${{ inputs.dias }}
+        run: python -m afluentes.revisar_fuentes "$DIAS"
+      - name: Guardar el resultado
+        run: |
+          git config user.name "afluentes-bot"
+          git config user.email "afluentes-bot@users.noreply.github.com"
+          git add data/estado/actividad_fuentes.json data/estado/actividad_fuentes.csv
+          git diff --cached --quiet || git commit -m "Revisión de actividad de las fuentes"
+          git pull --rebase
+          git push
+
+===== ARCHIVO: afluentes/main.py =====
+"""Corrida diaria completa: recolectar → narrativas → marcos → búsquedas → métricas → lectura → sitio.
+
+Uso:
+    python -m afluentes.main            # corrida diaria normal
+    python -m afluentes.main --sin-red  # recalcula con los datos ya guardados (sin recolectar ni Trends)
+    python -m afluentes.main --lectura  # fuerza a reescribir la lectura de la semana
+"""
+from __future__ import annotations
+
+import argparse
+
+from . import actores, agenda, construir_sitio, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, tendencias
+from .comun import DATOS, ajustes, articulos_recientes, guardar_uso, hoy, leer_json, log, temas_fijos
+
+
+def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> dict:
+    cfg = ajustes()
+    fecha = fecha or hoy()
+    estado_ig = {"activo": False}
+    if con_red:
+        recolectar_medios.recolectar()
+        estado_ig = instagram.correr()
+    estado_fuentes = leer_json(DATOS / "estado" / "fuentes.json", {})
+
+    # Primero el tema de agenda de cada publicación: las narrativas se buscan dentro de cada tema.
+    arts = articulos_recientes(cfg["ventana_dias"], fecha)
+    previos = articulos_recientes(cfg["ventana_dias"], fecha.fromordinal(fecha.toordinal() - cfg["ventana_dias"]))
+    agenda.clasificar(arts + previos)
+
+    todas = marcos.fusionar(narrativas.detectar(fecha, arts, previos))
+    # Se revisan algunas de más: la IA descarta las que son mezclas sin una noticia común.
+    candidatas = narrativas.candidatas(todas, cfg["max_narrativas"] + cfg.get("narrativas_extra", 8),
+                                       cfg.get("narrativas_tope_tema"), cfg.get("narrativas_tope", 3))
+    uso = marcos.clasificar(candidatas)
+    top = [n for n in candidatas if not n.get("descartar")]
+    top.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
+    top = top[: cfg["max_narrativas"]]
+
+    terminos = [n["busqueda"] for n in top if n.get("busqueda")] + [t["busqueda"] for t in temas_fijos()]
+    if con_red:
+        trends = tendencias.consultar(terminos, solos={n["busqueda"] for n in top if n.get("busqueda")})
+    else:
+        trends = leer_json(DATOS / "tendencias" / "ultimo.json", {"terminos": {}})["terminos"]
+    estado_trends = leer_json(DATOS / "estado" / "tendencias.json", {}) if con_red else {}
+
+    minimos = metricas.minimos_por_nicho(arts, cfg)
+    min_narr = {n: (cfg.get("narrativa_minimo_por_nicho") or {}).get(n, cfg.get("narrativa_minimo_nicho", 2)) for n in minimos}
+    narr = metricas.calcular_narrativas(top, trends, cfg, min_narr)
+    for r in narr:
+        r["tema"] = agenda.tema_de(r["_arts"])
+        r["actores"] = actores.resumen(r["_arts"], 5)["total"]
+    total_fuentes = sum(1 for _ in recolectar_medios.todas_las_fuentes())
+    previo = leer_json(DATOS / "historial" / f"{fecha.fromordinal(fecha.toordinal() - 7).isoformat()}.json", {})
+
+    datos = {
+        "fecha": fecha.isoformat(),
+        "narrativas": narr,
+        "temas_fijos": metricas.calcular_temas(trends, cfg, fecha, minimos),
+        "nichos": metricas.calcular_nichos(narr, arts, estado_fuentes),
+        "brechas": metricas.brechas(narr),
+        "fuentes_puente": metricas.fuentes_puente(narr, cfg),
+        "cuenta_propia": (metricas.cuenta_propia(leer_json(DATOS / "instagram" / "propia.json"), narr)
+                          if cfg.get("cuenta_propia", False) else None),
+        "salud_fuentes": recolectar_medios.silenciosas(7),
+        "agenda": agenda.calcular(arts, previos, minimos),
+    }
+    datos["agenda"]["series"] = agenda.series(fecha)
