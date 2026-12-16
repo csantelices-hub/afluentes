@@ -1,0 +1,651 @@
+PARTE 2 DE 2. Esta es la última parte. Ya tienes todo el material: ahora responde siguiendo las instrucciones de la parte 1.
+
+
+"titulo": "Juan Pablo Orrego S. en Festival Ladera Sur 2026",
+"fuente": "ONG Ecosistemas",
+"fecha": "2026-12-14"
+},
+{
+"titulo": "¡Nos llevamos la B a la Región de Coquimbo! ✨",
+"fuente": "Sistema B Chile",
+"fecha": "2026-12-14"
+}
+]
+},
+"actores": {
+"total": [
+{
+"nombre": "Municipalidades",
+"tipo": "gobierno",
+"menciones": 16
+},
+{
+"nombre": "Gobierno / La Moneda",
+"tipo": "gobierno",
+"menciones": 10
+},
+{
+"nombre": "Comunidades y vecinos",
+"tipo": "organizacion",
+"menciones": 6
+},
+{
+"nombre": "Congreso",
+"tipo": "congreso_justicia",
+"menciones": 5
+},
+"… (2 más)"
+],
+"derecha": [
+{
+"nombre": "Franco Parisi",
+"tipo": "persona",
+"menciones": 2
+},
+{
+"nombre": "Jorge Quiroz",
+"tipo": "persona",
+"menciones": 1
+},
+{
+"nombre": "Congreso",
+"tipo": "congreso_justicia",
+"menciones": 1
+}
+],
+"izquierda": [
+{
+"nombre": "Gobierno / La Moneda",
+"tipo": "gobierno",
+"menciones": 2
+},
+{
+"nombre": "José Antonio Kast",
+"tipo": "persona",
+"menciones": 1
+},
+{
+"nombre": "Comunidades y vecinos",
+"tipo": "organizacion",
+"menciones": 1
+}
+],
+"ambientalismo": []
+}
+},
+{
+"id": "seguridad",
+"nombre": "Seguridad y delincuencia",
+"publicaciones": 1782,
+"publicaciones_previas": 891,
+"peso_total": 8.8,
+"peso_total_previo": 6.4,
+"peso": {
+"futbol": 0.2,
+"farandula": 11.5,
+"humor": 5.4,
+"finanzas": 2.4,
+"hogar": 6.7,
+"salud": 0.0,
+"fe": 0.0,
+"derecha": 11.6,
+"izquierda": 2.8,
+"ambientalismo": 0.0,
+"mascotas": 0.0,
+"pueblos": 0.0,
+"jovenes": 0.6,
+"tecnologia": 0.3
+},
+"peso_previo": {
+"ambientalismo": 0.0,
+"futbol": 0.1,
+"farandula": 10.6,
+"humor": 5.1,
+"finanzas": 1.8,
+"hogar": 5.1,
+"salud": 0.7,
+"mascotas": 0.7,
+"jovenes": 1.1,
+"pueblos": 3.2,
+"tecnologia": 0.0,
+"fe": 0.0,
+"derecha": 10.4,
+"izquierda": 2.4
+},
+"nichos": [
+"derecha",
+"farandula",
+"finanzas",
+"futbol",
+"… (3 más)"
+],
+"n_nichos": 7,
+"inclinacion": 0.61,
+"ejemplos": {
+"derecha": [
+{
+"titulo": "Indicador de Violencia e Impunidad - El Líbero",
+"fuente": "El Líbero",
+"fecha": "2026-12-15"
+},
+{
+"titulo": "Balance de seguridad 2026: homicidios disminuyen un 16,7% y robos violentos caen un 19,1% en Chile",
+"fuente": "Radio Agricultura",
+"fecha": "2026-12-15"
+},
+{
+"titulo": "Junto a mariodesbordes_ estamos promoviendo cuatro cambios legales para combatir la delincuencia desde los municipios.",
+"fuente": "Sebastián Sichel",
+"fecha": "2026-12-15"
+}
+],
+"izquierda": [
+{
+"titulo": "Soldado de tropa profesional quedó detenido tras brutal agresión a conscripto",
+"fuente": "El Ciudadano",
+"fecha": "2026-12-15"
+},
+{
+"titulo": "Con arresto domiciliario quedó el Sargento de Carabineros que robaba tarjetas bancarias con datos personales de detenidos en Concepción",
+"fuente": "Resumen Chile",
+"fecha": "2026-12-15"
+},
+{
+"titulo": "La seguridad no se toma vacaciones. 🇨🇱",
+"fuente": "Vlado Mirosevic",
+"fecha": "2026-12-15"
+}
+],
+"ambientalismo": []
+},
+"actores": {
+"total": [
+{
+"nombre": "Carabineros",
+"tipo": "servicio",
+"menciones": 175
+},
+{
+"nombre": "PDI",
+"tipo": "servicio",
+"menciones": 83
+},
+{
+"nombre": "Fiscalía",
+"tipo": "congreso_justicia",
+"menciones": 45
+},
+{
+"nombre": "Gobierno / La Moneda",
+"tipo": "gobierno",
+"menciones": 28
+},
+"… (2 más)"
+],
+"derecha": [
+{
+"nombre": "Carabineros",
+"tipo": "servicio",
+"menciones": 15
+},
+{
+"nombre": "Fiscalía",
+"tipo": "congreso_justicia",
+"menciones": 3
+},
+{
+"nombre": "Fuerzas Armadas",
+"tipo": "servicio",
+"menciones": 3
+},
+{
+"nombre": "Cámara de Diputados",
+"tipo": "congreso_justicia",
+"menciones": 2
+},
+"… (2 más)"
+],
+"izquierda": [
+{
+"nombre": "Fiscalía",
+"tipo": "congreso_justicia",
+"menciones": 3
+},
+{
+"nombre": "Carabineros",
+"tipo": "servicio",
+"menciones": 2
+},
+{
+"nombre": "Gobierno / La Moneda",
+"tipo": "gobierno",
+"menciones": 2
+},
+{
+"nombre": "Municipalidades",
+"tipo": "gobierno",
+"menciones": 1
+},
+"… (2 más)"
+],
+"ambientalismo": []
+}
+},
+{
+"id": "economia",
+"nombre": "Economía y costo de vida",
+"publicaciones": 1332,
+"publicaciones_previas": 782,
+"peso_total": 6.6,
+"peso_total_previo": 5.6,
+"peso": {
+"futbol": 0.1,
+"farandula": 3.9,
+"humor": 10.0,
+"finanzas": 34.1,
+"hogar": 7.0,
+"salud": 1.3,
+"fe": 0.0,
+"derecha": 11.9,
+"izquierda": 5.0,
+"ambientalismo": 3.4,
+"mascotas": 4.3,
+"pueblos": 0.0,
+"jovenes": 1.2,
+"tecnologia": 3.2
+},
+"peso_previo": {
+"ambientalismo": 1.1,
+"futbol": 0.8,
+"farandula": 3.2,
+"humor": 4.7,
+"finanzas": 32.8,
+"hogar": 4.4,
+"salud": 0.0,
+"mascotas": 3.5,
+"jovenes": 4.6,
+"pueblos": 3.2,
+"tecnologia": 3.7,
+"fe": 0.0,
+"derecha": 7.5,
+"izquierda": 5.1
+},
+"nichos": [
+"ambientalismo",
+"derecha",
+"farandula",
+"finanzas",
+"… (8 más)"
+],
+"n_nichos": 12,
+"inclinacion": 0.41,
+"ejemplos": {
+"derecha": [
+{
+"titulo": "Exportar lo que sabemos - El Líbero",
+"fuente": "El Líbero",
+"fecha": "2026-12-16"
+},
+{
+"titulo": "Estudio CIES UDD revela señales de ajuste en el consumo de bienes básicos de los hogares chilenos",
+"fuente": "Radio Agricultura",
+"fecha": "2026-12-15"
+},
+{
+"titulo": "Seminario IES “Más allá de la emergencia. De las múltiples crisis a una nueva estrategia de desarrollo”",
+"fuente": "Instituto de Estudios de la Sociedad",
+"fecha": "2026-12-14"
+}
+],
+"izquierda": [
+{
+"titulo": "El costo de la vida y la extemporánea medida de recurrir al MEPCO",
+"fuente": "Le Monde Diplomatique Chile",
+"fecha": "2026-12-16"
+},
+{
+"titulo": "Ministro Quiroz hizo reserva de constitucionalidad: Cámara aprobó reajuste fiscal con IFE",
+"fuente": "Radio Universidad de Chile",
+"fecha": "2026-12-15"
+},
+{
+"titulo": "José Montalva alerta por la crisis económica: “Este Gobierno no tiene mucha calle”",
+"fuente": "La Voz de los que Sobran",
+"fecha": "2026-12-15"
+}
+],
+"ambientalismo": [
+{
+"titulo": "La ludopatía de la inversión: certeza para el capital, riesgos para los demás",
+"fuente": "FIMA",
+"fecha": "2026-12-15"
+},
+{
+"titulo": "Representantes del mundo financiero debaten sobre capital natural",
+"fuente": "País Circular",
+"fecha": "2026-12-14"
+}
+]
+},
+"actores": {
+"total": [
+{
+"nombre": "Banco Central",
+"tipo": "servicio",
+"menciones": 60
+},
+{
+"nombre": "Gobierno / La Moneda",
+"tipo": "gobierno",
+"menciones": 45
+},
+{
+"nombre": "Ministerio de Hacienda",
+"tipo": "gobierno",
+"menciones": 29
+},
+{
+"nombre": "Cámara de Diputados",
+"tipo": "congreso_justicia",
+"menciones": 13
+},
+"… (2 más)"
+],
+"derecha": [
+{
+"nombre": "Gobierno / La Moneda",
+"tipo": "gobierno",
+"menciones": 2
+},
+{
+"nombre": "Banco Central",
+"tipo": "servicio",
+"menciones": 2
+},
+{
+"nombre": "José Antonio Kast",
+"tipo": "persona",
+"menciones": 2
+},
+{
+"nombre": "Ministerio de Agricultura",
+"tipo": "gobierno",
+"menciones": 1
+},
+"… (2 más)"
+],
+"izquierda": [
+{
+"nombre": "Banco Central",
+"tipo": "servicio",
+"menciones": 3
+},
+{
+"nombre": "José Antonio Kast",
+"tipo": "persona",
+"menciones": 2
+},
+{
+"nombre": "Jorge Quiroz",
+"tipo": "persona",
+"menciones": 2
+},
+{
+"nombre": "Ministerio de Hacienda",
+"tipo": "gobierno",
+"menciones": 2
+},
+"… (2 más)"
+],
+"ambientalismo": [
+{
+"nombre": "Ministerio de Agricultura",
+"tipo": "gobierno",
+"menciones": 1
+}
+]
+}
+},
+{
+"id": "medio_ambiente",
+"nombre": "Medio ambiente y clima",
+"publicaciones": 1066,
+"publicaciones_previas": 501,
+"peso_total": 5.3,
+"peso_total_previo": 3.6,
+"peso": {
+"futbol": 0.1,
+"farandula": 4.5,
+"humor": 3.5,
+"finanzas": 3.9,
+"hogar": 7.3,
+"salud": 0.0,
+"fe": 1.3,
+"derecha": 5.0,
+"izquierda": 11.9,
+"ambientalismo": 57.4,
+"mascotas": 3.6,
+"pueblos": 10.0,
+"jovenes": 3.0,
+"tecnologia": 4.9
+},
+"peso_previo": {
+"ambientalismo": 50.0,
+"futbol": 0.0,
+"farandula": 3.2,
+"humor": 2.0,
+"finanzas": 1.1,
+"hogar": 1.8,
+"salud": 0.0,
+"mascotas": 6.4,
+"jovenes": 4.8,
+"pueblos": 19.4,
+"tecnologia": 5.2,
+"fe": 0.5,
+"derecha": 3.7,
+"izquierda": 7.7
+},
+"nichos": [
+"ambientalismo",
+"farandula",
+"fe",
+"finanzas",
+"… (7 más)"
+],
+"n_nichos": 11,
+"inclinacion": -0.41,
+"ejemplos": {
+"derecha": [
+{
+"titulo": "Advierten temperaturas de hasta 36°C en seis regiones del país: Revisa las zonas afectadas",
+"fuente": "Radio Agricultura",
+"fecha": "2026-12-15"
+}
+],
+"izquierda": [
+{
+"titulo": "Informe de la UNESCO revela que el océano recibe menos del 1% de los fondos para ciencia y Chile no es la excepción",
+"fuente": "El Desconcierto",
+"fecha": "2026-12-16"
+},
+{
+"titulo": "SMA cita a ejecutivos de Los Bronces y prepara definiciones por contaminación del Mapocho",
+"fuente": "Radio Universidad de Chile",
+"fecha": "2026-12-15"
+},
+{
+"titulo": "No podemos esperar a que falte el agua para actuar. Llevamos casi tres semanas desde el incidente de Anglo American. Seis de ocho plantas de",
+"fuente": "Claudio Orrego",
+"fecha": "2026-12-15"
+}
+],
+"ambientalismo": [
+{
+"titulo": "Por una ley de defensores ambientales",
+"fuente": "FIMA",
+"fecha": "2026-12-15"
+},
+{
+"titulo": "[Diario UChile] SMA cita a ejecutivos de Los Bronces y prepara definiciones por contaminación del Mapocho",
+"fuente": "Fundación Terram",
+"fecha": "2026-12-15"
+}
+]
+},
+"actores": {
+"total": [
+{
+"nombre": "Anglo American",
+"tipo": "empresa",
+"menciones": 84
+},
+{
+"nombre": "Superintendencia del Medio Ambiente (SMA)",
+"tipo": "servicio",
+"menciones": 32
+},
+{
+"nombre": "Comunidades y vecinos",
+"tipo": "organizacion",
+"menciones": 27
+},
+{
+"nombre": "Gobierno / La Moneda",
+"tipo": "gobierno",
+"menciones": 23
+},
+"… (2 más)"
+],
+"derecha": [
+{
+"nombre": "Senapred",
+"tipo": "servicio",
+"menciones": 2
+},
+{
+"nombre": "Aguas Andinas",
+"tipo": "empresa",
+"menciones": 1
+},
+{
+"nombre": "Anglo American",
+"tipo": "empresa",
+"menciones": 1
+},
+{
+"nombre": "Conaf",
+"tipo": "servicio",
+"menciones": 1
+},
+"… (1 más)"
+],
+"izquierda": [
+{
+"nombre": "Anglo American",
+"tipo": "empresa",
+"menciones": 13
+},
+{
+"nombre": "Superintendencia del Medio Ambiente (SMA)",
+"tipo": "servicio",
+"menciones": 6
+},
+{
+"nombre": "Comunidades y vecinos",
+"tipo": "organizacion",
+"menciones": 5
+},
+{
+"nombre": "Dirección General de Aguas (DGA)",
+"tipo": "servicio",
+"menciones": 4
+},
+"… (2 más)"
+],
+"ambientalismo": [
+{
+"nombre": "Superintendencia del Medio Ambiente (SMA)",
+"tipo": "servicio",
+"menciones": 7
+},
+{
+"nombre": "Anglo American",
+"tipo": "empresa",
+"menciones": 5
+},
+{
+"nombre": "Comunidades y vecinos",
+"tipo": "organizacion",
+"menciones": 4
+},
+{
+"nombre": "Tribunales ambientales",
+"tipo": "congreso_justicia",
+"menciones": 2
+},
+"… (2 más)"
+]
+}
+},
+"… (15 más)"
+],
+"por_ia": 100,
+"publicaciones": 20174,
+"otros_pct": 8.4
+},
+"actores": [
+{
+"nombre": "Gobierno / La Moneda",
+"tipo": "gobierno",
+"menciones": 491,
+"previas": 338,
+"por_mil": 24.3,
+"cambio_pct": 1,
+"lados": {
+"derecha": 25,
+"izquierda": 73,
+"ambientalismo": 3
+}
+},
+{
+"nombre": "José Antonio Kast",
+"tipo": "persona",
+"menciones": 352,
+"previas": 275,
+"por_mil": 17.4,
+"cambio_pct": -11,
+"lados": {
+"derecha": 21,
+"izquierda": 53
+}
+},
+{
+"nombre": "Carabineros",
+"tipo": "servicio",
+"menciones": 208,
+"previas": 114,
+"por_mil": 10.3,
+"cambio_pct": 27,
+"lados": {
+"derecha": 16,
+"izquierda": 3
+}
+},
+{
+"nombre": "Municipalidades",
+"tipo": "gobierno",
+"menciones": 178,
+"previas": 125,
+"por_mil": 8.8,
+"cambio_pct": -1,
+"lados": {
+"derecha": 5,
+"izquierda": 3,
+"ambientalismo": 1
+}
+},
+"… (11 más)"
+]
+}
+
+No busques en internet ni uses otras fuentes: responde solo con lo que está en este mensaje.

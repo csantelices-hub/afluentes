@@ -1,0 +1,343 @@
+PARTE 2 DE 2. Esta es la última parte. Ya tienes todo el material: ahora responde siguiendo las instrucciones de la parte 1.
+
+
+        grupos.setdefault(int(e), []).append(int(i))
+
+    grupos = _fusionar(list(grupos.values()), X, fusion)
+    nombres = np.array(vec.get_feature_names_out())
+    narrativas = []
+    for miembros in grupos:
+        arts = [articulos[i] for i in miembros]
+        if len({a["fuente"] for a in arts}) < min_fuentes:
+            continue
+        centro = np.asarray(X[miembros].mean(axis=0)).ravel()
+        orden = [k for k in centro.argsort()[::-1][:8] if centro[k] > 0]
+        top = [str(nombres[k]) for k in orden]
+        sims = cosine_similarity(X[miembros], centro.reshape(1, -1)).ravel()
+        # El nombre de la narrativa es el titular más central que sea una frase de verdad (6+ palabras,
+        # de un medio o sitio): evita nombrarla con un menú, un hashtag o el nombre de una sección.
+        orden_sim = [miembros[int(k)] for k in sims.argsort()[::-1]]
+        frases = [i for i in orden_sim if articulos[i].get("canal") in ("google", "rss", "gdelt", "sitio")
+                  and len([w for w in articulos[i]["titulo"].split() if any(c.isalnum() for c in w)]) >= 6]
+        central = articulos[(frases or orden_sim)[0]]["titulo"]
+        firma = hashlib.sha1("|".join(sorted(top[:4])).encode()).hexdigest()[:10]
+        narrativas.append({"id": firma, "palabras": top, "central": central, "centro": centro, "articulos": arts, "_vec": vec})
+    narrativas.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
+    return narrativas, vec
+
+
+def semana_anterior(narrativas: list[dict], previos: list[dict], umbral: float = 0.3) -> None:
+    """Agrega a cada narrativa los titulares parecidos de la semana anterior (para la trayectoria).
+
+    Cada narrativa se compara con su propio vectorizador (el de su tema de agenda)."""
+    for n in narrativas:
+        n["articulos_previos"] = []
+    if not previos or not narrativas:
+        return
+    por_vec: dict[int, list[dict]] = {}
+    for n in narrativas:
+        por_vec.setdefault(id(n["_vec"]), []).append(n)
+    for grupo in por_vec.values():
+        vec = grupo[0]["_vec"]
+        tema = grupo[0].get("tema")
+        candidatos = [a for a in previos if tema is None or a.get("tema", "otros") == tema]
+        if not candidatos:
+            continue
+        Xp = vec.transform([_limpiar(a["titulo"]) for a in candidatos])
+        C = np.vstack([n["centro"] for n in grupo])
+        sims = cosine_similarity(Xp, C)
+        for i, fila in enumerate(sims):
+            j = int(fila.argmax())
+            if fila[j] >= umbral:
+                grupo[j]["articulos_previos"].append(candidatos[i])
+
+
+def detectar(hasta: dt.date | None = None, arts: list[dict] | None = None, previos: list[dict] | None = None) -> list[dict]:
+    """Narrativas de la semana.
+
+    Si las publicaciones ya traen su tema de agenda (a["tema"]), se agrupan dentro de cada tema:
+    así una noticia de seguridad no se mezcla con una de deporte que comparte palabras, y cada tema
+    tiene su propio vocabulario (las palabras comunes de un tema, como «carabineros» en seguridad,
+    pesan menos que las que distinguen a cada noticia).
+    """
+    cfg = ajustes()
+    hasta = hasta or hoy()
+    dias = cfg["ventana_dias"]
+    arts = arts if arts is not None else articulos_recientes(dias, hasta)
+    if previos is None:
+        previos = articulos_recientes(dias, hasta - dt.timedelta(days=dias))
+    umbral, fusion = cfg.get("umbral_agrupacion", 0.7), cfg.get("umbral_fusion", 0.75)
+    if not any("tema" in a for a in arts):
+        narrativas, _ = agrupar(arts, umbral=umbral, fusion=fusion)
+    else:
+        grupos: dict[str, list[dict]] = {}
+        for a in arts:
+            grupos.setdefault(a.get("tema", "otros"), []).append(a)
+        narrativas = []
+        for tema, sub in grupos.items():
+            if len(sub) < 15:
+                continue
+            ns, _ = agrupar(sub, umbral=umbral, fusion=fusion)
+            for n in ns:
+                n["tema"] = tema
+                n["id"] = f"{tema[:4]}-{n['id']}"
+            narrativas += ns
+        narrativas.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
+    semana_anterior(narrativas, previos)
+    return narrativas
+
+
+def candidatas(narrativas: list[dict], cuantas: int, topes: dict | None = None, tope: int = 3) -> list[dict]:
+    """Elige las narrativas a revisar, de mayor a menor número de fuentes, con un máximo por tema
+    para que el tema residual («otros») o el deporte no copen la lista."""
+    topes = topes or {}
+    elegidas, por_tema = [], {}
+    for n in narrativas:
+        t = n.get("tema")
+        if por_tema.get(t, 0) >= topes.get(t, tope):
+            continue
+        por_tema[t] = por_tema.get(t, 0) + 1
+        elegidas.append(n)
+        if len(elegidas) >= cuantas:
+            break
+    return elegidas
+
+===== ARCHIVO: afluentes/tendencias.py =====
+"""Consulta Google Trends (índice 0–100) para Chile y sus regiones.
+
+Usa pytrends, que no es oficial: Google a veces lo bloquea por un rato. Si
+falla, se conservan los últimos valores conocidos y el dashboard lo avisa.
+"""
+from __future__ import annotations
+
+import time
+
+from .comun import DATOS, escribir_json, hoy, leer_json, log
+
+REGIONES = [
+    ("CL-AP", "Arica y Parinacota"), ("CL-TA", "Tarapacá"), ("CL-AN", "Antofagasta"), ("CL-AT", "Atacama"),
+    ("CL-CO", "Coquimbo"), ("CL-VS", "Valparaíso"), ("CL-RM", "Metropolitana"), ("CL-LI", "O'Higgins"),
+    ("CL-ML", "Maule"), ("CL-NB", "Ñuble"), ("CL-BI", "Biobío"), ("CL-AR", "La Araucanía"),
+    ("CL-LR", "Los Ríos"), ("CL-LL", "Los Lagos"), ("CL-AI", "Aysén"), ("CL-MA", "Magallanes"),
+]
+CACHE = DATOS / "tendencias" / "ultimo.json"
+
+
+class Trends:
+    def __init__(self, pausa: float = 6.0):
+        from pytrends.request import TrendReq
+        self.pt = TrendReq(hl="es-CL", tz=180, timeout=(10, 30))
+        self.pausa = pausa
+        self.fallos = 0
+
+    def _intentar(self, fn, *args, **kw):
+        if self.fallos >= 3:  # Google nos bloqueó por hoy: no insistir
+            return None
+        for intento in range(3):
+            try:
+                res = fn(*args, **kw)
+                time.sleep(self.pausa)
+                return res
+            except Exception as exc:
+                log.warning("Google Trends (intento %s): %s", intento + 1, exc)
+                time.sleep(self.pausa * (intento + 2) * 2)
+        self.fallos += 1
+        return None
+
+    def serie(self, terminos: list[str]) -> dict[str, list[tuple[str, int]]]:
+        """Serie diaria de los últimos 3 meses, por término (máx. 5 por consulta)."""
+        def pedir():
+            self.pt.build_payload(terminos, timeframe="today 3-m", geo="CL")
+            return self.pt.interest_over_time()
+        df = self._intentar(pedir)
+        if df is None or df.empty:
+            return {}
+        return {t: [(i.date().isoformat(), int(v)) for i, v in df[t].items()] for t in terminos if t in df}
+
+    def regiones(self, termino: str) -> dict[str, int]:
+        """Índice por región de los últimos 7 días (100 = región donde más pesó)."""
+        def pedir():
+            self.pt.build_payload([termino], timeframe="now 7-d", geo="CL")
+            return self.pt.interest_by_region(resolution="REGION", inc_low_vol=True, inc_geo_code=True)
+        df = self._intentar(pedir)
+        if df is None or df.empty or termino not in df:
+            return {}
+        return {str(cod): int(v) for cod, v in zip(df["geoCode"], df[termino])}
+
+
+def resumen_serie(serie: list[tuple[str, int]]) -> dict:
+    """Índice de la semana (promedio de los últimos 7 días) y el de la semana anterior."""
+    vals = [v for _, v in serie]
+    if len(vals) < 14:
+        return {"indice": None, "anterior": None}
+    return {"indice": round(sum(vals[-7:]) / 7), "anterior": round(sum(vals[-14:-7]) / 7)}
+
+
+def pico_serie(serie: list[tuple[str, int]], tope: float = 20) -> dict:
+    """Cuántas veces el pico de los últimos 7 días supera el nivel habitual del término (mediana de las
+    8 semanas anteriores), y lo mismo una semana antes. Sin búsquedas suficientes (todo en 0) da None."""
+    vals = [v for _, v in serie]
+
+    def veces(fin: int):
+        semana, antes = vals[fin - 7: fin], vals[max(0, fin - 63): fin - 7]
+        if len(semana) < 7 or len(antes) < 14:
+            return None
+        pico = max(semana)
+        if pico == 0:
+            return None
+        habitual = sorted(antes)[len(antes) // 2]
+        return round(min(tope, pico / max(habitual, 1)), 1)
+
+    n = len(vals)
+    return {"indice": veces(n), "anterior": veces(n - 7), "sin_volumen": bool(vals) and max(vals[-7:] or [0]) == 0}
+
+
+def semanal(serie: list[tuple[str, int]], semanas: int = 8) -> list[int]:
+    vals = [v for _, v in serie]
+    return [round(sum(vals[len(vals) - 7 * (k + 1): len(vals) - 7 * k]) / 7) for k in range(semanas)][::-1] if len(vals) >= 7 * semanas else []
+
+
+def consultar(terminos: list[str], cliente: Trends | None = None, solos: set[str] | None = None) -> dict:
+    """Devuelve {termino: {serie, regiones}} y guarda lo obtenido. Lo que falle se toma del día anterior.
+    Los términos en `solos` se consultan de a uno: si van en grupo, Google pone en 100 al más buscado del
+    grupo y aplasta a los demás."""
+    solos = solos or set()
+    previo = leer_json(CACHE, {"terminos": {}})["terminos"]
+    salida, frescos = {}, 0
+    try:
+        cliente = cliente or Trends()
+    except Exception as exc:
+        log.warning("pytrends no disponible: %s", exc)
+        cliente = None
+    unicos = [t for t in dict.fromkeys(t.strip() for t in terminos) if t]
+    series: dict = {}
+    if cliente:
+        for t in [t for t in unicos if t in solos]:
+            series.update(cliente.serie([t]))
+        grupo = [t for t in unicos if t not in solos]
+        for i in range(0, len(grupo), 5):
+            series.update(cliente.serie(grupo[i:i + 5]))
+    for t in unicos:
+        dato = {"serie": series.get(t), "regiones": cliente.regiones(t) if cliente else {}}
+        if dato["serie"]:
+            frescos += 1
+        else:
+            dato = previo.get(t, {"serie": [], "regiones": {}}) | {"viejo": True}
+        if not dato.get("regiones") and t in previo:
+            dato["regiones"] = previo[t].get("regiones", {})
+        salida[t] = dato
+    escribir_json(CACHE, {"fecha": hoy().isoformat(), "terminos": previo | salida})
+    estado = {"fecha": hoy().isoformat(), "consultados": len(unicos), "frescos": frescos}
+    escribir_json(DATOS / "estado" / "tendencias.json", estado)
+    log.info("Google Trends: %s de %s términos actualizados", frescos, len(unicos))
+    return salida
+
+===== ARCHIVO: config/ajustes.yaml =====
+# Ajustes generales de Afluentes.
+
+pais: CL
+idioma: es-419
+
+# Cuántos días mira cada actualización para detectar narrativas.
+ventana_dias: 7
+
+# Un nicho cuenta como alcanzado solo si el tema aparece en al menos
+# este número de fuentes distintas de ese nicho (evita que una fuente
+# dudosa infle el cruce).
+min_fuentes_por_nicho: 2
+# Con canastas grandes, 2 fuentes es muy fácil: también se exige esta proporción
+# de las fuentes del nicho que publicaron en la semana (0.06 = 6 %, o sea 3 de 50).
+min_proporcion_nicho: 0.06
+# Los medios políticos publican de todo: con 2 o 3 fuentes, casi cualquier noticia
+# "llegaba" a la derecha y a la izquierda. En esos nichos se exige el 15 %
+# de sus fuentes activas (unas 3 de 20 o 5 de 30).
+proporcion_por_nicho:
+  derecha: 0.15
+  izquierda: 0.15
+
+# Umbrales del cuadrante "Trascendió".
+# - Un nicho cuenta como alcanzado por una narrativa si al menos 2 de sus fuentes la publicaron
+#   (3 en derecha e izquierda, que tienen más fuentes). La agenda y los temas fijos usan los
+#   mínimos proporcionales de arriba, porque juntan muchas más publicaciones.
+# - Búsquedas: cuántas veces el pico de la última semana supera el nivel habitual del término
+#   (mediana de las 8 semanas anteriores). Se consulta cada término por separado.
+trasciende:
+  min_nichos: 5
+  min_busquedas: 3
+  max_busquedas: 20
+narrativa_minimo_nicho: 2
+narrativa_minimo_por_nicho: {derecha: 3, izquierda: 3}
+
+# Nivel de confianza según cuántas fuentes distintas mencionaron la narrativa.
+confianza:
+  alta: 40
+  media: 15
+
+# Cuántas narrativas se muestran y se consultan en Google Trends.
+max_narrativas: 12
+# Narrativas: se revisan 8 de más (la IA descarta las que son mezclas) y hay un máximo por tema de agenda.
+narrativas_extra: 8
+narrativas_tope: 3
+narrativas_tope_tema: {otros: 2, deporte_espectaculos: 1, tecnologia: 1, animales: 1}
+# Qué tan parecidos deben ser dos titulares para ir a la misma narrativa
+# (distancia coseno: más alto = grupos más grandes y más mezclados).
+umbral_agrupacion: 0.7
+
+# Modelo de IA para clasificar marcos y escribir la lectura semanal.
+# Se usa solo si existe el secreto ANTHROPIC_API_KEY.
+modelo_ia: claude-haiku-5-5
+
+# Estadísticas internas de @siguealchungungo (alcance, seguidores por edad y género,
+# rendimiento de cada publicación). En false no se leen ni se publican, porque el
+# repositorio y el dashboard son públicos. Se ven igual en el panel de Instagram.
+cuenta_propia: false
+
+# Versión de la API de Meta (Instagram). Meta mantiene cada versión unos 2 años.
+version_graph: v23.0
+
+# Límites de recolección por corrida (para no chocar con los límites de cada servicio).
+google_por_consulta: 6          # dominios por consulta a Google Noticias
+# Tiendas online: no se leen por su sitio web, porque Google devuelve sus fichas de productos
+# («Bomba de agua F150...») como si fueran noticias. Se siguen leyendo por YouTube o Instagram si los tienen.
+sitios_tienda:
+  - lider.cl
+  - jumbo.cl
+  - unimarc.cl
+  - tottus.cl
+  - falabella.com
+  - paris.cl
+  - sodimac.cl
+  - easy.cl
+  - santaisabel.cl
+  - lapolar.cl
+  - mercadolibre.cl
+  - cruzverde.cl
+  - farmaciasahumada.cl
+  - salcobrand.cl
+  - superzoo.cl
+  - wom.cl
+  - entel.cl
+  - movistar.cl
+  - claro.cl
+  - cajalosandes.cl
+  - racional.cl
+  - tenpo.cl
+
+instagram_activo: true
+instagram_consultas_por_corrida: 80   # Meta deja ~90 por hora a esta cuenta; dos corridas al día (diario + instagram.yml)
+dias_guardados: 120             # días de publicaciones que se guardan en data/
+# Segunda pasada: junta grupos que son la misma noticia contada con otras palabras.
+umbral_fusion: 0.85
+
+# Temas de agenda (config/agenda.yaml): con clave de Claude se clasifican con IA,
+# en lotes. Tope por corrida para cuidar los créditos (150 x 80 = 12.000 publicaciones;
+# los primeros días pone al día lo ya guardado, después se clasifica solo lo nuevo, unas 3.000 al día).
+agenda_lote_ia: 80
+agenda_max_lotes_ia: 150
+
+# Aviso en el dashboard si el uso de IA del mes pasa este número de tokens (entrada + salida).
+# Referencia: una corrida normal usa del orden de cientos de miles. El costo exacto se ve en la Consola de Claude.
+aviso_tokens_mes: 30000000
+
+
+No busques en internet ni uses otras fuentes: responde solo con lo que está en este mensaje.

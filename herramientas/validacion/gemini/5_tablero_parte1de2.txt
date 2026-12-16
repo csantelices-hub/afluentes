@@ -1,0 +1,1225 @@
+PARTE 1 DE 2. Te voy a enviar el material en dos partes. No respondas todavía: solo contesta «Recibida la parte 1» y espera la siguiente.
+
+Revisa como lector crítico lo que muestra el tablero de un observatorio chileno de medios. Abajo están (1) los textos fijos del tablero, incluida la sección «Cómo se mide», y (2) los datos que el tablero dibuja hoy (JSON; las listas largas están recortadas a 6 elementos). El equipo de una ONG ambiental usa este tablero para hacer análisis político. Tu trabajo es encontrar lo que puede llevar a una conclusión equivocada.
+
+RESPONDE, con frases cortas y citando el campo o el texto:
+1. Cifras que se contradicen entre secciones o con «Cómo se mide».
+2. Comparaciones que el lector va a hacer y que los datos no permiten (entre nichos de distinto tamaño, entre semanas, entre derecha e izquierda).
+3. Etiquetas, nombres o textos que exageran, son ambiguos o no son neutrales.
+4. Avisos de calidad de datos que faltan (por ejemplo, poca base, cambio de método, datos viejos).
+5. Secciones que no aportan al análisis político o que confunden más de lo que ayudan (por ejemplo temas fijos, brechas, fuentes puente, mapa por región).
+6. Las 3 conclusiones que un lector apurado sacaría hoy de este tablero, y si los datos las sostienen.
+No inventes datos: si te falta uno, dilo.
+
+TEXTOS DEL TABLERO:
+Afluentes · Sigue al Chungungo Afluentes Minuta Agenda Actores Narrativas Detalle Temas fijos Nichos Nuestra cuenta Cómo se mide Afluentes Fase 1 · medios, búsquedas e Instagram Qué narrativas salen de su nicho y llegan a más personas en Chile Semana Territorio Todo Chile Descargar lectura (PDF) Descargar datos (CSV) Copiar enlace Cómo se mide Narrativa: un grupo de titulares sobre una misma noticia o debate. El sistema primero asigna a cada publicación su tema de agenda y luego junta los titulares parecidos de la última semana dentro de cada tema, para que no se mezclen noticias distintas que comparten palabras. Después la IA revisa cada grupo: saca los titulares que no calzan y descarta los grupos que son una mezcla sin una noticia común. Se muestran como máximo 3 por tema (2 del tema «otros» y 1 de deporte y espectáculos). Trascender: una narrativa trasciende cuando aparece en al menos 5 nichos y además, en la última semana, las búsquedas en Google Chile del término llegan a 3 veces su nivel habitual. Un nicho cuenta como alcanzado si al menos 2 de sus fuentes publicaron la narrativa (3 en derecha e izquierda, que tienen más fuentes). Nichos y canastas: cada nicho se mide con una lista de medios, organizaciones y sitios públicos que representan su conversación. Un nicho cuenta solo si al menos 2 fuentes distintas de su canasta mencionan la narrativa, y al menos el 6 % de sus fuentes activas (15 % en derecha e izquierda, cuyos medios publican de todo). Temas de agenda: cada publicación se asigna a un tema fijo (seguridad, economía, medio ambiente, etc.). El peso de un tema en un nicho es qué parte de lo que publicó ese nicho en la semana trata de ese tema. La inclinación compara ese peso entre derecha e izquierda digital: −1 es solo izquierda, +1 solo derecha. Habla de agenda, no de posturas. Actores: personas públicas (autoridades y figuras políticas) e instituciones nombradas en los titulares, según una lista revisable. Se cuenta en cuántas publicaciones aparecen y de qué lado. Nunca personas comunes, y una organización no cuenta cuando es ella misma la que publica. Intensidad y confianza: en esta fase, la intensidad es la cobertura (cuántos titulares). Desde la Fase 2 se suma la interacción en X. La confianza depende de cuántas fuentes distintas mencionaron la narrativa. Búsquedas: para cada narrativa la IA propone 1 o 2 palabras que la gente escribiría en Google, y se consulta Google Trends para ese término por separado. Se compara el día de más búsquedas de la última semana con su nivel habitual (la mediana de las 8 semanas anteriores): «×5» quiere decir que se buscó 5 veces más que lo normal. Google Trends no entrega cantidades exactas, solo comparaciones; cuando un término tiene muy pocas búsquedas aparece como «pocas búsquedas». Instagram: se leen las cuentas públicas de empresa o creador de las canastas, con la API oficial de Meta. Solo conteos agregados: nunca quién comentó o dio "me gusta". Privacidad: solo datos agregados y fuentes públicas. Afluentes nunca identifica ni sigue a personas comunes. Datos agregados, sin identificar personas. Fuentes: medios y sitios chilenos (vía Google Noticias, RSS y GDELT), YouTube, Instagram y Google Trends. Actualizado: — Cómo se mide
+
+DATOS QUE DIBUJA (JSON):
+{
+"generado": "2026-12-16",
+"ajustes": {
+"min_fuentes_por_nicho": 2,
+"trasciende": {
+"min_nichos": 5,
+"min_busquedas": 40
+},
+"confianza": {
+"alta": 40,
+"media": 15
+},
+"ventana_dias": 7
+},
+"nichos_info": {
+"ambientalismo": {
+"nombre": "Ambientalismo",
+"grupo": "referencia",
+"color": "#2E7D32"
+},
+"futbol": {
+"nombre": "Fútbol y deportes",
+"grupo": "masivo",
+"color": "#0B7A75"
+},
+"farandula": {
+"nombre": "Farándula y entretenimiento",
+"grupo": "masivo",
+"color": "#C2337A"
+},
+"humor": {
+"nombre": "Humor y memes",
+"grupo": "masivo",
+"color": "#D9600F"
+},
+"finanzas": {
+"nombre": "Finanzas y emprendimiento",
+"grupo": "vida_cotidiana",
+"color": "#8E44AD"
+},
+"hogar": {
+"nombre": "Hogar, familia y consumo",
+"grupo": "vida_cotidiana",
+"color": "#1D5FD1"
+},
+"salud": {
+"nombre": "Salud y bienestar",
+"grupo": "vida_cotidiana",
+"color": "#C0392B"
+},
+"mascotas": {
+"nombre": "Mascotas y animales",
+"grupo": "vida_cotidiana",
+"color": "#B9770E"
+},
+"jovenes": {
+"nombre": "Jóvenes y cultura urbana",
+"grupo": "identitario",
+"color": "#E0457B"
+},
+"pueblos": {
+"nombre": "Pueblos originarios",
+"grupo": "identitario",
+"color": "#6D4C41"
+},
+"tecnologia": {
+"nombre": "Tecnología y gaming",
+"grupo": "identitario",
+"color": "#7A4FD6"
+},
+"fe": {
+"nombre": "Comunidades de fe",
+"grupo": "identitario",
+"color": "#5D6D7E"
+},
+"derecha": {
+"nombre": "Derecha digital",
+"grupo": "politico",
+"color": "#1F3A93"
+},
+"izquierda": {
+"nombre": "Izquierda digital",
+"grupo": "politico",
+"color": "#A93226"
+}
+},
+"marcos_info": {
+"economia": "Economía",
+"salud": "Salud",
+"identidad": "Identidad local",
+"seguridad": "Seguridad",
+"humano": "Interés humano",
+"humor": "Humor",
+"soluciones": "Soluciones"
+},
+"kpis": {
+"narrativas": 628,
+"narrativas_def": 2,
+"narrativas_previas": null,
+"trascendieron": 0,
+"nuevas_creciendo": 3,
+"nichos": 15,
+"fuentes": 566,
+"fuentes_activas": 457,
+"titulares": 20174,
+"minimos_nicho": {
+"hogar": 2,
+"futbol": 3,
+"izquierda": 8,
+"finanzas": 3,
+"tecnologia": 2,
+"mascotas": 2,
+"fe": 2,
+"humor": 2,
+"derecha": 6,
+"ambientalismo": 2,
+"farandula": 4,
+"jovenes": 2,
+"salud": 2,
+"pueblos": 2
+}
+},
+"avisos": [
+{
+"tipo": "fuentes",
+"texto": "152 de 566 fuentes no trajeron datos en algún canal en la última recolección (detalle en «Estado de las fuentes»). Entre ellas, medios regio"
+}
+],
+"lectura": {
+"puntos": [
+"Deporte y espectáculos lidera la agenda con 13,3% del total y sube 6,1 puntos, con mayor peso en la derecha digital (5,8%).",
+"Gobierno y política ocupa 6,5% del total, con 16,5% en izquierda y 11,9% en derecha, y la izquierda la cubre más.",
+"Medio ambiente y clima tiene solo 2,2% del total, pero 31,7% de lo que publica el ambientalismo, con inclinación -0,67.",
+"Seguridad y delincuencia y Economía y costo de vida aparecen en tercer y cuarto lugar, con inclinación leve hacia la derecha en seguridad.",
+"… (1 más)"
+],
+"temas": [
+{
+"id": "deporte_espectaculos",
+"tema": "Deporte y espectáculos",
+"peso": 13.3,
+"cambio": 6.1,
+"inclinacion": 0.43,
+"lado": "pesa más en la derecha",
+"actor": "Municipalidades"
+},
+{
+"id": "gobierno_politica",
+"tema": "Gobierno y política",
+"peso": 6.5,
+"cambio": 0.9,
+"inclinacion": -0.16,
+"lado": "parejo entre derecha e izquierda",
+"actor": "José Antonio Kast"
+},
+{
+"id": "seguridad",
+"tema": "Seguridad y delincuencia",
+"peso": 5.6,
+"cambio": 2.0,
+"inclinacion": 0.46,
+"lado": "pesa más en la derecha",
+"actor": "Carabineros"
+},
+{
+"id": "economia",
+"tema": "Economía y costo de vida",
+"peso": 3.4,
+"cambio": 1.0,
+"inclinacion": 0.16,
+"lado": "parejo entre derecha e izquierda",
+"actor": "Gobierno / La Moneda"
+},
+"… (1 más)"
+],
+"analisis": [
+{
+"titulo": "Los temas de la semana",
+"texto": "La agenda de la semana está dominada por deporte y espectáculos (13,3%), seguido por gobierno y política (6,5%) y seguridad y delincuencia ("
+},
+{
+"titulo": "Quién los empuja",
+"texto": "En deporte y espectáculos, los actores más nombrados son Franco Parisi y el Gobierno o La Moneda, además de municipalidades y comunidades. E"
+},
+{
+"titulo": "Cómo lo cuenta cada lado",
+"texto": "Por las muestras de titulares, la derecha digital cubre deporte y espectáculos con eventos de entretenimiento y programas de televisión, y e"
+},
+{
+"titulo": "El ángulo ambiental",
+"texto": "El ambientalismo concentra su atención en medio ambiente y clima, donde 31,7% de sus publicaciones se dirige a ese tema. Los titulares se re"
+},
+"… (2 más)"
+],
+"por": "ia",
+"semana": "2026-S51",
+"fecha": "2026-12-15",
+"titulares": [
+{
+"titulo": "Seguir haciendo lo que no funciona - El Líbero",
+"fuente": "El Líbero",
+"fecha": "2026-12-15",
+"lado": "derecha",
+"tema": "Gobierno y política"
+},
+{
+"titulo": "Peras y manzanas: movimientos sociales y elecciones",
+"fuente": "El Ciudadano",
+"fecha": "2026-12-15",
+"lado": "izquierda",
+"tema": "Gobierno y política"
+},
+{
+"titulo": "Indicador de Violencia e Impunidad - El Líbero",
+"fuente": "El Líbero",
+"fecha": "2026-12-15",
+"lado": "derecha",
+"tema": "Seguridad y delincuencia"
+},
+{
+"titulo": "Soldado de tropa profesional quedó detenido tras brutal agresión a conscripto",
+"fuente": "El Ciudadano",
+"fecha": "2026-12-15",
+"lado": "izquierda",
+"tema": "Seguridad y delincuencia"
+}
+]
+},
+"narrativas": [
+{
+"id": "medi-c7397cd516",
+"nombre": "Contaminación del río Mapocho por Anglo American",
+"resumen": "Anglo American enfrenta denuncias, querellas y acciones legales de municipios y organizaciones por la contaminación del río Mapocho tras un ",
+"busqueda": "contaminación Mapocho Anglo American",
+"marco": "seguridad",
+"clasificado_por": "ia",
+"palabras": [
+"contaminacion",
+"mapocho",
+"anglo american",
+"anglo",
+"… (2 más)"
+],
+"nichos": [
+"ambientalismo",
+"farandula",
+"finanzas",
+"hogar",
+"… (1 más)"
+],
+"n_nichos": 5,
+"nichos_mencion": [
+"ambientalismo",
+"farandula",
+"finanzas",
+"hogar",
+"… (3 más)"
+],
+"nichos_previos": 1,
+"busquedas": 0,
+"busquedas_previas": 0,
+"busquedas_viejas": false,
+"intensidad": 56,
+"intensidad_previa": 21,
+"interacciones": 5834,
+"interacciones_previas": 0,
+"vistas": 38,
+"canales": {
+"web": 51,
+"youtube": 1,
+"instagram": 4
+},
+"cuentas": [
+{
+"fuente": "Radio Infinita",
+"nicho": "farandula",
+"interacciones": 3228,
+"posts": 1
+},
+{
+"fuente": "Modatima",
+"nicho": "ambientalismo",
+"interacciones": 1903,
+"posts": 1
+},
+{
+"fuente": "Claudio Orrego",
+"nicho": "izquierda",
+"interacciones": 362,
+"posts": 1
+},
+{
+"fuente": "T13",
+"nicho": "farandula",
+"interacciones": 341,
+"posts": 1
+}
+],
+"fuentes": 25,
+"confianza": "Media",
+"cuadrante": "conversa",
+"cuadrante_previo": "burbuja",
+"entrada": "ambientalismo",
+"nueva": false,
+"tendencia": "Sube",
+"medios_regionales": {
+"Antofagasta": 1,
+"Valparaíso": 3
+},
+"titulares": [
+{
+"titulo": "Aguas Andinas afirma que Anglo American avisó 12 horas después de contaminación en el Mapocho",
+"fuente": "T13",
+"nicho": "farandula",
+"fecha": "2026-12-16",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Contaminación del Mapocho: Quiénes son los ejecutivos de Anglo American que enfrentan la crisis",
+"fuente": "Emol Economía",
+"nicho": "finanzas",
+"fecha": "2026-12-16",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "¿Cómo se fiscalizó a Anglo American? Contraloría pide antecedentes por contaminación del Mapocho",
+"fuente": "Radio Bío-Bío",
+"nicho": "regiones",
+"fecha": "2026-12-16",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Contaminación del río Mapocho: Greenpeace denuncia a Anglo American ante la SMA",
+"fuente": "El Desconcierto",
+"nicho": "izquierda",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+},
+"… (1 más)"
+],
+"tema": "medio_ambiente",
+"actores": [
+{
+"nombre": "Anglo American",
+"tipo": "empresa",
+"menciones": 46
+},
+{
+"nombre": "Superintendencia del Medio Ambiente (SMA)",
+"tipo": "servicio",
+"menciones": 6
+},
+{
+"nombre": "Comunidades y vecinos",
+"tipo": "organizacion",
+"menciones": 5
+},
+{
+"nombre": "Contraloría",
+"tipo": "congreso_justicia",
+"menciones": 3
+},
+"… (1 más)"
+]
+},
+{
+"id": "trab-fd665e7cfa",
+"nombre": "Debate sobre el IFE para cesantes",
+"resumen": "El Congreso aprobó y luego discutió nuevos Ingresos Familiares de Emergencia para cesantes, con el ministro Quiroz cuestionando su constituc",
+"busqueda": "IFE cesantes",
+"marco": "economia",
+"clasificado_por": "ia",
+"palabras": [
+"ife cesantes",
+"ife",
+"cesantes",
+"quiroz",
+"… (2 más)"
+],
+"nichos": [
+"farandula",
+"finanzas",
+"hogar",
+"regiones"
+],
+"n_nichos": 4,
+"nichos_mencion": [
+"derecha",
+"farandula",
+"finanzas",
+"hogar",
+"… (3 más)"
+],
+"nichos_previos": 0,
+"busquedas": 21,
+"busquedas_previas": 2,
+"busquedas_viejas": false,
+"intensidad": 55,
+"intensidad_previa": 4,
+"interacciones": 4696,
+"interacciones_previas": 3338,
+"vistas": 10347,
+"canales": {
+"web": 42,
+"instagram": 2,
+"youtube": 11
+},
+"cuentas": [
+{
+"fuente": "Página 7",
+"nicho": "farandula",
+"interacciones": 2433,
+"posts": 1
+},
+{
+"fuente": "The Clinic",
+"nicho": "humor",
+"interacciones": 2263,
+"posts": 1
+}
+],
+"fuentes": 33,
+"confianza": "Media",
+"cuadrante": "burbuja",
+"cuadrante_previo": "burbuja",
+"entrada": "izquierda",
+"nueva": false,
+"tendencia": "Sube",
+"medios_regionales": {
+"Magallanes": 1,
+"Biobío": 3,
+"Arica y Parinacota": 1,
+"Ñuble": 1,
+"Antofagasta": 1
+},
+"titulares": [
+{
+"titulo": "IFE para Cesantes archivos",
+"fuente": "Fotech",
+"nicho": "farandula",
+"fecha": "2026-12-16",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "En votación dividida, Comisión de Hacienda del Senado rechaza propuestas de IFE para cesantes",
+"fuente": "Pulso (La Tercera)",
+"nicho": "finanzas",
+"fecha": "2026-12-16",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Comisión de Hacienda elimina el IFE para cesantes",
+"fuente": "El Dínamo",
+"nicho": "hogar",
+"fecha": "2026-12-16",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Comisión de Hacienda del Senado suprimió el IFE para cesantes",
+"fuente": "Radio Cooperativa Regiones",
+"nicho": "regiones",
+"fecha": "2026-12-16",
+"canal": "web",
+"interacciones": null
+},
+"… (1 más)"
+],
+"tema": "trabajo_pensiones",
+"actores": [
+{
+"nombre": "Senado",
+"tipo": "congreso_justicia",
+"menciones": 11
+},
+{
+"nombre": "Gobierno / La Moneda",
+"tipo": "gobierno",
+"menciones": 10
+},
+{
+"nombre": "Ministerio de Hacienda",
+"tipo": "gobierno",
+"menciones": 7
+},
+{
+"nombre": "Oposición / oficialismo",
+"tipo": "partido",
+"menciones": 3
+},
+"… (1 más)"
+]
+},
+{
+"id": "segu-989b25a4b4",
+"nombre": "Traslado y formalización de hermanos Ñanco",
+"resumen": "Los hermanos Ñanco Pérez, imputados por el crimen de Maximiliano Rosas, son trasladados a Santiago tras su captura y expulsión desde Argenti",
+"busqueda": "hermanos Ñanco",
+"marco": "seguridad",
+"clasificado_por": "ia",
+"palabras": [
+"hermanos",
+"nanco",
+"hermanos nanco",
+"perez",
+"… (2 más)"
+],
+"nichos": [
+"farandula",
+"hogar",
+"regiones"
+],
+"n_nichos": 3,
+"nichos_mencion": [
+"farandula",
+"finanzas",
+"hogar",
+"regiones"
+],
+"nichos_previos": 2,
+"busquedas": 12,
+"busquedas_previas": 12,
+"busquedas_viejas": false,
+"intensidad": 72,
+"intensidad_previa": 131,
+"interacciones": 3191,
+"interacciones_previas": 1759,
+"vistas": 104089,
+"canales": {
+"web": 49,
+"youtube": 17,
+"instagram": 6
+},
+"cuentas": [
+{
+"fuente": "24 Horas",
+"nicho": "farandula",
+"interacciones": 1058,
+"posts": 1
+},
+{
+"fuente": "Radio Cooperativa Regiones",
+"nicho": "regiones",
+"interacciones": 933,
+"posts": 1
+},
+{
+"fuente": "Sabes.cl",
+"nicho": "regiones",
+"interacciones": 630,
+"posts": 1
+},
+{
+"fuente": "Ex-Ante",
+"nicho": "finanzas",
+"interacciones": 514,
+"posts": 2
+}
+],
+"fuentes": 25,
+"confianza": "Media",
+"cuadrante": "burbuja",
+"cuadrante_previo": "burbuja",
+"entrada": "farandula",
+"nueva": false,
+"tendencia": "Sube",
+"medios_regionales": {
+"Biobío": 4,
+"Maule": 1,
+"Magallanes": 2,
+"Coquimbo": 1
+},
+"titulares": [
+{
+"titulo": "Hermanos Ñanco habrían robado más de $87 millones entre crimen de Maximiliano Rosas y otro caso",
+"fuente": "Radio Bío-Bío",
+"nicho": "regiones",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Revelan otro asalto donde estarían involucrados hermanos Ñanco: habrían robado más de $80 millones",
+"fuente": "Página 7",
+"nicho": "farandula",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "[En vivo] Formalizan a los hermanos Ñanco a una semana del homicidio de Maximiliano Rosas",
+"fuente": "Ex-Ante",
+"nicho": "finanzas",
+"fecha": "2026-12-11",
+"canal": "youtube",
+"interacciones": null
+},
+{
+"titulo": "Crimen de Maximiliano Rosas: PDI traslada a los hermanos Ñanco en avión a Santiago para su formalización",
+"fuente": "El Dínamo",
+"nicho": "hogar",
+"fecha": "2026-12-10",
+"canal": "web",
+"interacciones": null
+},
+"… (1 más)"
+],
+"tema": "seguridad",
+"actores": [
+{
+"nombre": "PDI",
+"tipo": "servicio",
+"menciones": 15
+}
+]
+},
+{
+"id": "segu-d5d4e2baba",
+"nombre": "Prisión preventiva por crimen de Maximiliano Rosas",
+"resumen": "Los tres imputados por el crimen de Maximiliano Rosas en Bellavista quedaron en prisión preventiva, mientras avanzan las investigaciones sob",
+"busqueda": "crimen Maximiliano Rosas",
+"marco": "seguridad",
+"clasificado_por": "ia",
+"palabras": [
+"maximiliano",
+"maximiliano rosas",
+"rosas",
+"crimen maximiliano",
+"… (2 más)"
+],
+"nichos": [
+"farandula",
+"hogar",
+"regiones"
+],
+"n_nichos": 3,
+"nichos_mencion": [
+"derecha",
+"farandula",
+"finanzas",
+"hogar",
+"… (2 más)"
+],
+"nichos_previos": 2,
+"busquedas": 0,
+"busquedas_previas": 0,
+"busquedas_viejas": false,
+"intensidad": 60,
+"intensidad_previa": 32,
+"interacciones": 1255,
+"interacciones_previas": 369,
+"vistas": 134762,
+"canales": {
+"youtube": 10,
+"web": 47,
+"instagram": 3
+},
+"cuentas": [
+{
+"fuente": "Mujer (La Tercera)",
+"nicho": "hogar",
+"interacciones": 1173,
+"posts": 2
+},
+{
+"fuente": "Página 7",
+"nicho": "farandula",
+"interacciones": 82,
+"posts": 1
+}
+],
+"fuentes": 22,
+"confianza": "Media",
+"cuadrante": "burbuja",
+"cuadrante_previo": "burbuja",
+"entrada": "regiones",
+"nueva": false,
+"tendencia": "Sube",
+"medios_regionales": {
+"Magallanes": 1,
+"Biobío": 3,
+"Valparaíso": 2,
+"Maule": 1,
+"Coquimbo": 2
+},
+"titulares": [
+{
+"titulo": "A dos semanas del crimen de Maximiliano Rosas: La nueva realidad del barrio bohemio",
+"fuente": "24 Horas",
+"nicho": "farandula",
+"fecha": "2026-12-15",
+"canal": "youtube",
+"interacciones": null
+},
+{
+"titulo": "Fiscalía Nacional: las cifras tras crimen Maximiliano Rosas",
+"fuente": "Ex-Ante",
+"nicho": "finanzas",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Prisión preventiva para tres imputados por homicidio con características de sicariato en Los Vilos",
+"fuente": "El Día La Serena",
+"nicho": "regiones",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Crimen de Maximiliano Rosas: alertan de otros barrios en que actuarían bandas que drogan a jóvenes",
+"fuente": "El Dínamo",
+"nicho": "hogar",
+"fecha": "2026-12-14",
+"canal": "web",
+"interacciones": null
+},
+"… (1 más)"
+],
+"tema": "seguridad",
+"actores": [
+{
+"nombre": "PDI",
+"tipo": "servicio",
+"menciones": 5
+},
+{
+"nombre": "Fiscalía",
+"tipo": "congreso_justicia",
+"menciones": 2
+},
+{
+"nombre": "Comunidades y vecinos",
+"tipo": "organizacion",
+"menciones": 1
+},
+{
+"nombre": "Gobierno / La Moneda",
+"tipo": "gobierno",
+"menciones": 1
+}
+]
+},
+"… (8 más)"
+],
+"temas_fijos": [
+{
+"id": "agua",
+"nombre": "Agua y sequía",
+"busqueda": "sequía",
+"indice": 0,
+"anterior": 0,
+"semanas_busqueda": [
+0,
+0,
+0,
+0,
+"… (4 más)"
+],
+"semanas_titulares": [
+0,
+0,
+0,
+0,
+"… (4 más)"
+],
+"nichos": [
+"farandula",
+"finanzas",
+"hogar",
+"regiones"
+],
+"titulares": 44,
+"viejo": false,
+"muestra": [
+{
+"titulo": "Crisis en Los Bronces: refuerzan suministro de agua potable",
+"fuente": "24 Horas",
+"nicho": "farandula",
+"fecha": "2026-12-16",
+"canal": "youtube",
+"interacciones": null
+},
+{
+"titulo": "Caso Los Bronces: superintendente de Servicios Sanitarios descarta contaminación de agua potable",
+"fuente": "El Dínamo",
+"nicho": "hogar",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Alerta en APR del Biobío por recorte a estudios en 2027",
+"fuente": "Diario Concepción",
+"nicho": "regiones",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+}
+]
+},
+{
+"id": "incendios",
+"nombre": "Incendios forestales",
+"busqueda": "incendio forestal",
+"indice": 3,
+"anterior": 8,
+"semanas_busqueda": [
+0,
+0,
+0,
+0,
+"… (4 más)"
+],
+"semanas_titulares": [
+0,
+0,
+0,
+0,
+"… (4 más)"
+],
+"nichos": [
+"ambientalismo",
+"farandula",
+"fe",
+"finanzas",
+"… (1 más)"
+],
+"titulares": 170,
+"viejo": false,
+"muestra": [
+{
+"titulo": "Cabras reducen entre 70% y 80% la biomasa que alimenta los incendios forestales ante complejo verano marcado por El Niño",
+"fuente": "ADN Radio",
+"nicho": "farandula",
+"fecha": "2026-12-16",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Cantando \"Alto al Fuego\" de Pablo Herrera: la campaña de CONAF para prevenir incendios",
+"fuente": "The Clinic",
+"nicho": "humor",
+"fecha": "2026-12-16",
+"canal": "youtube",
+"interacciones": null
+},
+{
+"titulo": "Tierras raras: Aclara firmó contrato de compraventa con Forestal Arauco en 2020 para adquirir terrenos en Penco",
+"fuente": "OLCA",
+"nicho": "ambientalismo",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+}
+]
+},
+{
+"id": "calor",
+"nombre": "Calor extremo",
+"busqueda": "ola de calor",
+"indice": 4,
+"anterior": 4,
+"semanas_busqueda": [
+0,
+0,
+5,
+11,
+"… (4 más)"
+],
+"semanas_titulares": [
+0,
+0,
+0,
+0,
+"… (4 más)"
+],
+"nichos": [
+"ambientalismo",
+"farandula",
+"regiones"
+],
+"titulares": 47,
+"viejo": false,
+"muestra": [
+{
+"titulo": "🌡️🌊 Las altas temperaturas que afectan a Iquique han provocado una gran afluencia de personas durante las noches en la playa Cavancha. Así s",
+"fuente": "24 Horas",
+"nicho": "farandula",
+"fecha": "2026-12-16",
+"canal": "instagram",
+"interacciones": 8670
+},
+{
+"titulo": "Altas temperaturas afectarán a zonas del litoral en la Región de Valparaíso",
+"fuente": "Soy Chile (red regional)",
+"nicho": "regiones",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "Transforma Cambio Climático reconocerá a empresas que impulsan la transformación productiva sostenible",
+"fuente": "País Circular",
+"nicho": "ambientalismo",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+}
+]
+},
+{
+"id": "aire",
+"nombre": "Aire y leña",
+"busqueda": "leña",
+"indice": 38,
+"anterior": 38,
+"semanas_busqueda": [
+45,
+44,
+45,
+43,
+"… (4 más)"
+],
+"semanas_titulares": [
+0,
+0,
+0,
+0,
+"… (4 más)"
+],
+"nichos": [
+"futbol",
+"regiones"
+],
+"titulares": 9,
+"viejo": false,
+"muestra": [
+{
+"titulo": "Ministerio del Medio Ambiente capacita a 200 funcionarios y usuarios del sistema de salud pública de Concón, Quintero y Puchuncaví, en temas",
+"fuente": "G5noticias",
+"nicho": "regiones",
+"fecha": "2026-12-15",
+"canal": "web",
+"interacciones": null
+},
+{
+"titulo": "🌎 Un centro de datos de inteligencia artificial en Estados Unidos está generando tanta contaminación atmosférica que sus emisiones pueden se",
+"fuente": "Turno",
+"nicho": "farandula",
+"fecha": "2026-12-15",
+"canal": "instagram",
+"interacciones": 232
+},
+{
+"titulo": "Revientan a Marcelo Díaz tras su polémico festejo por el título de la U: “Hasta el final vendiendo humo”",
+"fuente": "Redgol",
+"nicho": "futbol",
+"fecha": "2026-12-14",
+"canal": "web",
+"interacciones": null
+}
+]
+},
+"… (4 más)"
+],
+"nichos": [
+{
+"id": "ambientalismo",
+"nombre": "Ambientalismo",
+"grupo": "referencia",
+"fuentes_canasta": 37,
+"fuentes_activas": 33,
+"fuentes_caidas": 17,
+"titulares": 176,
+"temas": [
+{
+"id": "medi-c7397cd516",
+"nombre": "Contaminación del río Mapocho por Anglo American",
+"marco": "seguridad",
+"menciones": 3
+},
+{
+"id": "gene-2c92ff423f",
+"nombre": "Día Internacional de los Derechos Humanos 2025",
+"marco": "humano",
+"menciones": 1
+}
+]
+},
+{
+"id": "futbol",
+"nombre": "Fútbol y deportes",
+"grupo": "masivo",
+"fuentes_canasta": 49,
+"fuentes_activas": 39,
+"fuentes_caidas": 7,
+"titulares": 2764,
+"temas": []
+},
+{
+"id": "farandula",
+"nombre": "Farándula y entretenimiento",
+"grupo": "masivo",
+"fuentes_canasta": 51,
+"fuentes_activas": 51,
+"fuentes_caidas": 6,
+"titulares": 8002,
+"temas": [
+{
+"id": "segu-989b25a4b4",
+"nombre": "Traslado y formalización de hermanos Ñanco",
+"marco": "seguridad",
+"menciones": 50
+},
+{
+"id": "segu-d5d4e2baba",
+"nombre": "Prisión preventiva por crimen de Maximiliano Rosas",
+"marco": "seguridad",
+"menciones": 38
+},
+{
+"id": "trab-fd665e7cfa",
+"nombre": "Debate sobre el IFE para cesantes",
+"marco": "economia",
+"menciones": 27
+},
+{
+"id": "segu-ea37d34513",
+"nombre": "Búsqueda y hallazgo de carabinero en Machalí",
+"marco": "seguridad",
+"menciones": 27
+},
+"… (1 más)"
+]
+},
+{
+"id": "humor",
+"nombre": "Humor y memes",
+"grupo": "masivo",
+"fuentes_canasta": 25,
+"fuentes_activas": 18,
+"fuentes_caidas": 2,
+"titulares": 260,
+"temas": [
+{
+"id": "trab-fd665e7cfa",
+"nombre": "Debate sobre el IFE para cesantes",
+"marco": "economia",
+"menciones": 3
+},
+{
+"id": "gobi-a86692b8ce",
+"nombre": "Cónclave de la oposición con Bachelet y Boric",
+"marco": "soluciones",
+"menciones": 3
+},
+{
+"id": "medi-c7397cd516",
+"nombre": "Contaminación del río Mapocho por Anglo American",
+"marco": "seguridad",
+"menciones": 2
+},
+{
+"id": "segu-d5d4e2baba",
+"nombre": "Prisión preventiva por crimen de Maximiliano Rosas",
+"marco": "seguridad",
+"menciones": 1
+},
+"… (1 más)"
+]
+},
+"… (11 más)"
+],
+"brechas": {
+"afuera": [
+"Debate sobre el IFE para cesantes"
+],
+"adentro": []
+},
+"fuentes_puente": [],
+"cuenta_propia_activa": false,
+"cuenta_propia": null,
+"salud_fuentes": [
+{
+"fuente": "Greenpeace Chile",
+"nicho": "ambientalismo",
+"canal": "web",
+"ultimo_dato": "2026-12-06",
+"error": null
+},
+{
+"fuente": "Greenpeace Chile",
+"nicho": "ambientalismo",
+"canal": "youtube",
+"ultimo_dato": null,
+"error": null
+},
+{
+"fuente": "Fundación Terram",
+"nicho": "ambientalismo",
+"canal": "instagram",
+"ultimo_dato": null,
+"error": null
+},
+{
+"fuente": "Chile Sustentable",
+"nicho": "ambientalismo",
+"canal": "web",
+"ultimo_dato": null,
+"error": null
+},
+"… (510 más)"
+],
+"agenda": {
+"temas": [
+{
+"id": "deporte_espectaculos",
+"nombre": "Deporte y espectáculos",
+"publicaciones": 7214,
+"publicaciones_previas": 3141,
+"peso_total": 35.8,
+"peso_total_previo": 22.5,
+"peso": {
+"futbol": 94.8,
+"farandula": 40.9,
+"humor": 25.0,
+"finanzas": 5.2,
+"hogar": 10.4,
+"salud": 0.0,
+"fe": 1.3,
+"derecha": 14.7,
+"izquierda": 6.9,
+"ambientalismo": 3.4,
+"mascotas": 17.9,
+"pueblos": 5.0,
+"jovenes": 20.0,
+"tecnologia": 8.1
+},
+"peso_previo": {
+"ambientalismo": 1.7,
+"futbol": 57.2,
+"farandula": 28.3,
+"humor": 16.2,
+"finanzas": 1.8,
+"hogar": 4.8,
+"salud": 1.4,
+"mascotas": 7.8,
+"jovenes": 4.7,
+"pueblos": 0.0,
+"tecnologia": 1.5,
+"fe": 2.0,
+"derecha": 9.9,
+"izquierda": 4.1
+},
+"nichos": [
+"ambientalismo",
+"derecha",
+"farandula",
+"fe",
+"… (8 más)"
+],
+"n_nichos": 12,
+"inclinacion": 0.36,
+"ejemplos": {
+"derecha": [
+{
+"titulo": "¿Cuándo se estrena “Avengers: Doomsday” en Chile? Todo lo que debes saber sobre la nueva película de Marvel",
+"fuente": "Radio Agricultura",
+"fecha": "2026-12-16"
+},
+{
+"titulo": "📻 ZANDRA PARISI EN RADIO INFINITA 📱",
+"fuente": "Partido de la Gente",
+"fecha": "2026-12-15"
+},
+{
+"titulo": "Queremos felicitar a San Luis de Quillota sanluisdequillota por este tremendo logro y por la inmensa alegría que hoy le regalan a nuestra ci",
+"fuente": "Chiara Barchiesi",
+"fecha": "2026-12-14"
+}
+],
+"izquierda": [
+{
+"titulo": "Santiago: La Furia del Libro de Verano presenta su edición más ambiciosa",
+"fuente": "El Ciudadano",
+"fecha": "2026-12-15"
+},
+{
+"titulo": "Chile gana por octava vez el premio al mejor destino de turismo aventura del mundo",
+"fuente": "El Desconcierto",
+"fecha": "2026-12-15"
+},
+{
+"titulo": "“Hangar rojo” representará a Chile en los Goya a Mejor Película Iberoamericana",
+"fuente": "Radio Universidad de Chile",
+"fecha": "2026-12-15"
+}
+],
+"ambientalismo": [
+{

@@ -1,0 +1,44 @@
+Actúa como revisor metodológico exigente, con experiencia en análisis de medios, escucha social y estadística aplicada. Tu trabajo es encontrar fallas, no aprobar. Si algo está bien, dilo en una línea y pasa a lo siguiente.
+
+CONTEXTO
+Afluentes es un observatorio interno de una ONG ambiental chilena. Cada día recoge titulares y publicaciones de unas 566 fuentes chilenas (medios, organizaciones y personas públicas, por sus sitios web, Instagram y YouTube), repartidas en 15 nichos según a quién le hablan: ambientalismo, derecha, izquierda, farándula, regiones, fútbol, finanzas, hogar, jóvenes, salud, fe, humor, tecnología, mascotas y pueblos originarios. Solo usa datos públicos y agregados; nunca identifica a personas comunes.
+Una IA asigna a cada publicación uno de 18 temas de agenda (seguridad, economía, medio ambiente, energía y minería, salud, educación, trabajo y pensiones, vivienda y ciudad, migración, gobierno y política, probidad y justicia, género y derechos, pueblos indígenas, internacional, deporte y espectáculos, tecnología, animales, religión) u «otros».
+El tablero muestra: qué parte de lo publicado trata cada tema, cuánto le dedica cada nicho, el cambio frente a la semana anterior, una serie de 13 semanas, y una «inclinación» por tema = (peso en derecha − peso en izquierda) / (peso en derecha + peso en izquierda), de −1 a +1. Hoy cada publicación pesa 1 y la inclinación se calcula si derecha + izquierda suman al menos 1 punto porcentual.
+
+DATOS DE UNA SEMANA (9 al 16 de diciembre de 2026)
+- 20.174 publicaciones. Farándula, regiones y fútbol suman el 77 %. Ambientalismo aporta 176 (0,9 %); pueblos originarios 20; salud 79.
+- Deporte y espectáculos es el 36 % de todo; en el nicho fútbol es el 95 % y en farándula el 41 %.
+- Las fuentes más grandes de «farándula» son noticieros de TV y radio (24 Horas, Mega, Chilevisión, ADN, T13, TVN) y La Cuarta: 300 a 570 publicaciones por semana cada una.
+- En asuntos públicos, el 56 % de lo que publica el nicho derecha viene de una sola fuente (Radio Agricultura). En izquierda, tres fuentes suman el 57 %. Izquierda tiene 60 fuentes (47 publicaron) y derecha 58 (34 publicaron).
+- 143 de 344 fuentes tienen 1 o 2 publicaciones de asuntos públicos en la semana.
+- La serie de 13 semanas mezcla dos métodos: las semanas antiguas se clasificaron por palabras clave y las recientes con IA. Los dos métodos coinciden solo en el 35 % de las publicaciones; las palabras clave dejaban el 58 % en «otros» y la IA el 8 %.
+- Prueba a ciegas con otra IA: en temas hubo 67 de 100 de acuerdo (87 % en los titulares claros); muchos titulares admiten dos temas.
+
+PRUEBAS QUE YA HICIMOS
+- Topes de 10, 15, 20, 30 y 40 publicaciones por fuente y semana: el orden de los temas y el signo de la inclinación casi no cambian. Con tope 20, el error por bootstrap (remuestreo de fuentes) queda en ±1,3 puntos o menos.
+- Que cada fuente pese lo mismo: las fuentes con 1 o 2 publicaciones meten mucho ruido; salud subía al segundo lugar.
+- Separar asuntos públicos por tema: falla en el 15 % de las publicaciones (consejos de salud y pronósticos del tiempo dentro de temas «públicos»; regulación de IA o fauna amenazada fuera). Marcar asunto público con IA: 89 de 100 de acuerdo con otra IA.
+
+PROPUESTA ACTUAL
+1. La IA marca además si cada publicación es asunto público, con una definición escrita y criterios de borde. La agenda se muestra en dos niveles: el % sobre todo lo publicado (donde se ve cuánto ocupa el deporte) y el % dentro de asuntos públicos.
+2. Se cuentan como máximo 20 publicaciones por fuente y semana en todos los nichos. El volumen bruto se sigue mostrando aparte.
+3. Además se mide qué parte de las fuentes activas de cada nicho habló de cada tema al menos una vez (qué tan extendido está el tema en el nicho).
+4. La inclinación se marca «poca base» si un lado tiene menos de 3 fuentes en ese tema o si derecha + izquierda suman menos de 5 publicaciones.
+5. Cuando cambia el método de clasificación, se reclasifica con IA la semana anterior (cuesta centavos) en vez de ocultar el cambio semanal. Las semanas antiguas de la serie se reclasifican con IA.
+6. Se dan a la IA definiciones de cada tema con reglas de borde (delitos a seguridad; corrupción y tribunales a probidad; transporte a vivienda y ciudad) y se permite un tema secundario.
+7. Un nicho propio de «Medios generales» para noticieros y diarios generalistas, y la columna «Tipo» (medio general, medio de nicho, voz individual, organización) revisada por el equipo.
+
+LÍMITES QUE YA RECONOCEMOS
+- La agenda mide nuestra canasta de fuentes, no a Chile.
+- Los juicios sobre errores en las pruebas los hizo quien diseñó el sistema.
+
+RESPONDE EN ESTE ORDEN, en español y con frases cortas:
+1. Las tres fallas más graves que quedan en la propuesta, de mayor a menor, cada una con un ejemplo concreto de cómo llevaría a una conclusión equivocada.
+2. Para cada punto de la propuesta (1 a 7): mantener, cambiar o eliminar, y por qué en dos líneas como máximo.
+3. ¿Es correcta la fórmula de inclinación para comparar derecha e izquierda con canastas de distinto tamaño y composición? Si no, propón una mejor y explica cómo se calcula.
+4. Alternativas mejores que no hayamos considerado, solo si son aplicables con datos públicos agregados, bajo costo y sin identificar personas.
+5. Qué prueba concreta harías para saber si la propuesta funciona, y qué resultado te haría cambiar de opinión.
+6. Supuestos que estamos dando por hechos sin haberlos probado.
+No repitas el contexto ni la propuesta. No inventes datos: si necesitas uno que no está aquí, dilo como pregunta.
+
+No busques en internet ni uses otras fuentes: responde solo con lo que está en este mensaje.
