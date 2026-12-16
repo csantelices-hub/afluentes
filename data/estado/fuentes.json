@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-15",
- "titulares": 819,
+ "fecha": "2026-12-16",
+ "titulares": 777,
  "fuentes_sin_datos": [
   {
    "fuente": "Greenpeace Chile",
@@ -279,12 +279,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "CNDC Confederación Nacional de Dueños de Camiones",
-   "nicho": "finanzas",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "UNICEF Chile",
    "nicho": "hogar",
    "canal": "web",
@@ -507,12 +501,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Animal Libre",
-   "nicho": "mascotas",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Corporación ACLAS (Animalistas Coquimbo-La Serena)",
    "nicho": "mascotas",
    "canal": "web",
@@ -675,12 +663,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Obispado de Punta Arenas",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Obispado de Iquique",
    "nicho": "fe",
    "canal": "web",
@@ -693,7 +675,13 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Radio María Chile",
+   "fuente": "Obispado de Talca",
+   "nicho": "fe",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Schoenstatt Chile",
    "nicho": "fe",
    "canal": "web",
    "motivo": "sin titulares"
@@ -873,12 +861,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Partido Comunista",
-   "nicho": "izquierda",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Democracia Cristiana",
    "nicho": "izquierda",
    "canal": "web",
@@ -946,10 +928,10 @@
   }
  ],
  "instagram": {
-  "publicaciones": 619,
+  "publicaciones": 728,
   "cuentas_con_error": 0,
   "consultas": 80,
-  "pendientes": 376,
+  "pendientes": 392,
   "en_pausa": 14,
   "parada": "presupuesto de 80 consultas"
  }

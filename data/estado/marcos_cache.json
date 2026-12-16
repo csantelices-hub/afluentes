@@ -91,10 +91,10 @@
   "por": "ia"
  },
  "trab-fd665e7cfa": {
-  "nombre": "Aprobación de IFE para cesantes en la Cámara",
-  "busqueda": "IFE para cesantes",
+  "nombre": "Debate sobre el IFE para cesantes",
+  "busqueda": "IFE cesantes",
   "marco": "economia",
-  "resumen": "La Cámara de Diputados aprobó dos proyectos de Ingreso Familiar de Emergencia para personas cesantes, que el ministro de Hacienda Jorge Quiroz califica de inconstitucionales y que el Gobierno buscará revertir, posiblemente ante el Tribunal Constitucional.",
+  "resumen": "El Congreso aprobó y luego discutió nuevos Ingresos Familiares de Emergencia para cesantes, con el ministro Quiroz cuestionando su constitucionalidad y el Gobierno evaluando recurrir al Tribunal Constitucional.",
   "por": "ia"
  },
  "gobi-e15f609d39": {
@@ -129,7 +129,7 @@
   "nombre": "Búsqueda y hallazgo de carabinero en Machalí",
   "busqueda": "carabinero Machalí",
   "marco": "seguridad",
-  "resumen": "Un sargento de Carabineros desaparecido tras ser arrastrado por una crecida del río en Machalí fue hallado muerto durante la búsqueda, y su identidad fue confirmada por la institución.",
+  "resumen": "Un carabinero desaparecido tras ser arrastrado por la corriente de un río en Machalí fue hallado muerto en el río Cachapoal, tras días de búsqueda.",
   "por": "ia"
  },
  "medi-9145198156": {
@@ -158,6 +158,104 @@
   "busqueda": "hermanos Ñanco Argentina",
   "marco": "seguridad",
   "resumen": "Los hermanos Ñanco Pérez, imputados por la muerte del universitario Maximiliano Rosas, fueron detenidos en Argentina tras huir de Chile y serán trasladados al país para enfrentar a la justicia.",
+  "por": "ia"
+ },
+ "segu-989b25a4b4": {
+  "nombre": "Traslado y formalización de hermanos Ñanco",
+  "busqueda": "hermanos Ñanco",
+  "marco": "seguridad",
+  "resumen": "Los hermanos Ñanco Pérez, imputados por el crimen de Maximiliano Rosas, son trasladados a Santiago tras su captura y expulsión desde Argentina para ser formalizados.",
+  "por": "ia"
+ },
+ "medi-c7397cd516": {
+  "nombre": "Contaminación del río Mapocho por Anglo American",
+  "busqueda": "contaminación Mapocho Anglo American",
+  "marco": "seguridad",
+  "resumen": "Anglo American enfrenta denuncias, querellas y acciones legales de municipios y organizaciones por la contaminación del río Mapocho tras un derrame en Los Bronces, con riesgo para el agua potable de la Región Metropolitana.",
+  "por": "ia"
+ },
+ "gobi-1c4c985f4c": {
+  "nombre": "Caída de aprobación del Presidente Kast",
+  "busqueda": "aprobación Kast encuesta",
+  "marco": "economia",
+  "resumen": "Las encuestas Cadem y Criteria muestran que la aprobación del Presidente Kast cae a mínimos históricos (entre 19% y 22%) mientras la desaprobación sube a cerca de 72-73%.",
+  "por": "ia"
+ },
+ "segu-d5d4e2baba": {
+  "nombre": "Prisión preventiva por crimen de Maximiliano Rosas",
+  "busqueda": "crimen Maximiliano Rosas",
+  "marco": "seguridad",
+  "resumen": "Los tres imputados por el crimen de Maximiliano Rosas en Bellavista quedaron en prisión preventiva, mientras avanzan las investigaciones sobre su participación y antecedentes.",
+  "por": "ia"
+ },
+ "gobi-ebf1f70e7f": {
+  "nombre": "Salida de Iván Poduje del gabinete de Kast",
+  "busqueda": "Iván Poduje salida",
+  "marco": "identidad",
+  "resumen": "Noticias sobre la salida de Iván Poduje del gabinete de Kast y sus repercusiones, incluidas encuestas de aprobación y reacciones políticas.",
+  "por": "ia"
+ },
+ "gobi-a86692b8ce": {
+  "nombre": "Cónclave de la oposición con Bachelet y Boric",
+  "busqueda": "Bachelet Boric oposición",
+  "marco": "soluciones",
+  "resumen": "Los expresidentes Michelle Bachelet y Gabriel Boric encabezaron un encuentro de los partidos de oposición para fortalecer la unidad, construir una alternativa al gobierno de Kast y levantar propuestas, en medio de tensiones internas como la crisis PS-PPD y el caso Firmas.",
+  "por": "ia"
+ },
+ "medi-3f9eb72a10": {
+  "nombre": "Alertas de marejadas anormales en Chile",
+  "busqueda": "marejadas anormales Chile",
+  "marco": "seguridad",
+  "resumen": "La Armada y medios chilenos informan sobre avisos de marejadas anormales en distintas zonas costeras del país durante la semana.",
+  "por": "ia"
+ },
+ "gene-2c92ff423f": {
+  "nombre": "Día Internacional de los Derechos Humanos 2025",
+  "busqueda": "Día Derechos Humanos",
+  "marco": "humano",
+  "resumen": "Múltiples instituciones, organizaciones, partidos y medios chilenos conmemoran el Día Internacional de los Derechos Humanos el 10 de diciembre con actividades, mensajes y reflexiones sobre dignidad, memoria y justicia.",
+  "por": "ia"
+ },
+ "educ-5efe40a674": {
+  "nombre": "Contraloría detecta irregularidades en gratuidad universitaria",
+  "busqueda": "contraloría gratuidad universitaria",
+  "marco": "seguridad",
+  "resumen": "La Contraloría detectó estudiantes con gratuidad cuyos padres superan los seis millones de pesos mensuales, más de 109 mil cambios en evaluaciones socioeconómicas y advirtió alto riesgo de asignación indebida del beneficio.",
+  "por": "ia"
+ },
+ "anim-a507ad7778": {
+  "nombre": "Muerte del mono Punch en Japón",
+  "busqueda": "mono Punch muerte",
+  "marco": "humano",
+  "resumen": "Murió Punch, un macaco de un zoológico japonés que se volvió viral por aferrarse a un peluche de orangután tras ser rechazado por su madre.",
+  "por": "ia"
+ },
+ "econ-d87c9f652e": {
+  "nombre": "Sexta convocatoria del Subsidio Eléctrico",
+  "busqueda": "subsidio eléctrico",
+  "marco": "economia",
+  "resumen": "Se abre la sexta convocatoria del Subsidio Eléctrico, con requisitos, montos y plazos para postular a descuentos en las cuentas de luz de los hogares vulnerables.",
+  "por": "ia"
+ },
+ "salu-a8a7bfe40d": {
+  "nombre": "Muerte de médica chilena en Brasil",
+  "busqueda": "Katia Schulten Brasil",
+  "marco": "humano",
+  "resumen": "Una joven médica chilena de 29 años, que trabajaba en un Cesfam de Lota, falleció durante sus vacaciones en Brasil, lo que generó conmoción, duelo local y especulaciones sobre su causa de muerte.",
+  "por": "ia"
+ },
+ "vivi-2e4a19a8d6": {
+  "nombre": "Cambios en la Ruta Expresa del Metro",
+  "busqueda": "ruta expresa Metro",
+  "marco": "economia",
+  "resumen": "Metro de Santiago anuncia cambios y suspensiones temporales en su Ruta Expresa de las Líneas 4 y 5, indicando estaciones, fechas y horarios afectados.",
+  "por": "ia"
+ },
+ "vivi-4d030732f8": {
+  "nombre": "Rebaja tarifa peaje Troncal Quillota",
+  "busqueda": "rebaja peaje Quillota",
+  "marco": "economia",
+  "resumen": "El Gobierno anunció una rebaja de 33,5% en la tarifa punta del peaje Troncal Quillota (Ruta 60-CH), que baja de $8.050 a $5.350, a cambio de extender la concesión.",
   "por": "ia"
  }
 }
