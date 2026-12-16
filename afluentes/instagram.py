@@ -87,11 +87,14 @@ class Graph:
 
 
 def _texto(caption: str | None) -> str:
-    """Primera parte del texto, sin menciones a cuentas, para agrupar como si fuera un titular."""
-    t = (caption or "").strip().split("\n")[0]
-    t = re.sub(r"@\w[\w.]*", "", t)
-    t = re.sub(r"\s+", " ", t).strip()
-    return t[:220]
+    """Primera línea con texto, sin menciones a cuentas, para agrupar como si fuera un titular.
+    (Antes se tomaba solo la primera línea: si traía solo una mención o un emoji suelto, el post se perdía.)"""
+    for linea in (caption or "").split("\n"):
+        t = re.sub(r"@\w[\w.]*", "", linea)
+        t = re.sub(r"\s+", " ", t).strip()
+        if sum(1 for w in t.split() if any(c.isalnum() for c in w)) >= 2:
+            return t[:220]
+    return ""
 
 
 LIMITE_META = re.compile(r"^(4|17|32|613|80001|80002|80008):")
@@ -135,15 +138,22 @@ def referentes(dias: int = 2, g: Graph | None = None) -> dict:
             d = g.get(g.yo, fields=f"business_discovery.username({cuenta}){{followers_count,media.limit(25){{{CAMPOS_MEDIA}}}}}")
             bd = d["business_discovery"]
             items = []
-            for m in (bd.get("media") or {}).get("data", []):
+            medios = (bd.get("media") or {}).get("data", [])
+            diag = {"entregadas": len(medios), "viejas": 0, "sin_texto": 0, "sin_media": "media" not in bd}
+            for m in medios:
                 fecha = m["timestamp"][:10]
                 texto = _texto(m.get("caption"))
-                if fecha < limite or not texto:
+                if fecha < limite:
+                    diag["viejas"] += 1
+                    continue
+                if not texto:
+                    diag["sin_texto"] += 1
                     continue
                 items.append({"titulo": texto, "enlace": m.get("permalink", ""), "fecha": fecha,
                               "interacciones": (m.get("like_count") or 0) + (m.get("comments_count") or 0),
                               "seguidores_fuente": bd.get("followers_count")})
             anotar_salud(salud, f, nid, "instagram", len(items))
+            salud[f["nombre"]]["canales"]["instagram"]["diagnostico"] = diag  # por qué trajo lo que trajo
             todo += con_fuente(items, nid, f, "instagram")
         except Exception as exc:
             msg = limpiar(exc)

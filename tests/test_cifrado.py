@@ -45,3 +45,14 @@ def test_cifrar_guardados(tmp_path, monkeypatch):
     assert comun.cifrar_guardados() == 1
     assert "Texto de prueba" not in ruta.read_text(encoding="utf-8")
     assert comun.cifrar_guardados() == 0
+
+
+def test_reescribir_sin_clave_conserva_cifrado(tmp_path, monkeypatch):
+    monkeypatch.setenv("AFLUENTES_CLAVE", "frase")
+    ruta = tmp_path / "a.jsonl"
+    comun.anexar_jsonl(ruta, [_fila()])
+    monkeypatch.delenv("AFLUENTES_CLAVE")
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    comun.reescribir_jsonl(ruta, comun.leer_jsonl(ruta))
+    monkeypatch.setenv("AFLUENTES_CLAVE", "frase")
+    assert comun.leer_jsonl(ruta)[0]["titulo"] == "Texto de prueba"

@@ -23,7 +23,7 @@ import requests
 
 from concurrent.futures import ThreadPoolExecutor
 
-from .comun import (DATOS, ajustes, anexar_jsonl, es_ruido, escribir_json, espera_429, hoy, leer_json, leer_jsonl, log,
+from .comun import (DATOS, ajustes, anexar_jsonl, es_ruido, escribir_json, espera_429, hoy, leer_json, leer_jsonl, normalizar, reescribir_jsonl, log,
                     nichos, sesion, sitios_tienda)
 
 URL_GN = "https://news.google.com/rss/search?q={q}&hl={hl}&gl={gl}&ceid={gl}:{lang}"
@@ -73,9 +73,30 @@ def _feed(url: str, esperas_429: int = 0) -> feedparser.FeedParserDict:
     raise Limitado(f"429 de {urllib.parse.urlparse(url).netloc}")
 
 
+TOPE_GOOGLE = 95  # Google Noticias entrega como máximo ~100 resultados por consulta
+
+
 def google_noticias(dominio: str, dias: int = 2) -> list[dict]:
+    """Lo publicado por un dominio. Si la consulta llega al tope de Google, se repite día por día."""
+    salida = _google_consulta(f"site:{dominio} when:{dias}d")
+    if len(salida) >= TOPE_GOOGLE and dias > 1:
+        vistos, juntos = set(), []
+        for i in range(dias):
+            dia = hoy() - dt.timedelta(days=i)
+            for it in _google_consulta(f"site:{dominio} after:{(dia - dt.timedelta(days=1)).isoformat()} "
+                                       f"before:{(dia + dt.timedelta(days=1)).isoformat()}"):
+                if it["titulo"] not in vistos:
+                    vistos.add(it["titulo"])
+                    juntos.append(it)
+            time.sleep(1)
+        if len(juntos) > len(salida):
+            salida = juntos
+    return salida
+
+
+def _google_consulta(consulta: str) -> list[dict]:
     cfg = ajustes()
-    q = urllib.parse.quote(f"site:{dominio} when:{dias}d")
+    q = urllib.parse.quote(consulta)
     feed = _feed(URL_GN.format(q=q, hl=cfg["idioma"], gl=cfg["pais"], lang=cfg["idioma"].split("-")[0]), esperas_429=2)
     salida = []
     for e in feed.entries:
@@ -189,8 +210,14 @@ def youtube(handle: str, dias: int = 7) -> list[dict]:
     return salida
 
 
+def _clave_titulo(a: dict) -> tuple:
+    return (a.get("fuente"), normalizar(a.get("titulo") or "")[:120])
+
+
 def guardar(items: list[dict]) -> int:
-    """Anexa por fecha de publicación, sin repetir enlaces ya guardados. Devuelve cuántos eran nuevos."""
+    """Anexa por fecha de publicación, sin repetir enlaces ni el mismo titular de la misma fuente en 3 días
+    (Google cambia el enlace de una misma nota). Si una publicación de YouTube o Instagram ya estaba,
+    actualiza sus vistas e interacciones. Devuelve cuántas eran nuevas."""
     por_dia: dict[str, list[dict]] = {}
     manana = (hoy() + dt.timedelta(days=1)).isoformat()
     for it in items:
@@ -200,13 +227,42 @@ def guardar(items: list[dict]) -> int:
     nuevos = 0
     for dia in list(por_dia):
         por_dia[dia] = [it for it in por_dia[dia] if not es_ruido(it)]
-    for dia, filas in por_dia.items():
+    for dia, filas in sorted(por_dia.items()):
         ruta = DATOS / "articulos" / f"{dia}.jsonl"
-        ya = {a.get("enlace") for a in leer_jsonl(ruta)}
-        filas = [f for f in filas if f["enlace"] and f["enlace"] not in ya]
-        anexar_jsonl(ruta, filas)
-        nuevos += len(filas)
+        actuales = leer_jsonl(ruta)
+        por_enlace = {a.get("enlace"): a for a in actuales if a.get("enlace")}
+        d0 = dt.date.fromisoformat(dia)
+        titulos = {_clave_titulo(a) for a in actuales}
+        for k in (1, 2):
+            titulos |= {_clave_titulo(a) for a in leer_jsonl(DATOS / "articulos" / f"{(d0 - dt.timedelta(days=k)).isoformat()}.jsonl")}
+        nuevas, cambio = [], False
+        for f in filas:
+            if not f.get("enlace"):
+                continue
+            previa = por_enlace.get(f["enlace"])
+            if previa is not None:
+                for campo in ("vistas", "interacciones"):
+                    if (f.get(campo) or 0) > (previa.get(campo) or 0):
+                        previa[campo] = f[campo]
+                        cambio = True
+                continue
+            clave = _clave_titulo(f)
+            if clave in titulos:
+                continue
+            titulos.add(clave)
+            por_enlace[f["enlace"]] = f
+            nuevas.append(f)
+        if cambio:
+            reescribir_jsonl(ruta, actuales + nuevas)
+        else:
+            anexar_jsonl(ruta, nuevas)
+        nuevos += len(nuevas)
     return nuevos
+
+
+def utiles(items: list[dict], f: dict, canal: str) -> list[dict]:
+    """Solo lo que pasa el filtro de ruido: una fuente que trae puras páginas sin noticia cuenta como vacía."""
+    return [it for it in items if not es_ruido(it | {"canal": canal, "fuente": f["nombre"], "dominio": f.get("dominio")})]
 
 
 def con_fuente(items: list[dict], nid: str, f: dict, canal: str) -> list[dict]:
@@ -225,6 +281,11 @@ def anotar_salud(salud: dict, f: dict, nid: str, canal: str, n: int | None, erro
     c["error"] = error
     if n:
         c["ultimo_dato"] = hoy().isoformat()
+    # Promedio móvil de lo que trae el canal: si una fuente que traía bastante cae de golpe, algo se rompió.
+    prom = c.get("promedio")
+    if not error:
+        c["caida"] = bool(prom and prom >= 5 and (n or 0) < 0.3 * prom)
+        c["promedio"] = round((n or 0) if prom is None else 0.8 * prom + 0.2 * (n or 0), 1)
 
 
 HILOS = 8  # feeds de sitios distintos: se pueden pedir a la vez sin arriesgar bloqueos
@@ -252,7 +313,7 @@ def recolectar(dias: int = 2) -> dict:
     resultados: dict[str, tuple[list[dict], str, str | None]] = {}
     con_rss = [(nid, f) for nid, f in fuentes if f.get("rss")]
     for (nid, f), (items, error) in zip(con_rss, _en_paralelo(lambda x: rss_propio(x[1]["rss"], max(dias, 7)), con_rss)):
-        resultados[f["nombre"]] = (items or [], "rss", error)
+        resultados[f["nombre"]] = (utiles(items or [], f, "rss"), "rss", error)
     log.info("RSS: %s feeds en %.0f s", len(con_rss), time.time() - t0)
 
     # 2. Google Noticias en lotes, de a uno (un solo servidor: en paralelo nos bloquea).
@@ -271,7 +332,7 @@ def recolectar(dias: int = 2) -> dict:
             else:
                 por_dom = google_lote([f["dominio"] for _, f in lote], dias)
             for _, f in lote:
-                resultados[f["nombre"]] = (por_dom.get(f["dominio"], []), "google", None)
+                resultados[f["nombre"]] = (utiles(por_dom.get(f["dominio"], []), f, "google"), "google", None)
             pausa = max(1.5, pausa * 0.8)
         except Exception as exc:
             if isinstance(exc, Limitado):
@@ -295,6 +356,7 @@ def recolectar(dias: int = 2) -> dict:
         if res is None:
             continue
         items, memoria[f["dominio"]] = res
+        items = utiles(items, f, "sitio")
         if items:
             resultados[f["nombre"]] = (items, "sitio", None)
     escribir_json(DATOS / "estado" / "sitios_propios.json", memoria)
@@ -317,17 +379,58 @@ def recolectar(dias: int = 2) -> dict:
     for (nid, f), (items, error) in zip(con_yt, _en_paralelo(lambda x: youtube(x[1]["youtube"], max(dias, 7)), con_yt, hilos=2)):
         if error:
             caidas.append({"fuente": f["nombre"], "nicho": nid, "canal": "youtube", "motivo": "error"})
-        anotar_salud(salud, f, nid, "youtube", len(items or []), error)
+        items = utiles(items or [], f, "youtube")
+        anotar_salud(salud, f, nid, "youtube", len(items), error)
         todo += con_fuente(items or [], nid, f, "youtube")
     log.info("YouTube: %s canales en %.0f s", len(con_yt), time.time() - t3)
 
     nuevos = guardar(todo)
     podar(cfg.get("dias_guardados", 120))
     escribir_json(SALUD, salud)
-    estado = {"fecha": hoy().isoformat(), "titulares": nuevos, "fuentes_sin_datos": caidas}
+    bruscas = sorted({n for n, x in salud.items() for c, v in x.get("canales", {}).items()
+                      if v.get("caida") and v.get("revisado") == hoy().isoformat()})
+    estado = {"fecha": hoy().isoformat(), "titulares": nuevos, "fuentes_sin_datos": caidas, "caidas_bruscas": bruscas}
     escribir_json(DATOS / "estado" / "fuentes.json", estado)
     log.info("Publicaciones nuevas: %s · canales sin datos: %s · medios en %.0f s", nuevos, len(caidas), time.time() - t0)
     return estado
+
+
+def cobertura(n: int = 15) -> dict:
+    """Prueba semanal: para los medios que más publican, compara su propio feed (últimos 2 días) con lo que
+    guardó Afluentes. Dice qué parte de lo que el medio publicó llegó de verdad."""
+    from . import sitio_propio
+    limite = (hoy() - dt.timedelta(days=2)).isoformat()
+    guardados: dict[str, set] = {}
+    conteo: dict[str, int] = {}
+    for i in range(3):
+        for a in leer_jsonl(DATOS / "articulos" / f"{(hoy() - dt.timedelta(days=i)).isoformat()}.jsonl"):
+            if a.get("canal") in ("google", "rss", "sitio") and a.get("fecha", "") >= limite:
+                guardados.setdefault(a["fuente"], set()).add(normalizar(a.get("titulo") or "")[:60])
+                conteo[a["fuente"]] = conteo.get(a["fuente"], 0) + 1
+    por_nombre = {f["nombre"]: f for _, f in fuentes_web()}
+    memoria = leer_json(DATOS / "estado" / "sitios_propios.json", {})
+    medios = []
+    for nombre in sorted(conteo, key=lambda x: -conteo[x]):
+        f = por_nombre.get(nombre)
+        if not f or len(medios) >= n:
+            continue
+        try:
+            feed = f.get("rss") or (memoria.get(f["dominio"]) or {}).get("feed") or sitio_propio.descubrir(f["dominio"]).get("feed")
+            if not feed:
+                continue
+            en_feed = [x for x in sitio_propio._leer_feed(feed, limite) if not es_ruido(x | {"canal": "rss", "fuente": nombre})]
+        except Exception as exc:
+            log.info("Cobertura de %s: %s", nombre, exc)
+            continue
+        if len(en_feed) < 5:
+            continue
+        hallados = sum(1 for x in en_feed if normalizar(x["titulo"])[:60] in guardados.get(nombre, set()))
+        medios.append({"fuente": nombre, "en_feed": len(en_feed), "guardados": hallados,
+                       "pct": round(100 * hallados / len(en_feed))})
+    salida = {"fecha": hoy().isoformat(), "medios": medios}
+    escribir_json(DATOS / "estado" / "cobertura.json", salida)
+    log.info("Cobertura: %s", ", ".join(f"{m['fuente']} {m['pct']} %" for m in medios))
+    return salida
 
 
 def silenciosas(dias: int = 7) -> list[dict]:

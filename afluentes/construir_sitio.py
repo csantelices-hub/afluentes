@@ -22,6 +22,14 @@ def avisos(estado_fuentes: dict, estado_trends: dict, uso_marcos: dict, n_titula
         if regionales:
             txt += " Entre ellas, medios regionales (" + ", ".join(regionales[:4]) + "): los resultados por región pueden estar subestimados."
         salida.append({"tipo": "fuentes", "texto": txt, "detalle": caidas})
+    cob = [m for m in (leer_json(DATOS / "estado" / "cobertura.json", {}).get("medios") or []) if m["pct"] < 60]
+    if cob:
+        salida.append({"tipo": "fuentes", "texto": "Medios donde llega menos del 60 % de lo que publican (prueba semanal contra su propio feed): "
+                       + ", ".join(f"{m['fuente']} ({m['pct']} %)" for m in cob[:5]) + "."})
+    bruscas = estado_fuentes.get("caidas_bruscas") or []
+    if bruscas:
+        salida.append({"tipo": "fuentes", "texto": f"{len(bruscas)} fuentes trajeron mucho menos que su promedio (bajaron más de 70 %): "
+                       + ", ".join(bruscas[:5]) + ("…" if len(bruscas) > 5 else "") + ". Puede que algo se haya roto en su lectura."})
     if estado_trends and estado_trends.get("frescos", 0) < estado_trends.get("consultados", 0):
         faltan = estado_trends["consultados"] - estado_trends["frescos"]
         salida.append({"tipo": "trends", "texto": f"Google Trends no respondió para {faltan} términos: se muestran sus últimos valores conocidos."})

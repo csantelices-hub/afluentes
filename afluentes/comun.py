@@ -128,9 +128,9 @@ def _cifrar(fila: dict, fer) -> dict:
 def _descifrar(fila: dict, fer) -> dict:
     if "cifrado" not in fila:
         return fila
+    if fer is None:  # sin la clave: queda sin texto, pero conserva el bloque cifrado si se vuelve a escribir
+        return fila | {"titulo": "", "enlace": ""}
     salida = {k: v for k, v in fila.items() if k != "cifrado"}
-    if fer is None:  # sin la clave (por ejemplo, en un computador local): la publicación queda sin texto
-        return salida | {"titulo": "", "enlace": ""}
     return salida | json.loads(fer.decrypt(fila["cifrado"].encode()))
 
 
@@ -167,6 +167,18 @@ def leer_jsonl(ruta: Path) -> list[dict]:
         fer = _fernet()
         filas = [_descifrar(x, fer) for x in filas]
     return filas
+
+
+def reescribir_jsonl(ruta: Path, filas: list[dict]) -> None:
+    """Reemplaza el archivo completo (cifrando lo que corresponda), de una vez."""
+    listas = _preparar(filas)
+    if listas is not None:
+        filas = listas
+    tmp = ruta.with_name(ruta.name + ".tmp")
+    with open(tmp, "w", encoding="utf-8") as f:
+        for fila in filas:
+            f.write(json.dumps(fila, ensure_ascii=False) + "\n")
+    os.replace(tmp, ruta)
 
 
 def cifrar_guardados() -> int:
@@ -266,10 +278,11 @@ def articulos_recientes(dias: int, hasta: dt.date | None = None) -> list[dict]:
         for a in leer_jsonl(DATOS / "articulos" / f"{dia.isoformat()}.jsonl"):
             if not a.get("titulo") or es_ruido(a) or (a.get("canal") in _CANALES_WEB and a.get("dominio") in tiendas):
                 continue
-            clave = a.get("enlace") or (a["fuente"], a["titulo"])
-            if clave in vistos:
+            # Mismo enlace, o mismo titular de la misma fuente (Google cambia el enlace de una misma nota)
+            claves = {a.get("enlace") or None, (a["fuente"], normalizar(a["titulo"])[:120])} - {None}
+            if claves & vistos:
                 continue
-            vistos.add(clave)
+            vistos |= claves
             salida.append(a)
     return salida
 

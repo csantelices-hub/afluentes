@@ -23,6 +23,11 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     if con_red:
         recolectar_medios.recolectar()
         estado_ig = instagram.correr()
+        if fecha.weekday() == 0:  # los lunes: ¿cuánto de lo que publican los medios grandes llega de verdad?
+            try:
+                recolectar_medios.cobertura()
+            except Exception as exc:
+                log.warning("No se pudo medir la cobertura: %s", exc)
     estado_fuentes = leer_json(DATOS / "estado" / "fuentes.json", {})
 
     # Primero el tema de agenda de cada publicación: las narrativas se buscan dentro de cada tema.
