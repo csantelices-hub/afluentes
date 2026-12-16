@@ -1,0 +1,1602 @@
+[
+ {
+  "n": 1,
+  "fuente": "Página 7",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "educacion"
+ },
+ {
+  "n": 2,
+  "fuente": "Radio Romántica",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-14",
+  "canal": "google",
+  "tema_ia": "otros"
+ },
+ {
+  "n": 3,
+  "fuente": "Radio FM Dos",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 4,
+  "fuente": "Sonami",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "energia_mineria"
+ },
+ {
+  "n": 5,
+  "fuente": "ACTI (Asociación Chilena de Empresas de TI)",
+  "nicho": "Tecnología y gaming",
+  "fecha": "2026-12-14",
+  "canal": "google",
+  "tema_ia": "economia"
+ },
+ {
+  "n": 6,
+  "fuente": "Bloomberg Línea",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "internacional"
+ },
+ {
+  "n": 7,
+  "fuente": "Mongabay Latam",
+  "nicho": "Ambientalismo",
+  "fecha": "2026-12-14",
+  "canal": "instagram",
+  "tema_ia": "medio_ambiente"
+ },
+ {
+  "n": 8,
+  "fuente": "FayerWayer",
+  "nicho": "Tecnología y gaming",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "tecnologia"
+ },
+ {
+  "n": 9,
+  "fuente": "Bloomberg Línea",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "tecnologia"
+ },
+ {
+  "n": 10,
+  "fuente": "Diario Financiero",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-16",
+  "canal": "google",
+  "tema_ia": "economia"
+ },
+ {
+  "n": 11,
+  "fuente": "El Tipógrafo",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-12",
+  "canal": "google",
+  "tema_ia": "salud"
+ },
+ {
+  "n": 12,
+  "fuente": "Ex-Ante",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-13",
+  "canal": "google",
+  "tema_ia": "seguridad"
+ },
+ {
+  "n": 13,
+  "fuente": "TVN",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-15",
+  "canal": "instagram",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 14,
+  "fuente": "Universidad de Concepción",
+  "nicho": "Jóvenes y cultura urbana",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 15,
+  "fuente": "Bloomberg Línea",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "economia"
+ },
+ {
+  "n": 16,
+  "fuente": "La Tribuna Los Ángeles",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-13",
+  "canal": "google",
+  "tema_ia": "seguridad"
+ },
+ {
+  "n": 17,
+  "fuente": "Revista Mensaje (jesuitas)",
+  "nicho": "Comunidades de fe",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "religion"
+ },
+ {
+  "n": 18,
+  "fuente": "Radio Universidad de Chile",
+  "nicho": "Izquierda digital",
+  "fecha": "2026-12-13",
+  "canal": "google",
+  "tema_ia": "gobierno_politica"
+ },
+ {
+  "n": 19,
+  "fuente": "Consejo de Pueblos Atacameños",
+  "nicho": "Pueblos originarios",
+  "fecha": "2026-12-11",
+  "canal": "instagram",
+  "tema_ia": "medio_ambiente"
+ },
+ {
+  "n": 20,
+  "fuente": "Revista Paula",
+  "nicho": "Hogar, familia y consumo",
+  "fecha": "2026-12-10",
+  "canal": "youtube",
+  "tema_ia": "economia"
+ },
+ {
+  "n": 21,
+  "fuente": "Fundación Chile",
+  "nicho": "Ambientalismo",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "economia"
+ },
+ {
+  "n": 22,
+  "fuente": "Soy Antofagasta",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "gobierno_politica"
+ },
+ {
+  "n": 23,
+  "fuente": "Sebastián Ugarte",
+  "nicho": "Salud y bienestar",
+  "fecha": "2026-12-14",
+  "canal": "instagram",
+  "tema_ia": "salud"
+ },
+ {
+  "n": 24,
+  "fuente": "Felipe Avello",
+  "nicho": "Humor y memes",
+  "fecha": "2026-12-11",
+  "canal": "youtube",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 25,
+  "fuente": "Ex-Ante",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-12",
+  "canal": "google",
+  "tema_ia": "internacional"
+ },
+ {
+  "n": 26,
+  "fuente": "El Siglo",
+  "nicho": "Izquierda digital",
+  "fecha": "2026-12-13",
+  "canal": "google",
+  "tema_ia": "internacional"
+ },
+ {
+  "n": 27,
+  "fuente": "Conferencia Episcopal de Chile",
+  "nicho": "Comunidades de fe",
+  "fecha": "2026-12-16",
+  "canal": "google",
+  "tema_ia": "religion"
+ },
+ {
+  "n": 28,
+  "fuente": "La Tribuna Los Ángeles",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "seguridad"
+ },
+ {
+  "n": 29,
+  "fuente": "Radio Cooperativa Regiones",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-12",
+  "canal": "google",
+  "tema_ia": "salud"
+ },
+ {
+  "n": 30,
+  "fuente": "Canal 9 Biobío Televisión",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-16",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 31,
+  "fuente": "Dr. Nico Soto",
+  "nicho": "Salud y bienestar",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "salud"
+ },
+ {
+  "n": 32,
+  "fuente": "Canal 9 Biobío Televisión",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-15",
+  "canal": "youtube",
+  "tema_ia": "genero_derechos"
+ },
+ {
+  "n": 33,
+  "fuente": "Bloomberg Línea",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-14",
+  "canal": "google",
+  "tema_ia": "economia"
+ },
+ {
+  "n": 34,
+  "fuente": "Chilevisión",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-15",
+  "canal": "instagram",
+  "tema_ia": "trabajo_pensiones"
+ },
+ {
+  "n": 35,
+  "fuente": "Jorge Alís",
+  "nicho": "Humor y memes",
+  "fecha": "2026-12-15",
+  "canal": "instagram",
+  "tema_ia": "otros"
+ },
+ {
+  "n": 36,
+  "fuente": "Chilevisión",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-12",
+  "canal": "youtube",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 37,
+  "fuente": "TV+",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-16",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 38,
+  "fuente": "Diario Mapuche",
+  "nicho": "Pueblos originarios",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "pueblos_indigenas"
+ },
+ {
+  "n": 39,
+  "fuente": "Radio Agricultura",
+  "nicho": "Derecha digital",
+  "fecha": "2026-12-13",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 40,
+  "fuente": "Bolavip Chile",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-14",
+  "canal": "instagram",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 41,
+  "fuente": "IdeaPaís",
+  "nicho": "Derecha digital",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "otros"
+ },
+ {
+  "n": 42,
+  "fuente": "Mongabay Latam",
+  "nicho": "Ambientalismo",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "animales"
+ },
+ {
+  "n": 43,
+  "fuente": "PrensaFútbol",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-16",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 44,
+  "fuente": "Canal 9 Biobío Televisión",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-13",
+  "canal": "youtube",
+  "tema_ia": "vivienda_ciudad"
+ },
+ {
+  "n": 45,
+  "fuente": "Fundación Derecho y Defensa Animal",
+  "nicho": "Mascotas y animales",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "animales"
+ },
+ {
+  "n": 46,
+  "fuente": "The Clinic",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-13",
+  "canal": "rss",
+  "tema_ia": "seguridad"
+ },
+ {
+  "n": 47,
+  "fuente": "Stefan Kramer",
+  "nicho": "Humor y memes",
+  "fecha": "2026-12-11",
+  "canal": "instagram",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 48,
+  "fuente": "Rodrigo Mundaca",
+  "nicho": "Ambientalismo",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "gobierno_politica"
+ },
+ {
+  "n": 49,
+  "fuente": "Radio El Conquistador",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "probidad_justicia"
+ },
+ {
+  "n": 50,
+  "fuente": "Mega",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-12",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 51,
+  "fuente": "Diario Financiero",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-14",
+  "canal": "google",
+  "tema_ia": "economia"
+ },
+ {
+  "n": 52,
+  "fuente": "Colegio Médico",
+  "nicho": "Salud y bienestar",
+  "fecha": "2026-12-11",
+  "canal": "instagram",
+  "tema_ia": "gobierno_politica"
+ },
+ {
+  "n": 53,
+  "fuente": "Canal 13",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "otros"
+ },
+ {
+  "n": 54,
+  "fuente": "ESPN Chile",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-14",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 55,
+  "fuente": "Revista Capital",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-10",
+  "canal": "youtube",
+  "tema_ia": "tecnologia"
+ },
+ {
+  "n": 56,
+  "fuente": "Radio Agricultura",
+  "nicho": "Derecha digital",
+  "fecha": "2026-12-14",
+  "canal": "google",
+  "tema_ia": "salud"
+ },
+ {
+  "n": 57,
+  "fuente": "FayerWayer",
+  "nicho": "Tecnología y gaming",
+  "fecha": "2026-12-14",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 58,
+  "fuente": "Mujer (La Tercera)",
+  "nicho": "Hogar, familia y consumo",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 59,
+  "fuente": "Mujer (La Tercera)",
+  "nicho": "Hogar, familia y consumo",
+  "fecha": "2026-12-15",
+  "canal": "instagram",
+  "tema_ia": "seguridad"
+ },
+ {
+  "n": 60,
+  "fuente": "Oceana Chile",
+  "nicho": "Ambientalismo",
+  "fecha": "2026-12-15",
+  "canal": "instagram",
+  "tema_ia": "medio_ambiente"
+ },
+ {
+  "n": 61,
+  "fuente": "Mestizos Magazine",
+  "nicho": "Mascotas y animales",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "animales"
+ },
+ {
+  "n": 62,
+  "fuente": "ESPN Chile",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-16",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 63,
+  "fuente": "Wall Mapuche (Pueblo Mapuche)",
+  "nicho": "Pueblos originarios",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "pueblos_indigenas"
+ },
+ {
+  "n": 64,
+  "fuente": "Mega",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-13",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 65,
+  "fuente": "PrensaFútbol",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 66,
+  "fuente": "Radio Bío-Bío",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "gobierno_politica"
+ },
+ {
+  "n": 67,
+  "fuente": "Radio Pudahuel",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "otros"
+ },
+ {
+  "n": 68,
+  "fuente": "TrendTIC",
+  "nicho": "Tecnología y gaming",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "tecnologia"
+ },
+ {
+  "n": 69,
+  "fuente": "TVN",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-16",
+  "canal": "google",
+  "tema_ia": "seguridad"
+ },
+ {
+  "n": 70,
+  "fuente": "Mongabay Latam",
+  "nicho": "Ambientalismo",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "animales"
+ },
+ {
+  "n": 71,
+  "fuente": "El Ciudadano",
+  "nicho": "Izquierda digital",
+  "fecha": "2026-12-16",
+  "canal": "google",
+  "tema_ia": "tecnologia"
+ },
+ {
+  "n": 72,
+  "fuente": "Bolavip Chile",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-10",
+  "canal": "rss",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 73,
+  "fuente": "Mestizos Magazine",
+  "nicho": "Mascotas y animales",
+  "fecha": "2026-12-14",
+  "canal": "rss",
+  "tema_ia": "animales"
+ },
+ {
+  "n": 74,
+  "fuente": "Sebastián Ugarte",
+  "nicho": "Salud y bienestar",
+  "fecha": "2026-12-11",
+  "canal": "instagram",
+  "tema_ia": "otros"
+ },
+ {
+  "n": 75,
+  "fuente": "Ladera Sur",
+  "nicho": "Ambientalismo",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "medio_ambiente"
+ },
+ {
+  "n": 76,
+  "fuente": "Pauta",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-14",
+  "canal": "google",
+  "tema_ia": "medio_ambiente"
+ },
+ {
+  "n": 77,
+  "fuente": "ESPN Chile",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 78,
+  "fuente": "Página 7",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-13",
+  "canal": "google",
+  "tema_ia": "educacion"
+ },
+ {
+  "n": 79,
+  "fuente": "Observatorio Ciudadano",
+  "nicho": "Pueblos originarios",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "genero_derechos"
+ },
+ {
+  "n": 80,
+  "fuente": "TrendTIC",
+  "nicho": "Tecnología y gaming",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "tecnologia"
+ },
+ {
+  "n": 81,
+  "fuente": "Meganoticias",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "vivienda_ciudad"
+ },
+ {
+  "n": 82,
+  "fuente": "Canal 9 Biobío Televisión",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-11",
+  "canal": "youtube",
+  "tema_ia": "medio_ambiente"
+ },
+ {
+  "n": 83,
+  "fuente": "Fundación Vegetarianos Hoy",
+  "nicho": "Mascotas y animales",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "gobierno_politica"
+ },
+ {
+  "n": 84,
+  "fuente": "24 Horas",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "medio_ambiente"
+ },
+ {
+  "n": 85,
+  "fuente": "PrensaFútbol",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 86,
+  "fuente": "Radio Concierto",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "educacion"
+ },
+ {
+  "n": 87,
+  "fuente": "Bloomberg Línea",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-14",
+  "canal": "google",
+  "tema_ia": "tecnologia"
+ },
+ {
+  "n": 88,
+  "fuente": "Página 7",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "otros"
+ },
+ {
+  "n": 89,
+  "fuente": "Radio Polar Punta Arenas",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "seguridad"
+ },
+ {
+  "n": 90,
+  "fuente": "El Líbero",
+  "nicho": "Derecha digital",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "salud"
+ },
+ {
+  "n": 91,
+  "fuente": "Universidad Católica de Temuco",
+  "nicho": "Pueblos originarios",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "educacion"
+ },
+ {
+  "n": 92,
+  "fuente": "Colegio de Profesores",
+  "nicho": "Hogar, familia y consumo",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "educacion"
+ },
+ {
+  "n": 93,
+  "fuente": "Alison Mandel",
+  "nicho": "Humor y memes",
+  "fecha": "2026-12-11",
+  "canal": "instagram",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 94,
+  "fuente": "Radio Concierto",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-14",
+  "canal": "instagram",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 95,
+  "fuente": "Chilevisión",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "otros"
+ },
+ {
+  "n": 96,
+  "fuente": "TNT Sports Chile",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-10",
+  "canal": "youtube",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 97,
+  "fuente": "24 Horas",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-15",
+  "canal": "youtube",
+  "tema_ia": "medio_ambiente"
+ },
+ {
+  "n": 98,
+  "fuente": "Radio Futuro",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-14",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 99,
+  "fuente": "Diario Financiero",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-14",
+  "canal": "google",
+  "tema_ia": "gobierno_politica"
+ },
+ {
+  "n": 100,
+  "fuente": "Soy Chile (red regional)",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "economia"
+ },
+ {
+  "n": 101,
+  "fuente": "En Cancha",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 102,
+  "fuente": "Radio Kurruf",
+  "nicho": "Pueblos originarios",
+  "fecha": "2026-12-14",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 103,
+  "fuente": "Bolavip Chile",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-12",
+  "canal": "rss",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 104,
+  "fuente": "La Tribuna Los Ángeles",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-16",
+  "canal": "google",
+  "tema_ia": "salud"
+ },
+ {
+  "n": 105,
+  "fuente": "Universidad de Chile",
+  "nicho": "Jóvenes y cultura urbana",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "educacion"
+ },
+ {
+  "n": 106,
+  "fuente": "G5noticias",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-12",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 107,
+  "fuente": "ESPN Chile",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-12",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 108,
+  "fuente": "Redgol",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 109,
+  "fuente": "El Desconcierto",
+  "nicho": "Izquierda digital",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 110,
+  "fuente": "El Dínamo",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "educacion"
+ },
+ {
+  "n": 111,
+  "fuente": "La Rata",
+  "nicho": "Jóvenes y cultura urbana",
+  "fecha": "2026-12-16",
+  "canal": "instagram",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 112,
+  "fuente": "Radio Cooperativa Regiones",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-12",
+  "canal": "google",
+  "tema_ia": "internacional"
+ },
+ {
+  "n": 113,
+  "fuente": "Resumen Chile",
+  "nicho": "Izquierda digital",
+  "fecha": "2026-12-16",
+  "canal": "google",
+  "tema_ia": "energia_mineria"
+ },
+ {
+  "n": 114,
+  "fuente": "Stefan Kramer",
+  "nicho": "Humor y memes",
+  "fecha": "2026-12-11",
+  "canal": "youtube",
+  "tema_ia": "gobierno_politica"
+ },
+ {
+  "n": 115,
+  "fuente": "Vlado Mirosevic",
+  "nicho": "Izquierda digital",
+  "fecha": "2026-12-15",
+  "canal": "instagram",
+  "tema_ia": "trabajo_pensiones"
+ },
+ {
+  "n": 116,
+  "fuente": "ESPN Chile",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 117,
+  "fuente": "Radio El Conquistador",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-13",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 118,
+  "fuente": "FECH",
+  "nicho": "Jóvenes y cultura urbana",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "educacion"
+ },
+ {
+  "n": 119,
+  "fuente": "Obispado de Rancagua",
+  "nicho": "Comunidades de fe",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "religion"
+ },
+ {
+  "n": 120,
+  "fuente": "Página 7",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-11",
+  "canal": "instagram",
+  "tema_ia": "animales"
+ },
+ {
+  "n": 121,
+  "fuente": "Dr. Ricardo Soto",
+  "nicho": "Salud y bienestar",
+  "fecha": "2026-12-15",
+  "canal": "instagram",
+  "tema_ia": "salud"
+ },
+ {
+  "n": 122,
+  "fuente": "ESPN Chile",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 123,
+  "fuente": "Andrés Tapia Mingo",
+  "nicho": "Salud y bienestar",
+  "fecha": "2026-12-12",
+  "canal": "instagram",
+  "tema_ia": "salud"
+ },
+ {
+  "n": 124,
+  "fuente": "ADN Radio",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 125,
+  "fuente": "Radio Kurruf",
+  "nicho": "Pueblos originarios",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "otros"
+ },
+ {
+  "n": 126,
+  "fuente": "Partido de la Gente",
+  "nicho": "Derecha digital",
+  "fecha": "2026-12-15",
+  "canal": "youtube",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 127,
+  "fuente": "Soy Chile (red regional)",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-16",
+  "canal": "google",
+  "tema_ia": "vivienda_ciudad"
+ },
+ {
+  "n": 128,
+  "fuente": "Página 7",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-14",
+  "canal": "google",
+  "tema_ia": "seguridad"
+ },
+ {
+  "n": 129,
+  "fuente": "24 Horas",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "internacional"
+ },
+ {
+  "n": 130,
+  "fuente": "Paralelo 33 (Rodrigo Prenafeta)",
+  "nicho": "Jóvenes y cultura urbana",
+  "fecha": "2026-12-12",
+  "canal": "youtube",
+  "tema_ia": "gobierno_politica"
+ },
+ {
+  "n": 131,
+  "fuente": "Conferencia Episcopal de Chile",
+  "nicho": "Comunidades de fe",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "religion"
+ },
+ {
+  "n": 132,
+  "fuente": "Meganoticias",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "probidad_justicia"
+ },
+ {
+  "n": 133,
+  "fuente": "Radio Universidad de Chile",
+  "nicho": "Izquierda digital",
+  "fecha": "2026-12-13",
+  "canal": "google",
+  "tema_ia": "internacional"
+ },
+ {
+  "n": 134,
+  "fuente": "Caritas Chile",
+  "nicho": "Comunidades de fe",
+  "fecha": "2026-12-12",
+  "canal": "google",
+  "tema_ia": "religion"
+ },
+ {
+  "n": 135,
+  "fuente": "El Divisadero",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-14",
+  "canal": "google",
+  "tema_ia": "genero_derechos"
+ },
+ {
+  "n": 136,
+  "fuente": "Colegio de Profesores",
+  "nicho": "Hogar, familia y consumo",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "educacion"
+ },
+ {
+  "n": 137,
+  "fuente": "Corporación Miles",
+  "nicho": "Salud y bienestar",
+  "fecha": "2026-12-16",
+  "canal": "instagram",
+  "tema_ia": "genero_derechos"
+ },
+ {
+  "n": 138,
+  "fuente": "El Desconcierto",
+  "nicho": "Izquierda digital",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "otros"
+ },
+ {
+  "n": 139,
+  "fuente": "El Morrocotudo",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-13",
+  "canal": "google",
+  "tema_ia": "otros"
+ },
+ {
+  "n": 140,
+  "fuente": "Mestizos Magazine",
+  "nicho": "Mascotas y animales",
+  "fecha": "2026-12-11",
+  "canal": "instagram",
+  "tema_ia": "animales"
+ },
+ {
+  "n": 141,
+  "fuente": "Mongabay Latam",
+  "nicho": "Ambientalismo",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "medio_ambiente"
+ },
+ {
+  "n": 142,
+  "fuente": "ESPN Chile",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-14",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 143,
+  "fuente": "Diego Schalper",
+  "nicho": "Derecha digital",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "gobierno_politica"
+ },
+ {
+  "n": 144,
+  "fuente": "Pauta",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-16",
+  "canal": "instagram",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 145,
+  "fuente": "UNICEF Chile",
+  "nicho": "Hogar, familia y consumo",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "internacional"
+ },
+ {
+  "n": 146,
+  "fuente": "Radio Futuro",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-16",
+  "canal": "google",
+  "tema_ia": "gobierno_politica"
+ },
+ {
+  "n": 147,
+  "fuente": "En Cancha",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-12",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 148,
+  "fuente": "Chilevisión",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 149,
+  "fuente": "Dale Albo",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 150,
+  "fuente": "Mestizos Magazine",
+  "nicho": "Mascotas y animales",
+  "fecha": "2026-12-14",
+  "canal": "rss",
+  "tema_ia": "animales"
+ },
+ {
+  "n": 151,
+  "fuente": "Evópoli",
+  "nicho": "Derecha digital",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "genero_derechos"
+ },
+ {
+  "n": 152,
+  "fuente": "Radio Cooperativa Regiones",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-12",
+  "canal": "google",
+  "tema_ia": "economia"
+ },
+ {
+  "n": 153,
+  "fuente": "Rodrigo Villegas",
+  "nicho": "Humor y memes",
+  "fecha": "2026-12-12",
+  "canal": "instagram",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 154,
+  "fuente": "Pauta",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-12",
+  "canal": "google",
+  "tema_ia": "salud"
+ },
+ {
+  "n": 155,
+  "fuente": "Netflix Latinoamérica",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "otros"
+ },
+ {
+  "n": 156,
+  "fuente": "Mestizos Magazine",
+  "nicho": "Mascotas y animales",
+  "fecha": "2026-12-11",
+  "canal": "instagram",
+  "tema_ia": "animales"
+ },
+ {
+  "n": 157,
+  "fuente": "TrendTIC",
+  "nicho": "Tecnología y gaming",
+  "fecha": "2026-12-16",
+  "canal": "google",
+  "tema_ia": "tecnologia"
+ },
+ {
+  "n": 158,
+  "fuente": "Radio Futuro",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-16",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 159,
+  "fuente": "Valparamemes",
+  "nicho": "Humor y memes",
+  "fecha": "2026-12-13",
+  "canal": "instagram",
+  "tema_ia": "otros"
+ },
+ {
+  "n": 160,
+  "fuente": "El PUClítico",
+  "nicho": "Jóvenes y cultura urbana",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "genero_derechos"
+ },
+ {
+  "n": 161,
+  "fuente": "TrendTIC",
+  "nicho": "Tecnología y gaming",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "tecnologia"
+ },
+ {
+  "n": 162,
+  "fuente": "La Cuarta",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 163,
+  "fuente": "ADN Radio",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "medio_ambiente"
+ },
+ {
+  "n": 164,
+  "fuente": "Diario Concepción",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 165,
+  "fuente": "Radio El Conquistador",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-12",
+  "canal": "google",
+  "tema_ia": "tecnologia"
+ },
+ {
+  "n": 166,
+  "fuente": "Pauta",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-11",
+  "canal": "instagram",
+  "tema_ia": "trabajo_pensiones"
+ },
+ {
+  "n": 167,
+  "fuente": "Salesianos Chile",
+  "nicho": "Comunidades de fe",
+  "fecha": "2026-12-11",
+  "canal": "youtube",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 168,
+  "fuente": "Canal 13",
+  "nicho": "Farándula y entretenimiento",
+  "fecha": "2026-12-15",
+  "canal": "youtube",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 169,
+  "fuente": "Diario Financiero",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-16",
+  "canal": "instagram",
+  "tema_ia": "economia"
+ },
+ {
+  "n": 170,
+  "fuente": "Acción Educar",
+  "nicho": "Hogar, familia y consumo",
+  "fecha": "2026-12-15",
+  "canal": "instagram",
+  "tema_ia": "educacion"
+ },
+ {
+  "n": 171,
+  "fuente": "Universidad de O'Higgins",
+  "nicho": "Jóvenes y cultura urbana",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "educacion"
+ },
+ {
+  "n": 172,
+  "fuente": "Página 7",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "salud"
+ },
+ {
+  "n": 173,
+  "fuente": "Meganoticias",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-14",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 174,
+  "fuente": "Radio Madero Iquique",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-11",
+  "canal": "youtube",
+  "tema_ia": "gobierno_politica"
+ },
+ {
+  "n": 175,
+  "fuente": "TNT Sports Chile",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-14",
+  "canal": "youtube",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 176,
+  "fuente": "TNT Sports Chile",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-10",
+  "canal": "youtube",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 177,
+  "fuente": "ESPN Chile",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 178,
+  "fuente": "Radio Polar Punta Arenas",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "energia_mineria"
+ },
+ {
+  "n": 179,
+  "fuente": "Tu Deporte Radio (TDR Conce)",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-11",
+  "canal": "youtube",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 180,
+  "fuente": "La Cuarta",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-13",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 181,
+  "fuente": "Radio Kurruf",
+  "nicho": "Pueblos originarios",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "gobierno_politica"
+ },
+ {
+  "n": 182,
+  "fuente": "TNT Sports Chile",
+  "nicho": "Fútbol y deportes",
+  "fecha": "2026-12-16",
+  "canal": "youtube",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 183,
+  "fuente": "Coyhaique Posting",
+  "nicho": "Humor y memes",
+  "fecha": "2026-12-14",
+  "canal": "instagram",
+  "tema_ia": "otros"
+ },
+ {
+  "n": 184,
+  "fuente": "Radio Bío-Bío",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-12",
+  "canal": "google",
+  "tema_ia": "salud"
+ },
+ {
+  "n": 185,
+  "fuente": "Meganoticias",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-12",
+  "canal": "google",
+  "tema_ia": "salud"
+ },
+ {
+  "n": 186,
+  "fuente": "Obispado de Temuco",
+  "nicho": "Comunidades de fe",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "religion"
+ },
+ {
+  "n": 187,
+  "fuente": "Mestizos Magazine",
+  "nicho": "Mascotas y animales",
+  "fecha": "2026-12-13",
+  "canal": "rss",
+  "tema_ia": "animales"
+ },
+ {
+  "n": 188,
+  "fuente": "G5noticias",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "tecnologia"
+ },
+ {
+  "n": 189,
+  "fuente": "Antofagasta TV",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-15",
+  "canal": "youtube",
+  "tema_ia": "gobierno_politica"
+ },
+ {
+  "n": 190,
+  "fuente": "ITV Patagonia",
+  "nicho": "Regiones y mundo rural",
+  "fecha": "2026-12-14",
+  "canal": "google",
+  "tema_ia": "educacion"
+ },
+ {
+  "n": 191,
+  "fuente": "Colegio Médico",
+  "nicho": "Salud y bienestar",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "salud"
+ },
+ {
+  "n": 192,
+  "fuente": "Odecu (consumidores)",
+  "nicho": "Hogar, familia y consumo",
+  "fecha": "2026-12-15",
+  "canal": "instagram",
+  "tema_ia": "tecnologia"
+ },
+ {
+  "n": 193,
+  "fuente": "Revista Electricidad",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-11",
+  "canal": "google",
+  "tema_ia": "energia_mineria"
+ },
+ {
+  "n": 194,
+  "fuente": "FayerWayer",
+  "nicho": "Tecnología y gaming",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 195,
+  "fuente": "Página 7",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-13",
+  "canal": "google",
+  "tema_ia": "otros"
+ },
+ {
+  "n": 196,
+  "fuente": "Diócesis de Linares",
+  "nicho": "Comunidades de fe",
+  "fecha": "2026-12-10",
+  "canal": "instagram",
+  "tema_ia": "religion"
+ },
+ {
+  "n": 197,
+  "fuente": "Radio Agricultura",
+  "nicho": "Derecha digital",
+  "fecha": "2026-12-15",
+  "canal": "google",
+  "tema_ia": "deporte_espectaculos"
+ },
+ {
+  "n": 198,
+  "fuente": "Pauta",
+  "nicho": "Finanzas y emprendimiento",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "internacional"
+ },
+ {
+  "n": 199,
+  "fuente": "Universidad de Chile",
+  "nicho": "Jóvenes y cultura urbana",
+  "fecha": "2026-12-10",
+  "canal": "google",
+  "tema_ia": "genero_derechos"
+ },
+ {
+  "n": 200,
+  "fuente": "T13",
+  "nicho": "Medios generales",
+  "fecha": "2026-12-12",
+  "canal": "google",
+  "tema_ia": "trabajo_pensiones"
+ }
+]
