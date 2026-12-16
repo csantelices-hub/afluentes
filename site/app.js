@@ -299,7 +299,7 @@
         </div>
         ${tablaActores(t.actores)}
         ${grafSerie(t.id)}
-        <details class="analisis"><summary>Peso del tema en los 15 nichos</summary><div class="barras" style="margin-top:10px">${nichosOrden.map(([n, v]) => `<span>${esc(nNicho(n))}</span><span class="b" style="width:${(100 * v) / max}%;background:${color(n)}"></span><span>${pct(v)}</span>`).join("")}</div></details>
+        <details class="analisis"><summary>Peso del tema en los ${Object.keys(S.datos.nichos_info).length} nichos</summary><div class="barras" style="margin-top:10px">${nichosOrden.map(([n, v]) => `<span>${esc(nNicho(n))}</span><span class="b" style="width:${(100 * v) / max}%;background:${color(n)}"></span><span>${pct(v)}</span>`).join("")}</div></details>
       </div>` : ""}`;
     $("agenda").querySelectorAll("tr[data-t]").forEach((tr) => {
       const ir = () => { S.tema = tr.dataset.t; pintarAgenda(); };

@@ -272,6 +272,9 @@ def articulos_recientes(dias: int, hasta: dt.date | None = None) -> list[dict]:
     """Todos los titulares guardados de los últimos `dias` días, sin duplicados ni ruido."""
     hasta = hasta or hoy()
     tiendas = sitios_tienda()
+    # Cada publicación toma el nicho que su fuente tiene HOY en la configuración (si la fuente se movió de
+    # nicho, sus publicaciones antiguas no quedan en el nicho viejo).
+    actual = {f["nombre"]: (nid, f.get("secundario")) for nid, n in nichos().items() for f in n.get("fuentes") or []}
     vistos, salida = set(), []
     for i in range(dias):
         dia = hasta - dt.timedelta(days=i)
@@ -283,6 +286,8 @@ def articulos_recientes(dias: int, hasta: dt.date | None = None) -> list[dict]:
             if claves & vistos:
                 continue
             vistos |= claves
+            if a["fuente"] in actual:
+                a["nicho"], a["secundario"] = actual[a["fuente"]]
             salida.append(a)
     return salida
 

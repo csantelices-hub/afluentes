@@ -24,7 +24,7 @@ jobs:
       max-parallel: 5
       matrix:
         nicho: [ambientalismo, futbol, farandula, humor, finanzas, hogar, salud, mascotas, jovenes, regiones,
-                pueblos, tecnologia, fe, derecha, izquierda]
+                pueblos, tecnologia, fe, derecha, izquierda, medios]
     env:
       AFLUENTES_DATOS: ${{ github.workspace }}/hist
     steps:

@@ -7,7 +7,7 @@ COLORES = {
     "ambientalismo": "#2E7D32", "futbol": "#0B7A75", "farandula": "#C2337A", "humor": "#D9600F",
     "finanzas": "#8E44AD", "hogar": "#1D5FD1", "salud": "#C0392B", "mascotas": "#B9770E",
     "jovenes": "#E0457B", "regiones": "#B38600", "pueblos": "#6D4C41", "tecnologia": "#7A4FD6",
-    "fe": "#5D6D7E", "derecha": "#1F3A93", "izquierda": "#A93226",
+    "fe": "#5D6D7E", "derecha": "#1F3A93", "izquierda": "#A93226", "medios": "#455A64",
 }
 
 
