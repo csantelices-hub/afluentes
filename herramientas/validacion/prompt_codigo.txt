@@ -1,0 +1,2299 @@
+Actúa como auditor técnico y metodológico de un observatorio de medios. Abajo están la configuración y el código Python que calculan todo lo que muestra el tablero, y el HTML del tablero, que incluye la sección «Cómo se mide» con la metodología explicada al lector. Tu trabajo es encontrar errores, no aprobar.
+
+Contexto en una línea: cada día se recogen publicaciones de ~566 fuentes chilenas en 15 nichos; una IA les asigna tema; se calculan agenda por nicho, inclinación derecha/izquierda, narrativas, una matriz de cruce de nichos y búsquedas en Google Trends, actores y una minuta escrita por IA. No se incluye la lista de fuentes (config/nichos.yaml) ni la recolección.
+
+BUSCA Y REPORTA, cada hallazgo con archivo, función o línea, y gravedad (alta, media, baja):
+1. Errores de cálculo o de lógica: divisiones, promedios o porcentajes mal hechos; comparaciones entre semanas que no son comparables; casos borde (cero publicaciones, un solo nicho, datos faltantes) que den resultados engañosos.
+2. Diferencias entre lo que dice «Cómo se mide» y lo que hace el código.
+3. Umbrales y parámetros arbitrarios o incoherentes entre sí (en config/ajustes.yaml y en el código), y cuáles cambiarían las conclusiones si se movieran un poco.
+4. Definiciones de temas, marcos o actores ambiguas, superpuestas o con palabras clave que captan cosas que no corresponden.
+5. Problemas en los prompts que se envían a la IA (en agenda.py, marcos.py y lectura.py): instrucciones que inducen sesgo, que permiten inventar, o que no piden lo necesario.
+6. Riesgos de privacidad: algo que pueda publicar datos de personas comunes o de la cuenta propia de la organización.
+7. Lo que el tablero muestra con más seguridad de la que el método permite.
+Al final: los 5 cambios que más mejorarían la confiabilidad, en orden.
+No inventes: si algo depende de un archivo que no está aquí, dilo.
+
+
+===== ARCHIVO: site/index.html =====
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Afluentes · Sigue al Chungungo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="top" aria-label="Secciones">
+  <div class="in">
+    <span class="marca">Afluentes</span>
+    <div class="navscroll">
+      <a class="navlink" href="#lectura">Minuta</a>
+      <a class="navlink" href="#agenda">Agenda</a>
+      <a class="navlink" href="#actores">Actores</a>
+      <a class="navlink" href="#matriz">Narrativas</a>
+      <a class="navlink" href="#detalle">Detalle</a>
+      <a class="navlink" href="#temas">Temas fijos</a>
+      <a class="navlink" href="#nichos">Nichos</a>
+      <a class="navlink" href="#cuenta">Nuestra cuenta</a>
+      <a class="navlink" href="#metodologia">Cómo se mide</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <header class="cab" id="resumen">
+    <div style="display:flex;flex-direction:column;gap:6px">
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+        <h1>Afluentes</h1>
+        <span class="etiqueta" id="fase">Fase 1 · medios, búsquedas e Instagram</span>
+      </div>
+      <p class="muted" style="margin:0">Qué narrativas salen de su nicho y llegan a más personas en Chile</p>
+    </div>
+    <div class="controles">
+      <label class="campo">Semana <select id="semana" aria-label="Semana"></select></label>
+      <label class="campo">Territorio <select id="territorio" aria-label="Territorio"><option value="">Todo Chile</option></select></label>
+      <button type="button" class="btn prim" id="imprimir">Descargar lectura (PDF)</button>
+      <button type="button" class="btn sec" id="csv">Descargar datos (CSV)</button>
+      <button type="button" class="btn sec" id="copiar">Copiar enlace</button>
+    </div>
+  </header>
+
+  <div id="avisos"></div>
+  <div class="kpis" id="kpis"></div>
+
+  <section class="card lectura" id="lectura"></section>
+  <section class="card" id="agenda"></section>
+  <section class="card" id="actores"></section>
+  <section class="card" id="matriz"></section>
+  <section class="card" id="narrativas"></section>
+  <section class="card foco" id="detalle"></section>
+  <section class="card" id="brechas"></section>
+  <section class="card" id="temas"></section>
+  <section class="card" id="nichos"></section>
+  <section class="card" id="cuenta"></section>
+
+  <section class="card" id="metodologia">
+    <h2>Cómo se mide</h2>
+    <div class="metodo">
+      <p><strong>Narrativa:</strong> un grupo de titulares sobre una misma noticia o debate. El sistema primero asigna a cada publicación su tema de agenda y luego junta los titulares parecidos de la última semana dentro de cada tema, para que no se mezclen noticias distintas que comparten palabras. Después la IA revisa cada grupo: saca los titulares que no calzan y descarta los grupos que son una mezcla sin una noticia común. Se muestran como máximo 3 por tema (2 del tema «otros» y 1 de deporte y espectáculos).</p>
+      <p><strong>Trascender:</strong> una narrativa trasciende cuando aparece en al menos <span class="js-minn">5</span> nichos y además, en la última semana, las búsquedas en Google Chile del término llegan a <span class="js-minb">3</span> veces su nivel habitual. Un nicho cuenta como alcanzado si al menos 2 de sus fuentes publicaron la narrativa (3 en derecha e izquierda, que tienen más fuentes).</p>
+      <p><strong>Nichos y canastas:</strong> cada nicho se mide con una lista de medios, organizaciones y sitios públicos que representan su conversación. Un nicho cuenta solo si al menos 2 fuentes distintas de su canasta mencionan la narrativa, y al menos el 6 % de sus fuentes activas (15 % en derecha e izquierda, cuyos medios publican de todo).</p>
+      <p><strong>Temas de agenda:</strong> cada publicación se asigna a un tema fijo (seguridad, economía, medio ambiente, etc.). El peso de un tema en un nicho es qué parte de lo que publicó ese nicho en la semana trata de ese tema. La inclinación compara ese peso entre derecha e izquierda digital: −1 es solo izquierda, +1 solo derecha. Habla de agenda, no de posturas.</p>
+      <p><strong>Actores:</strong> personas públicas (autoridades y figuras políticas) e instituciones nombradas en los titulares, según una lista revisable. Se cuenta en cuántas publicaciones aparecen y de qué lado. Nunca personas comunes, y una organización no cuenta cuando es ella misma la que publica.</p>
+      <p><strong>Intensidad y confianza:</strong> en esta fase, la intensidad es la cobertura (cuántos titulares). Desde la Fase 2 se suma la interacción en X. La confianza depende de cuántas fuentes distintas mencionaron la narrativa.</p>
+      <p><strong>Búsquedas:</strong> para cada narrativa la IA propone 1 o 2 palabras que la gente escribiría en Google, y se consulta Google Trends para ese término por separado. Se compara el día de más búsquedas de la última semana con su nivel habitual (la mediana de las 8 semanas anteriores): «×5» quiere decir que se buscó 5 veces más que lo normal. Google Trends no entrega cantidades exactas, solo comparaciones; cuando un término tiene muy pocas búsquedas aparece como «pocas búsquedas».</p>
+      <p><strong>Instagram:</strong> se leen las cuentas públicas de empresa o creador de las canastas, con la API oficial de Meta. Solo conteos agregados: nunca quién comentó o dio "me gusta".</p>
+      <p><strong>Privacidad:</strong> solo datos agregados y fuentes públicas. Afluentes nunca identifica ni sigue a personas comunes.</p>
+    </div>
+    <details class="analisis" id="salud"></details>
+    <details class="analisis" id="usoia"></details>
+  </section>
+
+  <footer>
+    <span>Datos agregados, sin identificar personas. Fuentes: medios y sitios chilenos (vía Google Noticias, RSS y GDELT), YouTube, Instagram y Google Trends. Actualizado: <strong id="actualizado">—</strong></span>
+    <a href="#metodologia">Cómo se mide</a>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
+
+===== ARCHIVO: config/ajustes.yaml =====
+# Ajustes generales de Afluentes.
+
+pais: CL
+idioma: es-419
+
+# Cuántos días mira cada actualización para detectar narrativas.
+ventana_dias: 7
+
+# Un nicho cuenta como alcanzado solo si el tema aparece en al menos
+# este número de fuentes distintas de ese nicho (evita que una fuente
+# dudosa infle el cruce).
+min_fuentes_por_nicho: 2
+# Con canastas grandes, 2 fuentes es muy fácil: también se exige esta proporción
+# de las fuentes del nicho que publicaron en la semana (0.06 = 6 %, o sea 3 de 50).
+min_proporcion_nicho: 0.06
+# Los medios políticos publican de todo: con 2 o 3 fuentes, casi cualquier noticia
+# "llegaba" a la derecha y a la izquierda. En esos nichos se exige el 15 %
+# de sus fuentes activas (unas 3 de 20 o 5 de 30).
+proporcion_por_nicho:
+  derecha: 0.15
+  izquierda: 0.15
+
+# Umbrales del cuadrante "Trascendió".
+# - Un nicho cuenta como alcanzado por una narrativa si al menos 2 de sus fuentes la publicaron
+#   (3 en derecha e izquierda, que tienen más fuentes). La agenda y los temas fijos usan los
+#   mínimos proporcionales de arriba, porque juntan muchas más publicaciones.
+# - Búsquedas: cuántas veces el pico de la última semana supera el nivel habitual del término
+#   (mediana de las 8 semanas anteriores). Se consulta cada término por separado.
+trasciende:
+  min_nichos: 5
+  min_busquedas: 3
+  max_busquedas: 20
+narrativa_minimo_nicho: 2
+narrativa_minimo_por_nicho: {derecha: 3, izquierda: 3}
+
+# Nivel de confianza según cuántas fuentes distintas mencionaron la narrativa.
+confianza:
+  alta: 40
+  media: 15
+
+# Cuántas narrativas se muestran y se consultan en Google Trends.
+max_narrativas: 12
+# Narrativas: se revisan 8 de más (la IA descarta las que son mezclas) y hay un máximo por tema de agenda.
+narrativas_extra: 8
+narrativas_tope: 3
+narrativas_tope_tema: {otros: 2, deporte_espectaculos: 1, tecnologia: 1, animales: 1}
+# Qué tan parecidos deben ser dos titulares para ir a la misma narrativa
+# (distancia coseno: más alto = grupos más grandes y más mezclados).
+umbral_agrupacion: 0.7
+
+# Modelo de IA para clasificar marcos y escribir la lectura semanal.
+# Se usa solo si existe el secreto ANTHROPIC_API_KEY.
+modelo_ia: claude-haiku-5-5
+
+# Estadísticas internas de @siguealchungungo (alcance, seguidores por edad y género,
+# rendimiento de cada publicación). En false no se leen ni se publican, porque el
+# repositorio y el dashboard son públicos. Se ven igual en el panel de Instagram.
+cuenta_propia: false
+
+# Versión de la API de Meta (Instagram). Meta mantiene cada versión unos 2 años.
+version_graph: v23.0
+
+# Límites de recolección por corrida (para no chocar con los límites de cada servicio).
+google_por_consulta: 6          # dominios por consulta a Google Noticias
+# Tiendas online: no se leen por su sitio web, porque Google devuelve sus fichas de productos
+# («Bomba de agua F150...») como si fueran noticias. Se siguen leyendo por YouTube o Instagram si los tienen.
+sitios_tienda:
+  - lider.cl
+  - jumbo.cl
+  - unimarc.cl
+  - tottus.cl
+  - falabella.com
+  - paris.cl
+  - sodimac.cl
+  - easy.cl
+  - santaisabel.cl
+  - lapolar.cl
+  - mercadolibre.cl
+  - cruzverde.cl
+  - farmaciasahumada.cl
+  - salcobrand.cl
+  - superzoo.cl
+  - wom.cl
+  - entel.cl
+  - movistar.cl
+  - claro.cl
+  - cajalosandes.cl
+  - racional.cl
+  - tenpo.cl
+
+instagram_activo: true
+instagram_consultas_por_corrida: 80   # Meta deja ~90 por hora a esta cuenta; dos corridas al día (diario + instagram.yml)
+dias_guardados: 120             # días de publicaciones que se guardan en data/
+# Segunda pasada: junta grupos que son la misma noticia contada con otras palabras.
+umbral_fusion: 0.85
+
+# Temas de agenda (config/agenda.yaml): con clave de Claude se clasifican con IA,
+# en lotes. Tope por corrida para cuidar los créditos (150 x 80 = 12.000 publicaciones;
+# los primeros días pone al día lo ya guardado, después se clasifica solo lo nuevo, unas 3.000 al día).
+agenda_lote_ia: 80
+agenda_max_lotes_ia: 150
+
+# Aviso en el dashboard si el uso de IA del mes pasa este número de tokens (entrada + salida).
+# Referencia: una corrida normal usa del orden de cientos de miles. El costo exacto se ve en la Consola de Claude.
+aviso_tokens_mes: 30000000
+
+===== ARCHIVO: config/agenda.yaml =====
+# Temas de agenda: categorías fijas para comparar de qué habla cada nicho.
+#
+# Cada publicación se asigna a un solo tema (el que más coincide). Con la
+# clave de la API de Claude se clasifica con IA; sin ella, por estas
+# palabras (se buscan como palabras o frases completas, sin tildes ni
+# mayúsculas). Si nada coincide, queda en "otros".
+#
+# Se pueden agregar palabras o temas; cambiar los `id` corta la serie histórica.
+
+temas:
+  - id: seguridad
+    nombre: Seguridad y delincuencia
+    palabras: [delincuencia, delito, delitos, crimen, crimen organizado, homicidio, homicidios, asesinato, balacera, baleado,
+               narcotrafico, narco, portonazo, encerrona, robo, robos, asalto, secuestro, extorsion, carabineros, carabinero,
+               pdi, carcel, carceles, gendarmeria, tren de aragua, seguridad publica, estado de excepcion, detenido, detenidos]
+  - id: economia
+    nombre: Economía y costo de vida
+    palabras: [inflacion, ipc, costo de la vida, precios, alza de precios, sueldo minimo, salario minimo, desempleo, empleo,
+               cesantia, impuestos, tributaria, reforma tributaria, crecimiento economico, pib, imacec, banco central, tasa de interes,
+               dolar, bencina, combustibles, endeudamiento, deudores, presupuesto, gasto fiscal, recaudacion, inversion]
+  - id: medio_ambiente
+    nombre: Medio ambiente y clima
+    palabras: [medio ambiente, medioambiental, ambiental, cambio climatico, crisis climatica, sequia, escasez hidrica, agua potable,
+               incendio forestal, incendios forestales, contaminacion, glaciar, glaciares, humedal, humedales, zona de sacrificio,
+               reciclaje, residuos, basura, emisiones, biodiversidad, conservacion, area protegida, parque nacional, evaluacion ambiental,
+               seia, servicio de evaluacion ambiental, sma, ola de calor, calor extremo, marea roja, salmoneras, plasticos, ley de glaciares, lena, smog]
+  - id: energia_mineria
+    nombre: Energía y minería
+    palabras: [litio, cobre, mineria, minera, mineras, codelco, sqm, enami, hidrogeno verde, energia, energetico, electricidad,
+               tarifa electrica, cuentas de la luz, termoelectrica, carbon, descarbonizacion, solar, eolico, eolica, gas, petroleo,
+               transmision electrica, royalty]
+  - id: salud
+    nombre: Salud
+    palabras: [salud, fonasa, isapre, isapres, hospital, hospitales, listas de espera, vacuna, vacunacion, virus, influenza,
+               pandemia, salud mental, medicos, cesfam, ges, auge, cancer, tuberculosis, farmacos, medicamentos, licencias medicas]
+  - id: educacion
+    nombre: Educación
+    palabras: [educacion, colegio, colegios, liceo, liceos, escuela, escuelas, profesores, docentes, universidad, universidades,
+               paes, cae, gratuidad, mineduc, slep, matricula, estudiantes, apoderados, clases, jardin infantil, junji]
+  - id: trabajo_pensiones
+    nombre: Trabajo y pensiones
+    palabras: [pensiones, pension, afp, pgu, reforma previsional, jubilacion, jubilados, sindicato, sindicatos, huelga, paro,
+               40 horas, trabajadores, trabajadoras, despidos, despido, codigo del trabajo, teletrabajo, cut]
+  - id: vivienda_ciudad
+    nombre: Vivienda, ciudad y transporte
+    palabras: [vivienda, viviendas, campamento, campamentos, arriendo, arriendos, subsidio habitacional, minvu, deficit habitacional,
+               transporte publico, metro, micro, micros, red movilidad, transantiago, transito, autopista, ciclovia, urbanismo,
+               plan regulador, toma de terreno, tomas de terreno, damnificados, reconstruccion]
+  - id: migracion
+    nombre: Migración
+    palabras: [migracion, migrante, migrantes, inmigrante, inmigrantes, inmigracion, expulsion, expulsiones, frontera, fronteras,
+               paso no habilitado, irregulares, regularizacion, refugiados, extranjeros]
+  - id: gobierno_politica
+    nombre: Gobierno y política
+    palabras: [gobierno, presidente, presidenta, la moneda, ministro, ministra, gabinete, subsecretario, congreso, senado, camara de diputados,
+               diputado, diputada, diputados, senador, senadora, senadores, partidos, partido republicano, partido socialista, partido comunista, frente amplio, elecciones, eleccion, encuesta, cadem,
+               aprobacion presidencial, acusacion constitucional, constitucion, alcalde, alcaldesa, gobernador, gobernadora, municipio,
+               oposicion, oficialismo, republicanos, kast]
+  - id: probidad_justicia
+    nombre: Probidad y justicia
+    palabras: [corrupcion, fraude, cohecho, lavado de activos, fiscalia, fiscal, formalizado, formalizacion, formalizan, querella,
+               tribunal, tribunales, corte suprema, corte de apelaciones, juicio, condena, condenado, sumario, contraloria, investigacion penal,
+               malversacion, caso audios, caso convenios, licencias falsas]
+  - id: genero_derechos
+    nombre: Género, diversidad y derechos humanos
+    palabras: [mujeres, genero, feminismo, feminista, femicidio, violencia de genero, aborto, lgbt, lgbtiq, diversidad sexual,
+               identidad de genero, trans, derechos humanos, sitio de memoria, detenidos desaparecidos, dictadura, inclusion, discapacidad]
+  - id: pueblos_indigenas
+    nombre: Pueblos indígenas
+    palabras: [mapuche, indigena, indigenas, pueblos originarios, pueblo originario, conadi, macrozona sur, comunidad indigena,
+               comunidades indigenas, rapa nui, aymara, lickanantay, atacameno, diaguita, kawesqar, selknam, ley indigena,
+               consulta indigena, tierras indigenas]
+  - id: internacional
+    nombre: Internacional
+    palabras: [estados unidos, ee uu, eeuu, trump, argentina, milei, peru, bolivia, venezuela, maduro, china, rusia, ucrania,
+               israel, gaza, palestina, iran, onu, union europea, brasil, lula, mexico, otan, guerra]
+  - id: deporte_espectaculos
+    nombre: Deporte y espectáculos
+    palabras: [futbol, colo colo, colocolo, la u, universidad de chile, universidad catolica, la roja, seleccion chilena,
+               copa chile, campeonato, libertadores, gol, goles, tenis, festival, concierto, conciertos, teleserie, reality, farandula,
+               pelicula, serie, estreno, cantante, show]
+  - id: tecnologia
+    nombre: Tecnología y ciencia
+    palabras: [inteligencia artificial, ia, chatgpt, ciberseguridad, ciberataque, hackeo, internet, redes sociales, tiktok,
+               aplicacion, app, datos personales, ciencia, cientificos, investigacion cientifica, astronomia, observatorio, 5g]
+  - id: animales
+    nombre: Animales y mascotas
+    palabras: [mascota, mascotas, perro, perros, gato, gatos, perrito, gatito, tenencia responsable, maltrato animal, adopcion
+               de mascotas, fauna, rescate animal, veterinario, veterinaria, zoologico]
+  - id: religion
+    nombre: Religión y fe
+    palabras: [iglesia, papa, papa leon, obispo, obispos, arzobispo, sacerdote, evangelico, evangelicos, pastor, comunidades de fe, misa,
+               te deum, catolico, catolicos, religioso, religiosa]
+
+===== ARCHIVO: config/actores.yaml =====
+# Actores: de quién se habla en lo publicado (no quién publica).
+#
+# Se cuentan solo personas públicas (autoridades, figuras políticas) e
+# instituciones. Nunca personas comunes. Cada actor se reconoce por su nombre
+# y sus `alias` (palabras o frases completas, sin tildes ni mayúsculas).
+# Un apellido solo se usa como alias cuando no se confunde con otra cosa.
+#
+# Las personas se anotan por nombre, sin cargo: los cargos cambian y las
+# menciones siguen siendo de la misma persona. Agregar o corregir aquí.
+
+actores:
+  # --- Personas públicas ---
+  - {nombre: José Antonio Kast, tipo: persona, alias: [jose antonio kast, presidente kast, kast]}
+  - {nombre: Felipe Kast, tipo: persona, alias: [felipe kast]}
+  - {nombre: Gabriel Boric, tipo: persona, alias: [gabriel boric, boric]}
+  - {nombre: Michelle Bachelet, tipo: persona, alias: [michelle bachelet, bachelet]}
+  - {nombre: Evelyn Matthei, tipo: persona, alias: [evelyn matthei, matthei]}
+  - {nombre: Jeannette Jara, tipo: persona, alias: [jeannette jara]}
+  - {nombre: Johannes Kaiser, tipo: persona, alias: [johannes kaiser]}
+  - {nombre: Axel Kaiser, tipo: persona, alias: [axel kaiser]}
+  - {nombre: Franco Parisi, tipo: persona, alias: [franco parisi, parisi]}
+  - {nombre: Claudio Alvarado, tipo: persona, alias: [claudio alvarado]}
+  - {nombre: Gonzalo Arenas, tipo: persona, alias: [gonzalo arenas]}
+  - {nombre: Guillermo Rolando, tipo: persona, alias: [guillermo rolando]}
+  - {nombre: Iván Poduje, tipo: persona, alias: [ivan poduje, poduje]}
+  - {nombre: Trinidad Steinert, tipo: persona, alias: [trinidad steinert, steinert]}
+  - {nombre: Francisco Pérez Mackenna, tipo: persona, alias: [francisco perez mackenna, perez mackenna]}
+  - {nombre: Jorge Quiroz, tipo: persona, alias: [jorge quiroz]}
+  - {nombre: Carolina Tohá, tipo: persona, alias: [carolina toha, toha]}
+  - {nombre: Camila Vallejo, tipo: persona, alias: [camila vallejo]}
+  - {nombre: Tomás Vodanovic, tipo: persona, alias: [tomas vodanovic, vodanovic]}
+  - {nombre: Mario Desbordes, tipo: persona, alias: [mario desbordes, desbordes]}
+  - {nombre: Claudio Orrego, tipo: persona, alias: [claudio orrego]}
+  - {nombre: Papa León XIV, tipo: persona, alias: [papa leon, leon xiv]}
+
+  # --- Gobierno ---
+  - {nombre: Gobierno / La Moneda, tipo: gobierno, alias: [gobierno, la moneda, el ejecutivo, palacio de gobierno]}
+  - {nombre: Ministerio del Interior, tipo: gobierno, alias: [ministerio del interior, ministro del interior, ministra del interior]}
+  - {nombre: Ministerio de Hacienda, tipo: gobierno, alias: [hacienda, ministro de hacienda, ministra de hacienda]}
+  - {nombre: Ministerio de Seguridad Pública, tipo: gobierno, alias: [ministerio de seguridad, ministra de seguridad, ministro de seguridad]}
+  - {nombre: Ministerio del Medio Ambiente, tipo: gobierno, alias: [ministerio del medio ambiente, ministra del medio ambiente, ministro del medio ambiente]}
+  - {nombre: Ministerio de Minería, tipo: gobierno, alias: [ministerio de mineria, ministro de mineria, ministra de mineria]}
+  - {nombre: Ministerio de Energía, tipo: gobierno, alias: [ministerio de energia, ministro de energia, ministra de energia]}
+  - {nombre: Ministerio de Vivienda, tipo: gobierno, alias: [minvu, ministerio de vivienda, ministro de vivienda, ministra de vivienda]}
+  - {nombre: Ministerio de Salud, tipo: gobierno, alias: [minsal, ministerio de salud, ministro de salud, ministra de salud]}
+  - {nombre: Ministerio de Educación, tipo: gobierno, alias: [mineduc, ministerio de educacion, ministro de educacion, ministra de educacion]}
+  - {nombre: Ministerio del Trabajo, tipo: gobierno, alias: [ministerio del trabajo, ministro del trabajo, ministra del trabajo]}
+  - {nombre: Ministerio de Obras Públicas, tipo: gobierno, alias: [mop, ministerio de obras publicas, ministro de obras publicas, ministra de obras publicas]}
+  - {nombre: Ministerio de Agricultura, tipo: gobierno, alias: [ministerio de agricultura, ministro de agricultura, ministra de agricultura]}
+  - {nombre: Cancillería, tipo: gobierno, alias: [cancilleria, canciller]}
+  - {nombre: Vocería de Gobierno (Segegob), tipo: gobierno, alias: [segegob, vocero de gobierno, vocera de gobierno]}
+  - {nombre: Gobiernos regionales y delegaciones, tipo: gobierno, alias: [gobernador regional, gobernadora regional, delegado presidencial, delegada presidencial, gore]}
+  - {nombre: Municipalidades, tipo: gobierno, alias: [municipalidad, municipio, alcalde, alcaldesa, concejo municipal]}
+
+  # --- Congreso y justicia ---
+  - {nombre: Congreso, tipo: congreso_justicia, alias: [congreso, parlamento, parlamentarios]}
+  - {nombre: Senado, tipo: congreso_justicia, alias: [senado, senador, senadora, senadores]}
+  - {nombre: Cámara de Diputados, tipo: congreso_justicia, alias: [camara de diputados, diputado, diputada, diputados, diputadas]}
+  - {nombre: Fiscalía, tipo: congreso_justicia, alias: [fiscalia, ministerio publico, fiscal nacional]}
+  - {nombre: Corte Suprema, tipo: congreso_justicia, alias: [corte suprema, suprema]}
+  - {nombre: Tribunal Constitucional, tipo: congreso_justicia, alias: [tribunal constitucional]}
+  - {nombre: Contraloría, tipo: congreso_justicia, alias: [contraloria, contralora, contralor]}
+  - {nombre: Tribunales ambientales, tipo: congreso_justicia, alias: [tribunal ambiental, tribunales ambientales]}
+
+  # --- Servicios públicos y reguladores ---
+  - {nombre: Superintendencia del Medio Ambiente (SMA), tipo: servicio, alias: [sma, superintendencia del medio ambiente]}
+  - {nombre: Servicio de Evaluación Ambiental (SEA), tipo: servicio, alias: [servicio de evaluacion ambiental, seia]}
+  - {nombre: Dirección General de Aguas (DGA), tipo: servicio, alias: [dga, direccion general de aguas]}
+  - {nombre: Conaf, tipo: servicio, alias: [conaf]}
+  - {nombre: SAG, tipo: servicio, alias: [sag, servicio agricola y ganadero]}
+  - {nombre: Sernapesca, tipo: servicio, alias: [sernapesca]}
+  - {nombre: Sernageomin, tipo: servicio, alias: [sernageomin]}
+  - {nombre: Banco Central, tipo: servicio, alias: [banco central]}
+  - {nombre: Carabineros, tipo: servicio, alias: [carabineros, carabinero]}
+  - {nombre: PDI, tipo: servicio, alias: [pdi, policia de investigaciones]}
+  - {nombre: Gendarmería, tipo: servicio, alias: [gendarmeria]}
+  - {nombre: Fuerzas Armadas, tipo: servicio, alias: [fuerzas armadas, ejercito, armada, fuerza aerea]}
+  - {nombre: INDH, tipo: servicio, alias: [indh, instituto nacional de derechos humanos]}
+  - {nombre: Servel, tipo: servicio, alias: [servel]}
+  - {nombre: Senapred, tipo: servicio, alias: [senapred]}
+
+  # --- Partidos y coaliciones ---
+  - {nombre: Partido Republicano, tipo: partido, alias: [partido republicano, republicanos]}
+  - {nombre: UDI, tipo: partido, alias: [udi]}
+  - {nombre: Renovación Nacional, tipo: partido, alias: [renovacion nacional, rn]}
+  - {nombre: Evópoli, tipo: partido, alias: [evopoli]}
+  - {nombre: Partido Nacional Libertario, tipo: partido, alias: [partido nacional libertario, libertarios, pnl]}
+  - {nombre: Partido Social Cristiano, tipo: partido, alias: [partido social cristiano, psc]}
+  - {nombre: Chile Vamos, tipo: partido, alias: [chile vamos]}
+  - {nombre: Demócratas, tipo: partido, alias: [democratas]}
+  - {nombre: Amarillos, tipo: partido, alias: [amarillos por chile, amarillos]}
+  - {nombre: Partido de la Gente, tipo: partido, alias: [partido de la gente, pdg]}
+  - {nombre: Democracia Cristiana, tipo: partido, alias: [democracia cristiana]}
+  - {nombre: PPD, tipo: partido, alias: [ppd, partido por la democracia]}
+  - {nombre: Partido Socialista, tipo: partido, alias: [partido socialista, socialistas]}
+  - {nombre: Partido Comunista, tipo: partido, alias: [partido comunista, comunistas]}
+  - {nombre: Frente Amplio, tipo: partido, alias: [frente amplio]}
+  - {nombre: Partido Liberal, tipo: partido, alias: [partido liberal]}
+  - {nombre: Partido Radical, tipo: partido, alias: [partido radical]}
+  - {nombre: Oposición / oficialismo, tipo: partido, alias: [oposicion, oficialismo]}
+
+  # --- Empresas ---
+  - {nombre: Codelco, tipo: empresa, alias: [codelco]}
+  - {nombre: SQM, tipo: empresa, alias: [sqm]}
+  - {nombre: Anglo American, tipo: empresa, alias: [anglo american, los bronces]}
+  - {nombre: Albemarle, tipo: empresa, alias: [albemarle]}
+  - {nombre: BHP / Escondida, tipo: empresa, alias: [bhp, minera escondida]}
+  - {nombre: Antofagasta Minerals, tipo: empresa, alias: [antofagasta minerals, los pelambres]}
+  - {nombre: Enap, tipo: empresa, alias: [enap]}
+  - {nombre: Enel, tipo: empresa, alias: [enel]}
+  - {nombre: Colbún, tipo: empresa, alias: [colbun]}
+  - {nombre: AES Andes, tipo: empresa, alias: [aes andes, aes gener]}
+  - {nombre: Aguas Andinas, tipo: empresa, alias: [aguas andinas]}
+  - {nombre: Esval, tipo: empresa, alias: [esval]}
+  - {nombre: Essbio, tipo: empresa, alias: [essbio]}
+  - {nombre: Arauco, tipo: empresa, alias: [arauco celulosa, celulosa arauco]}
+  - {nombre: CMPC, tipo: empresa, alias: [cmpc]}
+  - {nombre: Salmoneras, tipo: empresa, alias: [salmonera, salmoneras, salmonicultura, industria salmonera]}
+  - {nombre: Latam, tipo: empresa, alias: [latam airlines]}
+
+  # --- Organizaciones ---
+  - {nombre: CUT, tipo: organizacion, alias: [cut, central unitaria de trabajadores]}
+  - {nombre: Colegio de Profesores, tipo: organizacion, alias: [colegio de profesores]}
+  - {nombre: Colegio Médico, tipo: organizacion, alias: [colegio medico]}
+  - {nombre: CPC, tipo: organizacion, alias: [cpc, confederacion de la produccion y del comercio]}
+  - {nombre: Sofofa, tipo: organizacion, alias: [sofofa]}
+  - {nombre: Greenpeace, tipo: organizacion, alias: [greenpeace]}
+  - {nombre: FIMA, tipo: organizacion, alias: [fima]}
+  - {nombre: Fundación Terram, tipo: organizacion, alias: [terram]}
+  - {nombre: Modatima, tipo: organizacion, alias: [modatima]}
+  - {nombre: Comunidades y vecinos, tipo: organizacion, alias: [vecinos, comunidades, pobladores]}
+  - {nombre: ONU, tipo: organizacion, alias: [onu, naciones unidas]}
+
+===== ARCHIVO: config/marcos.yaml =====
+# Marcos narrativos: la forma en que se cuenta un tema.
+# La IA usa la definición; las palabras clave se usan solo si no hay clave de API.
+
+marcos:
+  - id: economia
+    nombre: Economía
+    definicion: Costos, precios, cuentas, empleo o efectos en el bolsillo.
+    palabras: [precio, precios, cuenta, cuentas, costo, alza, empleo, bolsillo, tarifa, sueldo]
+  - id: salud
+    nombre: Salud
+    definicion: Efectos en el cuerpo, enfermedades o bienestar.
+    palabras: [salud, enfermos, hospital, enfermedad, respiratorio, médico, intoxicación]
+  - id: identidad
+    nombre: Identidad local
+    definicion: Orgullo o pertenencia a un lugar, comunidad o territorio.
+    palabras: [vecinos, comunidad, territorio, nuestro, pueblo, localidad, comuna]
+  - id: seguridad
+    nombre: Seguridad
+    definicion: Riesgo, amenaza, emergencia o alerta.
+    palabras: [alerta, emergencia, riesgo, evacuación, amenaza, peligro, racionamiento]
+  - id: humano
+    nombre: Interés humano
+    definicion: Historias de personas o animales concretos afectados.
+    palabras: [historia, familia, rescate, rescatan, testimonio, vecina, niño, niña]
+  - id: humor
+    nombre: Humor
+    definicion: Meme, ironía o chiste sobre el tema.
+    palabras: [meme, memes, viral, chiste, humor]
+  - id: soluciones
+    nombre: Soluciones
+    definicion: Buenas noticias, logros, iniciativas o alternativas.
+    palabras: [logra, logran, iniciativa, proyecto, recupera, solución, innovación]
+
+===== ARCHIVO: config/temas_fijos.yaml =====
+# Temas que Afluentes sigue siempre, aunque esa semana nadie hable de ellos.
+# `busqueda` es el término que se consulta en Google Trends.
+# `palabras` sirven para encontrar el tema en los titulares.
+
+temas:
+  - id: agua
+    nombre: Agua y sequía
+    busqueda: sequía
+    palabras: [sequía, megasequía, APR, camión aljibe, agua potable, racionamiento, código de aguas]
+  - id: incendios
+    nombre: Incendios forestales
+    busqueda: incendio forestal
+    palabras: [incendio, incendios, brigadistas, Conaf, forestal, quemas]
+  - id: calor
+    nombre: Calor extremo
+    busqueda: ola de calor
+    palabras: [ola de calor, calor extremo, temperaturas, cambio climático]
+  - id: aire
+    nombre: Aire y leña
+    busqueda: leña
+    palabras: [leña, preemergencia, calidad del aire, humo, contaminación atmosférica]
+  - id: sacrificio
+    nombre: Zonas de sacrificio
+    busqueda: zona de sacrificio
+    palabras: [zona de sacrificio, Quintero, Puchuncaví, intoxicación, termoeléctrica]
+  - id: litio
+    nombre: Litio y minería
+    busqueda: litio
+    palabras: [litio, salar, relaves, minería, minera]
+  - id: mar
+    nombre: Mar y salmonicultura
+    busqueda: salmoneras
+    palabras: [salmonera, salmoneras, marea roja, pesca artesanal, ley de pesca]
+  - id: basura
+    nombre: Basura y reciclaje
+    busqueda: reciclaje
+    palabras: [reciclaje, Ley REP, microbasural, basural, plásticos]
+
+===== ARCHIVO: afluentes/main.py =====
+"""Corrida diaria completa: recolectar → narrativas → marcos → búsquedas → métricas → lectura → sitio.
+
+Uso:
+    python -m afluentes.main            # corrida diaria normal
+    python -m afluentes.main --sin-red  # recalcula con los datos ya guardados (sin recolectar ni Trends)
+    python -m afluentes.main --lectura  # fuerza a reescribir la lectura de la semana
+"""
+from __future__ import annotations
+
+import argparse
+
+from . import actores, agenda, construir_sitio, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, tendencias
+from .comun import DATOS, ajustes, articulos_recientes, guardar_uso, hoy, leer_json, log, temas_fijos
+
+
+def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> dict:
+    cfg = ajustes()
+    fecha = fecha or hoy()
+    estado_ig = {"activo": False}
+    if con_red:
+        recolectar_medios.recolectar()
+        estado_ig = instagram.correr()
+    estado_fuentes = leer_json(DATOS / "estado" / "fuentes.json", {})
+
+    # Primero el tema de agenda de cada publicación: las narrativas se buscan dentro de cada tema.
+    arts = articulos_recientes(cfg["ventana_dias"], fecha)
+    previos = articulos_recientes(cfg["ventana_dias"], fecha.fromordinal(fecha.toordinal() - cfg["ventana_dias"]))
+    agenda.clasificar(arts + previos)
+
+    todas = marcos.fusionar(narrativas.detectar(fecha, arts, previos))
+    # Se revisan algunas de más: la IA descarta las que son mezclas sin una noticia común.
+    candidatas = narrativas.candidatas(todas, cfg["max_narrativas"] + cfg.get("narrativas_extra", 8),
+                                       cfg.get("narrativas_tope_tema"), cfg.get("narrativas_tope", 3))
+    uso = marcos.clasificar(candidatas)
+    top = [n for n in candidatas if not n.get("descartar")]
+    top.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
+    top = top[: cfg["max_narrativas"]]
+
+    terminos = [n["busqueda"] for n in top if n.get("busqueda")] + [t["busqueda"] for t in temas_fijos()]
+    if con_red:
+        trends = tendencias.consultar(terminos, solos={n["busqueda"] for n in top if n.get("busqueda")})
+    else:
+        trends = leer_json(DATOS / "tendencias" / "ultimo.json", {"terminos": {}})["terminos"]
+    estado_trends = leer_json(DATOS / "estado" / "tendencias.json", {}) if con_red else {}
+
+    minimos = metricas.minimos_por_nicho(arts, cfg)
+    min_narr = {n: (cfg.get("narrativa_minimo_por_nicho") or {}).get(n, cfg.get("narrativa_minimo_nicho", 2)) for n in minimos}
+    narr = metricas.calcular_narrativas(top, trends, cfg, min_narr)
+    for r in narr:
+        r["tema"] = agenda.tema_de(r["_arts"])
+        r["actores"] = actores.resumen(r["_arts"], 5)["total"]
+    total_fuentes = sum(1 for _ in recolectar_medios.todas_las_fuentes())
+    previo = leer_json(DATOS / "historial" / f"{fecha.fromordinal(fecha.toordinal() - 7).isoformat()}.json", {})
+
+    datos = {
+        "fecha": fecha.isoformat(),
+        "narrativas": narr,
+        "temas_fijos": metricas.calcular_temas(trends, cfg, fecha, minimos),
+        "nichos": metricas.calcular_nichos(narr, arts, estado_fuentes),
+        "brechas": metricas.brechas(narr),
+        "fuentes_puente": metricas.fuentes_puente(narr, cfg),
+        "cuenta_propia": (metricas.cuenta_propia(leer_json(DATOS / "instagram" / "propia.json"), narr)
+                          if cfg.get("cuenta_propia", False) else None),
+        "salud_fuentes": recolectar_medios.silenciosas(7),
+        "agenda": agenda.calcular(arts, previos, minimos),
+    }
+    datos["agenda"]["series"] = agenda.series(fecha)
+    datos["actores"] = actores.semana(arts, previos)
+    datos["kpis"] = {
+        # Grupos con al menos 5 fuentes distintas (antes se contaban todos los grupos de 3 o más, y con la
+        # agrupación por tema esa cifra dejó de ser comparable: la versión 2 no se compara con la 1).
+        "narrativas": sum(1 for n in todas if len({a["fuente"] for a in n["articulos"]}) >= 5),
+        "narrativas_def": 2,
+        "narrativas_previas": (previo.get("kpis") or {}).get("narrativas")
+        if (previo.get("kpis") or {}).get("narrativas_def") == 2 else None,
+        "trascendieron": sum(1 for r in narr if r["cuadrante"] == "trascendio"),
+        "nuevas_creciendo": sum(1 for r in narr if r["nueva"] and r["n_nichos"] >= 2),
+        "nichos": len(datos["nichos"]),
+        "fuentes": total_fuentes,
+        "fuentes_activas": len({a["fuente"] for a in arts}),
+        "titulares": len(arts),
+        "minimos_nicho": minimos,
+    }
+    datos["avisos"] = construir_sitio.avisos(estado_fuentes, estado_trends, uso, len(arts), total_fuentes, estado_ig)
+    if datos["agenda"]["por_ia"] < 50:
+        datos["avisos"].append({"tipo": "agenda", "texto": f"Los temas de agenda se asignaron por palabras clave: "
+                                f"{datos['agenda']['otros_pct']:.0f} % de las publicaciones quedó en «otros». Con la clave de Claude baja mucho."})
+    datos["lectura"] = lectura.escribir(datos, forzar=forzar_lectura)
+    datos["uso_ia"] = guardar_uso(fecha.isoformat())
+    limite = cfg.get("aviso_tokens_mes")
+    if limite and datos["uso_ia"]["mes_entrada"] + datos["uso_ia"]["mes_salida"] > limite:
+        datos["avisos"].append({"tipo": "gasto", "texto": f"El uso de IA de este mes superó el límite de aviso "
+                                f"({limite:,} tokens). Revisar el gasto en la Consola de Claude.".replace(",", ".")})
+    salida = construir_sitio.construir(datos)
+    log.info("Listo: %s narrativas (%s trascendieron)", len(narr), datos["kpis"]["trascendieron"])
+    return salida
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--sin-red", action="store_true")
+    ap.add_argument("--lectura", action="store_true")
+    a = ap.parse_args()
+    correr(con_red=not a.sin_red, forzar_lectura=a.lectura)
+
+===== ARCHIVO: afluentes/comun.py =====
+"""Utilidades compartidas: rutas, lectura de configuración y archivos de datos."""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import logging
+import os
+import re
+import unicodedata
+from pathlib import Path
+
+import threading
+import time
+
+import requests
+import yaml
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
+
+RAIZ = Path(__file__).resolve().parent.parent
+CONFIG = RAIZ / "config"
+# Se pueden cambiar para pruebas (por ejemplo, con datos de ejemplo en /tmp).
+DATOS = Path(os.environ.get("AFLUENTES_DATOS", RAIZ / "data"))
+SITIO = Path(os.environ.get("AFLUENTES_SITIO", RAIZ / "site"))
+
+logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+log = logging.getLogger("afluentes")
+
+
+def leer_yaml(nombre: str) -> dict:
+    with open(CONFIG / nombre, encoding="utf-8") as f:
+        return yaml.safe_load(f)
+
+
+def ajustes() -> dict:
+    return leer_yaml("ajustes.yaml")
+
+
+def nichos() -> dict:
+    return leer_yaml("nichos.yaml")["nichos"]
+
+
+def temas_fijos() -> list[dict]:
+    return leer_yaml("temas_fijos.yaml")["temas"]
+
+
+def marcos() -> list[dict]:
+    return leer_yaml("marcos.yaml")["marcos"]
+
+
+def hoy() -> dt.date:
+    return dt.datetime.now(dt.timezone.utc).date()
+
+
+def escribir_json(ruta: Path, datos) -> None:
+    """Escribe en un archivo temporal y lo reemplaza de una vez: si la corrida se corta a mitad,
+    el archivo anterior queda intacto en vez de quedar a medio escribir."""
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    tmp = ruta.with_name(ruta.name + ".tmp")
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(datos, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, ruta)
+
+
+# ---------- red ----------
+_hilo = threading.local()
+
+
+def sesion() -> requests.Session:
+    """Una sesión HTTP por hilo, con conexiones reutilizadas y reintentos ante fallas pasajeras
+    (cortes de conexión y errores 500/502/503/504). Los 429 (demasiadas consultas) no se reintentan
+    aquí: cada recolector decide cuánto esperar."""
+    s = getattr(_hilo, "s", None)
+    if s is None:
+        s = requests.Session()
+        reintentos = Retry(total=3, connect=3, read=2, status=2, backoff_factor=1.5,
+                           status_forcelist=(500, 502, 503, 504), allowed_methods=("GET", "HEAD"),
+                           respect_retry_after_header=True, raise_on_status=False)
+        adaptador = HTTPAdapter(max_retries=reintentos, pool_connections=16, pool_maxsize=16)
+        s.mount("https://", adaptador)
+        s.mount("http://", adaptador)
+        _hilo.s = s
+    return s
+
+
+def espera_429(r: requests.Response, intento: int) -> float:
+    """Segundos a esperar tras un 429: lo que pida el servidor (Retry-After) o 20 s, 60 s, 120 s."""
+    try:
+        return min(float(r.headers.get("Retry-After", "")), 180.0)
+    except ValueError:
+        return (20.0, 60.0, 120.0)[min(intento, 2)]
+
+
+def leer_json(ruta: Path, defecto=None):
+    if not ruta.exists():
+        return defecto
+    with open(ruta, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def anexar_jsonl(ruta: Path, filas: list[dict]) -> None:
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    with open(ruta, "a", encoding="utf-8") as f:
+        for fila in filas:
+            f.write(json.dumps(fila, ensure_ascii=False) + "\n")
+
+
+def leer_jsonl(ruta: Path) -> list[dict]:
+    if not ruta.exists():
+        return []
+    with open(ruta, encoding="utf-8") as f:
+        return [json.loads(l) for l in f if l.strip()]
+
+
+_MEDIDA = re.compile(r"\b\d+([.,]\d+)?(cm|mm|mts?|kg|grs?|lts?|ml|cc|gb|tb|mah)\b|\b\d+([.,]\d+)?\s?x\s?\d+([.,]\d+)?\s?(cm|mm|m|mts)?\b|\d+([.,]\d+)?/\d+\"", re.I)
+_CODIGO = re.compile(r"\b(?=[A-Z0-9-]*\d{3,})(?=[A-Z0-9-]*[A-Z]{2,})[A-Z0-9-]{6,}\b")
+_BASURA = re.compile(r"\.pdf\b|^b[uú]squeda:|results? with digital objects|\bpage \d+ of \d+|todos los derechos reservados|"
+                     r"^untitled$|iniciar sesi[oó]n|^cerrar$|^suscr[ií]bete$|^suscribirse$|compra online|^edici[oó]n impresa$|"
+                     # avisos de empleo y concursos (no son opinión)
+                     r"^se (busca|necesita|requiere)n? |proceso de (selecci[oó]n|admisi[oó]n)|^oferta(s)? (de )?(empleo|trabajo)|"
+                     r"llamado a concurso|^concurso p[uú]blico", re.I)
+_CANALES_WEB = ("google", "rss", "gdelt", "sitio")
+# Episodios de programas y guías de transmisión: se repiten con la fecha y no son narrativas
+_DIA = r"(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo|monday|tuesday|wednesday|thursday|friday|saturday|sunday)"
+_MES = r"(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)"
+_PROGRAMA = re.compile(rf"\b{_DIA},?\s+\d{{1,2}}\s+(de\s+)?{_MES}(\s+(de\s+)?\d{{4}})?\.?\s*$|"
+                       rf"[-–|]\s*{_DIA}?\s*\d{{1,2}}\s+de\s+{_MES}(\s+(de\s+)?\d{{4}})?\.?\s*$|"
+                       r"\b\d{2}-\d{2}-\d{4}\b|^(d[oó]nde|c[oó]mo) ver\b|\bhor[oó]scopo\b|resultados? (del )?(kino|loto)\b", re.I)
+
+
+def _sin_sufijo(titulo: str, fuente: str = "", dominio: str = "") -> str:
+    """Quita el « - Nombre del medio» que Google Noticias agrega al final, solo si ese final es el medio."""
+    partes = re.split(r"\s+[-–|]\s+", titulo.strip())
+    if len(partes) < 2:
+        return titulo.strip().lstrip("-–| ").strip()
+    ref = set(normalizar(fuente + " " + dominio.split("/")[0].replace(".", " ")).split()) - {"cl", "com", "www", "de", "la", "el"}
+    compacto = re.sub(r"[^a-z0-9]", "", normalizar(fuente + dominio.split("/")[0]))
+
+    def es_medio(x: str) -> bool:
+        c = re.sub(r"[^a-z0-9]", "", normalizar(x))
+        return bool(set(normalizar(x).replace(".", " ").split()) & ref) or (len(c) >= 4 and (c in compacto or compacto in c))
+
+    while len(partes) > 1 and (not partes[-1] or es_medio(partes[-1])):
+        partes.pop()
+    return " - ".join(partes).strip().lstrip("-–| ").strip()
+
+
+def es_ruido(a: dict) -> str | None:
+    """Motivo si el «titular» no es una noticia (ficha de producto, menú, portada de sección, PDF), o None."""
+    titulo = (a.get("titulo") or "").strip()
+    if _PROGRAMA.search(titulo):
+        return "programa"
+    if a.get("canal") not in _CANALES_WEB:
+        return None
+    if titulo[:1] in "-–|":  # Google no encontró titular: solo queda el nombre del sitio
+        return "vacío"
+    base = _sin_sufijo(titulo, a.get("fuente", ""), a.get("dominio") or "")
+    if not base:
+        return "vacío"
+    ref = set(normalizar(a.get("fuente", "") + " " + (a.get("dominio") or "").replace(".", " ")).split())
+    if set(normalizar(base).split()) <= ref | {"de", "del", "la", "el", "los", "las", "y"}:
+        return "vacío"  # el «titular» es el nombre de la fuente
+    if _BASURA.search(base):
+        return "no es noticia"
+    if _MEDIDA.search(base) or _CODIGO.search(base):
+        return "producto"
+    if len([w for w in base.split() if any(c.isalnum() for c in w)]) < 4:
+        return "corto"
+    partes = [x for x in re.split(r"\s+[-–|]\s+", base) if x]
+    if len(partes) >= 2 and len(partes[0].split()) == 1:
+        return "no es noticia"  # título de página («Vancouver - Revista ... - Universidad»), no un titular
+    return None
+
+
+def sitios_tienda() -> set[str]:
+    return set(ajustes().get("sitios_tienda") or [])
+
+
+def articulos_recientes(dias: int, hasta: dt.date | None = None) -> list[dict]:
+    """Todos los titulares guardados de los últimos `dias` días, sin duplicados ni ruido."""
+    hasta = hasta or hoy()
+    tiendas = sitios_tienda()
+    vistos, salida = set(), []
+    for i in range(dias):
+        dia = hasta - dt.timedelta(days=i)
+        for a in leer_jsonl(DATOS / "articulos" / f"{dia.isoformat()}.jsonl"):
+            if es_ruido(a) or (a.get("canal") in _CANALES_WEB and a.get("dominio") in tiendas):
+                continue
+            clave = a.get("enlace") or (a["fuente"], a["titulo"])
+            if clave in vistos:
+                continue
+            vistos.add(clave)
+            salida.append(a)
+    return salida
+
+
+def normalizar(texto: str) -> str:
+    """Minúsculas y sin tildes, para comparar palabras."""
+    texto = unicodedata.normalize("NFKD", texto.lower())
+    return "".join(c for c in texto if not unicodedata.combining(c))
+
+
+def contiene(texto: str, palabras: list[str]) -> bool:
+    t = " " + re.sub(r"[^a-z0-9ñ ]", " ", normalizar(texto)) + " "
+    return any(f" {normalizar(p)} " in t for p in palabras)
+
+
+# ---------------- uso de la API de Claude ----------------
+
+USO_IA: dict[str, dict[str, int]] = {}
+
+
+def registrar_uso(tarea: str, respuesta) -> None:
+    """Suma los tokens de una llamada a Claude (para el registro de gasto de la corrida)."""
+    u = getattr(respuesta, "usage", None)
+    d = USO_IA.setdefault(tarea, {"llamadas": 0, "entrada": 0, "salida": 0})
+    d["llamadas"] += 1
+    d["entrada"] += int(getattr(u, "input_tokens", 0) or 0)
+    d["salida"] += int(getattr(u, "output_tokens", 0) or 0)
+
+
+def guardar_uso(fecha: str) -> dict:
+    """Agrega la corrida a data/estado/uso_ia.json (últimas 90) y devuelve el resumen para el dashboard."""
+    ruta = DATOS / "estado" / "uso_ia.json"
+    hist = leer_json(ruta, {"corridas": []})
+    corrida = {"fecha": fecha, "por_tarea": dict(USO_IA),
+               "entrada": sum(d["entrada"] for d in USO_IA.values()), "salida": sum(d["salida"] for d in USO_IA.values()),
+               "llamadas": sum(d["llamadas"] for d in USO_IA.values())}
+    hist["corridas"] = (hist.get("corridas", []) + [corrida])[-90:]
+    escribir_json(ruta, hist)
+    mes = fecha[:7]
+    del_mes = [c for c in hist["corridas"] if c["fecha"].startswith(mes)]
+    return {"corrida": corrida, "mes": mes, "mes_entrada": sum(c["entrada"] for c in del_mes),
+            "mes_salida": sum(c["salida"] for c in del_mes), "mes_llamadas": sum(c["llamadas"] for c in del_mes),
+            "corridas_mes": len(del_mes)}
+
+
+def preguntar_claude(tarea: str, prompt: str, max_tokens: int, cliente=None) -> str:
+    """Llama a Claude sin razonamiento extendido (más barato) y devuelve solo el texto de la respuesta.
+
+    Algunos modelos devuelven primero un bloque de razonamiento: se ignoran los bloques que no son texto.
+    """
+    if cliente is None:
+        import anthropic
+        cliente = anthropic.Anthropic()
+    r = cliente.messages.create(model=ajustes()["modelo_ia"], max_tokens=max_tokens, thinking={"type": "disabled"},
+                                messages=[{"role": "user", "content": prompt}])
+    registrar_uso(tarea, r)
+    return "".join(getattr(b, "text", "") for b in r.content if getattr(b, "type", "") == "text")
+
+===== ARCHIVO: afluentes/agenda.py =====
+"""Temas de agenda: de qué habla cada nicho y cómo se reparte entre derecha e izquierda.
+
+Cada publicación recibe un tema de config/agenda.yaml. Con la clave de la API
+de Claude se clasifica con IA, en lotes y una sola vez por publicación (queda
+guardado en data/agenda/); sin clave, por palabras clave.
+
+Para cada tema se calcula:
+- su peso en cada nicho: qué parte de lo que publicó el nicho en la semana es de ese tema;
+- el cambio respecto de la semana anterior;
+- la inclinación política: si pesa más en la derecha o en la izquierda digital
+  (−1 = solo izquierda, +1 = solo derecha, 0 = igual en ambas);
+- titulares de ejemplo de cada lado, para comparar cómo lo cuenta cada uno.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import os
+import re
+from collections import Counter, defaultdict
+
+from .comun import DATOS, ajustes, preguntar_claude, articulos_recientes, escribir_json, leer_json, leer_yaml, log, normalizar
+
+OTROS = "otros"
+
+
+def temas() -> list[dict]:
+    return leer_yaml("agenda.yaml")["temas"]
+
+
+def nombres() -> dict[str, str]:
+    return {t["id"]: t["nombre"] for t in temas()} | {OTROS: "Otros temas"}
+
+
+_PALABRAS: list[tuple[str, list[str]]] | None = None
+
+
+def por_palabras(titulo: str) -> str:
+    """El tema con más palabras clave presentes en el titular; 'otros' si ninguna."""
+    global _PALABRAS
+    if _PALABRAS is None:
+        _PALABRAS = [(t["id"], [f" {normalizar(p)} " for p in t["palabras"]]) for t in temas()]
+    texto = " " + re.sub(r"[^a-z0-9ñ ]", " ", normalizar(titulo)) + " "
+    mejor, puntos = OTROS, 0
+    for tid, palabras in _PALABRAS:
+        n = sum(1 for p in palabras if p in texto)
+        if n > puntos:
+            mejor, puntos = tid, n
+    return mejor
+
+
+def _clave(a: dict) -> str:
+    return a.get("enlace") or f"{a['fuente']}|{a['titulo']}"
+
+
+def _ruta_cache(fecha: str):
+    return DATOS / "agenda" / f"{fecha}.json"
+
+
+def _con_claude(lote: list[dict]) -> list[str]:
+    ids = {t["id"]: t["nombre"] for t in temas()}
+    lista = "\n".join(f"{i}. {a['titulo'][:200]}" for i, a in enumerate(lote))
+    prompt = ("Clasifica cada titular chileno en UN tema de agenda. Temas: "
+              f"{json.dumps(ids, ensure_ascii=False)}. Usa \"{OTROS}\" si no calza en ninguno.\n\n{lista}\n\n"
+              "Responde solo con un objeto JSON {\"número\": \"id_del_tema\"} para todos los titulares.")
+    texto = preguntar_claude("agenda", prompt, 40 * len(lote) + 100)
+    res = json.loads(texto[texto.find("{"): texto.rfind("}") + 1])
+    validos = set(ids) | {OTROS}
+    return [res.get(str(i)) if res.get(str(i)) in validos else por_palabras(a["titulo"]) for i, a in enumerate(lote)]
+
+
+DEFINICION_PUBLICO = (
+    "Marca cada titular chileno como asunto público (1) o no (0). Asunto público: hechos o debates sobre decisiones, "
+    "políticas, leyes, autoridades, instituciones o servicios públicos; delitos, justicia y seguridad; economía del país, "
+    "empleo, precios y empresas cuando afectan a la gente; conflictos sociales o ambientales; derechos de grupos; "
+    "prevención de desastres y emergencias. No es asunto público: deporte, espectáculos, farándula, cultura y panoramas, "
+    "estilo de vida, salud como consejo personal, recetas, consumo y ofertas, pronóstico del tiempo sin emergencia, "
+    "curiosidades y ciencia de divulgación, efemérides, religión devocional, programación de radio o TV."
+)
+
+
+def clasificar(arts: list[dict], con_ia: bool = True) -> dict:
+    """Pone a.tema y a.tema_por en cada publicación. Devuelve cuántas se clasificaron con IA, caché y palabras."""
+    cfg = ajustes()
+    caches: dict[str, dict] = {}
+    pendientes = []
+    uso = Counter()
+    for a in arts:
+        c = caches.setdefault(a["fecha"], leer_json(_ruta_cache(a["fecha"]), {}))
+        guardado = c.get(_clave(a))
+        if guardado:
+            a["tema"], a["tema_por"] = guardado, "ia"
+            uso["cache"] += 1
+        else:
+            a["tema"], a["tema_por"] = por_palabras(a["titulo"]), "palabras"
+            pendientes.append(a)
+    if con_ia and os.environ.get("ANTHROPIC_API_KEY") and pendientes:
+        tam, maximo = cfg.get("agenda_lote_ia", 80), cfg.get("agenda_max_lotes_ia", 60)
+        pendientes.sort(key=lambda a: a["fecha"], reverse=True)  # primero lo más reciente
+        fallas_seguidas = 0
+        for i in range(0, min(len(pendientes), tam * maximo), tam):
+            lote = pendientes[i:i + tam]
+            temas_lote = None
+            for intento in range(2):  # un JSON mal formado de vez en cuando: se reintenta una vez
+                try:
+                    temas_lote = _con_claude(lote)
+                    break
+                except Exception as exc:
+                    log.warning("Claude no clasificó un lote de agenda (intento %s): %s", intento + 1, exc)
+            if temas_lote is None:
+                fallas_seguidas += 1
+                if fallas_seguidas >= 3:  # algo más serio (créditos, límite): se deja para la próxima corrida
+                    log.warning("Tres lotes seguidos sin clasificar: se detiene la clasificación con IA por hoy.")
+                    break
+                continue
+            fallas_seguidas = 0
+            for a, tema in zip(lote, temas_lote):
+                a["tema"], a["tema_por"] = tema, "ia"
+                caches[a["fecha"]][_clave(a)] = tema
+                uso["ia"] += 1
+        for fecha, c in caches.items():
+            if c:
+                escribir_json(_ruta_cache(fecha), c)
+    uso["palabras"] = sum(1 for a in arts if a["tema_por"] == "palabras")
+    return dict(uso)
+
+
+def _pesos(arts: list[dict]) -> tuple[dict, dict]:
+    """(publicaciones por nicho y tema, total por nicho). Una fuente con nicho secundario suma media publicación a ese nicho."""
+    cuenta, total = defaultdict(Counter), Counter()
+    for a in arts:
+        for nicho, w in ((a["nicho"], 1.0), (a.get("secundario"), 0.5)):
+            if nicho:
+                cuenta[nicho][a.get("tema", OTROS)] += w
+                total[nicho] += w
+    return cuenta, total
+
+
+def _ejemplos(arts: list[dict], nicho: str, tema: str, k: int = 3) -> list[dict]:
+    vistos, salida = set(), []
+    for a in sorted(arts, key=lambda a: a["fecha"], reverse=True):
+        if a["nicho"] == nicho and a.get("tema") == tema and a["fuente"] not in vistos:
+            vistos.add(a["fuente"])
+            salida.append({"titulo": a["titulo"], "enlace": a["enlace"], "fuente": a["fuente"], "fecha": a["fecha"]})
+            if len(salida) == k:
+                break
+    return salida
+
+
+def calcular(arts: list[dict], previos: list[dict], minimos: dict | None = None) -> dict:
+    """Resumen de agenda de la semana para el dashboard."""
+    from . import actores
+    cuenta, total = _pesos(arts)
+    cuenta_p, total_p = _pesos(previos)
+    minimos = minimos or {}
+    actores_tema = actores.por_tema(arts)
+    filas = []
+    for t in temas() + [{"id": OTROS, "nombre": "Otros temas"}]:
+        tid = t["id"]
+        peso = {n: round(100 * cuenta[n][tid] / total[n], 1) for n in total if total[n]}
+        peso_p = {n: round(100 * cuenta_p[n][tid] / total_p[n], 1) for n in total_p if total_p[n]}
+        fuentes_por_nicho = defaultdict(set)
+        for a in arts:
+            if a.get("tema") == tid:
+                fuentes_por_nicho[a["nicho"]].add(a["fuente"])
+        alcanzados = sorted(n for n, fs in fuentes_por_nicho.items() if len(fs) >= minimos.get(n, 2))
+        der, izq = peso.get("derecha", 0), peso.get("izquierda", 0)
+        inclinacion = round((der - izq) / (der + izq), 2) if der + izq >= 1 else None
+        total_tema = sum(1 for a in arts if a.get("tema") == tid)
+        total_tema_p = sum(1 for a in previos if a.get("tema") == tid)
+        filas.append({
+            "id": tid, "nombre": t["nombre"], "publicaciones": total_tema, "publicaciones_previas": total_tema_p,
+            "peso_total": round(100 * total_tema / max(1, len(arts)), 1),
+            "peso_total_previo": round(100 * total_tema_p / max(1, len(previos)), 1) if previos else None,
+            "peso": peso, "peso_previo": peso_p, "nichos": alcanzados, "n_nichos": len(alcanzados),
+            "inclinacion": inclinacion,
+            "ejemplos": {"derecha": _ejemplos(arts, "derecha", tid), "izquierda": _ejemplos(arts, "izquierda", tid),
+                         "ambientalismo": _ejemplos(arts, "ambientalismo", tid, 2)},
+            "actores": actores_tema.get(tid, {}),
+        })
+    filas.sort(key=lambda f: (f["id"] == OTROS, -f["peso_total"]))
+    clasificados_ia = sum(1 for a in arts if a.get("tema_por") == "ia")
+    return {"temas": filas, "por_ia": round(100 * clasificados_ia / max(1, len(arts))),
+            "publicaciones": len(arts), "otros_pct": next((f["peso_total"] for f in filas if f["id"] == OTROS), 0)}
+
+
+def tema_de(arts: list[dict]) -> str:
+    """Tema más frecuente entre las publicaciones de una narrativa (sin contar 'otros' si hay alternativa)."""
+    c = Counter(a.get("tema", OTROS) for a in arts)
+    for tema, _ in c.most_common():
+        if tema != OTROS:
+            return tema
+    return OTROS
+
+
+LADOS = ("derecha", "izquierda", "ambientalismo")
+
+
+def series(hasta: dt.date, semanas: int = 13, minimo: int = 150) -> dict:
+    """Peso semanal de cada tema (total y en derecha, izquierda y ambientalismo) en las últimas `semanas`.
+
+    Las semanas con menos de `minimo` publicaciones quedan vacías (None): sin histórico suficiente
+    el porcentaje no es confiable. Usa la IA solo si la publicación ya fue clasificada antes (caché).
+    """
+    fechas, por_tema = [], defaultdict(lambda: {k: [] for k in ("total",) + LADOS})
+    ids = [t["id"] for t in temas()] + [OTROS]
+    for k in range(semanas - 1, -1, -1):
+        fin = hasta - dt.timedelta(days=7 * k)
+        arts = articulos_recientes(7, fin)
+        clasificar(arts, con_ia=False)
+        fechas.append(fin.isoformat())
+        cuenta, total = _pesos(arts)
+        n_total = len(arts)
+        por_tema_total = Counter(a.get("tema", OTROS) for a in arts)
+        for tid in ids:
+            s = por_tema[tid]
+            s["total"].append(round(100 * por_tema_total[tid] / n_total, 1) if n_total >= minimo else None)
+            for lado in LADOS:
+                ok = total[lado] >= max(20, minimo // 10)
+                s[lado].append(round(100 * cuenta[lado][tid] / total[lado], 1) if ok else None)
+    return {"semanas": fechas, "temas": dict(por_tema)}
+
+===== ARCHIVO: afluentes/narrativas.py =====
+"""Agrupa titulares parecidos en narrativas.
+
+Cada narrativa es un grupo de titulares de la semana que hablan de lo mismo.
+Se usa TF-IDF (qué palabras distinguen a cada titular) y un agrupamiento
+jerárquico por similitud. No usa IA: es barato, rápido y reproducible.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import hashlib
+
+import numpy as np
+from sklearn.cluster import AgglomerativeClustering
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics.pairwise import cosine_similarity
+
+from .comun import ajustes, articulos_recientes, hoy, normalizar
+
+PARADAS = set(normalizar(p) for p in """
+a al algo algun alguna algunas alguno algunos ante antes aqui asi aun aunque bajo bien cada casi como con contra cual cuales
+cuando cuanto de del desde donde dos durante e el ella ellas ellos en entre era eran es esa esas ese eso esos esta estan
+estas este esto estos fue fueron gran ha habia han hasta hay la las le les lo los mas me mi mientras muy nada ni no nos nuestro
+o otra otras otro otros para pero poco por porque que quien quienes se segun ser si sin sobre son su sus tambien tan tanto te
+tiene tienen todo todos tras tu un una unas uno unos usted y ya yo
+dice dijo asegura afirma revela explica anuncia confirma tras nuevo nueva nuevos nuevas hoy ayer manana semana dia dias ano anos
+chile chileno chilena chilenos chilenas pais video fotos foto revisa mira conoce aqui cual como esto asi minuto vivo
+presenta presentan inaugura suspende suspenden celebra lanza lanzan cierra cierran abre abren posterga anuncian
+llega llegan busca buscan pide piden queda quedan sigue siguen deja dejan hace hacen tener puede pueden debe deben
+santiago valparaiso vina concepcion temuco antofagasta arica iquique calama copiapo serena coquimbo rancagua talca chillan
+osorno valdivia puerto montt punta arenas coyhaique region regiones metropolitana biobio araucania maule nuble higgins
+atacama tarapaca magallanes aysen lagos rios comuna comunas ciudad
+lunes martes miercoles jueves viernes sabado domingo enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre
+""".split())
+
+
+def _limpiar(t: str) -> str:
+    return normalizar(t)
+
+
+def _fusionar(grupos: list[list[int]], X, umbral: float) -> list[list[int]]:
+    """Segunda pasada: junta grupos cuyos centros se parecen (la misma noticia contada con otras palabras)."""
+    candidatos = [g for g in grupos if len(g) >= 2]
+    resto = [g for g in grupos if len(g) < 2]
+    if len(candidatos) < 2:
+        return grupos
+    C = np.vstack([np.asarray(X[g].mean(axis=0)).ravel() for g in candidatos])
+    et = AgglomerativeClustering(n_clusters=None, metric="cosine", linkage="average",
+                                 distance_threshold=umbral).fit_predict(C)
+    unidos: dict[int, list[int]] = {}
+    for g, e in zip(candidatos, et):
+        unidos.setdefault(int(e), []).extend(g)
+    return list(unidos.values()) + resto
+
+
+def agrupar(articulos: list[dict], umbral: float = 0.7, min_fuentes: int = 3, fusion: float = 0.75):
+    """Devuelve (narrativas, vectorizador). Cada narrativa trae sus titulares."""
+    if len(articulos) < 5:
+        return [], None
+    textos = [_limpiar(a["titulo"]) for a in articulos]
+    vec = TfidfVectorizer(stop_words=sorted(PARADAS), ngram_range=(1, 2), min_df=2, max_df=0.15,
+                          token_pattern=r"(?u)\b[a-zñ][a-zñ0-9]{2,}\b", sublinear_tf=True)
+    try:
+        X = vec.fit_transform(textos)
+    except ValueError:  # vocabulario vacío
+        return [], None
+    con_texto = np.asarray(X.sum(axis=1)).ravel() > 0
+    idx = np.where(con_texto)[0]
+    if len(idx) < 5:
+        return [], vec
+    modelo = AgglomerativeClustering(n_clusters=None, metric="cosine", linkage="average",
+                                     distance_threshold=umbral)
+    if len(idx) > 2500:  # muchas publicaciones: se reduce a 150 dimensiones para no agotar la memoria
+        from sklearn.decomposition import TruncatedSVD
+        from sklearn.preprocessing import normalize
+        Z = normalize(TruncatedSVD(n_components=150, random_state=0).fit_transform(X[idx])).astype(np.float32)
+    else:
+        Z = X[idx].toarray()
+    etiquetas = modelo.fit_predict(Z)
+    grupos: dict[int, list[int]] = {}
+    for i, e in zip(idx, etiquetas):
+        grupos.setdefault(int(e), []).append(int(i))
+
+    grupos = _fusionar(list(grupos.values()), X, fusion)
+    nombres = np.array(vec.get_feature_names_out())
+    narrativas = []
+    for miembros in grupos:
+        arts = [articulos[i] for i in miembros]
+        if len({a["fuente"] for a in arts}) < min_fuentes:
+            continue
+        centro = np.asarray(X[miembros].mean(axis=0)).ravel()
+        orden = [k for k in centro.argsort()[::-1][:8] if centro[k] > 0]
+        top = [str(nombres[k]) for k in orden]
+        sims = cosine_similarity(X[miembros], centro.reshape(1, -1)).ravel()
+        # El nombre de la narrativa es el titular más central que sea una frase de verdad (6+ palabras,
+        # de un medio o sitio): evita nombrarla con un menú, un hashtag o el nombre de una sección.
+        orden_sim = [miembros[int(k)] for k in sims.argsort()[::-1]]
+        frases = [i for i in orden_sim if articulos[i].get("canal") in ("google", "rss", "gdelt", "sitio")
+                  and len([w for w in articulos[i]["titulo"].split() if any(c.isalnum() for c in w)]) >= 6]
+        central = articulos[(frases or orden_sim)[0]]["titulo"]
+        firma = hashlib.sha1("|".join(sorted(top[:4])).encode()).hexdigest()[:10]
+        narrativas.append({"id": firma, "palabras": top, "central": central, "centro": centro, "articulos": arts, "_vec": vec})
+    narrativas.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
+    return narrativas, vec
+
+
+def semana_anterior(narrativas: list[dict], previos: list[dict], umbral: float = 0.3) -> None:
+    """Agrega a cada narrativa los titulares parecidos de la semana anterior (para la trayectoria).
+
+    Cada narrativa se compara con su propio vectorizador (el de su tema de agenda)."""
+    for n in narrativas:
+        n["articulos_previos"] = []
+    if not previos or not narrativas:
+        return
+    por_vec: dict[int, list[dict]] = {}
+    for n in narrativas:
+        por_vec.setdefault(id(n["_vec"]), []).append(n)
+    for grupo in por_vec.values():
+        vec = grupo[0]["_vec"]
+        tema = grupo[0].get("tema")
+        candidatos = [a for a in previos if tema is None or a.get("tema", "otros") == tema]
+        if not candidatos:
+            continue
+        Xp = vec.transform([_limpiar(a["titulo"]) for a in candidatos])
+        C = np.vstack([n["centro"] for n in grupo])
+        sims = cosine_similarity(Xp, C)
+        for i, fila in enumerate(sims):
+            j = int(fila.argmax())
+            if fila[j] >= umbral:
+                grupo[j]["articulos_previos"].append(candidatos[i])
+
+
+def detectar(hasta: dt.date | None = None, arts: list[dict] | None = None, previos: list[dict] | None = None) -> list[dict]:
+    """Narrativas de la semana.
+
+    Si las publicaciones ya traen su tema de agenda (a["tema"]), se agrupan dentro de cada tema:
+    así una noticia de seguridad no se mezcla con una de deporte que comparte palabras, y cada tema
+    tiene su propio vocabulario (las palabras comunes de un tema, como «carabineros» en seguridad,
+    pesan menos que las que distinguen a cada noticia).
+    """
+    cfg = ajustes()
+    hasta = hasta or hoy()
+    dias = cfg["ventana_dias"]
+    arts = arts if arts is not None else articulos_recientes(dias, hasta)
+    if previos is None:
+        previos = articulos_recientes(dias, hasta - dt.timedelta(days=dias))
+    umbral, fusion = cfg.get("umbral_agrupacion", 0.7), cfg.get("umbral_fusion", 0.75)
+    if not any("tema" in a for a in arts):
+        narrativas, _ = agrupar(arts, umbral=umbral, fusion=fusion)
+    else:
+        grupos: dict[str, list[dict]] = {}
+        for a in arts:
+            grupos.setdefault(a.get("tema", "otros"), []).append(a)
+        narrativas = []
+        for tema, sub in grupos.items():
+            if len(sub) < 15:
+                continue
+            ns, _ = agrupar(sub, umbral=umbral, fusion=fusion)
+            for n in ns:
+                n["tema"] = tema
+                n["id"] = f"{tema[:4]}-{n['id']}"
+            narrativas += ns
+        narrativas.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
+    semana_anterior(narrativas, previos)
+    return narrativas
+
+
+def candidatas(narrativas: list[dict], cuantas: int, topes: dict | None = None, tope: int = 3) -> list[dict]:
+    """Elige las narrativas a revisar, de mayor a menor número de fuentes, con un máximo por tema
+    para que el tema residual («otros») o el deporte no copen la lista."""
+    topes = topes or {}
+    elegidas, por_tema = [], {}
+    for n in narrativas:
+        t = n.get("tema")
+        if por_tema.get(t, 0) >= topes.get(t, tope):
+            continue
+        por_tema[t] = por_tema.get(t, 0) + 1
+        elegidas.append(n)
+        if len(elegidas) >= cuantas:
+            break
+    return elegidas
+
+===== ARCHIVO: afluentes/marcos.py =====
+"""Pone nombre, término de búsqueda y marco a cada narrativa, y la depura.
+
+Si hay clave de la API de Claude (secreto ANTHROPIC_API_KEY), le pasa los
+titulares numerados (hasta 40) y le pide:
+- si forman una noticia o debate concreto (si no, la narrativa se descarta);
+- cuáles no tienen que ver con esa noticia (se sacan del grupo);
+- un nombre corto, el término que la gente buscaría en Google, el marco y un resumen.
+Si el grupo tiene más de 40 publicaciones, las que no entraron en la muestra se
+conservan solo si se parecen a las que la IA dejó.
+
+Sin clave o si falla, usa las palabras de cada marco de config/marcos.yaml.
+"""
+from __future__ import annotations
+
+import json
+import os
+from collections import Counter
+
+import numpy as np
+from sklearn.metrics.pairwise import cosine_similarity
+
+from .comun import DATOS, preguntar_claude, ajustes, contiene, escribir_json, leer_json, log, marcos, normalizar
+
+CACHE = DATOS / "estado" / "marcos_cache.json"
+
+
+def por_palabras(titulos: list[str]) -> str:
+    conteo = Counter()
+    for t in titulos:
+        for m in marcos():
+            if contiene(t, m.get("palabras", [])):
+                conteo[m["id"]] += 1
+    return conteo.most_common(1)[0][0] if conteo else "humano"
+
+
+def _respaldo(n: dict) -> dict:
+    titulos = [a["titulo"] for a in n["articulos"]]
+    palabras = n["palabras"]
+    nombre = n.get("central") or titulos[0]
+    if len(nombre) > 70:
+        nombre = nombre[:67].rsplit(" ", 1)[0] + "…"
+    dobles = [p for p in palabras[:3] if " " in p]
+    busqueda = dobles[0] if dobles else (palabras[0] if palabras else "")
+    return {"nombre": nombre, "busqueda": busqueda, "marco": por_palabras(titulos),
+            "resumen": "", "por": "palabras"}
+
+
+MUESTRA = 40
+
+
+def _muestra(n: dict) -> list[dict]:
+    """Las publicaciones más representativas del grupo (las más parecidas a su centro), una por fuente primero."""
+    arts = n["articulos"]
+    vec = n.get("_vec")
+    if vec is not None and len(arts) > MUESTRA:
+        X = vec.transform([normalizar(a["titulo"]) for a in arts])
+        sims = cosine_similarity(X, n["centro"].reshape(1, -1)).ravel()
+        orden = [arts[i] for i in sims.argsort()[::-1]]
+    else:
+        orden = list(arts)
+    vistos, primero, resto = set(), [], []
+    for a in orden:
+        (resto if a["fuente"] in vistos else primero).append(a)
+        vistos.add(a["fuente"])
+    return (primero + resto)[:MUESTRA]
+
+
+def _con_claude(cliente, modelo: str, n: dict) -> dict:
+    ids = {m["id"]: m["definicion"] for m in marcos()}
+    muestra = _muestra(n)
+    lista = "\n".join(f"{i}. {a['titulo'][:160]}" for i, a in enumerate(muestra))
+    prompt = (
+        "Estos titulares de medios y cuentas chilenas de la última semana quedaron agrupados como un mismo tema.\n"
+        f"{lista}\n\n"
+        "Responde solo con un objeto JSON con estas claves:\n"
+        '"coherente": true si la mayoría trata de una misma noticia, hecho o debate concreto; false si es una mezcla '
+        'de cosas distintas o solo comparten una palabra o una sección (por ejemplo, «noticias de mujeres» o «temporada de verano»);\n'
+        '"fuera": lista con los números de los titulares que NO tratan de esa noticia o debate principal;\n'
+        '"nombre": nombre neutro de la noticia o debate, en español, de 3 a 7 palabras, sin nombres de personas privadas;\n'
+        '"busqueda": 1 o 2 palabras que una persona en Chile escribiría de verdad en Google para buscarlo, como un '
+        'nombre propio o una palabra clave («Mapocho», «Poduje», «IFE»); nunca una frase descriptiva;\n'
+        f'"marco": el marco principal con que se cuenta, uno de {list(ids)} ({json.dumps(ids, ensure_ascii=False)});\n'
+        '"resumen": una frase neutra de qué trata.'
+    )
+    texto = preguntar_claude("narrativas", prompt, 500, cliente)
+    datos = json.loads(texto[texto.find("{"): texto.rfind("}") + 1])
+    if datos.get("marco") not in ids:
+        datos["marco"] = por_palabras([a["titulo"] for a in n["articulos"]])
+    fuera = {muestra[i]["enlace"] for i in datos.get("fuera") or [] if isinstance(i, int) and 0 <= i < len(muestra)}
+    res = {k: datos.get(k, "") for k in ("nombre", "busqueda", "marco", "resumen")}
+    res.update({"por": "ia", "coherente": bool(datos.get("coherente", True)), "_fuera": fuera,
+                "_muestra": {a["enlace"] for a in muestra}})
+    return res
+
+
+def depurar(n: dict, fuera: set[str], muestra: set[str], umbral: float = 0.2) -> None:
+    """Saca las publicaciones que la IA marcó como ajenas. Las que no entraron en la muestra se
+    quedan solo si se parecen a lo que quedó."""
+    dentro = [a for a in n["articulos"] if a["enlace"] in muestra and a["enlace"] not in fuera]
+    sin_revisar = [a for a in n["articulos"] if a["enlace"] not in muestra]
+    vec = n.get("_vec")
+    if sin_revisar and dentro and vec is not None:
+        Xd = vec.transform([normalizar(a["titulo"]) for a in dentro])
+        centro = np.asarray(Xd.mean(axis=0))
+        sims = cosine_similarity(vec.transform([normalizar(a["titulo"]) for a in sin_revisar]), centro).ravel()
+        dentro += [a for a, s in zip(sin_revisar, sims) if s >= umbral]
+        n["centro"] = np.asarray(vec.transform([normalizar(a["titulo"]) for a in dentro]).mean(axis=0)).ravel()
+    elif sin_revisar and not fuera:
+        dentro += sin_revisar
+    n["articulos"] = dentro
+    n["articulos_previos"] = [a for a in n.get("articulos_previos", []) if a["enlace"] not in fuera]
+
+
+def _cliente():
+    if not os.environ.get("ANTHROPIC_API_KEY"):
+        return None
+    try:
+        import anthropic
+        return anthropic.Anthropic()
+    except Exception as exc:
+        log.warning("No se pudo iniciar la API de Claude: %s", exc)
+        return None
+
+
+def fusionar(narrativas: list[dict], maximo: int = 30) -> list[dict]:
+    """Con IA, junta grupos que son el mismo tema. Sin clave, los deja como están."""
+    cliente = _cliente()
+    if not cliente or len(narrativas) < 2:
+        return narrativas
+    cand = narrativas[:maximo]
+    lista = "\n".join(f"{i}: " + " / ".join(a["titulo"] for a in n["articulos"][:3]) for i, n in enumerate(cand))
+    prompt = ("Cada línea es un grupo de titulares chilenos de esta semana (número: ejemplos). Algunos grupos son el "
+              "mismo tema o noticia. Responde solo con JSON: una lista de listas con los números que deben unirse, "
+              "por ejemplo [[0, 4], [2, 7, 9]]. Une solo grupos sobre la misma noticia o hecho concreto, no por "
+              "compartir área (dos noticias distintas de fútbol no se unen). No incluyas grupos que quedan solos ni "
+              "expliques nada.\n\n" + lista)
+    try:
+        texto = preguntar_claude("fusion", prompt, 1000, cliente)
+        uniones = json.loads(texto[texto.find("["): texto.rfind("]") + 1])
+    except Exception as exc:
+        log.warning("Claude no pudo juntar grupos: %s", exc)
+        return narrativas
+    usados, salida = set(), []
+    for u in uniones:
+        idx = [i for i in u if isinstance(i, int) and 0 <= i < len(cand) and i not in usados]
+        if len(idx) < 2:
+            continue
+        usados.update(idx)
+        partes = sorted((cand[i] for i in idx), key=lambda n: -len(n["articulos"]))
+        base = dict(partes[0])
+        base["articulos"] = [a for p in partes for a in p["articulos"]]
+        base["articulos_previos"] = [a for p in partes for a in p.get("articulos_previos", [])]
+        salida.append(base)
+    salida += [n for i, n in enumerate(cand) if i not in usados] + narrativas[maximo:]
+    salida.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
+    return salida
+
+
+def clasificar(narrativas: list[dict], min_fuentes: int = 3) -> dict:
+    """Nombra, clasifica y depura cada narrativa. Marca n["descartar"] = True en las que la IA
+    considera una mezcla sin noticia común o que quedan con menos de `min_fuentes` fuentes.
+    Devuelve un resumen del uso."""
+    cache = leer_json(CACHE, {})
+    cliente = _cliente()
+    modelo = ajustes()["modelo_ia"]
+    uso = {"ia": 0, "palabras": 0, "cache": 0, "descartadas": 0, "depuradas": 0}
+    for n in narrativas:
+        res = None
+        if cliente:
+            try:
+                res = _con_claude(cliente, modelo, n)
+            except Exception as exc:
+                log.warning("Claude no clasificó %s: %s", n["id"], exc)
+        if res is None and n["id"] in cache:  # sin IA hoy: se usa el nombre que tuvo antes
+            n.update(cache[n["id"]])
+            uso["cache"] += 1
+            continue
+        if res is None:
+            res = _respaldo(n)
+        else:
+            antes = len(n["articulos"])
+            depurar(n, res.pop("_fuera"), res.pop("_muestra"))
+            if len(n["articulos"]) < antes:
+                uso["depuradas"] += 1
+            if not res.pop("coherente") or len({a["fuente"] for a in n["articulos"]}) < min_fuentes:
+                n["descartar"] = True
+                uso["descartadas"] += 1
+        uso[res["por"]] += 1
+        n.update(res)
+        if res["por"] == "ia" and not n.get("descartar"):
+            cache[n["id"]] = res
+    escribir_json(CACHE, dict(list(cache.items())[-500:]))
+    return uso
+
+===== ARCHIVO: afluentes/metricas.py =====
+"""Calcula todo lo que muestra el dashboard a partir de narrativas y búsquedas.
+
+Reglas (ver config/ajustes.yaml):
+- Un nicho cuenta como alcanzado si al menos 2 fuentes distintas de su canasta
+  mencionan la narrativa. Una fuente con nicho secundario suma 0,5 a ese nicho.
+- Trascendió = alcanza `min_nichos` nichos y el pico de búsquedas de la semana es al menos `min_busquedas` veces su nivel habitual.
+- Confianza según cuántas fuentes distintas la mencionan.
+- Intensidad: en la Fase 1 es la cobertura (cantidad de titulares). Desde la
+  Fase 2 se suma la interacción observada en X.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import math
+from collections import Counter, defaultdict
+
+from .comun import ajustes, articulos_recientes, contiene, hoy, nichos, temas_fijos
+from .tendencias import REGIONES, pico_serie, resumen_serie, semanal
+
+NOMBRE_REGION = dict(REGIONES)
+REGION_POR_NOMBRE = {n: c for c, n in REGIONES} | {"Región Metropolitana": "CL-RM"}
+
+
+def pesos_por_nicho(arts: list[dict]) -> dict[str, float]:
+    """Suma de pesos de fuentes distintas por nicho (principal 1, secundario 0,5)."""
+    fuentes = {}
+    for a in arts:
+        fuentes[a["fuente"]] = (a["nicho"], a.get("secundario"))
+    peso = defaultdict(float)
+    for principal, secundario in fuentes.values():
+        peso[principal] += 1
+        if secundario:
+            peso[secundario] += 0.5
+    return dict(peso)
+
+
+def alcanzados(arts: list[dict], minimo) -> list[str]:
+    """`minimo` es un número o un dict nicho -> mínimo de fuentes."""
+    umbral = (lambda n: minimo.get(n, 2)) if isinstance(minimo, dict) else (lambda n: minimo)
+    return sorted(n for n, p in pesos_por_nicho(arts).items() if p >= umbral(n))
+
+
+def minimos_por_nicho(arts: list[dict], cfg: dict) -> dict[str, float]:
+    """Fuentes necesarias para dar un nicho por alcanzado: al menos 2 y al menos una proporción de sus fuentes activas."""
+    activas = Counter()
+    for fuente, nicho in {(a["fuente"], a["nicho"]) for a in arts}:
+        activas[nicho] += 1
+    prop = cfg.get("min_proporcion_nicho", 0)
+    propias = cfg.get("proporcion_por_nicho") or {}
+    return {n: max(cfg["min_fuentes_por_nicho"], math.ceil(propias.get(n, prop) * c)) for n, c in activas.items()}
+
+
+def confianza(n_fuentes: int, cfg: dict) -> str:
+    if n_fuentes >= cfg["confianza"]["alta"]:
+        return "Alta"
+    if n_fuentes >= cfg["confianza"]["media"]:
+        return "Media"
+    return "Baja"
+
+
+def cuadrante(n_nichos: int, busq: int | None, cfg: dict) -> str:
+    cruza = n_nichos >= cfg["trasciende"]["min_nichos"]
+    busca = (busq or 0) >= cfg["trasciende"]["min_busquedas"]
+    if cruza and busca:
+        return "trascendio"
+    if cruza:
+        return "conversa"
+    if busca:
+        return "busca"
+    return "burbuja"
+
+
+def recorrido(arts: list[dict], reached: list[str]) -> list[dict]:
+    """Orden en que la narrativa apareció en cada nicho alcanzado."""
+    primero = {}
+    for a in sorted(arts, key=lambda a: a["fecha"]):
+        primero.setdefault(a["nicho"], a["fecha"])
+    pasos = [{"nicho": n, "fecha": primero[n]} for n in reached if n in primero]
+    return sorted(pasos, key=lambda p: p["fecha"])
+
+
+def muestra_titulares(arts: list[dict], k: int = 5) -> list[dict]:
+    """Un titular por fuente, empezando por nichos distintos."""
+    vistos_f, vistos_n, salida = set(), set(), []
+    for ronda in (0, 1):
+        for a in sorted(arts, key=lambda a: a["fecha"], reverse=True):
+            if a["fuente"] in vistos_f or (ronda == 0 and a["nicho"] in vistos_n):
+                continue
+            vistos_f.add(a["fuente"])
+            vistos_n.add(a["nicho"])
+            salida.append({"titulo": a["titulo"], "enlace": a["enlace"], "fuente": a["fuente"], "nicho": a["nicho"],
+                           "fecha": a["fecha"], "canal": _canal(a), "interacciones": a.get("interacciones")})
+            if len(salida) == k:
+                return salida
+    return salida
+
+
+def cuentas_principales(arts: list[dict], k: int = 4) -> list[dict]:
+    """Cuentas públicas de las canastas con más interacción en Instagram sobre la narrativa."""
+    por = {}
+    for a in arts:
+        if _canal(a) != "instagram":
+            continue
+        c = por.setdefault(a["fuente"], {"fuente": a["fuente"], "nicho": a["nicho"], "interacciones": 0, "posts": 0, "enlace": a["enlace"], "_max": -1})
+        i = a.get("interacciones") or 0
+        c["interacciones"] += i
+        c["posts"] += 1
+        if i > c["_max"]:
+            c["_max"], c["enlace"] = i, a["enlace"]
+    top = sorted(por.values(), key=lambda c: -c["interacciones"])[:k]
+    return [{x: v for x, v in c.items() if x != "_max"} for c in top]
+
+
+def tendencia(nn: int, nn_prev: int, b: int | None, b_prev: int | None, nueva: bool) -> str:
+    if nueva:
+        return "Nueva"
+    delta = (nn - nn_prev) + ((b or 0) - (b_prev or 0)) / 20
+    if delta >= 1:
+        return "Sube"
+    if delta <= -1:
+        return "Baja"
+    return "Estable"
+
+
+def _canal(a: dict) -> str:
+    c = a.get("canal") or "web"
+    return c if c in ("instagram", "youtube") else "web"
+
+
+def regiones_de(trend: dict | None) -> dict[str, int]:
+    regs = (trend or {}).get("regiones") or {}
+    return {NOMBRE_REGION[c]: v for c, v in regs.items() if c in NOMBRE_REGION}
+
+
+def medios_regionales(arts: list[dict]) -> dict[str, int]:
+    return dict(Counter(a["region"] for a in arts if a.get("region")))
+
+
+def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=None) -> list[dict]:
+    minimo = minimo or cfg["min_fuentes_por_nicho"]
+    salida = []
+    for n in narrativas:
+        arts, prev = n["articulos"], n.get("articulos_previos", [])
+        reached, reached_prev = alcanzados(arts, minimo), alcanzados(prev, minimo)
+        tr = trends.get(n.get("busqueda", ""))
+        rs = pico_serie((tr or {}).get("serie") or [], cfg["trasciende"].get("max_busquedas", 20))
+        b, b_prev = rs["indice"], rs["anterior"]
+        fuentes = sorted({a["fuente"] for a in arts})
+        nueva = len({a["fuente"] for a in prev}) < 2
+        entrada = min(arts, key=lambda a: a["fecha"])["nicho"]
+        salida.append({
+            "id": n["id"], "nombre": n.get("nombre") or n["id"], "resumen": n.get("resumen", ""),
+            "busqueda": n.get("busqueda", ""), "marco": n.get("marco", ""), "clasificado_por": n.get("por", ""),
+            "palabras": n["palabras"][:6],
+            "nichos": reached, "n_nichos": len(reached),
+            "nichos_mencion": sorted({a["nicho"] for a in arts}),
+            "nichos_previos": len(reached_prev),
+            "busquedas": b, "busquedas_previas": b_prev, "sin_volumen": rs["sin_volumen"], "busquedas_viejas": bool((tr or {}).get("viejo")),
+            "intensidad": len(arts), "intensidad_previa": len(prev),
+            "interacciones": sum(a.get("interacciones") or 0 for a in arts),
+            "interacciones_previas": sum(a.get("interacciones") or 0 for a in prev),
+            "vistas": sum(a.get("vistas") or 0 for a in arts),
+            "canales": dict(Counter(_canal(a) for a in arts)),
+            "cuentas": cuentas_principales(arts),
+            "fuentes": len(fuentes), "lista_fuentes": fuentes, "confianza": confianza(len(fuentes), cfg),
+            "cuadrante": cuadrante(len(reached), b, cfg),
+            "cuadrante_previo": cuadrante(len(reached_prev), b_prev, cfg) if not nueva else None,
+            "entrada": entrada, "recorrido": recorrido(arts, reached),
+            "nueva": nueva, "tendencia": tendencia(len(reached), len(reached_prev), b, b_prev, nueva),
+            "regiones": regiones_de(tr), "medios_regionales": medios_regionales(arts),
+            "titulares": muestra_titulares(arts), "_arts": arts,
+        })
+    orden = {"trascendio": 0, "conversa": 1, "busca": 2, "burbuja": 3}
+    salida.sort(key=lambda r: (orden[r["cuadrante"]], -r["n_nichos"], -(r["busquedas"] or 0), -r["fuentes"]))
+    return salida
+
+
+def calcular_temas(trends: dict, cfg: dict, hasta: dt.date, minimo=None) -> list[dict]:
+    minimo = minimo or cfg["min_fuentes_por_nicho"]
+    arts_8s = articulos_recientes(56, hasta)
+    salida = []
+    for t in temas_fijos():
+        propios = [a for a in arts_8s if contiene(a["titulo"], t["palabras"] + [t["busqueda"]])]
+        semanas = []
+        for k in range(8, 0, -1):
+            ini, fin = hasta - dt.timedelta(days=7 * k), hasta - dt.timedelta(days=7 * (k - 1))
+            semanas.append(sum(1 for a in propios if ini < dt.date.fromisoformat(a["fecha"]) <= fin))
+        esta = [a for a in propios if dt.date.fromisoformat(a["fecha"]) > hasta - dt.timedelta(days=7)]
+        tr = trends.get(t["busqueda"]) or {}
+        serie = tr.get("serie") or []
+        rs = resumen_serie(serie)
+        salida.append({
+            "id": t["id"], "nombre": t["nombre"], "busqueda": t["busqueda"],
+            "indice": rs["indice"], "anterior": rs["anterior"], "semanas_busqueda": semanal(serie),
+            "semanas_titulares": semanas, "nichos": alcanzados(esta, minimo), "titulares": len(esta),
+            "regiones": regiones_de(tr), "viejo": bool(tr.get("viejo")), "muestra": muestra_titulares(esta, 3),
+        })
+    return salida
+
+
+def calcular_nichos(narr: list[dict], arts: list[dict], estado_fuentes: dict) -> list[dict]:
+    caidas = {(c["nicho"], c["fuente"]) for c in estado_fuentes.get("fuentes_sin_datos", [])}
+    salida = []
+    for nid, nicho in nichos().items():
+        canasta = list(nicho.get("fuentes") or [])
+        activas = {a["fuente"] for a in arts if a["nicho"] == nid}
+        temas = []
+        for r in narr:
+            menciones = sum(1 for a in r["_arts"] if a["nicho"] == nid or a.get("secundario") == nid)
+            if menciones:
+                temas.append({"id": r["id"], "nombre": r["nombre"], "marco": r["marco"], "menciones": menciones})
+        temas.sort(key=lambda x: -x["menciones"])
+        salida.append({
+            "id": nid, "nombre": nicho["nombre"], "grupo": nicho.get("grupo", ""),
+            "fuentes_canasta": len(canasta), "fuentes_activas": len(activas),
+            "fuentes_caidas": sum(1 for f in canasta if (nid, f["nombre"]) in caidas),
+            "titulares": sum(1 for a in arts if a["nicho"] == nid), "temas": temas[:5],
+        })
+    return salida
+
+
+def fuentes_puente(narr: list[dict], cfg: dict) -> list[dict]:
+    """Fuentes que aparecen en varias narrativas que luego cruzaron muchos nichos."""
+    cuenta, nicho_de = Counter(), {}
+    for r in narr:
+        if r["n_nichos"] >= cfg["trasciende"]["min_nichos"]:
+            for a in r["_arts"]:
+                nicho_de[a["fuente"]] = a["nicho"]
+            cuenta.update({a["fuente"] for a in r["_arts"]})
+    return [{"fuente": f, "nicho": nicho_de[f], "narrativas": c} for f, c in cuenta.most_common(8) if c >= 2]
+
+
+def brechas(narr: list[dict]) -> dict:
+    afuera = [r["nombre"] for r in narr if r["n_nichos"] >= 4 and "ambientalismo" not in r["nichos_mencion"]]
+    adentro = [r["nombre"] for r in narr if "ambientalismo" in r["nichos"] and r["n_nichos"] <= 2]
+    return {"afuera": afuera[:5], "adentro": adentro[:5]}
+
+
+def cuenta_propia(propia: dict | None, narr: list[dict]) -> dict | None:
+    """Resume la cuenta propia de Instagram y conecta cada publicación con temas fijos y narrativas."""
+    if not propia:
+        return None
+    temas = temas_fijos()
+    posts = []
+    for p in propia.get("posts", []):
+        texto = p.get("caption") or p.get("texto", "")
+        tema = next((t["nombre"] for t in temas if contiene(texto, t["palabras"] + [t["busqueda"]])), None)
+        narrativa = next((r["nombre"] for r in narr if sum(contiene(texto, [w]) for w in r["palabras"][:5]) >= 2), None)
+        inter = p.get("total_interactions")
+        if inter is None:
+            inter = (p.get("me_gusta") or 0) + (p.get("comentarios") or 0)
+        posts.append({k: p.get(k) for k in ("texto", "enlace", "fecha", "tipo", "reach", "saved", "shares")}
+                     | {"interacciones": inter, "tema": tema, "narrativa": narrativa})
+    posts.sort(key=lambda p: -(p["interacciones"] or 0))
+
+    def pct(d: dict) -> dict:
+        tot = sum(d.values()) or 1
+        return {k: round(100 * v / tot) for k, v in d.items()}
+
+    return {"fecha": propia.get("fecha"), "usuario": propia.get("usuario"), "seguidores": propia.get("seguidores"),
+            "metricas": propia.get("metricas", {}), "edad": pct(propia.get("edad") or {}),
+            "genero": pct(propia.get("genero") or {}), "posts": posts[:8]}
+
+===== ARCHIVO: afluentes/tendencias.py =====
+"""Consulta Google Trends (índice 0–100) para Chile y sus regiones.
+
+Usa pytrends, que no es oficial: Google a veces lo bloquea por un rato. Si
+falla, se conservan los últimos valores conocidos y el dashboard lo avisa.
+"""
+from __future__ import annotations
+
+import time
+
+from .comun import DATOS, escribir_json, hoy, leer_json, log
+
+REGIONES = [
+    ("CL-AP", "Arica y Parinacota"), ("CL-TA", "Tarapacá"), ("CL-AN", "Antofagasta"), ("CL-AT", "Atacama"),
+    ("CL-CO", "Coquimbo"), ("CL-VS", "Valparaíso"), ("CL-RM", "Metropolitana"), ("CL-LI", "O'Higgins"),
+    ("CL-ML", "Maule"), ("CL-NB", "Ñuble"), ("CL-BI", "Biobío"), ("CL-AR", "La Araucanía"),
+    ("CL-LR", "Los Ríos"), ("CL-LL", "Los Lagos"), ("CL-AI", "Aysén"), ("CL-MA", "Magallanes"),
+]
+CACHE = DATOS / "tendencias" / "ultimo.json"
+
+
+class Trends:
+    def __init__(self, pausa: float = 6.0):
+        from pytrends.request import TrendReq
+        self.pt = TrendReq(hl="es-CL", tz=180, timeout=(10, 30))
+        self.pausa = pausa
+        self.fallos = 0
+
+    def _intentar(self, fn, *args, **kw):
+        if self.fallos >= 3:  # Google nos bloqueó por hoy: no insistir
+            return None
+        for intento in range(3):
+            try:
+                res = fn(*args, **kw)
+                time.sleep(self.pausa)
+                return res
+            except Exception as exc:
+                log.warning("Google Trends (intento %s): %s", intento + 1, exc)
+                time.sleep(self.pausa * (intento + 2) * 2)
+        self.fallos += 1
+        return None
+
+    def serie(self, terminos: list[str]) -> dict[str, list[tuple[str, int]]]:
+        """Serie diaria de los últimos 3 meses, por término (máx. 5 por consulta)."""
+        def pedir():
+            self.pt.build_payload(terminos, timeframe="today 3-m", geo="CL")
+            return self.pt.interest_over_time()
+        df = self._intentar(pedir)
+        if df is None or df.empty:
+            return {}
+        return {t: [(i.date().isoformat(), int(v)) for i, v in df[t].items()] for t in terminos if t in df}
+
+    def regiones(self, termino: str) -> dict[str, int]:
+        """Índice por región de los últimos 7 días (100 = región donde más pesó)."""
+        def pedir():
+            self.pt.build_payload([termino], timeframe="now 7-d", geo="CL")
+            return self.pt.interest_by_region(resolution="REGION", inc_low_vol=True, inc_geo_code=True)
+        df = self._intentar(pedir)
+        if df is None or df.empty or termino not in df:
+            return {}
+        return {str(cod): int(v) for cod, v in zip(df["geoCode"], df[termino])}
+
+
+def resumen_serie(serie: list[tuple[str, int]]) -> dict:
+    """Índice de la semana (promedio de los últimos 7 días) y el de la semana anterior."""
+    vals = [v for _, v in serie]
+    if len(vals) < 14:
+        return {"indice": None, "anterior": None}
+    return {"indice": round(sum(vals[-7:]) / 7), "anterior": round(sum(vals[-14:-7]) / 7)}
+
+
+def pico_serie(serie: list[tuple[str, int]], tope: float = 20) -> dict:
+    """Cuántas veces el pico de los últimos 7 días supera el nivel habitual del término (mediana de las
+    8 semanas anteriores), y lo mismo una semana antes. Sin búsquedas suficientes (todo en 0) da None."""
+    vals = [v for _, v in serie]
+
+    def veces(fin: int):
+        semana, antes = vals[fin - 7: fin], vals[max(0, fin - 63): fin - 7]
+        if len(semana) < 7 or len(antes) < 14:
+            return None
+        pico = max(semana)
+        if pico == 0:
+            return None
+        habitual = sorted(antes)[len(antes) // 2]
+        return round(min(tope, pico / max(habitual, 1)), 1)
+
+    n = len(vals)
+    return {"indice": veces(n), "anterior": veces(n - 7), "sin_volumen": bool(vals) and max(vals[-7:] or [0]) == 0}
+
+
+def semanal(serie: list[tuple[str, int]], semanas: int = 8) -> list[int]:
+    vals = [v for _, v in serie]
+    return [round(sum(vals[len(vals) - 7 * (k + 1): len(vals) - 7 * k]) / 7) for k in range(semanas)][::-1] if len(vals) >= 7 * semanas else []
+
+
+def consultar(terminos: list[str], cliente: Trends | None = None, solos: set[str] | None = None) -> dict:
+    """Devuelve {termino: {serie, regiones}} y guarda lo obtenido. Lo que falle se toma del día anterior.
+    Los términos en `solos` se consultan de a uno: si van en grupo, Google pone en 100 al más buscado del
+    grupo y aplasta a los demás."""
+    solos = solos or set()
+    previo = leer_json(CACHE, {"terminos": {}})["terminos"]
+    salida, frescos = {}, 0
+    try:
+        cliente = cliente or Trends()
+    except Exception as exc:
+        log.warning("pytrends no disponible: %s", exc)
+        cliente = None
+    unicos = [t for t in dict.fromkeys(t.strip() for t in terminos) if t]
+    series: dict = {}
+    if cliente:
+        for t in [t for t in unicos if t in solos]:
+            series.update(cliente.serie([t]))
+        grupo = [t for t in unicos if t not in solos]
+        for i in range(0, len(grupo), 5):
+            series.update(cliente.serie(grupo[i:i + 5]))
+    for t in unicos:
+        dato = {"serie": series.get(t), "regiones": cliente.regiones(t) if cliente else {}}
+        if dato["serie"]:
+            frescos += 1
+        else:
+            dato = previo.get(t, {"serie": [], "regiones": {}}) | {"viejo": True}
+        if not dato.get("regiones") and t in previo:
+            dato["regiones"] = previo[t].get("regiones", {})
+        salida[t] = dato
+    escribir_json(CACHE, {"fecha": hoy().isoformat(), "terminos": previo | salida})
+    estado = {"fecha": hoy().isoformat(), "consultados": len(unicos), "frescos": frescos}
+    escribir_json(DATOS / "estado" / "tendencias.json", estado)
+    log.info("Google Trends: %s de %s términos actualizados", frescos, len(unicos))
+    return salida
+
+===== ARCHIVO: afluentes/actores.py =====
+"""Actores: personas públicas e instituciones de las que se habla, por tema y por lado.
+
+Se reconocen por config/actores.yaml (nombre y alias como palabras completas).
+Primero se buscan los alias largos y se tapan, para que «Felipe Kast» no cuente
+también como «Kast». Nunca se cuentan personas comunes: solo lo que está en la lista.
+"""
+from __future__ import annotations
+
+import re
+from collections import Counter, defaultdict
+
+from .comun import leer_yaml, normalizar
+
+LADOS = ("derecha", "izquierda", "ambientalismo")
+_ALIAS: list[tuple[str, str]] | None = None
+
+
+def lista() -> list[dict]:
+    return leer_yaml("actores.yaml")["actores"]
+
+
+def tipos() -> dict[str, str]:
+    return {a["nombre"]: a.get("tipo", "") for a in lista()}
+
+
+def _alias() -> list[tuple[str, str]]:
+    global _ALIAS
+    if _ALIAS is None:
+        pares = [(f" {normalizar(al)} ", a["nombre"]) for a in lista() for al in [a["nombre"]] + a.get("alias", [])]
+        _ALIAS = sorted(set(pares), key=lambda p: -len(p[0]))  # los más largos primero
+    return _ALIAS
+
+
+def en_titulo(titulo: str) -> set[str]:
+    texto = " " + re.sub(r"[^a-z0-9ñ ]", " ", normalizar(titulo)) + " "
+    texto = re.sub(r"\s+", " ", texto)
+    hallados = set()
+    for alias, nombre in _alias():
+        if alias in texto:
+            hallados.add(nombre)
+            texto = texto.replace(alias, " · ")
+    return hallados
+
+
+def _propios() -> dict[str, list[str]]:
+    return {a["nombre"]: [normalizar(x) for x in [a["nombre"]] + a.get("alias", [])] for a in lista()}
+
+
+def marcar(arts: list[dict]) -> None:
+    """Pone a.actores. No cuenta a una organización cuando es ella misma la que publica (FIMA hablando de FIMA)."""
+    propios = _propios()
+    for a in arts:
+        if "actores" not in a:
+            fuente = " " + re.sub(r"[^a-z0-9ñ ]", " ", normalizar(a.get("fuente", ""))) + " "
+            a["actores"] = sorted(n for n in en_titulo(a["titulo"])
+                                  if not any(f" {al} " in fuente for al in propios.get(n, [])))
+
+
+def resumen(arts: list[dict], k: int = 6) -> dict:
+    """Actores más mencionados (en cuántas publicaciones) en total y en cada lado."""
+    marcar(arts)
+    total, por_lado = Counter(), defaultdict(Counter)
+    for a in arts:
+        for nombre in a["actores"]:
+            total[nombre] += 1
+            if a["nicho"] in LADOS:
+                por_lado[a["nicho"]][nombre] += 1
+    t = tipos()
+    fila = lambda c: [{"nombre": n, "tipo": t.get(n, ""), "menciones": v} for n, v in c.most_common(k)]
+    return {"total": fila(total), **{lado: fila(por_lado[lado]) for lado in LADOS}}
+
+
+def por_tema(arts: list[dict], k: int = 6) -> dict[str, dict]:
+    grupos = defaultdict(list)
+    for a in arts:
+        grupos[a.get("tema", "otros")].append(a)
+    return {tema: resumen(xs, k) for tema, xs in grupos.items()}
+
+
+def semana(arts: list[dict], previos: list[dict], k: int = 15) -> list[dict]:
+    """Los actores más mencionados de la semana, con su reparto entre derecha, izquierda y ambientalismo."""
+    marcar(arts)
+    marcar(previos)
+    c, cp = Counter(), Counter()
+    lados = defaultdict(Counter)
+    for a in arts:
+        for n in a["actores"]:
+            c[n] += 1
+            if a["nicho"] in LADOS:
+                lados[n][a["nicho"]] += 1
+    for a in previos:
+        for n in a["actores"]:
+            cp[n] += 1
+    t = tipos()
+    # El cambio se mide en menciones por cada 1.000 publicaciones: el total de publicaciones también cambia
+    # de una semana a otra (por ejemplo, cuando se agregan fuentes).
+    tasa = lambda v, n: 1000 * v / n if n else None
+    salida = []
+    for n, v in c.most_common(k):
+        ahora, antes = tasa(v, len(arts)), tasa(cp.get(n, 0), len(previos))
+        cambio = round(100 * (ahora - antes) / antes) if ahora is not None and antes else None
+        salida.append({"nombre": n, "tipo": t.get(n, ""), "menciones": v, "previas": cp.get(n, 0),
+                       "por_mil": round(ahora, 1) if ahora is not None else None, "cambio_pct": cambio, "lados": dict(lados[n])})
+    return salida
+
+===== ARCHIVO: afluentes/lectura.py =====
+"""Lectura de la semana, con formato de minuta política.
+
+Estructura (igual con IA o con plantilla):
+- puntos: 3 a 5 titulares de la semana, una frase cada uno;
+- temas: los 5 temas de agenda que más pesaron, con su cambio, inclinación y actor principal;
+- analisis: secciones fijas, en este orden:
+    1. Los temas de la semana
+    2. Quién los empuja (actores)
+    3. Cómo lo cuenta cada lado
+    4. El ángulo ambiental
+    5. Qué mirar la próxima semana
+    6. Con cautela
+
+Con clave de la API de Claude la redacta la IA los lunes, a partir de los números y de
+titulares de ejemplo de cada lado; la versión de plantilla se rehace cada día para que no
+contradiga los números del día. Siempre neutra: describe lo que muestran los datos, no opina.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import os
+
+from .comun import DATOS, ajustes, preguntar_claude, escribir_json, leer_json, log, marcos, nichos
+
+SECCIONES = ["Los temas de la semana", "Quién los empuja", "Cómo lo cuenta cada lado", "El ángulo ambiental",
+             "Qué mirar la próxima semana", "Con cautela"]
+TEMAS_AMBIENTALES = ("medio_ambiente", "energia_mineria")
+# Temas que no se usan para comparar derecha e izquierda (cuentan en la agenda, pero no dicen mucho políticamente)
+NO_POLITICOS = ("deporte_espectaculos", "animales", "tecnologia")
+
+
+def _nombre_nicho(nid: str) -> str:
+    return nichos().get(nid, {}).get("nombre", nid)
+
+
+def _nombre_marco(mid: str) -> str:
+    return next((m["nombre"] for m in marcos() if m["id"] == mid), mid or "sin marco")
+
+
+def _pct(v) -> str:
+    return "—" if v is None else f"{v:.1f} %".replace(".", ",")
+
+
+def _lado(incl) -> str:
+    if incl is None:
+        return "poco presente en ambos lados"
+    if incl >= 0.4:
+        return "pesa más en la derecha"
+    if incl <= -0.4:
+        return "pesa más en la izquierda"
+    return "parejo entre derecha e izquierda"
+
+
+def _temas(datos: dict) -> list[dict]:
+    return [t for t in ((datos.get("agenda") or {}).get("temas") or []) if t["id"] != "otros"]
+
+
+def _delta(t: dict) -> float | None:
+    return None if t.get("peso_total_previo") is None else round(t["peso_total"] - t["peso_total_previo"], 1)
+
+
+def _principal(t: dict, lado: str = "total") -> str | None:
+    xs = (t.get("actores") or {}).get(lado) or []
+    return xs[0]["nombre"] if xs else None
+
+
+def resumen_temas(datos: dict, k: int = 5) -> list[dict]:
+    """Los temas que más pesaron, listos para mostrar en la tarjeta de la lectura."""
+    return [{"id": t["id"], "tema": t["nombre"], "peso": t["peso_total"], "cambio": _delta(t),
+             "inclinacion": t["inclinacion"], "lado": _lado(t["inclinacion"]), "actor": _principal(t)}
+            for t in _temas(datos)[:k]]
+
+
+# ---------------- plantilla (sin IA) ----------------
+
+def plantilla(datos: dict) -> dict:
+    temas, narr = _temas(datos), datos.get("narrativas") or []
+    actores = datos.get("actores") or []
+    puntos, secciones = [], {}
+
+    # 1. Temas
+    if temas:
+        top = temas[:5]
+        t0 = top[0]
+        d0 = _delta(t0)
+        puntos.append(f"{t0['nombre']} fue el tema con más peso: {_pct(t0['peso_total'])} de lo publicado"
+                      + (f" ({'+' if d0 >= 0 else ''}{d0:.1f} puntos)".replace(".", ",") if d0 is not None else "") + ".")
+        lineas = []
+        for t in top:
+            d = _delta(t)
+            cambio = "" if d is None else (f", {'sube' if d > 0.3 else 'baja' if d < -0.3 else 'estable'}"
+                                            + (f" {abs(d):.1f} pts".replace(".", ",") if abs(d) > 0.3 else ""))
+            lineas.append(f"{t['nombre']} ({_pct(t['peso_total'])}{cambio}; {_lado(t['inclinacion'])})")
+        secciones[SECCIONES[0]] = "Los cinco temas con más peso: " + "; ".join(lineas) + "."
+
+    # 2. Actores
+    if actores:
+        partes = [f"{a['nombre']} ({a['menciones']})" for a in actores[:5]]
+        txt = "Los más nombrados en todos los nichos: " + ", ".join(partes) + "."
+        suben = [a for a in actores if (a.get("cambio_pct") or 0) >= 50 and a["menciones"] >= 20][:3]
+        if suben:
+            txt += " Suben con fuerza respecto de la semana anterior: " + ", ".join(
+                f"{a['nombre']} (+{a['cambio_pct']} %)" for a in suben) + "."
+        por_tema = [f"en {t['nombre'].lower()}, {_principal(t)}" for t in temas[:3] if _principal(t)]
+        if por_tema:
+            txt += " Por tema: " + "; ".join(por_tema) + "."
+        secciones[SECCIONES[1]] = txt
+        a0 = actores[0]
+        puntos.append(f"{a0['nombre']} fue el actor más nombrado ({a0['menciones']} publicaciones).")
+
+    # 3. Cada lado
+    comparados = []
+    politicos = [t for t in temas if t["id"] not in NO_POLITICOS]
+    for t in politicos[:6]:
+        der, izq = t["peso"].get("derecha", 0), t["peso"].get("izquierda", 0)
+        if der + izq < 2:
+            continue
+        txt = f"{t['nombre']}: {_pct(der)} de lo que publicó la derecha digital y {_pct(izq)} de la izquierda"
+        ad, ai = _principal(t, "derecha"), _principal(t, "izquierda")
+        if ad or ai:
+            txt += " (más nombrado: " + "; ".join(x for x in (f"derecha, {ad}" if ad else "", f"izquierda, {ai}" if ai else "") if x) + ")"
+        ed, ei = (t.get("ejemplos") or {}).get("derecha") or [], (t.get("ejemplos") or {}).get("izquierda") or []
+        if ed and ei:
+            txt += f". Ejemplos: «{ed[0]['titulo']}» ({ed[0]['fuente']}) / «{ei[0]['titulo']}» ({ei[0]['fuente']})"
+        comparados.append(txt + ".")
+        if len(comparados) == 3:
+            break
+    der_mas = [t["nombre"].lower() for t in politicos if (t["inclinacion"] or 0) >= 0.4][:3]
+    izq_mas = [t["nombre"].lower() for t in politicos if (t["inclinacion"] or 0) <= -0.4][:3]
+    if der_mas or izq_mas:
+        frase = "En la agenda de cada lado, " + "; ".join(x for x in (
+            f"la derecha digital dedica proporcionalmente más a {', '.join(der_mas)}" if der_mas else "",
+            f"la izquierda digital, a {', '.join(izq_mas)}" if izq_mas else "") if x) + "."
+        comparados.insert(0, frase)
+        puntos.append(frase)
+    if comparados:
+        secciones[SECCIONES[2]] = " ".join(comparados)
+
+    # 4. Ángulo ambiental
+    amb = [t for t in temas if t["id"] in TEMAS_AMBIENTALES]
+    if amb:
+        partes = []
+        for t in amb:
+            fuera = sorted(((n, v) for n, v in t["peso"].items() if n != "ambientalismo"), key=lambda kv: -kv[1])[:3]
+            p = (f"{t['nombre']} pesa {_pct(t['peso'].get('ambientalismo', 0))} en el ambientalismo y {_pct(t['peso_total'])} en el total"
+                 f"; {_lado(t['inclinacion'])}")
+            if fuera:
+                p += "; fuera del ambientalismo, donde más pesa es " + ", ".join(f"{_nombre_nicho(n)} ({_pct(v)})" for n, v in fuera)
+            if _principal(t):
+                p += f"; actor más nombrado: {_principal(t)}"
+            partes.append(p + ".")
+        b = datos.get("brechas") or {}
+        if b.get("afuera"):
+            partes.append("Narrativas grandes afuera que el ambientalismo no tocó: " + "; ".join(b["afuera"][:3]) + ".")
+        secciones[SECCIONES[3]] = " ".join(partes)
+
+    # 5. Qué mirar
+    mirar = []
+    suben_t = sorted([t for t in temas if (_delta(t) or 0) >= 0.8], key=lambda t: -(_delta(t) or 0))[:3]
+    if suben_t:
+        mirar.append("Temas que suben: " + ", ".join(f"{t['nombre'].lower()} (+{_delta(t):.1f} pts)".replace(".", ",") for t in suben_t) + ".")
+    nuevas = [r["nombre"] for r in narr if r.get("nueva") and r["n_nichos"] >= 2][:2]
+    if nuevas:
+        mirar.append("Narrativas nuevas que ya cruzan nichos: " + "; ".join(nuevas) + ".")
+    tras = [r["nombre"] for r in narr if r["cuadrante"] == "trascendio"]
+    if tras:
+        mirar.append("Trascendieron (cruzan nichos y suben en Google): " + "; ".join(tras[:3]) + ".")
+    if mirar:
+        secciones[SECCIONES[4]] = " ".join(mirar)
+
+    # 6. Cautela
+    cautela = [a["texto"] for a in datos.get("avisos") or []]
+    secciones[SECCIONES[5]] = " ".join(cautela) if cautela else "Sin avisos de datos incompletos esta semana."
+
+    return {"puntos": puntos[:5], "temas": resumen_temas(datos),
+            "analisis": [{"titulo": s, "texto": secciones[s]} for s in SECCIONES if s in secciones], "por": "plantilla"}
+
+
+# ---------------- con IA ----------------
+
+def _datos_para_ia(datos: dict) -> dict:
+    temas = _temas(datos)[:8]
+    return {
+        "temas_de_agenda": [{
+            "tema": t["nombre"], "peso_total_pct": t["peso_total"], "cambio_pts": _delta(t),
+            "pct_en_derecha": t["peso"].get("derecha", 0), "pct_en_izquierda": t["peso"].get("izquierda", 0),
+            "pct_en_ambientalismo": t["peso"].get("ambientalismo", 0), "inclinacion": t["inclinacion"],
+            "actores": {lado: [a["nombre"] for a in (t.get("actores") or {}).get(lado, [])[:4]]
+                        for lado in ("total", "derecha", "izquierda", "ambientalismo")},
+            "titulares_derecha": [e["titulo"] for e in (t.get("ejemplos") or {}).get("derecha", [])],
+            "titulares_izquierda": [e["titulo"] for e in (t.get("ejemplos") or {}).get("izquierda", [])],
+            "titulares_ambientalismo": [e["titulo"] for e in (t.get("ejemplos") or {}).get("ambientalismo", [])],
+        } for t in temas],
+        "actores_semana": [{k: a.get(k) for k in ("nombre", "menciones", "cambio_pct", "lados")} for a in (datos.get("actores") or [])[:12]],
+        # busquedas = veces que el pico de búsquedas de la semana supera lo habitual (None: pocas búsquedas)
+        "narrativas": [{k: r.get(k) for k in ("nombre", "resumen", "nichos", "busquedas", "marco", "cuadrante", "tendencia", "nueva")}
+                       for r in (datos.get("narrativas") or [])[:10]],
+        "brechas": datos.get("brechas"), "avisos": [a["texto"] for a in datos.get("avisos") or []],
+        "nombres_nichos": {k: v["nombre"] for k, v in nichos().items()},
+        "nombres_marcos": {m["id"]: m["nombre"] for m in marcos()},
+    }
+
+
+def con_claude(datos: dict) -> dict:
+    prompt = (
+        "Eres analista de Afluentes, observatorio interno de Sigue al Chungungo (FIMA) que mira qué temas y narrativas "
+        "circulan en Chile y cómo los cubren distintos nichos, en especial la derecha digital, la izquierda digital y el "
+        "ambientalismo. Con estos datos agregados de la semana escribe una minuta política en español de Chile.\n\n"
+        "Reglas: describe lo que muestran los datos, sin opinar, recomendar ni tomar partido; no inventes cifras ni hechos "
+        "que no estén en los datos; los porcentajes son la parte de lo publicado por cada nicho que trata de un tema "
+        "(miden agenda, no posturas); la inclinación va de -1 (solo izquierda) a +1 (solo derecha); en las narrativas, "
+        "«busquedas» es cuántas veces el día de más búsquedas en Google de la semana superó lo habitual (vacío: pocas búsquedas). Para describir cómo "
+        "cuenta cada lado un tema, básate en los titulares de ejemplo y en los actores que nombra, y dilo con cautela "
+        "(son muestras). Nombra solo personas públicas que aparezcan en los datos. Frases cortas y claras.\n\n"
+        f"DATOS:\n{json.dumps(_datos_para_ia(datos), ensure_ascii=False)}\n\n"
+        "Responde solo con un objeto JSON: {\"puntos\": [3 a 5 frases de una línea con lo principal], \"secciones\": "
+        "{" + ", ".join(f'"{s}": "1 párrafo corto"' for s in SECCIONES) + "}}."
+    )
+    texto = preguntar_claude("lectura", prompt, 2000)
+    res = json.loads(texto[texto.find("{"): texto.rfind("}") + 1])
+    secs = res.get("secciones") or {}
+    return {"puntos": [str(p) for p in res.get("puntos", [])][:5], "temas": resumen_temas(datos),
+            "analisis": [{"titulo": s, "texto": str(secs[s])} for s in SECCIONES if secs.get(s)], "por": "ia"}
+
+
+def escribir(datos: dict, forzar: bool = False) -> dict:
+    fecha = datos["fecha"]
+    d = dt.date.fromisoformat(fecha)
+    semana = f"{d.isocalendar().year}-S{d.isocalendar().week:02d}"
+    ruta = DATOS / "lecturas" / f"{semana}.json"
+    previa = leer_json(ruta)
+    if previa and not forzar and d.weekday() != 0 and previa.get("por") == "ia":
+        return previa
+    lectura = None
+    if os.environ.get("ANTHROPIC_API_KEY"):
+        try:
+            lectura = con_claude(datos)
+        except Exception as exc:
+            log.warning("Claude no escribió la lectura: %s", exc)
+    lectura = lectura or plantilla(datos)
+    # Titulares de ejemplo: uno de la derecha y uno de la izquierda sobre el tema con más peso
+    titulares = []
+    for t in [x for x in _temas(datos) if x["id"] not in NO_POLITICOS][:2]:
+        for lado in ("derecha", "izquierda"):
+            ej = (t.get("ejemplos") or {}).get(lado) or []
+            if ej and ej[0] not in titulares:
+                titulares.append(ej[0] | {"lado": lado, "tema": t["nombre"]})
+    if not titulares:
+        titulares = [r["titulares"][0] for r in datos.get("narrativas", [])[:3] if r.get("titulares")]
+    lectura |= {"semana": semana, "fecha": fecha, "titulares": titulares[:4]}
+    escribir_json(ruta, lectura)
+    return lectura
+
+===== ARCHIVO: afluentes/construir_sitio.py =====
+"""Junta todo en site/data/latest.json (lo que lee el dashboard) y guarda el historial."""
+from __future__ import annotations
+
+from .comun import DATOS, SITIO, ajustes, escribir_json, leer_json, marcos, nichos
+
+COLORES = {
+    "ambientalismo": "#2E7D32", "futbol": "#0B7A75", "farandula": "#C2337A", "humor": "#D9600F",
+    "finanzas": "#8E44AD", "hogar": "#1D5FD1", "salud": "#C0392B", "mascotas": "#B9770E",
+    "jovenes": "#E0457B", "regiones": "#B38600", "pueblos": "#6D4C41", "tecnologia": "#7A4FD6",
+    "fe": "#5D6D7E", "derecha": "#1F3A93", "izquierda": "#A93226",
+}
+
+
+def avisos(estado_fuentes: dict, estado_trends: dict, uso_marcos: dict, n_titulares: int, total_fuentes: int,
+           estado_ig: dict | None = None) -> list[dict]:
+    salida = []
+    caidas = estado_fuentes.get("fuentes_sin_datos", [])
+    if caidas:
+        regionales = sorted({c["fuente"] for c in caidas if c["nicho"] == "regiones"})
+        n = len({c["fuente"] for c in caidas})
+        txt = f"{n} de {total_fuentes} fuentes no trajeron datos en algún canal en la última recolección (detalle en «Estado de las fuentes»)."
+        if regionales:
+            txt += " Entre ellas, medios regionales (" + ", ".join(regionales[:4]) + "): los resultados por región pueden estar subestimados."
+        salida.append({"tipo": "fuentes", "texto": txt, "detalle": caidas})
+    if estado_trends and estado_trends.get("frescos", 0) < estado_trends.get("consultados", 0):
+        faltan = estado_trends["consultados"] - estado_trends["frescos"]
+        salida.append({"tipo": "trends", "texto": f"Google Trends no respondió para {faltan} términos: se muestran sus últimos valores conocidos."})
+    if uso_marcos.get("palabras"):
+        salida.append({"tipo": "marcos", "texto": f"{uso_marcos['palabras']} narrativas se nombraron y clasificaron por palabras clave, sin IA; pueden ser menos precisas."})
+    if estado_ig and estado_ig.get("error"):
+        salida.append({"tipo": "instagram", "texto": "Instagram no respondió (puede que el token haya vencido): " + estado_ig["error"][:120]})
+    if n_titulares < 300:
+        salida.append({"tipo": "pocos", "texto": f"Esta semana hay solo {n_titulares} titulares analizados; mirar los resultados con cautela."})
+    return salida
+
+
+def publico(r: dict) -> dict:
+    return {k: v for k, v in r.items() if not k.startswith("_")}
+
+
+def construir(datos: dict) -> dict:
+    cfg = ajustes()
+    salida = {
+        "generado": datos["fecha"],
+        "ajustes": {k: cfg[k] for k in ("min_fuentes_por_nicho", "trasciende", "confianza", "ventana_dias")},
+        "nichos_info": {k: {"nombre": v["nombre"], "grupo": v.get("grupo", ""), "color": COLORES.get(k, "#5B6672")}
+                        for k, v in nichos().items()},
+        "marcos_info": {m["id"]: m["nombre"] for m in marcos()},
+        "kpis": datos["kpis"],
+        "avisos": datos["avisos"],
+        "lectura": datos["lectura"],
+        "narrativas": [publico(r) for r in datos["narrativas"]],
+        "temas_fijos": datos["temas_fijos"],
+        "nichos": datos["nichos"],
+        "brechas": datos["brechas"],
+        "fuentes_puente": datos["fuentes_puente"],
+        "cuenta_propia_activa": bool(cfg.get("cuenta_propia", False)),
+        "cuenta_propia": datos.get("cuenta_propia"),
+        "salud_fuentes": datos.get("salud_fuentes", []),
+        "agenda": datos.get("agenda"),
+        "actores": datos.get("actores", []),
+        "uso_ia": datos.get("uso_ia"),
+    }
+    escribir_json(DATOS / "historial" / f"{datos['fecha']}.json", salida)
+    escribir_json(SITIO / "data" / "latest.json", salida)
+    fechas = sorted(p.stem for p in (DATOS / "historial").glob("*.json"))[-60:]
+    for f in fechas:  # copia el historial reciente al sitio para el selector de semana
+        escribir_json(SITIO / "data" / "historial" / f"{f}.json", leer_json(DATOS / "historial" / f"{f}.json"))
+    escribir_json(SITIO / "data" / "historial.json", fechas[::-1])
+    return salida
+
+
+No busques en internet ni uses otras fuentes: responde solo con lo que está en este mensaje.

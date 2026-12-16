@@ -11,6 +11,7 @@ CÓMO FUNCIONA
 5. Matriz: cada narrativa se ubica según cuántos nichos alcanza (un nicho cuenta si al menos 2 de sus fuentes la publicaron; 3 en derecha e izquierda) y si las búsquedas en Google Trends tuvieron un pico (el día más alto de la semana al menos 3 veces su nivel habitual). "Trascendió" = 5 nichos o más y pico.
 6. Actores: se cuentan personas públicas e instituciones nombradas en los titulares, con una lista de nombres y siglas.
 7. Minuta: una vez por semana la IA escribe una minuta política con los datos agregados.
+8. Otras secciones del tablero, que nuestra revisión NO cubrió: temas fijos (temas seguidos siempre en búsquedas y titulares, aunque no sean noticia), brechas entre nichos, fuentes puente (las que conectan nichos), búsquedas por región y estado de las fuentes.
 
 DATOS DE UNA SEMANA (9 al 16 de diciembre de 2026)
 - 20.174 publicaciones. Farándula, regiones y fútbol suman el 77 %; ambientalismo, 176 (0,9 %). Deporte y espectáculos es el 36 % de todo.
@@ -30,7 +31,7 @@ RESPONDE EN ESTE ORDEN, en español y con frases cortas:
 1. ¿Hay algún hallazgo incorrecto, exagerado o mal interpretado?
 2. Ordena los 8 por gravedad para el objetivo del observatorio y explica el primero y el último.
 3. Para cada corrección propuesta: mantener, cambiar o descartar, en dos líneas como máximo.
-4. Los 3 problemas más importantes que NO aparecen en la lista. Piensa en: validez de lo que se mide (¿titulares de medios representan "narrativas" o "agenda pública"?), sesgos de selección, uso de una IA para clasificar y otra para resumir, estabilidad en el tiempo, y riesgo de que el equipo saque conclusiones políticas equivocadas.
+4. Los 3 problemas más importantes que NO aparecen en la lista, incluidas las secciones que no revisamos (punto 8 de «Cómo funciona»). Piensa en: validez de lo que se mide (¿titulares de medios representan "narrativas" o "agenda pública"?), sesgos de selección, uso de una IA para clasificar y otra para resumir, estabilidad en el tiempo, y riesgo de que el equipo saque conclusiones políticas equivocadas.
 5. ¿Qué preguntas puede responder este observatorio con confianza y cuáles no debería intentar responder?
 6. Si tuvieras que mejorar solo una cosa en el próximo mes, ¿cuál sería?
 No inventes datos; si necesitas uno que no está aquí, dilo como pregunta.
