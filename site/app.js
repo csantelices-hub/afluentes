@@ -18,7 +18,7 @@
   const url = (u) => (/^https?:\/\//i.test(u || "") ? esc(u) : "#");
   const rev = (k) => ((S.datos && S.datos.ajustes && S.datos.ajustes.en_revision) || []).includes(k);
   const REV = '<span class="xs muted" title="Esta medida se está corrigiendo">en revisión</span>';
-  const tip = (t) => `<span class="tip" tabindex="0" aria-label="Ayuda: ${esc(t)}">?<span class="tipbox" aria-hidden="true">${esc(t)}</span></span>`;
+  const tip = (t) => `<button type="button" class="tip" aria-expanded="false" aria-label="Ayuda">?<span class="tipbox" role="tooltip">${esc(t)}</span></button>`;
   const nNicho = (id) => (S.datos.nichos_info[id] || { nombre: id }).nombre;
   const color = (id) => (S.datos.nichos_info[id] || { color: "#5B6672" }).color;
   const nMarco = (id) => S.datos.marcos_info[id] || "—";
@@ -36,6 +36,14 @@
     if (!S.nicho) S.nicho = "ambientalismo";
     pintar();
   }
+
+  // Ayudas «?»: se abren al tocar (también en el celular) y se cierran al tocar fuera o con Escape.
+  document.addEventListener("click", (e) => {
+    const t = e.target.closest(".tip");
+    document.querySelectorAll(".tip.open").forEach((x) => { if (x !== t) { x.classList.remove("open"); x.setAttribute("aria-expanded", "false"); } });
+    if (t) { e.preventDefault(); e.stopPropagation(); const ab = !t.classList.contains("open"); t.classList.toggle("open", ab); t.setAttribute("aria-expanded", String(ab)); }
+  }, true);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") document.querySelectorAll(".tip.open").forEach((x) => { x.classList.remove("open"); x.setAttribute("aria-expanded", "false"); }); });
 
   async function iniciar() {
     $("territorio").innerHTML += REGIONES.map(([r]) => `<option value="${esc(r)}">${esc(r)}</option>`).join("");
@@ -105,17 +113,22 @@
   }
 
   // Posición en la matriz: los umbrales quedan justo en la mitad de cada eje.
-  function posX(n) { const m = S.datos.ajustes.trasciende.min_nichos, tot = Object.keys(S.datos.nichos_info).length; const x = n < m ? (n / m) * 50 : 50 + ((n - m) / Math.max(1, tot - m)) * 50; return Math.max(4, Math.min(96, x)); }
-  function posY(b) { const m = S.datos.ajustes.trasciende.min_busquedas, M = S.datos.ajustes.trasciende.max_busquedas || 100; b = b || 0; const y = b < m ? (b / m) * 50 : 50 + ((b - m) / (M - m)) * 50; return 100 - Math.max(5, Math.min(95, y)); }
+  // Escalas de la matriz: X lineal (nichos alcanzados, de 0 al total); Y logarítmica (veces lo habitual en
+  // búsquedas, de ×1 al máximo). Sin dato de búsquedas no es cero: va en una franja aparte, abajo.
+  function totNichos() { return Object.keys(S.datos.nichos_info).length; }
+  function posX(n) { return Math.max(3, Math.min(97, (100 * (n || 0)) / totNichos())); }
+  function maxB() { return S.datos.ajustes.trasciende.max_busquedas || 20; }
+  function fracY(b) { return Math.log(Math.max(1, Math.min(b, maxB()))) / Math.log(maxB()); }
+  function posY(b) { return 100 - Math.max(4, Math.min(96, 100 * fracY(b))); }
 
   function pintarMatriz() {
     const narr = S.datos.narrativas;
-    const maxI = Math.max(1, ...narr.map((n) => n.intensidad)), maxG = Math.max(1, ...narr.map((n) => n.interacciones || 0));
-    const hayIG = narr.some((n) => n.interacciones > 0);
-    let lineas = "", fantasmas = "", burbujas = "";
+    const maxF = Math.max(1, ...narr.map((n) => n.fuentes || 0));
+    let lineas = "", fantasmas = "", burbujas = "", banda = "";
     narr.forEach((n) => {
-      const x = posX(n.n_nichos), y = posY(n.busquedas), d = Math.round(14 + 34 * Math.sqrt(hayIG ? 0.5 * n.intensidad / maxI + 0.5 * (n.interacciones || 0) / maxG : n.intensidad / maxI)), c = color(n.entrada);
-      if (!n.nueva && n.cuadrante_previo) {
+      const sinDato = n.busquedas == null;
+      const x = posX(n.n_nichos), y = sinDato ? 50 : posY(n.busquedas), d = Math.round(14 + 34 * Math.sqrt((n.fuentes || 0) / maxF)), c = color(n.entrada);
+      if (!n.nueva && n.cuadrante_previo && !sinDato && n.busquedas_previas != null) {
         const px = posX(n.nichos_previos), py = posY(n.busquedas_previas);
         if (Math.abs(px - x) + Math.abs(py - y) > 2) {
           lineas += `<line x1="${px}" y1="${py}" x2="${x}" y2="${y}" stroke="#8A96A3" stroke-width="1.5" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"/>`;
@@ -123,22 +136,31 @@
         }
       }
       const on = n.id === S.sel;
-      burbujas += `<button type="button" class="burbuja${on ? " on" : ""}" data-id="${esc(n.id)}" aria-pressed="${on}" aria-label="Ver detalle: ${esc(n.nombre)}" style="left:${x}%;top:${y}%"><span class="c" style="width:${d}px;height:${d}px;background:${c}4D;border-color:${c};border-style:${n.nueva ? "dashed" : "solid"}"></span><span class="t">${esc(corto(n.nombre))}</span></button>`;
+      const boton = `<button type="button" class="burbuja${on ? " on" : ""}" data-id="${esc(n.id)}" aria-pressed="${on}" aria-label="Ver detalle: ${esc(n.nombre)}" style="left:${x}%;top:${y}%"><span class="c" style="width:${d}px;height:${d}px;background:${c}4D;border-color:${c};border-style:${n.nueva ? "dashed" : "solid"}"></span><span class="t">${esc(corto(n.nombre))}</span></button>`;
+      if (sinDato) banda += boton; else burbujas += boton;
     });
     const entradas = [...new Set(narr.map((n) => n.entrada))];
-    const leyenda = `<div class="leyenda"><span class="muted" style="font-weight:600">Nicho de entrada:</span>${entradas.map((e) => `<span class="p"><i style="background:${color(e)}"></i>${esc(nNicho(e))}</span>`).join("")}<span class="muted">Borde punteado = tema nuevo</span><span class="muted">Línea punteada = recorrido desde la semana anterior</span><span class="muted">Tamaño = ${hayIG ? "cobertura + interacción en Instagram" : "cobertura (titulares)"}</span></div>`;
+    const leyenda = `<div class="leyenda"><span class="muted" style="font-weight:600">Nicho de entrada:</span>${entradas.map((e) => `<span class="p"><i style="background:${color(e)}"></i>${esc(nNicho(e))}</span>`).join("")}<span class="muted">Borde punteado = tema nuevo</span><span class="muted">Línea punteada = recorrido desde la semana anterior</span><span class="muted">Tamaño = cantidad de fuentes</span></div>`;
     const grupos = ["busca", "trascendio", "burbuja", "conversa"].map((q) => {
       const items = narr.filter((n) => n.cuadrante === q);
       return `<div class="cuadlista${q === "trascendio" ? " tr" : ""}"><div class="small" style="font-weight:600;color:${q === "trascendio" ? "var(--blue2)" : "var(--muted)"}">${CUAD[q]}</div><div class="pills" style="margin-top:8px">${items.length ? items.map((n) => `<button type="button" class="pildora" data-id="${esc(n.id)}" style="border-color:${color(n.entrada)};${n.id === S.sel ? `background:${color(n.entrada)};color:#fff` : ""}">${esc(corto(n.nombre))}</button>`).join("") : '<span class="xs muted">Ninguna esta semana</span>'}</div></div>`;
     }).join("");
+    const tot = totNichos(), mN = S.datos.ajustes.trasciende.min_nichos, mB = S.datos.ajustes.trasciende.min_busquedas;
+    const corteX = Math.round((100 * mN) / tot), corteY = Math.round(100 - 100 * fracY(mB));
+    const ticksX = [0, mN, Math.round(tot / 2) > mN ? Math.round(tot / 2) : null, tot].filter((v) => v != null)
+      .map((v) => `<span style="left:${(100 * v) / tot}%">${v}</span>`).join("");
+    const ticksY = [1, mB, 10, maxB()].filter((v, i, a) => v <= maxB() && a.indexOf(v) === i)
+      .map((v) => `<span class="tick-y" aria-hidden="true" style="top:${posY(v)}%">×${v}</span>`).join("");
     $("matriz").innerHTML = `
-      <div class="fila"><h2>¿Qué trascendió esta semana?${tip("Cada punto es una narrativa. A la derecha, cruza más nichos; arriba, se busca más en Google. El tamaño es la cobertura en medios y la línea punteada muestra dónde estaba la semana anterior.")}</h2><span class="small muted">Elige una narrativa para ver su detalle</span></div>
+      <div class="fila"><h2>¿Qué trascendió esta semana?${tip("Cada punto es una narrativa. A la derecha, cruza más nichos; arriba, se busca más en Google. El tamaño es la cantidad de fuentes y la línea punteada muestra dónde estaba la semana anterior. Los ejes tienen números: abajo, nichos alcanzados; a la izquierda, veces lo habitual en búsquedas.")}</h2><span class="small muted">Elige una narrativa para ver su detalle</span></div>
       ${rev("trascendio") ? '<p class="xs muted" style="margin:0">En revisión: la altura (búsquedas en Google) todavía tiene errores conocidos. El cruce entre nichos sí se puede leer; no uses todavía el cuadrante «Trascendió» para sacar conclusiones.</p>' : ""}
       ${narr.length ? `<div class="m-desk" style="display:flex;flex-direction:column;gap:8px"><div class="matriz"><div class="eje-y">Se busca en Google →</div><div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:8px">
-        <div class="plano"><div class="cuad">${CUAD.busca}</div><div class="cuad tr">${CUAD.trascendio}</div><div class="cuad bl">${CUAD.burbuja}</div><div class="cuad br">${CUAD.conversa}</div>
-        <svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none">${lineas}</svg>${fantasmas}${burbujas}</div>
+        <div class="plano" style="grid-template-columns:${corteX}% minmax(0,1fr);grid-template-rows:minmax(0,1fr) ${100 - corteY}%"><div class="cuad">${CUAD.busca}</div><div class="cuad tr">${CUAD.trascendio}</div><div class="cuad bl">${CUAD.burbuja}</div><div class="cuad br">${CUAD.conversa}</div>
+        <svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none">${lineas}</svg>${ticksY}${fantasmas}${burbujas}</div>
+        ${banda ? `<div class="banda"><span class="xs muted">Sin dato de búsquedas</span>${banda}</div>` : ""}
+        <div class="ticks-x" aria-hidden="true">${ticksX}</div>
         <div class="small muted" style="text-align:center;font-weight:600">Cruza nichos →</div>${leyenda}</div></div></div>
-        <div class="m-mob" style="flex-direction:column;gap:14px">${grupos}</div>` : '<p class="vacio">Todavía no hay suficientes titulares para detectar narrativas.</p>'}`;
+        <div class="m-mob" style="flex-direction:column;gap:14px">${grupos}${leyenda}</div>` : '<p class="vacio">Todavía no hay suficientes titulares para detectar narrativas.</p>'}`;
     $("matriz").querySelectorAll("[data-id]").forEach((b) => (b.onclick = () => elegir(b.dataset.id, true)));
   }
 
@@ -360,10 +382,10 @@
     const vals = lineas.flatMap(([k]) => (d[k] || []).filter((v) => v != null));
     const conDato = (d.total || []).filter((v) => v != null).length;
     if (conDato < 2) return '<p class="xs muted" style="margin:0">La evolución semanal aparece cuando haya al menos dos semanas con datos (se completa al correr el histórico de 3 meses).</p>';
-    const max = Math.max(5, ...vals), W = 600, H = 160, x = (i) => 30 + (i * (W - 40)) / Math.max(1, n - 1), y = (v) => H - 20 - (v / max) * (H - 30);
+    const max = Math.max(5, ...vals), W = 600, H = 160, x = (i) => 46 + (i * (W - 56)) / Math.max(1, n - 1), y = (v) => H - 20 - (v / max) * (H - 30);
     const path = (arr) => { let p = "", abierto = false; (arr || []).forEach((v, i) => { if (v == null) { abierto = false; return; } p += `${abierto ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`; abierto = true; }); return p; };
-    const fechas = [[0, "start"], [Math.floor((n - 1) / 2), "middle"], [n - 1, "end"]].map(([i, ancla]) => `<text x="${x(i)}" y="${H - 4}" font-size="10" fill="#4F5B67" text-anchor="${ancla}">${esc(fechaLarga(se.semanas[i]))}</text>`).join("");
-    const ejes = [0, max / 2, max].map((v) => `<line x1="30" x2="${W - 10}" y1="${y(v)}" y2="${y(v)}" stroke="#EEF0F3"/><text x="26" y="${y(v) + 3}" font-size="10" fill="#4F5B67" text-anchor="end">${Math.round(v)}%</text>`).join("");
+    const fechas = [[0, "start"], [Math.floor((n - 1) / 2), "middle"], [n - 1, "end"]].map(([i, ancla]) => `<text x="${x(i)}" y="${H - 4}" font-size="14" fill="#4F5B67" text-anchor="${ancla}">${esc(fechaLarga(se.semanas[i]))}</text>`).join("");
+    const ejes = [0, max / 2, max].map((v) => `<line x1="46" x2="${W - 10}" y1="${y(v)}" y2="${y(v)}" stroke="#EEF0F3"/><text x="40" y="${y(v) + 5}" font-size="14" fill="#4F5B67" text-anchor="end">${Math.round(v)}%</text>`).join("");
     return `<div><div style="font-weight:600;font-size:14px;margin-bottom:4px">Evolución semanal del peso del tema${tip("Qué parte de lo publicado cada semana trata de este tema, en todos los nichos y en cada lado. Las semanas sin suficientes publicaciones quedan en blanco.")}</div>
       <svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:640px;height:auto" role="img" aria-label="Evolución semanal del tema">${ejes}${lineas.map(([k, , c]) => `<path d="${path(d[k])}" fill="none" stroke="${c}" stroke-width="${k === "total" ? 1.5 : 2.5}" ${k === "total" ? 'stroke-dasharray="4 3"' : ""} stroke-linejoin="round" stroke-linecap="round"/>`).join("")}${fechas}</svg>
       <div class="leyenda" style="border:0;padding:0">${lineas.map(([, nom, c]) => `<span class="p"><i style="background:${c}"></i>${esc(nom)}</span>`).join("")}</div></div>`;

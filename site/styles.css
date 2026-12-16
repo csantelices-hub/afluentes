@@ -51,11 +51,12 @@ details.analisis p{margin:8px 0 0;font-size:14px;line-height:1.6;color:var(--ink
 
 .tip{position:relative;display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;border:1px solid var(--soft);color:var(--muted);font-size:11px;font-weight:600;cursor:help;margin-left:6px;vertical-align:middle;font-family:Inter,sans-serif;text-transform:none;letter-spacing:0}
 .tipbox{display:none;position:absolute;z-index:40;left:50%;top:24px;transform:translateX(-50%);width:240px;background:var(--ink);color:#fff;font-size:12px;font-weight:400;line-height:1.45;padding:10px 12px;border-radius:8px;text-align:left}
-.tip:hover .tipbox,.tip:focus .tipbox{display:block}
+.tip{background:none;padding:0;line-height:1}
+.tip:hover .tipbox,.tip:focus-visible .tipbox,.tip.open .tipbox{display:block}
 
 .matriz{display:flex;gap:12px}
 .eje-y{writing-mode:vertical-rl;transform:rotate(180deg);font-size:13px;font-weight:600;color:var(--muted);text-align:center}
-.plano{position:relative;height:400px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:8px}
+.plano{position:relative;height:400px;margin-left:32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:8px}
 .cuad{border:1px solid var(--line);border-radius:10px;padding:12px;font-size:13px;font-weight:600;color:var(--muted);display:flex}
 .cuad.tr{border:2px solid var(--blue);background:var(--bluebg);padding:11px;color:var(--blue2);justify-content:flex-end}
 .cuad.bl{align-items:flex-end}.cuad.br{align-items:flex-end;justify-content:flex-end}
@@ -67,8 +68,13 @@ details.analisis p{margin:8px 0 0;font-size:14px;line-height:1.6;color:var(--ink
 .fantasma{position:absolute;width:12px;height:12px;border-radius:50%;border:1.5px dashed var(--soft);background:#fff;transform:translate(-50%,-50%)}
 .leyenda{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12px;color:var(--ink2);border-top:1px solid var(--line2);padding-top:10px}
 .leyenda .p{display:flex;align-items:center;gap:6px}.leyenda .p i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.tick-y{position:absolute;left:-32px;width:28px;text-align:right;transform:translateY(-50%);font-size:11px;color:var(--muted);pointer-events:none}
+.ticks-x{position:relative;height:16px;margin-left:32px;font-size:11px;color:var(--muted)}
+.ticks-x span{position:absolute;transform:translateX(-50%)}
+.banda{position:relative;height:56px;margin-left:32px;border:1px dashed var(--line);border-radius:10px;padding:6px 10px}
+.banda .burbuja{top:60%!important}
 .m-mob{display:none}
-@media (max-width:720px){.m-desk{display:none!important}.m-mob{display:flex}header.cab h1{font-size:30px}main{padding:20px 16px 40px}.card{padding:18px}}
+@media (max-width:720px){.tipbox{width:min(240px,80vw)}.m-mob .leyenda{border-top:0;padding-top:0}.m-desk{display:none!important}.m-mob{display:flex}header.cab h1{font-size:30px}main{padding:20px 16px 40px}.card{padding:18px}}
 .cuadlista{border:1px solid var(--line);border-radius:10px;padding:12px}
 .cuadlista.tr{border:2px solid var(--blue);background:var(--bluebg)}
 .pildora{font-size:14px;padding:8px 12px;min-height:40px;border-radius:999px;cursor:pointer;border:2px solid;background:#fff;color:var(--ink)}
