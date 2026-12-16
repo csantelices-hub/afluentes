@@ -9,3 +9,4 @@ scikit-learn>=1.4,<2
 pytrends==4.9.2
 anthropic>=0.40,<3
 pytest>=8,<10
+cryptography>=42,<47

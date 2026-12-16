@@ -10,13 +10,16 @@ from __future__ import annotations
 import argparse
 
 from . import actores, agenda, construir_sitio, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, tendencias
-from .comun import DATOS, ajustes, articulos_recientes, guardar_uso, hoy, leer_json, log, temas_fijos
+from .comun import DATOS, ajustes, articulos_recientes, cifrar_guardados, guardar_uso, hoy, leer_json, log, temas_fijos
 
 
 def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> dict:
     cfg = ajustes()
     fecha = fecha or hoy()
     estado_ig = {"activo": False}
+    cifradas = cifrar_guardados()
+    if cifradas:
+        log.info("Privacidad: %s publicaciones de Instagram guardadas quedaron cifradas", cifradas)
     if con_red:
         recolectar_medios.recolectar()
         estado_ig = instagram.correr()

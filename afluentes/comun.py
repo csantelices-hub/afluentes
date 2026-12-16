@@ -98,8 +98,61 @@ def leer_json(ruta: Path, defecto=None):
         return json.load(f)
 
 
+# ---------- cifrado de lo que entrega Meta ----------
+# El repositorio es público y los términos de Meta limitan compartir lo que entrega su API. El texto y el
+# enlace de cada publicación de Instagram se guardan cifrados con la clave AFLUENTES_CLAVE (un secreto de
+# GitHub). La corrida los lee descifrados; en el repositorio solo se ve un bloque ilegible.
+_CIFRADOS = ("titulo", "enlace")
+
+
+def _fernet():
+    """La clave sale del secreto AFLUENTES_CLAVE: cualquier frase larga sirve (se convierte en una clave de 32 bytes)."""
+    frase = os.environ.get("AFLUENTES_CLAVE")
+    if not frase:
+        return None
+    import base64
+    import hashlib
+    from cryptography.fernet import Fernet
+    return Fernet(base64.urlsafe_b64encode(hashlib.sha256(frase.encode()).digest()))
+
+
+def _cifrar(fila: dict, fer) -> dict:
+    if fila.get("canal") != "instagram" or "cifrado" in fila:
+        return fila
+    datos = json.dumps({c: fila.get(c) for c in _CIFRADOS}, ensure_ascii=False).encode()
+    salida = {k: v for k, v in fila.items() if k not in _CIFRADOS}
+    salida["cifrado"] = fer.encrypt(datos).decode()
+    return salida
+
+
+def _descifrar(fila: dict, fer) -> dict:
+    if "cifrado" not in fila:
+        return fila
+    salida = {k: v for k, v in fila.items() if k != "cifrado"}
+    if fer is None:  # sin la clave (por ejemplo, en un computador local): la publicación queda sin texto
+        return salida | {"titulo": "", "enlace": ""}
+    return salida | json.loads(fer.decrypt(fila["cifrado"].encode()))
+
+
+def _preparar(filas: list[dict]) -> list[dict] | None:
+    """Filas listas para guardar. En GitHub sin la clave, las publicaciones de Instagram no se guardan
+    (mejor perderlas que dejarlas legibles en el repositorio público). Devuelve None si no hay nada que cambiar."""
+    if not any(f.get("canal") == "instagram" and "cifrado" not in f for f in filas):
+        return None
+    fer = _fernet()
+    if fer is None:
+        if os.environ.get("GITHUB_ACTIONS"):
+            log.warning("Falta el secreto AFLUENTES_CLAVE: las publicaciones de Instagram no se guardan")
+            return [f for f in filas if f.get("canal") != "instagram" or "cifrado" in f]
+        return None  # computador local: no se sube a ningún lado
+    return [_cifrar(f, fer) for f in filas]
+
+
 def anexar_jsonl(ruta: Path, filas: list[dict]) -> None:
     ruta.parent.mkdir(parents=True, exist_ok=True)
+    listas = _preparar(filas)
+    if listas is not None:
+        filas = listas
     with open(ruta, "a", encoding="utf-8") as f:
         for fila in filas:
             f.write(json.dumps(fila, ensure_ascii=False) + "\n")
@@ -109,7 +162,34 @@ def leer_jsonl(ruta: Path) -> list[dict]:
     if not ruta.exists():
         return []
     with open(ruta, encoding="utf-8") as f:
-        return [json.loads(l) for l in f if l.strip()]
+        filas = [json.loads(l) for l in f if l.strip()]
+    if any("cifrado" in x for x in filas):
+        fer = _fernet()
+        filas = [_descifrar(x, fer) for x in filas]
+    return filas
+
+
+def cifrar_guardados() -> int:
+    """Cifra las publicaciones de Instagram que hayan quedado sin cifrar en data/articulos. Devuelve cuántas."""
+    total = 0
+    for ruta in sorted((DATOS / "articulos").glob("*.jsonl")):
+        with open(ruta, encoding="utf-8") as f:
+            crudas = [json.loads(l) for l in f if l.strip()]
+        n = sum(1 for x in crudas if x.get("canal") == "instagram" and "cifrado" not in x)
+        if not n:
+            continue
+        if _fernet() is None:  # sin clave no se toca nada: se cifran cuando exista el secreto
+            if os.environ.get("GITHUB_ACTIONS"):
+                log.warning("Falta el secreto AFLUENTES_CLAVE: quedan publicaciones de Instagram sin cifrar")
+            return 0
+        nuevas = _preparar(crudas)
+        tmp = ruta.with_name(ruta.name + ".tmp")
+        with open(tmp, "w", encoding="utf-8") as f:
+            for fila in nuevas:
+                f.write(json.dumps(fila, ensure_ascii=False) + "\n")
+        os.replace(tmp, ruta)
+        total += n
+    return total
 
 
 _MEDIDA = re.compile(r"\b\d+([.,]\d+)?(cm|mm|mts?|kg|grs?|lts?|ml|cc|gb|tb|mah)\b|\b\d+([.,]\d+)?\s?x\s?\d+([.,]\d+)?\s?(cm|mm|m|mts)?\b|\d+([.,]\d+)?/\d+\"", re.I)
@@ -184,7 +264,7 @@ def articulos_recientes(dias: int, hasta: dt.date | None = None) -> list[dict]:
     for i in range(dias):
         dia = hasta - dt.timedelta(days=i)
         for a in leer_jsonl(DATOS / "articulos" / f"{dia.isoformat()}.jsonl"):
-            if es_ruido(a) or (a.get("canal") in _CANALES_WEB and a.get("dominio") in tiendas):
+            if not a.get("titulo") or es_ruido(a) or (a.get("canal") in _CANALES_WEB and a.get("dominio") in tiendas):
                 continue
             clave = a.get("enlace") or (a["fuente"], a["titulo"])
             if clave in vistos:

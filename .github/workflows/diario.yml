@@ -37,6 +37,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          AFLUENTES_CLAVE: ${{ secrets.AFLUENTES_CLAVE }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python -m afluentes.main ${{ inputs.lectura && '--lectura' || '' }}
       - name: Guardar datos en el repositorio

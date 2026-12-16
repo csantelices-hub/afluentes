@@ -30,6 +30,7 @@ jobs:
       - name: Revisar cada fuente
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          AFLUENTES_CLAVE: ${{ secrets.AFLUENTES_CLAVE }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           DIAS: ${{ inputs.dias }}
         run: python -m afluentes.revisar_fuentes "$DIAS"
