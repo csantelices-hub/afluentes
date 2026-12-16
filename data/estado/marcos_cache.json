@@ -84,17 +84,17 @@
   "por": "ia"
  },
  "depo-9fab175d17": {
-  "nombre": "Final de Copa Chile 2026 entre Colo Colo y U",
-  "busqueda": "final Copa Chile",
+  "nombre": "Final de Copa Chile Colo Colo vs U",
+  "busqueda": "Copa Chile",
   "marco": "identidad",
-  "resumen": "Cobertura de la final de la Copa Chile 2026 entre Colo Colo y Universidad de Chile, que terminó con victoria de la U por penales.",
+  "resumen": "Cobertura de la final de la Copa Chile 2026 entre Colo Colo y Universidad de Chile, con horarios, árbitro, alineaciones, incidentes y el resultado a favor de la U.",
   "por": "ia"
  },
  "trab-fd665e7cfa": {
   "nombre": "Debate sobre el IFE para cesantes",
   "busqueda": "IFE cesantes",
   "marco": "economia",
-  "resumen": "El Congreso aprobó y luego discutió nuevos Ingresos Familiares de Emergencia para cesantes, con el ministro Quiroz cuestionando su constitucionalidad y el Gobierno evaluando recurrir al Tribunal Constitucional.",
+  "resumen": "La Cámara aprobó nuevos IFE para cesantes, pero el Gobierno y la Comisión de Hacienda del Senado cuestionan su constitucionalidad y costo, por lo que la medida podría ser rechazada o llevada al Tribunal Constitucional.",
   "por": "ia"
  },
  "gobi-e15f609d39": {
@@ -106,9 +106,9 @@
  },
  "inte-65f1b5e246": {
   "nombre": "Gadi Eisenkot asume como primer ministro de Israel",
-  "busqueda": "Gadi Eisenkot Israel",
+  "busqueda": "Eisenkot Israel",
   "marco": "seguridad",
-  "resumen": "Gadi Eisenkot reemplaza a Benjamín Netanyahu como primer ministro de Israel tras una votación en el Parlamento, con reacciones nacionales e internacionales y protestas de simpatizantes de Netanyahu.",
+  "resumen": "El exjefe del Estado Mayor Gadi Eisenkot reemplaza a Benjamín Netanyahu como primer ministro de Israel tras una votación en el Parlamento.",
   "por": "ia"
  },
  "medi-e12e2e6b7d": {
@@ -126,17 +126,17 @@
   "por": "ia"
  },
  "segu-ea37d34513": {
-  "nombre": "Búsqueda y hallazgo de carabinero en Machalí",
-  "busqueda": "carabinero Machalí",
-  "marco": "seguridad",
-  "resumen": "Un carabinero desaparecido tras ser arrastrado por la corriente de un río en Machalí fue hallado muerto en el río Cachapoal, tras días de búsqueda.",
+  "nombre": "Búsqueda y hallazgo de carabinero arrastrado por río en Machalí",
+  "busqueda": "Machalí carabinero",
+  "marco": "humano",
+  "resumen": "Un carabinero desaparecido tras ser arrastrado con su camioneta por una crecida del río en Machalí fue encontrado muerto tras días de búsqueda.",
   "por": "ia"
  },
  "medi-9145198156": {
   "nombre": "Prevención de incendios forestales en Chile",
-  "busqueda": "incendios forestales Chile",
+  "busqueda": "incendios forestales",
   "marco": "seguridad",
-  "resumen": "Una serie de titulares sobre medidas de prevención, alerta temprana, planes de emergencia, campañas y cifras relacionadas con los incendios forestales en distintas regiones de Chile.",
+  "resumen": "Una serie de noticias sobre medidas, campañas, fiscalizaciones y equipamiento para prevenir incendios forestales en Chile durante la temporada 2026-2027.",
   "por": "ia"
  },
  "segu-e80575065a": {
@@ -182,17 +182,17 @@
   "por": "ia"
  },
  "segu-d5d4e2baba": {
-  "nombre": "Prisión preventiva por crimen de Maximiliano Rosas",
-  "busqueda": "crimen Maximiliano Rosas",
+  "nombre": "Crimen de Maximiliano Rosas en Bellavista",
+  "busqueda": "Maximiliano Rosas",
   "marco": "seguridad",
-  "resumen": "Los tres imputados por el crimen de Maximiliano Rosas en Bellavista quedaron en prisión preventiva, mientras avanzan las investigaciones sobre su participación y antecedentes.",
+  "resumen": "Formalización y prisión preventiva de tres imputados por la muerte del estudiante Maximiliano Rosas en Bellavista, con detalles de su rol, antecedentes del tercer detenido y efectos en el barrio.",
   "por": "ia"
  },
  "gobi-ebf1f70e7f": {
-  "nombre": "Salida de Iván Poduje del gabinete de Kast",
-  "busqueda": "Iván Poduje salida",
-  "marco": "identidad",
-  "resumen": "Noticias sobre la salida de Iván Poduje del gabinete de Kast y sus repercusiones, incluidas encuestas de aprobación y reacciones políticas.",
+  "nombre": "Salida de Iván Poduje del gabinete",
+  "busqueda": "Poduje",
+  "marco": "soluciones",
+  "resumen": "Análisis y consecuencias políticas de la salida de Iván Poduje del gabinete de Kast, incluyendo encuestas de aprobación y cambios en el gabinete.",
   "por": "ia"
  },
  "gobi-a86692b8ce": {
@@ -210,17 +210,17 @@
   "por": "ia"
  },
  "gene-2c92ff423f": {
-  "nombre": "Día Internacional de los Derechos Humanos 2025",
-  "busqueda": "Día Derechos Humanos",
+  "nombre": "Día Internacional de los Derechos Humanos en Chile",
+  "busqueda": "Derechos Humanos",
   "marco": "humano",
-  "resumen": "Múltiples instituciones, organizaciones, partidos y medios chilenos conmemoran el Día Internacional de los Derechos Humanos el 10 de diciembre con actividades, mensajes y reflexiones sobre dignidad, memoria y justicia.",
+  "resumen": "Diversas instituciones, organizaciones, partidos y personas en Chile conmemoran el Día Internacional de los Derechos Humanos el 10 de diciembre, con actividades, reflexiones y llamados a la memoria, la justicia y la dignidad.",
   "por": "ia"
  },
  "educ-5efe40a674": {
-  "nombre": "Contraloría detecta irregularidades en gratuidad universitaria",
-  "busqueda": "contraloría gratuidad universitaria",
+  "nombre": "Contraloría advierte riesgos en gratuidad universitaria",
+  "busqueda": "Gratuidad Contraloría",
   "marco": "seguridad",
-  "resumen": "La Contraloría detectó estudiantes con gratuidad cuyos padres superan los seis millones de pesos mensuales, más de 109 mil cambios en evaluaciones socioeconómicas y advirtió alto riesgo de asignación indebida del beneficio.",
+  "resumen": "La Contraloría detectó estudiantes con gratuidad cuyos padres superan los $6 millones mensuales y más de 109 mil cambios en evaluaciones socioeconómicas, advirtiendo alto riesgo de asignación indebida del beneficio.",
   "por": "ia"
  },
  "anim-a507ad7778": {
@@ -231,10 +231,10 @@
   "por": "ia"
  },
  "econ-d87c9f652e": {
-  "nombre": "Sexta convocatoria del Subsidio Eléctrico",
-  "busqueda": "subsidio eléctrico",
+  "nombre": "Sexta convocatoria del Subsidio Eléctrico en Chile",
+  "busqueda": "Subsidio Eléctrico",
   "marco": "economia",
-  "resumen": "Se abre la sexta convocatoria del Subsidio Eléctrico, con requisitos, montos y plazos para postular a descuentos en las cuentas de luz de los hogares vulnerables.",
+  "resumen": "Se informa sobre la sexta convocatoria del Subsidio Eléctrico, sus requisitos, montos, plazos y canales para postular al descuento en las cuentas de luz.",
   "por": "ia"
  },
  "salu-a8a7bfe40d": {
@@ -256,6 +256,55 @@
   "busqueda": "rebaja peaje Quillota",
   "marco": "economia",
   "resumen": "El Gobierno anunció una rebaja de 33,5% en la tarifa punta del peaje Troncal Quillota (Ruta 60-CH), que baja de $8.050 a $5.350, a cambio de extender la concesión.",
+  "por": "ia"
+ },
+ "medi-2edccc92d5": {
+  "nombre": "Contaminación del río Mapocho por Anglo American",
+  "busqueda": "Mapocho",
+  "marco": "seguridad",
+  "resumen": "Anglo American, operadora de la faena Los Bronces, es denunciada y fiscalizada por las descargas que contaminaron el río Mapocho y el suministro de agua potable de la Región Metropolitana.",
+  "por": "ia"
+ },
+ "segu-c5e24ff50d": {
+  "nombre": "Detención y formalización de hermanos Ñanco",
+  "busqueda": "hermanos Ñanco",
+  "marco": "seguridad",
+  "resumen": "Los hermanos Ñanco Pérez, detenidos en Argentina, son trasladados a Chile para ser formalizados por el robo con homicidio de Maximiliano Rosas.",
+  "por": "ia"
+ },
+ "anim-411bdc9851": {
+  "nombre": "Muerte del mono Punch en Japón",
+  "busqueda": "mono Punch",
+  "marco": "humano",
+  "resumen": "Murió Punch, el macaco japonés que se volvió viral por su peluche, generando conmoción, homenajes y cuestionamientos al zoológico y al cautiverio animal.",
+  "por": "ia"
+ },
+ "gobi-c5c00b3bd0": {
+  "nombre": "Encuestas de aprobación del Presidente Kast",
+  "busqueda": "Cadem Kast",
+  "marco": "economia",
+  "resumen": "Las encuestas Cadem y Criteria muestran caídas en la aprobación del Presidente Kast y alzas en su desaprobación a un año de su elección.",
+  "por": "ia"
+ },
+ "tecn-dbee57a56d": {
+  "nombre": "Inteligencia artificial y su impacto en Chile",
+  "busqueda": "inteligencia artificial",
+  "marco": "economia",
+  "resumen": "Artículos sobre cómo la inteligencia artificial está transformando empresas, empleo, regulación y gestión en Chile.",
+  "por": "ia"
+ },
+ "econ-5c73eefe5a": {
+  "nombre": "Proyecciones económicas del Banco Central 2026",
+  "busqueda": "IPoM diciembre",
+  "marco": "economia",
+  "resumen": "El Banco Central proyecta para 2026 una contracción de 0,5% del PIB, inflación cercana al 5% y el retorno a la meta del 3% postergado hasta mediados de 2028.",
+  "por": "ia"
+ },
+ "salu-cf210b549b": {
+  "nombre": "Muerte de médica chilena en Brasil",
+  "busqueda": "Katia Schulten",
+  "marco": "humano",
+  "resumen": "Una joven médica chilena de 29 años del CESFAM de Lota murió durante sus vacaciones en Brasil, lo que generó homenajes, duelo comunal y especulaciones sobre su causa de muerte.",
   "por": "ia"
  }
 }
