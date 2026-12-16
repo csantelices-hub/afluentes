@@ -16,6 +16,8 @@
   // Todo texto que viene de los datos (titulares, nombres) pasa por aquí antes de ir al HTML.
   const esc = (v) => String(v == null ? "" : v).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const url = (u) => (/^https?:\/\//i.test(u || "") ? esc(u) : "#");
+  const rev = (k) => ((S.datos && S.datos.ajustes && S.datos.ajustes.en_revision) || []).includes(k);
+  const REV = '<span class="xs muted" title="Esta medida se está corrigiendo">en revisión</span>';
   const tip = (t) => `<span class="tip" tabindex="0" aria-label="Ayuda: ${esc(t)}">?<span class="tipbox" aria-hidden="true">${esc(t)}</span></span>`;
   const nNicho = (id) => (S.datos.nichos_info[id] || { nombre: id }).nombre;
   const color = (id) => (S.datos.nichos_info[id] || { color: "#5B6672" }).color;
@@ -80,7 +82,7 @@
     const dif = k.narrativas_previas == null ? "sin comparación todavía" : `${k.narrativas - k.narrativas_previas >= 0 ? "+" : ""}${k.narrativas - k.narrativas_previas} respecto de la semana anterior`;
     $("kpis").innerHTML = `
       <div class="kpi"><div class="small muted">Narrativas detectadas${tip("Grupos de titulares sobre una misma noticia o debate, publicados por al menos 5 fuentes distintas. Se muestran las " + d.narrativas.length + " más grandes, ya revisadas por la IA.")}</div><div class="num">${num(k.narrativas)}</div><div class="xs muted">${esc(dif)}</div></div>
-      <div class="kpi dest"><div class="small" style="color:var(--blue2);font-weight:600">Trascendieron</div><div class="num" style="color:var(--blue2)">${num(k.trascendieron)}</div><div class="xs muted">cruzaron ${d.ajustes.trasciende.min_nichos} o más nichos y subieron en búsquedas</div></div>
+      <div class="kpi dest"><div class="small" style="color:var(--blue2);font-weight:600">Trascendieron</div><div class="num" style="color:var(--blue2)">${rev("trascendio") ? "—" : num(k.trascendieron)}</div><div class="xs muted">${rev("trascendio") ? "en revisión: la medida de búsquedas se está corrigiendo" : `cruzaron ${d.ajustes.trasciende.min_nichos} o más nichos y subieron en búsquedas`}</div></div>
       <div class="kpi"><div class="small muted">Temas nuevos creciendo</div><div class="num" style="color:var(--warn)">${num(k.nuevas_creciendo)}</div><div class="xs muted">no estaban la semana anterior y ya cruzan 2 o más nichos</div></div>
       <div class="kpi"><div class="small muted">Fuentes analizadas</div><div class="num">${num(k.fuentes_activas)}<span style="font-size:18px" class="muted"> de ${num(k.fuentes)}</span></div><div class="xs muted">${num(k.titulares)} titulares en ${num(k.nichos)} nichos esta semana</div></div>`;
   }
@@ -91,7 +93,7 @@
     const tit = (l.titulares || []).map((t) => `<li>${t.lado ? `<span class="xs" style="font-weight:600;color:${color(t.lado)}">${esc(LADO[t.lado] || t.lado)}${t.tema ? " · " + esc(t.tema) : ""}</span><br>` : ""}<a class="ext" href="${url(t.enlace)}" target="_blank" rel="noopener noreferrer">${esc(t.titulo)}${EXT}</a> <span class="muted">· ${esc(t.fuente)}</span></li>`).join("");
     const temas = (l.temas || []).map((t) => {
       const d = t.cambio == null ? "" : Math.abs(t.cambio) < 0.3 ? '<span class="xs muted">=</span>' : `<span class="xs" style="color:${t.cambio > 0 ? "var(--blue2)" : "var(--warn)"}">${t.cambio > 0 ? "▲" : "▼"} ${Math.abs(t.cambio).toFixed(1)}</span>`;
-      return `<tr><td style="font-weight:600">${esc(t.tema)}</td><td>${Number(t.peso).toLocaleString("es-CL", { maximumFractionDigits: 1 })} % ${d}</td><td class="small">${esc(t.lado)}</td><td class="small">${esc(t.actor || "—")}</td></tr>`;
+      return `<tr><td style="font-weight:600">${esc(t.tema)}</td><td>${Number(t.peso).toLocaleString("es-CL", { maximumFractionDigits: 1 })} % ${d}</td><td class="small">${rev("inclinacion") ? REV : esc(t.lado)}</td><td class="small">${esc(t.actor || "—")}</td></tr>`;
     }).join("");
     const an = (l.analisis || []).map((p) => `<h3 style="font-size:15px;margin:14px 0 4px">${esc(p.titulo)}</h3><p style="margin:0">${esc(p.texto)}</p>`).join("");
     $("lectura").innerHTML = `
@@ -131,6 +133,7 @@
     }).join("");
     $("matriz").innerHTML = `
       <div class="fila"><h2>¿Qué trascendió esta semana?${tip("Cada punto es una narrativa. A la derecha, cruza más nichos; arriba, se busca más en Google. El tamaño es la cobertura en medios y la línea punteada muestra dónde estaba la semana anterior.")}</h2><span class="small muted">Elige una narrativa para ver su detalle</span></div>
+      ${rev("trascendio") ? '<p class="xs muted" style="margin:0">En revisión: la altura (búsquedas en Google) todavía tiene errores conocidos. El cruce entre nichos sí se puede leer; no uses todavía el cuadrante «Trascendió» para sacar conclusiones.</p>' : ""}
       ${narr.length ? `<div class="m-desk" style="display:flex;flex-direction:column;gap:8px"><div class="matriz"><div class="eje-y">Se busca en Google →</div><div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:8px">
         <div class="plano"><div class="cuad">${CUAD.busca}</div><div class="cuad tr">${CUAD.trascendio}</div><div class="cuad bl">${CUAD.burbuja}</div><div class="cuad br">${CUAD.conversa}</div>
         <svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none">${lineas}</svg>${fantasmas}${burbujas}</div>
@@ -271,7 +274,7 @@
       if (Math.abs(d) < 0.3) return ' <span class="xs muted">=</span>';
       return ` <span class="xs" style="color:${d > 0 ? "var(--blue2)" : "var(--warn)"}">${d > 0 ? "▲" : "▼"} ${Math.abs(d).toFixed(1)}</span>`;
     };
-    const barra = (v) => (v == null ? '<span class="xs muted">poco dato</span>' :
+    const barra = (v) => (rev("inclinacion") ? REV : v == null ? '<span class="xs muted">poco dato</span>' :
       `<span class="incl" role="img" aria-label="Inclinación ${v}"><i style="left:${(v + 1) * 50}%"></i></span>`);
     const tabla = filas.map((t) => `<tr class="fila-tema${t.id === S.tema ? " sel" : ""}" data-t="${esc(t.id)}" tabindex="0">
         <td style="font-weight:600">${esc(t.nombre)}</td><td>${pct(t.peso_total)}${delta(t)}</td>
@@ -351,6 +354,7 @@
   function grafSerie(tid) {
     const se = (S.datos.agenda || {}).series;
     if (!se || !se.temas || !se.temas[tid]) return "";
+    if (rev("serie")) return '<p class="xs muted" style="margin:0">Evolución semanal: en revisión. Las semanas antiguas tienen muy pocos datos para comparar.</p>';
     const d = se.temas[tid], n = se.semanas.length;
     const lineas = [["total", "Todos los nichos", "#5B6672"], ["derecha", "Derecha", color("derecha")], ["izquierda", "Izquierda", color("izquierda")], ["ambientalismo", "Ambientalismo", color("ambientalismo")]];
     const vals = lineas.flatMap(([k]) => (d[k] || []).filter((v) => v != null));

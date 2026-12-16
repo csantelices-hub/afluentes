@@ -42,7 +42,12 @@ def _pct(v) -> str:
     return "—" if v is None else f"{v:.1f} %".replace(".", ",")
 
 
+_SIN_LADO = False  # True cuando la inclinación está «en revisión» (config/ajustes.yaml): no se menciona
+
+
 def _lado(incl) -> str:
+    if _SIN_LADO:
+        return ""
     if incl is None:
         return "poco presente en ambos lados"
     if incl >= 0.4:
@@ -91,7 +96,8 @@ def plantilla(datos: dict) -> dict:
             d = _delta(t)
             cambio = "" if d is None else (f", {'sube' if d > 0.3 else 'baja' if d < -0.3 else 'estable'}"
                                             + (f" {abs(d):.1f} pts".replace(".", ",") if abs(d) > 0.3 else ""))
-            lineas.append(f"{t['nombre']} ({_pct(t['peso_total'])}{cambio}; {_lado(t['inclinacion'])})")
+            lado = _lado(t["inclinacion"])
+            lineas.append(f"{t['nombre']} ({_pct(t['peso_total'])}{cambio}{'; ' + lado if lado else ''})")
         secciones[SECCIONES[0]] = "Los cinco temas con más peso: " + "; ".join(lineas) + "."
 
     # 2. Actores
@@ -144,7 +150,7 @@ def plantilla(datos: dict) -> dict:
         for t in amb:
             fuera = sorted(((n, v) for n, v in t["peso"].items() if n != "ambientalismo"), key=lambda kv: -kv[1])[:3]
             p = (f"{t['nombre']} pesa {_pct(t['peso'].get('ambientalismo', 0))} en el ambientalismo y {_pct(t['peso_total'])} en el total"
-                 f"; {_lado(t['inclinacion'])}")
+                 + (f"; {_lado(t['inclinacion'])}" if _lado(t["inclinacion"]) else ""))
             if fuera:
                 p += "; fuera del ambientalismo, donde más pesa es " + ", ".join(f"{_nombre_nicho(n)} ({_pct(v)})" for n, v in fuera)
             if _principal(t):
@@ -177,6 +183,25 @@ def plantilla(datos: dict) -> dict:
             "analisis": [{"titulo": s, "texto": secciones[s]} for s in SECCIONES if s in secciones], "por": "plantilla"}
 
 
+def _sin_medidas_en_revision(datos: dict) -> dict:
+    """Copia de los datos sin las medidas «en revisión», para que la minuta no las use."""
+    import copy
+    global _SIN_LADO
+    rev = set(ajustes().get("en_revision") or [])
+    _SIN_LADO = "inclinacion" in rev
+    if not rev & {"inclinacion", "trascendio"}:
+        return datos
+    d = copy.deepcopy(datos)
+    if "inclinacion" in rev:
+        for t in (d.get("agenda") or {}).get("temas") or []:
+            t["inclinacion"] = None
+    if "trascendio" in rev:
+        for r in d.get("narrativas") or []:
+            r["cuadrante"] = None
+            r["busquedas"] = None
+    return d
+
+
 # ---------------- con IA ----------------
 
 def _datos_para_ia(datos: dict) -> dict:
@@ -203,6 +228,13 @@ def _datos_para_ia(datos: dict) -> dict:
 
 
 def con_claude(datos: dict) -> dict:
+    rev = set(ajustes().get("en_revision") or [])
+    extra = ""
+    if "inclinacion" in rev:
+        extra += "No uses ni menciones la inclinación entre derecha e izquierda: esa medida está en revisión. "
+    if "trascendio" in rev:
+        extra += ("No digas que una narrativa «trascendió» ni uses las búsquedas en Google: esa medida está en revisión; "
+                  "sí puedes decir en cuántos nichos aparece. ")
     prompt = (
         "Eres analista de Afluentes, observatorio interno de Sigue al Chungungo (FIMA) que mira qué temas y narrativas "
         "circulan en Chile y cómo los cubren distintos nichos, en especial la derecha digital, la izquierda digital y el "
@@ -212,7 +244,7 @@ def con_claude(datos: dict) -> dict:
         "(miden agenda, no posturas); la inclinación va de -1 (solo izquierda) a +1 (solo derecha); en las narrativas, "
         "«busquedas» es cuántas veces el día de más búsquedas en Google de la semana superó lo habitual (vacío: pocas búsquedas). Para describir cómo "
         "cuenta cada lado un tema, básate en los titulares de ejemplo y en los actores que nombra, y dilo con cautela "
-        "(son muestras). Nombra solo personas públicas que aparezcan en los datos. Frases cortas y claras.\n\n"
+        "(son muestras). Nombra solo personas públicas que aparezcan en los datos. Frases cortas y claras. " + extra + "\n\n"
         f"DATOS:\n{json.dumps(_datos_para_ia(datos), ensure_ascii=False)}\n\n"
         "Responde solo con un objeto JSON: {\"puntos\": [3 a 5 frases de una línea con lo principal], \"secciones\": "
         "{" + ", ".join(f'"{s}": "1 párrafo corto"' for s in SECCIONES) + "}}."
@@ -225,12 +257,15 @@ def con_claude(datos: dict) -> dict:
 
 
 def escribir(datos: dict, forzar: bool = False) -> dict:
+    datos = _sin_medidas_en_revision(datos)
     fecha = datos["fecha"]
     d = dt.date.fromisoformat(fecha)
     semana = f"{d.isocalendar().year}-S{d.isocalendar().week:02d}"
     ruta = DATOS / "lecturas" / f"{semana}.json"
     previa = leer_json(ruta)
-    if previa and not forzar and d.weekday() != 0 and previa.get("por") == "ia":
+    rev = sorted(ajustes().get("en_revision") or [])
+    # Si cambian las medidas en revisión, la minuta de la semana se rehace (la vieja podría usarlas).
+    if previa and not forzar and d.weekday() != 0 and previa.get("por") == "ia" and previa.get("en_revision", []) == rev:
         return previa
     lectura = None
     if os.environ.get("ANTHROPIC_API_KEY"):
@@ -248,6 +283,6 @@ def escribir(datos: dict, forzar: bool = False) -> dict:
                 titulares.append(ej[0] | {"lado": lado, "tema": t["nombre"]})
     if not titulares:
         titulares = [r["titulares"][0] for r in datos.get("narrativas", [])[:3] if r.get("titulares")]
-    lectura |= {"semana": semana, "fecha": fecha, "titulares": titulares[:4]}
+    lectura |= {"semana": semana, "fecha": fecha, "titulares": titulares[:4], "en_revision": rev}
     escribir_json(ruta, lectura)
     return lectura

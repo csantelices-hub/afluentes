@@ -42,7 +42,7 @@ def construir(datos: dict) -> dict:
     cfg = ajustes()
     salida = {
         "generado": datos["fecha"],
-        "ajustes": {k: cfg[k] for k in ("min_fuentes_por_nicho", "trasciende", "confianza", "ventana_dias")},
+        "ajustes": {k: cfg[k] for k in ("min_fuentes_por_nicho", "trasciende", "confianza", "ventana_dias")} | {"en_revision": cfg.get("en_revision") or []},
         "nichos_info": {k: {"nombre": v["nombre"], "grupo": v.get("grupo", ""), "color": COLORES.get(k, "#5B6672")}
                         for k, v in nichos().items()},
         "marcos_info": {m["id"]: m["nombre"] for m in marcos()},

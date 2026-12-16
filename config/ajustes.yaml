@@ -26,6 +26,12 @@ proporcion_por_nicho:
 #   mínimos proporcionales de arriba, porque juntan muchas más publicaciones.
 # - Búsquedas: cuántas veces el pico de la última semana supera el nivel habitual del término
 #   (mediana de las 8 semanas anteriores). Se consulta cada término por separado.
+# Medidas que se están corrigiendo tras la validación externa: el tablero las oculta o las marca
+# «en revisión» y la minuta no las usa. Quitar un nombre de la lista vuelve a mostrarla.
+#   inclinacion: depende demasiado de pocas fuentes (Radio Agricultura pesa 56 % de la derecha)
+#   trascendio: la medida de búsquedas todavía tiene errores conocidos
+#   serie: las semanas antiguas tienen muy pocos datos
+en_revision: [inclinacion, trascendio, serie]
 trasciende:
   min_nichos: 5
   min_busquedas: 3
