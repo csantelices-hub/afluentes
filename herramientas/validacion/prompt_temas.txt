@@ -1,0 +1,130 @@
+Vas a clasificar 100 titulares de medios y cuentas chilenas de diciembre de 2026 en UN tema de agenda cada uno. Trabaja de forma independiente.
+
+TEMAS:
+- seguridad: Seguridad y delincuencia
+- economia: Economía y costo de vida
+- medio_ambiente: Medio ambiente y clima
+- energia_mineria: Energía y minería
+- salud: Salud
+- educacion: Educación
+- trabajo_pensiones: Trabajo y pensiones
+- vivienda_ciudad: Vivienda, ciudad y transporte
+- migracion: Migración
+- gobierno_politica: Gobierno y política
+- probidad_justicia: Probidad y justicia
+- genero_derechos: Género, diversidad y derechos humanos
+- pueblos_indigenas: Pueblos indígenas
+- internacional: Internacional
+- deporte_espectaculos: Deporte y espectáculos
+- tecnologia: Tecnología y ciencia
+- animales: Animales y mascotas
+- religion: Religión y fe
+- otros: no calza en ninguno
+
+Reglas: elige el tema principal del hecho o debate, no de una palabra suelta. Si trata de dos temas, el que pesa más en el titular. Si no se entiende, usa otros.
+
+Responde SOLO con CSV, encabezado id,tema,duda y una fila por titular en el mismo orden. tema = el código (por ejemplo seguridad). duda = sí o no. Sin texto antes ni después.
+
+TITULARES:
+1. ministra de la mujer archivos
+2. Chile se moviliza contra Dominga: las postales de una jornada marcada por las luchas territoriales
+3. EL HOMBRE CLAVE EN LA CARRERA DE PATRICIO RUBIO 🎖️⚽
+4. Exdirector de Migraciones lanza dura crítica al plan de salida voluntaria: «Están enmascarando la necesidad de regularizar»
+5. Los Magníficos, 07:00 - 10/12/2026
+6. Porque los Derechos Humanos no pertenecen al pasado: son el fundamento ético del futuro.
+7. promotores de salud archivos
+8. Mamdani critica a Elon Musk: “Tesla ganó US$12.500 millones y pagó solo 0,4% en impuestos”
+9. Pago electrónico en Gran Concepción: entre la satisfacción, las fallas en las máquinas, los rechazos y la próxima encuesta
+10. 🔴 Los hermanos Camilo y Johnny Ñanco Pérez llegaron esta mañana a Santiago, tras ser expulsados desde Argentina. Esta tarde enfrentarán a la
+11. 264 fardos: Descubren textiles de contrabando avaluados en $132 millones en frontera de Arica
+12. Israel después de Netanyahu
+13. 29 familias indígenas de la región concretan sus derechos de aprovechamiento de aguas
+14. El respaldo de 15 diputados del oficialismo -y la abstención de otros 12- a la propuesta del PC y el FA para un nuevo Ingreso Familiar de Em
+15. La historia de amor entre Claudio y Blanca comenzó con momentos felices, pero, tras 33 años juntos, terminó en un proceso de divorcio marcad
+16. Dejan en libertad al “Estafador de Tinder”: Fue formalizado por giro doloso de cheque
+17. ✨ Perseverar en la oración ✨
+18. Quirihue cuenta con un nuevo tranque de 45 millones de litros
+19. En la jornada del pasado jueves se hizo pública, la sentencia en primera instancia del caso Mauro Gonzalez, en donde la justicia acogió y es
+20. Cuatro concejales porteños llevan a la administración Nieto a la Contraloría
+21. El Papa pide revitalizar la pastoral familiar a la luz de Amoris laetitia
+22. A un año del triunfo electoral de Kast: Vodanovic (PS) pide priorizar empleo y revisar compromisos del Gobierno
+23. Estudiantes y docentes de la UCSC hacen vida el sentido fraterno de la Navidad
+24. Civilia presenta Edificio Paseo Mistral: Un innovador proyecto para vivir e invertir en Temuco
+25. Cadem: apoyo a Kast baja a 22%, su mínimo desde que fue elegido hace un año
+26. Concepción más cerca de tener teleférico: proyecto del Cerro Caracol consigue importante aprobación
+27. Tres cruceros coinciden en Punta Arenas y marcan una jornada histórica para el turismo marítimo austral
+28. ¡Atención! MoviPet tiene nueva fecha
+29. Trump contempla a su hija Ivanka como próxima embajadora de EE.UU. ante la ONU
+30. Gold Hart Copper duplica propiedad de Mantocobre
+31. Corte de Apelaciones condena a Mega por cobertura sensacionalista
+32. Las carreras con mayor empleabilidad en Chile 2026: revisa cuáles tienen más del 90% de sus titulados trabajando
+33. Asociación Venezolana en Chile: La salida del país no pasa por tener documentos al día
+34. UST Valdivia realiza jornada sobre bienestar en personas mayores
+35. Mujer encargó crimen de su pareja, un conocido comerciante de Los Vilos: le hizo “promesa” a los dos sicarios venezolanos
+36. Ernesto Cofiño: el legado del médico que cambió la salud infantil en Guatemala
+37. Discriminación y precariedad: las dificultades laborales de las mujeres indígenas en Biobío
+38. ¡Por octava vez! Chile es elegido como el Mejor Destino de Turismo Aventura del Mundo
+39. GRAVÍSIMO:
+40. Minería Al Día | Alerta por seguridad minera, cobre a US$ 5,52 y empleo en Antofagasta
+41. EE.UU. y Rusia están obstaculizando la búsqueda del próximo secretario general de la ONU
+42. El diagnóstico de White y Sichel por violencia en las calles: "Es pelear con una pistola de agua"
+43. ChatGPT se acerca a Claude: GPT-6.3 Astra alcanza el segundo lugar en un ranking de IA tras disculpas de Altman
+44. Desalojan toma ilegal en Curanilahue y restituyen 67 hectáreas de terreno
+45. Todo sobre Julio César Galindo Martínez
+46. Médico extranjero emitió más de 3.600 licencias falsas desde su casa: Las ofrecía por redes sociales
+47. 📊 ¿QUÉ PASA CUANDO ESTUDIAR UNA CARRERA YA NO GARANTIZA UN MEJOR FUTURO LABORAL?
+48. Productores de Quinchao participaron en taller sobre prevención de enfermedades en ganado bovino y ovino
+49. "Tenía muchas ganas de tener un espacio distinto": Karen Doggenweiler lanza su canal oficial de WhatsApp
+50. Osorno: Operativo dejó un detenido y detectó a dos extranjeros en situación migratoria irregular
+51. Que ningún neumático quede fuera0
+52. ¿Quién era María Jenibet Ancaguala? Monja chilena murió intentando salvar a niña en río de Argentina
+53. Fin del sueño: Deportes Antofagasta seguirá en la Primera ‘B’ al igualar sin goles con San Luis
+54. Aseguran que no existen restricciones en consumo cotidiano de agua en Llifén
+55. 🔵 Francia, una vecina de Pudahuel, denunció que permaneció por varios días sin luz tras negarse a cambiar su medidor eléctrico.
+56. 📊 #TurnoPregunta | Así como La Fiera y Gallina: ¿te has peleado en el trabajo?
+57. ❤️ Los derechos humanos son la base de una sociedad donde todas las personas puedan vivir con dignidad, libertad e igualdad.
+58. CMF ajusta calendario de las APIs de requerimiento y envío de consentimientos del REDEC
+59. Conoce a quienes hacen su pasantía en Humanas
+60. Diputado Héctor Ulloa lleva a Contraloría retrasos en el pago de licencias maternales tras denuncias de la Agrupación Nacional de Mamás “El 
+61. Muere Punch, el mono japonés abandonado al nacer que se viralizó junto a su peluche
+62. Rectora Mizala por distinción a Sergio Jara-Díaz: “Lo que enseñamos adquiere vida propia en quienes formamos”
+63. Corrientes y socavones: advierten riesgos en tradicionales sectores de baño del Limarí
+64. Juan Santana (PS) sobre el portazo a la comisión investigadora del Caso Cerimedo: “No descartamos recurrir a la Contraloría por quienes no l
+65. "Mutando": Recordada actriz de Al Sur del Corazón y La Ley de Baltazar confirma su embarazo
+66. Inflación de Brasil se acelera a 4,82% anual y supera la meta del banco central
+67. 🔥🔥 Entradas para el partido basquetudec y Leones 🔥🔥
+68. Mujeres mapuche-huilliche de Osorno aprenden a elaborar aceites esenciales con plantas nativas
+69. La china Geespace llega a Sudamérica con primera licencia satelital en Colombia y apunta a Chile
+70. Nosotros NO amenazamos, cumplimos con nuestra palabra empeñada, y velamos por el cumplimiento de la Constitución y las leyes. Acusaremos Con
+71. Biblioteca Regional de Antofagasta reabre su edificio patrimonial tras millonaria restauración
+72. SEREMI DE SALUD REFUERZA FISCALIZACIÓN DE JUGUETES Y LLAMA A REALIZAR COMPRAS SEGURAS EN VÍSPERAS DE NAVIDAD
+73. Secuestro de sistemas y “doble extorsión”: El alarmante salto de los ataques informáticos que golpea a sectores como salud, energía y tecnol
+74. 🧠 Impulsa tu formación en salud! Revisa nuestra oferta de cursos para la Escuela Internacional de Verano 2027 y complementa tus conocimiento
+75. Querido local gastronómico cierra en el MUT y denuncia que siguen vendiendo productos 'sin autorización'
+76. Ascienden a 22 las expulsiones de extranjeros irregulares en Ñuble
+77. Lanzan archivo digital sobre la resistencia mapuche-pehuenche en el Alto Biobío: Material histórico con 18 años de lucha contra las represas
+78. Documentarán el patrimonio arquitectónico de los puestos ganaderos en Magallanes
+79. Quema ilegal se salió de control en El Melón: incendio afectó tres predios y dejó un detenido
+80. 🔴URGENTE NADIE LO ACOGIÓ 🔴
+81. Cerca de mil armas incautadas y casi 300 detenidos (Detalles en la descripción)
+82. Desde levantarse temprano hasta interpretación mañosa: La polémica por dichos de Quiroz
+83. Turista extranjero pasao a película agredió a guía en Torres del Paine: los forasteros no quisieron dejar de fumar
+84. Oposición unida desde la CUT: junto a representantes de todo el progresismo, iniciamos una Jornada de trabajo por Chile y ya trazamos nuestr
+85. Trump plantea debatir con Xi Jinping límites y medidas de seguridad para la IA
+86. Feliz Navidad!!!!!
+87. [LIVE] "Los grandes grupos tras las pensiones y las AFP" Marco Kremerman y nuevo estudio de SOL
+88. Mi Humano y Yo - Capítulo 9: La superación de Kayla, los perritos de Neme y la vida del clan "Pata de Pato"
+89. DIRIGENTAS LIGIA GALLEGOS Y PATRICIA MUÑOZ PLANTEAN ANTE LA SUSESO CASOS DE ENFERMEDADES DOCENTES DE PRESUNTO ORIGEN LABORAL
+90. Anglo American anunció plan reforzado y grupo asesor para abordar contingencia en Los Bronces
+91. Presidente Kast valora decisión de Paulina Núñez: Senado llevará a Sala la reforma migratoria
+92. Paolo Bortolameolli dirigirá por primera vez a la Orquesta Sinfónica Juvenil de la Araucanía
+93. Sernageomin marca presencia en XVII Congreso Geológico Chileno
+94. La tensa discusión de Anitta y Rodolfo en las primeras horas del día
+95. Corredor bioceánico entre Chile y Argentina: proyectos vuelve a tomar fuerza por auge minero trasandino
+96. Gobierno de Boric habría cobrado por error unos US$50 millones en impuestos: Diputados piden responsabilidades
+97. Carnet de identidad puede extender su vigencia a 20 años: revisa cuáles son los requisitos
+98. Chile reafirma su soberanía sobre el estrecho de Magallanes en medio de tensión con Argentina
+99. Detuvieron al presunto autor del homicidio a puñaladas de un hombre en Quintero
+100. Sorpresa mundial: Mamelodi derrotó en penales a Palmeiras y jugará la final de la Copa Intercontinental 2026 contra el PSG
+
+No busques en internet ni uses otras fuentes: responde solo con lo que está en este mensaje.

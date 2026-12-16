@@ -1,0 +1,95 @@
+Un sistema agrupa titulares chilenos de la última semana que tratarían de una misma noticia o debate, y una IA le pone nombre a cada grupo. Revisa estos 12 grupos con una muestra de sus titulares.
+
+Para cada grupo responde:
+1. ¿Es una sola noticia o debate concreto? (sí / mezcla / demasiado amplio)
+2. Letras de los titulares que no pertenecen.
+3. ¿El nombre describe bien el grupo y es neutral? Si no, propón uno mejor.
+4. ¿Falta algún ángulo evidente o el nombre exagera?
+
+Formato: una línea por grupo, «Grupo N: …». Al final, en 3 líneas, los problemas que se repiten.
+
+GRUPO 1: «Contaminación del río Mapocho por Anglo American»
+  a) Aguas Andinas afirma que Anglo American avisó 12 horas después de contaminación en el Mapocho
+  b) Contaminación del Mapocho: Quiénes son los ejecutivos de Anglo American que enfrentan la crisis
+  c) ¿Cómo se fiscalizó a Anglo American? Contraloría pide antecedentes por contaminación del Mapocho
+  d) Contaminación del río Mapocho: Greenpeace denuncia a Anglo American ante la SMA
+  e) “Nos estamos convirtiendo en una zona de sacrificio”: La preocupación de vecinos de Camino a Farellones por contaminación del río 
+
+GRUPO 2: «Debate sobre el IFE para cesantes»
+  a) IFE para Cesantes archivos
+  b) En votación dividida, Comisión de Hacienda del Senado rechaza propuestas de IFE para cesantes
+  c) Comisión de Hacienda elimina el IFE para cesantes
+  d) Comisión de Hacienda del Senado suprimió el IFE para cesantes
+  e) ¿Cómo sería el IFE para cesantes?
+
+GRUPO 3: «Traslado y formalización de hermanos Ñanco»
+  a) Hermanos Ñanco habrían robado más de $87 millones entre crimen de Maximiliano Rosas y otro caso
+  b) Revelan otro asalto donde estarían involucrados hermanos Ñanco: habrían robado más de $80 millones
+  c) [En vivo] Formalizan a los hermanos Ñanco a una semana del homicidio de Maximiliano Rosas
+  d) Crimen de Maximiliano Rosas: PDI traslada a los hermanos Ñanco en avión a Santiago para su formalización
+  e) Hermanos Ñanco Pérez señalaron las dos únicas cosas de las que están arrepentidos
+
+GRUPO 4: «Prisión preventiva por crimen de Maximiliano Rosas»
+  a) A dos semanas del crimen de Maximiliano Rosas: La nueva realidad del barrio bohemio
+  b) Fiscalía Nacional: las cifras tras crimen Maximiliano Rosas
+  c) Prisión preventiva para tres imputados por homicidio con características de sicariato en Los Vilos
+  d) Crimen de Maximiliano Rosas: alertan de otros barrios en que actuarían bandas que drogan a jóvenes
+  e) Visitas a Bellavista caen cerca de un 20% tras la muerte de Maximiliano Rosas: las inquietudes de vecinos y comerciantes del secto
+
+GRUPO 5: «Cónclave de la oposición con Bachelet y Boric»
+  a) NICOLÁS FREIRE analiza el acercamiento entre MICHELLE BACHELET y GABRIEL BORIC
+  b) Oposición local busca articularse y fija 100 días para construir una alternativa de gobernanza
+  c) Martínez (FA) destaca rol de Bachelet y Boric en oposición: “Deficiencias son culpa de los partidos”
+  d) Partido Comunista participa en encuentro ampliado de la oposición con Michelle Bachelet y Gabriel Boric para fortalecer la unidad 
+  e) Expresidentes Michelle Bachelet y Gabriel Boric realizan balance tras encuentro de la oposición
+
+GRUPO 6: «Contraloría detecta irregularidades en gratuidad universitaria»
+  a) El Mercurio: Contraloría detecta a al menos 666 alumnos con gratuidad aunque salario de padres superaba los $6 millones
+  b) Contraloría detecta más de 109 mil modificaciones para acceder a la gratuidad
+  c) Padres con ingresos superiores a $6 millones: Contraloría advierte riesgos en la asignación de gratuidad
+  d) Contraloría detecta estudiantes con gratuidad cuyos padres ganan más de $6 millones al mes: auditarán más de 100 mil casos
+  e) Contraloría detecta que más de 109 mil estudiantes cambiaron su evaluación socioeconómica para obtener gratuidad
+
+GRUPO 7: «Día Internacional de los Derechos Humanos 2025»
+  a) INDH DE MAGALLANES CONMEMORARÁ EL DÍA INTERNACIONAL DE LOS DERECHOS HUMANOS CON RECONOCIMIENTO A DEFENSORES Y DEFENSORAS DE LA REG
+  b) En la conmemoración del día internacional de los derechos humanos, javyyy.ds y matias._avila regalan una especial versión de “Tres
+  c) 🌎 10 de diciembre | Día Internacional de los Derechos Humanos
+  d) Día Internacional de los Derechos Humanos
+  e) Hoy, en el día Internacional de los Derechos Humanos, seguimos luchando por justicia y reparación.
+
+GRUPO 8: «Búsqueda y hallazgo de carabinero en Machalí»
+  a) Encuentran cuerpo en río Cachapoal durante búsqueda de carabinero desaparecido
+  b) Hallan cuerpo durante búsqueda de carabinero desaparecido en Machalí: aún no confirman su identidad
+  c) Quién era Fabián Valdivia, el carabinero encontrado muerto en el río Cachapoal
+  d) Padre de dos hijos y 20 años en la institución: La historia de Fabián Valdivia, el carabinero que murió tras ser arrastrado por el
+  e) Encuentran sin vida a carabinero que desapareció tras ser arrastrado por la corriente de un río en Machalí
+
+GRUPO 9: «Caída de aprobación del Presidente Kast»
+  a) Cadem: aprobación del Presidente Kast baja 10 puntos en la derecha y cae a un mínimo histórico de 22%
+  b) Cadem: Aprobación de Kast es de un 22%, su registro más bajo desde que es Presidente
+  c) Cadem: a un año de su elección la aprobación de Kast cae siete puntos y llega al 22%, en tanto que la desaprobación es del 73%
+  d) Cadem: aprobación de Kast llega a su nivel más bajo (22%)
+  e) Criteria: aprobación del Presidente Kast retrocede al 19%
+
+GRUPO 10: «Alertas de marejadas anormales en Chile»
+  a) Continúan las marejadas en la Región de Valparaíso
+  b) Marejadas anormales con características destructivas afectará a gran parte de la costa de Chile
+  c) Marejadas anormales afectarán gran parte del borde costero: revisa los días y horarios de mayor intensidad
+  d) Marejadas anormales llegarán a las costas de Antofagasta desde este lunes
+  e) Advierten marejadas anormales en gran parte del país: revisa las zonas afectadas y los días de mayor intensidad
+
+GRUPO 11: «Salida de Iván Poduje del gabinete de Kast»
+  a) ENCUESTA CRITERIA: APROBACIÓN DE KAST CAE A 19% Y 65% RECHAZA SALIDA DE IVÁN PODUJE
+  b) Aprobación de Kast baja al 19% y un 65% rechaza la salida de Poduje: los resultados de la encuesta Criteria
+  c) Criteria: Aprobación del Presidente Kast baja al 19% y un 65% rechaza salida de Iván Poduje
+  d) Revelan qué hará Iván Poduje el próximo año tras salir del gabinete de Kast
+  e) Gobierno de Kast se desploma a un mínimo histórico de 12% de aprobación y 70% rechaza salida de Iván Poduje
+
+GRUPO 12: «Muerte del mono Punch en Japón»
+  a) La muerte de Punch: El emotivo gesto del zoológico con su inseparable peluche
+  b) Muere Punch, el mono que emocionó al mundo con su inseparable peluche: tenía solo un año
+  c) Murió el mono Punch, conocido por su peluche de consuelo en zoológico de Japón
+  d) Murió Punch, el macaco que conmovió al mundo abrazado a un peluche: la pregunta que deja su historia
+  e) 🐒 Murió Punch, el monito que conquistó al mundo con su peluche de orangután.
+
+No busques en internet ni uses otras fuentes: responde solo con lo que está en este mensaje.

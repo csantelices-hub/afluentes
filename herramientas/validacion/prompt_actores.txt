@@ -1,0 +1,67 @@
+Un sistema automático detecta qué persona pública o institución menciona cada titular chileno. Revisa 60 casos: para cada uno, ¿el titular realmente se refiere a ese actor?
+
+Responde SOLO con CSV, encabezado id,correcto,motivo. correcto = sí, no o dudoso. motivo = máximo 8 palabras, solo si no es sí. Sin texto antes ni después.
+
+CASOS (id | actor detectado | titular):
+1 | José Antonio Kast | “Esperaban que los cambios surtieran efecto de manera inmediata”: Squella (Rep.) aborda expectativas sobre gobierno de Kast
+2 | Municipalidades | Municipalidad ofrece becas escolares para familias del 40% al 60% del Registro Social de Hogares: revisa cómo postular
+3 | Carolina Tohá | Tohá y dichos de ministro Arrau: “Me dan verguenza, el gobierno anterior no puso ningún megáfono”
+4 | José Antonio Kast | Kast interviene en episodio entre Cancillería y Defensa por Campos de Hielo Sur y pide a ministro Barros replegarse
+5 | José Antonio Kast | Kast cuestiona al Congreso tras rechazo de AC a Rabat:/ CEP - El Líbero
+6 | José Antonio Kast | El mea culpa de Kast a un año de su triunfo: “Sé que hay muchos chilenos que están desilusionados”
+7 | Fiscalía | ¿Dónde está Julia Chuñil? Defensa de la familia acusa contradicciones de la Fiscalía por pericia biológica
+8 | Gabriel Boric | El llamado de Boric a evitar el discolaje que molestó al Socialismo Democrático
+9 | Evópoli | Evópoli celebra sus 14 años con aumento de militantes y la meta de duplicar alcaldías y senadores en próximas elecciones
+10 | Congreso | Gobierno califica de “gravísima” la aprobación del IFE para cesantes y cuestiona al Congreso
+11 | Cámara de Diputados | A un año del triunfo electoral del presidente José Antonio Kast, Raúl Soto fue consultado por la gestión del Ejecutivo. El diputado y presid
+12 | Municipalidades | $300 millones anuales para evitar el cierre del Centro PIE de Antofagasta: alcalde Razmilic compromete financiamiento municipal
+13 | Gabriel Boric | Expresidentes Bachelet y Boric llamaron a “construir una alternativa” al gobierno de Kast
+14 | Comunidades y vecinos | Las Condes prepara su primera farmacia comunal y revela cuánto podrían ahorrar los vecinos en medicamentos
+15 | Banco Central | Banco Central eleva tasa de interés a 4,75% ante presiones inflacionarias y debilidad económica
+16 | Gobierno / La Moneda | Gobierno de Santiago advierte que manganeso en río Mapocho alcanzó hasta 94 veces límite permitido
+17 | Gobierno / La Moneda | Gobierno Regional de Coquimbo alcanza solo un 58% de ejecución presupuestaria
+18 | Municipalidades | Con Pachuco y La Cubanacán: Concejo Municipal aprueba la celebración de Año Nuevo en Antofagasta
+19 | Anglo American | Por contaminación a la cuenca del Mapocho: Vitacura, Las Condes y Lo Barnechea evalúan acciones legales contra Los Bronces
+20 | Municipalidades | Alcalde de San Pablo enfrenta dos querellas criminales por presuntos delitos contra ex pareja: asegura completa inocencia
+21 | José Antonio Kast | Desempleo: Bravo apunta a "medidas incorrectas" de Boric y "falta de cohesión" de ministros de Kast
+22 | Michelle Bachelet | Micco por efecto de reforma tributaria de Bachelet en la economía: “Puede que haya crispado un poco los ánimos”
+23 | Fiscalía | Fiscalía solicitará presidio perpetuo calificado para imputado por femicidio
+24 | José Antonio Kast | Cadem: aprobación del Presidente Kast baja 10 puntos en la derecha y cae a un mínimo histórico de 22%
+25 | Comunidades y vecinos | Educadores y comunidades educativas vivieron su Jubileo en el templo de Nuestra Señora del Carmen de Rinconada de Silva
+26 | Corte Suprema | Schubert por acusación constitucional del PNL a ministros de la Corte Suprema: “No sé si están los votos para aprobar una cosa así”
+27 | Arauco | Desalojan toma ubicada en predio de Forestal Arauco en Curanilahue
+28 | ONU | La ONU pidió revisar la condena de Rafael Correa y reabre la pregunta sobre su posible regreso a Ecuador
+29 | Gobiernos regionales y delegaciones | Casi 900 cámaras y central de monitoreo para colegios del Gran Concepción: Gore Biobío firma convenio de más de $1.500 millones con SLEP And
+30 | Fuerzas Armadas | Heraldo Muñoz ve señal "correcta" en remociones de embajador y jefe de Fuerza Aérea argentina
+31 | Municipalidades | Alcalde Radonich se abre a otorgar “excepción transitoria” para que el ciclismo pueda seguir usando el velódromo
+32 | Salmoneras | Agrosuper acuerda compra de la filial salmonera de Blumar
+33 | Municipalidades | Balacera en "El Secreto": Local se defiende, alcaldesa insiste en clausura y delegado dice que está en trámite
+34 | José Antonio Kast | En El Líbero, Asunción Poblete examina la gestión de la emergencia del gobierno de Kast y los desafíos que asoman de cara a 2027, en un cont
+35 | José Antonio Kast | El Líbero - A un año de la elección de Kast con Pepe Auth y Gerardo Varela - Radio Pauta
+36 | Ministerio de Vivienda | CONSEJERO REGIONAL JUAN MORANO ADVIERTE INCERTIDUMBRE EN CONVENIO HABITACIONAL TRAS SALIDA DE IVÁN PODUJE DEL MINVU
+37 | Ministerio de Hacienda | Quiroz aclara: “Acá en el Ministerio de Hacienda nos levantamos temprano”
+38 | Carabineros | Detienen e imputan a carabinero que habría robado tarjetas en comisaría de Concepción
+39 | José Antonio Kast | Criteria: aprobación del Presidente Kast anota un 19% y desaprobación alcanza 72%
+40 | Cámara de Diputados | “Fue incapaz de ejecutar el convenio”: Gobernador Díaz arremete contra Seremi de Transportes y emplaza a diputado Arqueros
+41 | Municipalidades | Alcaldesa Delfino (PS) por caso Firmas: "El senador Castro debió dar un paso al costado del comité"
+42 | José Antonio Kast | Carmona (PC) a un año del triunfo de Kast: "No ha dado el ancho ... y el costo lo paga el más débil"
+43 | José Antonio Kast | Aprobación transversal en la Cámara: Bancada PC llama a Presidente Kast a reaccionar y patrocinar IFE de Emergencia
+44 | Cámara de Diputados | Resultan profundamente desafortunadas las declaraciones del diputado republicano, quien califica a los gobernadores regionales como un “cart
+45 | Senado | Becas para estudiar en China: Senador Lee pide que estudiantes de Arica también postulen
+46 | Corte Suprema | Corte Suprema confirma condena por más de $668 millones contra alcalde Maglio Cicardini
+47 | Gobierno / La Moneda | Rincón y la baja aprobación del gobierno: "Si me pusiera a mirar la encuesta, me inmovilizaría"
+48 | Anglo American | Contaminación en el río Mapocho: organizaciones y vecinos piden suspender instalaciones de Los Bronces
+49 | Comunidades y vecinos | Contaminación del río Mapocho: vecinos denuncian a Anglo American ante la SMA solicitando sanciones y medidas urgentes
+50 | Senado | "Presidente Kast mintió en campaña sobre expulsar 300 mil migrantes": Senador Mirosevic respondió con todo al Gobierno por nuevo emplazamien
+51 | Comunidades y vecinos | Nueva carrera de Medicina: UAcademia apuesta por una formación con foco en salud pública y las comunidades
+52 | Iván Poduje | Sale Iván Poduje y asume Guillermo Rolando en Vivienda tras meses de polémicas | 24 Horas TVN Chile
+53 | José Antonio Kast | Kast informa 15 vuelos de expulsión y más de 14 mil salidas voluntarias en 2026
+54 | Oposición / oficialismo | Oficialismo prepara cónclave bajo reserva en Cerro Castillo en medio de baja aprobación de Kast
+55 | Gobierno / La Moneda | Más de 19 mil personas fueron atendidas durante el año en la Provincia de Valparaíso por el programa Gobierno en Terreno
+56 | Carabineros | Canes de Carabineros fueron clave para incautar más de 1,4 toneladas de droga en Atacama
+57 | Johannes Kaiser | | El Partido Nacional Libertario (PNL), encabezado por Johannes Kaiser, anunció que presentará una acusación constitucional contra ministros
+58 | Ministerio de Vivienda | Guillermo Rolando aterrizó en el Minvu con el desafío de reducir un déficit habitacional que bordea las 600 mil viviendas, acelerar las reco
+59 | SQM | ⭕ La Bolsa de Santiago vio sorpresivas y fuertes ganancias en las transacciones finales de este lunes, que favorecieron de manera importante
+60 | Comunidades y vecinos | Cerca de siete autos rayados en Tomé: vecinos acusan a hombre de atacar vehículos que estacionan donde deja su bus
+
+No busques en internet ni uses otras fuentes: responde solo con lo que está en este mensaje.

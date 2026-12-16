@@ -1,0 +1,118 @@
+Vas a clasificar 100 titulares de medios y cuentas chilenas publicados en diciembre de 2026. Trabaja de forma independiente: no hay respuestas correctas de antemano y nadie te dirá qué esperamos.
+
+Tarea: marca cada titular como asunto público (1) o no (0).
+
+Asunto público: hechos o debates sobre decisiones, políticas, leyes, autoridades, instituciones o servicios públicos; delitos, justicia y seguridad; economía del país, empleo, precios y empresas cuando afectan a la gente; conflictos sociales o ambientales; derechos de grupos; prevención de desastres y emergencias. No es asunto público: deporte, espectáculos, farándula, cultura y panoramas, estilo de vida, salud como consejo personal, recetas, consumo y ofertas, pronóstico del tiempo sin emergencia, curiosidades y ciencia de divulgación, efemérides, religión devocional, programación de radio o TV.
+
+Criterios para casos límite:
+- Juzga solo por el titular. Si no se entiende de qué trata, marca 0 y duda = sí.
+- Un hecho policial o judicial concreto cuenta como asunto público (seguridad y justicia).
+- Una alerta meteorológica cuenta solo si habla de emergencia, daño o medidas de autoridades.
+- Una noticia de empresa cuenta si afecta a trabajadores, consumidores, comunidades o al país; no si es solo marketing o nombramientos.
+- Lo que ocurre en otro país cuenta si es política, conflicto o decisión pública de ese país.
+
+Responde SOLO con una tabla en formato CSV, con encabezado id,marca,duda,motivo y una fila por titular, en el mismo orden. marca = 1 o 0. duda = sí o no. motivo = máximo 8 palabras, solo cuando duda = sí (si no, déjalo vacío). Sin texto antes ni después de la tabla.
+
+TITULARES:
+1. Minería sustentable: estudio chileno acelera obtención del litio usando filtros selectivos
+2. La Voz del Consejo de Pueblos Atacameños | Boletín N°122 📰🗞️ Editorial: Celebramos el inicio de la perforación
+3. 11 DIC 2026 Autoridades condenan femicidio en El Quisco y activan apoyo a la familia
+4. 100 migrantes, 100 legados: libro reconstruye el aporte de extranjeros a la historia de Chile
+5. Producir con el bosque: Mujeres mapuche aprenden a extraer aceites esenciales de plantas nativas
+6. Calendario: Vista de Mes detallada
+7. Defensa de Fuchslocher cuestiona reactivación de concurso para fiscal regional y busca frenarlo
+8. Vacaciones de verano con 'días extra': Cuántos días te corresponden y cómo sumar el feriado progresivo
+9. Cuando estar sano es un mal negocio
+10. Seis criterios para comparar empresas de casas prefabricadas más allá del precio
+11. Santiago Centro y Estación Central lideran rentabilidad bruta de arriendos en tercer trimestre de 2026
+12. GNL de Vaca Muerta: arranca el tendido del gasoducto submarino clave para exportar en 2027
+13. Comunidad maulina se moviliza contra relleno sanitario en Villa Alegre y Yerbas Buenas
+14. Los tiempos de dios son perfecto.
+15. Parroquia Nuestra Señora del Monte Carmelo invita a vivir las Posadas de Navidad en Rancagua
+16. “Tendrá que tomar antibióticos permanentes”: Madre de niña herida en accidente de Feriosa actualiza su estado
+17. La CUT propone al gobierno de Kast bono para un millón de desempleados
+18. Autor de “Tontocracia” advierte sobre la IA: “Si fuera un ser humano, sería un psicópata”
+19. 😮‍💨🏆🔵 EN MEDIO DE LA CELEBRACIÓN AZUL
+20. Nuevas oportunidades laborales en Engie: Revise los empleos disponibles
+21. Anthropic prohíbe el uso de Claude para desarrollar ataques criptográficos y refuerza sus modelos
+22. PATRICIO SILVA-RIESCO ES EL DÉCIMO SÉPTIMO ELIMINADO DE MASTERCHEF CHILE 👩🏻‍🍳🇨🇱
+23. Nicolás Freire DESMENUZA el MEA CULPA de KAST: sin ACCIONES queda en LETRA MUERTA | #TurnoPM
+24. Jean-Paul Luksic revela detalles desconocidos del artífice del grupo empresarial
+25. Corte de Apelaciones limita a 24 horas el plazo de Rabat para aplazar la rebaja de condena al pederasta
+26. Tras nuevo vuelo chárter: gobierno destaca 2.179 expulsiones durante gestión de Kast
+27. Apuntan contra zoológico tras muerte de Punch: PETA denuncia el cautiverio y recuerda que pidió trasladarlo a
+28. El Papa pide revitalizar la pastoral familiar a la luz de Amoris laetitia
+29. Chile registra US$1.387 millones en inversiones para proyectos sociales y ambientales
+30. La casa navideña de Clara y Daniel en Punta Arenas: la tradición familiar de calle Ramón Freire que atrae visi
+31. Obispo de Temuco compartió desayuno navideño con alcaldes de Malleco y Cautín
+32. La razón que llevó a la Corte Suprema a anular el juicio contra médicos por megafraude a Fonasa
+33. Padre de Meghan Markle niega en una corte de EEUU cargos por posesión de pornografía infantil
+34. Rabat discrepa de orden de tribunal de alzada para resolver rebaja de condena en 24 horas: “Es contraria a la
+35. Rodrigo Larraín, CEO de Cencosud: “Veíamos un año más moderado, más cauteloso, pero estamos terminando de mejo
+36. 🗣️🔵🔴 Se sacó la rabia de encima😆 ¿Opiniones?
+37. Emiliano Ruiz Montilla contó sobre su experiencia como jinete al ser hijo del campeón de Chile de 2009 Emilian
+38. ¿Qué pasa con tus cuentas y documentos cuando mueres? La plataforma chilena que ayuda a tus familiares a encon
+39. 🔴 Tras el lanzamiento nacional, se invitó a quienes buscan empleo y a las empresas de la región a utilizar la
+40. Juntas de vecinos discrepan con residentes de Quilamapu y piden ejecutar doble calzada en remodelación de Paul
+41. Unión Comunal Adultos Mayores San Fernando archivos
+42. Pesar en Magallanes por el fallecimiento de Víctor Mansilla, reconocido técnico en sonido y fundador de Audio
+43. EN VIVO | +NOTICIAS CENTRAL | 9 DE DICIEMBRE 2026 | ANTOFAGASTA TV
+44. Presidente Kast, usted le prometió a Chile 300.000 expulsiones.
+45. 🌹En este Día Internacional de los Derechos Humanos, desde el Partido Comunista reafirmamos nuestro compromiso
+46. Universidad de Concepción es la cuarta con mayor volumen de bibliotecas, laboratorios y computadores a nivel n
+47. Más de la mitad de las enfermedades transmitidas por alimentos registradas durante este año en la región ocurr
+48. Pauta de análisis - Insulza (PS) descarta conflicto con Argentina - Radio Pauta
+49. Primatólogo plantea qué pudo influir en la muerte de Punch
+50. Influenza A, COVID-19 o resfriado común: cómo diferenciar sus síntomas ante el aumento de virus respiratorios
+51. Jornada deportiva por la inclusión del Kilómetro Inclusivo logra alta participación
+52. [Fotos] Los Grandes Premios de la Expo Choapa 2026
+53. El CEO Amodei asegura que ninguno de los modelos de Anthropic es demasiado riesgoso para ser lanzado
+54. Ley EAT: Contraloría da luz verde al reglamento que regulará las apps de transporte
+55. El pulso por los autos chinos en Washington: la Cámara aprueba el veto y el Senado entra en zona de tensión
+56. Del estado de la Defensa Nacional al cierre del 2026
+57. Agrupación Artesanal Yampai de Chiloé culminó proyecto de capacitación en Achao
+58. Coihueco: Ecoturismo gana espacio en Reserva Huemules de Niblinto
+59. Aplicaciones de transporte tendrán nuevos requisitos para conductores y vehículos en Chile
+60. “MÁS CLARA Y MENOS MIEDOSA”: ALCALDE DE PUNTA ARENAS EMPLAZA A CANCILLERÍA POR POLÉMICA CON ARGENTINA POR BUQU
+61. De la plaga de castores a biocombustibles: el modelo que transforma residuos forestales en productos revaloriz
+62. Con $1750 millones aprobados para cámaras y lectores de patentes: ponen en marcha Centro de Enlace regional
+63. ¿Qué hará el Banco Central? Economistas recomiendan mantener la TPM ante una economía que se deteriora "más de
+64. Biobío exportará conocimiento industrial de Huachipato para la producción de minerales críticos en EE.UU
+65. ¿Qué es el IFE para cesantes 2027? Revisa los montos, requisitos y quiénes podrían recibirlo
+66. Jorge Quiroz y la masculinidad sacrificial. Por Andrés Kogan Valderrama
+67. Israel después de Netanyahu: ¿Qué cambia con la llegada de Gadi Eisenkot al poder?
+68. 📊 ¿QUÉ PASA CUANDO ESTUDIAR UNA CARRERA YA NO GARANTIZA UN MEJOR FUTURO LABORAL?
+69. 🔵 REGIONAL | COMISIÓN DE EVALUACIÓN AMBIENTAL DEL #MAULE RECHAZA PROYECTO DE RELLENO SANITARIO PIEDRA LARGA
+70. Nueva estafa con stickers de audio de WhatsApp permite robar cuentas: Así puedes evitar los engaños
+71. Biobío en 100 Palabras recibe más de 19 mil cuentos en su edición aniversario
+72. Un dato cultural mapuche. Sobre el che-mamüll
+73. Biobío: 12 alumnos expulsados por golpiza y abuso sexual a compañero de séptimo básico
+74. Tribunal autoriza hipoteca para caución de Pereira y se abre la puerta a su salida de prisión
+75. Decretan prisión preventiva para otro imputado por los "pelotazos" de droga a la cárcel de Chillán
+76. Migraciones habilita oficina en aeropuerto de Santiago para facilitar salida de extranjeros en situación irreg
+77. Con un despliegue interagencial que abarcó distintos puntos de Puerto Natales, autoridades y equipos fiscaliza
+78. Piden medidas concretas en materia de empleo: mea culpa y anuncios de Kast no convencen a la oposición
+79. Dramática caída: Aprobación de Kast se desploma al 12% y desaprobación alcanza un histórico 73%
+80. Alerta por el “síndrome de fin de año”: cómo afecta la salud mental en diciembre
+81. dia internacional de la memoria y los derechos humanos - Radio Universidad de Chile
+82. ¿Cómo administrar el aguinaldo?: "Hay que destinar una parte a un fondo de reserva"
+83. Regcheq, líder en tecnología para el compliance en Latinoamérica, ya está presente en 9 países
+84. Lollapalooza Chile abre la convocatoria para Bandas Kidzapalooza 2027
+85. Instalan punto de control fronterizo en Campos de Hielo Sur tras denuncias de ingresos irregulares desde Argen
+86. Un nuevo impulso para la Alianza del Pacífico
+87. Quintero monitorea su bahía tras inicio de operaciones de planta desalinizadora
+88. En el marco del masivo operativo antidrogas en Lo Espejo, que dejó al menos 16 detenidos y movilizó a más de 5
+89. Federación de Criadores realizará este miércoles mesa participativa sobre biotecnologías reproductivas
+90. Aprobación de Kast baja al 19% y un 65% rechaza la salida de Poduje: los resultados de la encuesta Criteria
+91. Sentencias Destacadas 2025-2026: una mirada desde la perspectiva de las políticas públicas
+92. (VIDEO) Debatiendo la peor noticia del año en derechos humanos: Perspectivas ciudadanas y expertas
+93. Tarapacá es la segunda región con mayor alza de deserción escolar en el país
+94. 📺 EL CLUB DE LA COMEDIA 😂  CAPÍTULO 36
+95. “La Región de Coquimbo puede convertirse en una cuna de talento internacional”
+96. 🌍 ÉBOLA EN ÁFRICA: INFORMARSE SIN ALARMISMO
+97. Jensen Huang es asediado con preguntas a su retorno al Congreso
+98. 🔴Desde la madrugada de este martes, más de 500 funcionarios de la Policía de Investigaciones (PDI) participaro
+99. ❤️ “Me trae recuerdos de mi noviazgo, es maravillosa”
+100. Cochilco advierte baja en precio del litio y destaca costos competitivos de operación en Salar de Atacama
+
+No busques en internet ni uses otras fuentes: responde solo con lo que está en este mensaje.
