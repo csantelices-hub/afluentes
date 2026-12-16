@@ -9,6 +9,10 @@ on:
         description: "Reescribir la lectura de la semana"
         type: boolean
         default: false
+      publicar_igual:
+        description: "Publicar aunque falle un control de calidad"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -39,15 +43,23 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           AFLUENTES_CLAVE: ${{ secrets.AFLUENTES_CLAVE }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-        run: python -m afluentes.main ${{ inputs.lectura && '--lectura' || '' }}
+        run: python -m afluentes.main ${{ inputs.lectura && '--lectura' || '' }} ${{ inputs.publicar_igual && '--publicar-igual' || '' }}
+      # Se guarda lo recolectado aunque un control impida publicar; si falló, site/data no cambió.
       - name: Guardar datos en el repositorio
+        if: always()
         run: |
+          set -euo pipefail
           git config user.name "afluentes-bot"
           git config user.email "afluentes-bot@users.noreply.github.com"
           git add data site/data
-          git diff --cached --quiet || git commit -m "Datos del $(date -u +%F)"
-          git pull --rebase
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -m "Datos del $(date -u +%F)"
+          for i in 1 2 3; do
+            if git pull --rebase && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 10
+          done
+          exit 1
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -61,3 +73,42 @@ jobs:
       - id: deploy2
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
+
+  # Segunda tanda de Instagram: Meta deja ~90 consultas por hora a la cuenta, así que se espera una hora
+  # desde la primera tanda. No depende de la hora programada de instagram.yml, que GitHub a veces se salta.
+  instagram2:
+    needs: correr
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Esperar a que Meta libere consultas
+        run: sleep 3000
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Leer cuentas
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          AFLUENTES_CLAVE: ${{ secrets.AFLUENTES_CLAVE }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python -m afluentes.instagram
+      - name: Guardar
+        run: |
+          set -euo pipefail
+          git config user.name "afluentes-bot"
+          git config user.email "afluentes-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "Instagram (segunda tanda) $(date -u +%F)"
+          for i in 1 2 3; do
+            if git pull --rebase && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 10
+          done
+          exit 1

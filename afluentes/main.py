@@ -13,7 +13,7 @@ from . import actores, agenda, construir_sitio, instagram, lectura, marcos, metr
 from .comun import DATOS, ajustes, articulos_recientes, cifrar_guardados, guardar_uso, hoy, leer_json, log, temas_fijos
 
 
-def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> dict:
+def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publicar_igual: bool = False) -> dict:
     cfg = ajustes()
     fecha = fecha or hoy()
     estado_ig = {"activo": False}
@@ -94,14 +94,53 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> di
     if limite and datos["uso_ia"]["mes_entrada"] + datos["uso_ia"]["mes_salida"] > limite:
         datos["avisos"].append({"tipo": "gasto", "texto": f"El uso de IA de este mes superó el límite de aviso "
                                 f"({limite:,} tokens). Revisar el gasto en la Consola de Claude.".replace(",", ".")})
+    problemas = controles(datos, uso, len(candidatas), fecha) if con_red else []
+    if problemas and not publicar_igual:
+        # No se publica: el tablero sigue mostrando la última corrida sana. Los datos recolectados sí se guardan.
+        for p in problemas:
+            log.error("Control antes de publicar: %s", p)
+        return {"controles": problemas}
     salida = construir_sitio.construir(datos)
     log.info("Listo: %s narrativas (%s trascendieron)", len(narr), datos["kpis"]["trascendieron"])
     return salida
+
+
+def _guardados(dia) -> int:
+    ruta = DATOS / "articulos" / f"{dia.isoformat()}.jsonl"
+    if not ruta.exists():
+        return 0
+    with open(ruta, encoding="utf-8") as f:
+        return sum(1 for l in f if l.strip())
+
+
+def controles(datos: dict, uso: dict, n_candidatas: int, fecha) -> list[str]:
+    """Lo mínimo que debe cumplir una corrida para reemplazar el tablero publicado."""
+    cfg = ajustes().get("controles") or {}
+    problemas = []
+    min_ia = cfg.get("min_pct_ia", 80)
+    if datos["agenda"]["por_ia"] < min_ia:
+        problemas.append(f"solo {datos['agenda']['por_ia']:.0f} % de las publicaciones se clasificó con IA (mínimo {min_ia} %)")
+    if n_candidatas and (uso.get("palabras") or 0) > 0.2 * n_candidatas:
+        problemas.append(f"{uso['palabras']} de {n_candidatas} narrativas se revisaron sin IA")
+    k = datos["kpis"]
+    min_f = cfg.get("min_fraccion_fuentes", 0.5)
+    if k["fuentes"] and k["fuentes_activas"] / k["fuentes"] < min_f:
+        problemas.append(f"solo {k['fuentes_activas']} de {k['fuentes']} fuentes trajeron publicaciones")
+    ayer = _guardados(fecha.fromordinal(fecha.toordinal() - 1))
+    base = sorted(n for n in (_guardados(fecha.fromordinal(fecha.toordinal() - d)) for d in range(2, 9)) if n)
+    if len(base) >= 4:
+        mediana = base[len(base) // 2]
+        if ayer < cfg.get("min_fraccion_volumen", 0.5) * mediana:
+            problemas.append(f"ayer se guardaron {ayer} publicaciones, menos de la mitad de lo habitual ({mediana})")
+    return problemas
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--sin-red", action="store_true")
     ap.add_argument("--lectura", action="store_true")
+    ap.add_argument("--publicar-igual", action="store_true", help="publicar aunque falle un control (corrida manual)")
     a = ap.parse_args()
-    correr(con_red=not a.sin_red, forzar_lectura=a.lectura)
+    res = correr(con_red=not a.sin_red, forzar_lectura=a.lectura, publicar_igual=a.publicar_igual)
+    if res.get("controles"):
+        raise SystemExit("No se publicó: " + "; ".join(res["controles"]))

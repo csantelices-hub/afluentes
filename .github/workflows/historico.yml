@@ -34,7 +34,9 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: timeout 280m python -m afluentes.historico_gdelt "${{ inputs.dias }}" "${{ matrix.nicho }}" || true
+      # Si se corta por tiempo o falla, el trabajo queda marcado (naranjo) pero lo parcial igual se sube.
+      - run: timeout 280m python -m afluentes.historico_gdelt "${{ inputs.dias }}" "${{ matrix.nicho }}"
+        continue-on-error: true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -51,16 +53,26 @@ jobs:
       group: afluentes
       cancel-in-progress: false
     steps:
+      # ref: main toma la versión más nueva al empezar este trabajo, no la de cuando partió la corrida
+      # (horas antes): así no choca con lo que la corrida diaria guardó entretanto.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/download-artifact@v4
         with:
           pattern: hist-*
           path: descargas
       - run: python herramientas/unir_historico.py descargas
       - run: |
+          set -euo pipefail
           git config user.name "afluentes-bot"
           git config user.email "afluentes-bot@users.noreply.github.com"
           git add data/articulos
           git diff --cached --quiet && exit 0
           git commit -m "Histórico de titulares (GDELT)"
-          for i in 1 2 3; do git pull --rebase && git push && break; sleep 10; done
+          for i in 1 2 3; do
+            if git pull --rebase && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 10
+          done
+          exit 1

@@ -109,3 +109,9 @@ agenda_max_lotes_ia: 150
 # Aviso en el dashboard si el uso de IA del mes pasa este número de tokens (entrada + salida).
 # Referencia: una corrida normal usa del orden de cientos de miles. El costo exacto se ve en la Consola de Claude.
 aviso_tokens_mes: 30000000
+# Controles antes de publicar: si una corrida no los cumple, el tablero sigue mostrando la anterior,
+# la corrida queda marcada como fallida y GitHub avisa por correo.
+controles:
+  min_pct_ia: 80               # % de publicaciones clasificadas con IA
+  min_fraccion_fuentes: 0.5    # fuentes con publicaciones / fuentes configuradas
+  min_fraccion_volumen: 0.5    # publicaciones de ayer / mediana de los 7 días anteriores

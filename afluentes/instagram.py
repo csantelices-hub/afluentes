@@ -236,6 +236,13 @@ def correr(dias: int = 2) -> dict:
         log.info("Instagram: %s", exc)
         return {"activo": False, "motivo": "sin_token"}
     res = {"activo": True}
+    try:  # cuándo vence el token (0 = no vence): para avisar con tiempo
+        info = g.get("debug_token", input_token=g.token).get("data") or {}
+        vence = info.get("expires_at") or 0
+        if vence:
+            res["token_vence"] = dt.datetime.fromtimestamp(vence, dt.timezone.utc).date().isoformat()
+    except Exception as exc:
+        log.info("Instagram: no se pudo revisar el vencimiento del token (%s)", limpiar(exc)[:80])
     try:
         res["referentes"] = referentes(dias, g)
     except Exception as exc:

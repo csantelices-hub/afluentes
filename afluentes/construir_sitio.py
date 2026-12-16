@@ -27,6 +27,12 @@ def avisos(estado_fuentes: dict, estado_trends: dict, uso_marcos: dict, n_titula
         salida.append({"tipo": "trends", "texto": f"Google Trends no respondió para {faltan} términos: se muestran sus últimos valores conocidos."})
     if uso_marcos.get("palabras"):
         salida.append({"tipo": "marcos", "texto": f"{uso_marcos['palabras']} narrativas se nombraron y clasificaron por palabras clave, sin IA; pueden ser menos precisas."})
+    if estado_ig and estado_ig.get("token_vence"):
+        import datetime as _dt
+        quedan = (_dt.date.fromisoformat(estado_ig["token_vence"]) - _dt.date.today()).days
+        if quedan <= 10:
+            salida.append({"tipo": "instagram", "texto": f"El token de Instagram vence en {max(quedan, 0)} días "
+                           f"({estado_ig['token_vence']}): hay que renovarlo y actualizar el secreto IG_TOKEN."})
     if estado_ig and estado_ig.get("error"):
         salida.append({"tipo": "instagram", "texto": "Instagram no respondió (puede que el token haya vencido): " + estado_ig["error"][:120]})
     if n_titulares < 300:
