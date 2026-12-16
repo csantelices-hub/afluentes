@@ -115,3 +115,6 @@ controles:
   min_pct_ia: 80               # % de publicaciones clasificadas con IA
   min_fraccion_fuentes: 0.5    # fuentes con publicaciones / fuentes configuradas
   min_fraccion_volumen: 0.5    # publicaciones de ayer / mediana de los 7 días anteriores
+# Cómo pesa cada fuente en la agenda: raiz = según la raíz cuadrada de lo que publica (un medio muy
+# prolífico no decide solo el resultado de su nicho); plano = cada publicación pesa 1.
+peso_fuente: raiz

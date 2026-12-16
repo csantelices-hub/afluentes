@@ -125,15 +125,50 @@ def clasificar(arts: list[dict], con_ia: bool = True) -> dict:
     return dict(uso)
 
 
-def _pesos(arts: list[dict]) -> tuple[dict, dict]:
-    """(publicaciones por nicho y tema, total por nicho). Una fuente con nicho secundario suma media publicación a ese nicho."""
+def _factor_fuente(arts: list[dict]) -> dict[int, float]:
+    """Peso de cada publicación según cuánto publica su fuente (ajuste peso_fuente):
+    - raiz (por defecto): cada fuente pesa la raíz cuadrada de lo que publica; un medio que publica 100 veces
+      más que otro pesa 10 veces más, no 100. Así un solo medio no decide el resultado de un nicho.
+    - plano: cada publicación pesa 1 (como antes)."""
+    modo = ajustes().get("peso_fuente", "raiz")
+    if modo == "plano":
+        return {id(a): 1.0 for a in arts}
+    n = Counter(a["fuente"] for a in arts)
+    return {id(a): n[a["fuente"]] ** -0.5 for a in arts}
+
+
+def _pesos(arts: list[dict], sin_fuente: str | None = None) -> tuple[dict, dict]:
+    """(peso por nicho y tema, total por nicho). Una fuente con nicho secundario suma la mitad a ese nicho."""
+    arts = [a for a in arts if a["fuente"] != sin_fuente] if sin_fuente else arts
+    factor = _factor_fuente(arts)
     cuenta, total = defaultdict(Counter), Counter()
     for a in arts:
         for nicho, w in ((a["nicho"], 1.0), (a.get("secundario"), 0.5)):
             if nicho:
-                cuenta[nicho][a.get("tema", OTROS)] += w
-                total[nicho] += w
+                cuenta[nicho][a.get("tema", OTROS)] += w * factor[id(a)]
+                total[nicho] += w * factor[id(a)]
     return cuenta, total
+
+
+def _inclinacion(cuenta, total, tid) -> float | None:
+    der = 100 * cuenta["derecha"][tid] / total["derecha"] if total["derecha"] else 0
+    izq = 100 * cuenta["izquierda"][tid] / total["izquierda"] if total["izquierda"] else 0
+    return round((der - izq) / (der + izq), 2) if der + izq >= 1 else None
+
+
+def _fragiles(arts: list[dict], inclinaciones: dict) -> set[str]:
+    """Temas cuya inclinación cambia de signo al quitar una sola de las 3 fuentes que más publican en
+    derecha o izquierda: ese resultado depende de un medio, no del nicho."""
+    salida = set()
+    for lado in ("derecha", "izquierda"):
+        grandes = [f for f, _ in Counter(a["fuente"] for a in arts if a["nicho"] == lado).most_common(3)]
+        for fuente in grandes:
+            c, t = _pesos(arts, sin_fuente=fuente)
+            for tid, v in inclinaciones.items():
+                w = _inclinacion(c, t, tid)
+                if v is not None and w is not None and abs(v) >= 0.1 and (v > 0) != (w > 0):
+                    salida.add(tid)
+    return salida
 
 
 def _ejemplos(arts: list[dict], nicho: str, tema: str, k: int = 3) -> list[dict]:
@@ -152,6 +187,7 @@ def calcular(arts: list[dict], previos: list[dict], minimos: dict | None = None)
     from . import actores
     cuenta, total = _pesos(arts)
     cuenta_p, total_p = _pesos(previos)
+    fac, fac_p = _factor_fuente(arts), _factor_fuente(previos)
     minimos = minimos or {}
     actores_tema = actores.por_tema(arts)
     filas = []
@@ -164,23 +200,26 @@ def calcular(arts: list[dict], previos: list[dict], minimos: dict | None = None)
             if a.get("tema") == tid:
                 fuentes_por_nicho[a["nicho"]].add(a["fuente"])
         alcanzados = sorted(n for n, fs in fuentes_por_nicho.items() if len(fs) >= minimos.get(n, 2))
-        der, izq = peso.get("derecha", 0), peso.get("izquierda", 0)
-        inclinacion = round((der - izq) / (der + izq), 2) if der + izq >= 1 else None
+        inclinacion = _inclinacion(cuenta, total, tid)
         total_tema = sum(1 for a in arts if a.get("tema") == tid)
         total_tema_p = sum(1 for a in previos if a.get("tema") == tid)
         filas.append({
             "id": tid, "nombre": t["nombre"], "publicaciones": total_tema, "publicaciones_previas": total_tema_p,
-            "peso_total": round(100 * total_tema / max(1, len(arts)), 1),
-            "peso_total_previo": round(100 * total_tema_p / max(1, len(previos)), 1) if previos else None,
+            "peso_total": round(100 * sum(fac[id(a)] for a in arts if a.get("tema") == tid) / max(1e-9, sum(fac.values())), 1),
+            "peso_total_previo": (round(100 * sum(fac_p[id(a)] for a in previos if a.get("tema") == tid)
+                                        / max(1e-9, sum(fac_p.values())), 1) if previos else None),
             "peso": peso, "peso_previo": peso_p, "nichos": alcanzados, "n_nichos": len(alcanzados),
             "inclinacion": inclinacion,
             "ejemplos": {"derecha": _ejemplos(arts, "derecha", tid), "izquierda": _ejemplos(arts, "izquierda", tid),
                          "ambientalismo": _ejemplos(arts, "ambientalismo", tid, 2)},
             "actores": actores_tema.get(tid, {}),
         })
+    fragiles = _fragiles(arts, {f["id"]: f["inclinacion"] for f in filas})
+    for f in filas:
+        f["inclinacion_fragil"] = f["id"] in fragiles
     filas.sort(key=lambda f: (f["id"] == OTROS, -f["peso_total"]))
     clasificados_ia = sum(1 for a in arts if a.get("tema_por") == "ia")
-    return {"temas": filas, "por_ia": round(100 * clasificados_ia / max(1, len(arts))),
+    return {"temas": filas, "por_ia": round(100 * clasificados_ia / max(1, len(arts))), "peso_fuente": ajustes().get("peso_fuente", "raiz"),
             "publicaciones": len(arts), "otros_pct": next((f["peso_total"] for f in filas if f["id"] == OTROS), 0)}
 
 
@@ -211,10 +250,13 @@ def series(hasta: dt.date, semanas: int = 13, minimo: int = 150) -> dict:
         fechas.append(fin.isoformat())
         cuenta, total = _pesos(arts)
         n_total = len(arts)
-        por_tema_total = Counter(a.get("tema", OTROS) for a in arts)
+        fac = _factor_fuente(arts)
+        por_tema_total, suma = Counter(), sum(fac.values()) or 1e-9
+        for a in arts:
+            por_tema_total[a.get("tema", OTROS)] += fac[id(a)]
         for tid in ids:
             s = por_tema[tid]
-            s["total"].append(round(100 * por_tema_total[tid] / n_total, 1) if n_total >= minimo else None)
+            s["total"].append(round(100 * por_tema_total[tid] / suma, 1) if n_total >= minimo else None)
             for lado in LADOS:
                 ok = total[lado] >= max(20, minimo // 10)
                 s[lado].append(round(100 * cuenta[lado][tid] / total[lado], 1) if ok else None)

@@ -189,9 +189,10 @@ def _sin_medidas_en_revision(datos: dict) -> dict:
     global _SIN_LADO
     rev = set(ajustes().get("en_revision") or [])
     _SIN_LADO = "inclinacion" in rev
-    if not rev & {"inclinacion", "trascendio"}:
-        return datos
     d = copy.deepcopy(datos)
+    for t in (d.get("agenda") or {}).get("temas") or []:
+        if t.get("inclinacion_fragil"):  # depende de un solo medio: no se usa
+            t["inclinacion"] = None
     if "inclinacion" in rev:
         for t in (d.get("agenda") or {}).get("temas") or []:
             t["inclinacion"] = None

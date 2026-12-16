@@ -274,12 +274,12 @@
       if (Math.abs(d) < 0.3) return ' <span class="xs muted">=</span>';
       return ` <span class="xs" style="color:${d > 0 ? "var(--blue2)" : "var(--warn)"}">${d > 0 ? "▲" : "▼"} ${Math.abs(d).toFixed(1)}</span>`;
     };
-    const barra = (v) => (rev("inclinacion") ? REV : v == null ? '<span class="xs muted">poco dato</span>' :
-      `<span class="incl" role="img" aria-label="Inclinación ${v}"><i style="left:${(v + 1) * 50}%"></i></span>`);
+    const barra = (v, fragil) => (rev("inclinacion") ? REV : v == null ? '<span class="xs muted">poco dato</span>' :
+      `<span class="incl" role="img" aria-label="Inclinación ${v}"><i style="left:${(v + 1) * 50}%"></i></span>${fragil ? '<br><span class="xs muted">depende de un medio</span>' : ""}`);
     const tabla = filas.map((t) => `<tr class="fila-tema${t.id === S.tema ? " sel" : ""}" data-t="${esc(t.id)}" tabindex="0">
         <td style="font-weight:600">${esc(t.nombre)}</td><td>${pct(t.peso_total)}${delta(t)}</td>
         <td>${pct(t.peso.derecha)}</td><td>${pct(t.peso.izquierda)}</td><td>${pct(t.peso.ambientalismo)}</td>
-        <td>${barra(t.inclinacion)}</td><td>${t.n_nichos}</td></tr>`).join("");
+        <td>${barra(t.inclinacion, t.inclinacion_fragil)}</td><td>${t.n_nichos}</td></tr>`).join("");
     const t = filas.find((x) => x.id === S.tema);
     const lista = (xs) => (xs && xs.length ? `<ul>${xs.map((a) => `<li><a class="ext" href="${url(a.enlace)}" target="_blank" rel="noopener noreferrer">${esc(a.titulo)}${EXT}</a> <span class="muted">· ${esc(a.fuente)}</span></li>`).join("")}</ul>` : '<span class="xs muted">Sin publicaciones de este tema esta semana.</span>');
     const nichosOrden = t ? Object.entries(t.peso).sort((a, b) => b[1] - a[1]) : [];
