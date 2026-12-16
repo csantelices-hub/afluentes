@@ -77,7 +77,8 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
         'de cosas distintas o solo comparten una palabra o una sección (por ejemplo, «noticias de mujeres» o «temporada de verano»);\n'
         '"fuera": lista con los números de los titulares que NO tratan de esa noticia o debate principal;\n'
         '"nombre": nombre neutro de la noticia o debate, en español, de 3 a 7 palabras, sin nombres de personas privadas;\n'
-        '"busqueda": las 1 a 3 palabras que una persona en Chile escribiría en Google para buscarlo;\n'
+        '"busqueda": 1 o 2 palabras que una persona en Chile escribiría de verdad en Google para buscarlo, como un '
+        'nombre propio o una palabra clave («Mapocho», «Poduje», «IFE»); nunca una frase descriptiva;\n'
         f'"marco": el marco principal con que se cuenta, uno de {list(ids)} ({json.dumps(ids, ensure_ascii=False)});\n'
         '"resumen": una frase neutra de qué trata.'
     )

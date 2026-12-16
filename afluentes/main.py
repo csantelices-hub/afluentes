@@ -38,13 +38,14 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None) -> di
 
     terminos = [n["busqueda"] for n in top if n.get("busqueda")] + [t["busqueda"] for t in temas_fijos()]
     if con_red:
-        trends = tendencias.consultar(terminos)
+        trends = tendencias.consultar(terminos, solos={n["busqueda"] for n in top if n.get("busqueda")})
     else:
         trends = leer_json(DATOS / "tendencias" / "ultimo.json", {"terminos": {}})["terminos"]
     estado_trends = leer_json(DATOS / "estado" / "tendencias.json", {}) if con_red else {}
 
     minimos = metricas.minimos_por_nicho(arts, cfg)
-    narr = metricas.calcular_narrativas(top, trends, cfg, minimos)
+    min_narr = {n: (cfg.get("narrativa_minimo_por_nicho") or {}).get(n, cfg.get("narrativa_minimo_nicho", 2)) for n in minimos}
+    narr = metricas.calcular_narrativas(top, trends, cfg, min_narr)
     for r in narr:
         r["tema"] = agenda.tema_de(r["_arts"])
         r["actores"] = actores.resumen(r["_arts"], 5)["total"]

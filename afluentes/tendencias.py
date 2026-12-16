@@ -68,13 +68,35 @@ def resumen_serie(serie: list[tuple[str, int]]) -> dict:
     return {"indice": round(sum(vals[-7:]) / 7), "anterior": round(sum(vals[-14:-7]) / 7)}
 
 
+def pico_serie(serie: list[tuple[str, int]], tope: float = 20) -> dict:
+    """Cuántas veces el pico de los últimos 7 días supera el nivel habitual del término (mediana de las
+    8 semanas anteriores), y lo mismo una semana antes. Sin búsquedas suficientes (todo en 0) da None."""
+    vals = [v for _, v in serie]
+
+    def veces(fin: int):
+        semana, antes = vals[fin - 7: fin], vals[max(0, fin - 63): fin - 7]
+        if len(semana) < 7 or len(antes) < 14:
+            return None
+        pico = max(semana)
+        if pico == 0:
+            return None
+        habitual = sorted(antes)[len(antes) // 2]
+        return round(min(tope, pico / max(habitual, 1)), 1)
+
+    n = len(vals)
+    return {"indice": veces(n), "anterior": veces(n - 7), "sin_volumen": bool(vals) and max(vals[-7:] or [0]) == 0}
+
+
 def semanal(serie: list[tuple[str, int]], semanas: int = 8) -> list[int]:
     vals = [v for _, v in serie]
     return [round(sum(vals[len(vals) - 7 * (k + 1): len(vals) - 7 * k]) / 7) for k in range(semanas)][::-1] if len(vals) >= 7 * semanas else []
 
 
-def consultar(terminos: list[str], cliente: Trends | None = None) -> dict:
-    """Devuelve {termino: {serie, regiones}} y guarda lo obtenido. Lo que falle se toma del día anterior."""
+def consultar(terminos: list[str], cliente: Trends | None = None, solos: set[str] | None = None) -> dict:
+    """Devuelve {termino: {serie, regiones}} y guarda lo obtenido. Lo que falle se toma del día anterior.
+    Los términos en `solos` se consultan de a uno: si van en grupo, Google pone en 100 al más buscado del
+    grupo y aplasta a los demás."""
+    solos = solos or set()
     previo = leer_json(CACHE, {"terminos": {}})["terminos"]
     salida, frescos = {}, 0
     try:
@@ -85,8 +107,11 @@ def consultar(terminos: list[str], cliente: Trends | None = None) -> dict:
     unicos = [t for t in dict.fromkeys(t.strip() for t in terminos) if t]
     series: dict = {}
     if cliente:
-        for i in range(0, len(unicos), 5):
-            series.update(cliente.serie(unicos[i:i + 5]))
+        for t in [t for t in unicos if t in solos]:
+            series.update(cliente.serie([t]))
+        grupo = [t for t in unicos if t not in solos]
+        for i in range(0, len(grupo), 5):
+            series.update(cliente.serie(grupo[i:i + 5]))
     for t in unicos:
         dato = {"serie": series.get(t), "regiones": cliente.regiones(t) if cliente else {}}
         if dato["serie"]:

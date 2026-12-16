@@ -3,7 +3,7 @@
 Reglas (ver config/ajustes.yaml):
 - Un nicho cuenta como alcanzado si al menos 2 fuentes distintas de su canasta
   mencionan la narrativa. Una fuente con nicho secundario suma 0,5 a ese nicho.
-- Trascendió = alcanza `min_nichos` nichos y su índice de búsqueda llega a `min_busquedas`.
+- Trascendió = alcanza `min_nichos` nichos y el pico de búsquedas de la semana es al menos `min_busquedas` veces su nivel habitual.
 - Confianza según cuántas fuentes distintas la mencionan.
 - Intensidad: en la Fase 1 es la cobertura (cantidad de titulares). Desde la
   Fase 2 se suma la interacción observada en X.
@@ -15,7 +15,7 @@ import math
 from collections import Counter, defaultdict
 
 from .comun import ajustes, articulos_recientes, contiene, hoy, nichos, temas_fijos
-from .tendencias import REGIONES, resumen_serie, semanal
+from .tendencias import REGIONES, pico_serie, resumen_serie, semanal
 
 NOMBRE_REGION = dict(REGIONES)
 REGION_POR_NOMBRE = {n: c for c, n in REGIONES} | {"Región Metropolitana": "CL-RM"}
@@ -143,7 +143,7 @@ def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=
         arts, prev = n["articulos"], n.get("articulos_previos", [])
         reached, reached_prev = alcanzados(arts, minimo), alcanzados(prev, minimo)
         tr = trends.get(n.get("busqueda", ""))
-        rs = resumen_serie((tr or {}).get("serie") or [])
+        rs = pico_serie((tr or {}).get("serie") or [], cfg["trasciende"].get("max_busquedas", 20))
         b, b_prev = rs["indice"], rs["anterior"]
         fuentes = sorted({a["fuente"] for a in arts})
         nueva = len({a["fuente"] for a in prev}) < 2
@@ -155,7 +155,7 @@ def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=
             "nichos": reached, "n_nichos": len(reached),
             "nichos_mencion": sorted({a["nicho"] for a in arts}),
             "nichos_previos": len(reached_prev),
-            "busquedas": b, "busquedas_previas": b_prev, "busquedas_viejas": bool((tr or {}).get("viejo")),
+            "busquedas": b, "busquedas_previas": b_prev, "sin_volumen": rs["sin_volumen"], "busquedas_viejas": bool((tr or {}).get("viejo")),
             "intensidad": len(arts), "intensidad_previa": len(prev),
             "interacciones": sum(a.get("interacciones") or 0 for a in arts),
             "interacciones_previas": sum(a.get("interacciones") or 0 for a in prev),

@@ -104,7 +104,7 @@
 
   // Posición en la matriz: los umbrales quedan justo en la mitad de cada eje.
   function posX(n) { const m = S.datos.ajustes.trasciende.min_nichos, tot = Object.keys(S.datos.nichos_info).length; const x = n < m ? (n / m) * 50 : 50 + ((n - m) / Math.max(1, tot - m)) * 50; return Math.max(4, Math.min(96, x)); }
-  function posY(b) { const m = S.datos.ajustes.trasciende.min_busquedas; b = b || 0; const y = b < m ? (b / m) * 50 : 50 + ((b - m) / (100 - m)) * 50; return 100 - Math.max(5, Math.min(95, y)); }
+  function posY(b) { const m = S.datos.ajustes.trasciende.min_busquedas, M = S.datos.ajustes.trasciende.max_busquedas || 100; b = b || 0; const y = b < m ? (b / m) * 50 : 50 + ((b - m) / (M - m)) * 50; return 100 - Math.max(5, Math.min(95, y)); }
 
   function pintarMatriz() {
     const narr = S.datos.narrativas;
@@ -149,7 +149,7 @@
       return `<tr class="${n.id === S.sel ? "sel" : ""}">
         <td><button type="button" class="linknar" data-id="${esc(n.id)}" aria-pressed="${n.id === S.sel}">${esc(n.nombre)}</button></td>
         <td><details><summary>${n.n_nichos} de ${tot}</summary><ul>${n.nichos.length ? n.nichos.map((x) => `<li>${esc(nNicho(x))}</li>`).join("") : "<li>Ninguno con 2 fuentes o más</li>"}</ul></details></td>
-        <td>${b == null ? '<span class="muted">sin dato</span>' : b}${!reg && n.busquedas_viejas ? ' <span class="xs muted">(dato anterior)</span>' : ""}</td>
+        <td>${b == null ? `<span class="muted">${!reg && n.sin_volumen ? "pocas búsquedas" : "sin dato"}</span>` : reg ? b : "×" + String(b).replace(".", ",") + (b >= (S.datos.ajustes.trasciende.max_busquedas || 1e9) ? " o más" : "")}${!reg && n.busquedas_viejas ? ' <span class="xs muted">(dato anterior)</span>' : ""}</td>
         <td>${num(n.intensidad)}${n.interacciones ? `<br><span class="xs muted">${num(n.interacciones)} interacciones IG</span>` : ""}${n.vistas ? `<br><span class="xs muted">${num(n.vistas)} vistas YouTube</span>` : ""}</td>
         <td>${esc(nMarco(n.marco))}</td>
         <td><span class="conf-${esc(n.confianza)}">${esc(n.confianza)}</span> <span class="muted">· ${n.fuentes} fuentes</span></td>
@@ -160,7 +160,7 @@
       <div class="tabla"><table><thead><tr>
         <th>Narrativa</th>
         <th>Nichos${tip("En cuántos nichos apareció la narrativa, contando solo los nichos donde la mencionan al menos 2 fuentes distintas de su canasta.")}</th>
-        <th>${reg ? "Búsquedas en " + esc(reg) + tip("Índice de Google Trends por región, de 0 a 100: 100 es la región donde el tema pesó más dentro de lo que se busca allí.") + '<br><span class="sub">peso en la región</span>' : "Búsquedas" + tip("Índice de Google Trends de 0 a 100 en Chile, promedio de los últimos 7 días. 100 es el momento de mayor interés de los últimos 3 meses.") + '<br><span class="sub">índice 0–100</span>'}</th>
+        <th>${reg ? "Búsquedas en " + esc(reg) + tip("Índice de Google Trends por región, de 0 a 100: 100 es la región donde el tema pesó más dentro de lo que se busca allí.") + '<br><span class="sub">peso en la región</span>' : "Búsquedas" + tip("Cuántas veces el día de más búsquedas en Google Chile de la última semana supera el nivel habitual del término (mediana de las 8 semanas anteriores). «Pocas búsquedas»: Google no tiene volumen suficiente para el término.") + '<br><span class="sub">pico vs. lo habitual</span>'}</th>
         <th>Intensidad${tip("Cuántas publicaciones (titulares, videos y posts) hablaron de la narrativa en la semana, y la suma de \"me gusta\" y comentarios en los posts de Instagram de las canastas. Desde la Fase 2 se suma X.")}<br><span class="sub">publicaciones</span></th>
         <th>Marco principal${tip("La forma en que más se contó la narrativa: economía, salud, identidad local, seguridad, interés humano, humor o soluciones.")}</th>
         <th>Confianza${tip("Cuántas fuentes distintas mencionaron la narrativa. Alta: " + S.datos.ajustes.confianza.alta + " o más. Media: " + S.datos.ajustes.confianza.media + " a " + (S.datos.ajustes.confianza.alta - 1) + ". Baja: menos, mirar con cautela.")}</th>

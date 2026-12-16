@@ -59,3 +59,11 @@ def test_depurar_saca_fuera():
     n = {"articulos": [{"enlace": str(i), "fuente": str(i), "titulo": "t"} for i in range(5)], "articulos_previos": []}
     marcos.depurar(n, {"1", "3"}, {str(i) for i in range(5)})
     assert [a["enlace"] for a in n["articulos"]] == ["0", "2", "4"]
+
+
+def test_pico_serie():
+    from afluentes.tendencias import pico_serie
+    serie = [("d", 1)] * 60 + [("d", 0)] * 3 + [("d", 9), ("d", 4), ("d", 2), ("d", 1)]
+    r = pico_serie(serie)
+    assert r["indice"] == 9.0 and r["anterior"] == 1.0
+    assert pico_serie([("d", 0)] * 70)["indice"] is None

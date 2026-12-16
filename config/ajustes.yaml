@@ -21,9 +21,17 @@ proporcion_por_nicho:
   izquierda: 0.15
 
 # Umbrales del cuadrante "Trascendió".
+# - Un nicho cuenta como alcanzado por una narrativa si al menos 2 de sus fuentes la publicaron
+#   (3 en derecha e izquierda, que tienen más fuentes). La agenda y los temas fijos usan los
+#   mínimos proporcionales de arriba, porque juntan muchas más publicaciones.
+# - Búsquedas: cuántas veces el pico de la última semana supera el nivel habitual del término
+#   (mediana de las 8 semanas anteriores). Se consulta cada término por separado.
 trasciende:
   min_nichos: 5
-  min_busquedas: 40
+  min_busquedas: 3
+  max_busquedas: 20
+narrativa_minimo_nicho: 2
+narrativa_minimo_por_nicho: {derecha: 3, izquierda: 3}
 
 # Nivel de confianza según cuántas fuentes distintas mencionaron la narrativa.
 confianza:
