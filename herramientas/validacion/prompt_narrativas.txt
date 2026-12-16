@@ -92,4 +92,18 @@ GRUPO 12: «Muerte del mono Punch en Japón»
   d) Murió Punch, el macaco que conmovió al mundo abrazado a un peluche: la pregunta que deja su historia
   e) 🐒 Murió Punch, el monito que conquistó al mundo con su peluche de orangután.
 
+HALLAZGOS QUE YA DETECTAMOS (revísalos después de tu propio análisis, no antes):
+- El método actual agrupa titulares dentro de cada tema de agenda y la IA saca los que no calzan. Tiene solo dos días de resultados.
+- Entre un día y el siguiente se repiten 6 de 12 narrativas, pero el tablero no indica cuáles siguen y cuáles son nuevas.
+- La IA nombró 'Día Internacional de los Derechos Humanos 2025' a una narrativa de 2026: los nombres no se revisan.
+- Una misma noticia (los hermanos Ñanco) apareció como dos narrativas, una en seguridad y otra en internacional; el paso que junta grupos repetidos fallaba porque la respuesta de la IA se cortaba (ya corregido, sin probar aún con datos nuevos).
+- El 'cruce de nichos' de casi todas las narrativas lo dan farándula y regiones, que en la práctica son noticieros y diarios regionales, no audiencias distintas.
+- Las búsquedas en Google se miden como cuántas veces el pico de la semana supera el nivel habitual del término; 10 de 93 términos topan en x20 porque su nivel habitual es 0, y las fechas del calendario (Día de los Derechos Humanos) siempre parecen un pico. Corrección propuesta: consultar cada término junto a un término de referencia fijo para tener también un volumen comparable.
+
+SOBRE ESOS HALLAZGOS RESPONDE, al final y por separado:
+1. ¿Alguno de estos hallazgos te parece incorrecto o exagerado? ¿Por qué?
+2. ¿Cuál es el más grave y cuál el menos grave?
+3. ¿Las correcciones propuestas resuelven el problema o solo lo esconden? Si hay una mejor, proponla.
+4. ¿Qué error importante no aparece en esta lista?
+
 No busques en internet ni uses otras fuentes: responde solo con lo que está en este mensaje.

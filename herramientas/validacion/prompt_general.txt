@@ -1,0 +1,38 @@
+Actúa como auditor metodológico externo, con experiencia en análisis de medios, escucha social, ciencia política y estadística aplicada. Tu trabajo es encontrar fallas, no aprobar. Si algo está bien, dilo en una línea y sigue.
+
+QUÉ ES AFLUENTES
+Observatorio interno de una ONG ambiental chilena (Sigue al Chungungo, con la ONG FIMA como audiencia). Objetivo: detectar qué temas y narrativas circulan en Chile, cómo los cubren distintos nichos (en especial derecha, izquierda y ambientalismo) y cuáles cruzan de un nicho a otro y llegan a las búsquedas de Google. Solo datos públicos y agregados; nunca identifica a personas comunes. Presupuesto muy bajo (la IA cuesta unos US$1 a 3 al mes).
+
+CÓMO FUNCIONA
+1. Fuentes: unas 566 fuentes chilenas (medios, organizaciones, personas públicas) en 15 nichos según a quién le hablan. Se leen sitios web (Google Noticias y RSS), YouTube e Instagram (160 consultas al día por turnos). Criterio del equipo: cuentas que opinan, no marcas ni organismos que solo informan.
+2. Temas: una IA (Claude Haiku) asigna a cada publicación uno de 18 temas de agenda u "otros". Antes se hacía con palabras clave.
+3. Agenda: qué parte de lo publicado trata cada tema, por nicho, y una "inclinación" por tema = (peso en derecha − peso en izquierda) / (suma), de −1 a +1. Serie de 13 semanas.
+4. Narrativas: se agrupan titulares parecidos dentro de cada tema; la IA saca los que no calzan, descarta mezclas y pone nombre. Se muestran 12.
+5. Matriz: cada narrativa se ubica según cuántos nichos alcanza (un nicho cuenta si al menos 2 de sus fuentes la publicaron; 3 en derecha e izquierda) y si las búsquedas en Google Trends tuvieron un pico (el día más alto de la semana al menos 3 veces su nivel habitual). "Trascendió" = 5 nichos o más y pico.
+6. Actores: se cuentan personas públicas e instituciones nombradas en los titulares, con una lista de nombres y siglas.
+7. Minuta: una vez por semana la IA escribe una minuta política con los datos agregados.
+
+DATOS DE UNA SEMANA (9 al 16 de diciembre de 2026)
+- 20.174 publicaciones. Farándula, regiones y fútbol suman el 77 %; ambientalismo, 176 (0,9 %). Deporte y espectáculos es el 36 % de todo.
+- Los nichos tienen entre 8 y 51 fuentes que publicaron en la semana.
+
+HALLAZGOS DE NUESTRA PROPIA REVISIÓN Y CORRECCIONES PROPUESTAS
+1. Fuentes. Radio Agricultura es el 56 % de lo que publica la derecha sobre asuntos públicos; 3 fuentes hacen el 81 % del nicho. Las cuentas de Instagram de Kast, Boric y Poduje nunca devuelven publicaciones (causa sin confirmar). Varias voces agregadas no publican hace meses. Farándula son en la práctica noticieros de TV. Hay gremios y organismos que no cumplen el criterio. 125 fuentes no trajeron nada en 7 días. Propuesta: tope de 20 publicaciones por fuente a la semana, columna "Tipo" revisada por el equipo, reemplazar fuentes mudas.
+2. Temas. Las palabras clave coinciden con la IA solo en el 35 % de las publicaciones y dejaban el 58 % en "otros" (la IA, el 8 %); la serie de 13 semanas mezcla ambos métodos. Nunca se midió el acierto de la IA. Propuesta: reclasificar todo con IA (menos de US$0,20) y validar con otra IA a ciegas.
+3. Agenda. Separar asuntos públicos de entretención por tema falla en el 15 % de las publicaciones (consejos de salud y pronósticos del tiempo dentro de temas "públicos"; regulación de IA o fauna amenazada fuera). Propuesta: que la IA marque además si cada publicación es asunto público y calcular la agenda solo sobre eso; tope por fuente; marcar "poca base" si un lado tiene menos de 3 fuentes en un tema; no comparar semanas con menos de 90 % clasificado por IA.
+4. Minuta. La vigente presentó como hecho un alza de deporte (+6,1 puntos) que era efecto del cambio de método, citó 48 % en "otros" (hoy 8 %) y nombró a un actor por error. Queda fija toda la semana mientras la tabla de al lado cambia a diario. Propuesta: pasarle a la IA cuánto de cada semana se clasificó con IA, mostrar la fecha de sus datos, reescribirla si cambia el método y comprobar automáticamente que cada cifra exista en los datos.
+5. Actores. "Arauco" acierta en 6 de 23 casos (confunde la empresa con la provincia, el golfo o Parque Arauco); "Parisi" confundió a Franco con Zandra Parisi. Hay 53 alias cortos sin revisar. Propuesta: exigir nombre completo en los ambiguos y revisar los alias con dos semanas de titulares.
+6. Narrativas. Mejoraron (antes salían grupos vagos), pero hay dos días de resultados; 6 de 12 se repiten de un día a otro sin que el tablero lo indique; una noticia salió duplicada en dos temas; un nombre tenía el año equivocado.
+7. Matriz y búsquedas. 10 de 93 términos topan en x20 porque su nivel habitual es 0; la medida solo dice cuánto cambió, no cuánta gente busca; las fechas del calendario siempre parecen pico. El cruce de nichos lo dan sobre todo farándula y regiones (grandes medios); exigir más fuentes en nichos grandes deja la matriz plana. Umbrales fijados con un día de datos. Propuesta: consultar cada término junto a uno de referencia fijo, marcar efemérides, mostrar cuántas fuentes de cada narrativa son grandes medios.
+8. Recolección y privacidad. 3,7 % de publicaciones repetidas; el aviso de fuentes sin datos contaba canales en vez de fuentes; 17 cuentas de Instagram inválidas. No se publica nada de la cuenta propia ni de personas comunes, pero el repositorio público guarda el texto de todo lo recogido.
+
+RESPONDE EN ESTE ORDEN, en español y con frases cortas:
+1. ¿Hay algún hallazgo incorrecto, exagerado o mal interpretado?
+2. Ordena los 8 por gravedad para el objetivo del observatorio y explica el primero y el último.
+3. Para cada corrección propuesta: mantener, cambiar o descartar, en dos líneas como máximo.
+4. Los 3 problemas más importantes que NO aparecen en la lista. Piensa en: validez de lo que se mide (¿titulares de medios representan "narrativas" o "agenda pública"?), sesgos de selección, uso de una IA para clasificar y otra para resumir, estabilidad en el tiempo, y riesgo de que el equipo saque conclusiones políticas equivocadas.
+5. ¿Qué preguntas puede responder este observatorio con confianza y cuáles no debería intentar responder?
+6. Si tuvieras que mejorar solo una cosa en el próximo mes, ¿cuál sería?
+No inventes datos; si necesitas uno que no está aquí, dilo como pregunta.
+
+No busques en internet ni uses otras fuentes: responde solo con lo que está en este mensaje.
