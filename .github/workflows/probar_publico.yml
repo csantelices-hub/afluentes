@@ -1,0 +1,23 @@
+name: Probar asunto público
+
+# Prueba si la IA distingue asuntos públicos de entretención en una muestra de titulares. No escribe nada.
+on:
+  workflow_dispatch:
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python herramientas/probar_publico.py > publico.txt && cat publico.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: publico
+          path: publico.txt

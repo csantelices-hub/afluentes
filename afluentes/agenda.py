@@ -69,6 +69,16 @@ def _con_claude(lote: list[dict]) -> list[str]:
     return [res.get(str(i)) if res.get(str(i)) in validos else por_palabras(a["titulo"]) for i, a in enumerate(lote)]
 
 
+DEFINICION_PUBLICO = (
+    "Marca cada titular chileno como asunto público (1) o no (0). Asunto público: hechos o debates sobre decisiones, "
+    "políticas, leyes, autoridades, instituciones o servicios públicos; delitos, justicia y seguridad; economía del país, "
+    "empleo, precios y empresas cuando afectan a la gente; conflictos sociales o ambientales; derechos de grupos; "
+    "prevención de desastres y emergencias. No es asunto público: deporte, espectáculos, farándula, cultura y panoramas, "
+    "estilo de vida, salud como consejo personal, recetas, consumo y ofertas, pronóstico del tiempo sin emergencia, "
+    "curiosidades y ciencia de divulgación, efemérides, religión devocional, programación de radio o TV."
+)
+
+
 def clasificar(arts: list[dict], con_ia: bool = True) -> dict:
     """Pone a.tema y a.tema_por en cada publicación. Devuelve cuántas se clasificaron con IA, caché y palabras."""
     cfg = ajustes()
