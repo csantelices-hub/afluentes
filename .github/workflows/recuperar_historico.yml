@@ -1,0 +1,71 @@
+name: Recuperar histórico
+
+# Guarda aparte (data/historico/) los titulares de una corrida del histórico cuya unión falló.
+# No los mezcla con data/articulos: quedan para revisarlos antes de usarlos en la serie.
+on:
+  workflow_dispatch:
+    inputs:
+      corrida:
+        description: "Número de la corrida del histórico"
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: afluentes
+  cancel-in-progress: false
+
+jobs:
+  recuperar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: hist-*
+          path: descargas
+          run-id: ${{ inputs.corrida }}
+          github-token: ${{ github.token }}
+      - name: Juntar en un archivo
+        env:
+          CORRIDA: ${{ inputs.corrida }}
+        run: |
+          python - <<'PY'
+          import json, os, pathlib
+          filas, vistos = [], set()
+          for p in sorted(pathlib.Path("descargas").rglob("*.jsonl")):
+              for linea in p.read_text(encoding="utf-8").splitlines():
+                  try:
+                      a = json.loads(linea)
+                  except ValueError:
+                      continue
+                  if a.get("origen") != "gdelt" or a.get("enlace") in vistos:
+                      continue
+                  vistos.add(a.get("enlace"))
+                  filas.append(a)
+          destino = pathlib.Path("data/historico")
+          destino.mkdir(parents=True, exist_ok=True)
+          ruta = destino / f"gdelt_corrida_{os.environ['CORRIDA']}.jsonl"
+          with open(ruta, "w", encoding="utf-8") as f:
+              for a in sorted(filas, key=lambda x: x.get("fecha", "")):
+                  f.write(json.dumps(a, ensure_ascii=False) + "\n")
+          print(f"{len(filas)} titulares en {ruta}")
+          PY
+      - name: Guardar
+        run: |
+          set -euo pipefail
+          git config user.name "afluentes-bot"
+          git config user.email "afluentes-bot@users.noreply.github.com"
+          git add data/historico
+          git diff --cached --quiet && exit 0
+          git commit -m "Histórico GDELT recuperado (corrida ${{ inputs.corrida }})"
+          for i in 1 2 3; do
+            if git pull --rebase && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 10
+          done
+          exit 1
