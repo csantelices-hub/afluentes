@@ -59,7 +59,7 @@ def _ruta_cache(fecha: str):
 
 # Versión del prompt de temas. Cada clasificación guardada lleva la versión con que se hizo: al cambiar el
 # prompt, las antiguas se vuelven a clasificar de a poco (primero las más recientes) y nunca se mezclan sin saberlo.
-VERSION_TEMAS = 2
+VERSION_TEMAS = 3
 
 
 def _prompt_temas(lote: list[dict]) -> str:

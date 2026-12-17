@@ -10,7 +10,7 @@
 temas:
   - id: seguridad
     nombre: Seguridad y delincuencia
-    definicion: "Delitos y violencia, crimen organizado, narcotráfico, contrabando, operativos y detenciones de Carabineros y PDI, cárceles. No: fallos y casos de corrupción (probidad_justicia)."
+    definicion: "Delitos y violencia, crimen organizado, narcotráfico, contrabando, operativos y detenciones de Carabineros y PDI, cárceles, estafas y fraudes contra personas, ciberdelitos. No: fallos y casos de corrupción (probidad_justicia)."
     palabras: [delincuencia, delito, delitos, crimen, crimen organizado, homicidio, homicidios, asesinato, balacera, baleado,
                narcotrafico, narco, portonazo, encerrona, robo, robos, asalto, secuestro, extorsion, carabineros, carabinero,
                pdi, carcel, carceles, gendarmeria, tren de aragua, seguridad publica, estado de excepcion, detenido, detenidos]
@@ -22,7 +22,7 @@ temas:
                dolar, bencina, combustibles, endeudamiento, deudores, presupuesto, gasto fiscal, recaudacion, inversion]
   - id: medio_ambiente
     nombre: Medio ambiente y clima
-    definicion: "Naturaleza y clima: contaminación, agua como recurso, sequía, incendios forestales, residuos y reciclaje, áreas protegidas, evaluación ambiental de proyectos."
+    definicion: "Naturaleza y clima: contaminación, agua como recurso, sequía, incendios forestales, residuos y reciclaje, áreas protegidas, fauna silvestre y biodiversidad, pesca y recursos del mar, evaluación ambiental de proyectos."
     palabras: [medio ambiente, medioambiental, ambiental, cambio climatico, crisis climatica, sequia, escasez hidrica, agua potable,
                incendio forestal, incendios forestales, contaminacion, glaciar, glaciares, humedal, humedales, zona de sacrificio,
                reciclaje, residuos, basura, emisiones, biodiversidad, conservacion, area protegida, parque nacional, evaluacion ambiental,
@@ -50,7 +50,7 @@ temas:
                40 horas, trabajadores, trabajadoras, despidos, despido, codigo del trabajo, teletrabajo, cut]
   - id: vivienda_ciudad
     nombre: Vivienda, ciudad y transporte
-    definicion: "Vivienda, tomas y campamentos, barrios, urbanismo, transporte público, obras viales, servicios básicos en la ciudad (cortes de luz o agua)."
+    definicion: "Vivienda, tomas y campamentos, barrios, urbanismo, transporte público, obras viales, servicios básicos en la ciudad (cortes de luz o agua), personas en situación de calle."
     palabras: [vivienda, viviendas, campamento, campamentos, arriendo, arriendos, subsidio habitacional, minvu, deficit habitacional,
                transporte publico, metro, micro, micros, red movilidad, transantiago, transito, autopista, ciclovia, urbanismo,
                plan regulador, toma de terreno, tomas de terreno, damnificados, reconstruccion]
@@ -90,18 +90,18 @@ temas:
                israel, gaza, palestina, iran, onu, union europea, brasil, lula, mexico, otan, guerra]
   - id: deporte_espectaculos
     nombre: Deporte y espectáculos
-    definicion: "Deporte, música, cine, televisión, farándula, cultura y espectáculos."
+    definicion: "Deporte, música, cine, televisión, farándula, cultura y espectáculos. No: videojuegos (tecnologia)."
     palabras: [futbol, colo colo, colocolo, la u, universidad de chile, universidad catolica, la roja, seleccion chilena,
                copa chile, campeonato, libertadores, gol, goles, tenis, festival, concierto, conciertos, teleserie, reality, farandula,
                pelicula, serie, estreno, cantante, show]
   - id: tecnologia
     nombre: Tecnología y ciencia
-    definicion: "Tecnología, internet, inteligencia artificial, ciencia y divulgación científica."
+    definicion: "Tecnología, internet, inteligencia artificial, videojuegos, ciencia y divulgación científica. No: estafas ni ciberdelitos (seguridad)."
     palabras: [inteligencia artificial, ia, chatgpt, ciberseguridad, ciberataque, hackeo, internet, redes sociales, tiktok,
                aplicacion, app, datos personales, ciencia, cientificos, investigacion cientifica, astronomia, observatorio, 5g]
   - id: animales
     nombre: Animales y mascotas
-    definicion: "Mascotas, animales en adopción o abandonados, fauna urbana, bienestar animal."
+    definicion: "Mascotas, animales en adopción o abandonados, fauna urbana, bienestar animal. No: fauna silvestre ni conservación de especies (medio_ambiente)."
     palabras: [mascota, mascotas, perro, perros, gato, gatos, perrito, gatito, tenencia responsable, maltrato animal, adopcion
                de mascotas, fauna, rescate animal, veterinario, veterinaria, zoologico]
   - id: religion
