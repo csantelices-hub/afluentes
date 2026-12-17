@@ -171,6 +171,7 @@ nichos:
       - {nombre: The Clinic, dominio: theclinic.cl, rss: 'https://www.theclinic.cl/feed/', instagram: theclinic_cl, youtube: UCKr6ve0z-_k1bC_jW3TAWtA, postura: izquierda}
       - {nombre: El Dínamo, dominio: eldinamo.cl, instagram: el_dinamo, x: el_dinamo}
       - {nombre: Radio Bío-Bío, dominio: biobiochile.cl, instagram: biobiochile, secundario: regiones}
+      - {nombre: Andrea Huneeus, instagram: doctorahuneeus}
 
   humor:
     nombre: Humor y memes
@@ -198,8 +199,8 @@ nichos:
       - {nombre: Rodrigo Villegas, instagram: rodrigovillegascomediante}
       - {nombre: Pato Pimienta, instagram: patopimienta}
       - {nombre: Ignacio Socías, instagram: elsocias}
-      - {nombre: Teresa Paneque, dominio: terepaneque.com, instagram: terepaneque}
       - {nombre: Jorge Alís, instagram: jorgealis}
+      - {nombre: La Cofradía (stream), instagram: lacofradiastream, youtube: '@lacofradiastream1', postura: derecha}
 
   finanzas:
     nombre: Finanzas y emprendimiento
@@ -306,7 +307,6 @@ nichos:
       - {nombre: Carolina Herrera (Dra.), instagram: dracaroherrera}
       - {nombre: María Luisa Cordero, instagram: dra.marialuisacordero, postura: derecha}
       - {nombre: Jaime Mañalich, dominio: manalich.cl, postura: derecha}
-      - {nombre: Andrea Huneeus (Dra.), instagram: doctorahuneeus}
       - {nombre: Marcia Otto (matrona), instagram: sexualidadymatroneria}
       - {nombre: Andrés Tapia Mingo, instagram: urotapiamingo}
       - {nombre: Elizabeth Zúñiga (Dra.), instagram: draelizabethzuniga, region: Biobío}
@@ -401,6 +401,8 @@ nichos:
       - {nombre: Polimá Westcoast, dominio: polimawestcoast.com, instagram: richboywest, youtube: UC3I-O6cct7Ipesr2-mON-DA}
       - {nombre: Pablo Chill-E, instagram: shishibosspaulito}
       - {nombre: DrefQuila, instagram: dref_kun, youtube: UCCJ0kCaWlCtL6fSaPDr2-_A}
+      - {nombre: Cristopher Rojas, region: Metropolitana, postura: derecha, secundario: derecha}
+      - {nombre: Los Jóvenes Politiqueros, postura: derecha, secundario: derecha}
 
   regiones:
     nombre: Regiones y mundo rural
@@ -486,6 +488,19 @@ nichos:
       - {nombre: Consejo de Pueblos Atacameños, dominio: consejodepueblos.cl, rss: 'https://consejodepueblos.cl/?feed=rss2', instagram: comunicaciones_cpa}
       - {nombre: Fundación Pueblo Kawésqar, dominio: pueblokawesqar.org, instagram: pueblo_kawesqar}
       - {nombre: Instituto de Estudios Indígenas e Interculturales UFRO, dominio: estudiosindigenas.ufro.cl, rss: 'https://estudiosindigenas.ufro.cl/feed/', instagram: ieii_ufro, youtube: UC1r3rR0lF0198Sil7QCyk1g}
+      - {nombre: Francisco Huenchumilla (senador), region: La Araucanía, postura: centro}
+      - {nombre: Emilia Nuyado (diputada), region: Los Lagos, postura: izquierda}
+      - {nombre: Ericka Ñanco (diputada), region: La Araucanía, postura: izquierda}
+      - {nombre: Alex Nahuelquín (diputado), region: Los Lagos}
+      - {nombre: Ignacio Malig (director nacional CONADI)}
+      - {nombre: Herta Licán (consejera CONADI), region: Los Lagos}
+      - {nombre: Elba Matuz (consejera CONADI)}
+      - {nombre: Karen Manson (consejera CONADI)}
+      - {nombre: Javier Marihuén (consejero CONADI)}
+      - {nombre: Fabián Hilaja (consejero CONADI)}
+      - {nombre: Lila Colamar (consejera CONADI), region: Antofagasta}
+      - {nombre: Valeria Pakarati (consejera CONADI), region: Valparaíso}
+      - {nombre: Alfredo Llafquén (consejero CONADI)}
 
   tecnologia:
     nombre: Tecnología y gaming
@@ -498,6 +513,7 @@ nichos:
       - {nombre: País Digital, dominio: paisdigital.org, instagram: fpaisdigital}
       - {nombre: ACTI (Asociación Chilena de Empresas de TI), dominio: acti.cl, instagram: acti_chile}
       - {nombre: Derechos Digitales, dominio: derechosdigitales.org, instagram: derechos_digitales, postura: izquierda}
+      - {nombre: Teresa Paneque, dominio: terepaneque.com, instagram: terepaneque}
 
   fe:
     nombre: Comunidades de fe
