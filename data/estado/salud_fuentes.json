@@ -4628,9 +4628,20 @@
     "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Acolegiodenutricionistas.cl%20OR%20site%3Acolegiofarmaceutico.cl%20OR%20site%3Aconfusam.cl%20OR%20site%3Afe"
    },
    "instagram": {
-    "revisado": "2026-12-12",
+    "revisado": "2026-12-17",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-03",
+     "mas_antigua": "2026-09-01"
+    }
    }
   }
  },
@@ -4650,9 +4661,20 @@
     "promedio": 0
    },
    "instagram": {
-    "revisado": "2026-12-12",
+    "revisado": "2026-12-17",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-03",
+     "mas_antigua": "2026-09-08"
+    }
    }
   }
  },
@@ -4666,10 +4688,21 @@
     "ultimo_dato": "2026-12-08"
    },
    "instagram": {
-    "revisado": "2026-12-12",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-17",
+    "ultimo_conteo": 9,
     "error": null,
-    "ultimo_dato": "2026-12-10"
+    "ultimo_dato": "2026-12-17",
+    "caida": false,
+    "promedio": 9,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 15,
+     "sin_texto": 1,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-16",
+     "mas_antigua": "2026-11-27"
+    }
    }
   }
  },
@@ -4685,10 +4718,21 @@
     "promedio": 3
    },
    "instagram": {
-    "revisado": "2026-12-12",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-17",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-12"
+    "ultimo_dato": "2026-12-17",
+    "caida": false,
+    "promedio": 3,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 22,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-16",
+     "mas_antigua": "2026-11-25"
+    }
    }
   }
  },
@@ -4702,10 +4746,21 @@
     "ultimo_dato": "2026-12-16"
    },
    "instagram": {
-    "revisado": "2026-12-12",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-17",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-12"
+    "ultimo_dato": "2026-12-17",
+    "caida": false,
+    "promedio": 4,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 21,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-16",
+     "mas_antigua": "2026-11-20"
+    }
    }
   }
  },
@@ -4719,9 +4774,20 @@
     "ultimo_dato": "2026-12-15"
    },
    "instagram": {
-    "revisado": "2026-12-12",
+    "revisado": "2026-12-17",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-04",
+     "mas_antigua": "2026-10-21"
+    }
    }
   }
  },
@@ -4735,10 +4801,21 @@
     "ultimo_dato": "2026-12-16"
    },
    "instagram": {
-    "revisado": "2026-12-12",
+    "revisado": "2026-12-17",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-12"
+    "ultimo_dato": "2026-12-17",
+    "caida": false,
+    "promedio": 4,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 21,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-16",
+     "mas_antigua": "2026-11-18"
+    }
    }
   }
  },
@@ -4751,9 +4828,21 @@
     "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Asaludpublica.uchile.cl%20OR%20site%3Apoliticaspublicas.uc.cl%20OR%20site%3Aochisap.cl%20OR%20site%3Atodome"
    },
    "instagram": {
-    "revisado": "2026-12-12",
-    "ultimo_conteo": 0,
-    "error": null
+    "revisado": "2026-12-17",
+    "ultimo_conteo": 3,
+    "error": null,
+    "ultimo_dato": "2026-12-17",
+    "caida": false,
+    "promedio": 3,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 22,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-16",
+     "mas_antigua": "2026-11-02"
+    }
    }
   }
  },
@@ -4786,10 +4875,21 @@
     "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Asaludpublica.uchile.cl%20OR%20site%3Apoliticaspublicas.uc.cl%20OR%20site%3Aochisap.cl%20OR%20site%3Atodome"
    },
    "instagram": {
-    "revisado": "2026-12-12",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-17",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-12"
+    "ultimo_dato": "2026-12-17",
+    "caida": false,
+    "promedio": 1,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 24,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-14",
+     "mas_antigua": "2026-10-10"
+    }
    }
   }
  },
@@ -4809,9 +4909,20 @@
     "promedio": 0
    },
    "instagram": {
-    "revisado": "2026-12-12",
+    "revisado": "2026-12-17",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-05",
+     "mas_antigua": "2019-02-26"
+    }
    }
   }
  },
@@ -4878,9 +4989,21 @@
     "promedio": 0
    },
    "instagram": {
-    "revisado": "2026-12-12",
-    "ultimo_conteo": 0,
-    "error": null
+    "revisado": "2026-12-17",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-17",
+    "caida": false,
+    "promedio": 1,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 24,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-14",
+     "mas_antigua": "2026-09-01"
+    }
    }
   }
  },
@@ -11238,10 +11361,21 @@
     "promedio": 2
    },
    "instagram": {
-    "revisado": "2026-12-12",
+    "revisado": "2026-12-17",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-12"
+    "ultimo_dato": "2026-12-17",
+    "caida": false,
+    "promedio": 1,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 24,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-14",
+     "mas_antigua": "2026-09-03"
+    }
    }
   }
  },
@@ -12153,9 +12287,21 @@
   "nicho": "salud",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-12",
-    "ultimo_conteo": 0,
-    "error": null
+    "revisado": "2026-12-17",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-17",
+    "caida": false,
+    "promedio": 1,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 24,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-16",
+     "mas_antigua": "2026-06-08"
+    }
    }
   }
  },
@@ -12163,10 +12309,21 @@
   "nicho": "salud",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-12",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-17",
+    "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-12"
+    "ultimo_dato": "2026-12-17",
+    "caida": false,
+    "promedio": 6,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 19,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-16",
+     "mas_antigua": "2026-11-25"
+    }
    }
   }
  },
@@ -12186,9 +12343,20 @@
   "nicho": "salud",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-12",
+    "revisado": "2026-12-17",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-11-27",
+     "mas_antigua": "2025-03-24"
+    }
    }
   }
  },
@@ -12196,10 +12364,21 @@
   "nicho": "salud",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-12",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-17",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-12"
+    "ultimo_dato": "2026-12-17",
+    "caida": false,
+    "promedio": 1,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 24,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-15",
+     "mas_antigua": "2026-08-15"
+    }
    }
   }
  },

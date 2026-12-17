@@ -1729,21 +1729,15 @@
    "nicho": "hogar",
    "canal": "youtube",
    "motivo": "error"
-  },
-  {
-   "fuente": "Elisa Loncon",
-   "nicho": "pueblos",
-   "canal": "instagram",
-   "motivo": "error"
   }
  ],
  "caidas_bruscas": [],
  "instagram": {
-  "publicaciones": 721,
-  "cuentas_con_error": 1,
-  "consultas": 80,
-  "pendientes": 388,
-  "en_pausa": 16,
-  "parada": "presupuesto de 80 consultas"
+  "publicaciones": 34,
+  "cuentas_con_error": 0,
+  "consultas": 16,
+  "pendientes": 451,
+  "en_pausa": 17,
+  "parada": "Meta informa 86% del tope usado"
  }
 }
