@@ -856,7 +856,10 @@
  "diarioelcentro.cl": {},
  "diariotalca.cl": {},
  "ladiscusion.cl": {},
- "cronicachillan.cl": {},
+ "cronicachillan.cl": {
+  "feed": "https://www.cronicachillan.cl/?feed=rss2",
+  "buscado": "2026-12-17"
+ },
  "diarioconcepcion.cl": {},
  "sabes.cl": {},
  "latribuna.cl": {},
@@ -884,5 +887,7 @@
  "interferencia.cl": {},
  "resumen.cl": {},
  "anef.cl": {},
- "londres38.cl": {}
+ "londres38.cl": {
+  "buscado": "2026-12-17"
+ }
 }

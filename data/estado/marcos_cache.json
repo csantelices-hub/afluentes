@@ -126,10 +126,10 @@
   "por": "ia"
  },
  "segu-ea37d34513": {
-  "nombre": "Búsqueda y hallazgo de carabinero arrastrado por río en Machalí",
-  "busqueda": "Machalí",
+  "nombre": "Búsqueda de carabinero arrastrado por río en Machalí",
+  "busqueda": "Machalí carabinero",
   "marco": "seguridad",
-  "resumen": "Un carabinero desaparecido tras ser arrastrado con su camioneta por la crecida de un río en Machalí fue encontrado sin vida tras varios días de búsqueda.",
+  "resumen": "Un carabinero desaparecido tras ser arrastrado por la crecida de un río en Machalí fue encontrado sin vida tras días de búsqueda.",
   "por": "ia"
  },
  "medi-9145198156": {
@@ -196,10 +196,10 @@
   "por": "ia"
  },
  "gobi-a86692b8ce": {
-  "nombre": "Cónclave de la oposición con Bachelet y Boric",
-  "busqueda": "Bachelet Boric oposición",
-  "marco": "soluciones",
-  "resumen": "Los expresidentes Michelle Bachelet y Gabriel Boric encabezaron un encuentro de los partidos de oposición para fortalecer la unidad, construir una alternativa al gobierno de Kast y levantar propuestas, en medio de tensiones internas como la crisis PS-PPD y el caso Firmas.",
+  "nombre": "Cónclave de oposición con Bachelet y Boric",
+  "busqueda": "Bachelet Boric",
+  "marco": "identidad",
+  "resumen": "Los expresidentes Michelle Bachelet y Gabriel Boric encabezaron un encuentro de partidos de oposición para fortalecer la unidad y priorizar una agenda común.",
   "por": "ia"
  },
  "medi-3f9eb72a10": {
@@ -252,10 +252,10 @@
   "por": "ia"
  },
  "vivi-4d030732f8": {
-  "nombre": "Rebaja tarifa peaje Troncal Quillota",
-  "busqueda": "rebaja peaje Quillota",
+  "nombre": "Rebaja del peaje de Quillota",
+  "busqueda": "peaje Quillota",
   "marco": "economia",
-  "resumen": "El Gobierno anunció una rebaja de 33,5% en la tarifa punta del peaje Troncal Quillota (Ruta 60-CH), que baja de $8.050 a $5.350, a cambio de extender la concesión.",
+  "resumen": "El Gobierno anunció una rebaja de 33,5% en la tarifa punta del peaje Troncal Quillota (Ruta 60-CH), de $8.050 a $5.350, a cambio de extender la concesión de la Autopista Los Andes, lo que generó respuestas políticas y críticas locales.",
   "por": "ia"
  },
  "medi-2edccc92d5": {
@@ -273,17 +273,17 @@
   "por": "ia"
  },
  "anim-411bdc9851": {
-  "nombre": "Muerte del mono Punch en Japón",
+  "nombre": "Muerte del mono Punch en zoológico japonés",
   "busqueda": "mono Punch",
   "marco": "humano",
-  "resumen": "Murió Punch, el macaco japonés que se volvió viral por su peluche, generando conmoción, homenajes y cuestionamientos al zoológico y al cautiverio animal.",
+  "resumen": "El mono Punch, que se volvió viral por aferrarse a un peluche, murió en el zoológico de Ichikawa, Japón, lo que generó reacciones y debate sobre el cautiverio de animales.",
   "por": "ia"
  },
  "gobi-c5c00b3bd0": {
-  "nombre": "Aprobación y desaprobación del Presidente Kast",
+  "nombre": "Aprobación del presidente Kast en encuestas",
   "busqueda": "Cadem Kast",
-  "marco": "seguridad",
-  "resumen": "Encuestas Cadem y Criteria muestran caídas en la aprobación del Presidente Kast a un año de su elección, con niveles de desaprobación cercanos al 72-73%.",
+  "marco": "economia",
+  "resumen": "Las encuestas Cadem y Criteria muestran que la aprobación del presidente Kast cayó a niveles mínimos mientras la desaprobación subió a máximos.",
   "por": "ia"
  },
  "tecn-dbee57a56d": {
@@ -294,10 +294,10 @@
   "por": "ia"
  },
  "econ-5c73eefe5a": {
-  "nombre": "Proyecciones económicas del Banco Central 2026",
+  "nombre": "Banco Central proyecta recesión e inflación para 2026",
   "busqueda": "IPoM Banco Central",
   "marco": "economia",
-  "resumen": "El Banco Central proyecta para 2026 una contracción del PIB de 0,5%, una inflación cercana al 5% y un retraso en el retorno a la meta del 3%, en el marco de su Informe de Política Monetaria de diciembre.",
+  "resumen": "El Banco Central proyecta para 2026 una caída de 0,5% del PIB, inflación cercana al 5% y un retorno a la meta del 3% postergado a 2028.",
   "por": "ia"
  },
  "salu-cf210b549b": {
@@ -315,10 +315,10 @@
   "por": "ia"
  },
  "econ-5a664d2ade": {
-  "nombre": "Alza de la tasa de interés del Banco Central",
-  "busqueda": "tasa Banco Central",
+  "nombre": "Banco Central sube la tasa de interés",
+  "busqueda": "tasa interés",
   "marco": "economia",
-  "resumen": "El Banco Central de Chile sube la Tasa de Política Monetaria 25 puntos base hasta 4,75%, y distintos actores comentan la decisión y sus efectos sobre la inflación, el dólar y los créditos.",
+  "resumen": "El Banco Central de Chile subió la Tasa de Política Monetaria en 25 puntos base, hasta 4,75%, en una decisión que no fue unánime.",
   "por": "ia"
  },
  "segu-67c21d2735": {
@@ -354,6 +354,48 @@
   "busqueda": "Los Bronces",
   "marco": "seguridad",
   "resumen": "Las descargas de la minera Los Bronces (Anglo American) al estero San Francisco y al río Mapocho generaron una contaminación que derivó en investigaciones, cargos, denuncias, querellas y acciones legales de municipios y vecinos.",
+  "por": "ia"
+ },
+ "medi-395346b967": {
+  "nombre": "Contaminación del río Mapocho por Anglo American",
+  "busqueda": "Mapocho",
+  "marco": "seguridad",
+  "resumen": "Anglo American enfrenta denuncias, querellas y acciones municipales por la contaminación del río Mapocho tras descargas desde Los Bronces.",
+  "por": "ia"
+ },
+ "inte-5416066f44": {
+  "nombre": "Gadi Eisenkot asume como primer ministro de Israel",
+  "busqueda": "Eisenkot Israel",
+  "marco": "humano",
+  "resumen": "Gadi Eisenkot asumió como primer ministro de Israel tras una votación en el Parlamento que puso fin al mandato de Benjamin Netanyahu.",
+  "por": "ia"
+ },
+ "prob-456dfeb3c5": {
+  "nombre": "Allanamientos en Minvu por caso Poduje",
+  "busqueda": "Poduje",
+  "marco": "seguridad",
+  "resumen": "La PDI y la Fiscalía allanaron oficinas del Minvu, Serviu y Seremi de Vivienda en Valparaíso en una investigación que involucra al exministro Iván Poduje, a quien se le incautó su celular en el marco del caso por la reconstrucción de El Olivar.",
+  "por": "ia"
+ },
+ "prob-bc41c7784a": {
+  "nombre": "Anulación del juicio caso SQM",
+  "busqueda": "caso SQM",
+  "marco": "seguridad",
+  "resumen": "La Corte de Apelaciones de Santiago anuló la sentencia absolutoria del caso SQM, y Marco Enríquez-Ominami, Pablo Longueira y otros acusados deberán enfrentar un nuevo juicio.",
+  "por": "ia"
+ },
+ "segu-2bd9efeed7": {
+  "nombre": "Prisión preventiva para imputados por crimen de Maximiliano Rosas",
+  "busqueda": "Maximiliano Rosas",
+  "marco": "seguridad",
+  "resumen": "Los tres imputados por la muerte de Maximiliano Rosas quedaron en prisión preventiva tras su formalización.",
+  "por": "ia"
+ },
+ "educ-7cc56def90": {
+  "nombre": "Reforma al Sistema de Admisión Escolar en el Senado",
+  "busqueda": "Sistema de Admisión Escolar",
+  "marco": "economia",
+  "resumen": "El Senado aprobó en general un proyecto que reforma el Sistema de Admisión Escolar, incluyendo el mérito académico como criterio de selección desde séptimo básico.",
   "por": "ia"
  }
 }
