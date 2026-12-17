@@ -84,17 +84,17 @@
   "por": "ia"
  },
  "depo-9fab175d17": {
-  "nombre": "Final de Copa Chile Colo Colo vs U",
+  "nombre": "Final de la Copa Chile Colo Colo U",
   "busqueda": "Copa Chile",
   "marco": "identidad",
-  "resumen": "Cobertura de la final de la Copa Chile 2026 entre Colo Colo y Universidad de Chile, con horarios, árbitro, alineaciones, incidentes y el resultado a favor de la U.",
+  "resumen": "Cobertura de la final de la Copa Chile 2026 entre Colo Colo y Universidad de Chile, con horarios, transmisiones, árbitro, formaciones y resultado.",
   "por": "ia"
  },
  "trab-fd665e7cfa": {
   "nombre": "Debate sobre el IFE para cesantes",
   "busqueda": "IFE cesantes",
   "marco": "economia",
-  "resumen": "La Cámara aprobó nuevos IFE para cesantes, pero el Gobierno y la Comisión de Hacienda del Senado cuestionan su constitucionalidad y costo, por lo que la medida podría ser rechazada o llevada al Tribunal Constitucional.",
+  "resumen": "Congreso y Gobierno debaten la aprobación de nuevos Ingresos Familiares de Emergencia (IFE) para cesantes, con el ministro Quiroz y parlamentarios en desacuerdo sobre su constitucionalidad y costo.",
   "por": "ia"
  },
  "gobi-e15f609d39": {
@@ -127,9 +127,9 @@
  },
  "segu-ea37d34513": {
   "nombre": "Búsqueda y hallazgo de carabinero arrastrado por río en Machalí",
-  "busqueda": "Machalí carabinero",
-  "marco": "humano",
-  "resumen": "Un carabinero desaparecido tras ser arrastrado con su camioneta por una crecida del río en Machalí fue encontrado muerto tras días de búsqueda.",
+  "busqueda": "Machalí",
+  "marco": "seguridad",
+  "resumen": "Un carabinero desaparecido tras ser arrastrado con su camioneta por la crecida de un río en Machalí fue encontrado sin vida tras varios días de búsqueda.",
   "por": "ia"
  },
  "medi-9145198156": {
@@ -189,10 +189,10 @@
   "por": "ia"
  },
  "gobi-ebf1f70e7f": {
-  "nombre": "Salida de Iván Poduje del gabinete",
+  "nombre": "Salida de Iván Poduje del gobierno",
   "busqueda": "Poduje",
-  "marco": "soluciones",
-  "resumen": "Análisis y consecuencias políticas de la salida de Iván Poduje del gabinete de Kast, incluyendo encuestas de aprobación y cambios en el gabinete.",
+  "marco": "seguridad",
+  "resumen": "Tras la salida de Iván Poduje del gabinete de Kast, las encuestas muestran caída de aprobación presidencial y rechazo mayoritario a su salida.",
   "por": "ia"
  },
  "gobi-a86692b8ce": {
@@ -217,10 +217,10 @@
   "por": "ia"
  },
  "educ-5efe40a674": {
-  "nombre": "Contraloría advierte riesgos en gratuidad universitaria",
-  "busqueda": "Gratuidad Contraloría",
+  "nombre": "Contraloría detecta irregularidades en gratuidad universitaria",
+  "busqueda": "gratuidad Contraloría",
   "marco": "seguridad",
-  "resumen": "La Contraloría detectó estudiantes con gratuidad cuyos padres superan los $6 millones mensuales y más de 109 mil cambios en evaluaciones socioeconómicas, advirtiendo alto riesgo de asignación indebida del beneficio.",
+  "resumen": "La Contraloría alertó sobre estudiantes con gratuidad cuyos padres superan ingresos de seis millones mensuales y sobre riesgos en la evaluación socioeconómica usada para asignar el beneficio.",
   "por": "ia"
  },
  "anim-a507ad7778": {
@@ -266,10 +266,10 @@
   "por": "ia"
  },
  "segu-c5e24ff50d": {
-  "nombre": "Detención y formalización de hermanos Ñanco",
-  "busqueda": "hermanos Ñanco",
+  "nombre": "Crimen de Maximiliano Rosas: traslado de hermanos Ñanco",
+  "busqueda": "Ñanco",
   "marco": "seguridad",
-  "resumen": "Los hermanos Ñanco Pérez, detenidos en Argentina, son trasladados a Chile para ser formalizados por el robo con homicidio de Maximiliano Rosas.",
+  "resumen": "Los hermanos Ñanco Pérez, imputados por el asesinato de Maximiliano Rosas, son trasladados desde Argentina a Santiago para ser formalizados por la justicia chilena.",
   "por": "ia"
  },
  "anim-411bdc9851": {
@@ -280,10 +280,10 @@
   "por": "ia"
  },
  "gobi-c5c00b3bd0": {
-  "nombre": "Encuestas de aprobación del Presidente Kast",
+  "nombre": "Aprobación y desaprobación del Presidente Kast",
   "busqueda": "Cadem Kast",
-  "marco": "economia",
-  "resumen": "Las encuestas Cadem y Criteria muestran caídas en la aprobación del Presidente Kast y alzas en su desaprobación a un año de su elección.",
+  "marco": "seguridad",
+  "resumen": "Encuestas Cadem y Criteria muestran caídas en la aprobación del Presidente Kast a un año de su elección, con niveles de desaprobación cercanos al 72-73%.",
   "por": "ia"
  },
  "tecn-dbee57a56d": {
@@ -295,9 +295,9 @@
  },
  "econ-5c73eefe5a": {
   "nombre": "Proyecciones económicas del Banco Central 2026",
-  "busqueda": "IPoM diciembre",
+  "busqueda": "IPoM Banco Central",
   "marco": "economia",
-  "resumen": "El Banco Central proyecta para 2026 una contracción de 0,5% del PIB, inflación cercana al 5% y el retorno a la meta del 3% postergado hasta mediados de 2028.",
+  "resumen": "El Banco Central proyecta para 2026 una contracción del PIB de 0,5%, una inflación cercana al 5% y un retraso en el retorno a la meta del 3%, en el marco de su Informe de Política Monetaria de diciembre.",
   "por": "ia"
  },
  "salu-cf210b549b": {
@@ -305,6 +305,55 @@
   "busqueda": "Katia Schulten",
   "marco": "humano",
   "resumen": "Una joven médica chilena de 29 años del CESFAM de Lota murió durante sus vacaciones en Brasil, lo que generó homenajes, duelo comunal y especulaciones sobre su causa de muerte.",
+  "por": "ia"
+ },
+ "medi-361ae106c6": {
+  "nombre": "Contaminación del río Mapocho por Anglo American",
+  "busqueda": "Mapocho",
+  "marco": "seguridad",
+  "resumen": "Las descargas de Los Bronces de Anglo American contaminaron el río Mapocho y han generado denuncias, querellas, acciones municipales y fiscalizaciones.",
+  "por": "ia"
+ },
+ "econ-5a664d2ade": {
+  "nombre": "Alza de la tasa de interés del Banco Central",
+  "busqueda": "tasa Banco Central",
+  "marco": "economia",
+  "resumen": "El Banco Central de Chile sube la Tasa de Política Monetaria 25 puntos base hasta 4,75%, y distintos actores comentan la decisión y sus efectos sobre la inflación, el dólar y los créditos.",
+  "por": "ia"
+ },
+ "segu-67c21d2735": {
+  "nombre": "Prisión preventiva para imputados por crimen de Maximiliano Rosas",
+  "busqueda": "Maximiliano Rosas",
+  "marco": "seguridad",
+  "resumen": "Los tres imputados por el homicidio del estudiante de la UC Maximiliano Rosas en Bellavista quedaron en prisión preventiva, y se conocen nuevos antecedentes y el rol de cada uno en el crimen.",
+  "por": "ia"
+ },
+ "inte-48d9269f53": {
+  "nombre": "Gadi Eisenkot asume como primer ministro de Israel",
+  "busqueda": "Eisenkot",
+  "marco": "seguridad",
+  "resumen": "El Parlamento israelí votó la investidura de Gadi Eisenkot como nuevo primer ministro, reemplazando a Benjamín Netanyahu tras casi dos décadas de su liderazgo.",
+  "por": "ia"
+ },
+ "anim-f9b86e99d9": {
+  "nombre": "Muerte del mono Punch en Japón",
+  "busqueda": "mono Punch",
+  "marco": "humano",
+  "resumen": "Murió Punch, el macaco japonés que se volvió viral por aferrarse a un peluche de orangután, lo que generó reacciones, cuestionamientos al zoológico y debate sobre animales en cautiverio.",
+  "por": "ia"
+ },
+ "medi-1543209a66": {
+  "nombre": "Temporada de incendios forestales 2026-2027 en Chile",
+  "busqueda": "incendios forestales",
+  "marco": "seguridad",
+  "resumen": "Una serie de noticias y campañas en Chile sobre la prevención, detección y combate de incendios forestales para la temporada 2026-2027, con medidas regionales, campañas de CONAF y avisos de riesgo por El Niño.",
+  "por": "ia"
+ },
+ "ener-b171cc7129": {
+  "nombre": "Contaminación del río Mapocho por Los Bronces",
+  "busqueda": "Los Bronces",
+  "marco": "seguridad",
+  "resumen": "Las descargas de la minera Los Bronces (Anglo American) al estero San Francisco y al río Mapocho generaron una contaminación que derivó en investigaciones, cargos, denuncias, querellas y acciones legales de municipios y vecinos.",
   "por": "ia"
  }
 }
