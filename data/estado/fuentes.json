@@ -1045,12 +1045,6 @@
    "nicho": "hogar",
    "canal": "youtube",
    "motivo": "error"
-  },
-  {
-   "fuente": "La Cofradía (stream)",
-   "nicho": "humor",
-   "canal": "instagram",
-   "motivo": "error"
   }
  ],
  "caidas_bruscas": [],
@@ -1060,11 +1054,11 @@
   "caido": false
  },
  "instagram": {
-  "publicaciones": 383,
-  "cuentas_con_error": 1,
+  "publicaciones": 353,
+  "cuentas_con_error": 0,
   "consultas": 80,
-  "pendientes": 391,
-  "en_pausa": 17,
+  "pendientes": 390,
+  "en_pausa": 18,
   "parada": "presupuesto de 80 consultas"
  }
 }
