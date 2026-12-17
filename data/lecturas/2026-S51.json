@@ -1,17 +1,17 @@
 {
  "puntos": [
-  "Deporte y espectáculos es el tema de mayor peso de la semana (26,6%), seguido por economía y costo de vida (8%) y seguridad y delincuencia (6,3%).",
-  "Medio ambiente y clima tiene su mayor concentración en el ambientalismo (52,6% de sus publicaciones), mientras que economía y gobierno aparecen de forma casi pareja en derecha e izquierda digital.",
-  "Seguridad y delincuencia sube 0,8 puntos y aparece con más peso en derecha digital (11,4%) que en izquierda digital (2,3%).",
-  "Nombres como Anglo American (171 menciones, +116%), Senado (+189%) y Banco Central (+230%) ganan presencia en la semana, aunque algunas cifras parten de bases pequeñas.",
-  "Cinco narrativas quedaron fuera de los nichos observados y el 51% de las fuentes no entregó datos en algún canal, por lo que las cifras regionales pueden estar subestimadas."
+  "Deporte y espectáculos encabeza la agenda de la semana con un 28,0 % del peso total, seguido de Economía y costo de vida (8,7 %) y Seguridad y delincuencia (6,6 %).",
+  "Medio ambiente y clima tiene un 55,9 % de su peso en el nicho de Ambientalismo, frente a 9,2 % en Izquierda digital y 2,1 % en Derecha digital.",
+  "Gobierno y política muestra una cobertura relativamente pareja entre nichos: 24,1 % en Derecha digital y 20,9 % en Izquierda digital.",
+  "Las narrativas con mayor presencia en nichos son el debate sobre el IFE para cesantes, la contaminación del río Mapocho por Anglo American y la renuncia de Tomás Rau.",
+  "173 de 571 fuentes no trajeron datos en algún canal, por lo que la cobertura regional puede estar subestimada."
  ],
  "temas": [
   {
    "id": "deporte_espectaculos",
    "tema": "Deporte y espectáculos",
-   "peso": 26.6,
-   "cambio": -0.3,
+   "peso": 28.0,
+   "cambio": 2.0,
    "inclinacion": null,
    "lado": "",
    "actor": "Municipalidades"
@@ -19,8 +19,8 @@
   {
    "id": "economia",
    "tema": "Economía y costo de vida",
-   "peso": 8.0,
-   "cambio": 0.0,
+   "peso": 8.7,
+   "cambio": 0.7,
    "inclinacion": null,
    "lado": "",
    "actor": "Banco Central"
@@ -28,8 +28,8 @@
   {
    "id": "seguridad",
    "tema": "Seguridad y delincuencia",
-   "peso": 6.3,
-   "cambio": 0.8,
+   "peso": 6.6,
+   "cambio": 1.0,
    "inclinacion": null,
    "lado": "",
    "actor": "Carabineros"
@@ -37,8 +37,8 @@
   {
    "id": "gobierno_politica",
    "tema": "Gobierno y política",
-   "peso": 6.1,
-   "cambio": 0.2,
+   "peso": 6.5,
+   "cambio": 0.6,
    "inclinacion": null,
    "lado": "",
    "actor": "José Antonio Kast"
@@ -46,8 +46,8 @@
   {
    "id": "medio_ambiente",
    "tema": "Medio ambiente y clima",
-   "peso": 5.8,
-   "cambio": -0.3,
+   "peso": 6.1,
+   "cambio": 0.3,
    "inclinacion": null,
    "lado": "",
    "actor": "Anglo American"
@@ -56,62 +56,62 @@
  "analisis": [
   {
    "titulo": "Los temas de la semana",
-   "texto": "El tema con más peso es Deporte y espectáculos, con 26,6% de la agenda observada y una leve baja de 0,3 puntos. Le siguen Economía y costo de vida (8%, sin cambio), Seguridad y delincuencia (6,3%, +0,8) y Gobierno y política (6,1%, +0,2). Medio ambiente y clima llega a 5,8% (-0,3) y Salud a 4,8% (-1,0). Entre las narrativas, destacan el debate sobre el IFE para cesantes, la contaminación del Mapocho por Anglo American y la alza de la tasa del Banco Central, que sube 25 puntos base hasta 4,75%."
+   "texto": "El tema con mayor peso es Deporte y espectáculos, con 28,0 % del total y un aumento de 2,0 puntos. Le siguen Economía y costo de vida (8,7 %, +0,7) y Seguridad y delincuencia (6,6 %, +1,0). Medio ambiente y clima llega a 6,1 % y Trabajo y pensiones a 4,4 %. Las narrativas nuevas de la semana incluyen el debate sobre el IFE para cesantes, la renuncia de Tomás Rau, el operativo contra una organización criminal vinculada al sindicato minero Fadechi y la anulación de la absolución en el caso SQM."
   },
   {
    "titulo": "Quién los empuja",
-   "texto": "Los actores más mencionados son Gobierno / La Moneda (582 menciones, +5%), José Antonio Kast (453, -1%) y Carabineros (248, +29%). Senado (219) y Cámara de Diputados (195) registran fuertes alzas. En el ámbito ambiental, Anglo American concentra 171 menciones, con 10 en ambientalismo, 27 en izquierda y 4 en derecha. Iván Poduje aparece con 123 menciones, aunque con una caída de 82%."
+   "texto": "En Deporte y espectáculos, los actores más nombrados son Municipalidades, Gobierno / La Moneda y comunidades y vecinos. En Economía, aparecen el Banco Central, el Gobierno y José Antonio Kast. En Seguridad, Carabineros, Fiscalía y el Gobierno. En Gobierno y política, el propio José Antonio Kast, el Gobierno y el Congreso. En cifras generales, Gobierno / La Moneda (535 menciones) y José Antonio Kast (479) son los actores más mencionados de la semana, seguidos del Senado (292) y Carabineros (243)."
   },
   {
    "titulo": "Cómo lo cuenta cada lado",
-   "texto": "En Deporte y espectáculos, la derecha digital usa titulares sobre cine, radio y fútbol local, mientras la izquierda digital menciona noticias de figuras públicas y el Gobierno aparece entre los actores. En Economía, ambos lados comentan al Banco Central y su proyección de caída económica para 2026, con titulares de derecha que hablan de populismo económico y de izquierda que plantean el costo de la vida. En Seguridad, la derecha digital publica operativos antidrogas y debates sobre indicadores de violencia, y la izquierda digital cubre marchas por casos de violencia policial. Estas son muestras de titulares, no un conteo completo."
+   "texto": "En los titulares de ejemplo, la Derecha digital aparece más en temas como seguridad, con titulares sobre el estado de excepción en La Araucanía y la agenda de seguridad, y en gobierno, con referencias al cambio de gabinete. La Izquierda digital aparece con mayor presencia en economía, medio ambiente y trabajo, con titulares sobre la recesión, las críticas al Gobierno por despidos y el rechazo del IFE Laboral en el Senado. Son solo muestras de titulares y pueden no representar el conjunto de publicaciones de cada nicho."
   },
   {
    "titulo": "El ángulo ambiental",
-   "texto": "Medio ambiente y clima está muy concentrado en ambientalismo (52,6%), donde el caso Anglo American y el Mapocho es el eje más visible: aparece en titulares de izquierda sobre descontaminación y querellas, y en fuentes ambientales sobre fiscalización. Un tribunal ambiental anuló un decreto de parque nacional y la SMA y los tribunales ambientales figuran como actores. La derecha digital cubre el tema con menor peso (1,7%), con un solo titular sobre sustentabilidad aeroportuaria."
+   "texto": "Medio ambiente y clima se concentra en el nicho de Ambientalismo, con 55,9 % de su peso. Dentro del tema, Anglo American, la Superintendencia del Medio Ambiente, los tribunales ambientales y las comunidades aparecen como actores. La narrativa de contaminación del río Mapocho por Anglo American aparece en seis nichos, incluidos Ambientalismo e Izquierda digital. Los titulares de ambientalismo refieren a vertederos textiles, retrocesos regulatorios y denuncias de vecinos de Quilicura contra Google por uso de agua."
   },
   {
    "titulo": "Qué mirar la próxima semana",
-   "texto": "Conviene seguir la evolución del caso Anglo American y el Mapocho, que está en alza, y el debate sobre el IFE para cesantes, una narrativa nueva. También habrá que observar si la alza de la tasa del Banco Central y las cifras de crecimiento siguen en la agenda económica, y si la temporada de incendios forestales gana volumen con los avisos por El Niño."
+   "texto": "Conviene seguir la evolución de las narrativas que subieron esta semana, como la contaminación del río Mapocho por Anglo American y los allanamientos al Minvu por la investigación de Iván Poduje, así como el debate sobre el IFE para cesantes, que vuelve a la Cámara tras el rechazo del Senado. También será relevante ver si la agenda de Deporte y espectáculos mantiene su peso."
   },
   {
    "titulo": "Con cautela",
-   "texto": "Los porcentajes miden la agenda de cada nicho, no posturas. Los titulares y actores por lado son muestras y no representan la totalidad de lo publicado. Las cifras de alza en algunos actores parten de bases pequeñas. Hubo 287 de 559 fuentes sin datos en algún canal, por lo que las cifras regionales pueden estar subestimadas. Una narrativa se clasificó sin IA, por palabras clave, y puede ser menos precisa."
+   "texto": "Las cifras de agenda miden la proporción de publicaciones de cada nicho sobre un tema; no indican posturas. Los titulares y actores citados son muestras y no el universo completo. La cobertura regional puede estar subestimada por las 173 fuentes sin datos. La medición de inclinación entre derecha e izquierda y la de búsquedas en Google están en revisión y no se usan en este informe."
   }
  ],
  "por": "ia",
  "semana": "2026-S51",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "titulares": [
   {
-   "titulo": "Exportar lo que sabemos - El Líbero",
-   "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLOW0zS25aeklRQlNmN2tmaXdVdTR5eERYN1VRZGJGNzdZa296eF95a0RWQUxrSHNtcnBvVTRmNU1oY2xLLXRSSDZpVmpMdjg2dE8yZmRNTjgtRE0tZ1ptSEt3?oc=5",
+   "titulo": "La permisología organizada en el trasfondo de la recesión",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHVFcHJrSzJkTjZXQ2Qza1FXME9mUFJPc2JhT1ZEeHg1V2V4MHNZTHNFM0pUR2F2cUJGeWlRQlJKTTcxM0RqS0xXajlncU5YYVJObWFTa3ZzWWw0aEFNbVdmZU1qOVhYNzBzZE9kWURFU3o5elBPTm95YWc5Uk1TdFVEaEhYbXRaNi1nckh1OFFhMVdqNE0yamNCd2lvMjA?oc=5",
    "fuente": "El Líbero",
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-17",
    "lado": "derecha",
    "tema": "Economía y costo de vida"
   },
   {
-   "titulo": "El costo de la vida y la extemporánea medida de recurrir al MEPCO",
-   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb2Vud2hWN0U4RGhDRjhQc3NnX1BaX2dRdzM3ejhMeUY4NHlFQ05JOG9iQ2E5aF9UODRWeGRHUU1UN1BMZzlCSk5LUXFQN3hfV0h0aHlCZU1na1lfWjN4U01uUklnMmd6STB0SDlWZTBZNTE5VEZjS0g2RXBpN2dyc2xYcVFfMzI1b0pJX0FfTGhidjVvNHZNQUdOUWRsTThITFQyd1BIVzQ?oc=5",
-   "fuente": "Le Monde Diplomatique Chile",
-   "fecha": "2026-12-16",
+   "titulo": "Actualidad 🌱 | A una semana de Navidad, llenar el estanque costará lo mismo, pero la parafina tendrá un alza. ⛽",
+   "enlace": "https://www.instagram.com/p/DhB2b1aiC3f/",
+   "fuente": "El Desconcierto",
+   "fecha": "2026-12-17",
    "lado": "izquierda",
    "tema": "Economía y costo de vida"
   },
   {
-   "titulo": "Operativo antidrogas en población La Victoria deja siete detenidos y desarticula organización de microtráfico",
-   "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNd2JhUVFDQWRZSXVzYldYb3h6ZmR2QzkxaDlvUTVhM0tnYjVSNzRldTdPVGQyMFhHcE9VQXJNU216SUVOdUljTHZoanI0UXdFUlNoeGZQYVJMdEg0TFp2a1hMMjJvM3dXanVvdVEtbjE3YUdsSm4zMGdkQnIxX1ZycDI4LUx4blRkdnJBZ0kxbjhRcmpXV29tN3J1TS1PMnp0VVctUnRqV29DdElUTXEwT0JSTkMtd2NxZnhQX0xIOFBWOVA5aDZtMC1yaW1Qa3A2VHo0TGhKaXNyNHcwZEwyQktuOVFMT2haalViN2J6OFZwd1otTk5pTG9CSUJLUQ?oc=5",
-   "fuente": "Radio Agricultura",
-   "fecha": "2026-12-16",
+   "titulo": "Voté a favor de la prórroga del estado de excepción en La Araucanía.",
+   "enlace": "https://www.instagram.com/reel/DhB7SiFNaYE/",
+   "fuente": "Rodolfo Carter",
+   "fecha": "2026-12-17",
    "lado": "derecha",
    "tema": "Seguridad y delincuencia"
   },
   {
-   "titulo": "Para este miércoles está programada una gran marcha a nivel nacional para exigir Justicia por Vegetal, rapero asesinado por Carabineros de Chile en agosto pasado, en Padre Las Casa, Temuco y por Dylan Álvarez, este últim",
-   "enlace": "https://www.instagram.com/p/DhASR3ziv-O/",
-   "fuente": "Resumen Chile",
-   "fecha": "2026-12-16",
+   "titulo": "CGR detecta que seis unidades de Carabineros acumularon 491 días sin patrullajes en 2025",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOal9nTWhaRGdoSjJYXy0yOGsxNWVCaW8zQWtCSXZ5LVdiamVXYmFqc2p2SGJWcWpWNEtrWnZid2pRV0tZR1pSR1l1S2ZsRDY4WE9zeExLdHAtRzFDNnZiTzN2ZmwtOUh6ZmNxWTNadU9Yay1fTXpmTWJHUGswUG1vZDktTWxkNzNXUmxScUFqSC1rSWNPTWhUOVB6ZmtlSGFIRkx1QVlPVGdETFlvVjItQTNlb19DVlVJZUd3am52MFRrdw?oc=5",
+   "fuente": "Radio Universidad de Chile",
+   "fecha": "2026-12-17",
    "lado": "izquierda",
    "tema": "Seguridad y delincuencia"
   }

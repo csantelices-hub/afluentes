@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-17",
- "titulares": 1936,
+ "titulares": 1485,
  "fuentes_sin_datos": [
   {
    "fuente": "Greenpeace Chile",
@@ -34,18 +34,6 @@
   },
   {
    "fuente": "Codeff",
-   "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Sistema B Chile",
-   "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Acción Empresas",
    "nicho": "ambientalismo",
    "canal": "web",
    "motivo": "sin titulares"
@@ -101,12 +89,6 @@
   {
    "fuente": "Fundación Glaciares Chilenos",
    "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "TNT Sports Chile",
-   "nicho": "futbol",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -183,12 +165,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Teresa Paneque",
-   "nicho": "humor",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Multigremial Nacional de Emprendedores",
    "nicho": "finanzas",
    "canal": "web",
@@ -232,12 +208,6 @@
   },
   {
    "fuente": "Fundación Sol",
-   "nicho": "finanzas",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Observatorio del Contexto Económico",
    "nicho": "finanzas",
    "canal": "web",
    "motivo": "sin titulares"
@@ -303,12 +273,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "CNDC Confederación Nacional de Dueños de Camiones",
-   "nicho": "finanzas",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Fedefruta",
    "nicho": "finanzas",
    "canal": "web",
@@ -351,7 +315,7 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Elige Educar",
+   "fuente": "Fundación para la Confianza",
    "nicho": "hogar",
    "canal": "web",
    "motivo": "sin titulares"
@@ -370,12 +334,6 @@
   },
   {
    "fuente": "Desafío Levantemos Chile",
-   "nicho": "hogar",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Odecu (consumidores)",
    "nicho": "hogar",
    "canal": "web",
    "motivo": "sin titulares"
@@ -525,6 +483,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Fundación Chile Unido",
+   "nicho": "salud",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Corfapes (familiares de personas con esquizofrenia)",
    "nicho": "salud",
    "canal": "web",
@@ -538,6 +502,12 @@
   },
   {
    "fuente": "Fundación Derecho y Defensa Animal",
+   "nicho": "mascotas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Animal Libre",
    "nicho": "mascotas",
    "canal": "web",
    "motivo": "sin titulares"
@@ -587,6 +557,12 @@
   {
    "fuente": "Polimá Westcoast",
    "nicho": "jovenes",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "UCV TV",
+   "nicho": "regiones",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -712,6 +688,18 @@
   },
   {
    "fuente": "País Digital",
+   "nicho": "tecnologia",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Derechos Digitales",
+   "nicho": "tecnologia",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Teresa Paneque",
    "nicho": "tecnologia",
    "canal": "web",
    "motivo": "sin titulares"
@@ -1029,13 +1017,13 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Fundación Heinrich Böll Cono Sur",
+   "fuente": "Ukamau",
    "nicho": "izquierda",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Fundación Friedrich Ebert Chile",
+   "fuente": "Fundación Sol",
    "nicho": "izquierda",
    "canal": "web",
    "motivo": "sin titulares"
@@ -1057,22 +1045,25 @@
    "nicho": "hogar",
    "canal": "youtube",
    "motivo": "error"
+  },
+  {
+   "fuente": "La Cofradía (stream)",
+   "nicho": "humor",
+   "canal": "instagram",
+   "motivo": "error"
   }
  ],
- "caidas_bruscas": [
-  "Cámara Chilena de la Construcción",
-  "Mujeres Empresarias"
- ],
+ "caidas_bruscas": [],
  "google": {
-  "consultadas": 340,
+  "consultadas": 335,
   "fallidas": 0,
   "caido": false
  },
  "instagram": {
-  "publicaciones": 233,
-  "cuentas_con_error": 0,
+  "publicaciones": 383,
+  "cuentas_con_error": 1,
   "consultas": 80,
-  "pendientes": 387,
+  "pendientes": 391,
   "en_pausa": 17,
   "parada": "presupuesto de 80 consultas"
  }
