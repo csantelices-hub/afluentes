@@ -139,7 +139,9 @@ def referentes(dias: int = 2, g: Graph | None = None) -> dict:
             bd = d["business_discovery"]
             items = []
             medios = (bd.get("media") or {}).get("data", [])
-            diag = {"entregadas": len(medios), "viejas": 0, "sin_texto": 0, "sin_media": "media" not in bd}
+            fechas = sorted(m["timestamp"][:10] for m in medios if m.get("timestamp"))
+            diag = {"entregadas": len(medios), "viejas": 0, "sin_texto": 0, "sin_media": "media" not in bd,
+                    "limite": limite, "mas_reciente": fechas[-1] if fechas else None, "mas_antigua": fechas[0] if fechas else None}
             for m in medios:
                 fecha = m["timestamp"][:10]
                 texto = _texto(m.get("caption"))
