@@ -1,0 +1,507 @@
+{
+ "fecha": "2026-12-17",
+ "dias": 30,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 9,
+  "motores": {
+   "yahoo": {
+    "ok": 26,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "bing": {
+    "ok": 6,
+    "vacio": 4,
+    "bloqueado": true
+   },
+   "ddg": {
+    "ok": 6,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "r4",
+   "nicho": "ambientalismo",
+   "nombre": "Flavia Liberona",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r5",
+   "nicho": "ambientalismo",
+   "nombre": "Sara Larraín",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q7421685",
+     "label": "Sara Larraín",
+     "desc": "ecologista y política chilena"
+    }
+   ],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r2",
+   "nicho": "ambientalismo",
+   "nombre": "Fundación Plantae",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r1",
+   "nicho": "ambientalismo",
+   "nombre": "Movimiento por el Agua y los Territorios MAT",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r7",
+   "nicho": "futbol",
+   "nombre": "Danilo Díaz periodista deportivo",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r6",
+   "nicho": "ambientalismo",
+   "nombre": "Lucio Cuenca",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r8",
+   "nicho": "futbol",
+   "nombre": "Aldo Schiappacasse",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q5664498",
+     "label": "Aldo Schiappacasse",
+     "desc": "periodista chileno"
+    }
+   ],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r10",
+   "nicho": "hogar",
+   "nombre": "Fundación para la Confianza",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r9",
+   "nicho": "hogar",
+   "nombre": "Comunidad y Justicia",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r3",
+   "nicho": "ambientalismo",
+   "nombre": "Red de Acción por los Derechos Ambientales RADA",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r11",
+   "nicho": "hogar",
+   "nombre": "Hogar de Cristo",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r12",
+   "nicho": "mascotas",
+   "nombre": "Fundación AMA protección animal",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r16",
+   "nicho": "izquierda",
+   "nombre": "CENDA Centro de Estudios Nacionales de Desarrollo Alternativo",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r18",
+   "nicho": "jovenes",
+   "nombre": "Cristopher Rojas influencer Cerro Navia",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r19",
+   "nicho": "jovenes",
+   "nombre": "Los Jóvenes Politiqueros",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r20",
+   "nicho": "pueblos",
+   "nombre": "Francisco Huenchumilla senador",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r22",
+   "nicho": "pueblos",
+   "nombre": "Ericka Ñanco diputada",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r15",
+   "nicho": "izquierda",
+   "nombre": "Pamela Jiles",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q501161",
+     "label": "Pamela Jiles",
+     "desc": "periodista, escritora y política chilena"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "pamelajiles",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "pamelajilesdiputada",
+    "nombre": "Pamela Jiles Moreno",
+    "seguidores": 365865,
+    "publicaciones": 2288,
+    "ultima": "2026-11-30",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UC67lLRG_vroCl8AJl6p3GLw",
+    "cid": "UC67lLRG_vroCl8AJl6p3GLw",
+    "titulo": "Pamela Jiles Diputada",
+    "ultima": "2018-10-04"
+   },
+   "ultima": "2026-11-30",
+   "activa": true
+  },
+  {
+   "id": "r24",
+   "nicho": "pueblos",
+   "nombre": "Ignacio Malig CONADI",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r25",
+   "nicho": "pueblos",
+   "nombre": "Herta Licán consejera CONADI",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r26",
+   "nicho": "pueblos",
+   "nombre": "Elba Matuz consejera",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r27",
+   "nicho": "pueblos",
+   "nombre": "Karen Manson consejera CONADI",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r28",
+   "nicho": "pueblos",
+   "nombre": "Javier Marihuén consejero",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r29",
+   "nicho": "pueblos",
+   "nombre": "Fabián Hilaja consejero aymara",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r30",
+   "nicho": "pueblos",
+   "nombre": "Lila Colamar consejera atacameña",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r17",
+   "nicho": "humor",
+   "nombre": "La Cofradía stream",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "lacofradiastream",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r32",
+   "nicho": "pueblos",
+   "nombre": "Alfredo Llafquén consejero",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r13",
+   "nicho": "mascotas",
+   "nombre": "Coordinadora Nacional Animalista",
+   "accion": null,
+   "wikidata": [],
+   "web": {
+    "dominio": "coordinadora.com",
+    "responde": true,
+    "final": "https://coordinadora.com/",
+    "titulo": "Coordinadora, envÃ­os y servicio de mensajerÃ­a nacional e internacional",
+    "site_name": "Coordinadora",
+    "ig_enlazados": [
+     "coordinadoraoficial"
+    ],
+    "yt_enlazados": [
+     "c/GrupoCoordinadora"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-16",
+    "origen": "buscador",
+    "parecido": 0.67
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "coordinadoraoficial",
+    "nombre": "Coordinadora",
+    "seguidores": 33956,
+    "publicaciones": 2152,
+    "ultima": "2026-12-09",
+    "origen": "sitio",
+    "parecido": 0.33
+   },
+   "youtube": {
+    "ref": "c/GrupoCoordinadora",
+    "cid": "UCDKqGAa2132gXldaV-QOFjw",
+    "titulo": "Coordinadora S.A.",
+    "ultima": "2026-12-14"
+   },
+   "ultima": "2026-12-16",
+   "activa": true
+  },
+  {
+   "id": "r21",
+   "nicho": "pueblos",
+   "nombre": "Emilia Nuyado diputada",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "diputadanuyado",
+    "nombre": "Emilia Nuyado Ancapichún",
+    "seguidores": 4578,
+    "publicaciones": 2322,
+    "ultima": "2026-12-16",
+    "origen": "buscador",
+    "parecido": 0.67
+   },
+   "ultima": "2026-12-16",
+   "activa": true
+  },
+  {
+   "id": "r23",
+   "nicho": "pueblos",
+   "nombre": "Alex Nahuelquín diputado",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "alex_nahuelquin",
+    "nombre": "Alex Nahuelquin Nahuelquin",
+    "seguidores": 3191,
+    "publicaciones": 82,
+    "ultima": "2026-11-30",
+    "origen": "buscador",
+    "parecido": 0.67
+   },
+   "ultima": "2026-11-30",
+   "activa": true
+  },
+  {
+   "id": "r31",
+   "nicho": "pueblos",
+   "nombre": "Valeria Pakarati Rapa Nui",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "valeriapakarati_conadi",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r14",
+   "nicho": "izquierda",
+   "nombre": "Fundación Sol",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q119826558",
+     "label": "Fundación SOL",
+     "desc": "Centro de investigación chileno"
+    }
+   ],
+   "web": {
+    "dominio": "fundacionsol.cl",
+    "responde": true,
+    "final": "https://fundacionsol.cl/",
+    "titulo": "Home | Fundación SOL",
+    "site_name": "FUNDACIÓN SOL",
+    "ig_enlazados": [
+     "lafundacionsol"
+    ],
+    "yt_enlazados": [
+     "c/fundacionsolchile"
+    ],
+    "fecha_por": "google_noticias",
+    "ultima": "2026-12-14",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "fundacionsol",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "lafundacionsol",
+    "nombre": "Fundación SOL",
+    "seguidores": 190251,
+    "publicaciones": 4930,
+    "ultima": "2026-12-17",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "c/fundacionsolchile",
+    "cid": "UCfUApk-idUSz0Nzc8qn0bOg",
+    "titulo": "FundacionSOL",
+    "ultima": "2026-12-16"
+   },
+   "ultima": "2026-12-17",
+   "activa": true
+  }
+ ]
+}
