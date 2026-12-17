@@ -32,10 +32,15 @@ proporcion_por_nicho:
 #   trascendio: la medida de búsquedas todavía tiene errores conocidos
 #   serie: las semanas antiguas tienen muy pocos datos
 en_revision: [inclinacion, trascendio, serie]
+# Término de referencia para Google Trends: cada narrativa se consulta junto a él, en la misma escala, para saber
+# si tiene volumen real. Debe ser algo que se busca parejo todos los días.
+trends_ancla: horoscopo
 trasciende:
   min_nichos: 5
   min_busquedas: 3
   max_busquedas: 20
+  min_volumen: 0.1     # el pico debe llegar al menos al 10 % del nivel normal de la referencia
+  piso_busquedas: 0.05 # el nivel habitual nunca se toma menor que el 5 % de la referencia
 narrativa_minimo_nicho: 2
 narrativa_minimo_por_nicho: {derecha: 3, izquierda: 3}
 

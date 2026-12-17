@@ -237,6 +237,12 @@ def _sin_sufijo(titulo: str, fuente: str = "", dominio: str = "") -> str:
     return " - ".join(partes).strip().lstrip("-–| ").strip()
 
 
+# Etiquetas de sección que algunos medios ponen antes de un titular real («VIDEO | …», «EXCLUSIVO | …»).
+_SECCIONES_TITULAR = {"video", "videos", "fotos", "galeria", "exclusivo", "urgente", "actualidad", "opinion",
+                      "entrevista", "columna", "reportaje", "envivo", "minuto", "nacional", "internacional",
+                      "politica", "economia", "deportes", "tendencias", "regiones", "policial", "breaking"}
+
+
 def es_ruido(a: dict) -> str | None:
     """Motivo si el «titular» no es una noticia (ficha de producto, menú, portada de sección, PDF), o None."""
     titulo = (a.get("titulo") or "").strip()
@@ -259,7 +265,7 @@ def es_ruido(a: dict) -> str | None:
     if len([w for w in base.split() if any(c.isalnum() for c in w)]) < 4:
         return "corto"
     partes = [x for x in re.split(r"\s+[-–|]\s+", base) if x]
-    if len(partes) >= 2 and len(partes[0].split()) == 1:
+    if len(partes) >= 2 and len(partes[0].split()) == 1 and normalizar(partes[0]) not in _SECCIONES_TITULAR:
         return "no es noticia"  # título de página («Vancouver - Revista ... - Universidad»), no un titular
     return None
 

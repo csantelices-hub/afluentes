@@ -29,6 +29,7 @@ llega llegan busca buscan pide piden queda quedan sigue siguen deja dejan hace h
 santiago valparaiso vina concepcion temuco antofagasta arica iquique calama copiapo serena coquimbo rancagua talca chillan
 osorno valdivia puerto montt punta arenas coyhaique region regiones metropolitana biobio araucania maule nuble higgins
 atacama tarapaca magallanes aysen lagos rios comuna comunas ciudad
+he vs tv hd ok
 lunes martes miercoles jueves viernes sabado domingo enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre
 """.split())
 
@@ -52,13 +53,15 @@ def _fusionar(grupos: list[list[int]], X, umbral: float) -> list[list[int]]:
     return list(unidos.values()) + resto
 
 
-def agrupar(articulos: list[dict], umbral: float = 0.7, min_fuentes: int = 3, fusion: float = 0.75):
+def agrupar(articulos: list[dict], umbral: float = 0.7, min_fuentes: int = 3, fusion: float = 0.75,
+            max_df: float = 0.15):
     """Devuelve (narrativas, vectorizador). Cada narrativa trae sus titulares."""
     if len(articulos) < 5:
         return [], None
     textos = [_limpiar(a["titulo"]) for a in articulos]
-    vec = TfidfVectorizer(stop_words=sorted(PARADAS), ngram_range=(1, 2), min_df=2, max_df=0.15,
-                          token_pattern=r"(?u)\b[a-zñ][a-zñ0-9]{2,}\b", sublinear_tf=True)
+    # Desde 2 caracteres, para no perder siglas como PS, TC o UC (las palabras cortas comunes están en PARADAS).
+    vec = TfidfVectorizer(stop_words=sorted(PARADAS), ngram_range=(1, 2), min_df=2, max_df=max_df,
+                          token_pattern=r"(?u)\b[a-zñ0-9][a-zñ0-9]{1,}\b", sublinear_tf=True)
     try:
         X = vec.fit_transform(textos)
     except ValueError:  # vocabulario vacío
@@ -97,10 +100,24 @@ def agrupar(articulos: list[dict], umbral: float = 0.7, min_fuentes: int = 3, fu
         frases = [i for i in orden_sim if articulos[i].get("canal") in ("google", "rss", "gdelt", "sitio")
                   and len([w for w in articulos[i]["titulo"].split() if any(c.isalnum() for c in w)]) >= 6]
         central = articulos[(frases or orden_sim)[0]]["titulo"]
-        firma = hashlib.sha1("|".join(sorted(top[:4])).encode()).hexdigest()[:10]
+        firma = hashlib.sha1("|".join(sorted(top[:6])).encode()).hexdigest()[:12]
         narrativas.append({"id": firma, "palabras": top, "central": central, "centro": centro, "articulos": arts, "_vec": vec})
     narrativas.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
     return narrativas, vec
+
+
+def revectorizar(n: dict) -> None:
+    """Para un grupo que juntó noticias de temas distintos: un vocabulario propio con todos sus titulares
+    (el del tema más grande no conoce las palabras de los otros)."""
+    textos = [_limpiar(a["titulo"]) for a in n["articulos"]]
+    try:
+        vec = TfidfVectorizer(stop_words=sorted(PARADAS), ngram_range=(1, 2), min_df=1,
+                              token_pattern=r"(?u)\b[a-zñ0-9][a-zñ0-9]{1,}\b", sublinear_tf=True)
+        X = vec.fit_transform(textos)
+    except ValueError:
+        return
+    n["_vec"] = vec
+    n["centro"] = np.asarray(X.mean(axis=0)).ravel()
 
 
 def semana_anterior(narrativas: list[dict], previos: list[dict], umbral: float = 0.3) -> None:
@@ -157,7 +174,9 @@ def detectar(hasta: dt.date | None = None, arts: list[dict] | None = None, previ
         for tema, sub in grupos.items():
             if len(sub) < 15:
                 continue
-            ns, _ = agrupar(sub, umbral=umbral, fusion=fusion)
+            # Dentro de un tema, la palabra que define una noticia grande puede estar en más del 15 % de los
+            # titulares del tema (pasó con «maximiliano»): el tope se sube para no borrarla.
+            ns, _ = agrupar(sub, umbral=umbral, fusion=fusion, max_df=cfg.get("max_df_tema", 0.35))
             for n in ns:
                 n["tema"] = tema
                 n["id"] = f"{tema[:4]}-{n['id']}"

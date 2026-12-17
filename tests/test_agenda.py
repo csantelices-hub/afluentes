@@ -12,7 +12,9 @@ def art(f, n, tema):
     return {"fuente": f, "nicho": n, "tema": tema, "titulo": "x", "enlace": f + tema, "fecha": "2026-12-10"}
 
 
-def test_inclinacion():
+def test_inclinacion(monkeypatch):
+    original = agenda.ajustes
+    monkeypatch.setattr(agenda, "ajustes", lambda: dict(original(), inclinacion_min_publicaciones=0))
     arts = [art("A", "derecha", "seguridad"), art("B", "derecha", "seguridad"), art("C", "derecha", "economia"),
             art("D", "izquierda", "medio_ambiente"), art("E", "izquierda", "seguridad"), art("F", "izquierda", "medio_ambiente")]
     r = {t["id"]: t for t in agenda.calcular(arts, [])["temas"]}
@@ -64,9 +66,18 @@ def test_depurar_saca_fuera():
 def test_pico_serie():
     from afluentes.tendencias import pico_serie
     serie = [("d", 1)] * 60 + [("d", 0)] * 3 + [("d", 9), ("d", 4), ("d", 2), ("d", 1)]
-    r = pico_serie(serie)
-    assert r["indice"] == 9.0 and r["anterior"] == 1.0
+    ancla = [("d", 20)] * 67
+    r = pico_serie(serie, ancla=ancla)
+    assert r["indice"] == 9.0 and r["anterior"] is None  # la semana anterior tenía pocas búsquedas
     assert pico_serie([("d", 0)] * 70)["indice"] is None
+    # Pocas búsquedas frente a la referencia: no se calcula (antes daba ×20 con ruido)
+    ruido = [("d", 0)] * 63 + [("d", 5), ("d", 0), ("d", 0), ("d", 0)]
+    assert pico_serie(ruido, ancla=[("d", 100)] * 67)["indice"] is None
+    # De nada a algo: el nivel habitual mínimo es el 5 % de la referencia
+    nuevo = [("d", 0)] * 63 + [("d", 50), ("d", 30), ("d", 10), ("d", 5)]
+    assert pico_serie(nuevo, ancla=[("d", 100)] * 67)["indice"] == 10.0
+    # Sin referencia (datos antiguos): piso fijo de 10
+    assert pico_serie(serie)["indice"] == 0.9
 
 
 def test_cifras_sin_respaldo():
@@ -74,3 +85,26 @@ def test_cifras_sin_respaldo():
     datos = {"agenda": [{"tema": "Salud", "peso": 12.4, "inclinacion": 0.35}]}
     lec = {"puntos": ["Salud pesa 12,4 % de la agenda", "La derecha llega a 35 %"], "analisis": [{"titulo": "x", "texto": "Sube a 47 %"}]}
     assert lectura.cifras_sin_respaldo(lec, datos) == ["47 %"]
+
+
+def test_atribuciones_erradas():
+    from afluentes import lectura
+    datos = {"temas_de_agenda": [{"tema": "Salud", "pct_en_derecha": 8.5, "pct_en_izquierda": 4.0}],
+             "actores_semana": [{"nombre": "Anglo American", "menciones": 171, "lados": {"izquierda": 27, "derecha": 4}}]}
+    lec = {"puntos": ["Salud pesa 8,5 % en la derecha y 4 % en la izquierda.",
+                      "Anglo American suma 27 menciones en derecha."], "analisis": []}
+    malas = lectura.atribuciones_erradas(lec, datos)
+    assert len(malas) == 1 and malas[0].startswith("27 menciones en derecha")
+
+
+def test_inclinacion_con_pocos_datos_no_se_calcula():
+    arts = [art("A", "derecha", "seguridad"), art("E", "izquierda", "seguridad")]
+    r = {t["id"]: t for t in agenda.calcular(arts, [])["temas"]}
+    assert r["seguridad"]["inclinacion"] is None
+
+
+def test_prefijo_de_seccion_no_es_ruido():
+    from afluentes.comun import es_ruido
+    base = {"fuente": "Medio", "canal": "google", "dominio": "medio.cl"}
+    assert es_ruido(base | {"titulo": "VIDEO | Vecinos de Arica denuncian cortes de agua por tercer día seguido"}) is None
+    assert es_ruido(base | {"titulo": "Vancouver - Revista de Arquitectura - Universidad de Chile"}) == "no es noticia"

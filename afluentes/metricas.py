@@ -119,14 +119,20 @@ def cuentas_principales(arts: list[dict], k: int = 4) -> list[dict]:
     return [{x: v for x, v in c.items() if x != "_max"} for c in top]
 
 
-def tendencia(nn: int, nn_prev: int, b: int | None, b_prev: int | None, nueva: bool) -> str:
+def tendencia(nn: int, nn_prev: int, b: float | None, b_prev: float | None, nueva: bool) -> str:
+    """Sube o baja según los nichos alcanzados; si no cambian, según las búsquedas (que se doblen o se reduzcan
+    a la mitad). Antes se sumaban nichos y búsquedas en una sola cifra, mezclando escalas distintas."""
     if nueva:
         return "Nueva"
-    delta = (nn - nn_prev) + ((b or 0) - (b_prev or 0)) / 20
-    if delta >= 1:
+    if nn - nn_prev >= 1:
         return "Sube"
-    if delta <= -1:
+    if nn - nn_prev <= -1:
         return "Baja"
+    if b and b_prev:
+        if b >= 2 * b_prev:
+            return "Sube"
+        if b <= b_prev / 2:
+            return "Baja"
     return "Estable"
 
 
@@ -151,7 +157,8 @@ def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=
         arts, prev = n["articulos"], n.get("articulos_previos", [])
         reached, reached_prev = alcanzados(arts, minimo), alcanzados(prev, minimo)
         tr = trends.get(n.get("busqueda", ""))
-        rs = pico_serie((tr or {}).get("serie") or [], cfg["trasciende"].get("max_busquedas", 20))
+        rs = pico_serie((tr or {}).get("serie") or [], cfg["trasciende"].get("max_busquedas", 20), (tr or {}).get("ancla"),
+                        cfg["trasciende"].get("min_volumen", 0.1), cfg["trasciende"].get("piso_busquedas", 0.05))
         b, b_prev = rs["indice"], rs["anterior"]
         fuentes = sorted({a["fuente"] for a in arts})
         nueva = len({a["fuente"] for a in prev}) < 2
@@ -228,13 +235,18 @@ def calcular_nichos(narr: list[dict], arts: list[dict], estado_fuentes: dict) ->
 
 
 def fuentes_puente(narr: list[dict], cfg: dict) -> list[dict]:
-    """Fuentes que aparecen en varias narrativas que luego cruzaron muchos nichos."""
+    """Fuentes que publicaron temprano (el primer o segundo día) en varias narrativas que luego cruzaron muchos
+    nichos. Antes se contaba cualquier fuente que apareciera, y salían siempre los medios grandes, que publican de
+    todo; ahora cuenta haber estado al comienzo, y los medios generales quedan fuera."""
     cuenta, nicho_de = Counter(), {}
     for r in narr:
-        if r["n_nichos"] >= cfg["trasciende"]["min_nichos"]:
-            for a in r["_arts"]:
-                nicho_de[a["fuente"]] = a["nicho"]
-            cuenta.update({a["fuente"] for a in r["_arts"]})
+        if r["n_nichos"] < cfg["trasciende"]["min_nichos"] or not r["_arts"]:
+            continue
+        inicio = min(a["fecha"] for a in r["_arts"])
+        tope = (dt.date.fromisoformat(inicio) + dt.timedelta(days=1)).isoformat()
+        tempranas = {a["fuente"]: a["nicho"] for a in r["_arts"] if a["fecha"] <= tope and a["nicho"] != "medios"}
+        nicho_de.update(tempranas)
+        cuenta.update(tempranas.keys())
     return [{"fuente": f, "nicho": nicho_de[f], "narrativas": c} for f, c in cuenta.most_common(8) if c >= 2]
 
 

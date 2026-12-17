@@ -22,7 +22,7 @@ import json
 import re
 import os
 
-from .comun import DATOS, ajustes, preguntar_claude, escribir_json, leer_json, log, marcos, nichos
+from .comun import DATOS, ajustes, preguntar_claude, escribir_json, leer_json, log, marcos, nichos, normalizar
 
 SECCIONES = ["Los temas de la semana", "Quién los empuja", "Cómo lo cuenta cada lado", "El ángulo ambiental",
              "Qué mirar la próxima semana", "Con cautela"]
@@ -262,18 +262,57 @@ def cifras_sin_respaldo(lectura: dict, datos_ia: dict) -> list[str]:
     return malas
 
 
+_LADOS = ("derecha", "izquierda", "ambientalismo")
+_NUM_LADO = re.compile(r"(\d+(?:[.,]\d+)?)\s*(%|por ciento|menciones|publicaciones)?\s*(?:de lo publicado\s*)?"
+                       r"(?:en|de)\s+(?:la\s+|el\s+)?(derecha|izquierda|ambientalismo)")
+_LADO_NUM = re.compile(r"(derecha|izquierda|ambientalismo)[^.;\d]{0,30}?(\d+(?:[.,]\d+)?)\s*(%|por ciento|menciones|publicaciones)")
+
+
+def atribuciones_erradas(lectura: dict, datos_ia: dict) -> list[str]:
+    """Cifras atribuidas a un lado (derecha, izquierda, ambientalismo) que no corresponden al tema o actor que nombra
+    la misma frase. Atrapa el error más común de la minuta: la cifra existe, pero es de otro tema, actor o nicho."""
+    temas = datos_ia.get("temas_de_agenda") or []
+    actores = datos_ia.get("actores_semana") or []
+    texto = " ".join(lectura.get("puntos", []) + [x["texto"] for x in lectura.get("analisis", [])])
+    malas = []
+    for frase in re.split(r"(?<=[.;])\s+", texto):
+        f = normalizar(frase)
+        en_frase = [t for t in temas if normalizar(t["tema"]) in f] + [a for a in actores if normalizar(a["nombre"]) in f]
+        if not en_frase:
+            continue
+        directos = list(_NUM_LADO.finditer(f))
+        usados = {m.start(1) for m in directos}  # «4 % en la izquierda» ya está: no se lee como «derecha … 4 %»
+        pares = [(m.group(1), m.group(2), m.group(3)) for m in directos]
+        pares += [(m.group(2), m.group(3), m.group(1)) for m in _LADO_NUM.finditer(f) if m.start(2) not in usados]
+        for num, unidad, lado in pares:
+            v = float(num.replace(",", "."))
+            validos = set()
+            for e in en_frase:
+                for x in (e.get(f"pct_en_{lado}"), (e.get("lados") or {}).get(lado)):
+                    if isinstance(x, (int, float)):
+                        validos |= {round(x, 1), round(x)}
+            if validos and round(v, 1) not in validos and round(v) not in validos:
+                malas.append(f"{num}{' ' + unidad if unidad else ''} en {lado} (frase: «{frase.strip()[:90]}»)")
+    return malas
+
+
+def problemas_minuta(lectura: dict, datos_ia: dict) -> list[str]:
+    return cifras_sin_respaldo(lectura, datos_ia) + atribuciones_erradas(lectura, datos_ia)
+
+
 def con_claude(datos: dict) -> dict:
-    """Minuta escrita por la IA, con un chequeo automático: si cita porcentajes que no están en los datos, se
-    reescribe una vez avisándole cuáles; si vuelve a fallar, se usa la minuta de plantilla."""
+    """Minuta escrita por la IA, con un chequeo automático: si cita porcentajes que no están en los datos, o
+    atribuye a un lado una cifra que es de otro tema, actor o nicho, se reescribe una vez avisándole cuáles;
+    si vuelve a fallar, se usa la minuta de plantilla."""
     res = _con_claude(datos)
-    malas = cifras_sin_respaldo(res, _datos_para_ia(datos))
+    malas = problemas_minuta(res, _datos_para_ia(datos))
     if malas:
-        log.warning("La minuta citó cifras que no están en los datos: %s. Se reescribe.", ", ".join(malas))
+        log.warning("La minuta tiene cifras sin respaldo o mal atribuidas: %s. Se reescribe.", "; ".join(malas))
         res = _con_claude(datos, corregir=malas)
-        malas = cifras_sin_respaldo(res, _datos_para_ia(datos))
+        malas = problemas_minuta(res, _datos_para_ia(datos))
         if malas:
-            log.warning("La minuta volvió a citar cifras sin respaldo (%s): se usa la plantilla.", ", ".join(malas))
-            return plantilla(datos) | {"por": "plantilla", "motivo": "cifras sin respaldo en la versión de la IA"}
+            log.warning("La minuta volvió a fallar el chequeo (%s): se usa la plantilla.", "; ".join(malas))
+            return plantilla(datos) | {"por": "plantilla", "motivo": "cifras sin respaldo o mal atribuidas en la versión de la IA"}
     return res
 
 
@@ -281,7 +320,8 @@ def _con_claude(datos: dict, corregir: list[str] | None = None) -> dict:
     rev = set(ajustes().get("en_revision") or [])
     extra = ""
     if corregir:
-        extra += ("En una versión anterior citaste cifras que no están en los datos: " + ", ".join(corregir)
+        extra += ("En una versión anterior citaste cifras que no están en los datos o que atribuiste al tema, actor o "
+                  "nicho equivocado: " + "; ".join(corregir)
                   + ". Usa solo cifras que aparezcan tal cual en los datos y atribuye cada una al nicho, tema o "
                   "narrativa al que corresponde en los datos. ")
     if "inclinacion" in rev:
@@ -319,7 +359,10 @@ def escribir(datos: dict, forzar: bool = False) -> dict:
     previa = leer_json(ruta)
     rev = sorted(ajustes().get("en_revision") or [])
     # Si cambian las medidas en revisión, la minuta de la semana se rehace (la vieja podría usarlas).
-    if previa and not forzar and d.weekday() != 0 and previa.get("por") == "ia" and previa.get("en_revision", []) == rev:
+    # Se reescribe cada día: las cifras del tablero cambian a diario (ventana móvil de 7 días) y una minuta de otro
+    # día citaría cifras que ya no calzan con las de la página. En el mismo día se reutiliza.
+    if (previa and not forzar and previa.get("fecha") == fecha and previa.get("por") == "ia"
+            and previa.get("en_revision", []) == rev):
         return previa
     lectura = None
     if os.environ.get("ANTHROPIC_API_KEY"):

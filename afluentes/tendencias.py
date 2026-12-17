@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import time
 
-from .comun import DATOS, escribir_json, hoy, leer_json, log
+from .comun import DATOS, ajustes, escribir_json, hoy, leer_json, log, normalizar
 
 REGIONES = [
     ("CL-AP", "Arica y Parinacota"), ("CL-TA", "Tarapacá"), ("CL-AN", "Antofagasta"), ("CL-AT", "Atacama"),
@@ -47,6 +47,8 @@ class Trends:
         df = self._intentar(pedir)
         if df is None or df.empty:
             return {}
+        if "isPartial" in df:  # el último día suele venir incompleto: se descarta para no leer una caída falsa
+            df = df[~df["isPartial"].astype(bool)]
         return {t: [(i.date().isoformat(), int(v)) for i, v in df[t].items()] for t in terminos if t in df}
 
     def regiones(self, termino: str) -> dict[str, int]:
@@ -68,23 +70,36 @@ def resumen_serie(serie: list[tuple[str, int]]) -> dict:
     return {"indice": round(sum(vals[-7:]) / 7), "anterior": round(sum(vals[-14:-7]) / 7)}
 
 
-def pico_serie(serie: list[tuple[str, int]], tope: float = 20) -> dict:
-    """Cuántas veces el pico de los últimos 7 días supera el nivel habitual del término (mediana de las
-    8 semanas anteriores), y lo mismo una semana antes. Sin búsquedas suficientes (todo en 0) da None."""
+def pico_serie(serie: list[tuple[str, int]], tope: float = 20, ancla: list[tuple[str, int]] | None = None,
+               min_volumen: float = 0.1, piso: float = 0.05) -> dict:
+    """Cuántas veces el pico de los últimos 7 días supera el nivel habitual del término (mediana de las 8 semanas
+    anteriores), y lo mismo una semana antes.
+
+    Google Trends entrega índices de 0 a 100 relativos a cada consulta, sin volumen real. Por eso cada término se
+    consulta junto a un término de referencia estable (`ancla`, en la misma escala):
+    - si el pico de la semana no llega a `min_volumen` veces el nivel normal de la referencia, son pocas búsquedas
+      y no se calcula (antes, un término sin búsquedas previas daba ×20 con cualquier ruido);
+    - el nivel habitual nunca se toma menor que `piso` veces la referencia: «de nada a algo» no es un alza infinita.
+    Sin referencia (datos antiguos) se usa un piso fijo de 10 en la escala del término."""
     vals = [v for _, v in serie]
+    ref_vals = sorted(v for _, v in (ancla or []) if v > 0)
+    ref = ref_vals[len(ref_vals) // 2] if ref_vals else None
 
     def veces(fin: int):
         semana, antes = vals[fin - 7: fin], vals[max(0, fin - 63): fin - 7]
         if len(semana) < 7 or len(antes) < 14:
             return None
         pico = max(semana)
-        if pico == 0:
+        if pico == 0 or (ref is not None and pico < min_volumen * ref):
             return None
         habitual = sorted(antes)[len(antes) // 2]
-        return round(min(tope, pico / max(habitual, 1)), 1)
+        minimo = max(1.0, piso * ref) if ref is not None else 10.0
+        return round(min(tope, pico / max(habitual, minimo)), 1)
 
     n = len(vals)
-    return {"indice": veces(n), "anterior": veces(n - 7), "sin_volumen": bool(vals) and max(vals[-7:] or [0]) == 0}
+    ultimo = max(vals[-7:] or [0])
+    sin_volumen = bool(vals) and (ultimo == 0 or (ref is not None and ultimo < min_volumen * ref))
+    return {"indice": veces(n), "anterior": veces(n - 7), "sin_volumen": sin_volumen, "con_referencia": ref is not None}
 
 
 def semanal(serie: list[tuple[str, int]], semanas: int = 8) -> list[int]:
@@ -96,7 +111,8 @@ def consultar(terminos: list[str], cliente: Trends | None = None, solos: set[str
     """Devuelve {termino: {serie, regiones}} y guarda lo obtenido. Lo que falle se toma del día anterior.
     Los términos en `solos` se consultan de a uno: si van en grupo, Google pone en 100 al más buscado del
     grupo y aplasta a los demás."""
-    solos = solos or set()
+    solos = {t.strip() for t in (solos or set())}  # antes un espacio de más hacía que el término fuera en grupo
+    ancla = (ajustes().get("trends_ancla") or "horoscopo").strip()
     previo = leer_json(CACHE, {"terminos": {}})["terminos"]
     salida, frescos = {}, 0
     try:
@@ -106,14 +122,19 @@ def consultar(terminos: list[str], cliente: Trends | None = None, solos: set[str
         cliente = None
     unicos = [t for t in dict.fromkeys(t.strip() for t in terminos) if t]
     series: dict = {}
+    anclas: dict = {}
     if cliente:
         for t in [t for t in unicos if t in solos]:
-            series.update(cliente.serie([t]))
+            # Cada narrativa va junto a la referencia, en la misma escala: así se sabe si hay volumen real.
+            par = cliente.serie([t] if normalizar(t) == normalizar(ancla) else [t, ancla])
+            if t in par:
+                series[t] = par[t]
+                anclas[t] = par.get(ancla)
         grupo = [t for t in unicos if t not in solos]
         for i in range(0, len(grupo), 5):
             series.update(cliente.serie(grupo[i:i + 5]))
     for t in unicos:
-        dato = {"serie": series.get(t), "regiones": cliente.regiones(t) if cliente else {}}
+        dato = {"serie": series.get(t), "ancla": anclas.get(t), "regiones": cliente.regiones(t) if cliente else {}}
         if dato["serie"]:
             frescos += 1
         else:

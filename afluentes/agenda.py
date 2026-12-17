@@ -227,6 +227,7 @@ def calcular(arts: list[dict], previos: list[dict], minimos: dict | None = None)
     cuenta, total = _pesos(arts)
     cuenta_p, total_p = _pesos(previos)
     fac, fac_p = _factor_fuente(arts), _factor_fuente(previos)
+    bruto = Counter((a["nicho"], a.get("tema", OTROS)) for a in arts)
     minimos = minimos or {}
     actores_tema = actores.por_tema(arts)
     filas = []
@@ -240,6 +241,9 @@ def calcular(arts: list[dict], previos: list[dict], minimos: dict | None = None)
                 fuentes_por_nicho[a["nicho"]].add(a["fuente"])
         alcanzados = sorted(n for n, fs in fuentes_por_nicho.items() if len(fs) >= minimos.get(n, 2))
         inclinacion = _inclinacion(cuenta, total, tid)
+        # Con muy pocas publicaciones del tema en los dos lados, la inclinación es ruido: no se calcula.
+        if bruto[("derecha", tid)] + bruto[("izquierda", tid)] < ajustes().get("inclinacion_min_publicaciones", 20):
+            inclinacion = None
         total_tema = sum(1 for a in arts if a.get("tema") == tid)
         total_tema_p = sum(1 for a in previos if a.get("tema") == tid)
         filas.append({

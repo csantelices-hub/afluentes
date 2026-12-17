@@ -154,6 +154,9 @@ def fusionar(narrativas: list[dict], maximo: int = 30) -> list[dict]:
         base = dict(partes[0])
         base["articulos"] = [a for p in partes for a in p["articulos"]]
         base["articulos_previos"] = [a for p in partes for a in p.get("articulos_previos", [])]
+        if len({id(p.get("_vec")) for p in partes}) > 1:  # temas distintos: vocabulario propio
+            from . import narrativas as _narr
+            _narr.revectorizar(base)
         salida.append(base)
     salida += [n for i, n in enumerate(cand) if i not in usados] + narrativas[maximo:]
     salida.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
