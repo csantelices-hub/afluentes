@@ -57,16 +57,42 @@ def _ruta_cache(fecha: str):
     return DATOS / "agenda" / f"{fecha}.json"
 
 
-def _con_claude(lote: list[dict]) -> list[str]:
-    ids = {t["id"]: t["nombre"] for t in temas()}
+# Versión del prompt de temas. Cada clasificación guardada lleva la versión con que se hizo: al cambiar el
+# prompt, las antiguas se vuelven a clasificar de a poco (primero las más recientes) y nunca se mezclan sin saberlo.
+VERSION_TEMAS = 2
+
+
+def _prompt_temas(lote: list[dict]) -> str:
+    defs = "\n".join(f"- {t['id']}: {t['nombre']}. {t.get('definicion', '')}" for t in temas())
     lista = "\n".join(f"{i}. {a['titulo'][:200]}" for i, a in enumerate(lote))
-    prompt = ("Clasifica cada titular chileno en UN tema de agenda. Temas: "
-              f"{json.dumps(ids, ensure_ascii=False)}. Usa \"{OTROS}\" si no calza en ninguno.\n\n{lista}\n\n"
-              "Responde solo con un objeto JSON {\"número\": \"id_del_tema\"} para todos los titulares.")
-    texto = preguntar_claude("agenda", prompt, 40 * len(lote) + 100)
+    return ("Clasifica cada titular chileno en UN tema de agenda, según el asunto principal del titular (no según quién "
+            "habla ni dónde ocurre). Temas:\n" + defs + f"\n- {OTROS}: saludos, avisos, publicidad o cualquier cosa que no "
+            "calce en los anteriores.\n\nSi dudas de verdad entre dos temas o el titular no se entiende, agrega «?» al final "
+            "del id (por ejemplo \"salud?\").\n\n" + lista +
+            "\n\nResponde solo con un objeto JSON {\"número\": \"id_del_tema\"} para todos los titulares.")
+
+
+def _con_claude(lote: list[dict]) -> list[tuple[str, bool]]:
+    """(tema, duda) de cada titular del lote."""
+    validos = {t["id"] for t in temas()} | {OTROS}
+    texto = preguntar_claude("agenda", _prompt_temas(lote), 45 * len(lote) + 100)
     res = json.loads(texto[texto.find("{"): texto.rfind("}") + 1])
-    validos = set(ids) | {OTROS}
-    return [res.get(str(i)) if res.get(str(i)) in validos else por_palabras(a["titulo"]) for i, a in enumerate(lote)]
+    salida = []
+    for i, a in enumerate(lote):
+        v = str(res.get(str(i)) or "").strip()
+        duda = v.endswith("?")
+        v = v.rstrip("?").strip()
+        salida.append((v, duda) if v in validos else (por_palabras(a["titulo"]), True))
+    return salida
+
+
+def _leer_guardado(g) -> tuple[str, bool, int] | None:
+    """Lo guardado en la caché: un id (versión 1) o {"t": id, "d": duda, "v": versión}."""
+    if not g:
+        return None
+    if isinstance(g, str):
+        return g, False, 1
+    return g.get("t"), bool(g.get("d")), int(g.get("v", 1))
 
 
 DEFINICION_PUBLICO = (
@@ -85,21 +111,28 @@ def clasificar(arts: list[dict], con_ia: bool = True) -> dict:
     caches: dict[str, dict] = {}
     pendientes = []
     uso = Counter()
+    viejas = []
     for a in arts:
         c = caches.setdefault(a["fecha"], leer_json(_ruta_cache(a["fecha"]), {}))
-        guardado = c.get(_clave(a))
+        guardado = _leer_guardado(c.get(_clave(a)))
         if guardado:
-            a["tema"], a["tema_por"] = guardado, "ia"
+            a["tema"], a["tema_duda"], a["tema_por"] = guardado[0], guardado[1], "ia"
+            a["tema_version"] = guardado[2]
             uso["cache"] += 1
+            if guardado[2] < VERSION_TEMAS:
+                viejas.append(a)
         else:
-            a["tema"], a["tema_por"] = por_palabras(a["titulo"]), "palabras"
+            a["tema"], a["tema_duda"], a["tema_por"] = por_palabras(a["titulo"]), False, "palabras"
             pendientes.append(a)
-    if con_ia and os.environ.get("ANTHROPIC_API_KEY") and pendientes:
+    if con_ia and os.environ.get("ANTHROPIC_API_KEY") and (pendientes or viejas):
         tam, maximo = cfg.get("agenda_lote_ia", 80), cfg.get("agenda_max_lotes_ia", 60)
-        pendientes.sort(key=lambda a: a["fecha"], reverse=True)  # primero lo más reciente
+        # Primero lo que no tiene tema, de lo más reciente a lo más antiguo; después lo clasificado con un prompt anterior.
+        pendientes.sort(key=lambda a: a["fecha"], reverse=True)
+        viejas.sort(key=lambda a: a["fecha"], reverse=True)
+        cola = pendientes + viejas
         fallas_seguidas = 0
-        for i in range(0, min(len(pendientes), tam * maximo), tam):
-            lote = pendientes[i:i + tam]
+        for i in range(0, min(len(cola), tam * maximo), tam):
+            lote = cola[i:i + tam]
             temas_lote = None
             for intento in range(2):  # un JSON mal formado de vez en cuando: se reintenta una vez
                 try:
@@ -114,14 +147,16 @@ def clasificar(arts: list[dict], con_ia: bool = True) -> dict:
                     break
                 continue
             fallas_seguidas = 0
-            for a, tema in zip(lote, temas_lote):
-                a["tema"], a["tema_por"] = tema, "ia"
-                caches[a["fecha"]][_clave(a)] = tema
+            for a, (tema, duda) in zip(lote, temas_lote):
+                a["tema"], a["tema_duda"], a["tema_por"], a["tema_version"] = tema, duda, "ia", VERSION_TEMAS
+                caches[a["fecha"]][_clave(a)] = {"t": tema, "d": duda, "v": VERSION_TEMAS} if duda else {"t": tema, "v": VERSION_TEMAS}
                 uso["ia"] += 1
         for fecha, c in caches.items():
             if c:
                 escribir_json(_ruta_cache(fecha), c)
     uso["palabras"] = sum(1 for a in arts if a["tema_por"] == "palabras")
+    uso["dudosas"] = sum(1 for a in arts if a.get("tema_duda"))
+    uso["version_vieja"] = sum(1 for a in arts if a["tema_por"] == "ia" and a.get("tema_version", 1) < VERSION_TEMAS)
     return dict(uso)
 
 
@@ -185,6 +220,10 @@ def _ejemplos(arts: list[dict], nicho: str, tema: str, k: int = 3) -> list[dict]
 def calcular(arts: list[dict], previos: list[dict], minimos: dict | None = None) -> dict:
     """Resumen de agenda de la semana para el dashboard."""
     from . import actores
+    # Lo que la IA marcó con duda no cuenta en los pesos: mejor menos datos que datos mal asignados.
+    dudosas = sum(1 for a in arts if a.get("tema_duda"))
+    arts = [a for a in arts if not a.get("tema_duda")]
+    previos = [a for a in previos if not a.get("tema_duda")]
     cuenta, total = _pesos(arts)
     cuenta_p, total_p = _pesos(previos)
     fac, fac_p = _factor_fuente(arts), _factor_fuente(previos)
@@ -220,6 +259,8 @@ def calcular(arts: list[dict], previos: list[dict], minimos: dict | None = None)
     filas.sort(key=lambda f: (f["id"] == OTROS, -f["peso_total"]))
     clasificados_ia = sum(1 for a in arts if a.get("tema_por") == "ia")
     return {"temas": filas, "por_ia": round(100 * clasificados_ia / max(1, len(arts))), "peso_fuente": ajustes().get("peso_fuente", "raiz"),
+            "dudosas": dudosas, "version_prompt": VERSION_TEMAS,
+            "version_vieja": sum(1 for a in arts if a.get("tema_por") == "ia" and a.get("tema_version", 1) < VERSION_TEMAS),
             "publicaciones": len(arts), "otros_pct": next((f["peso_total"] for f in filas if f["id"] == OTROS), 0)}
 
 
@@ -247,6 +288,7 @@ def series(hasta: dt.date, semanas: int = 13, minimo: int = 150) -> dict:
         fin = hasta - dt.timedelta(days=7 * k)
         arts = articulos_recientes(7, fin)
         clasificar(arts, con_ia=False)
+        arts = [a for a in arts if not a.get("tema_duda")]
         fechas.append(fin.isoformat())
         cuenta, total = _pesos(arts)
         n_total = len(arts)

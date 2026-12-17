@@ -25,7 +25,8 @@ def test_agenda_con_ia(monkeypatch):
     import anthropic
     monkeypatch.setattr(anthropic, "Anthropic", lambda: _Fake(json.dumps({"0": "seguridad", "1": "inventado"})))
     lote = [{"titulo": "Detienen banda en Antofagasta"}, {"titulo": "Sequía en Petorca deja sin agua potable"}]
-    assert agenda._con_claude(lote) == ["seguridad", "medio_ambiente"]  # un tema inválido cae a palabras clave
+    # un tema inválido cae a palabras clave y queda marcado con duda
+    assert agenda._con_claude(lote) == [("seguridad", False), ("medio_ambiente", True)]
 
 
 def test_agenda_sigue_tras_un_lote_malo(monkeypatch):
@@ -40,3 +41,9 @@ def test_agenda_sigue_tras_un_lote_malo(monkeypatch):
             {"titulo": "Dos", "fecha": "2026-12-14", "enlace": "b", "fuente": "f"}]
     agenda.clasificar(arts)
     assert [a["tema_por"] for a in arts] == ["palabras", "ia"]  # el primer lote falló dos veces; el segundo siguió
+
+
+def test_agenda_duda(monkeypatch):
+    import anthropic
+    monkeypatch.setattr(anthropic, "Anthropic", lambda: _Fake(json.dumps({"0": "salud?"})))
+    assert agenda._con_claude([{"titulo": "Algo raro"}]) == [("salud", True)]

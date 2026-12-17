@@ -1,0 +1,25 @@
+name: Probar temas
+
+# Prueba fija del prompt de temas: correr después de cada cambio del prompt.
+on:
+  workflow_dispatch:
+  push:
+    paths: ["config/agenda.yaml"]
+
+permissions:
+  contents: read
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python herramientas/probar_temas.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

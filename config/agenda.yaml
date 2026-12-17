@@ -10,84 +10,102 @@
 temas:
   - id: seguridad
     nombre: Seguridad y delincuencia
+    definicion: "Delitos y violencia, crimen organizado, narcotráfico, contrabando, operativos y detenciones de Carabineros y PDI, cárceles. No: fallos y casos de corrupción (probidad_justicia)."
     palabras: [delincuencia, delito, delitos, crimen, crimen organizado, homicidio, homicidios, asesinato, balacera, baleado,
                narcotrafico, narco, portonazo, encerrona, robo, robos, asalto, secuestro, extorsion, carabineros, carabinero,
                pdi, carcel, carceles, gendarmeria, tren de aragua, seguridad publica, estado de excepcion, detenido, detenidos]
   - id: economia
     nombre: Economía y costo de vida
+    definicion: "Economía de Chile: precios, inflación, impuestos, presupuesto, Banco Central, empresas y mercados, consumo y deudas. Economía de otro país también va aquí."
     palabras: [inflacion, ipc, costo de la vida, precios, alza de precios, sueldo minimo, salario minimo, desempleo, empleo,
                cesantia, impuestos, tributaria, reforma tributaria, crecimiento economico, pib, imacec, banco central, tasa de interes,
                dolar, bencina, combustibles, endeudamiento, deudores, presupuesto, gasto fiscal, recaudacion, inversion]
   - id: medio_ambiente
     nombre: Medio ambiente y clima
+    definicion: "Naturaleza y clima: contaminación, agua como recurso, sequía, incendios forestales, residuos y reciclaje, áreas protegidas, evaluación ambiental de proyectos."
     palabras: [medio ambiente, medioambiental, ambiental, cambio climatico, crisis climatica, sequia, escasez hidrica, agua potable,
                incendio forestal, incendios forestales, contaminacion, glaciar, glaciares, humedal, humedales, zona de sacrificio,
                reciclaje, residuos, basura, emisiones, biodiversidad, conservacion, area protegida, parque nacional, evaluacion ambiental,
                seia, servicio de evaluacion ambiental, sma, ola de calor, calor extremo, marea roja, salmoneras, plasticos, ley de glaciares, lena, smog]
   - id: energia_mineria
     nombre: Energía y minería
+    definicion: "Producción de energía y minería: proyectos mineros y energéticos, litio, cobre, tarifas eléctricas, empresas del sector. No: cortes de luz en un barrio (vivienda_ciudad)."
     palabras: [litio, cobre, mineria, minera, mineras, codelco, sqm, enami, hidrogeno verde, energia, energetico, electricidad,
                tarifa electrica, cuentas de la luz, termoelectrica, carbon, descarbonizacion, solar, eolico, eolica, gas, petroleo,
                transmision electrica, royalty]
   - id: salud
     nombre: Salud
+    definicion: "Sistema de salud, hospitales, enfermedades, Isapres y Fonasa, listas de espera. No: fraudes con licencias (probidad_justicia) ni cursos (educacion)."
     palabras: [salud, fonasa, isapre, isapres, hospital, hospitales, listas de espera, vacuna, vacunacion, virus, influenza,
                pandemia, salud mental, medicos, cesfam, ges, auge, cancer, tuberculosis, farmacos, medicamentos, licencias medicas]
   - id: educacion
     nombre: Educación
+    definicion: "Colegios, universidades, estudiantes y profesores, cursos y formación, aunque sean de otra área."
     palabras: [educacion, colegio, colegios, liceo, liceos, escuela, escuelas, profesores, docentes, universidad, universidades,
                paes, cae, gratuidad, mineduc, slep, matricula, estudiantes, apoderados, clases, jardin infantil, junji]
   - id: trabajo_pensiones
     nombre: Trabajo y pensiones
+    definicion: "Empleo y desempleo, sueldos, condiciones laborales, sindicatos y huelgas, pensiones y AFP, licencias y beneficios laborales."
     palabras: [pensiones, pension, afp, pgu, reforma previsional, jubilacion, jubilados, sindicato, sindicatos, huelga, paro,
                40 horas, trabajadores, trabajadoras, despidos, despido, codigo del trabajo, teletrabajo, cut]
   - id: vivienda_ciudad
     nombre: Vivienda, ciudad y transporte
+    definicion: "Vivienda, tomas y campamentos, barrios, urbanismo, transporte público, obras viales, servicios básicos en la ciudad (cortes de luz o agua)."
     palabras: [vivienda, viviendas, campamento, campamentos, arriendo, arriendos, subsidio habitacional, minvu, deficit habitacional,
                transporte publico, metro, micro, micros, red movilidad, transantiago, transito, autopista, ciclovia, urbanismo,
                plan regulador, toma de terreno, tomas de terreno, damnificados, reconstruccion]
   - id: migracion
     nombre: Migración
+    definicion: "Migrantes, extranjeros en situación irregular, expulsiones, frontera y políticas migratorias."
     palabras: [migracion, migrante, migrantes, inmigrante, inmigrantes, inmigracion, expulsion, expulsiones, frontera, fronteras,
                paso no habilitado, irregulares, regularizacion, refugiados, extranjeros]
   - id: gobierno_politica
     nombre: Gobierno y política
+    definicion: "Gobierno, Congreso, partidos, elecciones, encuestas, nombramientos y disputas entre políticos. Si la noticia es la votación o la pelea política y no el contenido de la política, va aquí."
     palabras: [gobierno, presidente, presidenta, la moneda, ministro, ministra, gabinete, subsecretario, congreso, senado, camara de diputados,
                diputado, diputada, diputados, senador, senadora, senadores, partidos, partido republicano, partido socialista, partido comunista, frente amplio, elecciones, eleccion, encuesta, cadem,
                aprobacion presidencial, acusacion constitucional, constitucion, alcalde, alcaldesa, gobernador, gobernadora, municipio,
                oposicion, oficialismo, republicanos, kast]
   - id: probidad_justicia
     nombre: Probidad y justicia
+    definicion: "Corrupción, fraudes, uso indebido de recursos públicos, investigaciones de Fiscalía o Contraloría, tribunales y sentencias, comisiones investigadoras."
     palabras: [corrupcion, fraude, cohecho, lavado de activos, fiscalia, fiscal, formalizado, formalizacion, formalizan, querella,
                tribunal, tribunales, corte suprema, corte de apelaciones, juicio, condena, condenado, sumario, contraloria, investigacion penal,
                malversacion, caso audios, caso convenios, licencias falsas]
   - id: genero_derechos
     nombre: Género, diversidad y derechos humanos
+    definicion: "Mujeres, violencia de género, diversidad sexual, discriminación, derechos humanos y memoria."
     palabras: [mujeres, genero, feminismo, feminista, femicidio, violencia de genero, aborto, lgbt, lgbtiq, diversidad sexual,
                identidad de genero, trans, derechos humanos, sitio de memoria, detenidos desaparecidos, dictadura, inclusion, discapacidad]
   - id: pueblos_indigenas
     nombre: Pueblos indígenas
+    definicion: "Pueblos originarios cuando son el centro de la noticia: derechos, territorio, cultura, conflictos."
     palabras: [mapuche, indigena, indigenas, pueblos originarios, pueblo originario, conadi, macrozona sur, comunidad indigena,
                comunidades indigenas, rapa nui, aymara, lickanantay, atacameno, diaguita, kawesqar, selknam, ley indigena,
                consulta indigena, tierras indigenas]
   - id: internacional
     nombre: Internacional
+    definicion: "Política, gobiernos, elecciones, guerras y relaciones entre países fuera de Chile. Otros temas de afuera (economía, tecnología, deporte) van a su tema."
     palabras: [estados unidos, ee uu, eeuu, trump, argentina, milei, peru, bolivia, venezuela, maduro, china, rusia, ucrania,
                israel, gaza, palestina, iran, onu, union europea, brasil, lula, mexico, otan, guerra]
   - id: deporte_espectaculos
     nombre: Deporte y espectáculos
+    definicion: "Deporte, música, cine, televisión, farándula, cultura y espectáculos."
     palabras: [futbol, colo colo, colocolo, la u, universidad de chile, universidad catolica, la roja, seleccion chilena,
                copa chile, campeonato, libertadores, gol, goles, tenis, festival, concierto, conciertos, teleserie, reality, farandula,
                pelicula, serie, estreno, cantante, show]
   - id: tecnologia
     nombre: Tecnología y ciencia
+    definicion: "Tecnología, internet, inteligencia artificial, ciencia y divulgación científica."
     palabras: [inteligencia artificial, ia, chatgpt, ciberseguridad, ciberataque, hackeo, internet, redes sociales, tiktok,
                aplicacion, app, datos personales, ciencia, cientificos, investigacion cientifica, astronomia, observatorio, 5g]
   - id: animales
     nombre: Animales y mascotas
+    definicion: "Mascotas, animales en adopción o abandonados, fauna urbana, bienestar animal."
     palabras: [mascota, mascotas, perro, perros, gato, gatos, perrito, gatito, tenencia responsable, maltrato animal, adopcion
                de mascotas, fauna, rescate animal, veterinario, veterinaria, zoologico]
   - id: religion
     nombre: Religión y fe
+    definicion: "Iglesias, fe y celebraciones religiosas con contenido (no un simple saludo)."
     palabras: [iglesia, papa, papa leon, obispo, obispos, arzobispo, sacerdote, evangelico, evangelicos, pastor, comunidades de fe, misa,
                te deum, catolico, catolicos, religioso, religiosa]
