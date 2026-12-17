@@ -1,0 +1,1807 @@
+{
+"persona": "A",
+"fecha": "2026-12-17",
+"nota": "Títulos identificados por clave (sha256 de las 4 primeras palabras normalizadas); el texto está en la planilla «Validación con personas».",
+"filas": [
+{
+"n": 1,
+"fuente": "Página 7",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "a04e44915b14a84c",
+"tema": "otros",
+"publico": "si"
+},
+{
+"n": 2,
+"fuente": "Radio Romántica",
+"fecha": "2026-12-14",
+"canal": "google",
+"clave": "8834ff36ae6d88bd",
+"tema": "otros",
+"publico": "no"
+},
+{
+"n": 3,
+"fuente": "Radio FM Dos",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "fdc3c6428c0a5790",
+"tema": "deporte_espectaculos",
+"publico": "si"
+},
+{
+"n": 4,
+"fuente": "Sonami",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "b2a6893d41d3bedb",
+"tema": "energia_mineria",
+"publico": "si"
+},
+{
+"n": 5,
+"fuente": "ACTI (Asociación Chilena de Empresas de TI)",
+"fecha": "2026-12-14",
+"canal": "google",
+"clave": "66163822254c0a5b",
+"tema": "tecnologia",
+"publico": "si"
+},
+{
+"n": 6,
+"fuente": "Bloomberg Línea",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "f01e002e7589e25f",
+"tema": "economia",
+"publico": "si"
+},
+{
+"n": 7,
+"fuente": "Mongabay Latam",
+"fecha": "2026-12-14",
+"canal": "instagram",
+"clave": "2e4775c271f8f334",
+"tema": "medio_ambiente",
+"publico": "si"
+},
+{
+"n": 8,
+"fuente": "FayerWayer",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "f4076b333d33c250",
+"tema": "tecnologia",
+"publico": "no"
+},
+{
+"n": 9,
+"fuente": "Bloomberg Línea",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "96837fccacde6ec9",
+"tema": "tecnologia",
+"publico": "no_se"
+},
+{
+"n": 10,
+"fuente": "Diario Financiero",
+"fecha": "2026-12-16",
+"canal": "google",
+"clave": "51c428d9b31ecedf",
+"tema": "economia",
+"publico": "si"
+},
+{
+"n": 11,
+"fuente": "El Tipógrafo",
+"fecha": "2026-12-12",
+"canal": "google",
+"clave": "a91e5d3bad715e39",
+"tema": "vivienda_ciudad",
+"publico": "si"
+},
+{
+"n": 12,
+"fuente": "Ex-Ante",
+"fecha": "2026-12-13",
+"canal": "google",
+"clave": "d340e30090f3aa17",
+"tema": "seguridad",
+"publico": "si"
+},
+{
+"n": 13,
+"fuente": "TVN",
+"fecha": "2026-12-15",
+"canal": "instagram",
+"clave": "e2cbba3a2c35cca4",
+"tema": "otros",
+"publico": "no_se"
+},
+{
+"n": 14,
+"fuente": "Universidad de Concepción",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "a1d2c3e85605ea78",
+"tema": "otros",
+"publico": "no"
+},
+{
+"n": 15,
+"fuente": "Bloomberg Línea",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "6515596404662dc1",
+"tema": "economia",
+"publico": "si"
+},
+{
+"n": 16,
+"fuente": "La Tribuna Los Ángeles",
+"fecha": "2026-12-13",
+"canal": "google",
+"clave": "64b897db9fc476b2",
+"tema": "genero_derechos",
+"publico": "si"
+},
+{
+"n": 17,
+"fuente": "Revista Mensaje (jesuitas)",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "b2c259ed10ff677a",
+"tema": "religion",
+"publico": "no"
+},
+{
+"n": 18,
+"fuente": "Radio Universidad de Chile",
+"fecha": "2026-12-13",
+"canal": "google",
+"clave": "01360fec2782e6c5",
+"tema": "gobierno_politica",
+"publico": "si"
+},
+{
+"n": 19,
+"fuente": "Consejo de Pueblos Atacameños",
+"fecha": "2026-12-11",
+"canal": "instagram",
+"clave": "9caf8962c93d77c4",
+"tema": "otros",
+"publico": "no"
+},
+{
+"n": 20,
+"fuente": "Revista Paula",
+"fecha": "2026-12-10",
+"canal": "youtube",
+"clave": "32dffde3b4b197b8",
+"tema": "economia",
+"publico": "no_se"
+},
+{
+"n": 21,
+"fuente": "Fundación Chile",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "9cf7446af08d3dcd",
+"tema": "tecnologia",
+"publico": "no_se"
+},
+{
+"n": 22,
+"fuente": "Soy Antofagasta",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "c86c200b84d9c952",
+"tema": "gobierno_politica",
+"publico": "si"
+},
+{
+"n": 23,
+"fuente": "Sebastián Ugarte",
+"fecha": "2026-12-14",
+"canal": "instagram",
+"clave": "2b2aa99f3c4cfc75",
+"tema": "salud",
+"publico": "si"
+},
+{
+"n": 24,
+"fuente": "Felipe Avello",
+"fecha": "2026-12-11",
+"canal": "youtube",
+"clave": "2752a1cdaefdc9b9",
+"tema": "otros",
+"publico": "no"
+},
+{
+"n": 25,
+"fuente": "Ex-Ante",
+"fecha": "2026-12-12",
+"canal": "google",
+"clave": "d2b6d28c8b8f4f79",
+"tema": "gobierno_politica",
+"publico": "si"
+},
+{
+"n": 26,
+"fuente": "El Siglo",
+"fecha": "2026-12-13",
+"canal": "google",
+"clave": "b6a2cb2daf77ce0f",
+"tema": "internacional",
+"publico": "si"
+},
+{
+"n": 27,
+"fuente": "Conferencia Episcopal de Chile",
+"fecha": "2026-12-16",
+"canal": "google",
+"clave": "522ec003bf6d7d1b",
+"tema": "religion",
+"publico": "no"
+},
+{
+"n": 28,
+"fuente": "La Tribuna Los Ángeles",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "c5f6c188e02e0a86",
+"tema": "seguridad",
+"publico": "si"
+},
+{
+"n": 29,
+"fuente": "Radio Cooperativa Regiones",
+"fecha": "2026-12-12",
+"canal": "google",
+"clave": "c7ed4be56517ffb6",
+"tema": "otros",
+"publico": "no_se"
+},
+{
+"n": 30,
+"fuente": "Canal 9 Biobío Televisión",
+"fecha": "2026-12-16",
+"canal": "google",
+"clave": "914e89cd3fb82e60",
+"tema": "deporte_espectaculos",
+"publico": "si"
+},
+{
+"n": 31,
+"fuente": "Dr. Nico Soto",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "8f33d9cdbb906be9",
+"tema": "salud",
+"publico": "no_se"
+},
+{
+"n": 32,
+"fuente": "Canal 9 Biobío Televisión",
+"fecha": "2026-12-15",
+"canal": "youtube",
+"clave": "4f68430ea56afe28",
+"tema": "genero_derechos",
+"publico": "si"
+},
+{
+"n": 33,
+"fuente": "Bloomberg Línea",
+"fecha": "2026-12-14",
+"canal": "google",
+"clave": "afe4fab11cbb4f63",
+"tema": "economia",
+"publico": "si"
+},
+{
+"n": 34,
+"fuente": "Chilevisión",
+"fecha": "2026-12-15",
+"canal": "instagram",
+"clave": "06961b9e771336f5",
+"tema": "otros",
+"publico": "si"
+},
+{
+"n": 35,
+"fuente": "Jorge Alís",
+"fecha": "2026-12-15",
+"canal": "instagram",
+"clave": "38f2be740bbac823",
+"tema": "otros",
+"publico": "no"
+},
+{
+"n": 36,
+"fuente": "Chilevisión",
+"fecha": "2026-12-12",
+"canal": "youtube",
+"clave": "0d900fb03652d9c0",
+"tema": "deporte_espectaculos",
+"publico": "no_se"
+},
+{
+"n": 37,
+"fuente": "TV+",
+"fecha": "2026-12-16",
+"canal": "google",
+"clave": "59c5fcf47be44971",
+"tema": "otros",
+"publico": "no_se"
+},
+{
+"n": 38,
+"fuente": "Diario Mapuche",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "ac5920bd34287d3c",
+"tema": "pueblos_indigenas",
+"publico": "si"
+},
+{
+"n": 39,
+"fuente": "Radio Agricultura",
+"fecha": "2026-12-13",
+"canal": "google",
+"clave": "77767d09c1fdc501",
+"tema": "deporte_espectaculos",
+"publico": "si"
+},
+{
+"n": 40,
+"fuente": "Bolavip Chile",
+"fecha": "2026-12-14",
+"canal": "instagram",
+"clave": "f50eb04502378b50",
+"tema": "deporte_espectaculos",
+"publico": "no_se"
+},
+{
+"n": 41,
+"fuente": "IdeaPaís",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "9d55c09c838a7533",
+"tema": "seguridad",
+"publico": "no_se"
+},
+{
+"n": 42,
+"fuente": "Mongabay Latam",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "23745464495ee094",
+"tema": "medio_ambiente",
+"publico": "si"
+},
+{
+"n": 43,
+"fuente": "PrensaFútbol",
+"fecha": "2026-12-16",
+"canal": "google",
+"clave": "139b2802a709884a",
+"tema": "deporte_espectaculos",
+"publico": "si"
+},
+{
+"n": 44,
+"fuente": "Canal 9 Biobío Televisión",
+"fecha": "2026-12-13",
+"canal": "youtube",
+"clave": "2a7bd9fc5e0c2b55",
+"tema": "vivienda_ciudad",
+"publico": "si"
+},
+{
+"n": 45,
+"fuente": "Fundación Derecho y Defensa Animal",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "594b545465fea04a",
+"tema": "animales",
+"publico": "si"
+},
+{
+"n": 46,
+"fuente": "The Clinic",
+"fecha": "2026-12-13",
+"canal": "rss",
+"clave": "3f9460ce9dd3b035",
+"tema": "seguridad",
+"publico": "si"
+},
+{
+"n": 47,
+"fuente": "Stefan Kramer",
+"fecha": "2026-12-11",
+"canal": "instagram",
+"clave": "5c42a26380ef8ed1",
+"tema": "otros",
+"publico": "no_se"
+},
+{
+"n": 48,
+"fuente": "Rodrigo Mundaca",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "767a394211143049",
+"tema": "gobierno_politica",
+"publico": "si"
+},
+{
+"n": 49,
+"fuente": "Radio El Conquistador",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "3680553d5f219003",
+"tema": "gobierno_politica",
+"publico": "si"
+},
+{
+"n": 50,
+"fuente": "Mega",
+"fecha": "2026-12-12",
+"canal": "google",
+"clave": "0dcbf4df3e14be5e",
+"tema": "otros",
+"publico": "no"
+},
+{
+"n": 51,
+"fuente": "Diario Financiero",
+"fecha": "2026-12-14",
+"canal": "google",
+"clave": "afa60c7f5cddc5d5",
+"tema": "economia",
+"publico": "si"
+},
+{
+"n": 52,
+"fuente": "Colegio Médico",
+"fecha": "2026-12-11",
+"canal": "instagram",
+"clave": "beaf3183f8ee4194",
+"tema": "otros",
+"publico": "no_se"
+},
+{
+"n": 53,
+"fuente": "Canal 13",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "bd10f784a2e3c682",
+"tema": "otros",
+"publico": "no"
+},
+{
+"n": 54,
+"fuente": "ESPN Chile",
+"fecha": "2026-12-14",
+"canal": "google",
+"clave": "5c4c7c95b1483bb3",
+"tema": null,
+"publico": "no_se"
+},
+{
+"n": 55,
+"fuente": "Revista Capital",
+"fecha": "2026-12-10",
+"canal": "youtube",
+"clave": "d7728d2a4a323a1c",
+"tema": "tecnologia",
+"publico": "no_se"
+},
+{
+"n": 56,
+"fuente": "Radio Agricultura",
+"fecha": "2026-12-14",
+"canal": "google",
+"clave": "0b371ef8778936fb",
+"tema": "salud",
+"publico": "si"
+},
+{
+"n": 57,
+"fuente": "FayerWayer",
+"fecha": "2026-12-14",
+"canal": "google",
+"clave": "43e2c923f18ee0d0",
+"tema": "otros",
+"publico": "no"
+},
+{
+"n": 58,
+"fuente": "Mujer (La Tercera)",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "f020ee9143909d23",
+"tema": "tecnologia",
+"publico": "no_se"
+},
+{
+"n": 59,
+"fuente": "Mujer (La Tercera)",
+"fecha": "2026-12-15",
+"canal": "instagram",
+"clave": "b5ea882da08dce30",
+"tema": "seguridad",
+"publico": "si"
+},
+{
+"n": 60,
+"fuente": "Oceana Chile",
+"fecha": "2026-12-15",
+"canal": "instagram",
+"clave": "c1d4bcb8d399f361",
+"tema": "medio_ambiente",
+"publico": "si"
+},
+{
+"n": 61,
+"fuente": "Mestizos Magazine",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "3d5326b744eed8ac",
+"tema": "animales",
+"publico": "si"
+},
+{
+"n": 62,
+"fuente": "ESPN Chile",
+"fecha": "2026-12-16",
+"canal": "google",
+"clave": "8ebf9a01dd67e84f",
+"tema": "deporte_espectaculos",
+"publico": "no_se"
+},
+{
+"n": 63,
+"fuente": "Wall Mapuche (Pueblo Mapuche)",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "b0da247c98916572",
+"tema": "pueblos_indigenas",
+"publico": "no_se"
+},
+{
+"n": 64,
+"fuente": "Mega",
+"fecha": "2026-12-13",
+"canal": "google",
+"clave": "b1ad77291abe6e31",
+"tema": "otros",
+"publico": "no"
+},
+{
+"n": 65,
+"fuente": "PrensaFútbol",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "e890e412ab26cb2f",
+"tema": "deporte_espectaculos",
+"publico": "no"
+},
+{
+"n": 66,
+"fuente": "Radio Bío-Bío",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "b29b2d9e2fcd1a6b",
+"tema": "gobierno_politica",
+"publico": "si"
+},
+{
+"n": 67,
+"fuente": "Radio Pudahuel",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "99c1d074010d8cfe",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 68,
+"fuente": "TrendTIC",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "98ac834307204765",
+"tema": "tecnologia",
+"publico": "si"
+},
+{
+"n": 69,
+"fuente": "TVN",
+"fecha": "2026-12-16",
+"canal": "google",
+"clave": "b40b583b10cae7e9",
+"tema": "seguridad",
+"publico": "si"
+},
+{
+"n": 70,
+"fuente": "Mongabay Latam",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "6e63939da9c7f9c2",
+"tema": "medio_ambiente",
+"publico": "si"
+},
+{
+"n": 71,
+"fuente": "El Ciudadano",
+"fecha": "2026-12-16",
+"canal": "google",
+"clave": "9f53811a19dbef6c",
+"tema": "salud",
+"publico": "si"
+},
+{
+"n": 72,
+"fuente": "Bolavip Chile",
+"fecha": "2026-12-10",
+"canal": "rss",
+"clave": "24518a7575a1e3bc",
+"tema": "deporte_espectaculos",
+"publico": "no"
+},
+{
+"n": 73,
+"fuente": "Mestizos Magazine",
+"fecha": "2026-12-14",
+"canal": "rss",
+"clave": "06219fb1fc3abb26",
+"tema": "animales",
+"publico": "si"
+},
+{
+"n": 74,
+"fuente": "Sebastián Ugarte",
+"fecha": "2026-12-11",
+"canal": "instagram",
+"clave": "0b54066f35812046",
+"tema": "otros",
+"publico": "no"
+},
+{
+"n": 75,
+"fuente": "Ladera Sur",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "eccc676125e6d8e5",
+"tema": "medio_ambiente",
+"publico": "si"
+},
+{
+"n": 76,
+"fuente": "Pauta",
+"fecha": "2026-12-14",
+"canal": "google",
+"clave": "6381ae86102312de",
+"tema": "medio_ambiente",
+"publico": "si"
+},
+{
+"n": 77,
+"fuente": "ESPN Chile",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "d49cad67971ebb2b",
+"tema": "deporte_espectaculos",
+"publico": "no"
+},
+{
+"n": 78,
+"fuente": "Página 7",
+"fecha": "2026-12-13",
+"canal": "google",
+"clave": "c61f1767edf01eaa",
+"tema": "otros",
+"publico": "no"
+},
+{
+"n": 79,
+"fuente": "Observatorio Ciudadano",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "994107e30551c39b",
+"tema": "genero_derechos",
+"publico": "si"
+},
+{
+"n": 80,
+"fuente": "TrendTIC",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "f27063e3d2e67614",
+"tema": null,
+"publico": "no_se"
+},
+{
+"n": 81,
+"fuente": "Meganoticias",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "355b28293cb1b32e",
+"tema": "vivienda_ciudad",
+"publico": "no"
+},
+{
+"n": 82,
+"fuente": "Canal 9 Biobío Televisión",
+"fecha": "2026-12-11",
+"canal": "youtube",
+"clave": "846eb6c939ea1183",
+"tema": "medio_ambiente",
+"publico": "si"
+},
+{
+"n": 83,
+"fuente": "Fundación Vegetarianos Hoy",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "fab93961eb3e719d",
+"tema": "animales",
+"publico": "no"
+},
+{
+"n": 84,
+"fuente": "24 Horas",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "39ece2676dc38497",
+"tema": "medio_ambiente",
+"publico": "no_se"
+},
+{
+"n": 85,
+"fuente": "PrensaFútbol",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "473d41a5932514f6",
+"tema": "deporte_espectaculos",
+"publico": "no"
+},
+{
+"n": 86,
+"fuente": "Radio Concierto",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "5094c78355e570d9",
+"tema": "educacion",
+"publico": "si"
+},
+{
+"n": 87,
+"fuente": "Bloomberg Línea",
+"fecha": "2026-12-14",
+"canal": "google",
+"clave": "1cb74af6b5c77787",
+"tema": "tecnologia",
+"publico": "si"
+},
+{
+"n": 88,
+"fuente": "Página 7",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "93ad23d4f0cfe7c3",
+"tema": "deporte_espectaculos",
+"publico": "no"
+},
+{
+"n": 89,
+"fuente": "Radio Polar Punta Arenas",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "84c59d3307bd2cf8",
+"tema": "seguridad",
+"publico": "si"
+},
+{
+"n": 90,
+"fuente": "El Líbero",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "65e4b4af43208c61",
+"tema": "salud",
+"publico": "si"
+},
+{
+"n": 91,
+"fuente": "Universidad Católica de Temuco",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "f88827165275a8b0",
+"tema": "tecnologia",
+"publico": "no_se"
+},
+{
+"n": 92,
+"fuente": "Colegio de Profesores",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "69eb5ec15031ebd6",
+"tema": "otros",
+"publico": "no_se"
+},
+{
+"n": 93,
+"fuente": "Alison Mandel",
+"fecha": "2026-12-11",
+"canal": "instagram",
+"clave": "570b2b4d889aa054",
+"tema": "otros",
+"publico": "no"
+},
+{
+"n": 94,
+"fuente": "Radio Concierto",
+"fecha": "2026-12-14",
+"canal": "instagram",
+"clave": "01597ff5e3cef7c8",
+"tema": "otros",
+"publico": "no"
+},
+{
+"n": 95,
+"fuente": "Chilevisión",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "b3d70c17cbcae303",
+"tema": "otros",
+"publico": "no"
+},
+{
+"n": 96,
+"fuente": "TNT Sports Chile",
+"fecha": "2026-12-10",
+"canal": "youtube",
+"clave": "3dfa0aea7edc171b",
+"tema": "deporte_espectaculos",
+"publico": "no"
+},
+{
+"n": 97,
+"fuente": "24 Horas",
+"fecha": "2026-12-15",
+"canal": "youtube",
+"clave": "6d8ace127aa78dc0",
+"tema": "deporte_espectaculos",
+"publico": "si"
+},
+{
+"n": 98,
+"fuente": "Radio Futuro",
+"fecha": "2026-12-14",
+"canal": "google",
+"clave": "1191aa2c300fee09",
+"tema": "deporte_espectaculos",
+"publico": "no"
+},
+{
+"n": 99,
+"fuente": "Diario Financiero",
+"fecha": "2026-12-14",
+"canal": "google",
+"clave": "ac08bcf8f510481b",
+"tema": "gobierno_politica",
+"publico": "si"
+},
+{
+"n": 100,
+"fuente": "Soy Chile (red regional)",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "769dd018783f605c",
+"tema": "economia",
+"publico": "no_se"
+},
+{
+"n": 101,
+"fuente": "En Cancha",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "b647694b8093ff62",
+"tema": "deporte_espectaculos",
+"publico": "si"
+},
+{
+"n": 102,
+"fuente": "Radio Kurruf",
+"fecha": "2026-12-14",
+"canal": "google",
+"clave": "606f0262c7d50867",
+"tema": "otros",
+"publico": "no_se"
+},
+{
+"n": 103,
+"fuente": "Bolavip Chile",
+"fecha": "2026-12-12",
+"canal": "rss",
+"clave": "780f79592227e041",
+"tema": "deporte_espectaculos",
+"publico": "no"
+},
+{
+"n": 104,
+"fuente": "La Tribuna Los Ángeles",
+"fecha": "2026-12-16",
+"canal": "google",
+"clave": "f2ca07e9291d11e6",
+"tema": "vivienda_ciudad",
+"publico": "no"
+},
+{
+"n": 105,
+"fuente": "Universidad de Chile",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "d0dce10e1a48717c",
+"tema": "economia",
+"publico": "si"
+},
+{
+"n": 106,
+"fuente": "G5noticias",
+"fecha": "2026-12-12",
+"canal": "google",
+"clave": "c15dec049fa7d72c",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 107,
+"fuente": "ESPN Chile",
+"fecha": "2026-12-12",
+"canal": "google",
+"clave": "072edc5b5201c2d8",
+"tema": "deporte_espectaculos",
+"publico": "si"
+},
+{
+"n": 108,
+"fuente": "Redgol",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "01b0e4cc5b220428",
+"tema": "deporte_espectaculos",
+"publico": "no"
+},
+{
+"n": 109,
+"fuente": "El Desconcierto",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "aa295ed58f732cfc",
+"tema": "otros",
+"publico": "no_se"
+},
+{
+"n": 110,
+"fuente": "El Dínamo",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "5de71c5d14a21a9b",
+"tema": "educacion",
+"publico": "si"
+},
+{
+"n": 111,
+"fuente": "La Rata",
+"fecha": "2026-12-16",
+"canal": "instagram",
+"clave": "d595a37fded82deb",
+"tema": "otros",
+"publico": "no"
+},
+{
+"n": 112,
+"fuente": "Radio Cooperativa Regiones",
+"fecha": "2026-12-12",
+"canal": "google",
+"clave": "11df92471173dc51",
+"tema": "internacional",
+"publico": "si"
+},
+{
+"n": 113,
+"fuente": "Resumen Chile",
+"fecha": "2026-12-16",
+"canal": "google",
+"clave": "de3931a3a8607460",
+"tema": "energia_mineria",
+"publico": "si"
+},
+{
+"n": 114,
+"fuente": "Stefan Kramer",
+"fecha": "2026-12-11",
+"canal": "youtube",
+"clave": "bf0e3999fa71ec63",
+"tema": "otros",
+"publico": "no_se"
+},
+{
+"n": 115,
+"fuente": "Vlado Mirosevic",
+"fecha": "2026-12-15",
+"canal": "instagram",
+"clave": "651c2cc9cfdb09f5",
+"tema": "gobierno_politica",
+"publico": "si"
+},
+{
+"n": 116,
+"fuente": "ESPN Chile",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "4a39bd6df4e15de4",
+"tema": "deporte_espectaculos",
+"publico": "si"
+},
+{
+"n": 117,
+"fuente": "Radio El Conquistador",
+"fecha": "2026-12-13",
+"canal": "google",
+"clave": "69e0f7b1cad4ae9e",
+"tema": "otros",
+"publico": "no_se"
+},
+{
+"n": 118,
+"fuente": "FECH",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "9c9f9bd51dc8370e",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 119,
+"fuente": "Obispado de Rancagua",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "16a9489a8bd72b6d",
+"tema": "religion",
+"publico": "no_se"
+},
+{
+"n": 120,
+"fuente": "Página 7",
+"fecha": "2026-12-11",
+"canal": "instagram",
+"clave": "12b263bf37fd88f2",
+"tema": "internacional",
+"publico": "no_se"
+},
+{
+"n": 121,
+"fuente": "Dr. Ricardo Soto",
+"fecha": "2026-12-15",
+"canal": "instagram",
+"clave": "aeb349d6ae9f3ab2",
+"tema": "salud",
+"publico": "no"
+},
+{
+"n": 122,
+"fuente": "ESPN Chile",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "e263002ab66defb2",
+"tema": "deporte_espectaculos",
+"publico": "no"
+},
+{
+"n": 123,
+"fuente": "Andrés Tapia Mingo",
+"fecha": "2026-12-12",
+"canal": "instagram",
+"clave": "301291873e13b32e",
+"tema": "salud",
+"publico": "si"
+},
+{
+"n": 124,
+"fuente": "ADN Radio",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "f762c259a6d3ba63",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 125,
+"fuente": "Radio Kurruf",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "8e8b2ffc68cb3436",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 126,
+"fuente": "Partido de la Gente",
+"fecha": "2026-12-15",
+"canal": "youtube",
+"clave": "3a5ad9b2c8f883cb",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 127,
+"fuente": "Soy Chile (red regional)",
+"fecha": "2026-12-16",
+"canal": "google",
+"clave": "010c0f7b36db4d12",
+"tema": "vivienda_ciudad",
+"publico": "si"
+},
+{
+"n": 128,
+"fuente": "Página 7",
+"fecha": "2026-12-14",
+"canal": "google",
+"clave": "698e24a925d0d5a1",
+"tema": "seguridad",
+"publico": "si"
+},
+{
+"n": 129,
+"fuente": "24 Horas",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "becca81e1871376c",
+"tema": "internacional",
+"publico": "si"
+},
+{
+"n": 130,
+"fuente": "Paralelo 33 (Rodrigo Prenafeta)",
+"fecha": "2026-12-12",
+"canal": "youtube",
+"clave": "ec875b76d2a614ed",
+"tema": "gobierno_politica",
+"publico": "si"
+},
+{
+"n": 131,
+"fuente": "Conferencia Episcopal de Chile",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "fe3168fa23d73093",
+"tema": "religion",
+"publico": "no"
+},
+{
+"n": 132,
+"fuente": "Meganoticias",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "0d4fff7dad268257",
+"tema": "seguridad",
+"publico": "si"
+},
+{
+"n": 133,
+"fuente": "Radio Universidad de Chile",
+"fecha": "2026-12-13",
+"canal": "google",
+"clave": "ff948bb7161a411c",
+"tema": "internacional",
+"publico": "si"
+},
+{
+"n": 134,
+"fuente": "Caritas Chile",
+"fecha": "2026-12-12",
+"canal": "google",
+"clave": "692b837b36257979",
+"tema": "religion",
+"publico": "no_se"
+},
+{
+"n": 135,
+"fuente": "El Divisadero",
+"fecha": "2026-12-14",
+"canal": "google",
+"clave": "218e28d5951eaca2",
+"tema": "genero_derechos",
+"publico": "si"
+},
+{
+"n": 136,
+"fuente": "Colegio de Profesores",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "29e7ae7628eba73b",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 137,
+"fuente": "Corporación Miles",
+"fecha": "2026-12-16",
+"canal": "instagram",
+"clave": "6c0497c27ddc0e10",
+"tema": "genero_derechos",
+"publico": "si"
+},
+{
+"n": 138,
+"fuente": "El Desconcierto",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "1d3a64a3bf3a165b",
+"tema": "medio_ambiente",
+"publico": "si"
+},
+{
+"n": 139,
+"fuente": "El Morrocotudo",
+"fecha": "2026-12-13",
+"canal": "google",
+"clave": "bde5da66bc555d95",
+"tema": "seguridad",
+"publico": "si"
+},
+{
+"n": 140,
+"fuente": "Mestizos Magazine",
+"fecha": "2026-12-11",
+"canal": "instagram",
+"clave": "bab0a7f5bbb03810",
+"tema": "internacional",
+"publico": "si"
+},
+{
+"n": 141,
+"fuente": "Mongabay Latam",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "081e2c228af873cf",
+"tema": "medio_ambiente",
+"publico": "si"
+},
+{
+"n": 142,
+"fuente": "ESPN Chile",
+"fecha": "2026-12-14",
+"canal": "google",
+"clave": "99116f8b6bcf1cd5",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 143,
+"fuente": "Diego Schalper",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "26df83809df6b06b",
+"tema": "gobierno_politica",
+"publico": "no_se"
+},
+{
+"n": 144,
+"fuente": "Pauta",
+"fecha": "2026-12-16",
+"canal": "instagram",
+"clave": "7393a50bf83e1d38",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 145,
+"fuente": "UNICEF Chile",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "0ad293ae2a94457d",
+"tema": "internacional",
+"publico": "si"
+},
+{
+"n": 146,
+"fuente": "Radio Futuro",
+"fecha": "2026-12-16",
+"canal": "google",
+"clave": "7d41526b8df8d0de",
+"tema": "gobierno_politica",
+"publico": "si"
+},
+{
+"n": 147,
+"fuente": "En Cancha",
+"fecha": "2026-12-12",
+"canal": "google",
+"clave": "cac4eafc477d77d4",
+"tema": "deporte_espectaculos",
+"publico": "no"
+},
+{
+"n": 148,
+"fuente": "Chilevisión",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "746e12863ef744c2",
+"tema": "deporte_espectaculos",
+"publico": "no_se"
+},
+{
+"n": 149,
+"fuente": "Dale Albo",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "a3f6e78461c29534",
+"tema": "deporte_espectaculos",
+"publico": "no"
+},
+{
+"n": 150,
+"fuente": "Mestizos Magazine",
+"fecha": "2026-12-14",
+"canal": "rss",
+"clave": "327ae0512616479f",
+"tema": "animales",
+"publico": "si"
+},
+{
+"n": 151,
+"fuente": "Evópoli",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "34b7a2b19b5419b4",
+"tema": "genero_derechos",
+"publico": "no_se"
+},
+{
+"n": 152,
+"fuente": "Radio Cooperativa Regiones",
+"fecha": "2026-12-12",
+"canal": "google",
+"clave": "16562f132334d173",
+"tema": "internacional",
+"publico": "si"
+},
+{
+"n": 153,
+"fuente": "Rodrigo Villegas",
+"fecha": "2026-12-12",
+"canal": "instagram",
+"clave": "b357b8ce2aa0a858",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 154,
+"fuente": "Pauta",
+"fecha": "2026-12-12",
+"canal": "google",
+"clave": "a08519f95cf9f04d",
+"tema": "gobierno_politica",
+"publico": "si"
+},
+{
+"n": 155,
+"fuente": "Netflix Latinoamérica",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "87605e5dd81a79a2",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 156,
+"fuente": "Mestizos Magazine",
+"fecha": "2026-12-11",
+"canal": "instagram",
+"clave": "68634cd8eac150b8",
+"tema": "animales",
+"publico": "si"
+},
+{
+"n": 157,
+"fuente": "TrendTIC",
+"fecha": "2026-12-16",
+"canal": "google",
+"clave": "32c3b88f9099d35b",
+"tema": "seguridad",
+"publico": "si"
+},
+{
+"n": 158,
+"fuente": "Radio Futuro",
+"fecha": "2026-12-16",
+"canal": "google",
+"clave": "08abce7c16b3694b",
+"tema": null,
+"publico": "no_se"
+},
+{
+"n": 159,
+"fuente": "Valparamemes",
+"fecha": "2026-12-13",
+"canal": "instagram",
+"clave": "1c3d58eb938db821",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 160,
+"fuente": "El PUClítico",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "e35957808726d67f",
+"tema": "genero_derechos",
+"publico": "si"
+},
+{
+"n": 161,
+"fuente": "TrendTIC",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "b021f43b5db76559",
+"tema": "tecnologia",
+"publico": "si"
+},
+{
+"n": 162,
+"fuente": "La Cuarta",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "c40e95f6f9b2001b",
+"tema": "tecnologia",
+"publico": "no_se"
+},
+{
+"n": 163,
+"fuente": "ADN Radio",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "4204d2ea9f76009a",
+"tema": "medio_ambiente",
+"publico": "si"
+},
+{
+"n": 164,
+"fuente": "Diario Concepción",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "19fa28f45b09005f",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 165,
+"fuente": "Radio El Conquistador",
+"fecha": "2026-12-12",
+"canal": "google",
+"clave": "89852d05a867a3d0",
+"tema": "tecnologia",
+"publico": "si"
+},
+{
+"n": 166,
+"fuente": "Pauta",
+"fecha": "2026-12-11",
+"canal": "instagram",
+"clave": "533aec67bd0350c6",
+"tema": "economia",
+"publico": "si"
+},
+{
+"n": 167,
+"fuente": "Salesianos Chile",
+"fecha": "2026-12-11",
+"canal": "youtube",
+"clave": "94f43644e4b55fe0",
+"tema": "religion",
+"publico": "no"
+},
+{
+"n": 168,
+"fuente": "Canal 13",
+"fecha": "2026-12-15",
+"canal": "youtube",
+"clave": "f677dafd5deab2c1",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 169,
+"fuente": "Diario Financiero",
+"fecha": "2026-12-16",
+"canal": "instagram",
+"clave": "c1e8828a98f8b8ed",
+"tema": "economia",
+"publico": "si"
+},
+{
+"n": 170,
+"fuente": "Acción Educar",
+"fecha": "2026-12-15",
+"canal": "instagram",
+"clave": "a9503476e839902b",
+"tema": "educacion",
+"publico": "no"
+},
+{
+"n": 171,
+"fuente": "Universidad de O'Higgins",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "dd77abf9fd854494",
+"tema": "educacion",
+"publico": "si"
+},
+{
+"n": 172,
+"fuente": "Página 7",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "c49331812e09d0cb",
+"tema": "salud",
+"publico": "no_se"
+},
+{
+"n": 173,
+"fuente": "Meganoticias",
+"fecha": "2026-12-14",
+"canal": "google",
+"clave": "169303e50b80dcba",
+"tema": null,
+"publico": "no_se"
+},
+{
+"n": 174,
+"fuente": "Radio Madero Iquique",
+"fecha": "2026-12-11",
+"canal": "youtube",
+"clave": "c9b2736551d8879b",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 175,
+"fuente": "TNT Sports Chile",
+"fecha": "2026-12-14",
+"canal": "youtube",
+"clave": "df287a51030fdad8",
+"tema": "deporte_espectaculos",
+"publico": "no"
+},
+{
+"n": 176,
+"fuente": "TNT Sports Chile",
+"fecha": "2026-12-10",
+"canal": "youtube",
+"clave": "41add357e08adfbc",
+"tema": "deporte_espectaculos",
+"publico": "no"
+},
+{
+"n": 177,
+"fuente": "ESPN Chile",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "581f7788cea487c5",
+"tema": "deporte_espectaculos",
+"publico": "si"
+},
+{
+"n": 178,
+"fuente": "Radio Polar Punta Arenas",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "0385009759185eea",
+"tema": "energia_mineria",
+"publico": "si"
+},
+{
+"n": 179,
+"fuente": "Tu Deporte Radio (TDR Conce)",
+"fecha": "2026-12-11",
+"canal": "youtube",
+"clave": "d8988aa0759ca5c4",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 180,
+"fuente": "La Cuarta",
+"fecha": "2026-12-13",
+"canal": "google",
+"clave": "75a548068d966b1e",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 181,
+"fuente": "Radio Kurruf",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "ebc1d92f78cd4fcd",
+"tema": "gobierno_politica",
+"publico": "si"
+},
+{
+"n": 182,
+"fuente": "TNT Sports Chile",
+"fecha": "2026-12-16",
+"canal": "youtube",
+"clave": "fef0f249a7cc53f8",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 183,
+"fuente": "Coyhaique Posting",
+"fecha": "2026-12-14",
+"canal": "instagram",
+"clave": "760bf9ac02d20271",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 184,
+"fuente": "Radio Bío-Bío",
+"fecha": "2026-12-12",
+"canal": "google",
+"clave": "6b8911d54de867c9",
+"tema": "salud",
+"publico": "si"
+},
+{
+"n": 185,
+"fuente": "Meganoticias",
+"fecha": "2026-12-12",
+"canal": "google",
+"clave": "2383fd6624aaf804",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 186,
+"fuente": "Obispado de Temuco",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "759d0f0e226720bf",
+"tema": "religion",
+"publico": "no_se"
+},
+{
+"n": 187,
+"fuente": "Mestizos Magazine",
+"fecha": "2026-12-13",
+"canal": "rss",
+"clave": "aced169dd3d85306",
+"tema": "animales",
+"publico": "no_se"
+},
+{
+"n": 188,
+"fuente": "G5noticias",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "94a08d12548ebaef",
+"tema": "seguridad",
+"publico": "si"
+},
+{
+"n": 189,
+"fuente": "Antofagasta TV",
+"fecha": "2026-12-15",
+"canal": "youtube",
+"clave": "c4916aa78e8ef901",
+"tema": "tecnologia",
+"publico": "si"
+},
+{
+"n": 190,
+"fuente": "ITV Patagonia",
+"fecha": "2026-12-14",
+"canal": "google",
+"clave": "4885bd73df1d3f79",
+"tema": "educacion",
+"publico": "si"
+},
+{
+"n": 191,
+"fuente": "Colegio Médico",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "50e847a4c428fea0",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 192,
+"fuente": "Odecu (consumidores)",
+"fecha": "2026-12-15",
+"canal": "instagram",
+"clave": "531c5c47c0f00ea7",
+"tema": null,
+"publico": "no_se"
+},
+{
+"n": 193,
+"fuente": "Revista Electricidad",
+"fecha": "2026-12-11",
+"canal": "google",
+"clave": "fb9b30508218ca53",
+"tema": "energia_mineria",
+"publico": "no_se"
+},
+{
+"n": 194,
+"fuente": "FayerWayer",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "eba17df1749c7ce4",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 195,
+"fuente": "Página 7",
+"fecha": "2026-12-13",
+"canal": "google",
+"clave": "5547ed28901ac68b",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 196,
+"fuente": "Diócesis de Linares",
+"fecha": "2026-12-10",
+"canal": "instagram",
+"clave": "9f68f901411ca8b6",
+"tema": "religion",
+"publico": "si"
+},
+{
+"n": 197,
+"fuente": "Radio Agricultura",
+"fecha": "2026-12-15",
+"canal": "google",
+"clave": "86f3468b4f499d0c",
+"tema": null,
+"publico": "no"
+},
+{
+"n": 198,
+"fuente": "Pauta",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "920352c78ddfed92",
+"tema": "internacional",
+"publico": "si"
+},
+{
+"n": 199,
+"fuente": "Universidad de Chile",
+"fecha": "2026-12-10",
+"canal": "google",
+"clave": "98169d3741c196be",
+"tema": "genero_derechos",
+"publico": "si"
+},
+{
+"n": 200,
+"fuente": "T13",
+"fecha": "2026-12-12",
+"canal": "google",
+"clave": "c7a21a4ce08f0062",
+"tema": null,
+"publico": "no"
+}
+]
+}

@@ -4,7 +4,7 @@ name: Probar temas
 on:
   workflow_dispatch:
   push:
-    paths: ["config/agenda.yaml"]
+    paths: ["config/agenda.yaml", "herramientas/probar_temas.py", "herramientas/validacion/codificacion_humana.json"]
 
 permissions:
   contents: read
@@ -23,3 +23,4 @@ jobs:
       - run: python herramientas/probar_temas.py
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AFLUENTES_CLAVE: ${{ secrets.AFLUENTES_CLAVE }}

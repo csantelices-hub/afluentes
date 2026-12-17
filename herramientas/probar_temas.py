@@ -4,18 +4,24 @@ Se corre en cada cambio del prompt (workflow «Probar temas»), para saber si me
 Muestras:
 - herramientas/validacion/resultado_temas_gemini_16dic.json: 100 titulares con el tema que eligió Gemini a ciegas
   y si dudó; se compara en todos y en los casos claros (sin duda de Gemini).
-- herramientas/validacion/codificacion_humana.json (cuando exista): titulares codificados por personas.
+- herramientas/validacion/codificacion_humana.json: titulares codificados por personas (tema y si es asunto público).
+  No guarda el texto: cada fila trae fuente, fecha y una clave (sha256 de las 4 primeras palabras normalizadas), y el
+  titular se busca en data/ (las de Instagram necesitan AFLUENTES_CLAVE). Se mide el tema y también el asunto público.
 Imprime solo cifras agregadas y los pares de temas que más se confunden.
 """
 from __future__ import annotations
 
+import datetime as dt
+import hashlib
 import json
+import re
 import sys
 from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from afluentes import agenda  # noqa: E402
+from afluentes.comun import articulos_recientes, normalizar, preguntar_claude  # noqa: E402
 
 V = Path(__file__).resolve().parent / "validacion"
 
@@ -41,13 +47,49 @@ def medir(nombre: str, filas: list[dict], clave: str, claro=None) -> None:
     print("  confusiones más comunes (esperado -> IA):", ", ".join(f"{a}->{b} ({n})" for (a, b), n in pares.most_common(8)))
 
 
+def clave(titulo: str) -> str:
+    return hashlib.sha256(" ".join(re.findall(r"[a-z0-9]+", normalizar(titulo))[:4]).encode()).hexdigest()[:16]
+
+
+def con_titulos(filas: list[dict]) -> list[dict]:
+    """Agrega el titular a cada fila buscándolo en data/ por fuente, fecha y clave. Las que no aparecen se omiten."""
+    fechas = sorted(f["fecha"] for f in filas)
+    hasta = dt.date.fromisoformat(fechas[-1])
+    dias = (hasta - dt.date.fromisoformat(fechas[0])).days + 1
+    idx = {}
+    for a in articulos_recientes(dias, hasta):
+        idx.setdefault((a.get("fuente"), a["fecha"], clave(a["titulo"])), a["titulo"])
+    salida = [dict(f, titulo=idx[k]) for f in filas if (k := (f["fuente"], f["fecha"], f["clave"])) in idx]
+    print(f"\nTitulares encontrados en data/: {len(salida)} de {len(filas)}")
+    return salida
+
+
+def medir_publico(filas: list[dict]) -> None:
+    filas = [f for f in filas if f.get("publico") in ("si", "no")]
+    marcas = []
+    for i in range(0, len(filas), 80):
+        lote = filas[i:i + 80]
+        lista = "\n".join(f"{k}. {f['titulo'][:160]}" for k, f in enumerate(lote))
+        prompt = agenda.DEFINICION_PUBLICO + "\n\n" + lista + "\n\nResponde solo con un objeto JSON {\"número\": 1 o 0} para todos."
+        texto = preguntar_claude("prueba_publico", prompt, 12 * len(lote) + 100)
+        res = json.loads(texto[texto.find("{"): texto.rfind("}") + 1])
+        marcas += [str(res.get(str(k))) == "1" for k in range(len(lote))]
+    pares = Counter((f["publico"], "si" if m else "no") for f, m in zip(filas, marcas))
+    iguales = pares[("si", "si")] + pares[("no", "no")]
+    print(f"\nAsunto público ({len(filas)} con Sí o No de la persona): {iguales} iguales ({100 * iguales / len(filas):.0f} %)")
+    print(f"  persona Sí / IA No: {pares[('si', 'no')]}; persona No / IA Sí: {pares[('no', 'si')]}")
+
+
 def main() -> None:
     print(f"Prompt de temas, versión {agenda.VERSION_TEMAS}")
     g = json.loads((V / "resultado_temas_gemini_16dic.json").read_text(encoding="utf-8"))
     medir("Contra Gemini (100 titulares)", g, "gemini", claro=lambda f: str(f.get("duda_gemini", "")).lower().startswith("n"))
     h = V / "codificacion_humana.json"
     if h.exists():
-        medir("Contra personas", json.loads(h.read_text(encoding="utf-8")), "tema")
+        datos = json.loads(h.read_text(encoding="utf-8"))
+        filas = con_titulos(datos["filas"])
+        medir(f"Contra persona {datos.get('persona', '')} (tema)", [f for f in filas if f.get("tema")], "tema")
+        medir_publico(filas)
 
 
 if __name__ == "__main__":
