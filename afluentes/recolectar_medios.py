@@ -325,7 +325,13 @@ def recolectar(dias: int = 2) -> dict:
     n = cfg.get("google_por_consulta", 6)
     pausa = 1.5
     lotes = [simples[i:i + n] for i in range(0, len(simples), n)] + [[x] for x in con_ruta]
+    seguidos = 0  # consultas fallidas seguidas: si Google bloquea la IP, no tiene sentido seguir esperando
+    google_caido = False
     for k, lote in enumerate(lotes):
+        if google_caido:
+            for _, f in lote:
+                resultados[f["nombre"]] = ([], "google", "Google Noticias no respondió en esta corrida")
+            continue
         try:
             if len(lote) == 1 and "/" in lote[0][1]["dominio"]:
                 por_dom = {lote[0][1]["dominio"]: google_noticias(lote[0][1]["dominio"], dias)}
@@ -334,14 +340,22 @@ def recolectar(dias: int = 2) -> dict:
             for _, f in lote:
                 resultados[f["nombre"]] = (utiles(por_dom.get(f["dominio"], []), f, "google"), "google", None)
             pausa = max(1.5, pausa * 0.8)
+            seguidos = 0
         except Exception as exc:
             if isinstance(exc, Limitado):
                 pausa = min(pausa * 2, 15)
             log.warning("Google Noticias (lote %s): %s", k, exc)
             for _, f in lote:
                 resultados[f["nombre"]] = ([], "google", str(exc)[:200])
+            seguidos += 1
+            if seguidos >= 4:
+                google_caido = True
+                log.warning("Google Noticias falló %s veces seguidas: no se consulta más en esta corrida "
+                            "(se pasa directo al feed o sitemap de cada sitio).", seguidos)
         time.sleep(pausa)
     log.info("Google Noticias: %s consultas en %.0f s", len(lotes), time.time() - t1)
+    fallidas = sum(1 for v in resultados.values() if v[1] == "google" and v[2])
+    total_google = sum(1 for v in resultados.values() if v[1] == "google")
 
     # 3. Respaldo: leer el propio sitio (su feed o su sitemap) de las que Google no trajo. En paralelo:
     #    son sitios distintos. Lo encontrado en cada sitio se recuerda en estado/sitios_propios.json.
@@ -389,7 +403,8 @@ def recolectar(dias: int = 2) -> dict:
     escribir_json(SALUD, salud)
     bruscas = sorted({n for n, x in salud.items() for c, v in x.get("canales", {}).items()
                       if v.get("caida") and v.get("revisado") == hoy().isoformat()})
-    estado = {"fecha": hoy().isoformat(), "titulares": nuevos, "fuentes_sin_datos": caidas, "caidas_bruscas": bruscas}
+    estado = {"fecha": hoy().isoformat(), "titulares": nuevos, "fuentes_sin_datos": caidas, "caidas_bruscas": bruscas,
+              "google": {"consultadas": total_google, "fallidas": fallidas, "caido": google_caido}}
     escribir_json(DATOS / "estado" / "fuentes.json", estado)
     log.info("Publicaciones nuevas: %s · canales sin datos: %s · medios en %.0f s", nuevos, len(caidas), time.time() - t0)
     return estado

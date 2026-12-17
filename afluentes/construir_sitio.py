@@ -26,6 +26,11 @@ def avisos(estado_fuentes: dict, estado_trends: dict, uso_marcos: dict, n_titula
     if cob:
         salida.append({"tipo": "fuentes", "texto": "Medios donde llega menos del 60 % de lo que publican (prueba semanal contra su propio feed): "
                        + ", ".join(f"{m['fuente']} ({m['pct']} %)" for m in cob[:5]) + "."})
+    g = estado_fuentes.get("google") or {}
+    if g.get("consultadas") and g.get("fallidas", 0) > 0.5 * g["consultadas"]:
+        salida.append({"tipo": "fuentes", "texto": f"Google Noticias no respondió en la última recolección ({g['fallidas']} de "
+                       f"{g['consultadas']} fuentes sin respuesta): faltan las noticias de ese día de muchos medios; "
+                       "los días anteriores sí están."})
     bruscas = estado_fuentes.get("caidas_bruscas") or []
     if bruscas:
         salida.append({"tipo": "fuentes", "texto": f"{len(bruscas)} fuentes trajeron mucho menos que su promedio (bajaron más de 70 %): "
