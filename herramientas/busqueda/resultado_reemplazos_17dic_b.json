@@ -1,0 +1,1050 @@
+{
+ "fecha": "2026-12-17",
+ "dias": 30,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 62,
+  "motores": {
+   "yahoo": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "bing": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "g1",
+   "nicho": "pueblos",
+   "nombre": "Ericka Ñanco",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cocananco",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g2",
+   "nicho": "pueblos",
+   "nombre": "Ericka Ñanco",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "ericka.nanco",
+    "nombre": "Coca Ericka Ñanco",
+    "seguidores": 70378,
+    "publicaciones": 928,
+    "ultima": "2026-12-15",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "g3",
+   "nicho": "pueblos",
+   "nombre": "Ericka Ñanco",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "diputadananco",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g4",
+   "nicho": "pueblos",
+   "nombre": "Ericka Ñanco",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "coca_nanco",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g5",
+   "nicho": "pueblos",
+   "nombre": "Ericka Ñanco",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cocanancov",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g6",
+   "nicho": "pueblos",
+   "nombre": "Francisco Huenchumilla",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "senadorhuenchumilla",
+    "nombre": "Senador Francisco Huenchumilla",
+    "seguidores": 967,
+    "publicaciones": 342,
+    "ultima": "2020-11-30",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2020-11-30",
+   "activa": false
+  },
+  {
+   "id": "g7",
+   "nicho": "pueblos",
+   "nombre": "Francisco Huenchumilla",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "fhuenchumilla",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g8",
+   "nicho": "pueblos",
+   "nombre": "Francisco Huenchumilla",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "franciscohuenchumilla",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g9",
+   "nicho": "pueblos",
+   "nombre": "Francisco Huenchumilla",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "huenchumillasenador",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g10",
+   "nicho": "pueblos",
+   "nombre": "Ignacio Malig",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ignaciomalig",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g11",
+   "nicho": "pueblos",
+   "nombre": "Ignacio Malig",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "imalig",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g12",
+   "nicho": "hogar",
+   "nombre": "Comunidad y Justicia",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "comunidadyjusticia",
+    "nombre": "Comunidad y Justicia",
+    "seguidores": 4034,
+    "publicaciones": 1070,
+    "ultima": "2025-06-12",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2025-06-12",
+   "activa": false
+  },
+  {
+   "id": "g13",
+   "nicho": "hogar",
+   "nombre": "Comunidad y Justicia",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "comunidadyjusticiachile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g14",
+   "nicho": "hogar",
+   "nombre": "Comunidad y Justicia",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "comunidad_y_justicia",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g15",
+   "nicho": "hogar",
+   "nombre": "Fundación para la Confianza",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "paralaconfianza",
+    "nombre": "Fundación Para La Confianza",
+    "seguidores": 47134,
+    "publicaciones": 1588,
+    "ultima": "2026-12-14",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-14",
+   "activa": true
+  },
+  {
+   "id": "g16",
+   "nicho": "hogar",
+   "nombre": "Fundación para la Confianza",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "fundacionparalaconfianza",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g17",
+   "nicho": "hogar",
+   "nombre": "Fundación para la Confianza",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "fundacionconfianza",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g18",
+   "nicho": "hogar",
+   "nombre": "Hogar de Cristo",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "hogardecristo",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g19",
+   "nicho": "hogar",
+   "nombre": "Hogar de Cristo",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "hogardecristocl",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g20",
+   "nicho": "mascotas",
+   "nombre": "Fundación Ayuda Callejeros",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "fundacionayudacallejeros",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g21",
+   "nicho": "mascotas",
+   "nombre": "Fundación Ayuda Callejeros",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "ayudacallejeros",
+    "nombre": "Fundación Ayuda Callejeros",
+    "seguidores": 414871,
+    "publicaciones": 15077,
+    "ultima": "2026-12-16",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-16",
+   "activa": true
+  },
+  {
+   "id": "g22",
+   "nicho": "mascotas",
+   "nombre": "Fundación Ayuda Callejeros",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "fundacion_ayuda_callejeros",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g23",
+   "nicho": "mascotas",
+   "nombre": "Fundación Tu Amigo Fiel",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "fundaciontuamigofiel",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g24",
+   "nicho": "mascotas",
+   "nombre": "Fundación Tu Amigo Fiel",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "tuamigofiel",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g25",
+   "nicho": "mascotas",
+   "nombre": "Fundación Tu Amigo Fiel",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "fundacion_tuamigofiel",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g26",
+   "nicho": "mascotas",
+   "nombre": "Fundación EDRA",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "fundacionedra",
+    "nombre": "Fundación EDRA",
+    "seguidores": 41910,
+    "publicaciones": 3034,
+    "ultima": "2026-12-17",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-17",
+   "activa": true
+  },
+  {
+   "id": "g27",
+   "nicho": "mascotas",
+   "nombre": "Fundación EDRA",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "edrachile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g28",
+   "nicho": "ambientalismo",
+   "nombre": "Movimiento por el Agua y los Territorios",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "movimientoaguayterritorios",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g29",
+   "nicho": "ambientalismo",
+   "nombre": "Movimiento por el Agua y los Territorios",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "mat_chile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g30",
+   "nicho": "ambientalismo",
+   "nombre": "Movimiento por el Agua y los Territorios",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "movimientoporelaguaylosterritorios",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g31",
+   "nicho": "ambientalismo",
+   "nombre": "Movimiento por el Agua y los Territorios",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "movimientoporelagua",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g32",
+   "nicho": "ambientalismo",
+   "nombre": "Fundación Plantae",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "fundacionplantae",
+    "nombre": "Fundación Plantae",
+    "seguidores": 24312,
+    "publicaciones": 1089,
+    "ultima": "2026-12-15",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "g33",
+   "nicho": "ambientalismo",
+   "nombre": "Fundación Plantae",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "plantae.cl",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g34",
+   "nicho": "ambientalismo",
+   "nombre": "RADA",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "rada_chile",
+    "nombre": "radachile",
+    "seguidores": 11,
+    "publicaciones": 7,
+    "ultima": "2025-08-28",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2025-08-28",
+   "activa": false
+  },
+  {
+   "id": "g35",
+   "nicho": "ambientalismo",
+   "nombre": "RADA",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "radachile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g36",
+   "nicho": "ambientalismo",
+   "nombre": "RADA",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "rada.chile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g37",
+   "nicho": "ambientalismo",
+   "nombre": "Flavia Liberona",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "flavialiberona",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g38",
+   "nicho": "ambientalismo",
+   "nombre": "Flavia Liberona",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "flavia.liberona",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g39",
+   "nicho": "ambientalismo",
+   "nombre": "Sara Larraín",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "saralarrain",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g40",
+   "nicho": "ambientalismo",
+   "nombre": "Sara Larraín",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "sara.larrain",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g41",
+   "nicho": "ambientalismo",
+   "nombre": "Sara Larraín",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "saralarrainr",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g42",
+   "nicho": "ambientalismo",
+   "nombre": "Lucio Cuenca",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "luciocuenca",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g43",
+   "nicho": "ambientalismo",
+   "nombre": "Lucio Cuenca",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "lucio.cuenca",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g44",
+   "nicho": "futbol",
+   "nombre": "Danilo Díaz",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "danilodiaz",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g45",
+   "nicho": "futbol",
+   "nombre": "Danilo Díaz",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "danilo_diaz",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g46",
+   "nicho": "futbol",
+   "nombre": "Danilo Díaz",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "danilodiazperiodista",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g47",
+   "nicho": "futbol",
+   "nombre": "Aldo Schiappacasse",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "aldoschiappacasse",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g48",
+   "nicho": "futbol",
+   "nombre": "Aldo Schiappacasse",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "aldo_schiappacasse",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g49",
+   "nicho": "futbol",
+   "nombre": "Felipe Bianchi",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "felipebianchi",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g50",
+   "nicho": "futbol",
+   "nombre": "Felipe Bianchi",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "fbianchi",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g51",
+   "nicho": "futbol",
+   "nombre": "Felipe Bianchi",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "felipe_bianchi",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g52",
+   "nicho": "humor",
+   "nombre": "La Cofradía",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "lacofradia.stream",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g53",
+   "nicho": "humor",
+   "nombre": "La Cofradía",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "lacofradiacl",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g54",
+   "nicho": "humor",
+   "nombre": "La Cofradía",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "lacofradia_stream",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g55",
+   "nicho": "humor",
+   "nombre": "La Cofradía",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "lacofradiastream",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g56",
+   "nicho": "humor",
+   "nombre": "Ítalo Omegna",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "italo.omegna",
+    "nombre": "Italo Omegna",
+    "seguidores": 29714,
+    "publicaciones": 1168,
+    "ultima": "2026-11-23",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-23",
+   "activa": true
+  },
+  {
+   "id": "g57",
+   "nicho": "jovenes",
+   "nombre": "Cristopher Rojas",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "cris._rojas",
+    "nombre": "Cristopher Rojas | Comunicador político",
+    "seguidores": 188303,
+    "publicaciones": 1504,
+    "ultima": "2026-12-16",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-16",
+   "activa": true
+  },
+  {
+   "id": "g58",
+   "nicho": "jovenes",
+   "nombre": "Cristopher Rojas",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cris_rojas",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g59",
+   "nicho": "jovenes",
+   "nombre": "Cristopher Rojas",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "crisrojas",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g60",
+   "nicho": "jovenes",
+   "nombre": "Los Jóvenes Politiqueros",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "losjovenespolitiqueros",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g61",
+   "nicho": "jovenes",
+   "nombre": "Los Jóvenes Politiqueros",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "jovenespolitiqueros",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g62",
+   "nicho": "jovenes",
+   "nombre": "Los Jóvenes Politiqueros",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "los.jovenes.politiqueros",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  }
+ ]
+}
