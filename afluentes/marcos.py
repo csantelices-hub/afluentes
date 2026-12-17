@@ -80,9 +80,13 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
         '"busqueda": 1 o 2 palabras que una persona en Chile escribiría de verdad en Google para buscarlo, como un '
         'nombre propio o una palabra clave («Mapocho», «Poduje», «IFE»); nunca una frase descriptiva;\n'
         f'"marco": el marco principal con que se cuenta, uno de {list(ids)} ({json.dumps(ids, ensure_ascii=False)});\n'
-        '"resumen": una frase neutra de qué trata.'
+        '"resumen": una frase neutra de qué trata.\n\n'
+        "Reglas para nombre y resumen: usa solo hechos que aparezcan en al menos 2 de estos titulares; no agregues "
+        "años, cifras, causas ni lugares que no estén en ellos; nombra la institución exacta (la Cámara o el Senado, no "
+        "«el Congreso» si solo actuó una); no uses calificativos de gravedad («irregularidades», «alto riesgo», «escándalo») "
+        "si los titulares no los usan."
     )
-    texto = preguntar_claude("narrativas", prompt, 500, cliente)
+    texto = preguntar_claude("narrativas", prompt, 900, cliente)
     datos = json.loads(texto[texto.find("{"): texto.rfind("}") + 1])
     if datos.get("marco") not in ids:
         datos["marco"] = por_palabras([a["titulo"] for a in n["articulos"]])
@@ -167,10 +171,18 @@ def clasificar(narrativas: list[dict], min_fuentes: int = 3) -> dict:
     for n in narrativas:
         res = None
         if cliente:
-            try:
-                res = _con_claude(cliente, modelo, n)
-            except Exception as exc:
-                log.warning("Claude no clasificó %s: %s", n["id"], exc)
+            for intento in range(2):
+                try:
+                    res = _con_claude(cliente, modelo, n)
+                    break
+                except Exception as exc:
+                    log.warning("Claude no clasificó %s (intento %s): %s", n["id"], intento + 1, exc)
+            if res is None:
+                # Hay IA pero esta respuesta falló (cortada o mal formada): el grupo no se limpió, así que no se publica.
+                n["descartar"] = True
+                uso["descartadas"] += 1
+                uso["fallidas"] = uso.get("fallidas", 0) + 1
+                continue
         if res is None and n["id"] in cache:  # sin IA hoy: se usa el nombre que tuvo antes
             n.update(cache[n["id"]])
             uso["cache"] += 1

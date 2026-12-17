@@ -31,14 +31,32 @@ def _alias() -> list[tuple[str, str]]:
     return _ALIAS
 
 
+# Lo que sigue a una institución y dice que es de otro país: «gobierno de Brasil», «senado estadounidense».
+_EXTRANJERO = re.compile(
+    r"^(?:de |del |de la |de los )?(?:estados unidos|ee ?uu|eeuu|estadounidense\w*|norteamerican\w*|argentin\w*|brasil\w*|"
+    r"peru\b|peruan\w*|bolivia\w*|venezuel\w*|mexic\w*|espan\w*|francia|frances\w*|alemania|aleman\w*|reino unido|"
+    r"britanic\w*|israel\w*|rusia|rus[oa]s?\b|ucrania\w*|china|chin[oa]s?\b|iran\b|irani\w*|colombia\w*|ecuador\w*|"
+    r"uruguay\w*|paraguay\w*|cuba\b|cuban\w*|nicaragu\w*|italia\w*|japon\w*|corea\w*|trump|milei|lula|maduro|"
+    r"netanyahu|putin|petro|boluarte|sheinbaum)")
+_TIPOS_PAIS = {"gobierno", "congreso_justicia", "servicio"}
+_TIPO: dict | None = None
+
+
 def en_titulo(titulo: str) -> set[str]:
     texto = " " + re.sub(r"[^a-z0-9ñ ]", " ", normalizar(titulo)) + " "
     texto = re.sub(r"\s+", " ", texto)
+    global _TIPO
+    if _TIPO is None:
+        _TIPO = tipos()
+    tipo = _TIPO
     hallados = set()
     for alias, nombre in _alias():
-        if alias in texto:
-            hallados.add(nombre)
-            texto = texto.replace(alias, " · ")
+        while alias in texto:
+            i = texto.index(alias)
+            despues = texto[i + len(alias):].lstrip(" ·")
+            if not (tipo.get(nombre) in _TIPOS_PAIS and _EXTRANJERO.match(despues)):
+                hallados.add(nombre)
+            texto = texto[:i] + " · " + texto[i + len(alias):]
     return hallados
 
 

@@ -109,6 +109,9 @@ def semana_anterior(narrativas: list[dict], previos: list[dict], umbral: float =
     Cada narrativa se compara con su propio vectorizador (el de su tema de agenda)."""
     for n in narrativas:
         n["articulos_previos"] = []
+        # El centro se calcula con lo que quedó en el grupo (después de la limpieza de la IA, si ya se hizo).
+        if n.get("_vec") is not None and n.get("articulos"):
+            n["centro"] = np.asarray(n["_vec"].transform([_limpiar(a["titulo"]) for a in n["articulos"]]).mean(axis=0)).ravel()
     if not previos or not narrativas:
         return
     por_vec: dict[int, list[dict]] = {}

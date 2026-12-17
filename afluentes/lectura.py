@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import re
 import os
 
 from .comun import DATOS, ajustes, preguntar_claude, escribir_json, leer_json, log, marcos, nichos
@@ -228,9 +229,61 @@ def _datos_para_ia(datos: dict) -> dict:
     }
 
 
+_NUM = re.compile(r"(?<![\w.,])(\d+(?:[.,]\d+)?)\s*(%|por ciento|pp|puntos)")
+
+
+def _numeros_de(obj) -> set[float]:
+    """Todos los números que aparecen en los datos que recibió la IA."""
+    salida: set[float] = set()
+    if isinstance(obj, dict):
+        for v in obj.values():
+            salida |= _numeros_de(v)
+    elif isinstance(obj, list):
+        for v in obj:
+            salida |= _numeros_de(v)
+    elif isinstance(obj, (int, float)) and not isinstance(obj, bool):
+        for x in (obj, 100 * obj):  # una inclinación 0.4 puede aparecer como 40 %; una caída de -82 como «82 %»
+            salida |= {round(x, 1), round(x), round(abs(x), 1), round(abs(x))}
+    elif isinstance(obj, str):
+        for m in re.finditer(r"\d+(?:[.,]\d+)?", obj):
+            salida.add(round(float(m.group().replace(",", ".")), 1))
+    return salida
+
+
+def cifras_sin_respaldo(lectura: dict, datos_ia: dict) -> list[str]:
+    """Porcentajes y puntos de la minuta que no están en los datos (ni redondeados). Chequeo automático."""
+    permitidos = _numeros_de(datos_ia)
+    texto = " ".join(lectura.get("puntos", []) + [x["texto"] for x in lectura.get("analisis", [])])
+    malas = []
+    for m in _NUM.finditer(texto):
+        v = float(m.group(1).replace(",", "."))
+        if round(v, 1) not in permitidos and round(v) not in permitidos:
+            malas.append(m.group(0))
+    return malas
+
+
 def con_claude(datos: dict) -> dict:
+    """Minuta escrita por la IA, con un chequeo automático: si cita porcentajes que no están en los datos, se
+    reescribe una vez avisándole cuáles; si vuelve a fallar, se usa la minuta de plantilla."""
+    res = _con_claude(datos)
+    malas = cifras_sin_respaldo(res, _datos_para_ia(datos))
+    if malas:
+        log.warning("La minuta citó cifras que no están en los datos: %s. Se reescribe.", ", ".join(malas))
+        res = _con_claude(datos, corregir=malas)
+        malas = cifras_sin_respaldo(res, _datos_para_ia(datos))
+        if malas:
+            log.warning("La minuta volvió a citar cifras sin respaldo (%s): se usa la plantilla.", ", ".join(malas))
+            return plantilla(datos) | {"por": "plantilla", "motivo": "cifras sin respaldo en la versión de la IA"}
+    return res
+
+
+def _con_claude(datos: dict, corregir: list[str] | None = None) -> dict:
     rev = set(ajustes().get("en_revision") or [])
     extra = ""
+    if corregir:
+        extra += ("En una versión anterior citaste cifras que no están en los datos: " + ", ".join(corregir)
+                  + ". Usa solo cifras que aparezcan tal cual en los datos y atribuye cada una al nicho, tema o "
+                  "narrativa al que corresponde en los datos. ")
     if "inclinacion" in rev:
         extra += "No uses ni menciones la inclinación entre derecha e izquierda: esa medida está en revisión. "
     if "trascendio" in rev:

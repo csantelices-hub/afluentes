@@ -6,7 +6,9 @@
 # Un apellido solo se usa como alias cuando no se confunde con otra cosa.
 #
 # Las personas se anotan por nombre, sin cargo: los cargos cambian y las
-# menciones siguen siendo de la misma persona. Agregar o corregir aquí.
+# menciones siguen siendo de la misma persona. Un cargo («ministro de Hacienda») cuenta para su
+# institución. Las instituciones de otros países no cuentan: «el gobierno de Brasil» o «el Senado de
+# Estados Unidos» no suman al Gobierno ni al Senado de Chile. Agregar o corregir aquí.
 
 actores:
   # --- Personas públicas ---
@@ -49,7 +51,7 @@ actores:
   - {nombre: Ministerio de Agricultura, tipo: gobierno, alias: [ministerio de agricultura, ministro de agricultura, ministra de agricultura]}
   - {nombre: Cancillería, tipo: gobierno, alias: [cancilleria, canciller]}
   - {nombre: Vocería de Gobierno (Segegob), tipo: gobierno, alias: [segegob, vocero de gobierno, vocera de gobierno]}
-  - {nombre: Gobiernos regionales y delegaciones, tipo: gobierno, alias: [gobernador regional, gobernadora regional, delegado presidencial, delegada presidencial, gore]}
+  - {nombre: Gobiernos regionales y delegaciones, tipo: gobierno, alias: [gobernador regional, gobernadora regional, delegado presidencial, delegada presidencial, gore, gobierno regional, gobiernos regionales]}
   - {nombre: Municipalidades, tipo: gobierno, alias: [municipalidad, municipio, alcalde, alcaldesa, concejo municipal]}
 
   # --- Congreso y justicia ---
@@ -57,7 +59,7 @@ actores:
   - {nombre: Senado, tipo: congreso_justicia, alias: [senado, senador, senadora, senadores]}
   - {nombre: Cámara de Diputados, tipo: congreso_justicia, alias: [camara de diputados, diputado, diputada, diputados, diputadas]}
   - {nombre: Fiscalía, tipo: congreso_justicia, alias: [fiscalia, ministerio publico, fiscal nacional]}
-  - {nombre: Corte Suprema, tipo: congreso_justicia, alias: [corte suprema, suprema]}
+  - {nombre: Corte Suprema, tipo: congreso_justicia, alias: [corte suprema]}
   - {nombre: Tribunal Constitucional, tipo: congreso_justicia, alias: [tribunal constitucional]}
   - {nombre: Contraloría, tipo: congreso_justicia, alias: [contraloria, contralora, contralor]}
   - {nombre: Tribunales ambientales, tipo: congreso_justicia, alias: [tribunal ambiental, tribunales ambientales]}

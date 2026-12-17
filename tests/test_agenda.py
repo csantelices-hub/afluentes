@@ -67,3 +67,10 @@ def test_pico_serie():
     r = pico_serie(serie)
     assert r["indice"] == 9.0 and r["anterior"] == 1.0
     assert pico_serie([("d", 0)] * 70)["indice"] is None
+
+
+def test_cifras_sin_respaldo():
+    from afluentes import lectura
+    datos = {"agenda": [{"tema": "Salud", "peso": 12.4, "inclinacion": 0.35}]}
+    lec = {"puntos": ["Salud pesa 12,4 % de la agenda", "La derecha llega a 35 %"], "analisis": [{"titulo": "x", "texto": "Sube a 47 %"}]}
+    assert lectura.cifras_sin_respaldo(lec, datos) == ["47 %"]

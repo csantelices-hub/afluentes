@@ -10,11 +10,12 @@ Reglas (ver config/ajustes.yaml):
 """
 from __future__ import annotations
 
+import re
 import datetime as dt
 import math
 from collections import Counter, defaultdict
 
-from .comun import ajustes, articulos_recientes, contiene, hoy, nichos, temas_fijos
+from .comun import ajustes, articulos_recientes, contiene, hoy, nichos, normalizar, temas_fijos
 from .tendencias import REGIONES, pico_serie, resumen_serie, semanal
 
 NOMBRE_REGION = dict(REGIONES)
@@ -79,11 +80,18 @@ def recorrido(arts: list[dict], reached: list[str]) -> list[dict]:
     return sorted(pasos, key=lambda p: p["fecha"])
 
 
-def muestra_titulares(arts: list[dict], k: int = 5) -> list[dict]:
-    """Un titular por fuente, empezando por nichos distintos."""
+def _palabras(t: str) -> set[str]:
+    return {w for w in re.sub(r"[^a-z0-9ñ ]", " ", normalizar(t)).split() if len(w) >= 4}
+
+
+def muestra_titulares(arts: list[dict], k: int = 5, referencia: str = "") -> list[dict]:
+    """Un titular por fuente, empezando por nichos distintos. Con `referencia` (nombre y resumen de la narrativa),
+    primero los titulares que más palabras comparten con ella: los que respaldan lo que dice el resumen."""
+    ref = _palabras(referencia) if referencia else set()
+    orden = sorted(arts, key=lambda a: (len(ref & _palabras(a["titulo"])), a["fecha"]), reverse=True)
     vistos_f, vistos_n, salida = set(), set(), []
     for ronda in (0, 1):
-        for a in sorted(arts, key=lambda a: a["fecha"], reverse=True):
+        for a in orden:
             if a["fuente"] in vistos_f or (ronda == 0 and a["nicho"] in vistos_n):
                 continue
             vistos_f.add(a["fuente"])
@@ -168,7 +176,7 @@ def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=
             "entrada": entrada, "recorrido": recorrido(arts, reached),
             "nueva": nueva, "tendencia": tendencia(len(reached), len(reached_prev), b, b_prev, nueva),
             "regiones": regiones_de(tr), "medios_regionales": medios_regionales(arts),
-            "titulares": muestra_titulares(arts), "_arts": arts,
+            "titulares": muestra_titulares(arts, referencia=f"{n.get('nombre', '')} {n.get('resumen', '')}"), "_arts": arts,
         })
     orden = {"trascendio": 0, "conversa": 1, "busca": 2, "burbuja": 3}
     salida.sort(key=lambda r: (orden[r["cuadrante"]], -r["n_nichos"], -(r["busquedas"] or 0), -r["fuentes"]))
