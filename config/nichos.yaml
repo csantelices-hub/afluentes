@@ -44,8 +44,7 @@ nichos:
       - {nombre: Modatima, dominio: modatima.cl, instagram: modatimachile}
       - {nombre: Fundación Basura, dominio: fundacionbasura.org, instagram: fundacionbasura}
       - {nombre: Codeff, dominio: codeff.cl, rss: 'https://codeff.cl/feed/', instagram: codeffchile, youtube: UC7V2W1aGDGzul8NeZJ7HGAQ}
-      - {nombre: Sistema B Chile, dominio: sistemab.org, instagram: sistemabchile, postura: centro}
-      - {nombre: Acción Empresas, dominio: accionempresas.cl, instagram: accionempresas, postura: centro}
+      - {nombre: Fundación Plantae, instagram: fundacionplantae}
       - {nombre: Escazú Ahora, dominio: escazuahora.cl, instagram: escazuahorachile}
       - {nombre: Endémico, dominio: endemico.org, instagram: endemicoediciones}
       - {nombre: Chile Desarrollo Sustentable, dominio: chiledesarrollosustentable.cl, instagram: cdsustentable, postura: centro}
@@ -63,8 +62,6 @@ nichos:
       - {nombre: Dominique Hervé, instagram: hervee_dominique}
       - {nombre: Gabriel León, instagram: gabrielleon_p}
       - {nombre: José Maza, instagram: therealprofemaza}
-      - {nombre: Diego Lillo, instagram: diegolilloci}
-      - {nombre: Matías Asún, instagram: matiasasun}
       - {nombre: Maisa Rojas, instagram: maisarojas}
       - {nombre: Estefanía González, instagram: estefaniagglez}
       - {nombre: Diego Ibáñez, instagram: diegoibnz}
@@ -120,7 +117,6 @@ nichos:
       - {nombre: Bolavip Chile, dominio: bolavip.com/cl, rss: 'https://bolavip.com/cl/rss/feed', instagram: bolavipcl, youtube: UC3o-mBCo9MWgXy0kxTgQLbw}
       - {nombre: Alejandro Tabilo, instagram: tabilo97}
       - {nombre: Francisca Crovetto, instagram: fran.crovetto}
-      - {nombre: Ben Brereton Díaz, instagram: ben.brereton}
       - {nombre: Marcelo Salas, instagram: marcelosalas11}
 
   farandula:
@@ -201,6 +197,7 @@ nichos:
       - {nombre: Ignacio Socías, instagram: elsocias}
       - {nombre: Jorge Alís, instagram: jorgealis}
       - {nombre: La Cofradía (stream), instagram: lacofradiastream, youtube: '@lacofradiastream1', postura: derecha}
+      - {nombre: Ítalo Omegna, instagram: italo.omegna, postura: derecha}
 
   finanzas:
     nombre: Finanzas y emprendimiento
@@ -268,8 +265,7 @@ nichos:
       - {nombre: ASOF ferias libres, dominio: asof.cl, rss: 'https://asof.cl/feed/', instagram: feriaslibres, youtube: '@ElFerianteTV'}
       - {nombre: Álvaro Barrientos, instagram: alvarobarrientosm}
       - {nombre: Colegio de Profesores, dominio: colegiodeprofesores.cl, instagram: colegiodeprofesores, postura: izquierda}
-      - {nombre: Elige Educar, dominio: eligeeducar.cl, instagram: eligeeducar}
-      - {nombre: Acción Educar, dominio: accioneducar.cl, instagram: accioneducar, postura: derecha}
+      - {nombre: Fundación para la Confianza, dominio: paralaconfianza.org, instagram: paralaconfianza}
       - {nombre: Comunidad Mujer, dominio: comunidadmujer.cl, instagram: comunidadmujer, postura: centro}
       - {nombre: Corporación Humanas, dominio: humanas.cl, instagram: corporacionhumanas, postura: izquierda}
       - {nombre: Defensoría de la Niñez, dominio: defensorianinez.cl, instagram: defensoria_ninez}
@@ -356,7 +352,7 @@ nichos:
     grupo: vida_cotidiana
     fuentes:
       - {nombre: Colegio Médico Veterinario, dominio: colegioveterinario.cl, instagram: colmevet}
-      - {nombre: Mascotas Online, youtube: UCSHvqhH7jizaV7yz9Pm35Aw}
+      - {nombre: Fundación Ayuda Callejeros, instagram: ayudacallejeros}
       - {nombre: Fundación Derecho y Defensa Animal, dominio: fundaciondyda.com, instagram: derechoydefensanimal}
       - {nombre: Animal Libre, dominio: animallibre.org, instagram: animallibre, postura: izquierda}
       - {nombre: Fundación Vegetarianos Hoy, instagram: vegetarianos_hoy}
@@ -401,7 +397,7 @@ nichos:
       - {nombre: Polimá Westcoast, dominio: polimawestcoast.com, instagram: richboywest, youtube: UC3I-O6cct7Ipesr2-mON-DA}
       - {nombre: Pablo Chill-E, instagram: shishibosspaulito}
       - {nombre: DrefQuila, instagram: dref_kun, youtube: UCCJ0kCaWlCtL6fSaPDr2-_A}
-      - {nombre: Cristopher Rojas, region: Metropolitana, postura: derecha, secundario: derecha}
+      - {nombre: Cristopher Rojas, instagram: cris._rojas, region: Metropolitana, postura: derecha, secundario: derecha}
       - {nombre: Los Jóvenes Politiqueros, postura: derecha, secundario: derecha}
 
   regiones:
@@ -488,10 +484,10 @@ nichos:
       - {nombre: Consejo de Pueblos Atacameños, dominio: consejodepueblos.cl, rss: 'https://consejodepueblos.cl/?feed=rss2', instagram: comunicaciones_cpa}
       - {nombre: Fundación Pueblo Kawésqar, dominio: pueblokawesqar.org, instagram: pueblo_kawesqar}
       - {nombre: Instituto de Estudios Indígenas e Interculturales UFRO, dominio: estudiosindigenas.ufro.cl, rss: 'https://estudiosindigenas.ufro.cl/feed/', instagram: ieii_ufro, youtube: UC1r3rR0lF0198Sil7QCyk1g}
-      - {nombre: Francisco Huenchumilla (senador), region: La Araucanía, postura: centro}
-      - {nombre: Emilia Nuyado (diputada), region: Los Lagos, postura: izquierda}
-      - {nombre: Ericka Ñanco (diputada), region: La Araucanía, postura: izquierda}
-      - {nombre: Alex Nahuelquín (diputado), region: Los Lagos}
+      - {nombre: Francisco Huenchumilla (senador), instagram: senadorhuenchumilla, region: La Araucanía, postura: centro}
+      - {nombre: Emilia Nuyado (diputada), instagram: diputadanuyado, region: Los Lagos, postura: izquierda}
+      - {nombre: Ericka Ñanco (diputada), instagram: ericka.nanco, region: La Araucanía, postura: izquierda}
+      - {nombre: Alex Nahuelquín (diputado), instagram: alex_nahuelquin, region: Los Lagos}
       - {nombre: Ignacio Malig (director nacional CONADI)}
       - {nombre: Herta Licán (consejera CONADI), region: Los Lagos}
       - {nombre: Elba Matuz (consejera CONADI)}
@@ -646,8 +642,8 @@ nichos:
       - {nombre: Fundación Iguales, dominio: iguales.cl, rss: 'https://iguales.cl/feed/', instagram: igualeschile, youtube: UCiyuMVzeoq7Rx6_Pz_teZ_g, postura: izquierda}
       - {nombre: Londres 38, dominio: londres38.cl, postura: izquierda}
       - {nombre: Ukamau, dominio: ukamau.cl, postura: izquierda}
-      - {nombre: Fundación Heinrich Böll Cono Sur, dominio: cl.boell.org, postura: izquierda}
-      - {nombre: Fundación Friedrich Ebert Chile, dominio: chile.fes.de, instagram: feschile, youtube: UCp9vxVYEjrlVyEeIq1BdeMg, postura: izquierda}
+      - {nombre: Fundación Sol, dominio: fundacionsol.cl, instagram: lafundacionsol, postura: izquierda}
+      - {nombre: Pamela Jiles, instagram: pamelajilesdiputada, postura: izquierda}
       - {nombre: Resumen Concepción, dominio: resumen.cl/concepcion, youtube: UCo_KXHDLnBe1kF42eAy3K1w, region: Biobío, postura: izquierda}
       - {nombre: La Voz de los que Sobran, dominio: lavozdelosquesobran.cl, rss: 'https://lavozdelosquesobran.cl/feed', youtube: '@delosquesobran', postura: izquierda}
       - {nombre: Frente Amplio Chile, dominio: frenteampliochile.cl, rss: 'https://frenteampliochile.cl/feed/', instagram: frenteamplio.cl, youtube: '@elfrenteamplio', postura: izquierda}
