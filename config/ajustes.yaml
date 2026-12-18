@@ -41,6 +41,9 @@ trasciende:
   max_busquedas: 20
   min_volumen: 0.1     # bajo el 10 % de la referencia son pocas búsquedas y no se muestra cifra
   piso_busquedas: 0.05 # si antes se buscaba menos que el 5 % de la referencia, el término es «nuevo» en Google
+# Nichos que no cuentan para «cruza nichos»: juntan medios generalistas, así que una noticia que sale ahí no
+# muestra que haya pasado a otra comunidad. Sus publicaciones sí cuentan para todo lo demás.
+nichos_sin_alcance: [medios]
 narrativa_minimo_nicho: 2
 narrativa_minimo_por_nicho: {derecha: 3, izquierda: 3}
 

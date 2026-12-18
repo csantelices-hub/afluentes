@@ -39,7 +39,9 @@ def pesos_por_nicho(arts: list[dict]) -> dict[str, float]:
 def alcanzados(arts: list[dict], minimo) -> list[str]:
     """`minimo` es un número o un dict nicho -> mínimo de fuentes."""
     umbral = (lambda n: minimo.get(n, 2)) if isinstance(minimo, dict) else (lambda n: minimo)
-    return sorted(n for n, p in pesos_por_nicho(arts).items() if p >= umbral(n))
+    # «Medios generales» junta medios de todo tipo: que una noticia salga ahí no es que cruce a otra comunidad.
+    fuera = set(ajustes().get("nichos_sin_alcance") or [])
+    return sorted(n for n, p in pesos_por_nicho(arts).items() if p >= umbral(n) and n not in fuera)
 
 
 def minimos_por_nicho(arts: list[dict], cfg: dict) -> dict[str, float]:

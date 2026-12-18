@@ -112,3 +112,16 @@ def test_prefijo_de_seccion_no_es_ruido():
     base = {"fuente": "Medio", "canal": "google", "dominio": "medio.cl"}
     assert es_ruido(base | {"titulo": "VIDEO | Vecinos de Arica denuncian cortes de agua por tercer día seguido"}) is None
     assert es_ruido(base | {"titulo": "Vancouver - Revista de Arquitectura - Universidad de Chile"}) == "no es noticia"
+
+
+def test_unir_repetidas(monkeypatch):
+    from afluentes import marcos
+    monkeypatch.setattr(marcos, "_cliente", lambda: None)
+    a = lambda f, t: {"fuente": f, "titulo": t, "enlace": f + t}
+    n1 = {"nombre": "Renuncia de Tomás Rau", "busqueda": "Tomás Rau", "articulos": [a("x", "1"), a("y", "2"), a("z", "3")]}
+    n2 = {"nombre": "Renuncia de Tomás Rau", "busqueda": "Tomas Rau", "articulos": [a("x", "1"), a("w", "4")]}
+    n3 = {"nombre": "Copa Chile", "busqueda": "Copa Chile", "articulos": [a("q", "5")]}
+    salida = marcos.unir_repetidas([n1, n2, n3])
+    assert len(salida) == 2
+    rau = next(s for s in salida if s["busqueda"].startswith("Tom"))
+    assert len(rau["articulos"]) == 4  # sin repetir la publicación que estaba en los dos

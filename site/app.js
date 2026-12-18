@@ -115,7 +115,7 @@
   // Posición en la matriz: los umbrales quedan justo en la mitad de cada eje.
   // Escalas de la matriz: X lineal (nichos alcanzados, de 0 al total); Y logarítmica (búsquedas en veces la
   // referencia «horóscopo», del mínimo que se muestra al máximo). Sin dato de búsquedas no es cero: va en una franja aparte, abajo.
-  function totNichos() { return Object.keys(S.datos.nichos_info).length; }
+  function totNichos() { const fuera = S.datos.ajustes.nichos_sin_alcance || []; return Object.keys(S.datos.nichos_info).filter((k) => !fuera.includes(k)).length; }
   function posX(n) { return Math.max(3, Math.min(97, (100 * (n || 0)) / totNichos())); }
   function maxB() { return S.datos.ajustes.trasciende.max_busquedas || 20; }
   function minB() { return S.datos.ajustes.trasciende.min_volumen || 0.1; }

@@ -18,6 +18,14 @@ marcos:
     nombre: Seguridad
     definicion: Riesgo, amenaza, emergencia o alerta.
     palabras: [alerta, emergencia, riesgo, evacuación, amenaza, peligro, racionamiento]
+  - id: conflicto
+    nombre: Conflicto
+    definicion: Disputa entre actores, acusaciones, críticas cruzadas, quién gana o pierde.
+    palabras: [acusa, critica, responde, arremete, enfrentamiento, disputa, polémica, rechaza, tensión]
+  - id: responsabilidad
+    nombre: Responsabilidad
+    definicion: Quién responde por un hecho - investigaciones, cargos, sanciones, fallos o rendición de cuentas.
+    palabras: [investigación, fiscalía, cargos, sanción, formalización, condena, fallo, sumario, querella]
   - id: humano
     nombre: Interés humano
     definicion: Historias de personas o animales concretos afectados.

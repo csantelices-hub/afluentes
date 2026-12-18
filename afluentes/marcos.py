@@ -126,7 +126,81 @@ def _cliente():
         return None
 
 
-def fusionar(narrativas: list[dict], maximo: int = 30) -> list[dict]:
+def _juntar(partes: list[dict]) -> dict:
+    """Une grupos que son la misma narrativa: queda el nombre del más grande y todas las publicaciones, sin repetir."""
+    partes = sorted(partes, key=lambda n: -len({a["fuente"] for a in n["articulos"]}))
+    base = dict(partes[0])
+    for clave in ("articulos", "articulos_previos"):
+        vistos, lista = set(), []
+        for p in partes:
+            for a in p.get(clave, []):
+                k = a.get("enlace") or (a["fuente"], a["titulo"])
+                if k not in vistos:
+                    vistos.add(k)
+                    lista.append(a)
+        base[clave] = lista
+    if len({id(p.get("_vec")) for p in partes}) > 1:  # temas distintos: vocabulario propio
+        from . import narrativas as _narr
+        _narr.revectorizar(base)
+    return base
+
+
+def unir_repetidas(narrativas: list[dict]) -> list[dict]:
+    """Después de nombrarlas: une narrativas que son el mismo hecho y quedaron separadas.
+
+    Las narrativas se buscan dentro de cada tema, y una misma noticia puede caer en dos temas (la renuncia de un
+    ministro, en «Gobierno» y en «Trabajo»): quedaban dos narrativas con el mismo nombre y se contaban dos veces.
+    Primero se unen las que tienen igual término de búsqueda o igual nombre; después la IA revisa nombres y resúmenes."""
+    n = len(narrativas)
+    if n < 2:
+        return narrativas
+    padre = list(range(n))
+
+    def raiz(i):
+        while padre[i] != i:
+            padre[i] = padre[padre[i]]
+            i = padre[i]
+        return i
+
+    def unir(i, j):
+        padre[raiz(i)] = raiz(j)
+
+    for campo in ("busqueda", "nombre"):
+        visto = {}
+        for i, x in enumerate(narrativas):
+            k = normalizar(x.get(campo) or "").strip()
+            if k:
+                if k in visto:
+                    unir(i, visto[k])
+                else:
+                    visto[k] = i
+    cliente = _cliente()
+    if cliente:
+        lista = "\n".join(f"{i}: {x.get('nombre', '')} — {x.get('resumen', '')}" for i, x in enumerate(narrativas))
+        prompt = ("Cada línea es una narrativa de la semana en medios y redes chilenas (número: nombre — resumen). "
+                  "Algunas pueden ser el mismo hecho contado dos veces. Responde solo con JSON: una lista de listas con "
+                  "los números que son el mismo hecho concreto, por ejemplo [[0, 4]]. Une solo si es el mismo hecho o "
+                  "debate (la misma renuncia, el mismo cambio de gabinete, el mismo proyecto); no unas por compartir área "
+                  "o protagonista (dos decisiones distintas del Banco Central no se unen). Si no hay ninguna, responde [].\n\n" + lista)
+        try:
+            texto = preguntar_claude("fusion", prompt, 400, cliente)
+            for u in json.loads(texto[texto.find("["): texto.rfind("]") + 1]) or []:
+                idx = [i for i in u if isinstance(i, int) and 0 <= i < n]
+                for i in idx[1:]:
+                    unir(i, idx[0])
+        except Exception as exc:
+            log.warning("Claude no pudo revisar narrativas repetidas: %s", exc)
+    grupos = {}
+    for i in range(n):
+        grupos.setdefault(raiz(i), []).append(narrativas[i])
+    salida = [g[0] if len(g) == 1 else _juntar(g) for g in grupos.values()]
+    unidas = n - len(salida)
+    if unidas:
+        log.info("Narrativas repetidas unidas: %s", unidas)
+    return salida
+
+
+def fusionar(narrativas: list[dict], maximo: int = 60) -> list[dict]:
     """Con IA, junta grupos que son el mismo tema. Sin clave, los deja como están."""
     cliente = _cliente()
     if not cliente or len(narrativas) < 2:
@@ -139,7 +213,7 @@ def fusionar(narrativas: list[dict], maximo: int = 30) -> list[dict]:
               "compartir área (dos noticias distintas de fútbol no se unen). No incluyas grupos que quedan solos ni "
               "expliques nada.\n\n" + lista)
     try:
-        texto = preguntar_claude("fusion", prompt, 1000, cliente)
+        texto = preguntar_claude("fusion", prompt, 1500, cliente)
         uniones = json.loads(texto[texto.find("["): texto.rfind("]") + 1])
     except Exception as exc:
         log.warning("Claude no pudo juntar grupos: %s", exc)
@@ -150,14 +224,7 @@ def fusionar(narrativas: list[dict], maximo: int = 30) -> list[dict]:
         if len(idx) < 2:
             continue
         usados.update(idx)
-        partes = sorted((cand[i] for i in idx), key=lambda n: -len(n["articulos"]))
-        base = dict(partes[0])
-        base["articulos"] = [a for p in partes for a in p["articulos"]]
-        base["articulos_previos"] = [a for p in partes for a in p.get("articulos_previos", [])]
-        if len({id(p.get("_vec")) for p in partes}) > 1:  # temas distintos: vocabulario propio
-            from . import narrativas as _narr
-            _narr.revectorizar(base)
-        salida.append(base)
+        salida.append(_juntar([cand[i] for i in idx]))
     salida += [n for i, n in enumerate(cand) if i not in usados] + narrativas[maximo:]
     salida.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
     return salida

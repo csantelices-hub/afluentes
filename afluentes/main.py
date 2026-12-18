@@ -40,7 +40,7 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     candidatas = narrativas.candidatas(todas, cfg["max_narrativas"] + cfg.get("narrativas_extra", 8),
                                        cfg.get("narrativas_tope_tema"), cfg.get("narrativas_tope", 3))
     uso = marcos.clasificar(candidatas)
-    top = [n for n in candidatas if not n.get("descartar")]
+    top = marcos.unir_repetidas([n for n in candidatas if not n.get("descartar")])
     # La comparación con la semana anterior se hace con los grupos ya limpios (antes se hacía con los grupos crudos).
     narrativas.semana_anterior(top, previos)
     top.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
