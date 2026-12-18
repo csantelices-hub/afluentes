@@ -580,7 +580,7 @@ nichos:
       - {nombre: Javier Macaya, dominio: javiermacaya.cl, rss: 'https://javiermacaya.cl/feed/', instagram: javier.macaya, youtube: '@javier.macaya', postura: derecha}
       - {nombre: Diego Schalper, instagram: diego_schalper, postura: derecha}
       - {nombre: Felipe Kast, instagram: felipekast, postura: derecha}
-      - {nombre: Johannes Kaiser, instagram: joukaiser, postura: derecha}
+      - {nombre: Johannes Kaiser, instagram: joukaiser, youtube: UC2tdSec2KF32KGz6E9YWRQA, postura: derecha}
       - {nombre: Rodolfo Carter, instagram: rodolfocarterfernandez, postura: derecha}
       - {nombre: Evelyn Matthei, instagram: evelynmatthei, postura: derecha}
       - {nombre: Arturo Squella, instagram: arturosquella, postura: derecha}
@@ -613,6 +613,9 @@ nichos:
       - {nombre: Guillermo Ramírez, instagram: guillermoramirezdiez, postura: derecha}
       - {nombre: Felipe Alessandri, instagram: felipealessandri, postura: derecha}
       - {nombre: Cristián Monckeberg, instagram: cristianmonckeberg, postura: derecha}
+      - {nombre: Pivotes, dominio: pivotes.cl, instagram: pivotes_cl, youtube: UCR8UKxkbkqn4NQiGgzRz52w, postura: derecha}
+      - {nombre: Fundación Nueva Mente, instagram: fnuevamente, postura: derecha}
+      - {nombre: Gonzalo de la Carrera, instagram: gonzalodelacarrera, postura: derecha}
 
   izquierda:
     nombre: Izquierda digital
