@@ -1,0 +1,273 @@
+{
+ "fecha": "2026-12-18",
+ "dias": 30,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 14,
+  "motores": {
+   "yahoo": {
+    "ok": 0,
+    "vacio": 4,
+    "bloqueado": true
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "bing": {
+    "ok": 9,
+    "vacio": 1,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 2,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "f1",
+   "nicho": "derecha",
+   "nombre": "Javier Olivares historiador",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "javierolivareshistoriador",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "f4",
+   "nicho": "derecha",
+   "nombre": "Gloria Naveillán diputada",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "gnaveillan",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "f5",
+   "nicho": "derecha",
+   "nombre": "Cristián Labbé diputado",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cristianlabbe",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "f2",
+   "nicho": "derecha",
+   "nombre": "Javier Olivares",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q137042877",
+     "label": "Javier Olivares",
+     "desc": "periodista chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "javierolivaresm",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "youtube": {
+    "ref": "@javierolivares",
+    "cid": "UCkPZWkqfa607ItSWQIyDWYQ",
+    "titulo": "Javier Olivares",
+    "ultima": null
+   },
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "f10",
+   "nicho": "derecha",
+   "nombre": "Sin Filtros TV YouTube",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "f11",
+   "nicho": "derecha",
+   "nombre": "Próceres Prime",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "f7",
+   "nicho": "derecha",
+   "nombre": "Chileno Furioso",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "chilenofurioso",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "f6",
+   "nicho": "derecha",
+   "nombre": "Cristián Araya diputado",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cristianarayalerdo",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    },
+    {
+     "handle": "cristianarayal",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "f8",
+   "nicho": "derecha",
+   "nombre": "Movimiento Gremial UC",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "gremialismouc",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "f9",
+   "nicho": "derecha",
+   "nombre": "Juventud Republicana",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "juventudrepublicana",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "f3",
+   "nicho": "derecha",
+   "nombre": "Gloria Naveillán",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q104843076",
+     "label": "Gloria Naveillán",
+     "desc": "activista y política chilena"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "gloria.naveillan",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "diputadanaveillan",
+    "nombre": "Diputada Gloria Naveillan",
+    "seguidores": 4200,
+    "publicaciones": 212,
+    "ultima": "2022-10-25",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2022-10-25",
+   "activa": false
+  },
+  {
+   "id": "f12",
+   "nicho": "derecha",
+   "nombre": "Republicanos Senado",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "senadorespublicanos",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    },
+    {
+     "handle": "senadoresrepublicanos",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "republicanos10nosenado",
+    "nombre": "Republicanos no Senado",
+    "seguidores": 3620,
+    "publicaciones": 1082,
+    "ultima": "2026-12-14",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-14",
+   "activa": true
+  }
+ ]
+}
