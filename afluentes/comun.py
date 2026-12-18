@@ -292,8 +292,9 @@ def articulos_recientes(dias: int, hasta: dt.date | None = None) -> list[dict]:
             if claves & vistos:
                 continue
             vistos |= claves
-            if a["fuente"] in actual:
-                a["nicho"], a["secundario"] = actual[a["fuente"]]
+            if a["fuente"] not in actual:
+                continue  # fuente que se sacó de la configuración (o se reemplazó): sus publicaciones ya no cuentan
+            a["nicho"], a["secundario"] = actual[a["fuente"]]
             salida.append(a)
     return salida
 

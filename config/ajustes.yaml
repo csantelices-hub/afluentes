@@ -128,3 +128,6 @@ controles:
 # Cómo pesa cada fuente en la agenda: raiz = según la raíz cuadrada de lo que publica (un medio muy
 # prolífico no decide solo el resultado de su nicho); plano = cada publicación pesa 1.
 peso_fuente: raiz
+# Ninguna fuente pesa más que esta parte de su nicho en la agenda y la inclinación (con pocas fuentes, el tope
+# sube a 1 / fuentes del nicho).
+tope_fuente: 0.15

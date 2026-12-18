@@ -196,7 +196,7 @@ nichos:
       - {nombre: Pato Pimienta, instagram: patopimienta}
       - {nombre: Ignacio Socías, instagram: elsocias}
       - {nombre: Jorge Alís, instagram: jorgealis}
-      - {nombre: La Cofradía (stream), instagram: lacofradiastream, youtube: '@lacofradiastream1', postura: derecha}
+      - {nombre: La Cofradía (stream), youtube: '@lacofradiastream1', secundario: derecha, postura: derecha}
       - {nombre: Ítalo Omegna, instagram: italo.omegna, postura: derecha}
 
   finanzas:
@@ -569,7 +569,7 @@ nichos:
       - {nombre: Horizontal, dominio: horizontalchile.cl, instagram: horizontal_chile, youtube: UCbch51fn9Ho1KLjVYPd6d0g, postura: derecha}
       - {nombre: Instituto Res Pública, dominio: respublica.cl, postura: derecha}
       - {nombre: Observatorio Judicial, dominio: observatoriojudicial.org, postura: derecha}
-      - {nombre: Radio Agricultura, dominio: radioagricultura.cl, instagram: radioagricultura, postura: derecha}
+      - {nombre: Radio Agricultura (Espacio Libre), dominio: radioagricultura.cl/espacio-libre, postura: derecha}
       - {nombre: Fundación Piensa, dominio: fundacionpiensa.cl, instagram: fundacionpiensa, region: Valparaíso, postura: derecha}
       - {nombre: Multigremial de La Araucanía, dominio: multigremialaraucania.cl, rss: 'https://multigremialaraucania.cl/feed/', instagram: multigremial_araucania, region: La Araucanía, postura: derecha}
       - {nombre: IdeaPaís, dominio: ideapais.cl, instagram: ideapais, postura: derecha}

@@ -172,16 +172,51 @@ def _factor_fuente(arts: list[dict]) -> dict[int, float]:
     return {id(a): n[a["fuente"]] ** -0.5 for a in arts}
 
 
+def _escala_tope(aporte: dict, tope: float) -> dict:
+    """Para cada (nicho, fuente), cuánto se achica su aporte para que ninguna fuente pese más que `tope` de su
+    nicho. Si el nicho tiene pocas fuentes, el tope sube a 1/fuentes (con 4 fuentes, nadie puede bajar de 25 %).
+    Se repite porque al achicar una fuente baja el total y otra puede pasar el tope."""
+    por_nicho = defaultdict(dict)
+    for (nicho, fuente), w in aporte.items():
+        por_nicho[nicho][fuente] = w
+    escala = {}
+    for nicho, ws in por_nicho.items():
+        t = max(tope, 1 / len(ws))
+        actual = dict(ws)
+        for _ in range(20):
+            total = sum(actual.values())
+            sobre = {f for f, w in actual.items() if w > t * total * 1.0001}
+            if not sobre:
+                break
+            resto = sum(w for f, w in actual.items() if f not in sobre)
+            # cada fuente sobre el tope queda en t * total_nuevo, con total_nuevo = resto / (1 - t * len(sobre))
+            nuevo = t * resto / max(1e-9, 1 - t * len(sobre))
+            for f in sobre:
+                actual[f] = nuevo
+        for f, w in ws.items():
+            escala[(nicho, f)] = actual[f] / w if w else 1.0
+    return escala
+
+
 def _pesos(arts: list[dict], sin_fuente: str | None = None) -> tuple[dict, dict]:
-    """(peso por nicho y tema, total por nicho). Una fuente con nicho secundario suma la mitad a ese nicho."""
+    """(peso por nicho y tema, total por nicho). Una fuente con nicho secundario suma la mitad a ese nicho.
+    Ninguna fuente pesa más que `tope_fuente` (ajustes) de su nicho."""
     arts = [a for a in arts if a["fuente"] != sin_fuente] if sin_fuente else arts
     factor = _factor_fuente(arts)
+    aporte = Counter()
+    for a in arts:
+        for nicho, w in ((a["nicho"], 1.0), (a.get("secundario"), 0.5)):
+            if nicho:
+                aporte[(nicho, a["fuente"])] += w * factor[id(a)]
+    tope = ajustes().get("tope_fuente")
+    escala = _escala_tope(aporte, tope) if tope else {}
     cuenta, total = defaultdict(Counter), Counter()
     for a in arts:
         for nicho, w in ((a["nicho"], 1.0), (a.get("secundario"), 0.5)):
             if nicho:
-                cuenta[nicho][a.get("tema", OTROS)] += w * factor[id(a)]
-                total[nicho] += w * factor[id(a)]
+                p = w * factor[id(a)] * escala.get((nicho, a["fuente"]), 1.0)
+                cuenta[nicho][a.get("tema", OTROS)] += p
+                total[nicho] += p
     return cuenta, total
 
 
