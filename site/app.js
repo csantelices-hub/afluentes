@@ -113,12 +113,14 @@
   }
 
   // Posición en la matriz: los umbrales quedan justo en la mitad de cada eje.
-  // Escalas de la matriz: X lineal (nichos alcanzados, de 0 al total); Y logarítmica (veces lo habitual en
-  // búsquedas, de ×1 al máximo). Sin dato de búsquedas no es cero: va en una franja aparte, abajo.
+  // Escalas de la matriz: X lineal (nichos alcanzados, de 0 al total); Y logarítmica (búsquedas en veces la
+  // referencia «horóscopo», del mínimo que se muestra al máximo). Sin dato de búsquedas no es cero: va en una franja aparte, abajo.
   function totNichos() { return Object.keys(S.datos.nichos_info).length; }
   function posX(n) { return Math.max(3, Math.min(97, (100 * (n || 0)) / totNichos())); }
   function maxB() { return S.datos.ajustes.trasciende.max_busquedas || 20; }
-  function fracY(b) { return Math.log(Math.max(1, Math.min(b, maxB()))) / Math.log(maxB()); }
+  function minB() { return S.datos.ajustes.trasciende.min_volumen || 0.1; }
+  function fracY(b) { return Math.log(Math.max(minB(), Math.min(b, maxB())) / minB()) / Math.log(maxB() / minB()); }
+  function fmtB(b) { return "×" + String(b).replace(".", ","); }
   function posY(b) { return 100 - Math.max(4, Math.min(96, 100 * fracY(b))); }
 
   function pintarMatriz() {
@@ -149,10 +151,10 @@
     const corteX = Math.round((100 * mN) / tot), corteY = Math.round(100 - 100 * fracY(mB));
     const ticksX = [0, mN, Math.round(tot / 2) > mN ? Math.round(tot / 2) : null, tot].filter((v) => v != null)
       .map((v) => `<span style="left:${(100 * v) / tot}%">${v}</span>`).join("");
-    const ticksY = [1, mB, 10, maxB()].filter((v, i, a) => v <= maxB() && a.indexOf(v) === i)
-      .map((v) => `<span class="tick-y" aria-hidden="true" style="top:${posY(v)}%">×${v}</span>`).join("");
+    const ticksY = [minB(), mB, 10, maxB()].filter((v, i, a) => v <= maxB() && a.indexOf(v) === i)
+      .map((v) => `<span class="tick-y" aria-hidden="true" style="top:${posY(v)}%">${fmtB(v)}</span>`).join("");
     $("matriz").innerHTML = `
-      <div class="fila"><h2>¿Qué trascendió esta semana?${tip("Cada punto es una narrativa. A la derecha, cruza más nichos; arriba, se busca más en Google. El tamaño es la cantidad de fuentes y la línea punteada muestra dónde estaba la semana anterior. Los ejes tienen números: abajo, nichos alcanzados; a la izquierda, veces lo habitual en búsquedas.")}</h2><span class="small muted">Elige una narrativa para ver su detalle</span></div>
+      <div class="fila"><h2>¿Qué trascendió esta semana?${tip("Cada punto es una narrativa. A la derecha, cruza más nichos; arriba, se busca más en Google. El tamaño es la cantidad de fuentes y la línea punteada muestra dónde estaba la semana anterior. Los ejes tienen números: abajo, nichos alcanzados; a la izquierda, búsquedas en veces lo que se busca «horóscopo» un día normal.")}</h2><span class="small muted">Elige una narrativa para ver su detalle</span></div>
       ${rev("trascendio") ? '<p class="xs muted" style="margin:0">En revisión: la altura (búsquedas en Google) todavía tiene errores conocidos. El cruce entre nichos sí se puede leer; no uses todavía el cuadrante «Trascendió» para sacar conclusiones.</p>' : ""}
       ${narr.length ? `<div class="m-desk" style="display:flex;flex-direction:column;gap:8px"><div class="matriz"><div class="eje-y">Se busca en Google →</div><div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:8px">
         <div class="plano" style="grid-template-columns:${corteX}% minmax(0,1fr);grid-template-rows:minmax(0,1fr) ${100 - corteY}%"><div class="cuad">${CUAD.busca}</div><div class="cuad tr">${CUAD.trascendio}</div><div class="cuad bl">${CUAD.burbuja}</div><div class="cuad br">${CUAD.conversa}</div>
@@ -174,7 +176,7 @@
       return `<tr class="${n.id === S.sel ? "sel" : ""}">
         <td><button type="button" class="linknar" data-id="${esc(n.id)}" aria-pressed="${n.id === S.sel}">${esc(n.nombre)}</button></td>
         <td><details><summary>${n.n_nichos} de ${tot}</summary><ul>${n.nichos.length ? n.nichos.map((x) => `<li>${esc(nNicho(x))}</li>`).join("") : "<li>Ninguno con 2 fuentes o más</li>"}</ul></details></td>
-        <td>${b == null ? `<span class="muted">${!reg && n.sin_volumen ? "pocas búsquedas" : "sin dato"}</span>` : reg ? b : "×" + String(b).replace(".", ",") + (b >= (S.datos.ajustes.trasciende.max_busquedas || 1e9) ? " o más" : "")}${!reg && n.busquedas_viejas ? ' <span class="xs muted">(dato anterior)</span>' : ""}</td>
+        <td>${b == null ? `<span class="muted">${!reg && n.sin_volumen ? "pocas búsquedas" : "sin dato"}</span>` : reg ? b : fmtB(b) + (b >= (S.datos.ajustes.trasciende.max_busquedas || 1e9) ? " o más" : "") + (n.busquedas_nuevo ? ' <span class="xs muted">(nuevo)</span>' : "")}${!reg && n.busquedas_viejas ? ' <span class="xs muted">(dato anterior)</span>' : ""}</td>
         <td>${num(n.intensidad)}${n.interacciones ? `<br><span class="xs muted">${num(n.interacciones)} interacciones IG</span>` : ""}${n.vistas ? `<br><span class="xs muted">${num(n.vistas)} vistas YouTube</span>` : ""}</td>
         <td>${esc(nMarco(n.marco))}</td>
         <td><span class="conf-${esc(n.confianza)}">${esc(n.confianza)}</span> <span class="muted">· ${n.fuentes} fuentes</span></td>
@@ -185,7 +187,7 @@
       <div class="tabla"><table><thead><tr>
         <th>Narrativa</th>
         <th>Nichos${tip("En cuántos nichos apareció la narrativa, contando solo los nichos donde la mencionan al menos 2 fuentes distintas de su canasta.")}</th>
-        <th>${reg ? "Búsquedas en " + esc(reg) + tip("Índice de Google Trends por región, de 0 a 100: 100 es la región donde el tema pesó más dentro de lo que se busca allí.") + '<br><span class="sub">peso en la región</span>' : "Búsquedas" + tip("Cuántas veces el día de más búsquedas en Google Chile de la última semana supera el nivel habitual del término (mediana de las 8 semanas anteriores). «Pocas búsquedas»: Google no tiene volumen suficiente para el término.") + '<br><span class="sub">pico vs. lo habitual</span>'}</th>
+        <th>${reg ? "Búsquedas en " + esc(reg) + tip("Índice de Google Trends por región, de 0 a 100: 100 es la región donde el tema pesó más dentro de lo que se busca allí.") + '<br><span class="sub">peso en la región</span>' : "Búsquedas" + tip("El día de más búsquedas en Google Chile de la última semana, en veces lo que se busca «horóscopo» un día normal: ×1 es lo mismo, ×5 es cinco veces más. «Nuevo»: antes casi no se buscaba. «Pocas búsquedas»: menos de un décimo de la referencia.") + '<br><span class="sub">veces «horóscopo»</span>'}</th>
         <th>Intensidad${tip("Cuántas publicaciones (titulares, videos y posts) hablaron de la narrativa en la semana, y la suma de \"me gusta\" y comentarios en los posts de Instagram de las canastas. Desde la Fase 2 se suma X.")}<br><span class="sub">publicaciones</span></th>
         <th>Marco principal${tip("La forma en que más se contó la narrativa: economía, salud, identidad local, seguridad, interés humano, humor o soluciones.")}</th>
         <th>Confianza${tip("Cuántas fuentes distintas mencionaron la narrativa. Alta: " + S.datos.ajustes.confianza.alta + " o más. Media: " + S.datos.ajustes.confianza.media + " a " + (S.datos.ajustes.confianza.alta - 1) + ". Baja: menos, mirar con cautela.")}</th>

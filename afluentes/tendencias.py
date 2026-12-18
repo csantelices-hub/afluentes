@@ -72,34 +72,41 @@ def resumen_serie(serie: list[tuple[str, int]]) -> dict:
 
 def pico_serie(serie: list[tuple[str, int]], tope: float = 20, ancla: list[tuple[str, int]] | None = None,
                min_volumen: float = 0.1, piso: float = 0.05) -> dict:
-    """Cuántas veces el pico de los últimos 7 días supera el nivel habitual del término (mediana de las 8 semanas
-    anteriores), y lo mismo una semana antes.
+    """Cuánto se buscó el término en su día de más búsquedas de los últimos 7 días, medido en «veces lo que se busca
+    el término de referencia» (`ancla`, consultado junto a él en la misma escala), y lo mismo una semana antes.
 
-    Google Trends entrega índices de 0 a 100 relativos a cada consulta, sin volumen real. Por eso cada término se
-    consulta junto a un término de referencia estable (`ancla`, en la misma escala):
-    - si el pico de la semana no llega a `min_volumen` veces el nivel normal de la referencia, son pocas búsquedas
-      y no se calcula (antes, un término sin búsquedas previas daba ×20 con cualquier ruido);
-    - el nivel habitual nunca se toma menor que `piso` veces la referencia: «de nada a algo» no es un alza infinita.
-    Sin referencia (datos antiguos) se usa un piso fijo de 10 en la escala del término."""
+    Antes se comparaba el pico con el nivel habitual del propio término. Pero casi todas las narrativas son hechos
+    nuevos, sin búsquedas previas: su nivel habitual es cero y cualquier pico daba el máximo (×20), así que no se
+    podían comparar entre sí. Medir contra la referencia sí ordena: ×1 = se buscó tanto como «horóscopo» un día normal.
+    - Si el pico no llega a `min_volumen` veces la referencia, son pocas búsquedas y no se calcula.
+    - `nuevo`: el término casi no se buscaba antes (nivel habitual bajo `piso` veces la referencia).
+    - `alza`: cuántas veces supera su propio nivel habitual, solo para términos que ya se buscaban.
+    - La referencia es el promedio de todos sus días (no la mediana): cuando el término es muy buscado, Google la
+      comprime a valores chicos y el promedio pierde menos precisión que un solo valor redondeado.
+    Sin referencia (datos antiguos) no se calcula: no hay cómo ponerlo en la misma escala."""
     vals = [v for _, v in serie]
-    ref_vals = sorted(v for _, v in (ancla or []) if v > 0)
-    ref = ref_vals[len(ref_vals) // 2] if ref_vals else None
+    ref_vals = [v for _, v in (ancla or [])]
+    ref = sum(ref_vals) / len(ref_vals) if ref_vals and sum(ref_vals) > 0 else None
 
-    def veces(fin: int):
-        semana, antes = vals[fin - 7: fin], vals[max(0, fin - 63): fin - 7]
-        if len(semana) < 7 or len(antes) < 14:
-            return None
+    def medir(fin: int) -> dict:
+        semana, antes = vals[max(0, fin - 7): fin], vals[max(0, fin - 63): max(0, fin - 7)]
+        vacio = {"volumen": None, "nuevo": False, "alza": None}
+        if ref is None or len(semana) < 7 or len(antes) < 14:
+            return vacio
         pico = max(semana)
-        if pico == 0 or (ref is not None and pico < min_volumen * ref):
-            return None
+        if pico == 0 or pico < min_volumen * ref:
+            return vacio
         habitual = sorted(antes)[len(antes) // 2]
-        minimo = max(1.0, piso * ref) if ref is not None else 10.0
-        return round(min(tope, pico / max(habitual, minimo)), 1)
+        nuevo = habitual < piso * ref
+        return {"volumen": round(min(tope, pico / ref), 1 if pico / ref >= 1 else 2), "nuevo": nuevo,
+                "alza": None if nuevo else round(min(tope, pico / habitual), 1)}
 
     n = len(vals)
+    ahora, antes = medir(n), medir(n - 7)
     ultimo = max(vals[-7:] or [0])
-    sin_volumen = bool(vals) and (ultimo == 0 or (ref is not None and ultimo < min_volumen * ref))
-    return {"indice": veces(n), "anterior": veces(n - 7), "sin_volumen": sin_volumen, "con_referencia": ref is not None}
+    sin_volumen = bool(vals) and ref is not None and (ultimo == 0 or ultimo < min_volumen * ref)
+    return {"indice": ahora["volumen"], "anterior": antes["volumen"], "nuevo": ahora["nuevo"], "alza": ahora["alza"],
+            "sin_volumen": sin_volumen, "con_referencia": ref is not None}
 
 
 def semanal(serie: list[tuple[str, int]], semanas: int = 8) -> list[int]:

@@ -65,19 +65,23 @@ def test_depurar_saca_fuera():
 
 def test_pico_serie():
     from afluentes.tendencias import pico_serie
+    # El pico se mide en veces la referencia: 9 frente a 20 = 0,45 «horóscopos»
     serie = [("d", 1)] * 60 + [("d", 0)] * 3 + [("d", 9), ("d", 4), ("d", 2), ("d", 1)]
-    ancla = [("d", 20)] * 67
-    r = pico_serie(serie, ancla=ancla)
-    assert r["indice"] == 9.0 and r["anterior"] is None  # la semana anterior tenía pocas búsquedas
+    r = pico_serie(serie, ancla=[("d", 20)] * 67)
+    assert r["indice"] == 0.45 and r["anterior"] is None  # la semana anterior tenía pocas búsquedas
+    assert r["nuevo"] is False and r["alza"] == 9.0         # ya se buscaba: su alza sobre lo habitual
     assert pico_serie([("d", 0)] * 70)["indice"] is None
-    # Pocas búsquedas frente a la referencia: no se calcula (antes daba ×20 con ruido)
+    # Pocas búsquedas frente a la referencia: no se calcula
     ruido = [("d", 0)] * 63 + [("d", 5), ("d", 0), ("d", 0), ("d", 0)]
     assert pico_serie(ruido, ancla=[("d", 100)] * 67)["indice"] is None
-    # De nada a algo: el nivel habitual mínimo es el 5 % de la referencia
+    # Hecho nuevo, sin búsquedas antes: ya no da siempre el máximo; se compara con la referencia y se marca nuevo
     nuevo = [("d", 0)] * 63 + [("d", 50), ("d", 30), ("d", 10), ("d", 5)]
-    assert pico_serie(nuevo, ancla=[("d", 100)] * 67)["indice"] == 10.0
-    # Sin referencia (datos antiguos): piso fijo de 10
-    assert pico_serie(serie)["indice"] == 0.9
+    r = pico_serie(nuevo, ancla=[("d", 100)] * 67)
+    assert r["indice"] == 0.5 and r["nuevo"] is True and r["alza"] is None
+    grande = [("d", 0)] * 63 + [("d", 100), ("d", 60), ("d", 20), ("d", 5)]
+    assert pico_serie(grande, ancla=[("d", 7)] * 67)["indice"] == 14.3   # dos hechos nuevos se pueden ordenar
+    # Sin referencia (datos antiguos): no se calcula, porque no hay escala común
+    assert pico_serie(serie)["indice"] is None
 
 
 def test_cifras_sin_respaldo():

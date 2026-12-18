@@ -220,7 +220,7 @@ def _datos_para_ia(datos: dict) -> dict:
             "titulares_ambientalismo": [e["titulo"] for e in (t.get("ejemplos") or {}).get("ambientalismo", [])],
         } for t in temas],
         "actores_semana": [{k: a.get(k) for k in ("nombre", "menciones", "cambio_pct", "lados")} for a in (datos.get("actores") or [])[:12]],
-        # busquedas = veces que el pico de búsquedas de la semana supera lo habitual (None: pocas búsquedas)
+        # busquedas = día de más búsquedas de la semana en veces la referencia «horóscopo» (None: pocas búsquedas)
         "narrativas": [{k: r.get(k) for k in ("nombre", "resumen", "nichos", "busquedas", "marco", "cuadrante", "tendencia", "nueva")}
                        for r in (datos.get("narrativas") or [])[:10]],
         "brechas": datos.get("brechas"), "avisos": [a["texto"] for a in datos.get("avisos") or []],
@@ -336,7 +336,7 @@ def _con_claude(datos: dict, corregir: list[str] | None = None) -> dict:
         "Reglas: describe lo que muestran los datos, sin opinar, recomendar ni tomar partido; no inventes cifras ni hechos "
         "que no estén en los datos; los porcentajes son la parte de lo publicado por cada nicho que trata de un tema "
         "(miden agenda, no posturas); la inclinación va de -1 (solo izquierda) a +1 (solo derecha); en las narrativas, "
-        "«busquedas» es cuántas veces el día de más búsquedas en Google de la semana superó lo habitual (vacío: pocas búsquedas). Para describir cómo "
+        "«busquedas» es cuánto se buscó en Google en su día de más búsquedas de la semana, en veces lo que se busca «horóscopo» un día normal (1 = lo mismo; vacío: pocas búsquedas). Para describir cómo "
         "cuenta cada lado un tema, básate en los titulares de ejemplo y en los actores que nombra, y dilo con cautela "
         "(son muestras). Nombra solo personas públicas que aparezcan en los datos. Frases cortas y claras. " + extra + "\n\n"
         f"DATOS:\n{json.dumps(_datos_para_ia(datos), ensure_ascii=False)}\n\n"

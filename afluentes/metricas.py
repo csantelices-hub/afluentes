@@ -3,7 +3,8 @@
 Reglas (ver config/ajustes.yaml):
 - Un nicho cuenta como alcanzado si al menos 2 fuentes distintas de su canasta
   mencionan la narrativa. Una fuente con nicho secundario suma 0,5 a ese nicho.
-- Trascendió = alcanza `min_nichos` nichos y el pico de búsquedas de la semana es al menos `min_busquedas` veces su nivel habitual.
+- Trascendió = alcanza `min_nichos` nichos y en su día de más búsquedas de la semana se buscó al menos `min_busquedas`
+  veces lo que se busca el término de referencia («horóscopo») un día normal.
 - Confianza según cuántas fuentes distintas la mencionan.
 - Intensidad: en la Fase 1 es la cobertura (cantidad de titulares). Desde la
   Fase 2 se suma la interacción observada en X.
@@ -170,7 +171,8 @@ def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=
             "nichos": reached, "n_nichos": len(reached),
             "nichos_mencion": sorted({a["nicho"] for a in arts}),
             "nichos_previos": len(reached_prev),
-            "busquedas": b, "busquedas_previas": b_prev, "sin_volumen": rs["sin_volumen"], "busquedas_viejas": bool((tr or {}).get("viejo")),
+            "busquedas": b, "busquedas_previas": b_prev, "busquedas_nuevo": rs["nuevo"], "busquedas_alza": rs["alza"],
+            "sin_volumen": rs["sin_volumen"], "busquedas_viejas": bool((tr or {}).get("viejo")),
             "intensidad": len(arts), "intensidad_previa": len(prev),
             "interacciones": sum(a.get("interacciones") or 0 for a in arts),
             "interacciones_previas": sum(a.get("interacciones") or 0 for a in prev),

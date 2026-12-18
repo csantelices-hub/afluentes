@@ -272,6 +272,11 @@ def con_fuente(items: list[dict], nid: str, f: dict, canal: str) -> list[dict]:
     return items
 
 
+def silencio_raro(promedio: float | None) -> bool:
+    """Que una fuente no traiga nada es raro solo si normalmente trae algo (1 o más por recolección)."""
+    return bool(promedio and promedio >= 1)
+
+
 def anotar_salud(salud: dict, f: dict, nid: str, canal: str, n: int | None, error: str | None = None) -> None:
     s = salud.setdefault(f["nombre"], {"nicho": nid, "canales": {}})
     s["nicho"] = nid
@@ -381,8 +386,11 @@ def recolectar(dias: int = 2) -> dict:
     for nid, f in fuentes:
         if f["nombre"] in resultados:
             items, via, error = resultados[f["nombre"]]
+            habitual = salud.get(f["nombre"], {}).get("canales", {}).get("web", {}).get("promedio")
             anotar_salud(salud, f, nid, "web", len(items), error)
-            if not items:
+            # Un día sin titulares solo es aviso si la fuente suele traer (promedio de 1 o más por día): muchas
+            # organizaciones salen en Google Noticias de vez en cuando y su silencio es lo normal, no una falla.
+            if error or (not items and silencio_raro(habitual)):
                 caidas.append({"fuente": f["nombre"], "nicho": nid, "canal": "web", "motivo": "error" if error else "sin titulares"})
             todo += con_fuente(items, nid, f, via)
 

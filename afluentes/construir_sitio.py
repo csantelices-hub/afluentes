@@ -18,7 +18,9 @@ def avisos(estado_fuentes: dict, estado_trends: dict, uso_marcos: dict, n_titula
     if caidas:
         regionales = sorted({c["fuente"] for c in caidas if c["nicho"] == "regiones"})
         n = len({c["fuente"] for c in caidas})
-        txt = f"{n} de {total_fuentes} fuentes no trajeron datos en algún canal en la última recolección (detalle en «Estado de las fuentes»)."
+        txt = (f"{n} de {total_fuentes} fuentes que suelen traer datos no trajeron nada en algún canal en la última "
+               "recolección, o su lectura falló (detalle en «Estado de las fuentes»). Las que publican poco y no "
+               "aparecieron ese día no cuentan: es lo normal para ellas.")
         if regionales:
             txt += " Entre ellas, medios regionales (" + ", ".join(regionales[:4]) + "): los resultados por región pueden estar subestimados."
         salida.append({"tipo": "fuentes", "texto": txt, "detalle": caidas})

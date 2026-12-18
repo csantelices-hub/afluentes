@@ -18,3 +18,9 @@ def test_actualiza_interacciones(tmp_path, monkeypatch):
     rm.guardar([_it(t, "https://y/1", canal="youtube", vistas=10)])
     assert rm.guardar([_it(t, "https://y/1", canal="youtube", vistas=500)]) == 0
     assert rm.leer_jsonl(tmp_path / "articulos" / "2026-12-15.jsonl")[0]["vistas"] == 500
+
+
+def test_silencio_raro():
+    from afluentes.recolectar_medios import silencio_raro
+    assert not silencio_raro(None) and not silencio_raro(0.0) and not silencio_raro(0.6)  # publica poco: normal
+    assert silencio_raro(1.0) and silencio_raro(115.8)                                   # suele traer: aviso
