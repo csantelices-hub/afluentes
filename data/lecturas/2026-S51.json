@@ -1,17 +1,17 @@
 {
  "puntos": [
-  "Deporte y espectáculos concentra el mayor peso de la agenda (28,4%) y sube 1,6 puntos, seguido de Economía y costo de vida (8,9%) y Gobierno y política (6,7%).",
-  "Medio ambiente y clima tiene un 53,3% de su cobertura en el nicho ambientalista, y la contaminación del Mapocho por Anglo American es la narrativa de mayor alcance con cinco nichos.",
-  "José Antonio Kast es el actor más mencionado de la semana (659 menciones, +73%), y su cambio de gabinete aparece en la lista de temas que no llegan a la derecha digital.",
-  "Varias narrativas nuevas de la semana, como la anulación del Parque Nacional Desierto Florido y la red criminal ligada a Fadechi, aparecen en cuatro o más nichos.",
-  "Cuatro fuentes no trajeron datos en algún canal y una cayó más de 70 %, así que algunas lecturas deben tomarse con cautela."
+  "Medio ambiente y clima crece 0,6 puntos y es el tema donde más pesa el nicho ambientalista (55,8% de su agenda).",
+  "Gobierno y política concentra más atención en la derecha digital (31,2%) que en la izquierda (18,5%), con foco en los cambios de gabinete de Kast.",
+  "Deporte y espectáculos sigue siendo el tema de mayor peso total (28,4%), repartido casi parejo entre nichos.",
+  "Las narrativas dominantes de la semana son conflictos políticos y económicos: el IFE para cesantes, la renuncia de Tomás Rau y el cambio de gabinete.",
+  "Hay cuatro fuentes sin datos en algún canal y una con caída fuerte, por lo que algunas cifras pueden estar incompletas."
  ],
  "temas": [
   {
    "id": "deporte_espectaculos",
    "tema": "Deporte y espectáculos",
    "peso": 28.4,
-   "cambio": 1.6,
+   "cambio": 0.1,
    "inclinacion": null,
    "lado": "",
    "actor": "Municipalidades"
@@ -19,8 +19,8 @@
   {
    "id": "economia",
    "tema": "Economía y costo de vida",
-   "peso": 8.9,
-   "cambio": 0.6,
+   "peso": 9.1,
+   "cambio": 0.1,
    "inclinacion": null,
    "lado": "",
    "actor": "Banco Central"
@@ -28,55 +28,55 @@
   {
    "id": "gobierno_politica",
    "tema": "Gobierno y política",
-   "peso": 6.7,
-   "cambio": 0.9,
+   "peso": 7.3,
+   "cambio": 0.3,
    "inclinacion": null,
    "lado": "",
    "actor": "José Antonio Kast"
   },
   {
-   "id": "seguridad",
-   "tema": "Seguridad y delincuencia",
-   "peso": 6.6,
+   "id": "medio_ambiente",
+   "tema": "Medio ambiente y clima",
+   "peso": 6.4,
    "cambio": 0.6,
    "inclinacion": null,
    "lado": "",
-   "actor": "Carabineros"
+   "actor": "Anglo American"
   },
   {
-   "id": "medio_ambiente",
-   "tema": "Medio ambiente y clima",
-   "peso": 6.5,
-   "cambio": 0.5,
+   "id": "seguridad",
+   "tema": "Seguridad y delincuencia",
+   "peso": 6.3,
+   "cambio": -0.9,
    "inclinacion": null,
    "lado": "",
-   "actor": "Anglo American"
+   "actor": "Carabineros"
   }
  ],
  "analisis": [
   {
    "titulo": "Los temas de la semana",
-   "texto": "Deporte y espectáculos encabeza la agenda con 28,4% de la cobertura publicada, con un alza de 1,6 puntos. Le siguen Economía y costo de vida (8,9%), Gobierno y política (6,7%) y Seguridad y delincuencia (6,6%). Medio ambiente y clima llega a 6,5%, con un aumento de 0,5 puntos. Las narrativas con más presencia son la contaminación del Mapocho por Anglo American, la renuncia de Tomás Rau al Ministerio del Trabajo y la anulación del Parque Nacional Desierto Florido."
+   "texto": "La semana se concentra en deporte y espectáculos (28,4% del peso total), seguido por economía y costo de vida (9,1%) y gobierno y política (7,3%). Medio ambiente y clima sube 0,6 puntos, mientras que seguridad baja 0,9. Las narrativas nuevas más visibles son el debate sobre el IFE para cesantes, la renuncia de Tomás Rau al Ministerio del Trabajo, el tornado EF0 en Puerto Montt, el operativo contra una organización vinculada a Fadechi y la anulación del juicio del caso SQM."
   },
   {
    "titulo": "Quién los empuja",
-   "texto": "Los actores más nombrados son José Antonio Kast, el Gobierno / La Moneda y el Senado. Kast tiene 659 menciones, con 97 en el nicho de izquierda digital y 38 en el de derecha digital. El Gobierno aparece con 593 menciones, mayoritariamente en izquierda digital (115). Anglo American, con 250 menciones y un alza de 229%, se concentra en izquierda digital (44) y en ambientalismo (11). Carabineros, la Cámara de Diputados y las municipalidades completan la lista de actores frecuentes."
+   "texto": "Los actores más mencionados son José Antonio Kast (723 menciones, con un alza de 74%), el Gobierno / La Moneda (622) y el Senado (321, con un alza de 253%). Anglo American aparece con 253 menciones, sobre todo desde la izquierda digital (44) y el ambientalismo (11). En el ámbito económico destacan el Banco Central y el Ministerio de Hacienda, y en trabajo, el Ministerio del Trabajo, que crece con fuerza en la semana."
   },
   {
    "titulo": "Cómo lo cuenta cada lado",
-   "texto": "Según los titulares de muestra, la derecha digital cubre el tema de Economía con referencias a la CPC y al Banco Central, y el de Gobierno con el cambio de gabinete y figuras como Diego Schalper. En Seguridad destacan los titulares sobre el estado de excepción en La Araucanía. La izquierda digital pone el foco en la fiscalización de Carabineros, en los recortes ambientales y en las críticas a la gestión de Hacienda por la renuncia de Rau. Estas son solo muestras de titulares y no permiten generalizar el encuadre de cada nicho."
+   "texto": "En la derecha digital aparecen titulares sobre el gabinete de Kast, la figura de Franco Parisi y temas como la permisología, con un tono de disputa interna en varios casos. En la izquierda digital predominan titulares sobre la renuncia de Rau, las cifras de desempleo, el balance ambiental y la contraloría sobre Carabineros, con foco en críticas al gobierno. Son muestras pequeñas y no permiten generalizar el tono de cada nicho."
   },
   {
    "titulo": "El ángulo ambiental",
-   "texto": "Medio ambiente y clima tiene 53,3% de su cobertura en el nicho ambientalista, y en ese nicho la agenda gira en torno a Anglo American, la SMA, comunidades y vecinos y tribunales ambientales. La contaminación del Mapocho aparece en cinco nichos, incluido el ambientalista. En el nicho de izquierda digital (11,5%) se publican balances sobre retrocesos regulatorios y recortes presupuestarios. La anulación del Parque Nacional Desierto Florido es una narrativa nueva que también aparece en ambientalismo."
+   "texto": "El ambientalismo concentra su agenda en medio ambiente y clima (55,8% de su publicación), con titulares sobre Anglo American, la SMA, el balance ambiental de Chile y el caso de Dominga. La izquierda digital también publica sobre estos temas (11,4%), mientras la derecha digital lo hace poco (1,2%), con titulares sobre derechos de agua y la relación entre inversión y medio ambiente."
   },
   {
    "titulo": "Qué mirar la próxima semana",
-   "texto": "Conviene seguir si la contaminación del Mapocho avanza hacia querellas de las municipalidades y si la anulación del Parque Nacional Desierto Florido tiene reacciones formales. También vale observar la evolución de las menciones a Kast tras el cambio de gabinete y el seguimiento de la investigación sobre el exministro Poduje."
+   "texto": "Conviene seguir la evolución del debate sobre el IFE para cesantes, la reacción al nuevo gabinete y la cobertura de Anglo American y la SMA. También vale observar si la tasa de interés y las proyecciones del Banco Central siguen ocupando espacio en finanzas y en la izquierda digital."
   },
   {
    "titulo": "Con cautela",
-   "texto": "Los porcentajes miden agenda, no posturas. Los titulares y actores por nicho son muestras y no representan el total de cada nicho. Cuatro fuentes no entregaron datos en algún canal y una cayó más de 70 %, por lo que algunas cifras pueden estar incompletas. La inclinación entre derecha e izquierda y la medida de búsquedas en Google están en revisión y no se usan en este informe."
+   "texto": "Los porcentajes miden la agenda de cada nicho, no sus posturas. Los titulares son ejemplos y no un muestreo completo. Cuatro fuentes no trajeron datos en algún canal y una cayó más de 70%, así que algunas cifras pueden estar subestimadas. Las mediciones de inclinación y de búsquedas en Google están en revisión y no se usan en esta minuta."
   }
  ],
  "por": "ia",

@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-18",
- "titulares": 887,
+ "titulares": 541,
  "fuentes_sin_datos": [
   {
    "fuente": "Radio Imagina",
@@ -31,16 +31,16 @@
   "Ladera Sur"
  ],
  "google": {
-  "consultadas": 323,
+  "consultadas": 324,
   "fallidas": 0,
   "caido": false
  },
  "instagram": {
-  "publicaciones": 122,
+  "publicaciones": 71,
   "cuentas_con_error": 0,
-  "consultas": 61,
-  "pendientes": 412,
+  "consultas": 13,
+  "pendientes": 460,
   "en_pausa": 17,
-  "parada": "Meta informa 86% del tope usado"
+  "parada": "Meta informa 87% del tope usado"
  }
 }

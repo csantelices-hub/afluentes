@@ -416,7 +416,7 @@
   "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
   "busqueda": "Tomás Rau",
   "marco": "conflicto",
-  "resumen": "El ministro del Trabajo, Tomás Rau, dejó su cargo tras la aceptación de su renuncia por parte del Presidente José Antonio Kast, en medio de diferencias con Hacienda.",
+  "resumen": "El ministro del Trabajo, Tomás Rau, dejó el cargo tras presentar su renuncia, que el Presidente José Antonio Kast aceptó, en medio de diferencias de criterio con Hacienda.",
   "por": "ia"
  },
  "econ-ffec6c8b0c25": {
@@ -476,10 +476,10 @@
   "por": "ia"
  },
  "prob-2f0ec896d9f4": {
-  "nombre": "Corte anula absoluciones en caso SQM",
+  "nombre": "Corte anula juicio del caso SQM",
   "busqueda": "caso SQM",
-  "marco": "seguridad",
-  "resumen": "La Corte de Apelaciones de Santiago anuló el juicio que había absuelto a Pablo Longueira, Marco Enríquez-Ominami y otros acusados en el caso SQM, y ordenó repetirlo.",
+  "marco": "responsabilidad",
+  "resumen": "La Corte de Apelaciones de Santiago anuló la sentencia absolutoria del caso SQM y ordenó repetir el juicio contra Pablo Longueira, Marco Enríquez-Ominami y otros acusados.",
   "por": "ia"
  },
  "medi-d343ccdf2a80": {
@@ -534,8 +534,8 @@
  "trab-8c99411621b3": {
   "nombre": "Debate sobre el IFE para cesantes",
   "busqueda": "IFE cesantes",
-  "marco": "economia",
-  "resumen": "El Senado rechazó o declaró inadmisible el IFE para cesantes aprobado por la Cámara, tras la objeción de constitucionalidad del ministro Quiroz, quien anunció que el Gobierno recurrirá al Tribunal Constitucional.",
+  "marco": "conflicto",
+  "resumen": "Disputa en el Congreso chileno sobre el proyecto de IFE para cesantes, con el ministro Quiroz oponiéndose y anunciando acudir al Tribunal Constitucional, mientras el Senado lo rechaza o declara inadmisible.",
   "por": "ia"
  },
  "gobi-568b739928a9": {
@@ -574,10 +574,10 @@
   "por": "ia"
  },
  "segu-4df5bd05ce42": {
-  "nombre": "Red criminal ligada a sindicato minero",
-  "busqueda": "sindicato minero",
+  "nombre": "Operativo policial contra organización vinculada a sindicato minero",
+  "busqueda": "Fadechi",
   "marco": "responsabilidad",
-  "resumen": "La Fiscalía y la PDI investigan a una red criminal vinculada al sindicato minero Fadechi, con operativos que dejaron más de 20 detenidos, ocho imputados con arresto domiciliario nocturno y incautaciones de armas, dinero y vehículos.",
+  "resumen": "La PDI y la Fiscalía realizaron un megaoperativo contra una presunta organización criminal vinculada al sindicato minero Fadechi, con más de 20 detenidos en Biobío y Coquimbo.",
   "por": "ia"
  },
  "segu-1773dfe27643": {
@@ -616,10 +616,45 @@
   "por": "ia"
  },
  "trab-fa690a67c8f9": {
-  "nombre": "IFE para cesantes en reajuste del sector público",
-  "busqueda": "IFE cesantes",
+  "nombre": "Tramitación del reajuste del sector público",
+  "busqueda": "reajuste sector público",
+  "marco": "economia",
+  "resumen": "El proyecto de reajuste del sector público avanza en el Congreso y genera debate sobre la inclusión de un IFE para personas cesantes, que finalmente fue rechazado en el Senado.",
+  "por": "ia"
+ },
+ "econ-1d55e99051a4": {
+  "nombre": "Proyecciones del Banco Central para 2026",
+  "busqueda": "IPoM Banco Central",
+  "marco": "economia",
+  "resumen": "El Banco Central proyecta una contracción de 0,5% del PIB en 2026, inflación cercana al 5% y posterga el retorno a la meta de 3% hasta 2028.",
+  "por": "ia"
+ },
+ "econ-7b4e664772b2": {
+  "nombre": "Banco Central sube tasa de interés a 4,75%",
+  "busqueda": "tasa interés",
+  "marco": "economia",
+  "resumen": "El Banco Central de Chile subió en 25 puntos base la Tasa de Política Monetaria, hasta 4,75%, en una decisión no unánime.",
+  "por": "ia"
+ },
+ "medi-5aadb1f0f237": {
+  "nombre": "Tornado EF0 afecta viviendas en Puerto Montt",
+  "busqueda": "tornado Puerto Montt",
+  "marco": "seguridad",
+  "resumen": "Un tornado EF0 con vientos de hasta 137 km/h dañó decenas de viviendas en Puerto Montt y dejó personas lesionadas.",
+  "por": "ia"
+ },
+ "gobi-acbf0cee6dc5": {
+  "nombre": "Cambio de gabinete de Kast",
+  "busqueda": "Ximena Rincón",
   "marco": "conflicto",
-  "resumen": "Durante la tramitación del reajuste del sector público, la Cámara aprobó indicaciones para crear un Ingreso Familiar de Emergencia para cesantes, pero el Senado las rechazó y eliminó.",
+  "resumen": "Ximena Rincón deja el Ministerio de Energía para asumir como ministra de Economía, Fomento y Turismo, en el marco del cuarto cambio de gabinete del Presidente José Antonio Kast.",
+  "por": "ia"
+ },
+ "segu-28a6134b634a": {
+  "nombre": "Búsqueda y hallazgo de carabinero en Machalí",
+  "busqueda": "Machalí carabinero",
+  "marco": "humano",
+  "resumen": "Un carabinero desaparecido tras ser arrastrado por la crecida de un río en Machalí fue encontrado sin vida durante la búsqueda.",
   "por": "ia"
  }
 }
