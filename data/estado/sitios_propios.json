@@ -871,7 +871,10 @@
  "cooperativa.cl": {},
  "soychile.cl/valparaiso": {},
  "soychile.cl/puerto-montt": {},
- "aitue.cl": {},
+ "aitue.cl": {
+  "feed": "https://www.aitue.cl/feed/",
+  "buscado": "2026-12-18"
+ },
  "fayerwayer.com": {},
  "iglesia.cl": {},
  "caritaschile.org": {},

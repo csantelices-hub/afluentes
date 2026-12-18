@@ -3,25 +3,28 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 3.2
+    "promedio": 3.6
    },
    "instagram": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 4,
+    "promedio": 3.6,
     "diagnostico": {
      "entregadas": 25,
-     "viejas": 21,
+     "viejas": 23,
      "sin_texto": 0,
-     "sin_media": false
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2026-11-12"
     }
    }
   }
@@ -30,32 +33,35 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-06",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.2
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 3,
+    "promedio": 2.6,
     "diagnostico": {
      "entregadas": 25,
-     "viejas": 22,
+     "viejas": 24,
      "sin_texto": 0,
-     "sin_media": false
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-16",
+     "mas_antigua": "2026-11-12"
     }
    }
   }
@@ -64,24 +70,27 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 12,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 11.2
+    "promedio": 11.4
    },
    "instagram": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
-    "promedio": 0,
+    "promedio": 0.0,
     "diagnostico": {
      "entregadas": 25,
      "viejas": 25,
      "sin_texto": 0,
-     "sin_media": false
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-03",
+     "mas_antigua": "2026-08-24"
     }
    }
   }
@@ -90,7 +99,7 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -102,25 +111,28 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 2.0
+    "promedio": 2.6
    },
    "instagram": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 2,
+    "promedio": 2.0,
     "diagnostico": {
      "entregadas": 25,
      "viejas": 23,
      "sin_texto": 0,
-     "sin_media": false
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2026-10-30"
     }
    }
   }
@@ -129,25 +141,28 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 14,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 12.4
+    "promedio": 11.1
    },
    "instagram": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 14,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 14,
+    "promedio": 12.6,
     "diagnostico": {
      "entregadas": 25,
-     "viejas": 11,
+     "viejas": 18,
      "sin_texto": 0,
-     "sin_media": false
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-12-09"
     }
    }
   }
@@ -156,25 +171,28 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 6.8
+    "promedio": 6.6
    },
    "instagram": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 12,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 12,
+    "promedio": 11.0,
     "diagnostico": {
      "entregadas": 25,
-     "viejas": 13,
+     "viejas": 18,
      "sin_texto": 0,
-     "sin_media": false
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-12-09"
     }
    }
   }
@@ -183,28 +201,28 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 9,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 8,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 9.0
+    "promedio": 8.8
    },
    "instagram": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 6,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 6,
+    "promedio": 5.8,
     "diagnostico": {
      "entregadas": 25,
-     "viejas": 19,
+     "viejas": 20,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-15",
-     "mas_reciente": "2026-12-16",
-     "mas_antigua": "2026-12-06"
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2026-12-07"
     }
    }
   }
@@ -213,36 +231,36 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 1,
-    "error": null,
-    "ultimo_dato": "2026-12-17",
-    "caida": false,
-    "promedio": 1.0
-   },
-   "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 1.2
+   },
+   "youtube": {
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 2.0
    },
    "instagram": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 1,
+    "promedio": 1.6,
     "diagnostico": {
      "entregadas": 25,
-     "viejas": 24,
+     "viejas": 21,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-15",
-     "mas_reciente": "2026-12-16",
-     "mas_antigua": "2026-11-09"
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-11-12"
     }
    }
   }
@@ -251,7 +269,7 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-14",
@@ -259,18 +277,18 @@
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 2,
+    "promedio": 1.8,
     "diagnostico": {
      "entregadas": 25,
-     "viejas": 23,
+     "viejas": 24,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-15",
+     "limite": "2026-12-16",
      "mas_reciente": "2026-12-17",
      "mas_antigua": "2026-11-04"
     }
@@ -281,27 +299,27 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 2,
+    "promedio": 2.2,
     "diagnostico": {
      "entregadas": 25,
-     "viejas": 23,
+     "viejas": 22,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-15",
-     "mas_reciente": "2026-12-16",
-     "mas_antigua": "2026-11-08"
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2026-11-11"
     }
    }
   }
@@ -310,25 +328,25 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-17",
     "caida": false,
-    "promedio": 1,
+    "promedio": 0.8,
     "diagnostico": {
      "entregadas": 25,
-     "viejas": 24,
+     "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-15",
+     "limite": "2026-12-16",
      "mas_reciente": "2026-12-15",
      "mas_antigua": "2026-11-15"
     }
@@ -339,32 +357,32 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-11",
     "caida": false,
-    "promedio": 0,
+    "promedio": 0.0,
     "diagnostico": {
      "entregadas": 25,
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-15",
+     "limite": "2026-12-16",
      "mas_reciente": "2026-12-09",
      "mas_antigua": "2026-01-29"
     }
@@ -519,7 +537,7 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -647,7 +665,7 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -677,10 +695,10 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.8
    },
@@ -706,7 +724,7 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -735,7 +753,7 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -875,14 +893,14 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -911,14 +929,14 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -947,15 +965,15 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-16",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.2
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -984,14 +1002,14 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -1020,7 +1038,7 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -1125,18 +1143,18 @@
   "nicho": "ambientalismo",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 2.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.0
    },
@@ -1163,12 +1181,12 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 137,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 121,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 112.7
+    "promedio": 114.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -1193,18 +1211,18 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 141,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 136,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 59.2
+    "promedio": 74.6
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 15.0
    },
@@ -1248,12 +1266,12 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 44,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 29.1
+    "promedio": 32.1
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -1278,12 +1296,12 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 33,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 28,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 69.5
+    "promedio": 61.2
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -1308,12 +1326,12 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 115,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 116,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 51.2
+    "promedio": 64.2
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -1338,18 +1356,18 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.4
+    "promedio": 0.9
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 12,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 12.0
    },
@@ -1793,7 +1811,7 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-08",
@@ -1915,18 +1933,18 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 98,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 99,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 98.8
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 15.0
    },
@@ -1976,18 +1994,18 @@
   "nicho": "medios",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 137,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 131,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 121.0
+    "promedio": 123.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.2
    },
@@ -2014,18 +2032,18 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 118,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 106,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 106.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 13,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 14,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 13.8
    },
@@ -2052,18 +2070,18 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 133,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 146,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 121.8
+    "promedio": 126.6
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 13,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 13.2
    },
@@ -2090,20 +2108,20 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 66,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 62,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 61.2
+    "promedio": 61.4
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 12,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 13.8
+    "promedio": 14.0
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -2128,12 +2146,12 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 103,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 121,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 104.6
+    "promedio": 107.9
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -2158,15 +2176,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 3.0
+    "promedio": 4.4
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -2195,12 +2213,12 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 44,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 42,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 44.0
+    "promedio": 43.6
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -2225,12 +2243,12 @@
   "nicho": "medios",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 18,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 22,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 21.2
+    "promedio": 21.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -2254,12 +2272,12 @@
   "nicho": "medios",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 122,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 111,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 110.0
+    "promedio": 110.2
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -2284,17 +2302,17 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.2
    },
@@ -2321,12 +2339,12 @@
   "nicho": "medios",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 148,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 145,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 146.4
+    "promedio": 146.1
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -2351,12 +2369,12 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 26,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 24,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 15.8
+    "promedio": 17.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -2381,12 +2399,12 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 34,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 38,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 18.6
+    "promedio": 22.5
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -2411,12 +2429,12 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 7.6
+    "promedio": 7.5
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -2441,12 +2459,12 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 52,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 48,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 25.9
+    "promedio": 30.3
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -2471,12 +2489,12 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 24,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 26,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 15.2
+    "promedio": 17.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -2501,12 +2519,12 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 31,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 30,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 23.8
+    "promedio": 25.0
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -2531,12 +2549,12 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-17",
     "caida": false,
-    "promedio": 2.0
+    "promedio": 1.6
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -2561,12 +2579,12 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 26,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 27,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 15.6
+    "promedio": 17.9
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -2591,12 +2609,12 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 47,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 43,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 44.1
+    "promedio": 43.9
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -2621,12 +2639,12 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 6.4
+    "promedio": 6.3
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -2651,7 +2669,7 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -2794,18 +2812,29 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.8
+    "promedio": 1.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 10,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 3,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 22,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-16",
+     "mas_antigua": "2026-10-31"
+    }
    }
   }
  },
@@ -2813,26 +2842,37 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 136,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 152,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 136.8
+    "promedio": 139.8
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 15.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 20,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 17,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 17,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 8,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2026-12-15"
+    }
    }
   }
  },
@@ -2840,18 +2880,29 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 23,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 34,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 10.7
+    "promedio": 15.4
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 17,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 12,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 12,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 13,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2026-12-14"
+    }
    }
   }
  },
@@ -2859,26 +2910,37 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 39,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 29,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 19.8
+    "promedio": 21.6
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 15.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 25,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 25,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 0,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-12-16"
+    }
    }
   }
  },
@@ -2886,26 +2948,37 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 13,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 8,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 14.6
+    "promedio": 13.3
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 15.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 25,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 23,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 23,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 2,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-12-15"
+    }
    }
   }
  },
@@ -2913,26 +2986,37 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-16",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.8
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 15.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 25,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 25,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 0,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-12-16"
+    }
    }
   }
  },
@@ -2940,17 +3024,28 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 25,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 22,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 22,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 3,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-12-15"
+    }
    }
   }
  },
@@ -2958,18 +3053,29 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 32,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 28.0
+    "promedio": 28.8
    },
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 25,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 25,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 0,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-12-16"
+    }
    }
   }
  },
@@ -2977,17 +3083,28 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 15,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 9,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 9,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 16,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2026-12-10"
+    }
    }
   }
  },
@@ -2995,18 +3112,29 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 55,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 52,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 56.6
+    "promedio": 55.7
    },
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 25,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 25,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 0,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-12-17"
+    }
    }
   }
  },
@@ -3014,7 +3142,7 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13",
@@ -3027,12 +3155,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 9,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 9.0
+    "promedio": 9.2
    }
   }
  },
@@ -3040,17 +3168,28 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 5.6
+    "promedio": 5.5
    },
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-11-18",
+     "mas_antigua": "2025-10-06"
+    }
    }
   }
  },
@@ -3058,12 +3197,12 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 120,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 146,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 127.2
+    "promedio": 131.0
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -3099,12 +3238,12 @@
   "nicho": "medios",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 148,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 135,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 127.2
+    "promedio": 128.8
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -3129,20 +3268,20 @@
   "nicho": "medios",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 100,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 107,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 97.6
+    "promedio": 99.5
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 13,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 13.8
+    "promedio": 13.6
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -3167,20 +3306,20 @@
   "nicho": "medios",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 95,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 102,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 107.8
+    "promedio": 106.6
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 12,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 13.8
+    "promedio": 14.0
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -3221,12 +3360,12 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 18,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 16,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 12.7
+    "promedio": 13.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -3251,14 +3390,14 @@
   "nicho": "humor",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -3287,18 +3426,18 @@
   "nicho": "medios",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 10.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 15.0
    },
@@ -3325,7 +3464,7 @@
   "nicho": "humor",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -3333,12 +3472,12 @@
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 9,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 8,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 7.6
+    "promedio": 7.7
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -3363,17 +3502,28 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-08"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 1,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 24,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2026-06-09"
+    }
    }
   }
  },
@@ -3381,12 +3531,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 117,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 120,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 117.0
+    "promedio": 117.6
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -3471,12 +3621,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 60,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 55,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 80.0
+    "promedio": 75.0
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -3501,12 +3651,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 17,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 23,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 20.2
+    "promedio": 20.8
    }
   }
  },
@@ -3514,12 +3664,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 7,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 5.6
+    "promedio": 5.1
    }
   }
  },
@@ -3527,17 +3677,17 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 15.0
    }
@@ -3547,18 +3697,18 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 21,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 27,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 14.1
+    "promedio": 16.7
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 3.0
    },
@@ -3714,14 +3864,14 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -3750,19 +3900,19 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 2.4
+    "promedio": 2.3
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -3787,12 +3937,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 3.6
+    "promedio": 3.3
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -3817,12 +3967,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 1.0
+    "promedio": 1.2
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -3847,7 +3997,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -3875,14 +4025,14 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -3911,14 +4061,15 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.2,
+    "ultimo_dato": "2026-12-18"
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -3968,7 +4119,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -3976,12 +4127,12 @@
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 12,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 8,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 12.0
+    "promedio": 11.2
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -4006,15 +4157,15 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 22,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 11,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 16.4
+    "promedio": 15.3
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -4053,12 +4204,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.6
+    "promedio": 1.3
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -4083,20 +4234,20 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 3.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 11,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 9,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 11.0
+    "promedio": 10.6
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -4121,7 +4272,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -4129,7 +4280,7 @@
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -4198,18 +4349,18 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 3.8
+    "promedio": 4.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.0
    },
@@ -4236,12 +4387,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 6,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 5.4
+    "promedio": 5.1
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -4266,7 +4417,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -4295,7 +4446,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -4323,14 +4474,14 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -4358,7 +4509,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-15",
@@ -4388,20 +4539,20 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 11,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 16.3
+    "promedio": 14.4
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 14,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 12,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 14.0
+    "promedio": 13.6
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -4426,7 +4577,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-14",
@@ -4446,12 +4597,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-16",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.2
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -4476,10 +4627,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 2.0
    },
@@ -4496,10 +4647,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.0
    },
@@ -4526,12 +4677,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-17",
     "caida": false,
-    "promedio": 1.0
+    "promedio": 0.8
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -4556,7 +4707,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12",
@@ -4597,20 +4748,20 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 10.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 6,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 8,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 6.0
+    "promedio": 6.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -4635,7 +4786,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12",
@@ -4643,7 +4794,7 @@
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -4704,18 +4855,18 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 142,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 116,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 130.8
+    "promedio": 127.8
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 15.0
    },
@@ -4769,12 +4920,12 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-12",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.2
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -4799,7 +4950,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12",
@@ -4852,18 +5003,18 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 3.0
+    "promedio": 2.8
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 15.0
    },
@@ -4890,19 +5041,19 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 1.0
+    "promedio": 1.2
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -4948,12 +5099,12 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 3.0
+    "promedio": 2.8
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -5058,10 +5209,10 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.0
    },
@@ -5088,7 +5239,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06",
@@ -5118,18 +5269,29 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 2.2
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 10,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 7,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 18,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-12-04"
+    }
    }
   }
  },
@@ -5193,17 +5355,28 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 2,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 23,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2026-11-21"
+    }
    }
   }
  },
@@ -5211,24 +5384,36 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.2,
+    "ultimo_dato": "2026-12-18"
    },
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 3,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 22,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2026-11-18"
+    }
    }
   }
  },
@@ -5247,18 +5432,29 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 3.6
+    "promedio": 3.5
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 15,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 8,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 8,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 17,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-12-01"
+    }
    }
   }
  },
@@ -5266,18 +5462,29 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.2
+    "promedio": 0.4
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 2,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 23,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2026-10-30"
+    }
    }
   }
  },
@@ -5392,7 +5599,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12",
@@ -5400,10 +5607,21 @@
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 1,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 24,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-16",
+     "mas_antigua": "2026-10-14"
+    }
    }
   }
  },
@@ -5546,17 +5764,28 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
-    "ultimo_dato": "2026-12-11"
+    "ultimo_dato": "2026-12-11",
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-09",
+     "mas_antigua": "2026-05-07"
+    }
    }
   }
  },
@@ -5587,18 +5816,29 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 60,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 28,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 20.2
+    "promedio": 21.8
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 9,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 7,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 18,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-12-05"
+    }
    }
   }
  },
@@ -5724,7 +5964,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -5789,7 +6029,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -5815,14 +6055,14 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -5848,7 +6088,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -5876,14 +6116,14 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -5911,7 +6151,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-08",
@@ -5941,12 +6181,12 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 3.4
+    "promedio": 3.7
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -5971,10 +6211,10 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 2.0
    },
@@ -6001,7 +6241,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-15",
@@ -6030,12 +6270,12 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 3.0
+    "promedio": 2.8
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -6060,7 +6300,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -6099,7 +6339,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -6111,7 +6351,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -6140,14 +6380,14 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -6219,15 +6459,15 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -6354,20 +6594,20 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-17",
     "caida": false,
-    "promedio": 0.6
+    "promedio": 0.5
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 1.0
+    "promedio": 1.8
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -6473,12 +6713,12 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 1.2
+    "promedio": 1.6
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -6541,10 +6781,10 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 0.8
    },
@@ -6710,19 +6950,19 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 3.0
+    "promedio": 3.2
    }
   }
  },
@@ -6834,14 +7074,14 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -6869,7 +7109,7 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -7240,7 +7480,7 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -7270,14 +7510,14 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -7303,12 +7543,12 @@
   "nicho": "medios",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 151,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 114,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 115.8
+    "promedio": 115.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -7330,12 +7570,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 9,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 10.6
+    "promedio": 9.3
    }
   }
  },
@@ -7367,12 +7607,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 23,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 17,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 23.8
+    "promedio": 22.4
    }
   }
  },
@@ -7380,12 +7620,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 69,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 64,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 76.2
+    "promedio": 73.8
    }
   }
  },
@@ -7404,10 +7644,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 5.8
    }
@@ -7417,10 +7657,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 4.2
    },
@@ -7444,7 +7684,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13",
@@ -7488,10 +7728,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 4.0
    }
@@ -7501,12 +7741,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 120,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 100,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 92.0
+    "promedio": 93.6
    }
   }
  },
@@ -7514,12 +7754,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 19,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 14,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 17.4
+    "promedio": 16.7
    }
   }
  },
@@ -7527,10 +7767,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 10.0
    }
@@ -7540,12 +7780,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 11,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 14,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 11.8
+    "promedio": 12.2
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -7566,12 +7806,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 1.0
+    "promedio": 1.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -7603,12 +7843,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 34,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 37,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 35.6
+    "promedio": 35.9
    }
   }
  },
@@ -7616,12 +7856,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 31,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 26.2
+    "promedio": 27.2
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -7643,10 +7883,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 4.0
    }
@@ -7656,12 +7896,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 92,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 87,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 94.4
+    "promedio": 92.9
    }
   }
  },
@@ -7669,12 +7909,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 16,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 13,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 16.0
+    "promedio": 15.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -7707,12 +7947,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 140,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 152,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 142.4
+    "promedio": 144.3
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -7734,12 +7974,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 43,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 31,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 45.4
+    "promedio": 42.5
    }
   }
  },
@@ -7747,12 +7987,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 61,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 68,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 69.0
+    "promedio": 68.8
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -7774,12 +8014,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 48,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 42,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 45.6
+    "promedio": 44.9
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -7801,12 +8041,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 34,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 38,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 34.8
+    "promedio": 35.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -7828,12 +8068,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 34,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 35,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 28.4
+    "promedio": 29.7
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -7855,12 +8095,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 55,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 51,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 53.4
+    "promedio": 52.9
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -7882,7 +8122,7 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -7909,12 +8149,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 64,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 51,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 61.6
+    "promedio": 59.5
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -7936,12 +8176,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 70,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 64,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 66.0
+    "promedio": 65.6
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -7963,10 +8203,10 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 60,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 64,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 64.0
    },
@@ -7990,12 +8230,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 18,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 20,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 14.8
+    "promedio": 15.8
    }
   }
  },
@@ -8003,12 +8243,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 6.2
+    "promedio": 6.4
    }
   }
  },
@@ -8016,12 +8256,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 20,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 21,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 17.6
+    "promedio": 18.3
    }
   }
  },
@@ -8029,12 +8269,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 41,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 35,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 37.8
+    "promedio": 37.2
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -8056,7 +8296,7 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -8068,12 +8308,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 57,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 63,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 57.0
+    "promedio": 58.2
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -8106,12 +8346,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 99,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 106,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 80.6
+    "promedio": 85.7
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -8133,14 +8373,14 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -8170,7 +8410,7 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -8198,10 +8438,10 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.0
    }
@@ -8211,7 +8451,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -8224,7 +8464,7 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -8251,12 +8491,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 3.4
+    "promedio": 3.1
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -8278,7 +8518,7 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -8348,12 +8588,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 59,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 58,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 56.6
+    "promedio": 56.9
    }
   }
  },
@@ -8361,12 +8601,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 24,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 25,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 26.4
+    "promedio": 26.1
    }
   }
  },
@@ -8374,7 +8614,7 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -8382,7 +8622,7 @@
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -8407,7 +8647,7 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -8444,14 +8684,14 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -8535,7 +8775,7 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -8592,12 +8832,12 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-17",
     "caida": false,
-    "promedio": 1.0
+    "promedio": 0.8
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -8619,12 +8859,12 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-17",
     "caida": false,
-    "promedio": 1.0
+    "promedio": 0.8
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -8656,7 +8896,7 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06",
@@ -8686,7 +8926,7 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -8715,7 +8955,7 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -8744,14 +8984,14 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -8800,12 +9040,12 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 24,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 27,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 22.4
+    "promedio": 23.3
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -8838,10 +9078,10 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.0
    }
@@ -8851,12 +9091,12 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 15,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 11.8
+    "promedio": 10.6
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -8878,7 +9118,7 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -8936,10 +9176,10 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.0
    },
@@ -8974,10 +9214,10 @@
   "nicho": "tecnologia",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 0.8
    },
@@ -9053,7 +9293,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -9079,7 +9319,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -9105,12 +9345,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 64,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 61,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 27.7
+    "promedio": 34.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -9132,12 +9372,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 22,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 21,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 16.4
+    "promedio": 17.3
    }
   }
  },
@@ -9145,12 +9385,12 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 19,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 13,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 19.8
+    "promedio": 18.4
    }
   }
  },
@@ -9285,15 +9525,15 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 11,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 11.0
+    "promedio": 10.8
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -9322,10 +9562,10 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 4.2
    },
@@ -9349,20 +9589,20 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 10.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 5.0
+    "promedio": 5.2
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -9387,7 +9627,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-14",
@@ -9395,7 +9635,7 @@
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -9423,12 +9663,12 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 4.0
+    "promedio": 3.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -9450,19 +9690,19 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 2.4
+    "promedio": 2.7
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -9487,7 +9727,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -9513,12 +9753,12 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 17,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 8,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 17.8
+    "promedio": 15.8
    }
   }
  },
@@ -9526,7 +9766,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -9552,7 +9792,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -9564,12 +9804,12 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 5.0
+    "promedio": 5.2
    }
   }
  },
@@ -9577,7 +9817,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -9607,18 +9847,18 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 5.5
+    "promedio": 5.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 2.0
    },
@@ -9645,12 +9885,12 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-16",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.2
    }
   }
  },
@@ -9658,12 +9898,12 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 4.0
+    "promedio": 4.2
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -9685,12 +9925,12 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 1.8
+    "promedio": 1.6
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -9712,7 +9952,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -9739,12 +9979,12 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 8.6
+    "promedio": 8.3
    }
   }
  },
@@ -9769,12 +10009,12 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 2.1
+    "promedio": 2.3
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -9795,7 +10035,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-15",
@@ -9803,7 +10043,7 @@
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -9832,14 +10072,14 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -9867,7 +10107,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -9896,19 +10136,19 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 12,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 12.0
+    "promedio": 11.6
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -9933,7 +10173,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -9946,7 +10186,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -9975,7 +10215,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -10004,7 +10244,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -10040,17 +10280,17 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 4.0
    },
@@ -10074,12 +10314,12 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-16",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.6
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -10100,7 +10340,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -10130,15 +10370,15 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-16",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.2
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-15",
@@ -10168,7 +10408,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -10197,12 +10437,12 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-16",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.2
    }
   }
  },
@@ -10210,7 +10450,7 @@
   "nicho": "fe",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -10222,12 +10462,12 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 37,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 27,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 36.2
+    "promedio": 34.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -10249,12 +10489,12 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 6,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 3.6
+    "promedio": 3.9
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -10276,12 +10516,12 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 2.0
+    "promedio": 1.8
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -10303,7 +10543,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -10311,10 +10551,10 @@
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.0
    },
@@ -10341,18 +10581,18 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 5.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.0
    },
@@ -10379,7 +10619,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -10408,7 +10648,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -10437,7 +10677,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -10466,7 +10706,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -10495,17 +10735,17 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.0
    },
@@ -10532,10 +10772,10 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.0
    }
@@ -10545,7 +10785,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-10",
@@ -10558,20 +10798,20 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 5.0
+    "promedio": 4.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -10596,7 +10836,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13",
@@ -10609,7 +10849,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-10",
@@ -10622,12 +10862,12 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 135,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 117,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 124.6
+    "promedio": 123.1
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -10649,7 +10889,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06",
@@ -10676,7 +10916,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -10705,12 +10945,12 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-15",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.2
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -10732,19 +10972,19 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 8,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 6.4
+    "promedio": 7.1
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -10769,19 +11009,19 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-17",
     "caida": false,
-    "promedio": 3.0
+    "promedio": 2.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -10806,14 +11046,14 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -10842,12 +11082,12 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 124,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 106,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 107.2
+    "promedio": 107.0
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -10869,12 +11109,12 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 11,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 12,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 12.6
+    "promedio": 12.5
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -10895,7 +11135,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12",
@@ -10922,19 +11162,19 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 1.2
+    "promedio": 1.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -10959,15 +11199,15 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 4.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-06",
@@ -10997,12 +11237,12 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 4.0
+    "promedio": 3.6
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -11027,10 +11267,10 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 10,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 11,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 10.8
    },
@@ -11054,18 +11294,19 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.2,
+    "ultimo_dato": "2026-12-18"
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -11090,14 +11331,14 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -11126,7 +11367,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -11152,12 +11393,12 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 8,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 8.8
+    "promedio": 7.8
    }
   }
  },
@@ -11165,12 +11406,12 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 45,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 43.4
+    "promedio": 43.7
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -11192,12 +11433,12 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 66,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 78,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 59.6
+    "promedio": 63.3
    }
   }
  },
@@ -11205,12 +11446,12 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 7,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 8,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 6.2
+    "promedio": 6.6
    }
   }
  },
@@ -11218,7 +11459,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -11231,7 +11472,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -11243,12 +11484,12 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 8,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 7.2
+    "promedio": 7.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -11270,7 +11511,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -11283,12 +11524,12 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 105,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 97,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 94.6
+    "promedio": 95.1
    }
   }
  },
@@ -11307,7 +11548,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -11336,12 +11577,12 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 1.2
+    "promedio": 1.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -11363,7 +11604,7 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -11371,7 +11612,7 @@
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -11400,12 +11641,12 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-16",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.2
    }
   }
  },
@@ -11424,12 +11665,12 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-17",
     "caida": false,
-    "promedio": 0.8
+    "promedio": 0.6
    }
   }
  },
@@ -11485,19 +11726,19 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 4.2
+    "promedio": 4.4
    }
   }
  },
@@ -11505,18 +11746,18 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 16,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 9.1
+    "promedio": 8.1
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 15.0
    }
@@ -11526,15 +11767,15 @@
   "nicho": "izquierda",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -11573,18 +11814,29 @@
   "nicho": "regiones",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 15.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 25,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 16,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 16,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 9,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-12-14"
+    }
    }
   }
  },
@@ -11592,10 +11844,10 @@
   "nicho": "humor",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 2.0
    },
@@ -11639,18 +11891,29 @@
   "nicho": "hogar",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 15.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 25,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 25,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 0,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-12-17"
+    }
    }
   }
  },
@@ -11670,10 +11933,10 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.0
    },
@@ -11700,10 +11963,10 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 3.0
    },
@@ -11730,7 +11993,7 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -11759,7 +12022,7 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -11788,7 +12051,7 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -11817,10 +12080,10 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 3.0
    },
@@ -11846,10 +12109,10 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 3.0
    }
@@ -11859,7 +12122,7 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -11888,10 +12151,10 @@
   "nicho": "regiones",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 3.0
    }
@@ -11901,7 +12164,7 @@
   "nicho": "tecnologia",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -11913,7 +12176,7 @@
   "nicho": "izquierda",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -11942,12 +12205,12 @@
   "nicho": "izquierda",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 7,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 7.0
+    "promedio": 6.8
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -12707,10 +12970,21 @@
   "nicho": "hogar",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 1,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 24,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-16",
+     "mas_antigua": "2025-09-25"
+    }
    }
   }
  },
@@ -12718,10 +12992,21 @@
   "nicho": "hogar",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 1,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 24,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-10-20"
+    }
    }
   }
  },
@@ -13051,12 +13336,12 @@
     }
    },
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 2.9
+    "promedio": 2.5
    }
   }
  },
@@ -13475,20 +13760,20 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.2
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 4.0
+    "promedio": 3.8
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -13513,15 +13798,15 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 11,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 11.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -13550,20 +13835,20 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 70,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 102,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 31.1
+    "promedio": 45.3
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 12,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 13,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 11.2
+    "promedio": 11.6
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -13588,12 +13873,12 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 9,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 10.6
+    "promedio": 9.9
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -13618,7 +13903,7 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -13647,7 +13932,7 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -13676,20 +13961,20 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 14,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 10.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 14,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 12,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 12.4
+    "promedio": 12.3
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -13714,15 +13999,15 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 4.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.youtube.com/%40revistaboxeadores"
    },
@@ -13748,7 +14033,7 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -13776,7 +14061,7 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -13805,12 +14090,12 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 3.4
+    "promedio": 3.3
    }
   }
  },
@@ -13818,12 +14103,12 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.6
+    "promedio": 0.7
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -13848,12 +14133,12 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 15,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 13,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 7.8
+    "promedio": 8.8
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -13878,7 +14163,7 @@
   "nicho": "futbol",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-12",
@@ -13908,12 +14193,12 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 37,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 30,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 27.4
+    "promedio": 27.9
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -13938,10 +14223,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 40,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 39,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 39.2
    },
@@ -13968,10 +14253,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 7.0
    }
@@ -13981,15 +14266,15 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 9,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 14,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 10.3
+    "promedio": 11.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -14008,26 +14293,37 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 22,
-    "error": null,
-    "ultimo_dato": "2026-12-17",
-    "caida": false,
-    "promedio": 14.0
-   },
-   "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 3,
-    "error": null,
-    "ultimo_dato": "2026-12-17",
-    "caida": false,
-    "promedio": 3.0
-   },
-   "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 25,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 16.2
+   },
+   "youtube": {
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 2.8
+   },
+   "instagram": {
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 25,
+    "error": null,
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 25,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 0,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-12-16"
+    }
    }
   }
  },
@@ -14035,7 +14331,7 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -14055,10 +14351,10 @@
   "nicho": "farandula",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.0
    }
@@ -14068,7 +14364,7 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -14076,7 +14372,7 @@
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -14104,18 +14400,18 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 79,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 76,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 38.0
+    "promedio": 45.6
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 15.0
    },
@@ -14142,8 +14438,8 @@
   "nicho": "finanzas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-17",
     "caida": false,
@@ -14155,26 +14451,37 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-17",
-    "caida": false,
-    "promedio": 5.0
+    "caida": true,
+    "promedio": 4.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 3,
     "error": null,
     "caida": false,
-    "promedio": 0.6,
-    "ultimo_dato": "2026-12-17"
+    "promedio": 1.1,
+    "ultimo_dato": "2026-12-18"
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 0,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-16",
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-14",
+     "mas_antigua": "2026-11-05"
+    }
    }
   }
  },
@@ -14182,7 +14489,7 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-13",
@@ -14195,12 +14502,12 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 5.0
+    "promedio": 5.2
    }
   }
  },
@@ -14208,12 +14515,12 @@
   "nicho": "medios",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 115,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 114,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 112.6
+    "promedio": 112.9
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -14238,23 +14545,34 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-05",
+     "mas_antigua": "2026-08-18"
+    }
    }
   }
  },
@@ -14262,23 +14580,36 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.2,
+    "ultimo_dato": "2026-12-18"
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 0,
-    "error": null
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 1,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 24,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2025-10-21"
+    }
    }
   }
  },
@@ -14286,22 +14617,33 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.youtube.com/%40Fundacioncrianzacompartidacl"
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 0,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-16",
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-15",
+     "mas_antigua": "2026-10-24"
+    }
    }
   }
  },
@@ -14309,17 +14651,28 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 1,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 24,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2026-11-18"
+    }
    }
   }
  },
@@ -14327,16 +14680,27 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-06-05",
+     "mas_antigua": "2025-08-03"
+    }
    }
   }
  },
@@ -14344,18 +14708,29 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 1.0
+    "promedio": 1.2
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 0,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-16",
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-15",
+     "mas_antigua": "2026-01-20"
+    }
    }
   }
  },
@@ -14363,7 +14738,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -14375,7 +14750,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -14387,10 +14762,10 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 2.0
    },
@@ -14417,7 +14792,7 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -14446,17 +14821,28 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 2,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 23,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2026-09-23"
+    }
    }
   }
  },
@@ -14464,14 +14850,15 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.2,
+    "ultimo_dato": "2026-12-18"
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -14500,15 +14887,15 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-17",
     "caida": false,
-    "promedio": 0.8
+    "promedio": 0.6
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -14538,14 +14925,14 @@
   "nicho": "salud",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -14573,12 +14960,12 @@
   "nicho": "regiones",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 23,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 22,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 23.8
+    "promedio": 23.4
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -14603,7 +14990,7 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -14632,12 +15019,12 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 26,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 22,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 25.5
+    "promedio": 24.8
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -14662,7 +15049,7 @@
   "nicho": "mascotas",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -14681,25 +15068,36 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 1.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 25,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 10,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 15,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-12-13"
+    }
    }
   }
  },
@@ -14707,25 +15105,36 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-16",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.4
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 6,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 3,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 22,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-11-28"
+    }
    }
   }
  },
@@ -14733,17 +15142,28 @@
   "nicho": "jovenes",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 0,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-16",
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-15",
+     "mas_antigua": "2026-10-01"
+    }
    }
   }
  },
@@ -14751,15 +15171,15 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-17",
     "caida": false,
-    "promedio": 1.0
+    "promedio": 0.8
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -14785,14 +15205,14 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -14818,14 +15238,14 @@
   "nicho": "pueblos",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.0
    },
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -14850,10 +15270,10 @@
   "nicho": "futbol",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 8,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 8.0
    }
@@ -14863,10 +15283,10 @@
   "nicho": "futbol",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 2.0
    },
@@ -14893,12 +15313,12 @@
   "nicho": "futbol",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 15,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 14,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 15.0
+    "promedio": 14.8
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -14923,10 +15343,10 @@
   "nicho": "farandula",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 15,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 15.0
    },
@@ -14953,10 +15373,10 @@
   "nicho": "finanzas",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 3.0
    },
@@ -14983,10 +15403,10 @@
   "nicho": "jovenes",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
     "promedio": 10.0
    }
@@ -15389,10 +15809,21 @@
   "nicho": "hogar",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 0,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-11"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 1,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 24,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2026-09-07"
+    }
    }
   }
  },
@@ -15400,10 +15831,21 @@
   "nicho": "hogar",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 1,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 24,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-10-22"
+    }
    }
   }
  },
@@ -15411,10 +15853,21 @@
   "nicho": "hogar",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 2,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 23,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-11-03"
+    }
    }
   }
  },
@@ -15422,10 +15875,21 @@
   "nicho": "hogar",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 10,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 4,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 21,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-12-05"
+    }
    }
   }
  },
@@ -15433,9 +15897,20 @@
   "nicho": "hogar",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2022-02-08",
+     "mas_antigua": "2021-11-05"
+    }
    }
   }
  },
@@ -15455,10 +15930,21 @@
   "nicho": "salud",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 14,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 7,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 18,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-12-08"
+    }
    }
   }
  },
@@ -15478,9 +15964,20 @@
   "nicho": "salud",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-07",
+     "mas_antigua": "2026-07-03"
+    }
    }
   }
  },
@@ -15533,10 +16030,21 @@
   "nicho": "salud",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 11,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 2,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 23,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-16",
+     "mas_antigua": "2026-12-02"
+    }
    }
   }
  },
@@ -15544,10 +16052,21 @@
   "nicho": "salud",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 2,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 23,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2026-10-14"
+    }
    }
   }
  },
@@ -15555,10 +16074,21 @@
   "nicho": "salud",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 5,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 2,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 23,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2026-11-15"
+    }
    }
   }
  },
@@ -15566,10 +16096,21 @@
   "nicho": "salud",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 2,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 23,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-11-20"
+    }
    }
   }
  },
@@ -15577,9 +16118,20 @@
   "nicho": "salud",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 24,
+     "sin_texto": 1,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-16",
+     "mas_antigua": "2026-08-04"
+    }
    }
   }
  },
@@ -15587,10 +16139,21 @@
   "nicho": "salud",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 1,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 24,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-16",
+     "mas_antigua": "2026-10-28"
+    }
    }
   }
  },
@@ -15882,10 +16445,21 @@
   "nicho": "jovenes",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 0,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-16",
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-14",
+     "mas_antigua": "2026-02-28"
+    }
    }
   }
  },
@@ -15893,9 +16467,21 @@
   "nicho": "jovenes",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 0,
-    "error": null
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 1,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 24,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-16",
+     "mas_antigua": "2026-10-14"
+    }
    }
   }
  },
@@ -15903,10 +16489,21 @@
   "nicho": "jovenes",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 0,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-16",
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-11",
+     "mas_antigua": "2026-06-25"
+    }
    }
   }
  },
@@ -15914,9 +16511,20 @@
   "nicho": "jovenes",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-07",
+     "mas_antigua": "2026-08-07"
+    }
    }
   }
  },
@@ -15924,10 +16532,21 @@
   "nicho": "jovenes",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 2,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 23,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2026-10-16"
+    }
    }
   }
  },
@@ -15935,10 +16554,21 @@
   "nicho": "jovenes",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 4,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 2,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 23,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2026-11-18"
+    }
    }
   }
  },
@@ -15946,9 +16576,20 @@
   "nicho": "jovenes",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-01",
+     "mas_antigua": "2026-10-17"
+    }
    }
   }
  },
@@ -15998,7 +16639,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -16010,7 +16651,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -16022,7 +16663,7 @@
   "nicho": "derecha",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -16963,9 +17604,20 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-09-26",
+     "mas_antigua": "2025-10-16"
+    }
    }
   }
  },
@@ -16973,10 +17625,21 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 2,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 0,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-16",
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-14",
+     "mas_antigua": "2026-09-14"
+    }
    }
   }
  },
@@ -16984,10 +17647,21 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 0,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-16",
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-11",
+     "mas_antigua": "2026-10-27"
+    }
    }
   }
  },
@@ -16995,9 +17669,20 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-09-05",
+     "mas_antigua": "2025-11-21"
+    }
    }
   }
  },
@@ -17005,9 +17690,20 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 22,
+     "viejas": 22,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-11-26",
+     "mas_antigua": "2023-12-09"
+    }
    }
   }
  },
@@ -17015,9 +17711,20 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-11-14",
+     "mas_antigua": "2026-06-06"
+    }
    }
   }
  },
@@ -17025,9 +17732,20 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-08-12",
+     "mas_antigua": "2022-08-25"
+    }
    }
   }
  },
@@ -17035,9 +17753,20 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
-    "error": null
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-11-09",
+     "mas_antigua": "2025-04-16"
+    }
    }
   }
  },
@@ -17045,10 +17774,21 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 0,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-16",
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-14",
+     "mas_antigua": "2025-12-23"
+    }
    }
   }
  },
@@ -17056,9 +17796,21 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 0,
-    "error": null
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 1,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 24,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-17",
+     "mas_antigua": "2025-05-02"
+    }
    }
   }
  },
@@ -17066,10 +17818,21 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 8,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 1,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 24,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-16",
+     "mas_antigua": "2026-11-18"
+    }
    }
   }
  },
@@ -17077,10 +17840,21 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-16",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2026-12-16"
+    "ultimo_dato": "2026-12-18",
+    "caida": false,
+    "promedio": 5,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 20,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-16",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-01-20"
+    }
    }
   }
  },
@@ -17088,11 +17862,11 @@
   "nicho": "hogar",
   "canales": {
    "web": {
-    "revisado": "2026-12-17",
+    "revisado": "2026-12-18",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
-    "promedio": 0
+    "promedio": 0.0
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -17117,12 +17891,12 @@
   "nicho": "humor",
   "canales": {
    "youtube": {
-    "revisado": "2026-12-17",
-    "ultimo_conteo": 15,
+    "revisado": "2026-12-18",
+    "ultimo_conteo": 13,
     "error": null,
-    "ultimo_dato": "2026-12-17",
+    "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 15
+    "promedio": 14.6
    },
    "instagram": {
     "revisado": "2026-12-17",

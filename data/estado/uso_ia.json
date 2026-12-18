@@ -175,6 +175,34 @@
    "entrada": 842956,
    "salida": 145744,
    "llamadas": 173
+  },
+  {
+   "fecha": "2026-12-18",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 150,
+     "entrada": 769833,
+     "salida": 137026
+    },
+    "fusion": {
+     "llamadas": 1,
+     "entrada": 3724,
+     "salida": 46
+    },
+    "narrativas": {
+     "llamadas": 20,
+     "entrada": 47477,
+     "salida": 3629
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 9004,
+     "salida": 1249
+    }
+   },
+   "entrada": 830038,
+   "salida": 141950,
+   "llamadas": 172
   }
  ]
 }
