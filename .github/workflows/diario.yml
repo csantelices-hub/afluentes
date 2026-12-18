@@ -38,6 +38,7 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Recolectar y calcular
+        id: calc
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
@@ -55,23 +56,27 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "Datos del $(date -u +%F)"
           for i in 1 2 3; do
-            if git pull --rebase && git push; then exit 0; fi
+            if git pull --rebase -X theirs && git push; then exit 0; fi
             git rebase --abort 2>/dev/null || true
             sleep 10
           done
           exit 1
+      # Se publica si el cálculo pasó los controles, aunque guardar en el repositorio haya fallado.
       - uses: actions/configure-pages@v5
+        if: ${{ !cancelled() && steps.calc.outcome == 'success' }}
       - uses: actions/upload-pages-artifact@v3
+        if: ${{ !cancelled() && steps.calc.outcome == 'success' }}
         with:
           path: site
       - id: deploy
+        if: ${{ !cancelled() && steps.calc.outcome == 'success' }}
         uses: actions/deploy-pages@v4
         continue-on-error: true   # GitHub a veces no encuentra el paquete recién subido: se reintenta
       - name: Esperar antes de reintentar
-        if: steps.deploy.outcome == 'failure'
+        if: ${{ !cancelled() && steps.deploy.outcome == 'failure' }}
         run: sleep 90
       - id: deploy2
-        if: steps.deploy.outcome == 'failure'
+        if: ${{ !cancelled() && steps.deploy.outcome == 'failure' }}
         uses: actions/deploy-pages@v4
 
   # Segunda tanda de Instagram: Meta deja ~90 consultas por hora a la cuenta, así que se espera una hora
@@ -107,7 +112,7 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "Instagram (segunda tanda) $(date -u +%F)"
           for i in 1 2 3; do
-            if git pull --rebase && git push; then exit 0; fi
+            if git pull --rebase -X theirs && git push; then exit 0; fi
             git rebase --abort 2>/dev/null || true
             sleep 10
           done

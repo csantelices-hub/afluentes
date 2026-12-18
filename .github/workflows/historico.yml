@@ -71,7 +71,7 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "Histórico de titulares (GDELT)"
           for i in 1 2 3; do
-            if git pull --rebase && git push; then exit 0; fi
+            if git pull --rebase -X theirs && git push; then exit 0; fi
             git rebase --abort 2>/dev/null || true
             sleep 10
           done

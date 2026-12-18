@@ -1,0 +1,3 @@
+# Publicaciones: dos corridas pueden agregar líneas al mismo archivo del día. Se juntan las dos versiones
+# (las repetidas se descartan al leer) en vez de chocar al guardar.
+data/**/*.jsonl merge=union
