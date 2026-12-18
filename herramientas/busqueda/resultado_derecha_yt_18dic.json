@@ -1,0 +1,279 @@
+{
+ "fecha": "2026-12-18",
+ "dias": 30,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 1,
+  "motores": {
+   "yahoo": {
+    "ok": 0,
+    "vacio": 4,
+    "bloqueado": true
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "bing": {
+    "ok": 3,
+    "vacio": 1,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 2,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "e2",
+   "nicho": "derecha",
+   "nombre": "Sin Filtros TV",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "e4",
+   "nicho": "derecha",
+   "nombre": "Sin Filtros TV",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "e7",
+   "nicho": "derecha",
+   "nombre": "El Villegas Fernando Villegas",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "e9",
+   "nicho": "derecha",
+   "nombre": "Chileno Furioso",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "e3",
+   "nicho": "derecha",
+   "nombre": "Sin Filtros TV",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "@SINFILTROSTV",
+    "cid": "UC52U1CnbrvqyvM_C62OE-vg",
+    "titulo": "Sin Filtros Sports",
+    "ultima": "2026-08-20"
+   },
+   "ultima": "2026-08-20",
+   "activa": false
+  },
+  {
+   "id": "e11",
+   "nicho": "derecha",
+   "nombre": "Androide Oficial",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "e6",
+   "nicho": "derecha",
+   "nombre": "El Villegas Fernando Villegas",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "@elvillegaschile",
+    "cid": "UCsd-Te5QvIEqzm8PCCHbXig",
+    "titulo": "El Villegas",
+    "ultima": "2026-12-18"
+   },
+   "ultima": "2026-12-18",
+   "activa": true
+  },
+  {
+   "id": "e5",
+   "nicho": "derecha",
+   "nombre": "El Villegas Fernando Villegas",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "@ElVillegas",
+    "cid": "UCVAqNI1n14rpZL2y893SBJQ",
+    "titulo": "EL VILLEGAS",
+    "ultima": "2023-02-19"
+   },
+   "ultima": "2023-02-19",
+   "activa": false
+  },
+  {
+   "id": "e14",
+   "nicho": "derecha",
+   "nombre": "Políticas Chile",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "e15",
+   "nicho": "derecha",
+   "nombre": "Políticas Chile",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "e13",
+   "nicho": "derecha",
+   "nombre": "Política para Patriotas",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "@politicaparapatriotas",
+    "cid": "UC8JubLmK_ihr226gDMNmyVA",
+    "titulo": "Política para Patriotas",
+    "ultima": "2026-12-18"
+   },
+   "ultima": "2026-12-18",
+   "activa": true
+  },
+  {
+   "id": "e17",
+   "nicho": "derecha",
+   "nombre": "El Líbero",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "e18",
+   "nicho": "derecha",
+   "nombre": "El Líbero",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "e19",
+   "nicho": "derecha",
+   "nombre": "Paralelo 33 Rodrigo Prenafeta",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "@Paralelo33",
+    "cid": "UCJuwh_ZDpZKUxkjTDz8rh3A",
+    "titulo": "Paralelo 33 LIVE",
+    "ultima": "2026-12-18"
+   },
+   "ultima": "2026-12-18",
+   "activa": true
+  },
+  {
+   "id": "e20",
+   "nicho": "derecha",
+   "nombre": "Paralelo 33 Rodrigo Prenafeta",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "e16",
+   "nicho": "derecha",
+   "nombre": "El Líbero",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "@ellibero1",
+    "cid": "UCbZNo0dHLynunjSpvdAEJDA",
+    "titulo": "El Líbero",
+    "ultima": "2026-12-17"
+   },
+   "ultima": "2026-12-17",
+   "activa": true
+  },
+  {
+   "id": "e10",
+   "nicho": "derecha",
+   "nombre": "Androide Oficial",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "youtube": {
+    "ref": "@AndroideOficial",
+    "cid": "UCawecReeS88jjl86N1uBdDA",
+    "titulo": "Androide Oficial",
+    "ultima": null
+   },
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "e8",
+   "nicho": "derecha",
+   "nombre": "Chileno Furioso",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "e12",
+   "nicho": "derecha",
+   "nombre": "Política para Patriotas",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "youtube": {
+    "ref": "@PoliticaParaPatriotas",
+    "cid": "UC8JubLmK_ihr226gDMNmyVA",
+    "titulo": "Política para Patriotas",
+    "ultima": "2026-12-18"
+   },
+   "ultima": "2026-12-18",
+   "activa": true
+  },
+  {
+   "id": "e1",
+   "nicho": "derecha",
+   "nombre": "Sin Filtros TV",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "sinfiltros_tv",
+    "nombre": "SIN FILTROS",
+    "seguidores": 375431,
+    "publicaciones": 6343,
+    "ultima": "2026-11-05",
+    "origen": "buscador",
+    "parecido": 0.67
+   },
+   "ultima": "2026-11-05",
+   "activa": false
+  }
+ ]
+}
