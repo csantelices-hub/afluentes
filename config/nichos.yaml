@@ -384,7 +384,6 @@ nichos:
       - {nombre: Denise Rosenthal, instagram: deniserosenthal}
       - {nombre: Camila Moreno, instagram: camila_moreno_}
       - {nombre: Movimiento Original, instagram: movimientooriginal, x: MovOriginal, region: Valparaíso}
-      - {nombre: Paralelo 33 (Rodrigo Prenafeta), youtube: '@Paralelo33', x: rodrigo_prena, postura: derecha}
       - {nombre: FEC (Federación de Estudiantes Universidad de Concepción), instagram: fec.udec, x: fecudec, region: Biobío, postura: izquierda}
       - {nombre: FEUACh Valdivia (Federación de Estudiantes U. Austral), instagram: feuachvaldivia, region: Los Ríos}
       - {nombre: ACES (Asamblea Coordinadora de Estudiantes Secundarios), instagram: aceschile, postura: izquierda}
@@ -555,7 +554,7 @@ nichos:
     nombre: Derecha digital
     grupo: politico
     fuentes:
-      - {nombre: El Líbero, dominio: ellibero.cl, instagram: elliberocl, postura: derecha}
+      - {nombre: El Líbero, dominio: ellibero.cl, instagram: elliberocl, youtube: UCbZNo0dHLynunjSpvdAEJDA, postura: derecha}
       - {nombre: Libertad y Desarrollo, dominio: lyd.org, instagram: lydchile, postura: derecha}
       - {nombre: Fundación para el Progreso, dominio: fppchile.org, instagram: fppchile, postura: derecha}
       - {nombre: Instituto de Estudios de la Sociedad, dominio: ieschile.cl, instagram: ieschile, youtube: UCE49hneJl2fcUEdppaoFFaw, postura: derecha}
@@ -603,7 +602,7 @@ nichos:
       - {nombre: Francisco Orrego, instagram: pancho.orregog, postura: derecha}
       - {nombre: Mario Desbordes, instagram: mariodesbordes_, postura: derecha}
       - {nombre: Joaquín Lavín, instagram: lavinjoaquin, postura: derecha}
-      - {nombre: Fernando Villegas, instagram: elvillegaschile, postura: derecha}
+      - {nombre: Fernando Villegas, instagram: elvillegaschile, youtube: UCsd-Te5QvIEqzm8PCCHbXig, postura: derecha}
       - {nombre: Sebastián Sichel, instagram: sebastiansichel, postura: derecha}
       - {nombre: Alfredo Moreno, instagram: moreno_alfredo_, postura: derecha}
       - {nombre: Ximena Ossandón, instagram: ximenaossandon.oficial, postura: derecha}
@@ -616,6 +615,9 @@ nichos:
       - {nombre: Pivotes, dominio: pivotes.cl, instagram: pivotes_cl, youtube: UCR8UKxkbkqn4NQiGgzRz52w, postura: derecha}
       - {nombre: Fundación Nueva Mente, instagram: fnuevamente, postura: derecha}
       - {nombre: Gonzalo de la Carrera, instagram: gonzalodelacarrera, postura: derecha}
+      - {nombre: Paralelo 33 (Rodrigo Prenafeta), youtube: UCJuwh_ZDpZKUxkjTDz8rh3A, x: rodrigo_prena, postura: derecha, secundario: jovenes}
+      - {nombre: Política para Patriotas, youtube: UC8JubLmK_ihr226gDMNmyVA, postura: derecha}
+      - {nombre: Sin Filtros, instagram: sinfiltros_tv, postura: derecha}
 
   izquierda:
     nombre: Izquierda digital
