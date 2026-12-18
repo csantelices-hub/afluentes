@@ -124,9 +124,7 @@ nichos:
     grupo: masivo
     fuentes:
       - {nombre: Mega, dominio: mega.cl, instagram: mega.tv, youtube: UCEpId-jtRABuZyX6D2z6FZQ}
-      - {nombre: Chilevisión, dominio: chilevision.cl, instagram: chilevision, youtube: '@chilevision'}
       - {nombre: Canal 13, dominio: 13.cl, instagram: canal13cl, youtube: '@El13Chile'}
-      - {nombre: TVN, dominio: tvn.cl, instagram: tvn}
       - {nombre: La Red, dominio: lared.cl, rss: 'https://www.lared.cl/feed/', instagram: laredtv, youtube: UCO_X-fuUzKLzm-AAVjU5nrA}
       - {nombre: TV+, dominio: tvmas.tv, instagram: tvmas.tv}
       - {nombre: Glamorama, dominio: glamorama.cl, instagram: glamoramacl, youtube: '@lacuarta'}
@@ -148,10 +146,7 @@ nichos:
       - {nombre: Expertas en Nada, rss: 'https://www.omnycontent.com/d/playlist/672e6887-baad-4a3e-967a-aeb700df215a/63ccd047-d490-46c9-b99a-aebc0148262d/1aa8e59d-5e1c-4072-b18f-aebc014b6c40/podcast.rss', instagram: expertas_ennada}
       - {nombre: Bombastic con Cecilia Gutiérrez, rss: 'https://www.omnycontent.com/d/playlist/672e6887-baad-4a3e-967a-aeb700df215a/644ed6ce-11b0-490a-a8ab-b0ae010b333f/ab6d844c-089b-4cc3-a35a-b0ae010b336e/podcast.rss'}
       - {nombre: Katteyes, instagram: katteyes}
-      - {nombre: Radio El Conquistador, dominio: elconquistadorfm.net, instagram: elconquistadorfm}
-      - {nombre: Turno, instagram: turnoenvivo, youtube: '@turnoenvivo', postura: izquierda}
       - {nombre: Hermann Heim, instagram: hermann.heim}
-      - {nombre: Radio Infinita, dominio: infinita.cl, instagram: radioinfinita}
 
   medios:
     nombre: Medios generales
@@ -168,6 +163,11 @@ nichos:
       - {nombre: El Dínamo, dominio: eldinamo.cl, instagram: el_dinamo, x: el_dinamo}
       - {nombre: Radio Bío-Bío, dominio: biobiochile.cl, instagram: biobiochile, secundario: regiones}
       - {nombre: Andrea Huneeus, instagram: doctorahuneeus}
+      - {nombre: Chilevisión, dominio: chilevision.cl, instagram: chilevision, youtube: '@chilevision', secundario: farandula}
+      - {nombre: TVN, dominio: tvn.cl, instagram: tvn, secundario: farandula}
+      - {nombre: Radio El Conquistador, dominio: elconquistadorfm.net, instagram: elconquistadorfm, secundario: farandula}
+      - {nombre: Turno, instagram: turnoenvivo, youtube: '@turnoenvivo', postura: izquierda, secundario: farandula}
+      - {nombre: Radio Infinita, dominio: infinita.cl, instagram: radioinfinita, secundario: farandula}
 
   humor:
     nombre: Humor y memes
