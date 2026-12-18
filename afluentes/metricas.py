@@ -3,8 +3,10 @@
 Reglas (ver config/ajustes.yaml):
 - Un nicho cuenta como alcanzado si al menos 2 fuentes distintas de su canasta
   mencionan la narrativa. Una fuente con nicho secundario suma 0,5 a ese nicho.
-- Trascendió = alcanza `min_nichos` nichos y en su día de más búsquedas de la semana se buscó al menos `min_busquedas`
-  veces lo que se busca el término de referencia («horóscopo») un día normal.
+- Trascendió = cruza nichos y se busca. Cruza: alcanza `min_nichos` nichos de al menos `min_grupos` grupos distintos
+  (masivo, vida cotidiana, identitario, político, referencia), y en al menos `min_nichos_con_voces` de ellos la publicó
+  una voz propia del nicho (una organización o persona, no un medio). Se busca: en su día de más búsquedas de la
+  semana se buscó al menos `min_busquedas` veces lo que se busca el término de referencia («horóscopo») un día normal.
 - Confianza según cuántas fuentes distintas la mencionan.
 - Intensidad: en la Fase 1 es la cobertura (cantidad de titulares). Desde la
   Fase 2 se suma la interacción observada en X.
@@ -62,8 +64,34 @@ def confianza(n_fuentes: int, cfg: dict) -> str:
     return "Baja"
 
 
-def cuadrante(n_nichos: int, busq: int | None, cfg: dict) -> str:
-    cruza = n_nichos >= cfg["trasciende"]["min_nichos"]
+_MEDIOS: set[str] | None = None
+
+
+def es_medio(fuente: str) -> bool:
+    """Un medio publica noticias todos los días: su canal web trae en promedio 3 o más titulares por recolección.
+    Las demás fuentes (organizaciones, personas, cuentas) son voces propias de su nicho."""
+    global _MEDIOS
+    if _MEDIOS is None:
+        from .comun import DATOS, leer_json
+        salud = leer_json(DATOS / "estado" / "salud_fuentes.json", {})
+        _MEDIOS = {n for n, x in salud.items() if ((x.get("canales") or {}).get("web") or {}).get("promedio", 0) >= 3}
+    return fuente in _MEDIOS
+
+
+def cruce(arts: list[dict], reached: list[str]) -> dict:
+    """Grupos de nichos alcanzados y nichos alcanzados donde habló al menos una voz propia (no un medio)."""
+    info = nichos()
+    grupos = sorted({info[n].get("grupo", n) for n in reached if n in info})
+    con_voces = sorted({a["nicho"] for a in arts if a["nicho"] in reached and not es_medio(a["fuente"])})
+    return {"grupos": grupos, "nichos_con_voces": con_voces}
+
+
+def cuadrante(n_nichos: int, busq: int | None, cfg: dict, cr: dict | None = None) -> str:
+    t = cfg["trasciende"]
+    cruza = n_nichos >= t["min_nichos"]
+    if cruza and cr is not None:
+        cruza = (len(cr["grupos"]) >= t.get("min_grupos", 0)
+                 and len(cr["nichos_con_voces"]) >= t.get("min_nichos_con_voces", 0))
     busca = (busq or 0) >= cfg["trasciende"]["min_busquedas"]
     if cruza and busca:
         return "trascendio"
@@ -182,8 +210,9 @@ def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=
             "canales": dict(Counter(_canal(a) for a in arts)),
             "cuentas": cuentas_principales(arts),
             "fuentes": len(fuentes), "lista_fuentes": fuentes, "confianza": confianza(len(fuentes), cfg),
-            "cuadrante": cuadrante(len(reached), b, cfg),
-            "cuadrante_previo": cuadrante(len(reached_prev), b_prev, cfg) if not nueva else None,
+            "grupos": (cr := cruce(arts, reached))["grupos"], "nichos_con_voces": cr["nichos_con_voces"],
+            "cuadrante": cuadrante(len(reached), b, cfg, cr),
+            "cuadrante_previo": cuadrante(len(reached_prev), b_prev, cfg, cruce(prev, reached_prev)) if not nueva else None,
             "entrada": entrada, "recorrido": recorrido(arts, reached),
             "nueva": nueva, "tendencia": tendencia(len(reached), len(reached_prev), b, b_prev, nueva),
             "regiones": regiones_de(tr), "medios_regionales": medios_regionales(arts),

@@ -37,6 +37,8 @@ en_revision: [inclinacion, trascendio, serie]
 trends_ancla: horoscopo
 trasciende:
   min_nichos: 5
+  min_grupos: 3            # los nichos alcanzados son de al menos 3 grupos distintos (no 5 nichos del mismo tipo)
+  min_nichos_con_voces: 2  # en al menos 2 nichos alcanzados la publicó una voz propia, no solo un medio
   min_busquedas: 1     # se buscó al menos tanto como la referencia
   max_busquedas: 20
   min_volumen: 0.1     # bajo el 10 % de la referencia son pocas búsquedas y no se muestra cifra

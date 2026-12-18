@@ -125,3 +125,19 @@ def test_unir_repetidas(monkeypatch):
     assert len(salida) == 2
     rau = next(s for s in salida if s["busqueda"].startswith("Tom"))
     assert len(rau["articulos"]) == 4  # sin repetir la publicación que estaba en los dos
+
+
+def test_cruce_y_cuadrante(monkeypatch):
+    from afluentes import metricas
+    monkeypatch.setattr(metricas, "_MEDIOS", {"Radio X", "Diario Y"})
+    monkeypatch.setattr(metricas, "nichos", lambda: {"farandula": {"grupo": "masivo"}, "futbol": {"grupo": "masivo"},
+                                                     "regiones": {"grupo": "identitario"}, "salud": {"grupo": "vida_cotidiana"},
+                                                     "hogar": {"grupo": "vida_cotidiana"}})
+    cfg = {"trasciende": {"min_nichos": 5, "min_grupos": 3, "min_nichos_con_voces": 2, "min_busquedas": 1}}
+    reached = ["farandula", "futbol", "hogar", "regiones", "salud"]
+    solo_medios = [{"fuente": "Radio X", "nicho": n} for n in reached]
+    cr = metricas.cruce(solo_medios, reached)
+    assert cr["grupos"] == ["identitario", "masivo", "vida_cotidiana"] and cr["nichos_con_voces"] == []
+    assert metricas.cuadrante(5, 2.0, cfg, cr) == "busca"          # 5 nichos, pero solo medios: no cruza
+    voces = solo_medios + [{"fuente": "Colegio A", "nicho": "salud"}, {"fuente": "Fundación B", "nicho": "hogar"}]
+    assert metricas.cuadrante(5, 2.0, cfg, metricas.cruce(voces, reached)) == "trascendio"
