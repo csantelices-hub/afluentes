@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-18",
- "titulares": 2736,
+ "titulares": 887,
  "fuentes_sin_datos": [
   {
    "fuente": "Radio Imagina",
@@ -9,32 +9,8 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Consejo Minero",
-   "nicho": "finanzas",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Déficit Cero",
    "nicho": "hogar",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Radio Kurruf",
-   "nicho": "pueblos",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Fundación Aitue",
-   "nicho": "pueblos",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Moe Varua Rapa Nui",
-   "nicho": "pueblos",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -52,7 +28,7 @@
   }
  ],
  "caidas_bruscas": [
-  "Déficit Cero"
+  "Ladera Sur"
  ],
  "google": {
   "consultadas": 323,
@@ -60,11 +36,11 @@
   "caido": false
  },
  "instagram": {
-  "publicaciones": 339,
+  "publicaciones": 0,
   "cuentas_con_error": 0,
-  "consultas": 68,
-  "pendientes": 402,
+  "consultas": 0,
+  "pendientes": 470,
   "en_pausa": 18,
-  "parada": "Meta informa 85% del tope usado"
+  "parada": "Meta informa 86% del tope usado"
  }
 }

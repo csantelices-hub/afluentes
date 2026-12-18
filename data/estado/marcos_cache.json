@@ -415,8 +415,8 @@
  "gobi-fe621e7d30bd": {
   "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
   "busqueda": "Tomás Rau",
-  "marco": "economia",
-  "resumen": "El ministro del Trabajo, Tomás Rau, renunció al cargo y el Presidente José Antonio Kast aceptó su salida, en medio de diferencias de criterio con Hacienda sobre prioridades económicas y presupuestarias.",
+  "marco": "conflicto",
+  "resumen": "El ministro del Trabajo, Tomás Rau, dejó su cargo tras la aceptación de su renuncia por parte del Presidente José Antonio Kast, en medio de diferencias con Hacienda.",
   "por": "ia"
  },
  "econ-ffec6c8b0c25": {
@@ -427,10 +427,10 @@
   "por": "ia"
  },
  "econ-bca710886c83": {
-  "nombre": "Banco Central proyecta recesión y inflación para 2026",
+  "nombre": "Proyección del Banco Central para 2026",
   "busqueda": "IPoM Banco Central",
   "marco": "economia",
-  "resumen": "El Banco Central proyecta para 2026 una contracción de 0,5% del PIB, inflación cercana al 5% y una postergación del retorno a la meta de 3%.",
+  "resumen": "El Banco Central proyecta una contracción de 0,5% del PIB para 2026 y una inflación cercana al 5%, con retorno a la meta del 3% postergado.",
   "por": "ia"
  },
  "segu-cbf995b5ab9e": {
@@ -441,10 +441,10 @@
   "por": "ia"
  },
  "prob-e3ba0740cb1c": {
-  "nombre": "Investigación penal contra exministro Poduje",
+  "nombre": "Investigación al exministro Poduje por reconstrucción",
   "busqueda": "Poduje",
-  "marco": "seguridad",
-  "resumen": "La Fiscalía y la PDI investigan al exministro de Vivienda Iván Poduje por irregularidades en la reconstrucción de El Olivar, con allanamientos en el Minvu y la incautación de su celular.",
+  "marco": "responsabilidad",
+  "resumen": "La PDI y la Fiscalía allanaron dependencias del Minvu, el Serviu y la Seremi de Vivienda en Valparaíso, en una investigación que involucra al exministro Iván Poduje por presunto fraude al Fisco en la reconstrucción de El Olivar, y se incautó su celular.",
   "por": "ia"
  },
  "anim-a0f288cac52d": {
@@ -518,17 +518,17 @@
   "por": "ia"
  },
  "depo-a9047a3c683e": {
-  "nombre": "Final de la Copa Chile entre Colo Colo y U",
+  "nombre": "Final de Copa Chile entre Colo Colo y U",
   "busqueda": "Copa Chile",
-  "marco": "humor",
-  "resumen": "La final de la Copa Chile 2026 entre Colo Colo y Universidad de Chile terminó con triunfo de la U por penales, en Rancagua, con disturbios por parte de hinchas en los alrededores del estadio.",
+  "marco": "conflicto",
+  "resumen": "La final de la Copa Chile 2026 entre Colo Colo y Universidad de Chile terminó con victoria azul por penales en El Teniente, con tensiones entre hinchas y declaraciones cruzadas.",
   "por": "ia"
  },
  "medi-71f1f5060050": {
-  "nombre": "Cargos de la SMA contra Anglo American por Mapocho",
-  "busqueda": "Anglo American",
-  "marco": "seguridad",
-  "resumen": "La Superintendencia del Medio Ambiente formuló cargos contra Anglo American Los Bronces por descargas contaminantes al río Mapocho, mientras municipios y organizaciones anuncian acciones legales.",
+  "nombre": "Contaminación del río Mapocho por Anglo American",
+  "busqueda": "Mapocho",
+  "marco": "responsabilidad",
+  "resumen": "La SMA formuló cargos contra Anglo American por las descargas de Los Bronces al río Mapocho, mientras municipios evalúan acciones legales y se presentan querellas.",
   "por": "ia"
  },
  "trab-8c99411621b3": {
@@ -569,22 +569,57 @@
  "medi-6e218f154023": {
   "nombre": "Anulación del Parque Nacional Desierto Florido",
   "busqueda": "Desierto Florido",
-  "marco": "economia",
-  "resumen": "El Segundo Tribunal Ambiental dejó sin efecto el decreto que creó el Parque Nacional Desierto Florido en Atacama, tras una reclamación de la Sonami.",
+  "marco": "conflicto",
+  "resumen": "El Segundo Tribunal Ambiental dejó sin efecto el decreto que creó el Parque Nacional Desierto Florido tras una reclamación de la Sonami, y se abrieron reacciones para revertir el fallo.",
   "por": "ia"
  },
  "segu-4df5bd05ce42": {
-  "nombre": "Caso de red criminal vinculada a sindicato minero",
-  "busqueda": "Sindicato minero",
-  "marco": "seguridad",
-  "resumen": "Investigación y megaoperativo policial contra una red criminal vinculada al sindicato minero Fadechi, con más de 20 detenidos, armas incautadas y ocho imputados con arresto domiciliario nocturno.",
+  "nombre": "Red criminal ligada a sindicato minero",
+  "busqueda": "sindicato minero",
+  "marco": "responsabilidad",
+  "resumen": "La Fiscalía y la PDI investigan a una red criminal vinculada al sindicato minero Fadechi, con operativos que dejaron más de 20 detenidos, ocho imputados con arresto domiciliario nocturno y incautaciones de armas, dinero y vehículos.",
   "por": "ia"
  },
  "segu-1773dfe27643": {
-  "nombre": "Búsqueda y hallazgo de carabinero en Machalí",
-  "busqueda": "Machalí carabinero",
-  "marco": "seguridad",
-  "resumen": "Un carabinero desaparecido tras ser arrastrado por la crecida de un río en Machalí fue encontrado muerto tras días de búsqueda.",
+  "nombre": "Búsqueda y hallazgo de carabinero arrastrado por río en Machalí",
+  "busqueda": "carabinero Machalí",
+  "marco": "humano",
+  "resumen": "Un carabinero desaparecido tras ser arrastrado por la crecida de un río en Machalí fue encontrado sin vida tras días de búsqueda.",
+  "por": "ia"
+ },
+ "gobi-f51a98ebf249": {
+  "nombre": "Cambio de gabinete del Presidente Kast",
+  "busqueda": "Schalper gabinete",
+  "marco": "responsabilidad",
+  "resumen": "El Presidente Kast realizó un cambio en su gabinete con la llegada de Diego Schalper y Ramírez, y el ajuste de Rincón a Economía.",
+  "por": "ia"
+ },
+ "trab-d9f3d65f483f": {
+  "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
+  "busqueda": "Tomás Rau",
+  "marco": "conflicto",
+  "resumen": "El ministro del Trabajo, Tomás Rau, renunció al cargo en medio de la crisis de desempleo y de diferencias con la política económica del Gobierno, que aceptó su salida.",
+  "por": "ia"
+ },
+ "gobi-60e9ce8345b1": {
+  "nombre": "Aprobación del Presidente Kast en encuestas",
+  "busqueda": "Cadem Kast",
+  "marco": "conflicto",
+  "resumen": "Encuestas Cadem y Criteria muestran caídas en la aprobación del Presidente Kast y alzas en su desaprobación, a un año de su elección.",
+  "por": "ia"
+ },
+ "vivi-263498f05904": {
+  "nombre": "Inversión pública en obras de bordes costeros",
+  "busqueda": "borde costero",
+  "marco": "economia",
+  "resumen": "Varios titulares informan sobre inversiones públicas anunciadas o iniciadas en obras de borde costero, pavimentación y litoral en distintas localidades de Chile.",
+  "por": "ia"
+ },
+ "trab-fa690a67c8f9": {
+  "nombre": "IFE para cesantes en reajuste del sector público",
+  "busqueda": "IFE cesantes",
+  "marco": "conflicto",
+  "resumen": "Durante la tramitación del reajuste del sector público, la Cámara aprobó indicaciones para crear un Ingreso Familiar de Emergencia para cesantes, pero el Senado las rechazó y eliminó.",
   "por": "ia"
  }
 }

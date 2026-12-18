@@ -1,17 +1,17 @@
 {
  "puntos": [
-  "Deporte y espectáculos concentra el mayor peso de la agenda semanal (28,2 %), seguido por economía y costo de vida (8,9 %) y seguridad y delincuencia (6,6 %).",
-  "Medio ambiente y clima tiene el mayor peso dentro del nicho ambientalista (56,2 %), con el caso de los cargos de la SMA contra Anglo American por el río Mapocho como narrativa central.",
-  "Los cambios de gabinete del Presidente José Antonio Kast y la renuncia de Tomás Rau dominan la conversación política, con presencia en varios nichos.",
-  "Varias narrativas aparecen en la mayoría de los nichos, aunque su peso y sus actores varían según el espacio donde se publican.",
-  "Algunas narrativas quedaron fuera de los nichos de derecha e izquierda digital, lo que sugiere cobertura concentrada en otros espacios."
+  "Deporte y espectáculos concentra el mayor peso de la agenda (28,4%) y sube 1,6 puntos, seguido de Economía y costo de vida (8,9%) y Gobierno y política (6,7%).",
+  "Medio ambiente y clima tiene un 53,3% de su cobertura en el nicho ambientalista, y la contaminación del Mapocho por Anglo American es la narrativa de mayor alcance con cinco nichos.",
+  "José Antonio Kast es el actor más mencionado de la semana (659 menciones, +73%), y su cambio de gabinete aparece en la lista de temas que no llegan a la derecha digital.",
+  "Varias narrativas nuevas de la semana, como la anulación del Parque Nacional Desierto Florido y la red criminal ligada a Fadechi, aparecen en cuatro o más nichos.",
+  "Cuatro fuentes no trajeron datos en algún canal y una cayó más de 70 %, así que algunas lecturas deben tomarse con cautela."
  ],
  "temas": [
   {
    "id": "deporte_espectaculos",
    "tema": "Deporte y espectáculos",
-   "peso": 28.2,
-   "cambio": 2.3,
+   "peso": 28.4,
+   "cambio": 1.6,
    "inclinacion": null,
    "lado": "",
    "actor": "Municipalidades"
@@ -20,34 +20,34 @@
    "id": "economia",
    "tema": "Economía y costo de vida",
    "peso": 8.9,
-   "cambio": 0.9,
+   "cambio": 0.6,
    "inclinacion": null,
    "lado": "",
    "actor": "Banco Central"
   },
   {
-   "id": "seguridad",
-   "tema": "Seguridad y delincuencia",
-   "peso": 6.6,
-   "cambio": 0.9,
-   "inclinacion": null,
-   "lado": "",
-   "actor": "Carabineros"
-  },
-  {
    "id": "gobierno_politica",
    "tema": "Gobierno y política",
-   "peso": 6.6,
-   "cambio": 0.5,
+   "peso": 6.7,
+   "cambio": 0.9,
    "inclinacion": null,
    "lado": "",
    "actor": "José Antonio Kast"
   },
   {
+   "id": "seguridad",
+   "tema": "Seguridad y delincuencia",
+   "peso": 6.6,
+   "cambio": 0.6,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Carabineros"
+  },
+  {
    "id": "medio_ambiente",
    "tema": "Medio ambiente y clima",
    "peso": 6.5,
-   "cambio": 0.6,
+   "cambio": 0.5,
    "inclinacion": null,
    "lado": "",
    "actor": "Anglo American"
@@ -56,27 +56,27 @@
  "analisis": [
   {
    "titulo": "Los temas de la semana",
-   "texto": "Deporte y espectáculos encabeza la agenda con 28,2 % del peso total y un alza de 2,3 puntos, aunque sus titulares son mayormente de entretenimiento y actividades culturales. Le siguen economía y costo de vida (8,9 %), seguridad y delincuencia (6,6 %) y gobierno y política (6,6 %). Medio ambiente y clima alcanza 6,5 %, con un alza leve de 0,6 puntos."
+   "texto": "Deporte y espectáculos encabeza la agenda con 28,4% de la cobertura publicada, con un alza de 1,6 puntos. Le siguen Economía y costo de vida (8,9%), Gobierno y política (6,7%) y Seguridad y delincuencia (6,6%). Medio ambiente y clima llega a 6,5%, con un aumento de 0,5 puntos. Las narrativas con más presencia son la contaminación del Mapocho por Anglo American, la renuncia de Tomás Rau al Ministerio del Trabajo y la anulación del Parque Nacional Desierto Florido."
   },
   {
    "titulo": "Quién los empuja",
-   "texto": "En el total de actores, José Antonio Kast aparece con 598 menciones y un alza de 64 %, seguido por Gobierno / La Moneda con 558 menciones. El Senado (326 menciones) y Anglo American (241) muestran alzas fuertes. Las menciones de Kast se concentran más en espacios de izquierda digital (94) que de derecha (36)."
+   "texto": "Los actores más nombrados son José Antonio Kast, el Gobierno / La Moneda y el Senado. Kast tiene 659 menciones, con 97 en el nicho de izquierda digital y 38 en el de derecha digital. El Gobierno aparece con 593 menciones, mayoritariamente en izquierda digital (115). Anglo American, con 250 menciones y un alza de 229%, se concentra en izquierda digital (44) y en ambientalismo (11). Carabineros, la Cámara de Diputados y las municipalidades completan la lista de actores frecuentes."
   },
   {
    "titulo": "Cómo lo cuenta cada lado",
-   "texto": "Como muestra de titulares, la derecha digital en gobierno y política destaca anuncios del Presidente, cambios de gabinete y figuras como Diego Schalper, mientras que en economía enfatiza la CPC y la inversión de impacto. La izquierda digital en economía y trabajo se centra en la renuncia del ministro Rau, las fracturas con Hacienda y el IFE para cesantes, y en seguridad enfatiza hallazgos de la Contraloría sobre patrullajes de Carabineros. Son ejemplos acotados, no un retrato completo."
+   "texto": "Según los titulares de muestra, la derecha digital cubre el tema de Economía con referencias a la CPC y al Banco Central, y el de Gobierno con el cambio de gabinete y figuras como Diego Schalper. En Seguridad destacan los titulares sobre el estado de excepción en La Araucanía. La izquierda digital pone el foco en la fiscalización de Carabineros, en los recortes ambientales y en las críticas a la gestión de Hacienda por la renuncia de Rau. Estas son solo muestras de titulares y no permiten generalizar el encuadre de cada nicho."
   },
   {
    "titulo": "El ángulo ambiental",
-   "texto": "En el nicho ambientalista, medio ambiente y clima tiene 56,2 % de peso, y los actores más mencionados son Anglo American, la SMA, comunidades y vecinos y tribunales ambientales. Los titulares ambientalistas abarcan desde el balance ambiental de 2026 y la desregulación hasta casos como Dominga y Forestal Arauco en Argentina."
+   "texto": "Medio ambiente y clima tiene 53,3% de su cobertura en el nicho ambientalista, y en ese nicho la agenda gira en torno a Anglo American, la SMA, comunidades y vecinos y tribunales ambientales. La contaminación del Mapocho aparece en cinco nichos, incluido el ambientalista. En el nicho de izquierda digital (11,5%) se publican balances sobre retrocesos regulatorios y recortes presupuestarios. La anulación del Parque Nacional Desierto Florido es una narrativa nueva que también aparece en ambientalismo."
   },
   {
    "titulo": "Qué mirar la próxima semana",
-   "texto": "Conviene seguir la evolución de la narrativa de la SMA contra Anglo American, que aparece en siete nichos, y el destino del IFE para cesantes, que el Gobierno anunció que llevará al Tribunal Constitucional. También sería relevante ver si el cambio de gabinete sigue ocupando la agenda de economía y política."
+   "texto": "Conviene seguir si la contaminación del Mapocho avanza hacia querellas de las municipalidades y si la anulación del Parque Nacional Desierto Florido tiene reacciones formales. También vale observar la evolución de las menciones a Kast tras el cambio de gabinete y el seguimiento de la investigación sobre el exministro Poduje."
   },
   {
    "titulo": "Con cautela",
-   "texto": "Los titulares de ejemplo son muestras pequeñas y no representan la totalidad de lo publicado por cada nicho. Los porcentajes miden agenda, no posturas. Hubo ocho fuentes sin datos en la última recolección y una con caída de más de 70 %, por lo que algunas cifras pueden estar incompletas."
+   "texto": "Los porcentajes miden agenda, no posturas. Los titulares y actores por nicho son muestras y no representan el total de cada nicho. Cuatro fuentes no entregaron datos en algún canal y una cayó más de 70 %, por lo que algunas cifras pueden estar incompletas. La inclinación entre derecha e izquierda y la medida de búsquedas en Google están en revisión y no se usan en este informe."
   }
  ],
  "por": "ia",
@@ -100,20 +100,20 @@
    "tema": "Economía y costo de vida"
   },
   {
-   "titulo": "Voté a favor de la prórroga del estado de excepción en La Araucanía.",
-   "enlace": "https://www.instagram.com/reel/DhB7SiFNaYE/",
-   "fuente": "Rodolfo Carter",
-   "fecha": "2026-12-17",
+   "titulo": "Kast modifica diseño de su gabinete y opta por figuras políticas / Marcela Cubillos valora inminente designación de Diego Schalper",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSEJrNk5LeDByTlBtb3lEak1XUklQZ3RMdGFhSTdJS3JER2t0dU9NdldfTF9xckNoUmVDTDExVTltQkJuZnpyQmtpSndHQUdTUjhNYWJWbWRBTHU2T2lPaEhBVHVnNHh1dlRmNlplNkNHRHowR3dCQTJDSjlON0RwRElCanhqRURVUlY2Z09GZmttNm9VQ0NUbll5bWlvN3JOcE9QWk1XSl9lT0xOOWZXMDBhRmVhOUNqcUhleGtQemdFUnFjTEt2Rm5RckphalkzbFREa3MzQk5sVElNQ2hiQUlna1VDQ1Y1cnh6QTJ6aTdIdEVrZDI3amlWWlpLOGRoVm1Ta2k0TGhBdkE?oc=5",
+   "fuente": "El Líbero",
+   "fecha": "2026-12-18",
    "lado": "derecha",
-   "tema": "Seguridad y delincuencia"
+   "tema": "Gobierno y política"
   },
   {
-   "titulo": "Contraloría: 6 unidades de Carabineros acumularon 491 días sin hacer patrullajes preventivos durante último año del gobierno de Boric",
-   "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPVGVXRXBkWF9aN2l5SVR4eGUxWEtPbGQxY3dKR0J0LUp0d0p2OGlSQ3lNWjhicTBwMFhpa244aEdfaFN6ejhZMTEyUnVBaFV4Z0laRmVSYVNGMEZxNnNja0FwOUZpbkJfMDI1QTlnLTRrcnBLenZiMUhsUE04UWF3dDFGNVpDNENnY1YtR0I0YXdmQkxla3AzbU0zRC1rYUtwWWE0SFJVTTJsUTllbEl4TExTTTlaYUZZeWpWMm9IZ1pKMkU3akYtR3Fya0tmOWRFZGZBQnEwOXEtNGRHUmNYNnVicU1sTzBGdGNXaGVrc1llc2FvRERTT3RWUmczWkdhdVpZ?oc=5",
-   "fuente": "El Ciudadano",
+   "titulo": "Noticias sobre Ximena Lincolao",
+   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RZTBnVGFtc2kyY2l3RmlFaHB3ZXVBVkNjczR2eWEtZnlFUkZLTUo0MFd0MDd2OEFNWUU1a3pWSkJSWWJfUjNrdzdzNVJaUUpqMFhaNU9nWTYyY3A2?oc=5",
+   "fuente": "El Desconcierto",
    "fecha": "2026-12-18",
    "lado": "izquierda",
-   "tema": "Seguridad y delincuencia"
+   "tema": "Gobierno y política"
   }
  ],
  "en_revision": [
