@@ -1,0 +1,361 @@
+{
+ "fecha": "2026-12-18",
+ "dias": 30,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 6,
+  "motores": {
+   "yahoo": {
+    "ok": 6,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "bing": {
+    "ok": 2,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "d3",
+   "nicho": "derecha",
+   "nombre": "Sin Filtros streaming",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "d2",
+   "nicho": "derecha",
+   "nombre": "Sin Filtros streaming",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "d7",
+   "nicho": "derecha",
+   "nombre": "Próceres streaming",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "d8",
+   "nicho": "derecha",
+   "nombre": "Próceres streaming",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "d6",
+   "nicho": "derecha",
+   "nombre": "Próceres streaming",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "@proceres",
+    "cid": "UClzftq8gBkBTHYEsd2LFchw",
+    "titulo": "Próceres",
+    "ultima": "2024-01-02"
+   },
+   "ultima": "2024-01-02",
+   "activa": false
+  },
+  {
+   "id": "d11",
+   "nicho": "derecha",
+   "nombre": "El Nacional Libertario Johannes Kaiser",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "d12",
+   "nicho": "derecha",
+   "nombre": "Axel Kaiser",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "d13",
+   "nicho": "derecha",
+   "nombre": "Axel Kaiser",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "d14",
+   "nicho": "derecha",
+   "nombre": "Teresa Marinovic",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "d4",
+   "nicho": "derecha",
+   "nombre": "Sin Filtros streaming",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "@SinFiltrosTV",
+    "cid": "UC52U1CnbrvqyvM_C62OE-vg",
+    "titulo": "Sin Filtros Sports",
+    "ultima": "2026-08-20"
+   },
+   "ultima": "2026-08-20",
+   "activa": false
+  },
+  {
+   "id": "d10",
+   "nicho": "derecha",
+   "nombre": "El Nacional Libertario Johannes Kaiser",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "@elnacionallibertario",
+    "cid": "UC2tdSec2KF32KGz6E9YWRQA",
+    "titulo": "El Nacional-Libertario",
+    "ultima": "2026-12-18"
+   },
+   "ultima": "2026-12-18",
+   "activa": true
+  },
+  {
+   "id": "d15",
+   "nicho": "derecha",
+   "nombre": "Teresa Marinovic",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "d17",
+   "nicho": "derecha",
+   "nombre": "Gonzalo de la Carrera",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "d5",
+   "nicho": "derecha",
+   "nombre": "Próceres streaming",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "d16",
+   "nicho": "derecha",
+   "nombre": "Gonzalo de la Carrera",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q109891959",
+     "label": "Gonzalo de la Carrera",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "gonzalodelacarrera",
+    "nombre": "Gonzalo de La Carrera",
+    "seguidores": 38030,
+    "publicaciones": 1103,
+    "ultima": "2026-12-06",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-06",
+   "activa": true
+  },
+  {
+   "id": "d21",
+   "nicho": "derecha",
+   "nombre": "Fundación Nueva Mente",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "@nuevamente",
+    "cid": "UCzyxrbQoPsjiWE56lThzFPQ",
+    "titulo": "nuevamente",
+    "ultima": "2009-09-25"
+   },
+   "ultima": "2009-09-25",
+   "activa": false
+  },
+  {
+   "id": "d9",
+   "nicho": "derecha",
+   "nombre": "El Nacional Libertario Johannes Kaiser",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "nacional_libertario",
+    "nombre": "Johannes Kaiser",
+    "seguidores": 6172,
+    "publicaciones": 14,
+    "ultima": "2021-08-31",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "youtube": {
+    "ref": "@ElNacionalLibertario",
+    "cid": "UC2tdSec2KF32KGz6E9YWRQA",
+    "titulo": "El Nacional-Libertario",
+    "ultima": "2026-12-18"
+   },
+   "ultima": "2026-12-18",
+   "activa": true
+  },
+  {
+   "id": "d19",
+   "nicho": "derecha",
+   "nombre": "Pivotes",
+   "accion": null,
+   "wikidata": [],
+   "web": {
+    "dominio": "pivotes.cl",
+    "responde": true,
+    "final": "https://www.pivotes.cl/",
+    "titulo": "Pivotes - Centro de Incidencia Pública",
+    "site_name": "Pivotes",
+    "ig_enlazados": [
+     "pivotes_cl"
+    ],
+    "yt_enlazados": [
+     "@pivotes_cl"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-17",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "pivotes_cl",
+    "nombre": "Pivotes",
+    "seguidores": 18985,
+    "publicaciones": 1532,
+    "ultima": "2026-12-17",
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@pivotes_cl",
+    "cid": "UCR8UKxkbkqn4NQiGgzRz52w",
+    "titulo": "Pivotes",
+    "ultima": "2026-12-17"
+   },
+   "ultima": "2026-12-17",
+   "activa": true
+  },
+  {
+   "id": "d18",
+   "nicho": "derecha",
+   "nombre": "Sentido Común",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q123036555",
+     "label": "Sentido Común",
+     "desc": "partido político chileno"
+    }
+   ],
+   "notas": [
+    "sitio sentidocomun.cl (planilla): ConnectionError"
+   ],
+   "instagram": {
+    "handle": "psentidocomunchile",
+    "nombre": "Sentido Común",
+    "seguidores": 376,
+    "publicaciones": 43,
+    "ultima": "2024-05-01",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2024-05-01",
+   "activa": false
+  },
+  {
+   "id": "d1",
+   "nicho": "derecha",
+   "nombre": "Sin Filtros streaming",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "sin.filtro.streaming",
+    "nombre": "Sin Filtro",
+    "seguidores": 392,
+    "publicaciones": 20,
+    "ultima": "2026-12-15",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@SinFiltrosCL",
+    "cid": "UCOBu5VN5efUg0LAd65-a-oQ",
+    "titulo": "SINFILTROSCL",
+    "ultima": "2025-08-17"
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "d20",
+   "nicho": "derecha",
+   "nombre": "Fundación Nueva Mente",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "fnuevamente",
+    "nombre": "Fundación Nueva Mente",
+    "seguidores": 103803,
+    "publicaciones": 4093,
+    "ultima": "2026-12-17",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-17",
+   "activa": true
+  }
+ ]
+}
