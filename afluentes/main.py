@@ -44,6 +44,7 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     # La comparación con la semana anterior se hace con los grupos ya limpios (antes se hacía con los grupos crudos).
     narrativas.semana_anterior(top, previos)
     top.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
+    confirmadas = len(top)
     top = top[: cfg["max_narrativas"]]
 
     terminos = [n["busqueda"] for n in top if n.get("busqueda")] + [t["busqueda"] for t in temas_fijos()]
@@ -77,12 +78,13 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     datos["agenda"]["series"] = agenda.series(fecha)
     datos["actores"] = actores.semana(arts, previos)
     datos["kpis"] = {
-        # Grupos con al menos 5 fuentes distintas (antes se contaban todos los grupos de 3 o más, y con la
-        # agrupación por tema esa cifra dejó de ser comparable: la versión 2 no se compara con la 1).
-        "narrativas": sum(1 for n in todas if len({a["fuente"] for a in n["articulos"]}) >= 5),
-        "narrativas_def": 2,
+        # Narrativas que la IA confirmó como una misma noticia (sin mezclas) y que quedaron tras unir las repetidas,
+        # entre los grupos más grandes revisados. Antes se contaban los grupos crudos de 5 o más fuentes (cientos,
+        # con mezclas y repetidos): la versión 3 no se compara con las anteriores.
+        "narrativas": confirmadas,
+        "narrativas_def": 3,
         "narrativas_previas": (previo.get("kpis") or {}).get("narrativas")
-        if (previo.get("kpis") or {}).get("narrativas_def") == 2 else None,
+        if (previo.get("kpis") or {}).get("narrativas_def") == 3 else None,
         "trascendieron": sum(1 for r in narr if r["cuadrante"] == "trascendio"),
         "nuevas_creciendo": sum(1 for r in narr if r["nueva"] and r["n_nichos"] >= 2),
         "nichos": len(datos["nichos"]),
