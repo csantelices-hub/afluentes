@@ -879,7 +879,10 @@
  "iglesia.cl": {},
  "caritaschile.org": {},
  "ellibero.cl": {},
- "lyd.org": {},
+ "lyd.org": {
+  "feed": "https://lyd.org/feed/",
+  "buscado": "2026-12-19"
+ },
  "radioagricultura.cl": {},
  "eldesconcierto.cl": {},
  "elsiglo.cl": {},

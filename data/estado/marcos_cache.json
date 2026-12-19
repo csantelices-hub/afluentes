@@ -535,7 +535,7 @@
   "nombre": "Debate sobre el IFE para cesantes",
   "busqueda": "IFE cesantes",
   "marco": "conflicto",
-  "resumen": "Disputa en el Congreso chileno sobre el proyecto de IFE para cesantes, con el ministro Quiroz oponiéndose y anunciando acudir al Tribunal Constitucional, mientras el Senado lo rechaza o declara inadmisible.",
+  "resumen": "El Senado rechazó o declaró inadmisible el IFE para cesantes aprobado por la Cámara de Diputados, tras cuestionamientos del ministro Quiroz sobre su constitucionalidad, y la disputa volvería a la Cámara.",
   "por": "ia"
  },
  "gobi-568b739928a9": {
@@ -654,7 +654,63 @@
   "nombre": "Búsqueda y hallazgo de carabinero en Machalí",
   "busqueda": "Machalí carabinero",
   "marco": "humano",
-  "resumen": "Un carabinero desaparecido tras ser arrastrado por la crecida de un río en Machalí fue encontrado sin vida durante la búsqueda.",
+  "resumen": "Un carabinero desaparecido tras ser arrastrado por la crecida de un río en Machalí fue encontrado sin vida en el río Cachapoal tras días de búsqueda.",
+  "por": "ia"
+ },
+ "gobi-1cdac8cd8a08": {
+  "nombre": "Cuarto cambio de gabinete de Kast",
+  "busqueda": "Tomás Rau",
+  "marco": "conflicto",
+  "resumen": "El Presidente José Antonio Kast realizó su cuarto cambio de gabinete tras la renuncia del ministro del Trabajo, Tomás Rau, en medio de diferencias económicas con el Gobierno.",
+  "por": "ia"
+ },
+ "medi-31002bf15cf0": {
+  "nombre": "Cargos de la SMA contra Anglo American",
+  "busqueda": "Anglo American",
+  "marco": "responsabilidad",
+  "resumen": "La Superintendencia del Medio Ambiente formuló cargos contra Anglo American por la contaminación del río Mapocho provocada por Los Bronces.",
+  "por": "ia"
+ },
+ "gobi-b95c301a3893": {
+  "nombre": "Cambio de gabinete con Schalper y Ramírez",
+  "busqueda": "Guillermo Ramírez",
+  "marco": "conflicto",
+  "resumen": "El presidente José Antonio Kast realizó un cambio de gabinete e incorporó a los diputados Diego Schalper y Guillermo Ramírez como ministros, generando debate sobre su llegada al Gobierno.",
+  "por": "ia"
+ },
+ "gobi-db3d40661d72": {
+  "nombre": "Diego Schalper asume como ministro del Trabajo",
+  "busqueda": "Diego Schalper",
+  "marco": "economia",
+  "resumen": "Diego Schalper, diputado de RN, asume como ministro del Trabajo y Previsión Social en reemplazo de Tomás Rau en el gobierno de José Antonio Kast.",
+  "por": "ia"
+ },
+ "econ-cc0927e447a0": {
+  "nombre": "Nuevo bono por hijo anunciado por Kast",
+  "busqueda": "bono hijo",
+  "marco": "economia",
+  "resumen": "El Presidente Kast anunció un nuevo bono por hijo de hasta $100 mil para familias vulnerables, con montos que podrían duplicarse en caso de cesantía.",
+  "por": "ia"
+ },
+ "reli-2836e4c8a6c3": {
+  "nombre": "Centenario de la coronación de la Virgen del Carmen",
+  "busqueda": "Virgen del Carmen",
+  "marco": "identidad",
+  "resumen": "Diversas diócesis, parroquias e instituciones de Chile celebran los 100 años de la coronación canónica de la Virgen del Carmen como Reina y Patrona de Chile, con rutas patrimoniales, misas, procesiones y actividades culturales.",
+  "por": "ia"
+ },
+ "segu-baef6f3b5953": {
+  "nombre": "Detención de Angélica Sepúlveda y su paso por calabozo",
+  "busqueda": "Angélica Sepúlveda",
+  "marco": "humano",
+  "resumen": "Angélica Sepúlveda fue detenida por Carabineros tras una riña con una mujer venezolana, pasó por un calabozo y relató su experiencia.",
+  "por": "ia"
+ },
+ "trab-df2616e62893": {
+  "nombre": "Debate sobre flexibilizar la jornada de 40 horas",
+  "busqueda": "40 horas",
+  "marco": "conflicto",
+  "resumen": "Parlamentarios y el ministro del Trabajo debaten postergar o flexibilizar la aplicación de la ley de 40 horas, con críticas cruzadas entre oposición y oficialismo.",
   "por": "ia"
  }
 }

@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-18",
- "titulares": 541,
+ "fecha": "2026-12-19",
+ "titulares": 2612,
  "fuentes_sin_datos": [
   {
    "fuente": "Radio Imagina",
@@ -9,8 +9,50 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Cámara Chilena de la Construcción",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Corproa Atacama",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Comunidad Mujer",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Déficit Cero",
    "nicho": "hogar",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Emol Tecnología",
+   "nicho": "tecnologia",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Partido Republicano",
+   "nicho": "derecha",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Fundación Jaime Guzmán",
+   "nicho": "derecha",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Horizontal",
+   "nicho": "derecha",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -28,18 +70,21 @@
   }
  ],
  "caidas_bruscas": [
-  "Ladera Sur"
+  "El Austral de Osorno",
+  "Partido Republicano",
+  "Radio Carolina",
+  "TVN"
  ],
  "google": {
-  "consultadas": 324,
+  "consultadas": 326,
   "fallidas": 0,
   "caido": false
  },
  "instagram": {
-  "publicaciones": 252,
+  "publicaciones": 137,
   "cuentas_con_error": 0,
-  "consultas": 78,
-  "pendientes": 395,
+  "consultas": 64,
+  "pendientes": 409,
   "en_pausa": 17,
   "parada": "Meta informa 85% del tope usado"
  }

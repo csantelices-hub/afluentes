@@ -1,17 +1,17 @@
 {
  "puntos": [
-  "Medio ambiente y clima crece 0,6 puntos y es el tema donde más pesa el nicho ambientalista (55,8% de su agenda).",
-  "Gobierno y política concentra más atención en la derecha digital (31,2%) que en la izquierda (18,5%), con foco en los cambios de gabinete de Kast.",
-  "Deporte y espectáculos sigue siendo el tema de mayor peso total (28,4%), repartido casi parejo entre nichos.",
-  "Las narrativas dominantes de la semana son conflictos políticos y económicos: el IFE para cesantes, la renuncia de Tomás Rau y el cambio de gabinete.",
-  "Hay cuatro fuentes sin datos en algún canal y una con caída fuerte, por lo que algunas cifras pueden estar incompletas."
+  "Deporte y espectáculos es el tema de mayor peso de la semana (27,9 %), aunque bajó 0,3 puntos.",
+  "Economía y costo de vida y Gobierno y política crecieron, con 0,6 y 0,8 puntos respectivamente.",
+  "Medio ambiente y clima concentra la mayor presencia del nicho ambientalista (56,6 %), con los cargos de la SMA contra Anglo American como narrativa central.",
+  "El cuarto cambio de gabinete de Kast y el debate sobre el IFE para cesantes aparecen solo en algunos nichos, lo que las deja en la lista de brechas.",
+  "Cuatro fuentes trajeron muy por debajo de su promedio y once no entregaron datos en algún canal, por lo que las cifras deben leerse con cautela."
  ],
  "temas": [
   {
    "id": "deporte_espectaculos",
    "tema": "Deporte y espectáculos",
-   "peso": 28.4,
-   "cambio": 0.1,
+   "peso": 27.9,
+   "cambio": -0.3,
    "inclinacion": null,
    "lado": "",
    "actor": "Municipalidades"
@@ -19,8 +19,8 @@
   {
    "id": "economia",
    "tema": "Economía y costo de vida",
-   "peso": 9.1,
-   "cambio": 0.1,
+   "peso": 9.3,
+   "cambio": 0.6,
    "inclinacion": null,
    "lado": "",
    "actor": "Banco Central"
@@ -28,8 +28,8 @@
   {
    "id": "gobierno_politica",
    "tema": "Gobierno y política",
-   "peso": 7.3,
-   "cambio": 0.3,
+   "peso": 7.6,
+   "cambio": 0.8,
    "inclinacion": null,
    "lado": "",
    "actor": "José Antonio Kast"
@@ -37,7 +37,7 @@
   {
    "id": "medio_ambiente",
    "tema": "Medio ambiente y clima",
-   "peso": 6.4,
+   "peso": 6.5,
    "cambio": 0.6,
    "inclinacion": null,
    "lado": "",
@@ -56,32 +56,32 @@
  "analisis": [
   {
    "titulo": "Los temas de la semana",
-   "texto": "La semana se concentra en deporte y espectáculos (28,4% del peso total), seguido por economía y costo de vida (9,1%) y gobierno y política (7,3%). Medio ambiente y clima sube 0,6 puntos, mientras que seguridad baja 0,9. Las narrativas nuevas más visibles son el debate sobre el IFE para cesantes, la renuncia de Tomás Rau al Ministerio del Trabajo, el tornado EF0 en Puerto Montt, el operativo contra una organización vinculada a Fadechi y la anulación del juicio del caso SQM."
+   "texto": "Deporte y espectáculos encabeza la agenda con 27,9 % de lo publicado, seguido de Economía y costo de vida (9,3 %), Gobierno y política (7,6 %) y Medio ambiente y clima (6,5 %). Economía y Gobierno y política son los temas que más subieron esta semana, y Trabajo y pensiones registra el mayor aumento relativo, 1,2 puntos. Las narrativas más destacadas son los cargos de la SMA contra Anglo American, el nuevo bono por hijo anunciado por Kast y el debate sobre la jornada de 40 horas."
   },
   {
    "titulo": "Quién los empuja",
-   "texto": "Los actores más mencionados son José Antonio Kast (723 menciones, con un alza de 74%), el Gobierno / La Moneda (622) y el Senado (321, con un alza de 253%). Anglo American aparece con 253 menciones, sobre todo desde la izquierda digital (44) y el ambientalismo (11). En el ámbito económico destacan el Banco Central y el Ministerio de Hacienda, y en trabajo, el Ministerio del Trabajo, que crece con fuerza en la semana."
+   "texto": "José Antonio Kast es el actor más mencionado de la semana, con 778 menciones y un aumento de 90 %, la mayoría en el lado de izquierda digital (97 frente a 43 en derecha). El Gobierno / La Moneda suma 660 menciones, también concentradas en izquierda (113). El Senado (333 menciones, +261 %) y Anglo American (305, +192 %) muestran los mayores crecimientos entre los actores con volumen. En el nicho ambientalista, Anglo American y la SMA son los actores que más aparecen."
   },
   {
    "titulo": "Cómo lo cuenta cada lado",
-   "texto": "En la derecha digital aparecen titulares sobre el gabinete de Kast, la figura de Franco Parisi y temas como la permisología, con un tono de disputa interna en varios casos. En la izquierda digital predominan titulares sobre la renuncia de Rau, las cifras de desempleo, el balance ambiental y la contraloría sobre Carabineros, con foco en críticas al gobierno. Son muestras pequeñas y no permiten generalizar el tono de cada nicho."
+   "texto": "Según los titulares de muestra, la derecha digital aborda Economía con foco en la CPC, el nombramiento de un exministro de Bachelet y nuevos bonos, y en Gobierno y política habla de la Segpres y del bloqueo legislativo. La izquierda digital pone el acento en el costo de vida, en críticas a modificaciones tributarias y en el bono para cesantes, y en Gobierno cubre temas como premios incómodos al Gobierno y un homenaje a Pinochet. En ambos casos son muestras pequeñas y no representan la totalidad de cada nicho."
   },
   {
    "titulo": "El ángulo ambiental",
-   "texto": "El ambientalismo concentra su agenda en medio ambiente y clima (55,8% de su publicación), con titulares sobre Anglo American, la SMA, el balance ambiental de Chile y el caso de Dominga. La izquierda digital también publica sobre estos temas (11,4%), mientras la derecha digital lo hace poco (1,2%), con titulares sobre derechos de agua y la relación entre inversión y medio ambiente."
+   "texto": "Medio ambiente y clima es el tema donde el nicho ambientalista tiene mayor presencia (56,6 % de sus publicaciones), mientras que la derecha digital lo trata en 0,9 % y la izquierda en 11,6 %. Los titulares ambientalistas de muestra hablan de tribunales ambientales, comunidades y el caso de Los Bronces. Dentro de la izquierda digital, la narrativa de la SMA contra Anglo American aparece en el nicho de regiones y en el de izquierda."
   },
   {
    "titulo": "Qué mirar la próxima semana",
-   "texto": "Conviene seguir la evolución del debate sobre el IFE para cesantes, la reacción al nuevo gabinete y la cobertura de Anglo American y la SMA. También vale observar si la tasa de interés y las proyecciones del Banco Central siguen ocupando espacio en finanzas y en la izquierda digital."
+   "texto": "Conviene seguir la evolución de las narrativas nuevas (el debate sobre el IFE para cesantes, la muerte de un carabinero en Machalí y la detención de Angélica Sepúlveda) y ver si ganan presencia en más nichos. También vale observar si el debate sobre la jornada de 40 horas y el bono por hijo mantienen su tendencia al alza, y si el caso de Anglo American sigue presente en el nicho ambientalista."
   },
   {
    "titulo": "Con cautela",
-   "texto": "Los porcentajes miden la agenda de cada nicho, no sus posturas. Los titulares son ejemplos y no un muestreo completo. Cuatro fuentes no trajeron datos en algún canal y una cayó más de 70%, así que algunas cifras pueden estar subestimadas. Las mediciones de inclinación y de búsquedas en Google están en revisión y no se usan en esta minuta."
+   "texto": "Los porcentajes miden la agenda de cada nicho, no posturas políticas. Los titulares y actores citados son muestras y no el universo completo. Cuatro fuentes bajaron más de 70 % frente a su promedio y once no entregaron datos en algún canal, por lo que algunas cifras podrían estar incompletas. Las mediciones de inclinación y de búsquedas en Google están en revisión y no se usan en esta minuta."
   }
  ],
  "por": "ia",
  "semana": "2026-S51",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "titulares": [
   {
    "titulo": "Antonio Walker asume como presidente de la CPC - El Líbero",
@@ -92,26 +92,26 @@
    "tema": "Economía y costo de vida"
   },
   {
-   "titulo": "Noticias sobre Ministerio de Hacienda",
-   "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10WmF0aEhuLTNUeEZOM05CQzZMLXJhYy1iQ2RVSmxMM1phLUR5ODlMRXJkSnprX3hyVllBa1FleEl2dkktQjJjMjlzVTY4Q1JUaUlUTGpBbHp5OVUyUDFLaWNB?oc=5",
-   "fuente": "El Desconcierto",
-   "fecha": "2026-12-18",
+   "titulo": "¿Herencia, decisiones o shock externo? Economistas confrontan diagnósticos sobre el complejo 2026",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM2RQRTAyM3ZhNEh5aGtHMVB1UXUzR0dtMVVIVU5fdGplR1pSajBzYkFqQ3RiRUpUNEZBWVNxTVBsR2I5aUNfVGlaSTVFZGxsekh6aEFoR0lhM2ozZWhQS3dIa3plVjZ2RnJIQkluOGIzVllQWmVoSkdHWUNvQjZ3a3gxVVZfcDNWN19NWjV3ZTBmcEdmb01QSzJhd3NtWkxfMjFPMEl0eEd2RzVEUDNTSUNzUjhJcjk0YVd0R1c3UjRPNWNIY0t6OTFn?oc=5",
+   "fuente": "Radio Universidad de Chile",
+   "fecha": "2026-12-19",
    "lado": "izquierda",
    "tema": "Economía y costo de vida"
   },
   {
-   "titulo": "Kast modifica diseño de su gabinete y opta por figuras políticas / Marcela Cubillos valora inminente designación de Diego Schalper",
-   "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSEJrNk5LeDByTlBtb3lEak1XUklQZ3RMdGFhSTdJS3JER2t0dU9NdldfTF9xckNoUmVDTDExVTltQkJuZnpyQmtpSndHQUdTUjhNYWJWbWRBTHU2T2lPaEhBVHVnNHh1dlRmNlplNkNHRHowR3dCQTJDSjlON0RwRElCanhqRURVUlY2Z09GZmttNm9VQ0NUbll5bWlvN3JOcE9QWk1XSl9lT0xOOWZXMDBhRmVhOUNqcUhleGtQemdFUnFjTEt2Rm5RckphalkzbFREa3MzQk5sVElNQ2hiQUlna1VDQ1Y1cnh6QTJ6aTdIdEVrZDI3amlWWlpLOGRoVm1Ta2k0TGhBdkE?oc=5",
+   "titulo": "Los republicanos van por la Segpres: Benjamín Moreno asoma como carta para reemplazar a José García Ruminot",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQmQxQm1mM29nRDY0U0dIeXVPVXhkUUtVTTJXN0VkNEw1V1ZsT3pkbFh4dkItT05QMGl1WVNsWGYzRGJYY29GZTdPTW9JZ3c5WjEyaEdWREx3ZmpOM2ZRd2pRRGQtbWxrRG8zRm1YbzhZZnVFUFl0NWhhX051NDFDY1pGSWlpbHVBTGp5cHVtcHNtVGVvQzh2dVIzcmYtdWlmTE1CcnlLWUJTNzN4ZU9rNWRwQlloRHRuOWFLT3hWTFNhUkJGYm5MY1FxVzlnY1IyVnlmNw?oc=5",
    "fuente": "El Líbero",
-   "fecha": "2026-12-18",
+   "fecha": "2026-12-19",
    "lado": "derecha",
    "tema": "Gobierno y política"
   },
   {
-   "titulo": "Noticias sobre Ximena Lincolao",
-   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RZTBnVGFtc2kyY2l3RmlFaHB3ZXVBVkNjczR2eWEtZnlFUkZLTUo0MFd0MDd2OEFNWUU1a3pWSkJSWWJfUjNrdzdzNVJaUUpqMFhaNU9nWTYyY3A2?oc=5",
-   "fuente": "El Desconcierto",
-   "fecha": "2026-12-18",
+   "titulo": "Nueva Directiva Regional de Ñuble Asume en Solemne Ceremonia",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTE1xX3pfRkwwRGpXQ3dXcl9IV3NGdS1Wb1BwLTV6SV9CeXZZUl9IQ1k1ZnFiTVFRdnZiUm1wbzd2a1RXeTF6eThGZ0M0eGR6TFNkZWlsQTU2UkppMm4ybUItbG9EVzFTNU5NbHhqY1NjTmJDX18tTHpHS3lVc0Z6TGRUbjVVN05fcHdMQklTWQ?oc=5",
+   "fuente": "PPD",
+   "fecha": "2026-12-19",
    "lado": "izquierda",
    "tema": "Gobierno y política"
   }
