@@ -1,0 +1,985 @@
+{
+ "fecha": "2026-12-20",
+ "dias": 30,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 58,
+  "motores": {
+   "yahoo": {
+    "ok": 14,
+    "vacio": 1,
+    "bloqueado": false
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "bing": {
+    "ok": 0,
+    "vacio": 2,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 2,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "g2",
+   "nicho": "derecha",
+   "nombre": "Instituto Libertad",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ilibertadchile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g4",
+   "nicho": "derecha",
+   "nombre": "Instituto Res Pública",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "institutorespublica",
+    "nombre": "Instituto Res Publica",
+    "seguidores": 323,
+    "publicaciones": 65,
+    "ultima": "2023-05-31",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2023-05-31",
+   "activa": false
+  },
+  {
+   "id": "g6",
+   "nicho": "derecha",
+   "nombre": "Observatorio Judicial",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "obsjudicial",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g8",
+   "nicho": "derecha",
+   "nombre": "Partido Social Cristiano",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "psc_chile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g3",
+   "nicho": "derecha",
+   "nombre": "Instituto Res Pública",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "respublicachile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "respublica_cl",
+    "nombre": "Instituto Res Publica",
+    "seguidores": 26570,
+    "publicaciones": 2667,
+    "ultima": "2026-12-18",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-18",
+   "activa": true
+  },
+  {
+   "id": "g5",
+   "nicho": "derecha",
+   "nombre": "Observatorio Judicial",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "observatoriojudicial",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "observatorio.judicial",
+    "nombre": "Observatorio Judicial Firma-Legal",
+    "seguidores": 11,
+    "publicaciones": 28,
+    "ultima": "2026-03-23",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-03-23",
+   "activa": false
+  },
+  {
+   "id": "g1",
+   "nicho": "derecha",
+   "nombre": "Instituto Libertad",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q135439189",
+     "label": "Instituto Libertad",
+     "desc": "Think tank chileno"
+    },
+    {
+     "qid": "Q6541314",
+     "label": "Libertad y Desarrollo",
+     "desc": "organization"
+    }
+   ],
+   "web": {
+    "dominio": "lyd.org",
+    "responde": true,
+    "final": "https://lyd.org/",
+    "titulo": "Libertad y Desarrollo | CENTRO DE ESTUDIOS E INVESTIGACION QUE PROMUEVE LOS VALORES Y PRINCIPIOS DE UNA SOCIEDAD LIBRE.",
+    "site_name": "Libertad y Desarrollo",
+    "ig_enlazados": [
+     "lydchile"
+    ],
+    "yt_enlazados": [
+     "user/LibertadyDesarrollo"
+    ],
+    "rss": "https://lyd.org/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-20",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "institutolibertad",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "lydchile",
+    "nombre": "Libertad y Desarrollo",
+    "seguidores": 22431,
+    "publicaciones": 1412,
+    "ultima": "2026-12-18",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UC1kBn-pkSepyMFMbLh0xRWg",
+    "cid": "UC1kBn-pkSepyMFMbLh0xRWg",
+    "titulo": "Libertad y Desarrollo Chile",
+    "ultima": "2026-12-17"
+   },
+   "ultima": "2026-12-20",
+   "activa": true
+  },
+  {
+   "id": "g7",
+   "nicho": "derecha",
+   "nombre": "Partido Social Cristiano",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "partidosocialcristiano",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "partidosocialcristiano2019",
+    "nombre": "Partido Social Cristiano➕",
+    "seguidores": 4368,
+    "publicaciones": 1,
+    "ultima": "2019-03-04",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2019-03-04",
+   "activa": false
+  },
+  {
+   "id": "g10",
+   "nicho": "derecha",
+   "nombre": "Demócratas",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "democratas.chile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g9",
+   "nicho": "derecha",
+   "nombre": "Demócratas",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "partidodemocratas",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    },
+    {
+     "handle": "democratas",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g11",
+   "nicho": "derecha",
+   "nombre": "Amarillos por Chile",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q114582673",
+     "label": "Amarillos por Chile",
+     "desc": "partido político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "amarillosxchile",
+    "nombre": "AmarillosxChile",
+    "seguidores": 736,
+    "publicaciones": 13,
+    "ultima": "2021-12-07",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2021-12-07",
+   "activa": false
+  },
+  {
+   "id": "g12",
+   "nicho": "derecha",
+   "nombre": "Amarillos por Chile",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "amarillosporchile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g14",
+   "nicho": "derecha",
+   "nombre": "Chile Vamos",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "chilevamoscl",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g16",
+   "nicho": "derecha",
+   "nombre": "Ruth Hurtado",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ruth.hurtado",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g18",
+   "nicho": "derecha",
+   "nombre": "Luis Sánchez diputado",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "luis.sanchez.ossa",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g13",
+   "nicho": "derecha",
+   "nombre": "Chile Vamos",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q20859150",
+     "label": "Chile Vamos",
+     "desc": "coalición política chilena"
+    },
+    {
+     "qid": "Q29054685",
+     "label": "Primaria presidencial de Chile Vamos de 2017",
+     "desc": ""
+    }
+   ],
+   "notas": [
+    "sitio chilevamosoficial.cl (wikidata): ConnectionError"
+   ],
+   "ig_descartados": [
+    {
+     "handle": "chilevamos_",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "chilevamos",
+    "nombre": "Chile Vamos",
+    "seguidores": 2597,
+    "publicaciones": 120,
+    "ultima": "2017-06-15",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2017-06-15",
+   "activa": false
+  },
+  {
+   "id": "g20",
+   "nicho": "derecha",
+   "nombre": "María José Hoffmann",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "majohoffmann",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g17",
+   "nicho": "derecha",
+   "nombre": "Luis Sánchez diputado",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "luissanchezossa",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "sanchezdiputado",
+    "nombre": "Luis Fernando Sánchez",
+    "seguidores": 28376,
+    "publicaciones": 2141,
+    "ultima": "2026-12-18",
+    "origen": "buscador",
+    "parecido": 0.67
+   },
+   "ultima": "2026-12-18",
+   "activa": true
+  },
+  {
+   "id": "g15",
+   "nicho": "derecha",
+   "nombre": "Ruth Hurtado",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q108435591",
+     "label": "Ruth Hurtado",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ruthhurtadoolave",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    },
+    {
+     "handle": "ruthconstituyente",
+     "error": "110: Invalid user id",
+     "origen": "wikidata"
+    },
+    {
+     "handle": "ruth_hurtado__",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g23",
+   "nicho": "derecha",
+   "nombre": "Cristián Araya",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "diputadocristianaraya",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g24",
+   "nicho": "derecha",
+   "nombre": "Rojo Edwards",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q5942061",
+     "label": "Rojo Edwards",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "rojoedwards",
+    "nombre": "Rojo Edwards Senador RM",
+    "seguidores": 29635,
+    "publicaciones": 1714,
+    "ultima": "2026-12-20",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-20",
+   "activa": true
+  },
+  {
+   "id": "g21",
+   "nicho": "derecha",
+   "nombre": "Andrés Allamand",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q4760139",
+     "label": "Andrés Allamand",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "andresallamand",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "allamand",
+    "nombre": "Andrés Allamand",
+    "seguidores": 8551,
+    "publicaciones": 192,
+    "ultima": "2021-08-14",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2021-08-14",
+   "activa": false
+  },
+  {
+   "id": "g19",
+   "nicho": "derecha",
+   "nombre": "María José Hoffmann",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q6004050",
+     "label": "María José Hoffmann",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "mjhoffmannop",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    },
+    {
+     "handle": "hoffmannmariajose",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g22",
+   "nicho": "derecha",
+   "nombre": "Cristián Araya",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q111310241",
+     "label": "Cristián Araya",
+     "desc": "político chileno"
+    },
+    {
+     "qid": "Q1140267",
+     "label": "Cristian Araya",
+     "desc": "badmintonista chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cristianarayalerdo",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    },
+    {
+     "handle": "cristianarayal",
+     "error": "110: Invalid user id",
+     "origen": "wikidata"
+    }
+   ],
+   "instagram": {
+    "handle": "cristianaraya45",
+    "nombre": "Cristian Araya",
+    "seguidores": 3942,
+    "publicaciones": 652,
+    "ultima": "2026-12-11",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-11",
+   "activa": true
+  },
+  {
+   "id": "g26",
+   "nicho": "derecha",
+   "nombre": "Vanessa Kaiser",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "vanessa.kaiser",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g28",
+   "nicho": "derecha",
+   "nombre": "Cristián Valenzuela",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cristianvalenzuela",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g30",
+   "nicho": "derecha",
+   "nombre": "Marcela Sabat",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q5995537",
+     "label": "Marcela Sabat",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "marcelasabat",
+    "nombre": "Marcela Sabat Fernández | Equidad y asuntos públicos.",
+    "seguidores": 85271,
+    "publicaciones": 3173,
+    "ultima": "2026-12-14",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-14",
+   "activa": true
+  },
+  {
+   "id": "g25",
+   "nicho": "derecha",
+   "nombre": "Vanessa Kaiser",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q108055755",
+     "label": "Vanessa Kaiser",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "vanessakaiserb",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "vanessakaiserbarents",
+    "nombre": "Vanessa Kaiser",
+    "seguidores": 86274,
+    "publicaciones": 1796,
+    "ultima": "2026-12-19",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-19",
+   "activa": true
+  },
+  {
+   "id": "g32",
+   "nicho": "derecha",
+   "nombre": "Rodrigo Delgado",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q16625878",
+     "label": "Rodrigo Delgado",
+     "desc": "político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "rodrigodelgadomocarquer",
+    "nombre": "Rodrigo Delgado",
+    "seguidores": 26244,
+    "publicaciones": 1447,
+    "ultima": "2025-11-04",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2025-11-04",
+   "activa": false
+  },
+  {
+   "id": "g29",
+   "nicho": "derecha",
+   "nombre": "Gonzalo Cordero",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "gonzalocordero",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    },
+    {
+     "handle": "gonzacorderok",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g34",
+   "nicho": "derecha",
+   "nombre": "Felipe Kast",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q1403199",
+     "label": "Felipe Kast",
+     "desc": "economista y político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "felipekast",
+    "nombre": "Felipe Kast",
+    "seguidores": 179605,
+    "publicaciones": 3873,
+    "ultima": "2026-12-20",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-20",
+   "activa": true
+  },
+  {
+   "id": "g31",
+   "nicho": "derecha",
+   "nombre": "Paulina Núñez",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q16301870",
+     "label": "Paulina Núñez Urrutia",
+     "desc": "política chilena"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "paulinanunezu",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "paulinanu",
+    "nombre": "Senadora Paulina Nuñez",
+    "seguidores": 61628,
+    "publicaciones": 6219,
+    "ultima": "2026-12-19",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-19",
+   "activa": true
+  },
+  {
+   "id": "g27",
+   "nicho": "derecha",
+   "nombre": "Cristián Valenzuela",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q5186272",
+     "label": "Cristian Valenzuela Guzmán",
+     "desc": "Atleta paralímpico chileno"
+    },
+    {
+     "qid": "Q139574146",
+     "label": "Cristian Valenzuela Bustos",
+     "desc": "abogado chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cvalenzuelaf",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    },
+    {
+     "handle": "christianvalenzuela",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "cristian_valenzuelaaaaa",
+    "nombre": "𝓒𝓻𝓲𝓼𝓽𝓲𝓪𝓷_𝓿𝓪𝓵𝓮𝓷𝔃𝓾𝓮𝓵𝓪",
+    "seguidores": 40257,
+    "publicaciones": 104,
+    "ultima": "2026-12-20",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-20",
+   "activa": true
+  },
+  {
+   "id": "g36",
+   "nicho": "derecha",
+   "nombre": "José Antonio Kast",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q5937916",
+     "label": "José Antonio Kast",
+     "desc": "presidente de Chile desde 2026"
+    },
+    {
+     "qid": "Q136820458",
+     "label": "José Antonio Kast Adriasola",
+     "desc": "abogado y político chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "presidentekast",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "joseantoniokast",
+    "nombre": "José Antonio Kast Rist",
+    "seguidores": 1106205,
+    "publicaciones": 2848,
+    "ultima": "2026-05-27",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UCGLRRRKMp4K1AKJabf8OeEg",
+    "cid": "UCGLRRRKMp4K1AKJabf8OeEg",
+    "titulo": "José Antonio Kast",
+    "ultima": "2026-03-12"
+   },
+   "ultima": "2026-05-27",
+   "activa": false
+  },
+  {
+   "id": "g37",
+   "nicho": "derecha",
+   "nombre": "José Antonio Kast",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "jakast",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "g35",
+   "nicho": "derecha",
+   "nombre": "Hernán Larraín Matte",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q54799925",
+     "label": "Hernan Larraín Matte",
+     "desc": "politico chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "hernanlarrainm",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "hernanlarrain",
+    "nombre": "Hernán Larraín M.",
+    "seguidores": 20082,
+    "publicaciones": 600,
+    "ultima": "2026-11-19",
+    "origen": "buscador",
+    "parecido": 0.67
+   },
+   "ultima": "2026-11-19",
+   "activa": false
+  },
+  {
+   "id": "g33",
+   "nicho": "derecha",
+   "nombre": "Ignacio Briones",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q72749842",
+     "label": "Ignacio Briones",
+     "desc": "economista y político chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ignaciobriones",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "ignaciobriones_",
+    "nombre": "Ignacio Briones",
+    "seguidores": 90113,
+    "publicaciones": 571,
+    "ultima": "2026-12-08",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-08",
+   "activa": true
+  }
+ ]
+}
