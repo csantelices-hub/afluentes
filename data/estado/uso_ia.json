@@ -292,29 +292,29 @@
    "fecha": "2026-12-20",
    "por_tarea": {
     "agenda": {
-     "llamadas": 36,
-     "entrada": 183873,
-     "salida": 33959
+     "llamadas": 33,
+     "entrada": 163694,
+     "salida": 31218
     },
     "fusion": {
      "llamadas": 2,
-     "entrada": 9355,
-     "salida": 971
+     "entrada": 9066,
+     "salida": 273
     },
     "narrativas": {
      "llamadas": 20,
-     "entrada": 52691,
-     "salida": 2844
+     "entrada": 50228,
+     "salida": 2921
     },
     "lectura": {
      "llamadas": 1,
-     "entrada": 8801,
-     "salida": 1290
+     "entrada": 8903,
+     "salida": 1546
     }
    },
-   "entrada": 254720,
-   "salida": 39064,
-   "llamadas": 59
+   "entrada": 231891,
+   "salida": 35958,
+   "llamadas": 56
   }
  ]
 }

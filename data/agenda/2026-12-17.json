@@ -18727,7 +18727,6 @@
  },
  "https://www.instagram.com/reel/DhD8pI5Rd4F/": {
   "t": "medio_ambiente",
-  "d": true,
   "v": 3
  },
  "https://www.instagram.com/p/DhD3Z9BpcS6/": {
@@ -18739,7 +18738,7 @@
   "v": 3
  },
  "https://www.instagram.com/reel/DhDk3kIRfOB/": {
-  "t": "gobierno_politica",
+  "t": "economia",
   "v": 3
  },
  "https://www.instagram.com/p/DhDaidjJXdk/": {
@@ -18747,11 +18746,11 @@
   "v": 3
  },
  "https://www.instagram.com/reel/DhDVBJfxNOr/": {
-  "t": "gobierno_politica",
+  "t": "trabajo_pensiones",
   "v": 3
  },
  "https://www.instagram.com/reel/DhEGEgZx38F/": {
-  "t": "otros",
+  "t": "trabajo_pensiones",
   "v": 3
  },
  "https://www.instagram.com/p/DhDjtL3jPCw/": {
@@ -18791,11 +18790,11 @@
   "v": 3
  },
  "https://www.instagram.com/reel/DhDlW7OuE6u/": {
-  "t": "economia",
+  "t": "gobierno_politica",
   "v": 3
  },
  "https://www.instagram.com/reel/DhDcz91ICEv/": {
-  "t": "gobierno_politica",
+  "t": "trabajo_pensiones",
   "v": 3
  },
  "https://www.instagram.com/reel/DhDUEsFunxZ/": {
@@ -18808,11 +18807,10 @@
  },
  "https://www.instagram.com/p/DhDkt10pJ0W/": {
   "t": "deporte_espectaculos",
-  "d": true,
   "v": 3
  },
  "https://www.instagram.com/p/DhDZ1gYsKwC/": {
-  "t": "economia",
+  "t": "trabajo_pensiones",
   "v": 3
  },
  "https://www.instagram.com/reel/DhETsX0p-NC/": {
@@ -18832,7 +18830,7 @@
   "v": 3
  },
  "https://www.instagram.com/reel/DhET043h3yQ/": {
-  "t": "gobierno_politica",
+  "t": "economia",
   "v": 3
  },
  "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6a2dCdDJqc0Q3Zm1lM1l4dWpycVZGZllzMzU2NXlFYlpZSkxIT1IxUmJjdVM5WDJRVXJDMW1Hb1JPWldwS1RVTmh4cFNnNFlNVFFsSzRDdzk3WHRoSWJQOGRyb0tWazRUTWtIUXd6VHBwZWhfVTJWcWo4U2lrUQ?oc=5": {
@@ -18852,11 +18850,11 @@
   "v": 3
  },
  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xcW9EdmExNWhrV09BbUJPZkRGeHRQUjljZDBaT1c4ZUVNUVlvcmplQUkwTEJvcWlxR21tdmM1RHJHSE4xMTNWeHBUTzZOUHVBNWRZS04xQVA?oc=5": {
-  "t": "otros",
+  "t": "deporte_espectaculos",
   "v": 3
  },
  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56M0NxMXZuRTdQdkhoMkFLVjZPMGpPQVRiVFZyTEh3d3JqNkhQYjlTVml1MWRQWGc1SG9rOVBnNVFHQ1JrUG9wN3RuVmRsMHBsUGRJa1UycmVtcS1T?oc=5": {
-  "t": "otros",
+  "t": "deporte_espectaculos",
   "v": 3
  },
  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12NmFTanhYa1FqZmpxM2d1dXY1R2NOaDNBTTdONFAzUmZ6Wm5BYzZuWG9HTUt4eFd5Rk9ib3NrVkxGOFZmaDBOcWhrZUJQSXRsZTZB?oc=5": {
@@ -18872,7 +18870,23 @@
   "v": 3
  },
  "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCOHhwNXRqWFR5V1FIR2NzcHRtVHhoc25YQUNrWm10VmtCZVZhS3VaOHE4V2g1b0ZBQWpoeVJ5ZE1pTFRpNEk1ZDRBY29aNkVIUW5KUmQxU1R2dzV1R2p3?oc=5": {
-  "t": "otros",
+  "t": "deporte_espectaculos",
+  "v": 3
+ },
+ "https://www.instagram.com/reel/DhEaNuBhIiG/": {
+  "t": "educacion",
+  "v": 3
+ },
+ "https://www.instagram.com/p/DhDmQaxBY8V/": {
+  "t": "seguridad",
+  "v": 3
+ },
+ "https://www.instagram.com/reel/DhEYzC6Rf7b/": {
+  "t": "gobierno_politica",
+  "v": 3
+ },
+ "https://www.instagram.com/reel/DhEYGg0xfdO/": {
+  "t": "salud",
   "v": 3
  }
 }

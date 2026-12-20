@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-20",
- "titulares": 2137,
+ "titulares": 2336,
  "fuentes_sin_datos": [
   {
    "fuente": "Fundación Terram",
@@ -69,6 +69,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Redagrícola",
+   "nicho": "regiones",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Asociación Chilena de Municipalidades",
    "nicho": "regiones",
    "canal": "web",
@@ -117,12 +123,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Partido Comunista",
-   "nicho": "izquierda",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Partido Socialista",
    "nicho": "izquierda",
    "canal": "web",
@@ -150,22 +150,25 @@
   "Radio Carolina",
   "Radio FM Dos",
   "Radio Romántica",
+  "Radio Sago Osorno",
   "Rankia Chile",
+  "Redagrícola",
   "Revista Electricidad",
   "Revista Nueva Minería y Energía",
   "Rockaxis",
+  "TVenserio",
   "TrendTIC"
  ],
  "google": {
-  "consultadas": 325,
+  "consultadas": 324,
   "fallidas": 0,
   "caido": false
  },
  "instagram": {
-  "publicaciones": 169,
+  "publicaciones": 131,
   "cuentas_con_error": 0,
-  "consultas": 35,
-  "pendientes": 446,
+  "consultas": 19,
+  "pendientes": 462,
   "en_pausa": 17,
   "parada": "Meta informa 85% del tope usado"
  }

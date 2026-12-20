@@ -476,10 +476,10 @@
   "por": "ia"
  },
  "prob-2f0ec896d9f4": {
-  "nombre": "Anulación del juicio caso SQM",
+  "nombre": "Anulación del juicio del caso SQM",
   "busqueda": "caso SQM",
   "marco": "responsabilidad",
-  "resumen": "La Corte de Apelaciones de Santiago anuló la sentencia absolutoria del caso SQM y ordenó repetir el juicio contra Pablo Longueira, Marco Enríquez-Ominami y otros acusados.",
+  "resumen": "La Corte de Apelaciones de Santiago anuló el juicio que absolvió a Pablo Longueira, Marco Enríquez-Ominami y otros acusados en el caso SQM, ordenando repetir el proceso.",
   "por": "ia"
  },
  "medi-d343ccdf2a80": {
@@ -609,10 +609,10 @@
   "por": "ia"
  },
  "vivi-263498f05904": {
-  "nombre": "Inversión pública en obras de bordes costeros",
-  "busqueda": "borde costero",
+  "nombre": "Obras de pavimentación y borde costero",
+  "busqueda": "obras públicas",
   "marco": "economia",
-  "resumen": "Varios titulares informan sobre inversiones públicas anunciadas o iniciadas en obras de borde costero, pavimentación y litoral en distintas localidades de Chile.",
+  "resumen": "Anuncios de inversión en obras de pavimentación y mejoramiento de borde costero en distintas regiones de Chile.",
   "por": "ia"
  },
  "trab-fa690a67c8f9": {
@@ -686,24 +686,24 @@
   "por": "ia"
  },
  "econ-cc0927e447a0": {
-  "nombre": "Nuevo bono por hijo anunciado por Kast",
+  "nombre": "Nuevo bono extraordinario por hijo de Kast",
   "busqueda": "bono hijo",
   "marco": "economia",
-  "resumen": "El Presidente Kast anunció un nuevo bono por hijo de hasta $100 mil para familias vulnerables, con montos que podrían duplicarse en caso de cesantía.",
+  "resumen": "El Gobierno del presidente Kast anunció un proyecto de ley para entregar un bono extraordinario por niño, de $50 mil que podría llegar a $100 mil según condiciones como la cesantía.",
   "por": "ia"
  },
  "reli-2836e4c8a6c3": {
   "nombre": "Centenario de la coronación de la Virgen del Carmen",
   "busqueda": "Virgen del Carmen",
   "marco": "identidad",
-  "resumen": "Chile conmemora los 100 años de la coronación de la Virgen del Carmen como Reina y Patrona, con lanzamiento de una ruta patrimonial de 100 hitos, misas, actividades religiosas y culturales en distintas regiones.",
+  "resumen": "Chile conmemora los 100 años de la coronación de la Virgen del Carmen como Reina y Patrona del país con misas, celebraciones y el lanzamiento de una ruta patrimonial con 100 hitos en distintas regiones.",
   "por": "ia"
  },
  "segu-baef6f3b5953": {
   "nombre": "Detención de Angélica Sepúlveda en calabozo",
   "busqueda": "Angélica Sepúlveda",
   "marco": "humano",
-  "resumen": "Angélica Sepúlveda fue detenida por Carabineros tras una riña con una mujer venezolana y relata su experiencia en un calabozo.",
+  "resumen": "Angélica Sepúlveda relata su detención por Carabineros y su paso por un calabozo tras un incidente con una mujer venezolana.",
   "por": "ia"
  },
  "trab-df2616e62893": {
@@ -713,39 +713,53 @@
   "resumen": "Parlamentarios y el ministro del Trabajo debaten postergar o flexibilizar la aplicación de la ley de 40 horas, con críticas cruzadas entre oposición y oficialismo.",
   "por": "ia"
  },
- "gobi-d348b6c38e40": {
-  "nombre": "Cambio de gabinete de Kast con Ramírez",
-  "busqueda": "Guillermo Ramírez",
+ "trab-ce67aa89ab84": {
+  "nombre": "Debate sobre IFE para cesantes",
+  "busqueda": "IFE cesantes",
   "marco": "conflicto",
-  "resumen": "El Presidente José Antonio Kast concretó un nuevo cambio de gabinete e incorporó a Guillermo Ramírez (UDI) como ministro de Energía, con Diego Schalper en Trabajo.",
+  "resumen": "La Cámara aprobó un IFE para cesantes, el ministro Quiroz lo considera inconstitucional y el Senado lo declaró inadmisible, por lo que el gobierno buscará revertirlo.",
   "por": "ia"
  },
- "econ-49dcf7f11561": {
-  "nombre": "Antonio Walker asume presidencia de la CPC",
-  "busqueda": "Antonio Walker",
-  "marco": "soluciones",
-  "resumen": "Antonio Walker fue elegido presidente de la Confederación de la Producción y del Comercio (CPC), con el empleo como una de sus prioridades, y José Miguel Stegmeier asumió la presidencia de la Sociedad Nacional de Agricultura.",
+ "trab-7cf7f871540e": {
+  "nombre": "Debate sobre la Ley de 40 horas",
+  "busqueda": "40 horas",
+  "marco": "conflicto",
+  "resumen": "El ministro Schalper y otros actores debaten revisar o flexibilizar la Ley de 40 horas, con críticas de la oposición y propuestas de volver a jornadas más largas.",
   "por": "ia"
  },
- "medi-c81d54cb024b": {
+ "medi-96d3b9361da6": {
   "nombre": "Contaminación del río Mapocho por Los Bronces",
   "busqueda": "Mapocho",
   "marco": "responsabilidad",
-  "resumen": "Derrames y contaminación del río Mapocho atribuidos a la minera Los Bronces, con fiscalizaciones, peritajes, sumarios y denuncias en curso.",
+  "resumen": "La Superintendencia del Medio Ambiente formuló cargos contra Anglo American por las descargas y derrames desde la faena Los Bronces que contaminaron el río Mapocho, mientras autoridades y el Congreso revisan las medidas adoptadas.",
   "por": "ia"
  },
- "medi-7d7f7110afd9": {
-  "nombre": "Tornado EF0 afecta viviendas en Puerto Montt",
-  "busqueda": "tornado Puerto Montt",
+ "prob-723bab50e032": {
+  "nombre": "Investigación a Iván Poduje por reconstrucción",
+  "busqueda": "Poduje",
+  "marco": "responsabilidad",
+  "resumen": "El exministro de Vivienda Iván Poduje está imputado en una investigación de la Fiscalía de Valparaíso por irregularidades en la reconstrucción de El Olivar, con allanamientos al Minvu e incautación de su celular.",
+  "por": "ia"
+ },
+ "medi-69084836432f": {
+  "nombre": "Alertas por altas temperaturas en Chile",
+  "busqueda": "altas temperaturas",
   "marco": "seguridad",
-  "resumen": "Un tornado de categoría EF0 con vientos de hasta 137 km/h dejó decenas de viviendas afectadas y personas lesionadas en Puerto Montt.",
+  "resumen": "Meteorología y la DMC emiten alertas y avisos por altas temperaturas de hasta 38 °C en varias regiones del norte y centro del país.",
   "por": "ia"
  },
- "trab-5e8f3dc0835c": {
-  "nombre": "Debate sobre la Ley de 40 Horas",
-  "busqueda": "40 horas",
+ "segu-2bd26a06114d": {
+  "nombre": "Hallazgo del cuerpo del sargento Fabián Valdivia",
+  "busqueda": "Fabián Valdivia",
+  "marco": "humano",
+  "resumen": "Tras tres días de búsqueda, el cuerpo del sargento de Carabineros Fabián Valdivia, arrastrado por el río en Machalí, fue hallado en el río Cachapoal y confirmado por la institución, la cual despidió al funcionario.",
+  "por": "ia"
+ },
+ "inte-c0f9326472f2": {
+  "nombre": "Veto de Trump a archivos Epstein",
+  "busqueda": "archivos Epstein",
   "marco": "conflicto",
-  "resumen": "El gobierno y parlamentarios debaten revisar, flexibilizar o postergar la Ley de 40 Horas, mientras la oposición y organizaciones sociales defienden esa jornada laboral.",
+  "resumen": "Trump vetó una ley para divulgar más archivos del caso Jeffrey Epstein, y el Congreso de Estados Unidos anuló ese veto, mientras Melania Trump negó vínculos comprometedores en los documentos.",
   "por": "ia"
  }
 }
