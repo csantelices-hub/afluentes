@@ -196,7 +196,7 @@ nichos:
       - {nombre: Pato Pimienta, instagram: patopimienta}
       - {nombre: Ignacio Socías, instagram: elsocias}
       - {nombre: Jorge Alís, instagram: jorgealis}
-      - {nombre: La Cofradía (stream), youtube: '@lacofradiastream1', secundario: derecha, postura: derecha}
+      - {nombre: La Cofradía (stream), youtube: '@lacofradiastream1', postura: derecha, secundario: derecha}
       - {nombre: Ítalo Omegna, instagram: italo.omegna, postura: derecha}
 
   finanzas:
@@ -567,7 +567,7 @@ nichos:
       - {nombre: Fundación Jaime Guzmán, dominio: fjguzman.cl, postura: derecha}
       - {nombre: Instituto Libertad, dominio: institutolibertad.cl, postura: derecha}
       - {nombre: Horizontal, dominio: horizontalchile.cl, instagram: horizontal_chile, youtube: UCbch51fn9Ho1KLjVYPd6d0g, postura: derecha}
-      - {nombre: Instituto Res Pública, dominio: respublica.cl, postura: derecha}
+      - {nombre: Instituto Res Pública, dominio: respublica.cl, instagram: respublica_cl, postura: derecha}
       - {nombre: Observatorio Judicial, dominio: observatoriojudicial.org, postura: derecha}
       - {nombre: Radio Agricultura, dominio: radioagricultura.cl, instagram: radioagricultura, postura: derecha}
       - {nombre: Fundación Piensa, dominio: fundacionpiensa.cl, instagram: fundacionpiensa, region: Valparaíso, postura: derecha}
@@ -592,7 +592,7 @@ nichos:
       - {nombre: Axel Kaiser, instagram: axelkaiser, postura: derecha}
       - {nombre: Teresa Marinovic, instagram: teresamarinovic, postura: derecha}
       - {nombre: Rojo Edwards, instagram: rojoedwards, postura: derecha}
-      - {nombre: Vanessa Kaiser, postura: derecha}
+      - {nombre: Vanessa Kaiser, instagram: vanessakaiserbarents, postura: derecha}
       - {nombre: Revista Átomo (FPP), postura: derecha}
       - {nombre: Chiara Barchiesi, instagram: barchiesi.diputada, postura: derecha}
       - {nombre: Jorge Alessandri, instagram: jorge_alessandri, postura: derecha}
@@ -618,6 +618,11 @@ nichos:
       - {nombre: Paralelo 33 (Rodrigo Prenafeta), youtube: UCJuwh_ZDpZKUxkjTDz8rh3A, x: rodrigo_prena, postura: derecha, secundario: jovenes}
       - {nombre: Política para Patriotas, youtube: UC8JubLmK_ihr226gDMNmyVA, postura: derecha}
       - {nombre: Sin Filtros, instagram: sinfiltros_tv, postura: derecha}
+      - {nombre: Luis Fernando Sánchez, instagram: sanchezdiputado, postura: derecha}
+      - {nombre: Cristián Araya, instagram: cristianaraya45, postura: derecha}
+      - {nombre: Marcela Sabat, instagram: marcelasabat, postura: derecha}
+      - {nombre: Paulina Núñez, instagram: paulinanu, postura: derecha}
+      - {nombre: Ignacio Briones, instagram: ignaciobriones_, postura: derecha}
 
   izquierda:
     nombre: Izquierda digital
