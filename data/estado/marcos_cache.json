@@ -416,7 +416,7 @@
   "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
   "busqueda": "Tomás Rau",
   "marco": "conflicto",
-  "resumen": "El ministro del Trabajo, Tomás Rau, dejó el cargo tras presentar su renuncia, que el Presidente José Antonio Kast aceptó, en medio de diferencias de criterio con Hacienda.",
+  "resumen": "El ministro del Trabajo, Tomás Rau, dejó el cargo tras la aceptación de su renuncia por el Presidente José Antonio Kast, citando diferencias de criterio con Hacienda sobre prioridades económicas y presupuestarias.",
   "por": "ia"
  },
  "econ-ffec6c8b0c25": {
@@ -476,7 +476,7 @@
   "por": "ia"
  },
  "prob-2f0ec896d9f4": {
-  "nombre": "Corte anula juicio del caso SQM",
+  "nombre": "Anulación del juicio caso SQM",
   "busqueda": "caso SQM",
   "marco": "responsabilidad",
   "resumen": "La Corte de Apelaciones de Santiago anuló la sentencia absolutoria del caso SQM y ordenó repetir el juicio contra Pablo Longueira, Marco Enríquez-Ominami y otros acusados.",
@@ -535,7 +535,7 @@
   "nombre": "Debate sobre el IFE para cesantes",
   "busqueda": "IFE cesantes",
   "marco": "conflicto",
-  "resumen": "El Senado rechazó o declaró inadmisible el IFE para cesantes aprobado por la Cámara de Diputados, tras cuestionamientos del ministro Quiroz sobre su constitucionalidad, y la disputa volvería a la Cámara.",
+  "resumen": "El Senado declaró inadmisible reponer el IFE para cesantes tras la reserva de constitucionalidad presentada por el ministro Quiroz, y el proyecto vuelve a la Cámara de Diputados.",
   "por": "ia"
  },
  "gobi-568b739928a9": {
@@ -574,10 +574,10 @@
   "por": "ia"
  },
  "segu-4df5bd05ce42": {
-  "nombre": "Operativo policial contra organización vinculada a sindicato minero",
-  "busqueda": "Fadechi",
+  "nombre": "Red criminal ligada a sindicato minero",
+  "busqueda": "sindicato minero",
   "marco": "responsabilidad",
-  "resumen": "La PDI y la Fiscalía realizaron un megaoperativo contra una presunta organización criminal vinculada al sindicato minero Fadechi, con más de 20 detenidos en Biobío y Coquimbo.",
+  "resumen": "Investigación y operativos policiales contra una presunta red criminal que operaba bajo un sindicato minero en el Biobío, con detenidos, armas y formalizaciones.",
   "por": "ia"
  },
  "segu-1773dfe27643": {
@@ -630,10 +630,10 @@
   "por": "ia"
  },
  "econ-7b4e664772b2": {
-  "nombre": "Banco Central sube tasa de interés a 4,75%",
-  "busqueda": "tasa interés",
+  "nombre": "Banco Central sube la tasa de interés",
+  "busqueda": "Tasa TPM",
   "marco": "economia",
-  "resumen": "El Banco Central de Chile subió en 25 puntos base la Tasa de Política Monetaria, hasta 4,75%, en una decisión no unánime.",
+  "resumen": "El Banco Central de Chile subió en 25 puntos base la Tasa de Política Monetaria, hasta 4,75%, en una decisión no unánime que reacciona a presiones inflacionarias.",
   "por": "ia"
  },
  "medi-5aadb1f0f237": {
@@ -659,9 +659,9 @@
  },
  "gobi-1cdac8cd8a08": {
   "nombre": "Cuarto cambio de gabinete de Kast",
-  "busqueda": "Tomás Rau",
+  "busqueda": "cambio gabinete",
   "marco": "conflicto",
-  "resumen": "El Presidente José Antonio Kast realizó su cuarto cambio de gabinete tras la renuncia del ministro del Trabajo, Tomás Rau, en medio de diferencias económicas con el Gobierno.",
+  "resumen": "El Presidente José Antonio Kast realizó su cuarto cambio de gabinete en nueve meses de gobierno, con nuevos ministros incorporados.",
   "por": "ia"
  },
  "medi-31002bf15cf0": {
@@ -696,14 +696,14 @@
   "nombre": "Centenario de la coronación de la Virgen del Carmen",
   "busqueda": "Virgen del Carmen",
   "marco": "identidad",
-  "resumen": "Diversas diócesis, parroquias e instituciones de Chile celebran los 100 años de la coronación canónica de la Virgen del Carmen como Reina y Patrona de Chile, con rutas patrimoniales, misas, procesiones y actividades culturales.",
+  "resumen": "Chile conmemora los 100 años de la coronación de la Virgen del Carmen como Reina y Patrona, con lanzamiento de una ruta patrimonial de 100 hitos, misas, actividades religiosas y culturales en distintas regiones.",
   "por": "ia"
  },
  "segu-baef6f3b5953": {
-  "nombre": "Detención de Angélica Sepúlveda y su paso por calabozo",
+  "nombre": "Detención de Angélica Sepúlveda en calabozo",
   "busqueda": "Angélica Sepúlveda",
   "marco": "humano",
-  "resumen": "Angélica Sepúlveda fue detenida por Carabineros tras una riña con una mujer venezolana, pasó por un calabozo y relató su experiencia.",
+  "resumen": "Angélica Sepúlveda fue detenida por Carabineros tras una riña con una mujer venezolana y relata su experiencia en un calabozo.",
   "por": "ia"
  },
  "trab-df2616e62893": {
@@ -711,6 +711,41 @@
   "busqueda": "40 horas",
   "marco": "conflicto",
   "resumen": "Parlamentarios y el ministro del Trabajo debaten postergar o flexibilizar la aplicación de la ley de 40 horas, con críticas cruzadas entre oposición y oficialismo.",
+  "por": "ia"
+ },
+ "gobi-d348b6c38e40": {
+  "nombre": "Cambio de gabinete de Kast con Ramírez",
+  "busqueda": "Guillermo Ramírez",
+  "marco": "conflicto",
+  "resumen": "El Presidente José Antonio Kast concretó un nuevo cambio de gabinete e incorporó a Guillermo Ramírez (UDI) como ministro de Energía, con Diego Schalper en Trabajo.",
+  "por": "ia"
+ },
+ "econ-49dcf7f11561": {
+  "nombre": "Antonio Walker asume presidencia de la CPC",
+  "busqueda": "Antonio Walker",
+  "marco": "soluciones",
+  "resumen": "Antonio Walker fue elegido presidente de la Confederación de la Producción y del Comercio (CPC), con el empleo como una de sus prioridades, y José Miguel Stegmeier asumió la presidencia de la Sociedad Nacional de Agricultura.",
+  "por": "ia"
+ },
+ "medi-c81d54cb024b": {
+  "nombre": "Contaminación del río Mapocho por Los Bronces",
+  "busqueda": "Mapocho",
+  "marco": "responsabilidad",
+  "resumen": "Derrames y contaminación del río Mapocho atribuidos a la minera Los Bronces, con fiscalizaciones, peritajes, sumarios y denuncias en curso.",
+  "por": "ia"
+ },
+ "medi-7d7f7110afd9": {
+  "nombre": "Tornado EF0 afecta viviendas en Puerto Montt",
+  "busqueda": "tornado Puerto Montt",
+  "marco": "seguridad",
+  "resumen": "Un tornado de categoría EF0 con vientos de hasta 137 km/h dejó decenas de viviendas afectadas y personas lesionadas en Puerto Montt.",
+  "por": "ia"
+ },
+ "trab-5e8f3dc0835c": {
+  "nombre": "Debate sobre la Ley de 40 Horas",
+  "busqueda": "40 horas",
+  "marco": "conflicto",
+  "resumen": "El gobierno y parlamentarios debaten revisar, flexibilizar o postergar la Ley de 40 Horas, mientras la oposición y organizaciones sociales defienden esa jornada laboral.",
   "por": "ia"
  }
 }

@@ -1,27 +1,45 @@
 {
- "fecha": "2026-12-19",
- "titulares": 2612,
+ "fecha": "2026-12-20",
+ "titulares": 2137,
  "fuentes_sin_datos": [
   {
-   "fuente": "Radio Imagina",
+   "fuente": "Fundación Terram",
+   "nicho": "ambientalismo",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Revista Boxeadores",
+   "nicho": "futbol",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Radio Carolina",
    "nicho": "farandula",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Cámara Chilena de la Construcción",
+   "fuente": "Cámara Nacional de Comercio",
    "nicho": "finanzas",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Corproa Atacama",
+   "fuente": "Clapes UC",
    "nicho": "finanzas",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Comunidad Mujer",
+   "fuente": "CEP Centro de Estudios Públicos",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Conadecus (consumidores)",
    "nicho": "hogar",
    "canal": "web",
    "motivo": "sin titulares"
@@ -33,8 +51,56 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Emol Tecnología",
+   "fuente": "Escuela de Salud Pública UChile",
+   "nicho": "salud",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Colegio Médico Veterinario",
+   "nicho": "mascotas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "UCV TV",
+   "nicho": "regiones",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Asociación Chilena de Municipalidades",
+   "nicho": "regiones",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "TrendTIC",
    "nicho": "tecnologia",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "ACTI (Asociación Chilena de Empresas de TI)",
+   "nicho": "tecnologia",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Arzobispado de Concepción",
+   "nicho": "fe",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Obispado de Punta Arenas",
+   "nicho": "fe",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Opus Dei Chile",
+   "nicho": "fe",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -45,14 +111,20 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Fundación Jaime Guzmán",
+   "fuente": "IdeaPaís",
    "nicho": "derecha",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Horizontal",
-   "nicho": "derecha",
+   "fuente": "Partido Comunista",
+   "nicho": "izquierda",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Partido Socialista",
+   "nicho": "izquierda",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -70,22 +142,31 @@
   }
  ],
  "caidas_bruscas": [
-  "El Austral de Osorno",
-  "Partido Republicano",
+  "Clapes UC",
+  "Fundación Terram",
+  "La Cuarta",
+  "Obispado de Punta Arenas",
+  "Publimetro",
   "Radio Carolina",
-  "TVN"
+  "Radio FM Dos",
+  "Radio Romántica",
+  "Rankia Chile",
+  "Revista Electricidad",
+  "Revista Nueva Minería y Energía",
+  "Rockaxis",
+  "TrendTIC"
  ],
  "google": {
-  "consultadas": 326,
+  "consultadas": 325,
   "fallidas": 0,
   "caido": false
  },
  "instagram": {
-  "publicaciones": 158,
+  "publicaciones": 603,
   "cuentas_con_error": 0,
-  "consultas": 67,
-  "pendientes": 406,
+  "consultas": 80,
+  "pendientes": 393,
   "en_pausa": 17,
-  "parada": "Meta informa 86% del tope usado"
+  "parada": "presupuesto de 80 consultas"
  }
 }

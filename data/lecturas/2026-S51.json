@@ -1,17 +1,17 @@
 {
  "puntos": [
-  "Deporte y espectáculos es el tema de mayor peso de la semana (27,9 %), aunque bajó 0,3 puntos.",
-  "Economía y costo de vida y Gobierno y política crecieron, con 0,6 y 0,8 puntos respectivamente.",
-  "Medio ambiente y clima concentra la mayor presencia del nicho ambientalista (56,6 %), con los cargos de la SMA contra Anglo American como narrativa central.",
-  "El cuarto cambio de gabinete de Kast y el debate sobre el IFE para cesantes aparecen solo en algunos nichos, lo que las deja en la lista de brechas.",
-  "Cuatro fuentes trajeron muy por debajo de su promedio y once no entregaron datos en algún canal, por lo que las cifras deben leerse con cautela."
+  "Deporte y espectáculos lidera la agenda con 28 % del peso total, seguido de Economía (9,3 %) y Gobierno y política (7,8 %).",
+  "Medio ambiente y clima tiene 58,5 % de su publicación en el nicho ambientalista y crece 1,5 pts, impulsado por el caso Mapocho y Los Bronces.",
+  "Las narrativas más activas son el cuarto cambio de gabinete de Kast, la renuncia de Tomás Rau y el debate sobre el IFE para cesantes.",
+  "La renuncia de Rau y el tornado en Puerto Montt aparecen como narrativas nuevas esta semana.",
+  "Cuatro narrativas (cambio de gabinete, renuncia de Rau, IFE y Ley de 40 Horas) aparecen en la lista de brechas: no están presentes en todos los nichos observados."
  ],
  "temas": [
   {
    "id": "deporte_espectaculos",
    "tema": "Deporte y espectáculos",
-   "peso": 27.9,
-   "cambio": -0.3,
+   "peso": 28.0,
+   "cambio": -0.5,
    "inclinacion": null,
    "lado": "",
    "actor": "Municipalidades"
@@ -20,7 +20,7 @@
    "id": "economia",
    "tema": "Economía y costo de vida",
    "peso": 9.3,
-   "cambio": 0.6,
+   "cambio": 0.8,
    "inclinacion": null,
    "lado": "",
    "actor": "Banco Central"
@@ -28,8 +28,8 @@
   {
    "id": "gobierno_politica",
    "tema": "Gobierno y política",
-   "peso": 7.6,
-   "cambio": 0.8,
+   "peso": 7.8,
+   "cambio": 1.3,
    "inclinacion": null,
    "lado": "",
    "actor": "José Antonio Kast"
@@ -37,8 +37,8 @@
   {
    "id": "medio_ambiente",
    "tema": "Medio ambiente y clima",
-   "peso": 6.5,
-   "cambio": 0.6,
+   "peso": 7.2,
+   "cambio": 1.5,
    "inclinacion": null,
    "lado": "",
    "actor": "Anglo American"
@@ -46,8 +46,8 @@
   {
    "id": "seguridad",
    "tema": "Seguridad y delincuencia",
-   "peso": 6.3,
-   "cambio": -0.9,
+   "peso": 6.2,
+   "cambio": -1.1,
    "inclinacion": null,
    "lado": "",
    "actor": "Carabineros"
@@ -56,62 +56,62 @@
  "analisis": [
   {
    "titulo": "Los temas de la semana",
-   "texto": "Deporte y espectáculos encabeza la agenda con 27,9 % de lo publicado, seguido de Economía y costo de vida (9,3 %), Gobierno y política (7,6 %) y Medio ambiente y clima (6,5 %). Economía y Gobierno y política son los temas que más subieron esta semana, y Trabajo y pensiones registra el mayor aumento relativo, 1,2 puntos. Las narrativas más destacadas son los cargos de la SMA contra Anglo American, el nuevo bono por hijo anunciado por Kast y el debate sobre la jornada de 40 horas."
+   "texto": "Deporte y espectáculos concentra el mayor peso de la agenda (28 %), aunque baja 0,5 pts. Economía y costo de vida (9,3 %) y Gobierno y política (7,8 %) siguen en los primeros lugares y ambos suben. Medio ambiente y clima sube 1,5 pts hasta 7,2 %, y Trabajo y pensiones sube 1,4 pts hasta 4,5 %."
   },
   {
    "titulo": "Quién los empuja",
-   "texto": "José Antonio Kast es el actor más mencionado de la semana, con 778 menciones y un aumento de 90 %, la mayoría en el lado de izquierda digital (97 frente a 43 en derecha). El Gobierno / La Moneda suma 660 menciones, también concentradas en izquierda (113). El Senado (333 menciones, +261 %) y Anglo American (305, +192 %) muestran los mayores crecimientos entre los actores con volumen. En el nicho ambientalista, Anglo American y la SMA son los actores que más aparecen."
+   "texto": "José Antonio Kast es el actor más mencionado de la semana, con 774 menciones y un aumento de 75 %, seguido por el Gobierno / La Moneda (710 menciones). Anglo American (494 menciones, +299 %) y el Senado (347 menciones, +304 %) muestran los mayores aumentos entre los actores de alto volumen. El Ministerio del Trabajo registra 188 menciones con un alza muy fuerte respecto de su base."
   },
   {
    "titulo": "Cómo lo cuenta cada lado",
-   "texto": "Según los titulares de muestra, la derecha digital aborda Economía con foco en la CPC, el nombramiento de un exministro de Bachelet y nuevos bonos, y en Gobierno y política habla de la Segpres y del bloqueo legislativo. La izquierda digital pone el acento en el costo de vida, en críticas a modificaciones tributarias y en el bono para cesantes, y en Gobierno cubre temas como premios incómodos al Gobierno y un homenaje a Pinochet. En ambos casos son muestras pequeñas y no representan la totalidad de cada nicho."
+   "texto": "En Gobierno y política, los titulares de la derecha digital hablan de «escuchar la voz del pueblo» y de «un año difícil», mientras los de la izquierda digital cuestionan el Congreso y al Presidente, con títulos como «Kast escucha demasiado a Quiroz». En Medio ambiente, la izquierda digital habla de «un gobierno contra la naturaleza» y acciones fiscalizadoras, y la derecha digital destaca la condena de un diputado a la minera. Son muestras pequeñas: indican tono, no la totalidad de la cobertura."
   },
   {
    "titulo": "El ángulo ambiental",
-   "texto": "Medio ambiente y clima es el tema donde el nicho ambientalista tiene mayor presencia (56,6 % de sus publicaciones), mientras que la derecha digital lo trata en 0,9 % y la izquierda en 11,6 %. Los titulares ambientalistas de muestra hablan de tribunales ambientales, comunidades y el caso de Los Bronces. Dentro de la izquierda digital, la narrativa de la SMA contra Anglo American aparece en el nicho de regiones y en el de izquierda."
+   "texto": "El ambientalismo concentra el 58,5 % de su publicación en Medio ambiente y clima. Los actores más nombrados en este tema son Anglo American, la Superintendencia del Medio Ambiente, las comunidades y vecinos y los tribunales ambientales. La narrativa de la contaminación del río Mapocho por Los Bronces aparece en cuatro nichos (ambientalismo, farándula, finanzas e izquierda) y su tendencia es al alza."
   },
   {
    "titulo": "Qué mirar la próxima semana",
-   "texto": "Conviene seguir la evolución de las narrativas nuevas (el debate sobre el IFE para cesantes, la muerte de un carabinero en Machalí y la detención de Angélica Sepúlveda) y ver si ganan presencia en más nichos. También vale observar si el debate sobre la jornada de 40 horas y el bono por hijo mantienen su tendencia al alza, y si el caso de Anglo American sigue presente en el nicho ambientalista."
+   "texto": "Conviene seguir si la narrativa del cambio de gabinete y la renuncia de Tomás Rau se mantienen en los nichos donde hoy aparecen, y si el debate sobre el IFE y la Ley de 40 Horas se extiende a más espacios. También el avance de la fiscalización sobre el río Mapocho."
   },
   {
    "titulo": "Con cautela",
-   "texto": "Los porcentajes miden la agenda de cada nicho, no posturas políticas. Los titulares y actores citados son muestras y no el universo completo. Cuatro fuentes bajaron más de 70 % frente a su promedio y once no entregaron datos en algún canal, por lo que algunas cifras podrían estar incompletas. Las mediciones de inclinación y de búsquedas en Google están en revisión y no se usan en esta minuta."
+   "texto": "Los porcentajes miden agenda, no posturas. Hay 22 fuentes con fallas de recolección y 13 que bajaron más de 70 % frente a su promedio, por lo que algunos resultados, sobre todo los regionales, pueden estar subestimados. Los titulares citados son ejemplos y no representan el total de lo publicado."
   }
  ],
  "por": "ia",
  "semana": "2026-S51",
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "titulares": [
   {
-   "titulo": "Antonio Walker asume como presidente de la CPC - El Líbero",
-   "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRkZVbnZWLW1VX1gzUVEzLVNUaDJocm5lTzFONkpkQU9ySVRqRHhCcDBxVVQ3T05yQ05MUGgwVEtHRTVPd1BZMFRGVTk3bFJaRnJleFUxd1BMRG5oM1pJMHYtR3NTelVzLWJaaFpFLUxvenZNM1hLUmswNEJ5Q1NBdUhvd3dkY3poUV9pSjJTUTJhaWVBQ3hvYm1ac0pqa2tWSGstQVZXMHJ4X0VkT2lTNWRKR0JjQmotbW03WVAzUWM1cmxMUzlYWWJMVmxOWlNEZy1tMm0wMDUySDNENlNyZzZ5MFdOOWtER0NZbXZnTjVrWjl2S1d2RkNib01xNFot?oc=5",
-   "fuente": "El Líbero",
-   "fecha": "2026-12-18",
+   "titulo": "El complejo escenario que enfrenta el Ministerio de Hacienda",
+   "enlace": "https://www.youtube.com/shorts/4K-KTEG9zsc",
+   "fuente": "Johannes Kaiser",
+   "fecha": "2026-12-20",
    "lado": "derecha",
    "tema": "Economía y costo de vida"
   },
   {
-   "titulo": "¿Herencia, decisiones o shock externo? Economistas confrontan diagnósticos sobre el complejo 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM2RQRTAyM3ZhNEh5aGtHMVB1UXUzR0dtMVVIVU5fdGplR1pSajBzYkFqQ3RiRUpUNEZBWVNxTVBsR2I5aUNfVGlaSTVFZGxsekh6aEFoR0lhM2ozZWhQS3dIa3plVjZ2RnJIQkluOGIzVllQWmVoSkdHWUNvQjZ3a3gxVVZfcDNWN19NWjV3ZTBmcEdmb01QSzJhd3NtWkxfMjFPMEl0eEd2RzVEUDNTSUNzUjhJcjk0YVd0R1c3UjRPNWNIY0t6OTFn?oc=5",
-   "fuente": "Radio Universidad de Chile",
-   "fecha": "2026-12-19",
+   "titulo": "Los fondos detrás del data center de Amazon: sus nexos con eléctricas y forestales chilenas que cobra importancia ante el auge de la IA",
+   "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcllYalk0bWFZR3daay1hU0xJcmdiZUVWQ2psMzBvUU1QZ19iWmNobWQzYzhyTGR4U09OODBvbVdCQVBqcDh3aGVqV2puTXJiNEkyUzN4cXI5VElndWtnZ3FSQVFpUkx1amJzQjY3YTJTZGl5QW0xNDNyQkM0bW85a3NQRC1XWkdtNEt3Zks0RWxKaERwZnpyU0hUaEo4Vl90RFpaS002QlJ2VVpQVHRzeDFyVHc1Wmxib1dPM1dTSnAzTXE4dmFTRXJXWjJoZEVNb0JpczBXemdPMGVSTzE2NG5pN0N2dE9BWlAzSEgtVlpORE9xeDR6OA?oc=5",
+   "fuente": "El Desconcierto",
+   "fecha": "2026-12-20",
    "lado": "izquierda",
    "tema": "Economía y costo de vida"
   },
   {
-   "titulo": "Los republicanos van por la Segpres: Benjamín Moreno asoma como carta para reemplazar a José García Ruminot",
-   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQmQxQm1mM29nRDY0U0dIeXVPVXhkUUtVTTJXN0VkNEw1V1ZsT3pkbFh4dkItT05QMGl1WVNsWGYzRGJYY29GZTdPTW9JZ3c5WjEyaEdWREx3ZmpOM2ZRd2pRRGQtbWxrRG8zRm1YbzhZZnVFUFl0NWhhX051NDFDY1pGSWlpbHVBTGp5cHVtcHNtVGVvQzh2dVIzcmYtdWlmTE1CcnlLWUJTNzN4ZU9rNWRwQlloRHRuOWFLT3hWTFNhUkJGYm5MY1FxVzlnY1IyVnlmNw?oc=5",
+   "titulo": "Escuchar la voz del pueblo - El Líbero",
+   "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yNHpNc2Q2ZFRDZFlobGR5Y2hZRWRxdDIxYkYtS3RNa2tBQnR6SG5nWjN2cUpwOXFNUjFjd1Y2TUk2YmxJWFl0NnJ2QW95MXBHdFhYbzlwNW5ZSF82cjZZT24yWW1wTDEyUlEzYmF3MGF3NXZ6T2c?oc=5",
    "fuente": "El Líbero",
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-20",
    "lado": "derecha",
    "tema": "Gobierno y política"
   },
   {
-   "titulo": "Nueva Directiva Regional de Ñuble Asume en Solemne Ceremonia",
-   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTE1xX3pfRkwwRGpXQ3dXcl9IV3NGdS1Wb1BwLTV6SV9CeXZZUl9IQ1k1ZnFiTVFRdnZiUm1wbzd2a1RXeTF6eThGZ0M0eGR6TFNkZWlsQTU2UkppMm4ybUItbG9EVzFTNU5NbHhqY1NjTmJDX18tTHpHS3lVc0Z6TGRUbjVVN05fcHdMQklTWQ?oc=5",
-   "fuente": "PPD",
-   "fecha": "2026-12-19",
+   "titulo": "El congreso de los privilegios y la ineptitud",
+   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTzFEdnI5ZmVkZkVkZ0hGcU5YWmxoUmNWd29GYTVvZHp0eWxfX1N2OTBuN2JnWnJQc0hlYUZiXzktMXpDb1hjYTZ4UW9yWDNOeTZ6amJGNXExUElfVFJnMWE1MFQ2Z2Y2TDNJNkFfOGxyM1d1Z19DdTUtdl9pYU5paHhIVDcxcXBvd0lxNDR3?oc=5",
+   "fuente": "El Desconcierto",
+   "fecha": "2026-12-20",
    "lado": "izquierda",
    "tema": "Gobierno y política"
   }
