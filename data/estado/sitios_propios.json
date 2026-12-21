@@ -864,7 +864,10 @@
  "sabes.cl": {},
  "latribuna.cl": {},
  "soychile.cl/valdivia": {},
- "soychile.cl/osorno": {},
+ "soychile.cl/osorno": {
+  "sitemap": "https://soychile.cl/sitemap.xml",
+  "buscado": "2026-12-21"
+ },
  "soychile.cl/chiloe": {},
  "eldivisadero.cl": {},
  "elpinguino.com": {},

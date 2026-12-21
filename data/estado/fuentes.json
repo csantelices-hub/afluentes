@@ -1,45 +1,39 @@
 {
- "fecha": "2026-12-20",
- "titulares": 2336,
+ "fecha": "2026-12-21",
+ "titulares": 3202,
  "fuentes_sin_datos": [
   {
-   "fuente": "Fundación Terram",
+   "fuente": "Ladera Sur",
    "nicho": "ambientalismo",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Revista Boxeadores",
-   "nicho": "futbol",
+   "fuente": "WWF Chile",
+   "nicho": "ambientalismo",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Radio Carolina",
-   "nicho": "farandula",
+   "fuente": "Chile Desarrollo Sustentable",
+   "nicho": "ambientalismo",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Cámara Nacional de Comercio",
+   "fuente": "El Mostrador Mercados",
    "nicho": "finanzas",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Clapes UC",
+   "fuente": "Sociedad Agrícola y Ganadera de Osorno SAGO",
    "nicho": "finanzas",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "CEP Centro de Estudios Públicos",
-   "nicho": "finanzas",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Conadecus (consumidores)",
+   "fuente": "Defensoría de la Niñez",
    "nicho": "hogar",
    "canal": "web",
    "motivo": "sin titulares"
@@ -51,7 +45,13 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Escuela de Salud Pública UChile",
+   "fuente": "Fenpruss",
+   "nicho": "salud",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "CIPS UDD (Centro de Investigación en Políticas Sociales)",
    "nicho": "salud",
    "canal": "web",
    "motivo": "sin titulares"
@@ -63,13 +63,19 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "La Rata",
+   "nicho": "jovenes",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "UCV TV",
    "nicho": "regiones",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Redagrícola",
+   "fuente": "El Austral de Osorno",
    "nicho": "regiones",
    "canal": "web",
    "motivo": "sin titulares"
@@ -81,49 +87,25 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "TrendTIC",
-   "nicho": "tecnologia",
+   "fuente": "Mapuexpress",
+   "nicho": "pueblos",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "ACTI (Asociación Chilena de Empresas de TI)",
-   "nicho": "tecnologia",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Arzobispado de Concepción",
+   "fuente": "Obispado de Rancagua",
    "nicho": "fe",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Obispado de Punta Arenas",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Opus Dei Chile",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Partido Republicano",
+   "fuente": "Pivotes",
    "nicho": "derecha",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "IdeaPaís",
-   "nicho": "derecha",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Partido Socialista",
+   "fuente": "Movilh",
    "nicho": "izquierda",
    "canal": "web",
    "motivo": "sin titulares"
@@ -142,30 +124,23 @@
   }
  ],
  "caidas_bruscas": [
-  "Clapes UC",
-  "Fundación Terram",
-  "La Cuarta",
+  "Antofagasta TV",
+  "Colegio Médico",
+  "Emol Economía",
+  "Ladera Sur",
+  "Los Fanáticos",
   "Obispado de Punta Arenas",
-  "Publimetro",
-  "Radio Carolina",
-  "Radio FM Dos",
-  "Radio Romántica",
-  "Radio Sago Osorno",
-  "Rankia Chile",
-  "Redagrícola",
-  "Revista Electricidad",
-  "Revista Nueva Minería y Energía",
-  "Rockaxis",
-  "TVenserio",
+  "TV+",
+  "TVU Concepción",
   "TrendTIC"
  ],
  "google": {
-  "consultadas": 324,
+  "consultadas": 322,
   "fallidas": 0,
   "caido": false
  },
  "instagram": {
-  "publicaciones": 188,
+  "publicaciones": 237,
   "cuentas_con_error": 0,
   "consultas": 80,
   "pendientes": 401,

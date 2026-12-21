@@ -399,10 +399,10 @@
   "por": "ia"
  },
  "trab-4fd4fb6150c1": {
-  "nombre": "Debate sobre el IFE para cesantes",
-  "busqueda": "IFE cesantes",
+  "nombre": "Bono extraordinario por hijo de Kast",
+  "busqueda": "bono hijo",
   "marco": "economia",
-  "resumen": "La Cámara aprobó nuevos IFE para cesantes, el ministro Quiroz los considera inconstitucionales y el Senado los rechazó, por lo que la disputa vuelve a la Cámara.",
+  "resumen": "El Presidente Kast anunció un bono extraordinario de hasta $100 mil por hijo, con un monto base de $50 mil por niño que puede aumentar en caso de cesantía prolongada.",
   "por": "ia"
  },
  "medi-62cac9ed8e26": {
@@ -416,7 +416,7 @@
   "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
   "busqueda": "Tomás Rau",
   "marco": "conflicto",
-  "resumen": "El ministro del Trabajo, Tomás Rau, dejó el cargo tras la aceptación de su renuncia por el Presidente José Antonio Kast, citando diferencias de criterio con Hacienda sobre prioridades económicas y presupuestarias.",
+  "resumen": "El ministro del Trabajo, Tomás Rau, renunció al gobierno del presidente Kast por diferencias de criterio con Hacienda sobre prioridades económicas y presupuestarias, y fue reemplazado por Diego Schalper.",
   "por": "ia"
  },
  "econ-ffec6c8b0c25": {
@@ -476,10 +476,10 @@
   "por": "ia"
  },
  "prob-2f0ec896d9f4": {
-  "nombre": "Anulación del juicio del caso SQM",
+  "nombre": "Corte anula juicio del caso SQM",
   "busqueda": "caso SQM",
   "marco": "responsabilidad",
-  "resumen": "La Corte de Apelaciones de Santiago anuló el juicio que absolvió a Pablo Longueira, Marco Enríquez-Ominami y otros acusados en el caso SQM, ordenando repetir el proceso.",
+  "resumen": "La Corte de Apelaciones de Santiago anuló el juicio que absolvió a Pablo Longueira, Marco Enríquez-Ominami y otros acusados en el caso SQM, y ordenó repetirlo.",
   "por": "ia"
  },
  "medi-d343ccdf2a80": {
@@ -631,9 +631,9 @@
  },
  "econ-7b4e664772b2": {
   "nombre": "Banco Central sube la tasa de interés",
-  "busqueda": "Tasa TPM",
+  "busqueda": "TPM Banco Central",
   "marco": "economia",
-  "resumen": "El Banco Central de Chile subió en 25 puntos base la Tasa de Política Monetaria, hasta 4,75%, en una decisión no unánime que reacciona a presiones inflacionarias.",
+  "resumen": "El Banco Central de Chile subió la Tasa de Política Monetaria en 25 puntos base, hasta 4,75%, en su última reunión del año, y proyectó una contracción económica e inflación cercana al 5%.",
   "por": "ia"
  },
  "medi-5aadb1f0f237": {
@@ -703,7 +703,7 @@
   "nombre": "Detención de Angélica Sepúlveda en calabozo",
   "busqueda": "Angélica Sepúlveda",
   "marco": "humano",
-  "resumen": "Angélica Sepúlveda relata su detención por Carabineros y su paso por un calabozo tras un incidente con una mujer venezolana.",
+  "resumen": "Angélica Sepúlveda fue detenida por Carabineros, pasó por un calabozo y relató su experiencia tras el episodio.",
   "por": "ia"
  },
  "trab-df2616e62893": {
@@ -735,10 +735,10 @@
   "por": "ia"
  },
  "prob-723bab50e032": {
-  "nombre": "Investigación a Iván Poduje por reconstrucción",
+  "nombre": "Investigación contra exministro Poduje por El Olivar",
   "busqueda": "Poduje",
   "marco": "responsabilidad",
-  "resumen": "El exministro de Vivienda Iván Poduje está imputado en una investigación de la Fiscalía de Valparaíso por irregularidades en la reconstrucción de El Olivar, con allanamientos al Minvu e incautación de su celular.",
+  "resumen": "La Fiscalía de Valparaíso investiga al exministro de Vivienda Iván Poduje por presuntas irregularidades en la reconstrucción de El Olivar, con allanamientos al Minvu e incautación de su celular.",
   "por": "ia"
  },
  "medi-69084836432f": {
@@ -760,6 +760,55 @@
   "busqueda": "archivos Epstein",
   "marco": "conflicto",
   "resumen": "Trump vetó una ley para divulgar más archivos del caso Jeffrey Epstein, y el Congreso de Estados Unidos anuló ese veto, mientras Melania Trump negó vínculos comprometedores en los documentos.",
+  "por": "ia"
+ },
+ "gobi-1975596d4728": {
+  "nombre": "Cuarto cambio de gabinete de Kast",
+  "busqueda": "cambio gabinete",
+  "marco": "conflicto",
+  "resumen": "El Presidente José Antonio Kast realizó su cuarto cambio de gabinete en nueve meses de gobierno, con la incorporación de Diego Schalper y Guillermo Ramírez en los ministerios de Trabajo y Energía.",
+  "por": "ia"
+ },
+ "gobi-a28b595771c6": {
+  "nombre": "Cuarto cambio de gabinete de Kast",
+  "busqueda": "cambio gabinete",
+  "marco": "conflicto",
+  "resumen": "El Presidente José Antonio Kast realizó su cuarto cambio de gabinete en menos de nueve meses de gobierno, con nuevos ministros como Diego Schalper en Trabajo y Guillermo Ramírez en Energía.",
+  "por": "ia"
+ },
+ "medi-9a7169e172b6": {
+  "nombre": "Contaminación del río Mapocho por Los Bronces",
+  "busqueda": "Mapocho",
+  "marco": "responsabilidad",
+  "resumen": "La contaminación del río Mapocho atribuida a la faena Los Bronces de Anglo American, con peritajes de la PDI y Fiscalía, reacciones del gobierno y citaciones del Senado.",
+  "por": "ia"
+ },
+ "medi-4ebc8f36dc9b": {
+  "nombre": "Derrames de Los Bronces al estero San Francisco",
+  "busqueda": "Los Bronces",
+  "marco": "seguridad",
+  "resumen": "Nuevos derrames de material peligroso desde la minera Los Bronces, de Anglo American, afectan al estero San Francisco y al río Mapocho, lo que llevó al Gobierno a declarar alerta sanitaria en la Región Metropolitana.",
+  "por": "ia"
+ },
+ "ener-1f2f8373d050": {
+  "nombre": "Crisis ambiental por descargas de Los Bronces",
+  "busqueda": "Anglo American",
+  "marco": "responsabilidad",
+  "resumen": "Anglo American enfrenta una crisis por descargas contaminantes desde su mina Los Bronces hacia el río Mapocho y el estero San Francisco, con investigaciones, emplazamientos del Gobierno y la suspensión de la operación.",
+  "por": "ia"
+ },
+ "medi-3f4a1d53c514": {
+  "nombre": "Paralización de faena Los Bronces",
+  "busqueda": "Los Bronces",
+  "marco": "responsabilidad",
+  "resumen": "La Superintendencia del Medio Ambiente obtuvo autorización del Segundo Tribunal Ambiental para paralizar por 10 días la faena minera Los Bronces de Anglo American tras nuevas descargas al estero San Francisco.",
+  "por": "ia"
+ },
+ "educ-7679c0c20ecf": {
+  "nombre": "Reforma al Sistema de Admisión Escolar en el Senado",
+  "busqueda": "Admisión Escolar",
+  "marco": "conflicto",
+  "resumen": "El Senado aprobó en general un proyecto que reforma el Sistema de Admisión Escolar, incorporando el mérito académico desde séptimo básico y un mecanismo de elección mutua.",
   "por": "ia"
  }
 }

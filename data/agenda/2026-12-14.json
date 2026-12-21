@@ -779,7 +779,10 @@
   "t": "medio_ambiente",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbS1PeDUtVEt2Z3BrR3ljWUVIXzZNeW5Ud2pKdlNXLTdQYXlvMFhGbnVVekhzamhEMFFxSEZ0bEhyRk1ublJYckliaU91X2pVcF9vRUJ4YkdHX29zcmhuMDFCLW01azlSWWJ5LWg3NzI0NXB1eTQybGZZSUo3V1gxQTAzOXU3TktxVURDM2JiQzFKa3pPNmZ5c2Y3aEFpZUtjWTZ1bldHb2JPaXFSYlZOdm9GcUtUdEx0ZUF3eHY5M3NHVG4tTWxRQzVZMXNvLS01bTlyRi1wQUxwZkFLRlNHUEktTnRSX3I2?oc=5": "medio_ambiente",
+ "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbS1PeDUtVEt2Z3BrR3ljWUVIXzZNeW5Ud2pKdlNXLTdQYXlvMFhGbnVVekhzamhEMFFxSEZ0bEhyRk1ublJYckliaU91X2pVcF9vRUJ4YkdHX29zcmhuMDFCLW01azlSWWJ5LWg3NzI0NXB1eTQybGZZSUo3V1gxQTAzOXU3TktxVURDM2JiQzFKa3pPNmZ5c2Y3aEFpZUtjWTZ1bldHb2JPaXFSYlZOdm9GcUtUdEx0ZUF3eHY5M3NHVG4tTWxRQzVZMXNvLS01bTlyRi1wQUxwZkFLRlNHUEktTnRSX3I2?oc=5": {
+  "t": "medio_ambiente",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMijgJBVV95cUxOWE1McUE2UzA2RC1BWWN6UXZuZEJCSW9sSl9aaW1lYkFmM1U2dW1SbzktSTlOcTFaN3NuenNkaFotSUdHNXNQTzE5VzdKN0tIZnFlMXhSajFqNThTVFFLVVU3Q0tIXzVaZVVCdUZPYVdaXzByN1pzUndqb0Yxb0NXZEVxMVY1OFRTMmVYNEdiaEN4VXBpczhpdEM3WGdkalFxUl9NZWViM3ROOGZpUk1ZNzNoSnlxTmpLbXk3RzRNcEVEY3VBelVRcmRwdHp0SnlNTXV5cGRhYmpvY0hIVmZEd21BSnBsaXZRaGExemF1OEh4RVN4dnlKMkViSUhneUVxUjNOeC1zRWVQT3ZzUFE?oc=5": {
   "t": "economia",
   "v": 3
@@ -1434,7 +1437,7 @@
  },
  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42WUZFQ2hZcndfTUNOV1pDWFptcHlpaS1IMWQzQ0c0RTdRWGhGX05UQmtOdDFJRzF5NjlncXkyeWhENzFVeWNjTWhSTnhVTFVvY0FEczlrdWs5c0I2bDVWOTlMRVd0LUdh?oc=5": {
   "t": "deporte_espectaculos",
-  "v": 2
+  "v": 3
  },
  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLWlyOVZQOVZsbmNMaDlYWG4wQUZ0dFYteEtBa0lpZUhrNFJ3RnAteFN0WXA0MVBwZXB3WUdsRDRnNmRTZTZTVEwzNGlMa1h6R3ZZX1pUNU5HaTN6N0pQNGhsNXAxYkJZMnA0T1Z1T3E5OUYwQktnc3E0cjhVTEplOE4wVFhFU1Z4Wnp3LUg5U3R4RDNyUk8xdEZDQUQ0dFFjYlB0Y2E2cDhzNHBt?oc=5": {
   "t": "deporte_espectaculos",
@@ -1950,16 +1953,16 @@
   "v": 3
  },
  "https://bolavip.com/cl/apuestas/codigos/codigo-promocional-betista": {
-  "t": "otros",
-  "v": 2
+  "t": "deporte_espectaculos",
+  "v": 3
  },
  "https://bolavip.com/cl/apuestas/codigos/codigo-promocional-rojabet": {
-  "t": "otros",
-  "v": 2
+  "t": "deporte_espectaculos",
+  "v": 3
  },
  "https://bolavip.com/cl/apuestas/resenas/bono-de-bienvenida-megapari": {
-  "t": "otros",
-  "v": 2
+  "t": "deporte_espectaculos",
+  "v": 3
  },
  "https://bolavip.com/cl/futbol-chileno/video-el-tenso-encontron-entre-arturo-vidal-y-gabriel-castellon-que-dejo-la-final-de-copa-chile": {
   "t": "deporte_espectaculos",
@@ -1978,24 +1981,24 @@
   "v": 3
  },
  "https://bolavip.com/cl/apuestas/codigos/codigo-promocional-1win": {
-  "t": "otros",
-  "v": 2
+  "t": "deporte_espectaculos",
+  "v": 3
  },
  "https://bolavip.com/cl/apuestas/codigos/codigo-promocional-bc-game": {
-  "t": "otros",
-  "v": 2
+  "t": "deporte_espectaculos",
+  "v": 3
  },
  "https://bolavip.com/cl/apuestas/codigos/codigo-promocional-novibet": {
-  "t": "otros",
-  "v": 2
+  "t": "deporte_espectaculos",
+  "v": 3
  },
  "https://bolavip.com/cl/udechile/fabian-hormazabal-sorprende-a-todos-con-su-elogio-a-este-jugador-de-colo-colo-tiene-mucha-personalidad": {
   "t": "deporte_espectaculos",
   "v": 3
  },
  "https://bolavip.com/cl/apuestas/codigos/codigo-promocional-estelarbet": {
-  "t": "otros",
-  "v": 2
+  "t": "deporte_espectaculos",
+  "v": 3
  },
  "https://bolavip.com/cl/colocolo/claudio-borghi-se-derrite-por-esta-figura-de-colo-colo-me-parece-un-jugador-barbaro": {
   "t": "deporte_espectaculos",
@@ -2034,8 +2037,8 @@
   "v": 3
  },
  "https://bolavip.com/cl/apuestas/codigos/codigo-promocional-betsala": {
-  "t": "otros",
-  "v": 2
+  "t": "deporte_espectaculos",
+  "v": 3
  },
  "https://bolavip.com/cl/colocolo/arturo-vidal-le-mete-fuerte-presion-al-colo-colo-2027-tiene-que-ser-un-equipo-maduro": {
   "t": "deporte_espectaculos",
@@ -2054,8 +2057,8 @@
   "v": 3
  },
  "https://bolavip.com/cl/apuestas/resenas/betano-bono-de-bienvenida": {
-  "t": "otros",
-  "v": 2
+  "t": "deporte_espectaculos",
+  "v": 3
  },
  "https://bolavip.com/cl/internacional/alineaciones-de-croacia-y-republica-checa-por-la-liga-de-naciones-formaciones-probables": {
   "t": "deporte_espectaculos",
@@ -2527,7 +2530,10 @@
   "t": "deporte_espectaculos",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2WmpXUlpXMDRyM0JjMmVqUlpzbDlLTVhOYUZ0TE9ScDZHWDNybnVKR3lYR0xEcEJMNnlxeGU3dDhsaFhSQkxVd1FtaVY2ZS11S2lkTFlIUmVzSWVNYTM4MXNQVQ?oc=5": "otros",
+ "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2WmpXUlpXMDRyM0JjMmVqUlpzbDlLTVhOYUZ0TE9ScDZHWDNybnVKR3lYR0xEcEJMNnlxeGU3dDhsaFhSQkxVd1FtaVY2ZS11S2lkTFlIUmVzSWVNYTM4MXNQVQ?oc=5": {
+  "t": "deporte_espectaculos",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uS2xLWlhOOF9FM0NpQktBMmExRm1fNkFQU3lLaFNsRER3N1hIVUtTNklWRjAxd1F4eUt3b2tEa3ZWdU1SNmFGbGZuRHF6OEtLMGpNRXhyVQ?oc=5": {
   "t": "deporte_espectaculos",
   "v": 3
@@ -2536,7 +2542,10 @@
   "t": "deporte_espectaculos",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EclF4a3MtbnpPdFJuaXNXU3ZkVllDcTlCMVJvdzRpYXdqbHJqcHlnS0VyVnNCYlBFYm1SNlZTUEFMeVE1NGNFNG1OYXVka1RNY3ZaQWFyeG9DUTh5QXc?oc=5": "otros",
+ "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EclF4a3MtbnpPdFJuaXNXU3ZkVllDcTlCMVJvdzRpYXdqbHJqcHlnS0VyVnNCYlBFYm1SNlZTUEFMeVE1NGNFNG1OYXVka1RNY3ZaQWFyeG9DUTh5QXc?oc=5": {
+  "t": "deporte_espectaculos",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMUIybGxFUEN2U2VPNzFkNENOUWppUno4aTBKSEhSSnpXZ1pyLU1TQmlmYUFjOWQ0Z1JrNEdJRm52RUNGeEFUYy1mZWFzb1hjeXNtUk40RHlRODNFSlVzMm5oSjdabUR4NnZVaXFWWVc0bjVPV2xxeHg1ZTkzRDNPbmVMdEFxNGV6MEV5ZWIycWd6X1pJZm9QOFpEa21qSUh2SjFoNGV2NUViR2stQk50N1NPY21waXdESEh2NThuYlpEMWlNQWd4cWxHWm0yMTRvZlFDMVg4VUthZDRxTm9RVlNkd0hvaERRMXZlbVRR?oc=5": {
   "t": "probidad_justicia",
   "v": 3
@@ -3287,7 +3296,10 @@
   "t": "probidad_justicia",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYl9WUGx6bENtcDVnVXdxWUtac1dwWnRHQmUtSDd0Y2RlLTdZcmJudlVQZzJZYkozWHdfWldvZFBrYzlBVWhDYWtVX3pta2UyZ2xyUWFXMURKX0xOT2tORUlIdUVncXpxczJURE80WFBGR0JYTGh6Y3NkREtDTVJ2THNidFU5SXlINU1RbEc0R3V6MENPcjZzQmU5VkRWdGpSUkVFeEhjN09HNW5sN0o5X0RhTXVVMFc2VFlYaNIB0AFBVV95cUxOa0dOYzJWNTMydmpHbktySU52WHJfLXRldWdwUDd3cUQ2cEN0ZGJXZWF6Qzc1eHNEWkZpc0Z2S2poRkFYNmFSNk1TOTNIdjNYWFdNLTAxMmVqaEdhTXNTTTBOSGpOWG5hWXhMNEFrbWhiRnlWYl82RG1pWnZQMXlkVEJEQW5zWmpBRE5IUTVJWEZja0NoMzc4a0xvRGx3Z0lUN3ZmaWtBNm5pVzA2blZCNHNDd05JN3h3LVVfSGNOd2V4R1M0c0lhTzFQdjU3ZTZi?oc=5": "deporte_espectaculos",
+ "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYl9WUGx6bENtcDVnVXdxWUtac1dwWnRHQmUtSDd0Y2RlLTdZcmJudlVQZzJZYkozWHdfWldvZFBrYzlBVWhDYWtVX3pta2UyZ2xyUWFXMURKX0xOT2tORUlIdUVncXpxczJURE80WFBGR0JYTGh6Y3NkREtDTVJ2THNidFU5SXlINU1RbEc0R3V6MENPcjZzQmU5VkRWdGpSUkVFeEhjN09HNW5sN0o5X0RhTXVVMFc2VFlYaNIB0AFBVV95cUxOa0dOYzJWNTMydmpHbktySU52WHJfLXRldWdwUDd3cUQ2cEN0ZGJXZWF6Qzc1eHNEWkZpc0Z2S2poRkFYNmFSNk1TOTNIdjNYWFdNLTAxMmVqaEdhTXNTTTBOSGpOWG5hWXhMNEFrbWhiRnlWYl82RG1pWnZQMXlkVEJEQW5zWmpBRE5IUTVJWEZja0NoMzc4a0xvRGx3Z0lUN3ZmaWtBNm5pVzA2blZCNHNDd05JN3h3LVVfSGNOd2V4R1M0c0lhTzFQdjU3ZTZi?oc=5": {
+  "t": "deporte_espectaculos",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWEpEQy02LTNOeV9iVG9ZX2dCSDk0ejZFbG9xbGhhckRXZ1M3UnNFcjdiRGR0ZDFORzBkSlNDY2NraDVkaU1mNUhSMFZSWVhKMi02X2h1Q0c0QzBJbWV2ckFkSk9XSUE4dkFJa2x0cGhrdk40T2o4T1kyTFFWRmFKYmxnT1MtUFg5QjJGNlVsZi1UUUx2bDMzYVp4MFdUQi1TTWdibXpPeV9oc2xQZmxBdGhPdDJtdXJNUGJxSktHLW9GYnp1YjViU3lLS0MwbDdCRU5xdzBHR3BkWjh2UUk0Y9IB9AFBVV95cUxPVlY5dHNaRUZRamJoUzk2eUhtUnQzaXBEWEVJNWlUQzRGOEFibm52TC1IZEtpX1dkMThsRVR0MVV5T0FOSkw2MENSaFhiSHVVUHRnQmFmLVl1NFZVaWpfaWY4aG1hRktJVGRhNzZLbnFMdVcxc2x5V0JZdFhPaGEtMkgtUThmSlQzLW1BSDdHOGJtbEVDZW43YzBFQkU4TXN4MzFMVG9DTVUtRndBbXdyc1JORUJzdUhBUWt3RkVkOTh0S21JaFQtdlNHemtKQm5aSTB4QmpjSGllOUV0ZnU2bWNnblVRbGZTY2Y0c3FiRDRHNzB0?oc=5": {
   "t": "economia",
   "v": 3
@@ -4058,7 +4070,10 @@
   "t": "deporte_espectaculos",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5BN2FoMkp2czQyeDhVWGI2VERRVHQ1MUNNNVI2YXRibzlkZFpCbEE0Q2hYQlV1cHNta0dmUmJvYUxUMFdZb3ZKTg?oc=5": "deporte_espectaculos",
+ "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5BN2FoMkp2czQyeDhVWGI2VERRVHQ1MUNNNVI2YXRibzlkZFpCbEE0Q2hYQlV1cHNta0dmUmJvYUxUMFdZb3ZKTg?oc=5": {
+  "t": "deporte_espectaculos",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWGQzQlJzLVZFVDNUZ3RXMW9tcUJMQ3d5TTZ0cGNOaVAtaHFlUWM4VjZISnpJUGMzYmZzU040cHVoNnpTZ0JWMXdPNTFBM1UxdERTdjlyRk5rTmduUl9tZzlFUWtqWm1GNVVya1h1aFNaenVobEVqNU1YSXdWbDdJUzdoUUpiY3I1akt3SUhKRXFuTk0tR1RfRWc0TE8tbGx0V1V6TXJsTTlDQQ?oc=5": {
   "t": "deporte_espectaculos",
   "v": 3
@@ -4080,7 +4095,10 @@
   "t": "deporte_espectaculos",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRW5aWjJBbDZnQ3h5Y1hpcmpaQlB6dUtXMndEbVZ6Q3dlOVBNa3poVXU5WUlROXFkeEZ4Sm10ZlhadU1henJqMVlnR3RQejN3eGViYWFRNDBsY0tBZTcyczdvdU13bWw1ZTZuYm1OQnN2VlF0ZDc2Z0xMaXdmME1LbmdFb2NubXppV3RIUUNaZVdHOVJCUlJkbDcyZlRxUVlkQUNtbFlnb0Y?oc=5": "deporte_espectaculos",
+ "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRW5aWjJBbDZnQ3h5Y1hpcmpaQlB6dUtXMndEbVZ6Q3dlOVBNa3poVXU5WUlROXFkeEZ4Sm10ZlhadU1henJqMVlnR3RQejN3eGViYWFRNDBsY0tBZTcyczdvdU13bWw1ZTZuYm1OQnN2VlF0ZDc2Z0xMaXdmME1LbmdFb2NubXppV3RIUUNaZVdHOVJCUlJkbDcyZlRxUVlkQUNtbFlnb0Y?oc=5": {
+  "t": "deporte_espectaculos",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZm9BOU9sTVVrSXVKN1VvMmtoOG9URnh1b2FLN2E2NHlFRWJYZ2tDcFpVb1pSM3dvemVmUkcxUEd0LUhLNzBOWHZBazZTY1UySDRjbjJaMy1ZNWkxNFNBWElscllEajFacnlXNEdNS0dlWlpyeVBuTDhJS3RpVk1LYnR2d3RUNkF6UG5MdThMZXdtTk9DMGtOY3JtU2RBRDJIWWRhbXZlbmZSNWptbFFxanpoQVItY3V1b2UweQ?oc=5": {
   "t": "deporte_espectaculos",
   "v": 3
@@ -4137,7 +4155,10 @@
   "t": "deporte_espectaculos",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN1E4QVpDVFZqOGs5SjRPSDMxbDduSUczaEZsNnFoMXVBYnpsTHp0b1hFQUg2QzZZMDVQQkl2T25lQU9BYWpOSHJJUFBUQzhUbEc0ZERvU2ZTWmR0NGtSVmFDM0xXZF9xRzRKZWRVTXRwV2VHNjR2Q3lEWjYzeE91dlc2RGxzbXFDNng4T0FUN2NkNmpaXzRQd0pzZw?oc=5": "tecnologia",
+ "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN1E4QVpDVFZqOGs5SjRPSDMxbDduSUczaEZsNnFoMXVBYnpsTHp0b1hFQUg2QzZZMDVQQkl2T25lQU9BYWpOSHJJUFBUQzhUbEc0ZERvU2ZTWmR0NGtSVmFDM0xXZF9xRzRKZWRVTXRwV2VHNjR2Q3lEWjYzeE91dlc2RGxzbXFDNng4T0FUN2NkNmpaXzRQd0pzZw?oc=5": {
+  "t": "otros",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZU95RncwSE1pYlByOVg4eEhQcnB4b09laVppWlJ0c2JGT3hZTTFrdC0wSnlhR2Z6MkUxTWhGczBRYWZkdUp5Ni1yVXBmalpteWE3bTFTb2NWQkdfWlYxS21DeENCRnprUXhua1Fwb2dJZloxSU1wY0VIa255UW81eDg1ejI2cHIteTNBWGpHaTNobVNjckhUcDV3?oc=5": {
   "t": "deporte_espectaculos",
   "v": 3
@@ -4146,7 +4167,10 @@
   "t": "deporte_espectaculos",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3M2WUFxOXg4ZktkUDZfWE9EOC1pQTFoSXNlaUFqOWtLanFIZzRjdi1jRVQwelZRcG15MzF4eWlnTzNpUXZjRWc2N2RsdmEzV1VCcWZvU2lxOTZsMWtNNHNJYkRvcllvdHRXLXBHemhzRmRSMEtDYjVmN3AxRzBPMVpmMWVQMFE?oc=5": "deporte_espectaculos",
+ "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3M2WUFxOXg4ZktkUDZfWE9EOC1pQTFoSXNlaUFqOWtLanFIZzRjdi1jRVQwelZRcG15MzF4eWlnTzNpUXZjRWc2N2RsdmEzV1VCcWZvU2lxOTZsMWtNNHNJYkRvcllvdHRXLXBHemhzRmRSMEtDYjVmN3AxRzBPMVpmMWVQMFE?oc=5": {
+  "t": "deporte_espectaculos",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTWpCRDI3WXdISWZ4UjB0ZDRlX2o0MlZoUFpGallEcGpUYWVWa1ZKQ1I0WXFxRFpMc2hnakVES214V2pOcnVYT2l1bmI0VDhfT1k2dGh6RDhQaGk5WkdZWnNmWlhnRXZuYnlJODJhQS1hM0xsSGJLcEl3RHpYTTBicG96bnNLTWRIUzhFYnhwelJvbkI4ajNsVTg3NmdkTE5maktIZW9TREdwMDN2eWx1Q1Bid1NSdw?oc=5": {
   "t": "deporte_espectaculos",
   "v": 3
@@ -4519,7 +4543,10 @@
   "t": "economia",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTmlkZXE4UzZlN1RqV3M4Yjhfc3BjWTJrVk1qTGRXN2lMbnc0VlJseVNDV2x0ZHBXTW55blNlMmxnZEsyUlRGQzlQb2dpLUxjMnlnNXdoVHQ4TGlnS1ZZVEtsaFZid0lEY0Z5Z1pyN2duVEpIVHhCY3VMclhXRDlrWmprU2RReTdCWVhrTEs1LUtQVXBzOTBoU2p3YVZwWHM0N2FldHZZUzdPOGdjU2tTd3Nsc0YzWHQwLXJmTVlrdWRqQ3NldklPQUoyYm45aFQ5eFJDaWFlMDNpUzJ3bXdrdHY3U2k?oc=5": "economia",
+ "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTmlkZXE4UzZlN1RqV3M4Yjhfc3BjWTJrVk1qTGRXN2lMbnc0VlJseVNDV2x0ZHBXTW55blNlMmxnZEsyUlRGQzlQb2dpLUxjMnlnNXdoVHQ4TGlnS1ZZVEtsaFZid0lEY0Z5Z1pyN2duVEpIVHhCY3VMclhXRDlrWmprU2RReTdCWVhrTEs1LUtQVXBzOTBoU2p3YVZwWHM0N2FldHZZUzdPOGdjU2tTd3Nsc0YzWHQwLXJmTVlrdWRqQ3NldklPQUoyYm45aFQ5eFJDaWFlMDNpUzJ3bXdrdHY3U2k?oc=5": {
+  "t": "economia",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTmctNGw2RkRQcXFJMFJka1NZQ0xLZ3JRR2IzMWFtbHUwSWxjaVk1VVpfZXZ0bUlESnhyT1ljM1BDS2FZV1NUeWRfekMxbFJ4WDFZVHNrUXlnMXhqRmlycmN6aERlYkFCTkZjaU1fOGZwR2htYkV6NWh5aWVxZTFYT3FZQWZzM1Fnc2NCQWJnVXFUN2ZUTF9SMmNMenA4Wlc4a3VJTjdQZkdMSERzbTB6ckloZXpkaVhoVUhxVFBVaHBSd3V4U1RUVlotTld6QnU3WDJ6VEd1U2x4QW5fU1U3aTU4RQ?oc=5": {
   "t": "energia_mineria",
   "v": 3
@@ -4528,7 +4555,10 @@
   "t": "economia",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPakFhOGFpNlhkX0dkYVRHZGh1RVF1Q3ZGZFJuNi1jc3oyZzN2ZnBtb2pXdFBmdjFLempJUXdOS2FmT3pKcFBrYWtCU2tfMVR1N1N3SGpGaHdrYVpET0VpM29ocnBXY2FFSFNheFVUd2xLTEI0OVNLbUFLR1RVREw2UEFuQjk3RUJzMTJTRDdhbTdoQlQ0TnlGVGxDOXJwdFU5UXRDR0lUS1IwRFVhUWppaU16dHZkMTczajhlQXQxcVh0aW5aRDhNVnAyakFKRVNrUWZTbGpsMkd3QQ?oc=5": "salud",
+ "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPakFhOGFpNlhkX0dkYVRHZGh1RVF1Q3ZGZFJuNi1jc3oyZzN2ZnBtb2pXdFBmdjFLempJUXdOS2FmT3pKcFBrYWtCU2tfMVR1N1N3SGpGaHdrYVpET0VpM29ocnBXY2FFSFNheFVUd2xLTEI0OVNLbUFLR1RVREw2UEFuQjk3RUJzMTJTRDdhbTdoQlQ0TnlGVGxDOXJwdFU5UXRDR0lUS1IwRFVhUWppaU16dHZkMTczajhlQXQxcVh0aW5aRDhNVnAyakFKRVNrUWZTbGpsMkd3QQ?oc=5": {
+  "t": "salud",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMiigJBVV95cUxQSjVBMElqcFB3VDE0YVhQa01VajNONHlmbklwa2IyNF94U0VLTE1Wd0R5clg1SE1QQlNuUHZ4YTBRMlE2Z19XeElVOThOeGZNOEZtdGU4QlJaRmMta3VXTEdZc3FmSmprMUNPT2J5VnlDdVc3ZUFKaHU5cU9FV0w1S1BDOUozZWtfY2tIUTZxdWg4TEt3RkhySVN6QXYySHkxR0hLYjU4el91MUlvQXNEeTliNElESXZ3TGkwZHd3WGQtQWkydUFTeTN4djVBby02WlFBc1VqSmU5S3FTbzJiLUJTVHRYWHcwUm9YQjJxSHBqc2h1QTk5WTJObGgwMWYtTFYxeE5zU1ZEQQ?oc=5": {
   "t": "seguridad",
   "v": 3
@@ -4541,7 +4571,10 @@
   "t": "medio_ambiente",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVnFiMFFfLU1NUlZpN0RlYVFETzBzc0dnQXppTXJ1Y2FTWjBEZEpvdkhVYjVCV1VTelhLOWFMUzVzaWxnUldpNjRyOTZsOG1sU0daV2l1QmJfQWJiQjloZHpTVXhEaGpUMDhUcUdWUzVMM1JOVUZvYTJmSFFTS2FKd1V3eHR1TUZieWRGUk5VM0tMcjh1U3NtRXpVXzRhYTQxUTJpQjFVNG9rQ3NmRmc3VUl2MWoyakdub2gzSnEzejMtU2FXQ2R2cnBHSEdOWVp1cHJVQ2tpc2NDVUVKblQ4QWZNbWlBY3p4ZWliZ3VwRE9wN0diLWc?oc=5": "probidad_justicia",
+ "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVnFiMFFfLU1NUlZpN0RlYVFETzBzc0dnQXppTXJ1Y2FTWjBEZEpvdkhVYjVCV1VTelhLOWFMUzVzaWxnUldpNjRyOTZsOG1sU0daV2l1QmJfQWJiQjloZHpTVXhEaGpUMDhUcUdWUzVMM1JOVUZvYTJmSFFTS2FKd1V3eHR1TUZieWRGUk5VM0tMcjh1U3NtRXpVXzRhYTQxUTJpQjFVNG9rQ3NmRmc3VUl2MWoyakdub2gzSnEzejMtU2FXQ2R2cnBHSEdOWVp1cHJVQ2tpc2NDVUVKblQ4QWZNbWlBY3p4ZWliZ3VwRE9wN0diLWc?oc=5": {
+  "t": "seguridad",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdXVqTWhYN0UtR3lENl9qZGM3UzhnTWhLZzZEV0gyLXg1QU4zUVlCZ21Xb01VcEtlVFpWNkJGWjVkVlJyYUsteXJJLVhNOWVTY29rSDZXWlhzNTVYSHJ5dHg1MFg2cXZlSUpMc2sxdGhSRVVvcDVIenVlS1RRcFUtdGZzeU1panhxLWNoLW13ckdzc1VKNnRpN3hTVEVqa01ySFdHZ1MxRk9ISXg4TEI5X1RHemFTRndqUFN2OXBfempCLWZRVVFJdlAxNFlWd181YVV6SEZDVW1tbmpzZUNESXMtRzR4bnRRTmtIUUVhVGlhNTA3MlE4?oc=5": {
   "t": "seguridad",
   "v": 3
@@ -4554,8 +4587,14 @@
   "t": "seguridad",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ1V4ZXAwaDA4OHRzUnpYd2NvaVZMWnBrOHN4dnhDZ1JsWFk4VkN1d0dNQTBJekFqVU5RSmhkQXRsOTRtRW1SQUJVam1wd1JibnZTNlljX093NHZxVkJiVmplTmZUS25RMGpLeFFRdU9qOXJOTXNOUVlyWjRyTVM3T29DQ1dNLXpxXzJMV2JKSkJEckluMzA5SFJmV0ppSS1FMmdBWEtKU1NvVk82V3JVXzlxaFVGRl9uLWF1cFFzc3NrSEtDRjkydlJad2x1NHBKOFEtczI0YVFrQVh6emdkWQ?oc=5": "probidad_justicia",
- "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWXd5MGpmaU9YZnc3ZndkemlmS3c5a0dKUE1wNUpHU0gzVm0tRWp6d01mVHNrcGhZa1hKYno3UXBMUHhZbGZzSTRrT01IN2kwRGFzVm1YZEpaRUdzaU1MWHBNQ2F3WlIwVGZZSzQzMkdSLTQtWTRpZk1SSGdLalkzbWtJdzdxaWtKaXIzakpxYTYtZ2hHdmR5aW5hZDh3eC1Bc1lHS1ZRVUhTV2pwTEVNSXhDUXpjWWx0ZG4xdmdNZW5Id1RpN2ljblcwZ0szTE4yNC1LejY2NUMydWJFRXU2RExZbXRTQTNOV1c0b0dB?oc=5": "deporte_espectaculos",
+ "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ1V4ZXAwaDA4OHRzUnpYd2NvaVZMWnBrOHN4dnhDZ1JsWFk4VkN1d0dNQTBJekFqVU5RSmhkQXRsOTRtRW1SQUJVam1wd1JibnZTNlljX093NHZxVkJiVmplTmZUS25RMGpLeFFRdU9qOXJOTXNOUVlyWjRyTVM3T29DQ1dNLXpxXzJMV2JKSkJEckluMzA5SFJmV0ppSS1FMmdBWEtKU1NvVk82V3JVXzlxaFVGRl9uLWF1cFFzc3NrSEtDRjkydlJad2x1NHBKOFEtczI0YVFrQVh6emdkWQ?oc=5": {
+  "t": "probidad_justicia",
+  "v": 3
+ },
+ "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWXd5MGpmaU9YZnc3ZndkemlmS3c5a0dKUE1wNUpHU0gzVm0tRWp6d01mVHNrcGhZa1hKYno3UXBMUHhZbGZzSTRrT01IN2kwRGFzVm1YZEpaRUdzaU1MWHBNQ2F3WlIwVGZZSzQzMkdSLTQtWTRpZk1SSGdLalkzbWtJdzdxaWtKaXIzakpxYTYtZ2hHdmR5aW5hZDh3eC1Bc1lHS1ZRVUhTV2pwTEVNSXhDUXpjWWx0ZG4xdmdNZW5Id1RpN2ljblcwZ0szTE4yNC1LejY2NUMydWJFRXU2RExZbXRTQTNOV1c0b0dB?oc=5": {
+  "t": "deporte_espectaculos",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYTlZQ2JyMmZER3RzZG9yMS0xbkZSTmlqcTlOeGtYOWNzdHQ4cW50VnZxZVhtRXpSbDFudHdxQVN6WU42TXJoWDQ5ZUVjRTgtVnZUQmVlZ0lrcnVsLWN5aEFkUHdXV0NQQVBPMDFaMDVMcUxUTXZkVURZb2EwLU9GSmdGR3dZdUNvTEd5UXBLUTAwOHhudHVmOTVGRlRCd1YxYXU3NGxoOGd3SFJ0X1R6X3hlejl3a0N3VUZlbTVWTTYtSkZ3X19XZy1oSWdOLTlUSmwwQnJBckhPT3NFSzBiemZjZEw2cEozMnBR?oc=5": {
   "t": "educacion",
   "v": 3
@@ -4564,7 +4603,10 @@
   "t": "internacional",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQU9HMDRBMFdZdUtYM0hVN1ljTVctcy1XZGlEWFRPekNPZG5zcUFTaFNVRGRsSXQ5N2VIcE5CV2xHODN3S1daY3lwc0ZTVjEyZ2pRR3lGUDZET2VCMVBldmx2dTdXYnhHNTE2LXhUVC1UNlFQVHQ0dVFtR3hGQk5rSmlyRVBpM21YNmg1VGlfRGIwMS0tcTFGd2F4XzVWeTdYRkNVZC1wYVNoQ0JBa25XVXZqLUZTYlg0YjFnR2J1RWtJcG52Zm4wZUp5MkR6emY1bzQwUWFGSndhNDg2MEF1RmVfRjVuM01H?oc=5": "migracion",
+ "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQU9HMDRBMFdZdUtYM0hVN1ljTVctcy1XZGlEWFRPekNPZG5zcUFTaFNVRGRsSXQ5N2VIcE5CV2xHODN3S1daY3lwc0ZTVjEyZ2pRR3lGUDZET2VCMVBldmx2dTdXYnhHNTE2LXhUVC1UNlFQVHQ0dVFtR3hGQk5rSmlyRVBpM21YNmg1VGlfRGIwMS0tcTFGd2F4XzVWeTdYRkNVZC1wYVNoQ0JBa25XVXZqLUZTYlg0YjFnR2J1RWtJcG52Zm4wZUp5MkR6emY1bzQwUWFGSndhNDg2MEF1RmVfRjVuM01H?oc=5": {
+  "t": "migracion",
+  "v": 3
+ },
  "https://www.antofagasta.tv/categoria/policial/revolver-fogueo-detienen-mujer-microtrafico-drogas-calama": {
   "t": "seguridad",
   "v": 3
@@ -5877,7 +5919,10 @@
   "t": "economia",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWk5IdEsxSmlHNWRkR3lRX0djelB1b3BkQklQY05GcF9valZSc3VBS1hWZ2gtWmMwbk05ajNUZ0hlbVRjV2Q5TzhOTUxLbEFuSnVZMUlSODktRVhWTy1MUnZTSDhKSmpaZ0hMWDBhSUF3VUdwOGt3OTRJZEVpS2hsWmhGekY?oc=5": "otros",
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWk5IdEsxSmlHNWRkR3lRX0djelB1b3BkQklQY05GcF9valZSc3VBS1hWZ2gtWmMwbk05ajNUZ0hlbVRjV2Q5TzhOTUxLbEFuSnVZMUlSODktRVhWTy1MUnZTSDhKSmpaZ0hMWDBhSUF3VUdwOGt3OTRJZEVpS2hsWmhGekY?oc=5": {
+  "t": "otros",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX3BNekNTZU1Dem5yZTBialZ0OHY1QTdEQ20tNjhRd0xnNHloX0FLbXJqdmhqd1JrN3lCRU5ydDJnUWp5QzhDMWtLTWJkNEUzek9tSkU3SmdnTXlOeGFPNE00UGxhRk1GMjR2LTY0VWVxZWh4dEN2cElaV09lWFpxRFh6VmtRZWlDUlpJTnlYem5XS2hsanlRV0cxWjFEeUZNWFRCNVZCN3htWWxfaV83U1d3NFVHOTQ?oc=5": {
   "t": "internacional",
   "v": 3
@@ -7536,7 +7581,10 @@
   "t": "vivienda_ciudad",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT0ZNekJWdDd3M1hfRDVJSFNHOWJhT3BIcS1ON0NmT3JOR05uSmtBNENIZjQ1TjhKaFVkaUNVWW9JRnlQSWVwalNTQk9WUHYzZ3F3aWUxaUcweDJVajItVUU3TDY0SzNRTHg5UlZ2REpLTWE5NGpGT3lwN19iNUt1SnByakVwTXEzOUs2ZG5tODVQVFY1QVl0U1ZqMjNBVlU?oc=5": "deporte_espectaculos",
+ "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT0ZNekJWdDd3M1hfRDVJSFNHOWJhT3BIcS1ON0NmT3JOR05uSmtBNENIZjQ1TjhKaFVkaUNVWW9JRnlQSWVwalNTQk9WUHYzZ3F3aWUxaUcweDJVajItVUU3TDY0SzNRTHg5UlZ2REpLTWE5NGpGT3lwN19iNUt1SnByakVwTXEzOUs2ZG5tODVQVFY1QVl0U1ZqMjNBVlU?oc=5": {
+  "t": "deporte_espectaculos",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ1JEVGZvN3o5MVFnQTUxOEpyaVJ1MnZxMTRyQTJ3QmtUbm96aC1qd2U2UUdSMVFfWmg0cW1tdDJGMHVTQ0xnaTFaNk1NQWhCbHlqbkhsRHAxeE9xdFRONXZkNTJhTENjanFVTnlmTzFRQmFlcHUwRnNlZlJCdy1IQ1dUZHBNU1JSMmhNeWpvc3R6bmwtZ2RKUUdLMFlPSlJq?oc=5": {
   "t": "vivienda_ciudad",
   "v": 3
@@ -7557,7 +7605,10 @@
   "t": "economia",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMilgFBVV95cUxNajBiTXk3ckh3Z1I1d0ZKQzJQYTVJQ2lqWlVUSnlxZTFReG5sTWVkTGNGXzcyWEdNT0lKSXV0SGJFUjVmVlNic3JTV3pHVVVyTDBtNnUyMGR6RWVKY0J2NldxRkI1UW02cVFZX3BTSWMtaFAtSmZzZGg4RnNHTGZjSXFYMVAxM1JSdmRhdnp6NkVseUg5c0E?oc=5": "seguridad",
+ "https://news.google.com/rss/articles/CBMilgFBVV95cUxNajBiTXk3ckh3Z1I1d0ZKQzJQYTVJQ2lqWlVUSnlxZTFReG5sTWVkTGNGXzcyWEdNT0lKSXV0SGJFUjVmVlNic3JTV3pHVVVyTDBtNnUyMGR6RWVKY0J2NldxRkI1UW02cVFZX3BTSWMtaFAtSmZzZGg4RnNHTGZjSXFYMVAxM1JSdmRhdnp6NkVseUg5c0E?oc=5": {
+  "t": "seguridad",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMingFBVV95cUxNSXphM1ZoMHBGdVgySnBublAxNGVSSnMtRlNraWNCOUhoU3daWDRUZFNXM0hMaVhweVZBRU5jZ0FrV0NWQW84TGVmLTZxOVBJZzllOFVOQ3poSzFGbTBiNzU2WXJBb3d0TU1mSnpTdXFTRmgyLUJqTk9lQ2ZKZ0t6LWx1Wnd3MnJFNC1ucWctM2tqV1ZrMUVPMnV1OWFlQQ?oc=5": {
   "t": "educacion",
   "v": 3
@@ -7671,7 +7722,10 @@
   "t": "vivienda_ciudad",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzRlhmX0gwSFhrNkRySmRFT1F6bGNQTWpfQkZFc3RuSlFiVXM4TzQtcXlUdG5BbVJOd0E2QlZsQWFrUFRGbmdqZllLVmJJeHRMR3pVRXRETmg1WDdEQnc?oc=5": "otros",
+ "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzRlhmX0gwSFhrNkRySmRFT1F6bGNQTWpfQkZFc3RuSlFiVXM4TzQtcXlUdG5BbVJOd0E2QlZsQWFrUFRGbmdqZllLVmJJeHRMR3pVRXRETmg1WDdEQnc?oc=5": {
+  "t": "otros",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSFIwNG5CaVVfS1RhQkNsQk1sVlpSaHNZQjJ0aUs1ZDB0VEpPVVFsejdOeEZJSE0tdjF5SE9aajZpWk15ek9DWUxYeUl1VmxITTZIQWQwNmNLajB1WFNVNGF5Rk5OWER0R09KU3c5bTJZckJHUFpoQUE2MkNKczNsbkhaVHhHQ2Z1UTFaT3ZlZHpYX0R4QTRxN0Q0cTl3d0xiRm0za2J6aUJpTnA2aUhOSUVpajVXRWU1TzY1Qm5kOU1aV2FlMEtsU0VxNE85ZlVON25VbFR4N1hNTXRz?oc=5": {
   "t": "vivienda_ciudad",
   "v": 3
@@ -7766,7 +7820,10 @@
   "t": "seguridad",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzU3h1c3F0NlltLVp6ZldiZERpNzJDZDZwUktTTEI5Z1hQS3ZrUlVSVUZBYUk5cC1FdXVGVU9qYVB1VHNFbHhCSWlNc2YxUkJJMEdlQUhB?oc=5": "otros",
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzU3h1c3F0NlltLVp6ZldiZERpNzJDZDZwUktTTEI5Z1hQS3ZrUlVSVUZBYUk5cC1FdXVGVU9qYVB1VHNFbHhCSWlNc2YxUkJJMEdlQUhB?oc=5": {
+  "t": "otros",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMitAFBVV95cUxObl9CTkFOZXNneUdTbjFzUTkya0RPenZFelh1cExOdG5nNkFPVHM2MXpuVU9xUzJqVHdpRkxvMUVIRGhYQ0pzYXBJaHh5bGxReFlhb3JqemlyQkI2dUMzelZjOTk1TlA3VExka09aZkxVeE9UWHFCWUMweV81aDZZYjdKbEpnM2lGWTZEaEFmSmxldURzX0owNklIc3BGQjJTRi03Z1FLSEk2U0trU19nUjNTY1U?oc=5": {
   "t": "medio_ambiente",
   "v": 3
@@ -8525,7 +8582,10 @@
   "t": "seguridad",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVVdKWVU5UWdLaURQNFpGR0ZMSldya2J2aWs2WnJibmVMUWN2aGhhQ2FTOWJnTHF1THNuaVlPMXhORG1zN3ktdWctVGZuNTk3enRoMTR4WTExbGxGcmhwYXJ3cTQtanl6aFBjT0VwQXVVZlo0VHlWaFpaMlFXazBtblpKTERSTTFfcjNPb1Zab2lVV0R3N3puVDNRVF8xUDhHX0MzcmNTQkZSQThWaDFr?oc=5": "deporte_espectaculos",
+ "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVVdKWVU5UWdLaURQNFpGR0ZMSldya2J2aWs2WnJibmVMUWN2aGhhQ2FTOWJnTHF1THNuaVlPMXhORG1zN3ktdWctVGZuNTk3enRoMTR4WTExbGxGcmhwYXJ3cTQtanl6aFBjT0VwQXVVZlo0VHlWaFpaMlFXazBtblpKTERSTTFfcjNPb1Zab2lVV0R3N3puVDNRVF8xUDhHX0MzcmNTQkZSQThWaDFr?oc=5": {
+  "t": "deporte_espectaculos",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcERVQzc2MmZqWHR4b1pTZGl6UmJJcFRzdlJxdUQ0VVcxeWdiSnUzLW40QU4xQXRhTi1RdkFWcGd0Zy1fSEloRUZmWGl3MXQtSnpIQ18tX3JhQU5nVzV1dm5PcmJuekZBQjFIeHMwbEhVUFN4Vmg1Q2VneG0yNmZvQmJZNllGYjV5djk3WV9wbkpKdzBmVFMwX3BRMWVsMnllQzZmQ3VBcm1BcjdPc1pBRVZ5RFduamJqQmhXdU9qSGJtYkJFckFxMzVtRktHdF9NbG9OcmluVHd6d0xmTHNONGEyUdIB6wFBVV95cUxPVkRwX3dtdm1vTmxpUWFwVlVnUUg5VGRmeS1GMjlNYmV0UUxQYzUyb0hjLVBYdTlkYlVaNTlEQk9YR3Awc2d2MFdldEJWOUZWMWtzdjdiVV8wRHZiSGpFVkl0cHU5RDV2MTdvR2MwR01jN0lqUXk0Q0cyMUFhYTVJSzgzNVhzMWRLUUlHY3A2bFViQTZyQ2UtS2h0QVRjQ19mMTh1Vi02ZWNxWEpMV0p6Zjd3Z3Fic1FpZGREbXV2eUR5NUNEOTR2Nm9BUFN3Qnd6bnRiTmdKdlMzVkdncHBocGd5VWk4X21DYklB?oc=5": {
   "t": "deporte_espectaculos",
   "v": 3
@@ -8678,7 +8738,10 @@
   "t": "deporte_espectaculos",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOWNMMkNSU016N1lYUml0M21iRzBNMExnWDRTZmFFYWRtUjZJc3h5blJibmlvOTg5aHB1NlZmd3ZNNnUyUXNsV1RJYkNCVXhqVUozQzlpODVBMzNMdGpGcnBVN1c5ZkM3clFJTGNvT3lSVDVwZzVBLUNPRDdYZzhiT2NtZGcwaVBKallET3lfNzNKUWREZjVnX0Q4LUZjaHIyc09faEcxdkNVSnhPOXd2ZDBVMGQ0WUR3NjhaY3E2U2VQWlFhalcwR19wY2NqN3MzcUpBQWR3?oc=5": "gobierno_politica",
+ "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOWNMMkNSU016N1lYUml0M21iRzBNMExnWDRTZmFFYWRtUjZJc3h5blJibmlvOTg5aHB1NlZmd3ZNNnUyUXNsV1RJYkNCVXhqVUozQzlpODVBMzNMdGpGcnBVN1c5ZkM3clFJTGNvT3lSVDVwZzVBLUNPRDdYZzhiT2NtZGcwaVBKallET3lfNzNKUWREZjVnX0Q4LUZjaHIyc09faEcxdkNVSnhPOXd2ZDBVMGQ0WUR3NjhaY3E2U2VQWlFhalcwR19wY2NqN3MzcUpBQWR3?oc=5": {
+  "t": "gobierno_politica",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMDlYcHFwY3pvRHQ4dUR2RGxJZmJhVzRHcWlURW0wd1FETDBJVWhnQzl3dHJVNlBfVU1ZTXFfczZwSHE5OFVVNXdHNUx4N043aDZFX0RTcXJwWng2RDBxUjV4NkJkSENCNVg4My1FMF9IcjA4ejQzcWd4NlE5cGxQZlo0MzVFdWNieWFiZGZvYzlGT1ZJVVE?oc=5": {
   "t": "otros",
   "v": 3
@@ -8947,7 +9010,10 @@
   "t": "genero_derechos",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEU0UzktT2tlRkk0VnktN0Z4RklJLXFFVGZFWnBvVDVXUGdfWnBiR1RxV1p4bGNnMjNZMnhiUGpfY1J5WFdzOFRSZk1qSzlIanpjblBtYkp6RC1KX3lER09hSEhMZDhqQTh5TjJvNnU1UjBwSFZhV1NkTS1fazhDaTJJVFh0UHZtUk8zNnNiM2N3RWs2TnF2cWNCdDNEZGNiaXFtQkxjN3Q2Zlk?oc=5": "medio_ambiente",
+ "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEU0UzktT2tlRkk0VnktN0Z4RklJLXFFVGZFWnBvVDVXUGdfWnBiR1RxV1p4bGNnMjNZMnhiUGpfY1J5WFdzOFRSZk1qSzlIanpjblBtYkp6RC1KX3lER09hSEhMZDhqQTh5TjJvNnU1UjBwSFZhV1NkTS1fazhDaTJJVFh0UHZtUk8zNnNiM2N3RWs2TnF2cWNCdDNEZGNiaXFtQkxjN3Q2Zlk?oc=5": {
+  "t": "medio_ambiente",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1c5M1FKZEZMeEVmYjFtdXlWUmdybzFFTVFSVFVvdTZ0OER6MjNWV0VRakFaYS1RMFBDcC1mT2g5VnliRmVZeVk1VkZhYTZPVWpVYVdvdGRzbDA4R0xCbFRWcjVyNVp1d3JxLWw2Qmc2N2M0OWw2Z3ZGWUJCQ0xycEpIcFpNSGx2VnJwV1cyczFDNXpzWTh6SWtNQnNaVVAxVmIzbFMxR2VsMUE?oc=5": {
   "t": "otros",
   "v": 3
@@ -9000,7 +9066,10 @@
   "t": "gobierno_politica",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX2VGRkNkdHZwLW9GcEtmNmRTS3VqNDRJZzZPWXZQTDB3bHNZR2stX0M2cElQNkxQR1RKWkdOSjZvWUhpTXNEZUt6dmItTDlvcThSSm1mdUlfUnFvN0U4NDdIN0kzWWZkZ0FaeWFZb3BpaVNQd2xjNFR3ejctLS1iaTZlMVVJU1oxOXRSTFM5VzhUTUdtM3NyVGhKVldnLUQ4akhMeEMzMWY0VHo0TEVWYVJtTTRCTEpEWGF3?oc=5": "deporte_espectaculos",
+ "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX2VGRkNkdHZwLW9GcEtmNmRTS3VqNDRJZzZPWXZQTDB3bHNZR2stX0M2cElQNkxQR1RKWkdOSjZvWUhpTXNEZUt6dmItTDlvcThSSm1mdUlfUnFvN0U4NDdIN0kzWWZkZ0FaeWFZb3BpaVNQd2xjNFR3ejctLS1iaTZlMVVJU1oxOXRSTFM5VzhUTUdtM3NyVGhKVldnLUQ4akhMeEMzMWY0VHo0TEVWYVJtTTRCTEpEWGF3?oc=5": {
+  "t": "deporte_espectaculos",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLV9UQjRQcGpZcHpxcklfLWJMckVvR3lIZGZkRnRmU2FFVktTU2c1TkdMZXk5MTYwYm5IR0tYSmtDemlyb2JndDFZTnVrSzI0bFpaVzRGOG9Dd19GSzUtdi1PTEx3MS1KYVR3LU9EUVlWdlZlcTA3Sm4xclUyNWsxYkROUVQzNUdLVmpxd3ZtSi1zc2hhaDl6MTFMVnhJelhnMHF0WHFwLVZmNWtxTmZ3QnJPNENCTF9OSmJGRUEzYl9SdEhvVGU5RC0zNE83WEFJcnZwXzVoVmE0TjVQNDY0VjRsSDU4dWQ3?oc=5": {
   "t": "genero_derechos",
   "v": 3
@@ -9586,7 +9655,10 @@
   "t": "internacional",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyUm5VSWNGV2NlZEJQRmN2eG1HUEdXcjFGRURDdDZHQVE5MG9sSEthRWV6eGxVajcyVURkUnhLaHpVMlNoaFFhN1NvSzFubjhYSFpiQXlSR3lTNHBaUmxiZjM2WXhIVWZWclFGQjlncXpON0szV19qUkxJUFktTXM?oc=5": "otros",
+ "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyUm5VSWNGV2NlZEJQRmN2eG1HUEdXcjFGRURDdDZHQVE5MG9sSEthRWV6eGxVajcyVURkUnhLaHpVMlNoaFFhN1NvSzFubjhYSFpiQXlSR3lTNHBaUmxiZjM2WXhIVWZWclFGQjlncXpON0szV19qUkxJUFktTXM?oc=5": {
+  "t": "otros",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOFd1YzNseTAwekdkRHN0STM3UGYzVXlhNXF4VjdUVGRXdjBlamlZaXRvWG5abGJWWkNPMTJHanJvMUc5bkdaMTd4US1KNTk5UnBGM2VRaEFfNXc0M2FfVE5vUXNRbV9YX2dWWjNpX3c3dncxSVI2bnR2ZWxNQ3lrRk1hbHVGV1pfNFNvNVdObTd1UVZ5YThxWEVaRUdCU0g5UG5sMnVlb0tkUGdOcXhmcGg5dFA4SXpKanpTd1VwdkRGamhleE95T2dQZkZHZlFNb3I3WjJWVHXSAYwBQVVfeXFMTTYwUWw1dWFBRkVMelR3Qnk2ZnU3QklfTlB4WnYtNGNHZmhtRTdBei1OQk8wSVBKVGdWekJpTktYQ19fRXZUNjRoUEFGZnRrZlN1c2hac1JSSGZickp6TjFJZTVRNm1aRFA1UktKM1hVaHFkNWlvcVN0TWdsZlk2YzZRSEhyT2xKU0FDblc?oc=5": {
   "t": "animales",
   "v": 3
@@ -10059,12 +10131,18 @@
   "t": "economia",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcF9nTkNKRFhtZ2pTOU1hZS1TdHlKOTl5bkdHM2l1OUdfa1NNV3lpbm9DSVloZTZDbjVOaDg1RkJpb3NSQXpGVTc2YUd5VlM3alZaVmJqa2lfMWtfenR5UFZpVWRLM3dWemYyblZ4TV9nenExb3JkY1pRYURMUTdQSlNDNnI5T0laamFmOUk4OXdVc1AxTW9RaVdOTVo2eDRZS2hrNjNuZw?oc=5": "economia",
+ "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcF9nTkNKRFhtZ2pTOU1hZS1TdHlKOTl5bkdHM2l1OUdfa1NNV3lpbm9DSVloZTZDbjVOaDg1RkJpb3NSQXpGVTc2YUd5VlM3alZaVmJqa2lfMWtfenR5UFZpVWRLM3dWemYyblZ4TV9nenExb3JkY1pRYURMUTdQSlNDNnI5T0laamFmOUk4OXdVc1AxTW9RaVdOTVo2eDRZS2hrNjNuZw?oc=5": {
+  "t": "economia",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IWW9oQUpvc0V1WDQzZ0tMbVY3eENYOG4xYnFuN19fRFRZN0g2ZnRhWjFsMWVmVmR0cGlrNTBldWRQaG56THg2Y0pMTlE3SGgzMmY0bUpVMFc1LUR6UDVDdndRZUhjaUhRTUZncmlhX0ZfMlNzYmplUzF3?oc=5": {
   "t": "tecnologia",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ERWJySTQ1cllkWFczdlhCeUktOU1mNXRITEdLZ0M3QkNOeDQ5Y2FNN0NCS1FCQm1TcVg1Ql8zWlYwMVhUY3VRQVN1dHFvd002SXgzcU9Dd0huSWx4NjVQaFNHOXNrdEhyQUNEZ2xlMW5Mb2VrZ29TeHcyYw?oc=5": "economia",
+ "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ERWJySTQ1cllkWFczdlhCeUktOU1mNXRITEdLZ0M3QkNOeDQ5Y2FNN0NCS1FCQm1TcVg1Ql8zWlYwMVhUY3VRQVN1dHFvd002SXgzcU9Dd0huSWx4NjVQaFNHOXNrdEhyQUNEZ2xlMW5Mb2VrZ29TeHcyYw?oc=5": {
+  "t": "economia",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc2NabktlZjgwbVYyUXNRcFZwY280dHUwel9DUi1FeVpQeW90TVcxeFhTeXBhN3BpSmFFRjBnU1BYdXdtaVNoNjQzYXBPSjZoSUw5X0VjUC1HLXFMQmRWRkpsNHVwM0R1d0wtTGVTUFNjSTBTdjBKWTBEWHFJN0diZGR0RHdFa1ZaUGRHUnlhSG1WaHE2VWx2U3RrTQ?oc=5": {
   "t": "educacion",
   "v": 3
@@ -10085,7 +10163,10 @@
   "t": "gobierno_politica",
   "v": 3
  },
- "https://horizontalchile.cl/actualidad/menos-renuncias-mas-despidos-y-busquedas-mas-largas-el-nuevo-rostro-del-desempleo-en-el-pais/": "trabajo_pensiones",
+ "https://horizontalchile.cl/actualidad/menos-renuncias-mas-despidos-y-busquedas-mas-largas-el-nuevo-rostro-del-desempleo-en-el-pais/": {
+  "t": "trabajo_pensiones",
+  "v": 3
+ },
  "https://horizontalchile.cl/actualidad/antes-de-la-paes/": "trabajo_pensiones",
  "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOalctTk9hOU5IaG9YTHlnUUhhNFAzVHJiLTRjV21PLU1fY0R2XzZKdGdhTXZzZWFLMC00cWNqNUoyY0UzU1BiVXk2Y0tIbUI0RzgtM1VibVN6d216QzZadHg5ZDg5c3cyMXNldGtVMWJlazN0LURIbE1BWDFVYTIxMDlSUXJoclM0SThLSTZ2NmNhU2lnOWRUdGZwS3BGVFE0WHg2Ri1JRnVLMkpKZFF3X0RnOFNsYUNzeWNrdzdhRGozZklMQkFxUW9sdE96dzFjdFpzeUdfTU1iWkdITmdfcU9MSi1sRkxQZm00ZjRudFF3Umc?oc=5": {
   "t": "salud",
@@ -10395,7 +10476,10 @@
   "t": "otros",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcmRLbDR0TFRSUWJ5bXVtaTFCVGM2dmhxWGxPMFFxTEVRZV9leTZwak8tVnhpbm9JQ2VpMkdsbDc2anloUmx0TnJ5bHltZm9pUnlhZllaLUZvZnlLN0k3YTVQZEo5SDctQWt0aUhWbm1jR2RsNzVBelpLLU10dFBDU2lnVDdpd3NZek5vSDl3VTZSUS1OU1lxeEl1ZjlMdEVtTUlDem96dW5FakJUUEhWWG5FZ29aZjVwR1Z5WHZmQzdyX0R0X3RsQkJ2UHJTWDhWYmZz?oc=5": "educacion",
+ "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcmRLbDR0TFRSUWJ5bXVtaTFCVGM2dmhxWGxPMFFxTEVRZV9leTZwak8tVnhpbm9JQ2VpMkdsbDc2anloUmx0TnJ5bHltZm9pUnlhZllaLUZvZnlLN0k3YTVQZEo5SDctQWt0aUhWbm1jR2RsNzVBelpLLU10dFBDU2lnVDdpd3NZek5vSDl3VTZSUS1OU1lxeEl1ZjlMdEVtTUlDem96dW5FakJUUEhWWG5FZ29aZjVwR1Z5WHZmQzdyX0R0X3RsQkJ2UHJTWDhWYmZz?oc=5": {
+  "t": "educacion",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNjEyNnZDMl96V3RZeDhFYXZ3VkZ6VEVLam9vc29sV2t2eEJJRDlyZG9GSGRpMHVIazZxYkJ6bXZsUFpoTjlxaU4wcXdyTzQweUx4d0FoY0V5WDFzQjRyU1Nack5JTzZNQkFRUE9DTkNIQkkwcDR6NjduZHRUU2cwN1hhaktEdzZZUXF3?oc=5": {
   "t": "salud",
   "v": 3
@@ -10432,7 +10516,10 @@
   "t": "gobierno_politica",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM0xRYzQxRjQzVTNGLVpUdEFCd2tiMU8tczNkNVZ6NF9uWWs2N2VPS2NZYXAxTkd3N2FjdnpvM3VpQ3NkcGVWYk9KTWVOTVlmdkhIeFhwLUxoaTdSaWw5dm5hckExR3dzZVFaeGVTUkFkZ0NrcllnaGtqTFFJdFRPWVB5V29FNXRUMGRuTEJaYU5zZnpjSW5MYmdJNTg3dXVPVmtGR29WVUpoQXpxUFE?oc=5": "medio_ambiente",
+ "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM0xRYzQxRjQzVTNGLVpUdEFCd2tiMU8tczNkNVZ6NF9uWWs2N2VPS2NZYXAxTkd3N2FjdnpvM3VpQ3NkcGVWYk9KTWVOTVlmdkhIeFhwLUxoaTdSaWw5dm5hckExR3dzZVFaeGVTUkFkZ0NrcllnaGtqTFFJdFRPWVB5V29FNXRUMGRuTEJaYU5zZnpjSW5MYmdJNTg3dXVPVmtGR29WVUpoQXpxUFE?oc=5": {
+  "t": "medio_ambiente",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT3R3cGd4SThhVGp3VEVDWVMtd3RCVkNaeDhSY0VGVE5zSWNyQUlvZEFXdlQ4Z1MyOEJyUWhVWHRmM1lvc3JubzJWdnIySmtrMHBQSEZJMW1NZVhzbklMTUUzRGcyZ1B6OTNDOHlpY2NLRVhPWWo3SXpWMUZxWEJydGNJckRrZkk0dEtGcENqemNMOTYxOUx1eXktMUNFcHlpamdZbU9CUGRpektKeDRiZDY5aEEzWkItS0xLQjhJN0J4bzVJLUdyMVp6cw?oc=5": {
   "t": "internacional",
   "v": 3
@@ -10445,13 +10532,22 @@
   "t": "medio_ambiente",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTm1nU2lNLXQ1OFhzTmVGbE5TN1hoQ0c5T0FUT19pdUFfdU1RS2FmNE1iakpJbkkybkRsUFhYQ2hsenlGUWFXMm5Ob3FHenBVR0lnVkFfa2dJSEhBbnVQZWNLaUhnanJKX2ZnM1IzWkl5VTB4NkZtVEtSbUNYRU5LWkNoUzVrY3pLYU5TaXEzSWRsVktBRF9CYjZnVXdVeXZHQjVUSmc2Z1NETE9ra0E?oc=5": "animales",
+ "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTm1nU2lNLXQ1OFhzTmVGbE5TN1hoQ0c5T0FUT19pdUFfdU1RS2FmNE1iakpJbkkybkRsUFhYQ2hsenlGUWFXMm5Ob3FHenBVR0lnVkFfa2dJSEhBbnVQZWNLaUhnanJKX2ZnM1IzWkl5VTB4NkZtVEtSbUNYRU5LWkNoUzVrY3pLYU5TaXEzSWRsVktBRF9CYjZnVXdVeXZHQjVUSmc2Z1NETE9ra0E?oc=5": {
+  "t": "medio_ambiente",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOXRBMWdidWktdnJ6Y2VwaVFHRG5ybE52aXNyTkFuaHJnRDUwOXJuNk1iaTZ2SGktV2NTRzFFZ1RpUXZfdHExamJRSnU5UjFhcTZubGlValVqejBGeGo3MWpCbXd2VDdyODItNlZJa0RfN2s1bnFUVm9XeDdOR0ZwcHlXY2hod3Jad3lMNWRRMXJzS0MtT1dqV3Q0MmNUUWpETi1LNHBhejRISkV0MFU2TEdQVDhrWjdmX3dV?oc=5": {
   "t": "medio_ambiente",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdUJiOGhsR2VvQ3dzdGt3YThjTmxsVGtBOXMxQm5LUTBMVHVyYmdtdnlKVWhsVWc5MW9NUVgyS08zU2lad0NfZXVHRmoxVmlOejVheTNBYjI0NWpQWWc4VFByZDU3bE81Wl9PNUFYYzM5aW1GbTRIR2NPVU5aUmVaTUs5bUVxcnZtYUNBMW1nQVQ4elNVeW1ZMzdDcEs4VHdHcWhVM1lmQVlLT0JxWkdhSkIzTkY3TlRHWER5Y2RoeUJ6ZHdsczhSNlhIak5hbHRqNEE?oc=5": "medio_ambiente",
- "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWjEyMlIxbG5IUHVmc2xjREdKUHhVbmpKaUoybG9rc2tQSUphMWFGVEJlN2lkcnFOaVQyeVZGSXFVR2hwS3pPRzZLTzh0NXMyamd2dExvOVRUckF5WDNOYktqRW9HS25UVjR5WlNINWZKUXpfR2VrTVFOQlVNQ1RFVnM5UWFGSkZSOHp1Tm1hU21PRWotQ01VMEZKVS1GT2Jnb3F2SE40b1E?oc=5": "animales",
+ "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdUJiOGhsR2VvQ3dzdGt3YThjTmxsVGtBOXMxQm5LUTBMVHVyYmdtdnlKVWhsVWc5MW9NUVgyS08zU2lad0NfZXVHRmoxVmlOejVheTNBYjI0NWpQWWc4VFByZDU3bE81Wl9PNUFYYzM5aW1GbTRIR2NPVU5aUmVaTUs5bUVxcnZtYUNBMW1nQVQ4elNVeW1ZMzdDcEs4VHdHcWhVM1lmQVlLT0JxWkdhSkIzTkY3TlRHWER5Y2RoeUJ6ZHdsczhSNlhIak5hbHRqNEE?oc=5": {
+  "t": "medio_ambiente",
+  "v": 3
+ },
+ "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWjEyMlIxbG5IUHVmc2xjREdKUHhVbmpKaUoybG9rc2tQSUphMWFGVEJlN2lkcnFOaVQyeVZGSXFVR2hwS3pPRzZLTzh0NXMyamd2dExvOVRUckF5WDNOYktqRW9HS25UVjR5WlNINWZKUXpfR2VrTVFOQlVNQ1RFVnM5UWFGSkZSOHp1Tm1hU21PRWotQ01VMEZKVS1GT2Jnb3F2SE40b1E?oc=5": {
+  "t": "medio_ambiente",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT2dJOElUZW8xeXUwdXNUYUVXUkRqX1czbE1mVDZWT0MwbGM1V2I0dVdqdkxfZXczYU0xdXNidHBHclJmSVdoSTZxeGNLR1FJV1U3Q3M2V1ZyYmd5akY1WGZZY3FpYTAwVGszUUlrU19yd3pYd3dPVkdiWUpPbm1lOEgwN0RXYW1tWU9WNW41Z2U1b1dtLVQyOHF4YV9zNGg3dzhz?oc=5": {
   "t": "internacional",
   "v": 3
@@ -10651,7 +10747,10 @@
   "t": "probidad_justicia",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGdQc3QxNE03bElyYWRYa2xoREJuQnNBYVluRGtJMWlESnJud1JqeWZzSE9TNWxLM0hqQm92cTR6X1E3TkczdmMwaEhwQnZJbHgwMGpWQnJJV1pxQVJQdlpGSXJVQ2tFeFNyMjFVVXEzSnBqbXR6V1ZNYnJTT1pVNGxIcXlQNXBXQnRWV09sVGJSQmRseTcwNTBpRjNHbkVrdW84S25POEhNQzFBRFNHbVhGOTBCZFlXNU5GMldNUC1mXzlnLTU3d0JLRHRpdTRlZk95WkR4VnBhcHN3SjVN?oc=5": "trabajo_pensiones",
+ "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGdQc3QxNE03bElyYWRYa2xoREJuQnNBYVluRGtJMWlESnJud1JqeWZzSE9TNWxLM0hqQm92cTR6X1E3TkczdmMwaEhwQnZJbHgwMGpWQnJJV1pxQVJQdlpGSXJVQ2tFeFNyMjFVVXEzSnBqbXR6V1ZNYnJTT1pVNGxIcXlQNXBXQnRWV09sVGJSQmRseTcwNTBpRjNHbkVrdW84S25POEhNQzFBRFNHbVhGOTBCZFlXNU5GMldNUC1mXzlnLTU3d0JLRHRpdTRlZk95WkR4VnBhcHN3SjVN?oc=5": {
+  "t": "trabajo_pensiones",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb2xJUXkzY0pnUWpsLUxndTRVOGV0bmxJZzNkRGZLUENEVDdsTFlPN0NBM1c5dlVaaUNkVzFkSExCaDVNZ2hPSTlhZDMyZlhpNEdKN1QzVmxDRmpNN1BwbDNTalRsWUlGZkZHV3F3bVJEMjFXcDJxckJHSkZpV0szU2FJYkdWeEFzdWhaaGh4NzBaemJ3VWUtekFSUGhITng3azJtMTMzOFVMYV9jYkhnYm1nMnhzcUJyYWE5dDlWa2ZGamNIUGI5UTA1TnMxbm1vazZ2b216bGhMNG90NjJLSjdjekhadllVczdKNkt0OERzdw?oc=5": {
   "t": "trabajo_pensiones",
   "v": 3
@@ -10772,7 +10871,10 @@
   "t": "deporte_espectaculos",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82ekFpWUllcnVONXMydUthY0djTFFvMFljcHBCRWgweE1yYWpfSzU2OGtQa3RzWmdaZUFELUJRTE94ZW9kSU9PQ0JBRWg1R3c3cThiNWFiWTdWWFlPanFQb2RKYkFjc2M?oc=5": "deporte_espectaculos",
+ "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82ekFpWUllcnVONXMydUthY0djTFFvMFljcHBCRWgweE1yYWpfSzU2OGtQa3RzWmdaZUFELUJRTE94ZW9kSU9PQ0JBRWg1R3c3cThiNWFiWTdWWFlPanFQb2RKYkFjc2M?oc=5": {
+  "t": "deporte_espectaculos",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BVDR1NE1tMWZJalhfYWNvcG83Q3N3WWlja0theEROX3l0dnIzVmxEcHYzTDM1R2JvUlp1ZGhWcFpUWWU1ZkstRkQ3YmhZZE03LWQ1LTZyQklOX1Q5TElWcG5tbThfR2c?oc=5": {
   "t": "deporte_espectaculos",
   "v": 3
@@ -10925,7 +11027,10 @@
   "t": "economia",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdlBFWC0yRW9xTXQ0Sk8tUVR3MXZ1WE5BTWNkRjhiOEtDRDZkeFRzc3R4OUpsY0diVUp5MGc0QzNQbFlJa0VsM1FvcTJGWjNaWThFZGZobE5DV2M3bVpQOF9oQ2lfTGowOWpjUklFQm9yUUhPWkVRUTBYc05tTVRBX0V6bDZ5dmZPYkVfMEFzTTNLbGs1amlIeDU4OGU?oc=5": "educacion",
+ "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdlBFWC0yRW9xTXQ0Sk8tUVR3MXZ1WE5BTWNkRjhiOEtDRDZkeFRzc3R4OUpsY0diVUp5MGc0QzNQbFlJa0VsM1FvcTJGWjNaWThFZGZobE5DV2M3bVpQOF9oQ2lfTGowOWpjUklFQm9yUUhPWkVRUTBYc05tTVRBX0V6bDZ5dmZPYkVfMEFzTTNLbGs1amlIeDU4OGU?oc=5": {
+  "t": "vivienda_ciudad",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNajZlbEZCbE0tdy1mVTdVWXkwck9jM2l6VXJsZ1dJUWpJWVNjMlEyTndnZVZqNGJaZU5vRGEwTHpVcUx4UENtYjY1T2VfUmdKeEZINkhMVV9BUEZoQUh5UjRKQlZyclUzS0p3b2gyZE10ZEdicW4xaVgtc3JnM2VZSGF5bzNBWUtaOFZ1anVRWVI3Z21uMlJTWFVzRnpmZEpLdmpzMWpjM2ttYk1WejdXY2Vldw?oc=5": {
   "t": "deporte_espectaculos",
   "v": 3
@@ -10947,7 +11052,10 @@
   "t": "economia",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV1RGZUswMUlESU11R2ljLTRKaTdjalBoNUhhN2FPT3dpWjFLNEV5akVXT214OHlHVm45UENxUTVDVi1Nd0FoalQ5NXlmSklzSXlDN3g2bm9nSjJwbjFVc3E1N215UFNUa1FSblNMVEltZ1FRdnpkLW1fMHFsZmtqUF9ZTDlYY0dDNFdOWC1EVzZxdkIyNVdVQzFPZXN2Vkp2OXpOZS1JMF9MWGk3SEUtbmxSRjU?oc=5": "internacional",
+ "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV1RGZUswMUlESU11R2ljLTRKaTdjalBoNUhhN2FPT3dpWjFLNEV5akVXT214OHlHVm45UENxUTVDVi1Nd0FoalQ5NXlmSklzSXlDN3g2bm9nSjJwbjFVc3E1N215UFNUa1FSblNMVEltZ1FRdnpkLW1fMHFsZmtqUF9ZTDlYY0dDNFdOWC1EVzZxdkIyNVdVQzFPZXN2Vkp2OXpOZS1JMF9MWGk3SEUtbmxSRjU?oc=5": {
+  "t": "internacional",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaVpybm1sTFAwLW5vT2JhbmR5OEhEcVktb0NIVVJvUWZuSWdYQnhqSnctZXRoSjU4aHo0a3EyWFIyTDZWcUo3YzdrVWE0MVNCRDU1WGd1VVMtSWNpWFkwSzNDNUZVTDhaSnNMWHNTUmxOX2Q4THIybHk2QUUzNEFGT2xtZUtTS3JBT3I2XzRzbW56YlhzYkd3SHIyY3Z1a0VoclZYUnRjZUJIRWR3TXEwblUzNDE?oc=5": {
   "t": "gobierno_politica",
   "v": 3
@@ -11228,8 +11336,14 @@
   "t": "educacion",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUFM0VWg2aFZlM3B0U1BPeU0tdGNMam83ZlpjUjJTQUo4cVNqcEo0VmJaMml6Y19BN2Fxa1FhNW9QOUlJNVdvUkhzX2hFZEdEa193UWVWOGJGZnhaTE1VQm1KVWlPWTBQMS0xSVZCRTJfb1l2MDdIcVJlRXpfV3FydWNuV0phcUNCVUJzcFRicnNhWVdIMFBwdU8wT0pjZXN0ZWFOQlZJSWRNZE1kMGhSTlFLNk9MZnFHWmtOM0RuNjNqWVVzd19fNmtB?oc=5": "medio_ambiente",
- "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWTRXY2djVEw0X1lDMGR5T2RaRmZYRnUtZHdENGJ5NldCd0hMVlFNSmNISGVUY3FFTEcwb29sRnBPbjNmYjJKem9ONVBlVWxINFdTbzlERTdjQ09lQ2s0MlhOTlIwcHo2Z3FtWmU0d1R5RjZXRFplSHJCWGFpN3V5bEUteU9CT1drNUdFSXl0NjN3RDMtNWhWVGZ3NlFlbUNrODZSaTlTNkwxSnJ4UV90bWVzYXgxZDVoYVVfVzAzMmRvX0tGMnVwdFhtTWlwNkhqWEtQMC14WQ?oc=5": "medio_ambiente",
+ "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUFM0VWg2aFZlM3B0U1BPeU0tdGNMam83ZlpjUjJTQUo4cVNqcEo0VmJaMml6Y19BN2Fxa1FhNW9QOUlJNVdvUkhzX2hFZEdEa193UWVWOGJGZnhaTE1VQm1KVWlPWTBQMS0xSVZCRTJfb1l2MDdIcVJlRXpfV3FydWNuV0phcUNCVUJzcFRicnNhWVdIMFBwdU8wT0pjZXN0ZWFOQlZJSWRNZE1kMGhSTlFLNk9MZnFHWmtOM0RuNjNqWVVzd19fNmtB?oc=5": {
+  "t": "medio_ambiente",
+  "v": 3
+ },
+ "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWTRXY2djVEw0X1lDMGR5T2RaRmZYRnUtZHdENGJ5NldCd0hMVlFNSmNISGVUY3FFTEcwb29sRnBPbjNmYjJKem9ONVBlVWxINFdTbzlERTdjQ09lQ2s0MlhOTlIwcHo2Z3FtWmU0d1R5RjZXRFplSHJCWGFpN3V5bEUteU9CT1drNUdFSXl0NjN3RDMtNWhWVGZ3NlFlbUNrODZSaTlTNkwxSnJ4UV90bWVzYXgxZDVoYVVfVzAzMmRvX0tGMnVwdFhtTWlwNkhqWEtQMC14WQ?oc=5": {
+  "t": "energia_mineria",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLXhyZmdUbVkzbWJtWEJjejdFNkdDcExVS1NBNjJqUm1oeWRVS0ZWTjNwRmdpRXJpbmlMZE55NmRZUHl0OGRVeU5US2JFYkwzTE5GeE5RMkFOSk5pV2J1b25uck9tSWdVbTV0MGxCU05qY3FUVE53djk1bjcyYjB1TDBNX1dZTFppc1lzQnNtcFZXWmJHYnJjbUhib3NhdjIwNDFwY3NOTTQtOWI4bWcxUGZLQQ?oc=5": {
   "t": "internacional",
   "v": 3
@@ -11398,7 +11512,10 @@
   "t": "salud",
   "v": 3
  },
- "https://www.youtube.com/watch?v=RLyBEcQg15c": "pueblos_indigenas",
+ "https://www.youtube.com/watch?v=RLyBEcQg15c": {
+  "t": "deporte_espectaculos",
+  "v": 3
+ },
  "https://www.youtube.com/watch?v=Y_RZH8aZkbs": {
   "t": "otros",
   "v": 3
@@ -11459,7 +11576,10 @@
   "t": "internacional",
   "v": 3
  },
- "https://www.youtube.com/watch?v=sJe3j5lR7hY": "energia_mineria",
+ "https://www.youtube.com/watch?v=sJe3j5lR7hY": {
+  "t": "energia_mineria",
+  "v": 3
+ },
  "https://www.youtube.com/watch?v=Yzq2uSyNwu4": {
   "t": "economia",
   "v": 3
@@ -12230,7 +12350,10 @@
   "t": "deporte_espectaculos",
   "v": 3
  },
- "https://www.instagram.com/p/Dg781cKxXOq/": "deporte_espectaculos",
+ "https://www.instagram.com/p/Dg781cKxXOq/": {
+  "t": "otros",
+  "v": 3
+ },
  "https://www.instagram.com/p/Dg7unVYRJV5/": {
   "t": "deporte_espectaculos",
   "v": 3
@@ -12239,7 +12362,10 @@
   "t": "deporte_espectaculos",
   "v": 3
  },
- "https://www.instagram.com/p/Dg6alqpxgXl/": "deporte_espectaculos",
+ "https://www.instagram.com/p/Dg6alqpxgXl/": {
+  "t": "otros",
+  "v": 3
+ },
  "https://www.instagram.com/p/Dg8em5XD6M-/": {
   "t": "deporte_espectaculos",
   "v": 3
@@ -12507,12 +12633,18 @@
   "v": 3
  },
  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOG9hSjRtbEhra0o2bVZTQy1fSFZERzdXQ1ZNdXRaSVpDeG93WWZaT3c0cUV1V21lYzl6NGlXSndFZUxEQVd2amJfQWhvdGZCREdvNjFHem5NajRHMk9IM0k4eW9qTUJEc2VINjRrLUd1R2dUeXFkYWRXS0FvSDItWUkwY08wVjV0TzN4Wmw1QThUMzEydHVqR1RyYU95WWZ3d19WLUM3RXAwWWRqOWd1dWNKSU4?oc=5": "medio_ambiente",
- "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUkNoTklvQ21CTkJqQTMyWGRMYzZBbnp2NkdCR0hjMnVDNWIxU0pQcFNDd2FHa1VGdUlqXzB4TEZmQmRVcktZVWdQVHl6R1dIR2lGRDFRamk3OFZUdy1PVG54cVplcVJxaDRwZjJvaUhoeWdJOE1VQ0JRYTliQjJvWkxvMzdJS1BlU3ZETHlEUlQ1dGp3RWZPWWtadDF0Yi1QQzhBTG1wVlFXUQ?oc=5": "economia",
+ "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUkNoTklvQ21CTkJqQTMyWGRMYzZBbnp2NkdCR0hjMnVDNWIxU0pQcFNDd2FHa1VGdUlqXzB4TEZmQmRVcktZVWdQVHl6R1dIR2lGRDFRamk3OFZUdy1PVG54cVplcVJxaDRwZjJvaUhoeWdJOE1VQ0JRYTliQjJvWkxvMzdJS1BlU3ZETHlEUlQ1dGp3RWZPWWtadDF0Yi1QQzhBTG1wVlFXUQ?oc=5": {
+  "t": "otros",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV2g3dEd6aXJZaHR4ZVR3RzBISVEtcXhKUWl2ZGFnbndoTmthVUVmNUptUDVEWEFqWFJzeWQ5dVRvNVRQVF9wMzBnNXFmQlh6S2E2ZGZkTFp1aW9KTGFGci1KelFoY1k2SVBkTW9BdXJYaDVmV193OGRFdWJoRFZ4U2Mta04xbWc4VHJOaE5nUldEYms?oc=5": {
   "t": "economia",
   "v": 3
  },
- "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMi1fWWxiOGhpUVA0V2JQYS1QRGJsazg5MzlrUjRISFhEeDNBWkFET21MQ012RnBIczhha0JnNUpkZDhFb2RYczFQS3dXek0yS1M2ampURW5YT05WTkdPakQ5aG9qcVMzOE8xa1Z6Qkx3VUlLdGVqMlVwN18tM2RUR0pqaHkxd1N2eXZWdnAzejd3aGpjTThOQ0lUbGZIdzgwOTNCZE5oX0VNWHZVSjhtRFdRZExQcUN1M0M2RlpfMzM4TkxfalNUTW9uT1FXMnhx?oc=5": "medio_ambiente",
+ "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMi1fWWxiOGhpUVA0V2JQYS1QRGJsazg5MzlrUjRISFhEeDNBWkFET21MQ012RnBIczhha0JnNUpkZDhFb2RYczFQS3dXek0yS1M2ampURW5YT05WTkdPakQ5aG9qcVMzOE8xa1Z6Qkx3VUlLdGVqMlVwN18tM2RUR0pqaHkxd1N2eXZWdnAzejd3aGpjTThOQ0lUbGZIdzgwOTNCZE5oX0VNWHZVSjhtRFdRZExQcUN1M0M2RlpfMzM4TkxfalNUTW9uT1FXMnhx?oc=5": {
+  "t": "medio_ambiente",
+  "v": 3
+ },
  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOblg1M0NjNDgyZElFc053eHpzbWx6R0VKRngtQmFGT1VkOFAxT1l1T1g2RGFBUWE0eTJOQ3ZyNk9EZmdWLWJoclVXY3Z0OGtRdUpSOUtjdnlhQ25xYXZVTEdJSFBnYmJod2xqbU82N2xWMUFKX0tpSUlWeU5CclJDV25GWmd6Z3FIS0paMVMxNnpXdDBCTzNwN0gyYm1Ebk1ETEFV?oc=5": {
   "t": "deporte_espectaculos",
   "v": 3
@@ -13404,7 +13536,10 @@
   "t": "genero_derechos",
   "v": 3
  },
- "https://www.instagram.com/p/Dg7neiRhMeI/": "probidad_justicia",
+ "https://www.instagram.com/p/Dg7neiRhMeI/": {
+  "t": "genero_derechos",
+  "v": 3
+ },
  "https://www.instagram.com/p/Dg8OIUapfQ3/": {
   "t": "energia_mineria",
   "v": 3
@@ -14454,6 +14589,66 @@
  },
  "https://www.instagram.com/p/Dg75EJyDT0k/": {
   "t": "internacional",
+  "v": 3
+ },
+ "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WLVJ5QXJIa0JteTkwWDA0T1VYZFowMUcyWlJmUzZ3UDJ0QkhSTnE0VXVST2xNbWJvcW44Ukd4eEl0T2RSajlWSDJXTlc3TkFtYkFhVnd5bU90b1VM?oc=5": {
+  "t": "deporte_espectaculos",
+  "v": 3
+ },
+ "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SZV9MVXVlNmQ1dWFtMU9peUtlMWVXMWU1NFNkV2dhNHlVbk1kRzU1ZHIweHhwRjdZSkVrdGFlQklJd0pLSnRPRXJNMm9tbkE1ODVuLTJyM2s?oc=5": {
+  "t": "deporte_espectaculos",
+  "v": 3
+ },
+ "https://www.criarsinmorirenelintento.com/collections/equipo": {
+  "t": "salud",
+  "v": 3
+ },
+ "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYnVUM2xUTXlubGJWZHdhdjgwSFNoS1gyWHJ4WHBKRF9lQlJzeGZxUlF1NTc1Z3JLbkRZdTF4NGxPWTNCdUZWazJzc3RkTTdRYzdQUkxESk1YTDd6RDRoSk5WRnUzSmRXeDNVbWNiRTJ2NGItejRPRUdVWFBHbHJ5N2FMaS1MMEdENDJNMzhFdWVLbkgwckZqZElJcUh2SW45V19EckJmUU1UdkE?oc=5": {
+  "t": "tecnologia",
+  "v": 3
+ },
+ "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQanFEWEpLaWZpRk53QWx2X3BEaHZkM09OY2hEejJ2eTJuY3hZZWJNc1hfVGl0RnAzSFR6VDJyQXVuWWdHaC1SNmVHOVhBWjVjMlZncDRqb3V2S3NUTW5memJRa0pyZ2ZwdWI4YVNaLWxGdDBCZHRuY2QwZ3AzaWJMSjhFRGZmSU1kSE5wNHVvbVI3bmE4YmVsaF94OTBSci1vSzFnbnF6cU9MX3BVQXRZdUs2UGZWSDgyX3FYWjJncmM5VnRWQURlTVVFWUVjcW55TzRKODdIaU52UdIB4gFBVV95cUxNSVprS0hBVGpzMmZTeHdodVlDa2FWbE5QaVZZZFl2VGxUS1hZSDRUZGVoc2hFOW01Wno1Mk1fSWpjRURzWnhiMk1NaWNpbnhwQTZqdnJjWXdIWU9OWlJlR1BjaHE4ZFdXNTBERS0wWXRqTWd6UmstSjZsWnhZcGhnQ1lpRDcxQnNFTVF2OWQ0SXFoMDJEVXdXa1dqS0xic1RlUW5aOGIxMlBONkx6MnE1R1R1aFFPZ1NKd3lPcDdfMlh3UmZoMWRhTHBDUDBDLVV4OTZqaDdwTjJFaTVOWGd2YnRR?oc=5": {
+  "t": "educacion",
+  "v": 3
+ },
+ "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaEZNUXdpRjRLcWZWa2Vsb3Zxby1kcWFZUF9KRFhpWUFkSG9pV3hQM0xYWTJVU0tNWFpEalFXanJCNEdUZkdyU2F6VU1hcFBYbE9pNWNWMnR2SU9RdDBWeWx5bWlwb3gzREVEd0E5ZHZMdGo4cVUwSFJRb1FScEIwUE5lUjdYSDNMOWtuVWNMSU1zaVphMVJHQVMzUzRGTk9yenNJbzgyNFo5MkVRX2RUSzk4MkJRMzJxZVBLV2FxT2NqQ212Y1pMYUZPLTRhTS1HcE1VY2l3T1JjcHEtMEE?oc=5": {
+  "t": "deporte_espectaculos",
+  "v": 3
+ },
+ "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaWdMaC03QTlibU1JU2NpRXlVZHdwVEVxdlV6Y2MwdW5XNXJHakROTjdSTnpfOGtfXzNNTndwbU40VlR4a1dLYTkyaTdpQUxWeFNVMnJNUTVoOWpBMHlVSW5TbDExRm0tZXBDaDk4Q0JLMXd0ZEVnZXQ0M1RyVndodjZ1RjZzOW03QWlnelBaZmZOb3Qza2hJRHR3dmk0bFRleHQ3WTZiSDRicnM3UlJwX0tISWV5aUdGeWNDUG5DVzlkNHZIR2k3TTlweXNWbGJRU3lmeDRSQdIB3wFBVV95cUxOOFI0c0p2aE9oYXRiaTUwQnoybFZlQ2Z5WUhVRzhHV2tvLUo1SDlKUTY5THdlcTNSeVBYdkpRbml5Sk1DbUM4T0dVQnBhNk9NdDU5QzlTdEVqOTFHc1YxVUpod3NXV2FEZm85UmdkZ3hZUlVPUnE4RElsVlhBd21hMjN1bVZkWEdiNUR5TlhBVURFaDVBSzdSUDZHSmtJVDFES0FsVHFjeHhIRFRQQ2Vxenl5ZWpPUk5IcmIwVTNWM0w2N2VrX0JlVXhmUEJYMVJmQlJOOEVHUkdpX09Zd1Jz?oc=5": {
+  "t": "seguridad",
+  "v": 3
+ },
+ "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVUl3UENGdUVFSTJSY3NScExZLTlNTjFNM29Odkx1MDhZVDFTekc0UXhLTXFpOUVfeFBjRDh5TmhKbDJoUjFuby1UaUNVY2V2NDd2a0tITC1YdFdzcFh1RzAyZThPN1YtdXZ6VHRaZUxOSTFCcmVOVG9kWFA2M1BrTWVnR1paM29pbndUTQ?oc=5": {
+  "t": "economia",
+  "v": 3
+ },
+ "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQb2JMenNlaDNyNmRTbi0ySEJJd2J6b0tManVqWDFDOVg4LVhsanE5RmRnSkM3azdpbVNFVFZOU2VHck5BLWxrXzI3U3VnZUJWQlU0WlZQMV96b0pzU19PVWwyX1k2ZnZjUEo1WWgtYmJDLUpvZnk1QTdJdEl4WXdEVTNzVWp6WWduU3dGOFFsT2lvVTNfNm9fWGg2ekd6aWttV3Zqc282eThTRjVvcG5jWEljNVpZY1pjN0FnY0RYZ3FLUlYtalAzamlYbkctWVptc1BiQmJNZHFvMkN3bDdiQXNEN3FGOVU1ZXlwNmx2U3dCLWZY?oc=5": {
+  "t": "educacion",
+  "v": 3
+ },
+ "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV0hRY1d2cGRLM3VJYk1TTGFtMFU5dENJdHNxbmc3SHR2RUVVRUN5R0VDNmtNTnpYbGtsWWZ0cjVkSy1MNzBXTFlaRTlZMDh6OXFLYzRSdnYzV09CclA1b002WS00Rnl6NVQ1djEwQ0ItcHF6cF9nVW14TkRZWXpMcDVITXdtaThvT1ZwQmowUk5Kem5PLWU4Z0tHMzJPUS1zYU9lNS1aUm0zSm9RWFg2ME8tb19LODdVY1dn?oc=5": {
+  "t": "trabajo_pensiones",
+  "v": 3
+ },
+ "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUGlVdUxLYkV3U1lmdzZWWGEwQ1VzTlJLUmE4eVUzVXZ2QldDUzE3WmJhMC1jYVA3ZXZxdGlZV29PS3libHloT1VLOUNRSnBUVWNyNlcwdktOeVZhSW9YNHNITEZyTXY5Q0lGenI1UVA2X2l2YWtPS3p1VXoyYlhNc0E2MWRsUF8wMzZJS2dPeWFfTjB3clVRSFVVeTIzQ01RZ0YtYk8zbHVXblRwN1FiYkNFZmZfX09qM3lJ?oc=5": {
+  "t": "trabajo_pensiones",
+  "v": 3
+ },
+ "https://news.google.com/rss/articles/CBMingFBVV95cUxPaFc0Y2xvMHptNFpWUVFENVNGTGJ2NmlJblpJT0hCTkh1TUM3U1d6SFNjcDlKVjlUSV9ERjFqU1k5b3NlUmRvSHRYcnEwNGtITHhjSzlvOEdlQ3RtMThBRkhMcllFNEl5aGlvOGt0SkxMdnNoUFBicTdRbUR3NTJ1cUpDUU53S3MyYUttU3hDbFJQTUlJaHRtbnl0Z0RsZw?oc=5": {
+  "t": "economia",
+  "v": 3
+ },
+ "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZk5FTG1INVBfeUJRU3VaeWhxUXhvQlN0cjJmSmstMGU1Z1hHdTZSUHo5MTFvUGNjRGFfcXBZM2N4Qm5rWEtINWFGZXJnajF2UUhhMnNqdlRVSTdiektNSjljbFFicDVkRGhnZ3BvdXRZQmpTbDYtQ2tJcmE3TnQxVTVva3NnWGFDbXVqcHUzTGI4UmpBZEIwMmk0N1pJWG90MVRWem5reVVmc0picjlHbldRZmE?oc=5": {
+  "t": "tecnologia",
+  "v": 3
+ },
+ "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbnk1MTU5UDNLUEM3c0k0bkl6RmZpSW9mWV84RER5Qnc0cXVYejF3YlhmaXluMlZqQnVsdUZvbkhLaElVeXdaMXVkc09UWFl6TUllclZNU19BTjZ2Q08ydldfSEhaNmcwZ25mVGJja203Zk5CUzM1STBldzZNdUFvZG9hcWR2OHNXSGx1ZTZQSi1MdnFaWWJNQWQwWS1sSE93b3hHVlp5ZnRwU0tvOXltUFRsSHZJZlU?oc=5": {
+  "t": "deporte_espectaculos",
+  "v": 3
+ },
+ "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWlQX0k5VXFQY2hmcXhvX3dOV0JiVWt1SEw0d19pUmdpV0xGWnlpS3UxVjIyai03WEJJaTZtX2RjOGd3YjYxQ2lRTV9tLTZkTTNQb3FhcXlTcWNwc3ZSd3RHNTVORzRGRjBYWS01U2tmUGRqbUVKVkVpMEI0eFZaMVlWQkJWVUkzS0E4Nl9FQTBqREZHTWd4Zk1zYl9PaVFEczBqT2E2UlFPMXlsNFdoNnVkLVBHZndWUGVIRDFVeVU1WFZF0gHMAUFVX3lxTE82R3h1cEJWZHJtU0hSVVlnOXpwTUZsTXFxWFZoTktKRzg0SHRNZkVkYkE3QXVvcGtKZjNIYW5ydDhvWUlrdXFUNHpFOXpfcGMzaVdJeUNENjc5S29xZGlvRjNyb3VldUhOa1lxanZmRVhCbTc4N0QwV2dIbmY5bG1rNThNd2dkSDRLMEgybTNzTjl0UkhCdUVLYnRxNEZlcUdrdDJrZUdEZ2taZUlFNHJGQkp2cGc2Mlk0MFNIWnViLWVFT0poSi1HbTFwag?oc=5": {
+  "t": "seguridad",
   "v": 3
  }
 }

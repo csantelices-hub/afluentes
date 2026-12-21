@@ -1,0 +1,124 @@
+{
+ "puntos": [
+  "Medio ambiente y clima sube 2,9 puntos y es el tema con mayor peso en el nicho ambientalista (60,8 %), con la contaminación del río Mapocho por Los Bronces como eje.",
+  "Deporte y espectáculos sigue siendo el tema más presente de la semana (27,5 %), con mayor peso en derecha digital (7,9 %) e izquierda digital (6,9 %).",
+  "Gobierno y política tiene su mayor concentración en derecha digital (29,9 %), aunque con presencia relevante en izquierda digital (19 %).",
+  "La renuncia de Tomás Rau al Ministerio del Trabajo y el alza de la tasa del Banco Central aparecen como narrativas fuera del radar de los nichos observados.",
+  "Anglo American, con 808 menciones y un alza de 437 %, es el actor más creciente de la semana, mayormente en izquierda digital (90 menciones)."
+ ],
+ "temas": [
+  {
+   "id": "deporte_espectaculos",
+   "tema": "Deporte y espectáculos",
+   "peso": 27.5,
+   "cambio": -1.1,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Municipalidades"
+  },
+  {
+   "id": "economia",
+   "tema": "Economía y costo de vida",
+   "peso": 8.9,
+   "cambio": 0.5,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Banco Central"
+  },
+  {
+   "id": "medio_ambiente",
+   "tema": "Medio ambiente y clima",
+   "peso": 8.6,
+   "cambio": 2.9,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Anglo American"
+  },
+  {
+   "id": "gobierno_politica",
+   "tema": "Gobierno y política",
+   "peso": 7.8,
+   "cambio": 1.5,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "José Antonio Kast"
+  },
+  {
+   "id": "seguridad",
+   "tema": "Seguridad y delincuencia",
+   "peso": 6.0,
+   "cambio": -1.3,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Carabineros"
+  }
+ ],
+ "analisis": [
+  {
+   "titulo": "Los temas de la semana",
+   "texto": "Deporte y espectáculos encabeza la agenda con 27,5 % del contenido publicado, seguido por economía y costo de vida (8,9 %) y medio ambiente y clima (8,6 %). El tema ambiental es el que más sube, 2,9 puntos, mientras deporte y espectáculos baja 1,1. Gobierno y política (7,8 %) y seguridad (6,0 %) completan el grupo de temas con mayor peso."
+  },
+  {
+   "titulo": "Quién los empuja",
+   "texto": "Los actores más nombrados son José Antonio Kast (829 menciones), Anglo American (808) y el Gobierno / La Moneda (758). Anglo American crece con fuerza y concentra sus menciones en izquierda digital (90) y ambientalismo (18). Kast aparece de forma transversal, con 102 menciones en izquierda digital y 66 en derecha digital. En el Senado y la Cámara de Diputados se nombran 366 y 278 veces respectivamente."
+  },
+  {
+   "titulo": "Cómo lo cuenta cada lado",
+   "texto": "Los titulares de derecha digital sobre deporte y espectáculos tienden a un tono de polémica entre figuras de farándula, mientras que los de izquierda digital combinan análisis futbolístico con crítica a la televisión. En gobierno y política, derecha digital titula sobre la asistencia de diputados y el desempeño de figuras oficialistas; izquierda digital se enfoca en tensiones dentro del oficialismo y en el rol de la prensa. En medio ambiente, izquierda digital enlaza a Anglo American con el gobierno y cuestiona la fiscalización; derecha digital habla de presión sobre Los Bronces y de contaminación del Mapocho. Son muestras acotadas, así que esta lectura es orientativa."
+  },
+  {
+   "titulo": "El ángulo ambiental",
+   "texto": "El nicho ambientalista dedica 60,8 % de su publicación al tema medioambiental y lo cubre desde la exigencia de revisar permisos de Los Bronces, pasando por residuos de fin de año y turismo en el Archipiélago de Humboldt. La cobertura del río Mapocho cruza a todos los nichos: aparece en ambientalismo, finanzas, izquierda y regiones. El tema se concentra en Anglo American, la SMA, tribunales ambientales y comunidades."
+  },
+  {
+   "titulo": "Qué mirar la próxima semana",
+   "texto": "Conviene observar si la contaminación del Mapocho mantiene su tendencia al alza y si el caso Los Bronces suma nuevas citaciones en el Senado. También será relevante ver si la renuncia de Tomás Rau y la alza de la tasa del Banco Central, hoy fuera de los nichos observados, ganan presencia en el ecosistema digital."
+  },
+  {
+   "titulo": "Con cautela",
+   "texto": "Veinte fuentes no entregaron datos en alguna recolección y cuatro medios publican menos de lo que el sistema logra capturar, por lo que algunos resultados regionales pueden estar subestimados. Los porcentajes miden agenda, no posturas, y los titulares citados son solo ejemplos."
+  }
+ ],
+ "por": "ia",
+ "semana": "2026-S52",
+ "fecha": "2026-12-21",
+ "titulares": [
+  {
+   "titulo": "Expertos analizan los desafíos del turismo en Chile y su potencial para impulsar la economía",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSWRoTTNHdFoxbFlIaDVsLW8zZ2pSZDlzVWhBRy1kRmowQmZtdTc1cENadkFnRUNfMlpQU29jaFFmaVZoajJRWHBONGV2Si1sWENNVGYyVElGV05DeEZINXo0ZGJNMWppSTJwY2diSmRKZ0M0QXpkVEt3UVR5aGlEOTIyQ05WdXFGWDBRTkZucW92aDZoUENVQzVTeFZLX2lEYm5vZFNHMGxrbFphVHNPbmpySEgzeVVMbWRhOV8yS2g?oc=5",
+   "fuente": "Radio Agricultura",
+   "fecha": "2026-12-21",
+   "lado": "derecha",
+   "tema": "Economía y costo de vida"
+  },
+  {
+   "titulo": "Jorge Quiroz por paralización de Los Bronces: Quiero que se acuerden de esto cuando salga el Imacec",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaElIbUsyWTVUSEpLWlFCTHRtb2RCSGNQS3hxRXpNajlheWVjYVpKQURXakE4bFl2VkdaR2h5TS15M2Q3OFpUOGJETGxtSVp0UTFuYVpEUFE0dTBhVmN6djU1Tlo5R2VOdS1FWjdrZkhkQThQYkZvc053RllpZm9adTZvNnpyMFQtWnl5X0tBYnlyWUxXSTJzR3E3SnAxN0NqcEswdHRRWTdVR0RwczNXSmh0bjljQjVNWm0wNS0xcDNSc2pNTWgyWVA3aUZMYWM?oc=5",
+   "fuente": "El Desconcierto",
+   "fecha": "2026-12-21",
+   "lado": "izquierda",
+   "tema": "Economía y costo de vida"
+  },
+  {
+   "titulo": "PwC Chile presenta: Gobierno aumenta presión sobre Los Bronces por contaminación del río Mapocho / Los diputados que más llegan tarde al Congreso",
+   "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNWVNHck5wVEdkMHVvWDNPdGdKQmJKUWozNGc0X3pEMnVYVDUtNjVkTkQwQm1iS3ZZV2JHVVNFVXl0cWVZcUVFaHZhWVZWeldTX2ZCTGljRFUxYWZpRUFoNS1oV3NVTlFZQjJZTzJKUldpNE5yamp4NDUybFBRX1NqOUdMTTlFZjVFYThpVVg3MVdxeEtUZ2t3TUp3bEZmeDAtUXFsRk53eC1FTDR4b1ZHV0hkYmxfeWZQcG43V3RUMU1tVzBNTjBac1Q2VWw3QWh0ckJDdGlpYzBwYl82UlFlR1ZVRGlieWJLcXlaRm5tUENzdzdwQWk0OEk2aXMtZzl0ZDdwRw?oc=5",
+   "fuente": "El Líbero",
+   "fecha": "2026-12-21",
+   "lado": "derecha",
+   "tema": "Medio ambiente y clima"
+  },
+  {
+   "titulo": "Anglo American y sus vínculos con gobierno de Kast: los antecedentes que involucran al presidente y ministros",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRHJWQ3d5WF9KblFndGJ4MWl3N0pUU3pzVHp3X0ZSVWhCeEVVdmd4U01Zd3JCMDItcEVJT3VUY0I0SEZ6UEVOaTVQOFI5cThsR1k2NHdnRDFBVjhscEZfeVZXaXNzVm03eEMybThjUkRraWpzaHZSXzdLeklQdF9Ha0ZkRzRoeThGN29uNk5uRVlwc0RNMFZCOTJJMDA2ZHF3VnNyYkNYZS1QNDA1NWdQTVpnN09WX0V0YXNCRFJ1enYzNVAwamhUUEJNNVhvTVNPU3kzMDNyaTMwUmxfZ1JuSw?oc=5",
+   "fuente": "El Desconcierto",
+   "fecha": "2026-12-21",
+   "lado": "izquierda",
+   "tema": "Medio ambiente y clima"
+  }
+ ],
+ "en_revision": [
+  "inclinacion",
+  "serie",
+  "trascendio"
+ ]
+}
