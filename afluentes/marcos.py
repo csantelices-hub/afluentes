@@ -145,6 +145,26 @@ def _juntar(partes: list[dict]) -> dict:
     return base
 
 
+_VACIAS = {"de", "del", "la", "las", "el", "los", "en", "con", "por", "para", "y", "a", "al", "un", "una", "sobre", "tras", "ante"}
+
+
+def _palabras_nombre(n: dict) -> set[str]:
+    return {w for w in normalizar(n.get("nombre") or "").split() if w not in _VACIAS and len(w) > 2}
+
+
+def parecidas(narrativas: list[dict], umbral: float = 0.5) -> list[tuple[int, int]]:
+    """Pares de narrativas cuyos nombres comparten la mitad o más de sus palabras (y al menos 3): candidatas a ser
+    el mismo hecho. Se le señalan a la IA para que las mire con cuidado; ella decide si se unen."""
+    pal = [_palabras_nombre(n) for n in narrativas]
+    pares = []
+    for i in range(len(narrativas)):
+        for j in range(i + 1, len(narrativas)):
+            comunes = pal[i] & pal[j]
+            if len(comunes) >= 3 and len(comunes) / len(pal[i] | pal[j]) >= umbral:
+                pares.append((i, j))
+    return pares
+
+
 def unir_repetidas(narrativas: list[dict]) -> list[dict]:
     """Después de nombrarlas: une narrativas que son el mismo hecho y quedaron separadas.
 
@@ -176,12 +196,23 @@ def unir_repetidas(narrativas: list[dict]) -> list[dict]:
                     visto[k] = i
     cliente = _cliente()
     if cliente:
-        lista = "\n".join(f"{i}: {x.get('nombre', '')} — {x.get('resumen', '')}" for i, x in enumerate(narrativas))
-        prompt = ("Cada línea es una narrativa de la semana en medios y redes chilenas (número: nombre — resumen). "
-                  "Algunas pueden ser el mismo hecho contado dos veces. Responde solo con JSON: una lista de listas con "
-                  "los números que son el mismo hecho concreto, por ejemplo [[0, 4]]. Une solo si es el mismo hecho o "
-                  "debate (la misma renuncia, el mismo cambio de gabinete, el mismo proyecto); no unas por compartir área "
-                  "o protagonista (dos decisiones distintas del Banco Central no se unen). Si no hay ninguna, responde [].\n\n" + lista)
+        def linea(i, x):
+            tits = " / ".join(a["titulo"][:110] for a in _muestra(x)[:2]) if x.get("articulos") else ""
+            return (f"{i}: {x.get('nombre', '')} — {x.get('resumen', '')}"
+                    + (f" [búsqueda: {x['busqueda']}]" if x.get("busqueda") else "") + (f" [titulares: {tits}]" if tits else ""))
+        lista = "\n".join(linea(i, x) for i, x in enumerate(narrativas))
+        pares = parecidas(narrativas)
+        aviso = ("\n\nRevisa con especial cuidado estos pares, que tienen nombres parecidos: "
+                 + ", ".join(f"[{i}, {j}]" for i, j in pares) + "." if pares else "")
+        prompt = ("Cada línea es una narrativa de la semana en medios y redes chilenas (número: nombre — resumen, con su "
+                  "término de búsqueda y dos titulares). Algunas pueden ser el mismo hecho contado dos veces. Responde solo "
+                  "con JSON: una lista de listas con los números que son el mismo hecho concreto, por ejemplo [[0, 4]]. "
+                  "Une si es el mismo hecho o debate (la misma renuncia, el mismo cambio de gabinete, el mismo proyecto), "
+                  "también cuando una lo cuenta en general y otra por un detalle del mismo hecho (por ejemplo, «Cuarto cambio "
+                  "de gabinete» y «Cambio de gabinete con nuevo ministro de Energía» son el mismo cambio de gabinete). No unas "
+                  "por compartir área o protagonista (dos decisiones distintas del Banco Central no se unen; una renuncia "
+                  "anunciada días antes de un cambio de gabinete es otro hecho). Si no hay ninguna, responde []."
+                  + aviso + "\n\n" + lista)
         try:
             texto = preguntar_claude("fusion", prompt, 400, cliente)
             for u in json.loads(texto[texto.find("["): texto.rfind("]") + 1]) or []:

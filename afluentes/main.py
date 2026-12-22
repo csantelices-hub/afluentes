@@ -8,6 +8,8 @@ Uso:
 from __future__ import annotations
 
 import argparse
+import json
+import statistics
 
 from . import actores, agenda, construir_sitio, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, tendencias
 from .comun import DATOS, ajustes, articulos_recientes, cifrar_guardados, guardar_uso, hoy, leer_json, log, temas_fijos
@@ -114,12 +116,49 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     return salida
 
 
-def _guardados(dia) -> int:
+# Canales que no entran al control de volumen: Instagram se lee por tandas (unas 80 cuentas por corrida, con tope
+# de Meta), así que lo de un día se completa recién en las corridas siguientes y el «ayer» siempre se ve bajo.
+CANALES_SIN_CONTROL = {"instagram"}
+
+
+def _guardados(dia, fuentes: set[str] | None = None) -> int:
+    """Publicaciones guardadas con fecha `dia`, sin los canales que llegan atrasados. Con `fuentes`, solo las de esas
+    fuentes (las vigentes en la configuración: una fuente sacada no debe hacer parecer que el volumen cayó)."""
     ruta = DATOS / "articulos" / f"{dia.isoformat()}.jsonl"
     if not ruta.exists():
         return 0
+    n = 0
     with open(ruta, encoding="utf-8") as f:
-        return sum(1 for l in f if l.strip())
+        for l in f:
+            if not l.strip():
+                continue
+            try:
+                a = json.loads(l)
+            except ValueError:
+                continue
+            if a.get("canal") in CANALES_SIN_CONTROL or (fuentes is not None and a.get("fuente") not in fuentes):
+                continue
+            n += 1
+    return n
+
+
+def base_volumen(fecha, fuentes: set[str] | None = None) -> tuple[int, int | None, str]:
+    """(publicaciones de ayer, volumen habitual, con qué se comparó).
+
+    Lo habitual es la mediana de los 7 días anteriores o, si es menor, la del mismo día de la semana en las 3 semanas
+    anteriores: el fin de semana se publica mucho menos y compararlo con días hábiles inflaba la alarma (pasó el 20 y
+    21 de diciembre de 2026)."""
+    dia = lambda d: fecha.fromordinal(fecha.toordinal() - d)
+    ayer = _guardados(dia(1), fuentes)
+    base = [n for n in (_guardados(dia(d), fuentes) for d in range(2, 9)) if n]
+    if len(base) < 4:
+        return ayer, None, ""
+    semana = round(statistics.median(base))
+    # Los días de antes de que la recolección estuviera completa (histórico con pocas fuentes) no sirven de referencia.
+    mismos = [n for n in (_guardados(dia(1 + 7 * k), fuentes) for k in (1, 2, 3)) if n >= 0.25 * semana]
+    if len(mismos) >= 2 and statistics.median(mismos) < semana:
+        return ayer, round(statistics.median(mismos)), "el mismo día de las semanas anteriores"
+    return ayer, semana, "los 7 días anteriores"
 
 
 def controles(datos: dict, uso: dict, n_candidatas: int, fecha) -> list[str]:
@@ -135,14 +174,11 @@ def controles(datos: dict, uso: dict, n_candidatas: int, fecha) -> list[str]:
     min_f = cfg.get("min_fraccion_fuentes", 0.5)
     if k["fuentes"] and k["fuentes_activas"] / k["fuentes"] < min_f:
         problemas.append(f"solo {k['fuentes_activas']} de {k['fuentes']} fuentes trajeron publicaciones")
-    # Se compara ayer con el mismo día de las semanas anteriores: los fines de semana se publica cerca de la mitad
-    # que en días hábiles, y compararlos con la semana completa bloqueaba el tablero cada sábado y domingo.
-    ayer = _guardados(fecha.fromordinal(fecha.toordinal() - 1))
-    base = sorted(n for n in (_guardados(fecha.fromordinal(fecha.toordinal() - 1 - 7 * k)) for k in (1, 2, 3, 4)) if n)
-    if len(base) >= 2:
-        mediana = base[len(base) // 2]
-        if ayer < cfg.get("min_fraccion_volumen", 0.5) * mediana:
-            problemas.append(f"ayer se guardaron {ayer} publicaciones, menos de la mitad de lo habitual para ese día de la semana ({mediana})")
+    vigentes = {f["nombre"] for _, f in recolectar_medios.todas_las_fuentes()}
+    ayer, habitual, contra = base_volumen(fecha, vigentes or None)
+    if habitual and ayer < cfg.get("min_fraccion_volumen", 0.5) * habitual:
+        problemas.append(f"ayer se guardaron {ayer} publicaciones de medios, sitios y YouTube, menos de la mitad de lo "
+                         f"habitual ({habitual}, mediana de {contra})")
     return problemas
 
 

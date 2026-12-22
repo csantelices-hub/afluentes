@@ -23,6 +23,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # publica los datos más recientes, no los del momento en que se lanzó
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

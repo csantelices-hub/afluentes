@@ -127,6 +127,22 @@ def test_unir_repetidas(monkeypatch):
     assert len(rau["articulos"]) == 4  # sin repetir la publicación que estaba en los dos
 
 
+def test_parecidas_se_senalan_a_la_ia(monkeypatch):
+    from afluentes import marcos
+    a = lambda f, t: {"fuente": f, "titulo": t, "enlace": f + t}
+    n1 = {"nombre": "Cuarto cambio de gabinete de Kast", "busqueda": "cambio gabinete", "articulos": [a("x", "1")]}
+    n2 = {"nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo", "busqueda": "Tomás Rau", "articulos": [a("y", "2")]}
+    n3 = {"nombre": "Cambio de gabinete de Kast con Ramírez", "busqueda": "Guillermo Ramírez", "articulos": [a("z", "3")]}
+    n4 = {"nombre": "Banco Central sube la tasa de interés", "busqueda": "TPM", "articulos": [a("w", "4")]}
+    assert marcos.parecidas([n1, n2, n3, n4]) == [(0, 2)]
+    pedidos = []
+    monkeypatch.setattr(marcos, "_cliente", lambda: object())
+    monkeypatch.setattr(marcos, "preguntar_claude", lambda t, prompt, *x: pedidos.append(prompt) or "[[0, 2]]")
+    salida = marcos.unir_repetidas([n1, n2, n3, n4])
+    assert "[0, 2]" in pedidos[0] and "Guillermo Ramírez" in pedidos[0]
+    assert len(salida) == 3 and len(salida[0]["articulos"]) == 2
+
+
 def test_cruce_y_cuadrante(monkeypatch):
     from afluentes import metricas
     monkeypatch.setattr(metricas, "_MEDIOS", {"Radio X", "Diario Y"})

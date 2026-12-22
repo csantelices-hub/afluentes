@@ -47,3 +47,32 @@ def test_agenda_duda(monkeypatch):
     import anthropic
     monkeypatch.setattr(anthropic, "Anthropic", lambda: _Fake(json.dumps({"0": "salud?"})))
     assert agenda._con_claude([{"titulo": "Algo raro"}]) == [("salud", True)]
+
+
+def test_lectura_reintenta_json_mal_formado(monkeypatch):
+    from afluentes import lectura
+    buena = {"puntos": ["Economía es el tema con más peso."],
+             "secciones": {s: "Texto." for s in lectura.SECCIONES}}
+    respuestas = iter(['{"puntos": ["roto" "sin dos puntos"]}', json.dumps(buena, ensure_ascii=False)])
+    monkeypatch.setattr(lectura, "preguntar_claude", lambda *a, **k: next(respuestas))
+    monkeypatch.setattr(lectura, "_datos_para_ia", lambda d: {})
+    monkeypatch.setattr(lectura, "resumen_temas", lambda d: [])
+    monkeypatch.setattr(lectura, "ajustes", lambda: {})
+    res = lectura.con_claude({})
+    assert res["por"] == "ia" and len(res["analisis"]) == 6
+
+
+def test_lectura_rehace_porcentaje_invertido(monkeypatch):
+    from afluentes import lectura
+    secs = {s: "Texto." for s in lectura.SECCIONES}
+    mala = {"puntos": ["Medio ambiente tiene 58,5 % de su publicación en el nicho ambientalista."], "secciones": secs}
+    buena = {"puntos": ["El ambientalismo dedica 58,5 % de lo que publica a medio ambiente."], "secciones": secs}
+    respuestas = iter([json.dumps(mala, ensure_ascii=False), json.dumps(buena, ensure_ascii=False)])
+    pedidos = []
+    monkeypatch.setattr(lectura, "preguntar_claude", lambda t, prompt, *a, **k: pedidos.append(prompt) or next(respuestas))
+    monkeypatch.setattr(lectura, "_datos_para_ia", lambda d: {"x": 58.5})
+    monkeypatch.setattr(lectura, "resumen_temas", lambda d: [])
+    monkeypatch.setattr(lectura, "ajustes", lambda: {})
+    res = lectura.con_claude({})
+    assert "dedica 58,5 %" in res["puntos"][0]
+    assert "al revés" in pedidos[1]

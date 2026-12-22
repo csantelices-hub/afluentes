@@ -47,7 +47,9 @@ trasciende:
 # muestra que haya pasado a otra comunidad. Sus publicaciones sí cuentan para todo lo demás.
 nichos_sin_alcance: [medios]
 narrativa_minimo_nicho: 2
-narrativa_minimo_por_nicho: {derecha: 3, izquierda: 3}
+# Farándula: Mega y Canal 13 publican también noticias generales y, con 2, casi cualquier noticia política «llegaba»
+# a farándula (9 de 12 narrativas el 20-dic-2026). Con 3 hace falta algo más que esos dos canales.
+narrativa_minimo_por_nicho: {derecha: 3, izquierda: 3, farandula: 3}
 
 # Nivel de confianza según cuántas fuentes distintas mencionaron la narrativa.
 confianza:

@@ -457,14 +457,32 @@ def cobertura(n: int = 15) -> dict:
 
 
 def silenciosas(dias: int = 7) -> list[dict]:
-    """Canales que no traen nada hace `dias` días o más (o nunca han traído)."""
+    """Canales que no traen nada hace `dias` días o más (o nunca han traído).
+
+    Solo las fuentes y canales que siguen en la configuración: el estado guarda también las fuentes que se sacaron de
+    la planilla, y el tablero llegó a listar cientos de canales que ya no se leen. En Instagram se agrega la fecha de
+    la última publicación de la cuenta: si es antigua, la cuenta está inactiva (o es la equivocada) y no es una falla."""
     limite = (hoy() - dt.timedelta(days=dias)).isoformat()
+    vigentes = {}
+    for nid, f in todas_las_fuentes():
+        canales = {c for c, campos in (("web", ("dominio", "rss")), ("instagram", ("instagram",)), ("youtube", ("youtube",)))
+                   if any(f.get(k) for k in campos)}
+        vigentes[f["nombre"]] = (nid, canales)
     salida = []
     for nombre, s in leer_json(SALUD, {}).items():
+        if nombre not in vigentes:
+            continue
+        nicho, canales = vigentes[nombre]
         for canal, c in s["canales"].items():
-            if c.get("ultimo_dato", "0000") < limite:
-                salida.append({"fuente": nombre, "nicho": s["nicho"], "canal": canal,
-                               "ultimo_dato": c.get("ultimo_dato"), "error": c.get("error")})
+            if canal in canales and (c.get("ultimo_dato") or "0000") < limite:
+                fila = {"fuente": nombre, "nicho": nicho, "canal": canal,
+                        "ultimo_dato": c.get("ultimo_dato"), "error": c.get("error")}
+                ultima = (c.get("diagnostico") or {}).get("mas_reciente")
+                if ultima:
+                    fila["ultima_publicacion"] = ultima
+                if c.get("pausa_hasta"):
+                    fila["pausa_hasta"] = c["pausa_hasta"]
+                salida.append(fila)
     return salida
 
 

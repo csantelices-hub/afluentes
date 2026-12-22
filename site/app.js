@@ -23,6 +23,8 @@
   const color = (id) => (S.datos.nichos_info[id] || { color: "#5B6672" }).color;
   const nMarco = (id) => S.datos.marcos_info[id] || "—";
   const fechaLarga = (iso) => { const d = new Date(iso + "T12:00:00"); return `${d.getDate()} de ${MESES[d.getMonth()]}`; };
+  // Con año cuando no es el año en curso (una cuenta que no publica desde 2017 no debe leerse como «desde junio»).
+  const fechaAnio = (iso) => fechaLarga(iso) + (iso.slice(0, 4) !== String(new Date().getFullYear()) ? ` de ${iso.slice(0, 4)}` : "");
   const semanaDe = (iso) => { const d = new Date(iso + "T12:00:00"); const i = new Date(d); i.setDate(d.getDate() - 6); return `${fechaLarga(i.toISOString().slice(0, 10))} al ${fechaLarga(iso)}`; };
   const num = (v) => (v == null ? "—" : Number(v).toLocaleString("es-CL"));
 
@@ -366,7 +368,7 @@
       const der = (x.lados || {}).derecha || 0, izq = (x.lados || {}).izquierda || 0, amb = (x.lados || {}).ambientalismo || 0;
       const d = x.cambio_pct == null ? null : x.cambio_pct;
       return `<tr><td style="font-weight:600">${esc(x.nombre)}<br><span class="xs muted">${esc(TIPOS[x.tipo] || x.tipo)}</span></td>
-        <td><span style="display:inline-block;height:10px;border-radius:4px;background:var(--blue);width:${Math.max(4, (90 * x.menciones) / max)}px;vertical-align:middle"></span> ${num(x.menciones)}${d == null ? "" : ` <span class="xs ${d >= 0 ? "" : "muted"}" style="${d >= 0 ? "color:var(--blue2)" : ""}">${d >= 0 ? "+" : ""}${d}%</span>`}</td>
+        <td><span style="display:inline-block;height:10px;border-radius:4px;background:var(--blue);width:${Math.max(4, (90 * x.menciones) / max)}px;vertical-align:middle"></span> ${num(x.menciones)}${d == null ? (x.nuevo ? ` <span class="xs" style="color:var(--blue2)">nuevo</span>` : "") : ` <span class="xs ${d >= 0 ? "" : "muted"}" style="${d >= 0 ? "color:var(--blue2)" : ""}">${d >= 0 ? "+" : ""}${d}%</span>`}</td>
         <td>${der}</td><td>${izq}</td><td>${amb}</td></tr>`;
     }).join("");
     return `<div style="display:flex;flex-direction:column;gap:8px">
@@ -427,8 +429,8 @@
     const s = S.datos.salud_fuentes || [];
     const CAN = { web: "sitio web", youtube: "YouTube", instagram: "Instagram" };
     $("salud").innerHTML = `<summary>Estado de las fuentes (${s.length ? s.length + " canales sin datos hace 7 días o más" : "todas trayendo datos"})</summary>
-      ${s.length ? `<p>Estos canales no han traído nada en la última semana. Puede ser un dominio o cuenta mal escrita, una cuenta que no es profesional (Instagram) o un sitio que Google no indexa. Se corrigen en <code>config/nichos.yaml</code>.</p>
-      <ul style="font-size:13px;color:var(--ink2)">${s.map((x) => `<li><strong>${esc(x.fuente)}</strong> (${esc(nNicho(x.nicho))}) · ${esc(CAN[x.canal] || x.canal)} · ${x.ultimo_dato ? "último dato " + esc(fechaLarga(x.ultimo_dato)) : "nunca ha traído datos"}${x.error ? ` · <span class="muted">${esc(x.error.slice(0, 90))}</span>` : ""}</li>`).join("")}</ul>` : ""}`;
+      ${s.length ? `<p>Estos canales no han traído nada en la última semana. Puede ser un dominio o cuenta mal escrita, una cuenta que no es profesional (Instagram), una cuenta que dejó de publicar o un sitio que Google no indexa. Se corrigen en la planilla «Fuentes de Afluentes».</p>
+      <ul style="font-size:13px;color:var(--ink2)">${s.map((x) => `<li><strong>${esc(x.fuente)}</strong> (${esc(nNicho(x.nicho))}) · ${esc(CAN[x.canal] || x.canal)} · ${x.ultimo_dato ? "último dato " + esc(fechaLarga(x.ultimo_dato)) : "nunca ha traído datos"}${x.ultima_publicacion && x.ultima_publicacion !== x.ultimo_dato ? ` · la cuenta no publica desde ${esc(fechaAnio(x.ultima_publicacion))}` : ""}${x.pausa_hasta ? ` · en pausa hasta ${esc(fechaLarga(x.pausa_hasta))}` : ""}${x.error ? ` · <span class="muted">${esc(x.error.slice(0, 90))}</span>` : ""}</li>`).join("")}</ul>` : ""}`;
   }
 
   function descargarCSV() {

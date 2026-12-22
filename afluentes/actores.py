@@ -95,6 +95,9 @@ def por_tema(arts: list[dict], k: int = 6) -> dict[str, dict]:
     return {tema: resumen(xs, k) for tema, xs in grupos.items()}
 
 
+MIN_PREVIAS = 10  # menciones de la semana anterior para calcular un porcentaje de cambio
+
+
 def semana(arts: list[dict], previos: list[dict], k: int = 15) -> list[dict]:
     """Los actores más mencionados de la semana, con su reparto entre derecha, izquierda y ambientalismo."""
     marcar(arts)
@@ -116,7 +119,11 @@ def semana(arts: list[dict], previos: list[dict], k: int = 15) -> list[dict]:
     salida = []
     for n, v in c.most_common(k):
         ahora, antes = tasa(v, len(arts)), tasa(cp.get(n, 0), len(previos))
-        cambio = round(100 * (ahora - antes) / antes) if ahora is not None and antes else None
+        # Con muy pocas menciones la semana anterior el porcentaje no dice nada (de 1 a 188 daba «+14.774 %»):
+        # se marca como nuevo en la conversación, sin porcentaje.
+        nuevo = cp.get(n, 0) < MIN_PREVIAS
+        cambio = round(100 * (ahora - antes) / antes) if ahora is not None and antes and not nuevo else None
         salida.append({"nombre": n, "tipo": t.get(n, ""), "menciones": v, "previas": cp.get(n, 0),
-                       "por_mil": round(ahora, 1) if ahora is not None else None, "cambio_pct": cambio, "lados": dict(lados[n])})
+                       "por_mil": round(ahora, 1) if ahora is not None else None, "cambio_pct": cambio,
+                       "nuevo": nuevo and bool(previos), "lados": dict(lados[n])})
     return salida

@@ -219,7 +219,7 @@ def _datos_para_ia(datos: dict) -> dict:
             "titulares_izquierda": [e["titulo"] for e in (t.get("ejemplos") or {}).get("izquierda", [])],
             "titulares_ambientalismo": [e["titulo"] for e in (t.get("ejemplos") or {}).get("ambientalismo", [])],
         } for t in temas],
-        "actores_semana": [{k: a.get(k) for k in ("nombre", "menciones", "cambio_pct", "lados")} for a in (datos.get("actores") or [])[:12]],
+        "actores_semana": [{k: a.get(k) for k in ("nombre", "menciones", "cambio_pct", "nuevo", "lados")} for a in (datos.get("actores") or [])[:12]],
         # busquedas = día de más búsquedas de la semana en veces la referencia «horóscopo» (None: pocas búsquedas)
         "narrativas": [{k: r.get(k) for k in ("nombre", "resumen", "nichos", "busquedas", "marco", "cuadrante", "tendencia", "nueva")}
                        for r in (datos.get("narrativas") or [])[:10]],
@@ -296,24 +296,62 @@ def atribuciones_erradas(lectura: dict, datos_ia: dict) -> list[str]:
     return malas
 
 
+# Lectura al revés de los porcentajes: «Medio ambiente tiene 58,5 % de su publicación en el nicho ambientalista».
+# El dato es lo contrario: el 58,5 % de lo que publica el ambientalismo trata de medio ambiente.
+_INVERTIDA = re.compile(
+    r"\d+(?:[.,]\d+)?\s*%\s*(?:de\s+)?(?:su|sus)\s+(?:publicaci[oó]n|publicaciones|cobertura|peso|menciones)\s+"
+    r"(?:est[aá]n?\s+|se\s+concentra\s+|viene\s+|proviene\s+)?(?:en|de|desde)\s+(?:el\s+|la\s+)?(?:nicho\s+)?"
+    r"(?:ambientalis\w*|derecha|izquierda)"
+    r"|\d+(?:[.,]\d+)?\s*%\s*de\s+(?:lo\s+(?:que\s+se\s+publica|publicado)\s+sobre|la\s+cobertura\s+de)\s+[^.;]{3,60}?\s+"
+    r"(?:est[aá]|se\s+concentra|viene|proviene)\s+(?:en|de)\s+(?:el\s+|la\s+)?(?:nicho\s+)?(?:ambientalis\w*|derecha|izquierda)")
+
+
+def porcentajes_invertidos(lectura: dict) -> list[str]:
+    texto = " ".join(lectura.get("puntos", []) + [x["texto"] for x in lectura.get("analisis", [])])
+    return [f"porcentaje leído al revés: «{m.group(0)}» (el dato es la parte de lo que publica ese nicho que trata del "
+            f"tema, no la parte del tema que está en el nicho)" for m in _INVERTIDA.finditer(texto)]
+
+
 def problemas_minuta(lectura: dict, datos_ia: dict) -> list[str]:
-    return cifras_sin_respaldo(lectura, datos_ia) + atribuciones_erradas(lectura, datos_ia)
+    return (cifras_sin_respaldo(lectura, datos_ia) + atribuciones_erradas(lectura, datos_ia)
+            + porcentajes_invertidos(lectura))
 
 
 def con_claude(datos: dict) -> dict:
     """Minuta escrita por la IA, con un chequeo automático: si cita porcentajes que no están en los datos, o
     atribuye a un lado una cifra que es de otro tema, actor o nicho, se reescribe una vez avisándole cuáles;
     si vuelve a fallar, se usa la minuta de plantilla."""
-    res = _con_claude(datos)
+    res = _reintentar(lambda: _con_claude(datos))
     malas = problemas_minuta(res, _datos_para_ia(datos))
     if malas:
         log.warning("La minuta tiene cifras sin respaldo o mal atribuidas: %s. Se reescribe.", "; ".join(malas))
-        res = _con_claude(datos, corregir=malas)
+        res = _reintentar(lambda: _con_claude(datos, corregir=malas))
         malas = problemas_minuta(res, _datos_para_ia(datos))
         if malas:
             log.warning("La minuta volvió a fallar el chequeo (%s): se usa la plantilla.", "; ".join(malas))
             return plantilla(datos) | {"por": "plantilla", "motivo": "cifras sin respaldo o mal atribuidas en la versión de la IA"}
     return res
+
+
+def _reintentar(fn, intentos: int = 2):
+    """La IA a veces devuelve un JSON mal formado (una comilla sin escapar, una respuesta cortada): se pide de nuevo
+    antes de caer en la plantilla (el 20-dic-2026 la minuta se perdió por un solo error de formato)."""
+    for i in range(intentos):
+        try:
+            return fn()
+        except (ValueError, KeyError, TypeError) as exc:
+            if i == intentos - 1:
+                raise
+            log.warning("La minuta de la IA vino mal formada (%s): se pide de nuevo.", exc)
+
+
+def _leer_json(texto: str) -> dict:
+    """El objeto JSON de la respuesta, tolerando texto alrededor y comillas tipográficas usadas como delimitadores."""
+    bruto = texto[texto.find("{"): texto.rfind("}") + 1]
+    try:
+        return json.loads(bruto)
+    except ValueError:
+        return json.loads(bruto.replace("“", '"').replace("”", '"'))
 
 
 def _con_claude(datos: dict, corregir: list[str] | None = None) -> dict:
@@ -335,16 +373,22 @@ def _con_claude(datos: dict, corregir: list[str] | None = None) -> dict:
         "ambientalismo. Con estos datos agregados de la semana escribe una minuta política en español de Chile.\n\n"
         "Reglas: describe lo que muestran los datos, sin opinar, recomendar ni tomar partido; no inventes cifras ni hechos "
         "que no estén en los datos; los porcentajes son la parte de lo publicado por cada nicho que trata de un tema "
-        "(miden agenda, no posturas); la inclinación va de -1 (solo izquierda) a +1 (solo derecha); en las narrativas, "
+        "(miden agenda, no posturas): pct_en_ambientalismo = 58,5 en «Medio ambiente» significa que el 58,5 % de lo que "
+        "publicó el ambientalismo trata de medio ambiente, NO que el 58,5 % de lo publicado sobre medio ambiente esté en "
+        "el ambientalismo (escríbelo como «el ambientalismo dedica 58,5 % de lo que publica a medio ambiente»); "
+        "peso_total_pct es la parte de todo lo publicado que trata del tema; en actores_semana, «nuevo»: true significa "
+        "que casi no se nombraba la semana anterior (no tiene porcentaje de cambio: dilo como que aparece esta semana); "
+        "la inclinación va de -1 (solo izquierda) a +1 (solo derecha); en las narrativas, "
         "«busquedas» es cuánto se buscó en Google en su día de más búsquedas de la semana, en veces lo que se busca «horóscopo» un día normal (1 = lo mismo; vacío: pocas búsquedas). Para describir cómo "
         "cuenta cada lado un tema, básate en los titulares de ejemplo y en los actores que nombra, y dilo con cautela "
         "(son muestras). Nombra solo personas públicas que aparezcan en los datos. Frases cortas y claras. " + extra + "\n\n"
         f"DATOS:\n{json.dumps(_datos_para_ia(datos), ensure_ascii=False)}\n\n"
-        "Responde solo con un objeto JSON: {\"puntos\": [3 a 5 frases de una línea con lo principal], \"secciones\": "
-        "{" + ", ".join(f'"{s}": "1 párrafo corto"' for s in SECCIONES) + "}}."
+        "Responde solo con un objeto JSON válido: {\"puntos\": [3 a 5 frases de una línea con lo principal], \"secciones\": "
+        "{" + ", ".join(f'"{s}": "1 párrafo corto"' for s in SECCIONES) + "}}. Dentro de los textos, para citar "
+        "titulares o expresiones usa siempre comillas latinas «así», nunca comillas dobles."
     )
-    texto = preguntar_claude("lectura", prompt, 2000)
-    res = json.loads(texto[texto.find("{"): texto.rfind("}") + 1])
+    texto = preguntar_claude("lectura", prompt, 3000)
+    res = _leer_json(texto)
     secs = res.get("secciones") or {}
     return {"puntos": [str(p) for p in res.get("puntos", [])][:5], "temas": resumen_temas(datos),
             "analisis": [{"titulo": s, "texto": str(secs[s])} for s in SECCIONES if secs.get(s)], "por": "ia"}
