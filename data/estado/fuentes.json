@@ -1,13 +1,7 @@
 {
- "fecha": "2026-12-21",
- "titulares": 3202,
+ "fecha": "2026-12-22",
+ "titulares": 1464,
  "fuentes_sin_datos": [
-  {
-   "fuente": "Ladera Sur",
-   "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
   {
    "fuente": "WWF Chile",
    "nicho": "ambientalismo",
@@ -21,13 +15,13 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "El Mostrador Mercados",
-   "nicho": "finanzas",
+   "fuente": "Sifup (Sindicato de Futbolistas Profesionales)",
+   "nicho": "futbol",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Sociedad Agrícola y Ganadera de Osorno SAGO",
+   "fuente": "El Mostrador Mercados",
    "nicho": "finanzas",
    "canal": "web",
    "motivo": "sin titulares"
@@ -57,12 +51,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Colegio Médico Veterinario",
-   "nicho": "mascotas",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "La Rata",
    "nicho": "jovenes",
    "canal": "web",
@@ -87,13 +75,7 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Mapuexpress",
-   "nicho": "pueblos",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Obispado de Rancagua",
+   "fuente": "Opus Dei Chile",
    "nicho": "fe",
    "canal": "web",
    "motivo": "sin titulares"
@@ -124,12 +106,8 @@
   }
  ],
  "caidas_bruscas": [
-  "Antofagasta TV",
   "Colegio Médico",
-  "Emol Economía",
   "Ladera Sur",
-  "Los Fanáticos",
-  "Obispado de Punta Arenas",
   "TV+",
   "TVU Concepción",
   "TrendTIC"
@@ -140,11 +118,11 @@
   "caido": false
  },
  "instagram": {
-  "publicaciones": 377,
+  "publicaciones": 150,
   "cuentas_con_error": 0,
-  "consultas": 80,
-  "pendientes": 401,
+  "consultas": 67,
+  "pendientes": 414,
   "en_pausa": 17,
-  "parada": "presupuesto de 80 consultas"
+  "parada": "Meta informa 85% del tope usado"
  }
 }
