@@ -79,7 +79,12 @@ narrativas_tope: 3
 # entre `dudar` y `unir` las decide la IA par por par; bajo `dudar` no se unen nunca. Medido el 22-dic-2026:
 # los mismos casos partidos en dos temas daban 0,19 a 0,44, y noticias distintas 0,12 o menos.
 union_contenido: {unir: 0.25, dudar: 0.15}
-narrativas_tope_tema: {otros: 2, deporte_espectaculos: 1, tecnologia: 1, animales: 1}
+# Los temas de arriba (temas_arriba) tienen más cupos: una noticia grande como Los Bronces se parte en varios grupos
+# y dejaba sin cupo a otras de medio ambiente (El Niño quedó fuera el 22-dic-2026).
+narrativas_tope_tema: {otros: 2, deporte_espectaculos: 1, tecnologia: 1, animales: 1, medio_ambiente: 6, energia_mineria: 5}
+# Si la IA dice «mezcla» pero al menos esta parte de la muestra es la misma noticia, la narrativa queda (sin los
+# titulares ajenos). Con 0,7 se perdía el IFE para cesantes (68 %); las mezclas reales quedan bajo 0,6.
+ia_mayoria_coherente: 0.6
 # Qué tan parecidos deben ser dos titulares para ir a la misma narrativa
 # (distancia coseno: más alto = grupos más grandes y más mezclados).
 umbral_agrupacion: 0.7

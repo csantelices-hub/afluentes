@@ -151,7 +151,8 @@ def decidir(dice_coherente: bool, fuera: set, n_muestra: int, nombre: str) -> tu
         return False, fuera, "la IA no le pudo poner nombre"
     if dice_coherente and dentro < 0.2:
         return True, set(), "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas"
-    if not dice_coherente and dentro >= 0.7:
+    mayoria = ajustes().get("ia_mayoria_coherente", 0.6)
+    if not dice_coherente and dentro >= mayoria:
         return True, fuera, f"la IA dijo mezcla, pero {round(100 * dentro)} % de la muestra es la misma noticia"
     if dice_coherente:
         return True, fuera, "coherente"
@@ -349,31 +350,32 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None) -> list
 
 
 def fusionar(narrativas: list[dict], maximo: int = 60) -> list[dict]:
-    """Con IA, junta grupos que son el mismo tema. Sin clave, los deja como están."""
-    cliente = _cliente()
-    if not cliente or len(narrativas) < 2:
-        return narrativas
+    """Antes de revisarlos con IA, junta los grupos que son claramente la misma noticia partida en dos temas
+    (titulares muy parecidos: similitud ≥ union_contenido.unir). Antes lo hacía la IA mirando 3 titulares por
+    grupo, y a veces juntaba cosas distintas: el 22-dic-2026 pegó un grupo de deporte con el IFE para cesantes y la
+    mezcla se descartó. Las dudas finas se resuelven después, con los grupos ya limpios (unir_repetidas)."""
     cand = narrativas[:maximo]
-    lista = "\n".join(f"{i}: " + " / ".join(a["titulo"] for a in n["articulos"][:3]) for i, n in enumerate(cand))
-    prompt = ("Cada línea es un grupo de titulares chilenos de esta semana (número: ejemplos). Algunos grupos son el "
-              "mismo tema o noticia. Responde solo con JSON: una lista de listas con los números que deben unirse, "
-              "por ejemplo [[0, 4], [2, 7, 9]]. Une solo grupos sobre la misma noticia o hecho concreto, no por "
-              "compartir área (dos noticias distintas de fútbol no se unen). No incluyas grupos que quedan solos ni "
-              "expliques nada.\n\n" + lista)
-    try:
-        texto = preguntar_claude("fusion", prompt, 1500, cliente)
-        uniones = extraer_json(texto, "[")
-    except Exception as exc:
-        log.warning("Claude no pudo juntar grupos: %s", exc)
+    if len(cand) < 2:
         return narrativas
-    usados, salida = set(), []
-    for u in uniones:
-        idx = [i for i in u if isinstance(i, int) and 0 <= i < len(cand) and i not in usados]
-        if len(idx) < 2:
-            continue
-        usados.update(idx)
-        salida.append(_juntar([cand[i] for i in idx]))
-    salida += [n for i, n in enumerate(cand) if i not in usados] + narrativas[maximo:]
+    umbral = (ajustes().get("union_contenido") or {}).get("unir", 0.25)
+    S = similitud_contenido(cand)
+    padre = list(range(len(cand)))
+
+    def raiz(i):
+        while padre[i] != i:
+            padre[i] = padre[padre[i]]
+            i = padre[i]
+        return i
+    for i in range(len(cand)):
+        for j in range(i + 1, len(cand)):
+            if S[i, j] >= umbral and raiz(i) != raiz(j):
+                padre[raiz(j)] = raiz(i)
+    grupos = {}
+    for i in range(len(cand)):
+        grupos.setdefault(raiz(i), []).append(cand[i])
+    salida = [g[0] if len(g) == 1 else _juntar(g) for g in grupos.values()] + narrativas[maximo:]
+    if len(salida) < len(narrativas):
+        log.info("Grupos de la misma noticia juntados antes de la IA: %s", len(narrativas) - len(salida))
     salida.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
     return salida
 
