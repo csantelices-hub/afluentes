@@ -1,7 +1,9 @@
 """Utilidades compartidas: rutas, lectura de configuración y archivos de datos."""
 from __future__ import annotations
 
+import copy
 import datetime as dt
+import functools
 import json
 import logging
 import os
@@ -27,9 +29,19 @@ logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
 log = logging.getLogger("afluentes")
 
 
+_YAML: dict[str, tuple[float, object]] = {}
+
+
 def leer_yaml(nombre: str) -> dict:
-    with open(CONFIG / nombre, encoding="utf-8") as f:
-        return yaml.safe_load(f)
+    """La configuración se lee una vez por corrida (se volvía a leer cientos de veces: 35 s de 7 min). Se devuelve
+    una copia, para que nadie modifique la guardada, y se relee si el archivo cambió."""
+    ruta = CONFIG / nombre
+    marca = ruta.stat().st_mtime
+    guardado = _YAML.get(nombre)
+    if guardado is None or guardado[0] != marca:
+        with open(ruta, encoding="utf-8") as f:
+            guardado = _YAML[nombre] = (marca, yaml.safe_load(f))
+    return copy.deepcopy(guardado[1])
 
 
 def ajustes() -> dict:
@@ -216,6 +228,13 @@ _BASURA = re.compile(r"\.pdf\b|^b[uú]squeda:|results? with digital objects|\bpa
                      # avisos legales que algunos diarios publican como entradas (órdenes de no pago, extractos judiciales)
                      r"^orden(es)? de no pago|^extracto( de)? (notificaci[oó]n|inscripci[oó]n|posesi[oó]n)|fe de erratas|"
                      r"^citaci[oó]n( a)? junta|^aviso legal", re.I)
+# Páginas de sección, autor, etiqueta o archivo que Google y los sitemaps entregan como si fueran titulares
+# («Ley Rep - Página 23 de 23», «incendios de interfaz archivos», «Noticias sobre : Gustavo Meza»,
+# «Nakary Borges: últimas noticias»). Eran unas 560 a la semana: gastaban IA e inflaban «otros».
+_PAGINA = re.compile(r"\barchivos?(\s*[-–|]\s*p[aá]gina \d+( de \d+)?)?\s*$|\bp[aá]gina \d+( de \d+)?\s*$|"
+                     r"^noticias (de|sobre)\b\s*:?\s*[^:]{0,50}$|"
+                     r":\s*(las )?([uú]ltimas )?noticias( y reportajes)?( publicad[oa]s)?\s*$|^hemeroteca\b|"
+                     r"^(todas las |[uú]ltimas )?noticias$", re.I)
 _RUTA_AVISOS = re.compile(r"/avisos?[-_]legal(es)?/", re.I)
 _CANALES_WEB = ("google", "rss", "gdelt", "sitio")
 # Episodios de programas y guías de transmisión: se repiten con la fecha y no son narrativas
@@ -223,7 +242,8 @@ _DIA = r"(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo|monday|tu
 _MES = r"(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)"
 _PROGRAMA = re.compile(rf"\b{_DIA},?\s+\d{{1,2}}\s+(de\s+)?{_MES}(\s+(de\s+)?\d{{4}})?\.?\s*$|"
                        rf"[-–|]\s*{_DIA}?\s*\d{{1,2}}\s+de\s+{_MES}(\s+(de\s+)?\d{{4}})?\.?\s*$|"
-                       r"\b\d{2}-\d{2}-\d{4}\b|^(d[oó]nde|c[oó]mo) ver\b|\bhor[oó]scopo\b|resultados? (del )?(kino|loto)\b", re.I)
+                       r"\b\d{2}-\d{2}-\d{4}\b|^(d[oó]nde|c[oó]mo) ver\b|\bhor[oó]scopo\b|resultados? (del )?(kino|loto)\b|"
+                       r"\btramo de \d{1,2}:\d{2}\b", re.I)  # tramos de programas de radio («ADN Hoy (15/12 - Tramo de 08:00…)»)
 
 
 def _sin_sufijo(titulo: str, fuente: str = "", dominio: str = "") -> str:
@@ -266,7 +286,7 @@ def es_ruido(a: dict) -> str | None:
     ref = set(normalizar(a.get("fuente", "") + " " + (a.get("dominio") or "").replace(".", " ")).split())
     if set(normalizar(base).split()) <= ref | {"de", "del", "la", "el", "los", "las", "y"}:
         return "vacío"  # el «titular» es el nombre de la fuente
-    if _BASURA.search(base):
+    if _BASURA.search(base) or _PAGINA.search(base):
         return "no es noticia"
     if _MEDIDA.search(base) or _CODIGO.search(base):
         return "producto"
@@ -307,8 +327,10 @@ def articulos_recientes(dias: int, hasta: dt.date | None = None) -> list[dict]:
     return salida
 
 
+@functools.lru_cache(maxsize=300_000)
 def normalizar(texto: str) -> str:
-    """Minúsculas y sin tildes, para comparar palabras."""
+    """Minúsculas y sin tildes, para comparar palabras. Se guarda en memoria: los mismos titulares se normalizan
+    muchas veces en una corrida."""
     texto = unicodedata.normalize("NFKD", texto.lower())
     return "".join(c for c in texto if not unicodedata.combining(c))
 

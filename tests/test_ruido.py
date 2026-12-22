@@ -72,3 +72,17 @@ def test_wordpress_lee_paginas_hasta_la_fecha(monkeypatch):
     items = rm.rss_propio("https://x.cl/wp-json/wp/v2/posts", 7)
     assert len(items) == 100 and items[0]["titulo"] == "Uno “dos” tres cuatro"
     assert pedidas == [1, 2]
+
+
+def test_paginas_de_seccion_y_tramos_son_ruido():
+    from afluentes.comun import es_ruido
+    base = {"fuente": "Medio", "canal": "google", "dominio": "medio.cl"}
+    for t in ["incendios de interfaz archivos", "Ley Rep - Página 23 de 23", "Noticias sobre : Gustavo Meza",
+              "Nakary Borges: últimas noticias", "Leslie Ayala: Noticias y reportajes publicados",
+              "Noticias de subcultura juvenil", "Hemeroteca de Noticias del 2026",
+              "ADN Hoy (15/12/2026 - Tramo de 08:00 a 09:00)"]:
+        assert es_ruido(base | {"titulo": t}), t
+    for t in ["Noticias de Colo Colo hoy: el encontrón de Aránguiz con Garay y la condición de Boca",
+              "Senado aprueba en general el proyecto de ley de archivos públicos y transparencia",
+              "Gobierno anuncia bono de hasta $100 mil por hijo sin postulación"]:
+        assert es_ruido(base | {"titulo": t}) is None, t

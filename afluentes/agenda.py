@@ -113,7 +113,9 @@ def clasificar(arts: list[dict], con_ia: bool = True) -> dict:
     uso = Counter()
     viejas = []
     for a in arts:
-        c = caches.setdefault(a["fecha"], leer_json(_ruta_cache(a["fecha"]), {}))
+        c = caches.get(a["fecha"])
+        if c is None:  # ojo: setdefault(f, leer_json(...)) leía el archivo en CADA publicación (80 mil lecturas)
+            c = caches[a["fecha"]] = leer_json(_ruta_cache(a["fecha"]), {})
         guardado = _leer_guardado(c.get(_clave(a)))
         if guardado:
             a["tema"], a["tema_duda"], a["tema_por"] = guardado[0], guardado[1], "ia"
