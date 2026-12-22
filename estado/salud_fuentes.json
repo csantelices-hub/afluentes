@@ -4,11 +4,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 5,
+    "ultimo_conteo": 6,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 4.6
+    "promedio": 4.9
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -38,7 +38,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 1.9
+    "promedio": 2.1
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -71,11 +71,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 4,
+    "ultimo_conteo": 10,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 6.8
+    "promedio": 7.4
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -104,6 +104,13 @@
     "error": null,
     "caida": false,
     "promedio": 0.0
+   },
+   "youtube": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 0,
+    "error": null,
+    "caida": false,
+    "promedio": 0
    }
   }
  },
@@ -112,11 +119,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 2,
+    "ultimo_conteo": 4,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.6
+    "promedio": 2.9
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -142,11 +149,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 1,
+    "ultimo_conteo": 5,
     "error": null,
     "ultimo_dato": "2026-12-22",
-    "caida": true,
-    "promedio": 4.6
+    "caida": false,
+    "promedio": 4.7
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -172,11 +179,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 3,
+    "ultimo_conteo": 5,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 4.4
+    "promedio": 4.5
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -206,7 +213,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 8.5
+    "promedio": 8.6
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -232,9 +239,9 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 0,
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-20",
+    "ultimo_dato": "2026-12-22",
     "caida": false,
     "promedio": 1.0
    },
@@ -358,10 +365,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 0,
+    "ultimo_conteo": 1,
     "error": null,
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.2,
+    "ultimo_dato": "2026-12-22"
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -670,7 +678,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 0.4
+    "promedio": 0.5
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -700,7 +708,7 @@
     "error": null,
     "ultimo_dato": "2026-12-20",
     "caida": false,
-    "promedio": 1.0
+    "promedio": 0.8
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -970,7 +978,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 1.5
+    "promedio": 1.6
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -1144,11 +1152,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 2,
+    "ultimo_conteo": 3,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.0
+    "promedio": 2.2
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -1156,7 +1164,7 @@
     "error": null,
     "ultimo_dato": "2026-12-21",
     "caida": false,
-    "promedio": 0.8
+    "promedio": 0.6
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -1182,11 +1190,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 111,
+    "ultimo_conteo": 131,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 123.5
+    "promedio": 125.0
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -1212,11 +1220,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 121,
+    "ultimo_conteo": 132,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 120.8
+    "promedio": 123.0
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -1267,11 +1275,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 48,
+    "ultimo_conteo": 49,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 43.7
+    "promedio": 44.8
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -1297,11 +1305,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 32,
+    "ultimo_conteo": 36,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 37.4
+    "promedio": 37.1
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -1327,11 +1335,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 131,
+    "ultimo_conteo": 130,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 114.6
+    "promedio": 117.7
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -1357,19 +1365,19 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 26,
+    "ultimo_conteo": 20,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 15.1
+    "promedio": 16.1
    },
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 9,
+    "ultimo_conteo": 14,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 11.1
+    "promedio": 11.7
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -1934,11 +1942,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 96,
+    "ultimo_conteo": 90,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 97.0
+    "promedio": 95.6
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -1995,11 +2003,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 94,
+    "ultimo_conteo": 137,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 101.4
+    "promedio": 108.5
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -2033,19 +2041,19 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 87,
+    "ultimo_conteo": 114,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 96.1
+    "promedio": 99.7
    },
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 15,
+    "ultimo_conteo": 13,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 14.3
+    "promedio": 14.0
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -2071,19 +2079,19 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 92,
+    "ultimo_conteo": 111,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 112.6
+    "promedio": 112.3
    },
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 15,
+    "ultimo_conteo": 13,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 13.8
+    "promedio": 13.6
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -2109,11 +2117,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 45,
+    "ultimo_conteo": 57,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 54.5
+    "promedio": 55.0
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -2121,7 +2129,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 14.6
+    "promedio": 14.7
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -2147,11 +2155,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 113,
+    "ultimo_conteo": 95,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 93.5
+    "promedio": 93.8
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -2177,11 +2185,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 3,
+    "ultimo_conteo": 4,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 6.0
+    "promedio": 5.6
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -2214,11 +2222,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 7,
+    "ultimo_conteo": 18,
     "error": null,
     "ultimo_dato": "2026-12-22",
-    "caida": true,
-    "promedio": 26.4
+    "caida": false,
+    "promedio": 24.7
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -2244,11 +2252,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 9,
+    "ultimo_conteo": 16,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 14.7
+    "promedio": 15.0
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -2273,11 +2281,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 100,
+    "ultimo_conteo": 129,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 115.4
+    "promedio": 118.1
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -2340,11 +2348,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 125,
+    "ultimo_conteo": 121,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 138.9
+    "promedio": 135.3
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -2370,11 +2378,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 26,
+    "ultimo_conteo": 20,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 24.6
+    "promedio": 23.7
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -2404,7 +2412,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 25.1
+    "promedio": 24.7
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -2430,11 +2438,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 3,
+    "ultimo_conteo": 7,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 3.8
+    "promedio": 4.4
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -2460,11 +2468,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 39,
+    "ultimo_conteo": 45,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 33.6
+    "promedio": 35.9
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -2490,11 +2498,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 22,
+    "ultimo_conteo": 25,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 19.0
+    "promedio": 20.2
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -2520,11 +2528,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 30,
+    "ultimo_conteo": 33,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 28.2
+    "promedio": 29.2
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -2554,7 +2562,7 @@
     "error": null,
     "ultimo_dato": "2026-12-17",
     "caida": false,
-    "promedio": 0.4
+    "promedio": 0.3
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -2580,11 +2588,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 29,
+    "ultimo_conteo": 25,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 24.0
+    "promedio": 24.2
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -2610,11 +2618,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 40,
+    "ultimo_conteo": 53,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 36.7
+    "promedio": 40.0
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -2644,7 +2652,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 4.0
+    "promedio": 3.8
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -2817,7 +2825,7 @@
     "error": null,
     "ultimo_dato": "2026-12-19",
     "caida": false,
-    "promedio": 0.8
+    "promedio": 0.6
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -2843,11 +2851,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 120,
+    "ultimo_conteo": 146,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 131.1
+    "promedio": 134.1
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -2881,11 +2889,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 5,
+    "ultimo_conteo": 9,
     "error": null,
     "ultimo_dato": "2026-12-22",
-    "caida": true,
-    "promedio": 14.8
+    "caida": false,
+    "promedio": 13.6
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -2911,11 +2919,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 24,
+    "ultimo_conteo": 26,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 23.7
+    "promedio": 24.2
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -2949,11 +2957,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 5,
+    "ultimo_conteo": 7,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 8.0
+    "promedio": 7.8
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -3054,11 +3062,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 18,
+    "ultimo_conteo": 19,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 21.0
+    "promedio": 20.6
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -3113,11 +3121,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 40,
+    "ultimo_conteo": 50,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 47.7
+    "promedio": 48.2
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -3160,7 +3168,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 9.0
+    "promedio": 8.8
    }
   }
  },
@@ -3169,11 +3177,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 8,
+    "ultimo_conteo": 13,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 5.7
+    "promedio": 7.2
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -3198,11 +3206,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 39,
+    "ultimo_conteo": 124,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 104.2
+    "promedio": 108.2
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -3239,11 +3247,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 112,
+    "ultimo_conteo": 141,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 135.0
+    "promedio": 136.2
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -3269,19 +3277,19 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 132,
+    "ultimo_conteo": 116,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 119.3
+    "promedio": 118.6
    },
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 13,
+    "ultimo_conteo": 12,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 12.4
+    "promedio": 12.3
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -3307,11 +3315,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 143,
+    "ultimo_conteo": 141,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 126.4
+    "promedio": 129.3
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -3319,7 +3327,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 14.6
+    "promedio": 14.7
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -3361,11 +3369,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 11,
+    "ultimo_conteo": 16,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 11.0
+    "promedio": 12.0
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -3473,11 +3481,11 @@
    },
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 10,
+    "ultimo_conteo": 11,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 9.1
+    "promedio": 9.5
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -3532,11 +3540,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 86,
+    "ultimo_conteo": 95,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 99.0
+    "promedio": 98.2
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -3622,11 +3630,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 41,
+    "ultimo_conteo": 46,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 46.6
+    "promedio": 46.5
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -3652,11 +3660,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 9,
+    "ultimo_conteo": 11,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 16.4
+    "promedio": 15.3
    }
   }
  },
@@ -3665,11 +3673,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 0,
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-20",
+    "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.0
+    "promedio": 1.8
    }
   }
  },
@@ -3698,19 +3706,19 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 25,
+    "ultimo_conteo": 21,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 24.4
+    "promedio": 23.7
    },
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 2,
+    "ultimo_conteo": 3,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.5
+    "promedio": 2.6
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -3868,7 +3876,7 @@
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
-    "promedio": 0.4,
+    "promedio": 0.3,
     "ultimo_dato": "2026-12-20"
    },
    "youtube": {
@@ -3909,11 +3917,11 @@
    },
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 4,
+    "ultimo_conteo": 6,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.9
+    "promedio": 3.5
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -3939,11 +3947,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 1,
+    "ultimo_conteo": 3,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.1
+    "promedio": 2.3
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -3973,7 +3981,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 1.7
+    "promedio": 1.8
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -4121,19 +4129,19 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 0,
-    "error": null,
-    "ultimo_dato": "2026-12-16",
-    "caida": false,
-    "promedio": 0.0
-   },
-   "youtube": {
-    "revisado": "2026-12-22",
-    "ultimo_conteo": 8,
+    "ultimo_conteo": 1,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 8.9
+    "promedio": 0.4
+   },
+   "youtube": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 10,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 9.1
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -4159,11 +4167,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 3,
+    "ultimo_conteo": 5,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 7.1
+    "promedio": 6.7
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -4210,7 +4218,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 4.2
+    "promedio": 4.6
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -4240,7 +4248,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 1.8
+    "promedio": 1.6
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -4248,7 +4256,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 10.7
+    "promedio": 10.8
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -4274,11 +4282,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 0,
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-16",
+    "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.2
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -4355,7 +4363,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 3.3
+    "promedio": 2.8
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -4363,7 +4371,7 @@
     "error": null,
     "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.4
+    "promedio": 0.3
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -4393,7 +4401,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.8
+    "promedio": 2.4
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -4542,19 +4550,19 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 6,
+    "ultimo_conteo": 14,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 8.0
+    "promedio": 9.2
    },
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 10,
+    "ultimo_conteo": 11,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 12.3
+    "promedio": 12.0
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -4604,7 +4612,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 0.7
+    "promedio": 0.8
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -4630,11 +4638,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 2,
+    "ultimo_conteo": 1,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 1.8
+    "promedio": 1.6
    },
    "instagram": {
     "revisado": "2026-12-11",
@@ -4654,7 +4662,7 @@
     "error": null,
     "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.4
+    "promedio": 0.3
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -4759,11 +4767,11 @@
    },
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 7,
+    "ultimo_conteo": 8,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 6.8
+    "promedio": 7.0
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -4858,11 +4866,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 73,
+    "ultimo_conteo": 113,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 95.8
+    "promedio": 99.2
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -4923,11 +4931,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 0,
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-19",
+    "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 0.3
+    "promedio": 0.4
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -4957,7 +4965,7 @@
     "error": null,
     "ultimo_dato": "2026-12-21",
     "caida": false,
-    "promedio": 0.4
+    "promedio": 0.3
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -5010,7 +5018,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.5
+    "promedio": 2.6
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -5106,7 +5114,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.7
+    "promedio": 2.8
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -5216,7 +5224,7 @@
     "error": null,
     "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.4
+    "promedio": 0.3
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -5242,11 +5250,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 1,
+    "ultimo_conteo": 2,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 0.4
+    "promedio": 0.7
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -5276,7 +5284,7 @@
     "error": null,
     "ultimo_dato": "2026-12-20",
     "caida": false,
-    "promedio": 1.1
+    "promedio": 0.9
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -5390,7 +5398,7 @@
     "ultimo_conteo": 1,
     "error": null,
     "caida": false,
-    "promedio": 0.4,
+    "promedio": 0.5,
     "ultimo_dato": "2026-12-22"
    },
    "youtube": {
@@ -5440,7 +5448,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 1.7
+    "promedio": 1.6
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -5466,11 +5474,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 1,
+    "ultimo_conteo": 2,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 0.6
+    "promedio": 0.9
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -5820,11 +5828,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 1,
+    "ultimo_conteo": 8,
     "error": null,
     "ultimo_dato": "2026-12-22",
-    "caida": true,
-    "promedio": 12.4
+    "caida": false,
+    "promedio": 11.5
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -5972,6 +5980,24 @@
     "error": null,
     "caida": false,
     "promedio": 0.0
+   },
+   "instagram": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 3,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 3,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 22,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2020-09-01"
+    },
+    "cuenta": "lasisapresdechile"
    }
   }
  },
@@ -6192,11 +6218,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 0,
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-20",
+    "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 3.0
+    "promedio": 2.6
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -6226,7 +6252,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.4
+    "promedio": 2.5
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -6282,11 +6308,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 4,
+    "ultimo_conteo": 3,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.6
+    "promedio": 2.7
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -6618,7 +6644,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 3.0
+    "promedio": 2.8
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -6725,11 +6751,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 1,
+    "ultimo_conteo": 3,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 1.2
+    "promedio": 1.6
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -6797,7 +6823,7 @@
     "error": null,
     "ultimo_dato": "2026-12-19",
     "caida": false,
-    "promedio": 0.4
+    "promedio": 0.3
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -6973,7 +6999,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 5.2
+    "promedio": 5.4
    }
   }
  },
@@ -7559,11 +7585,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 113,
+    "ultimo_conteo": 155,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 128.8
+    "promedio": 134.0
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -7589,11 +7615,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 5,
+    "ultimo_conteo": 7,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 5.6
+    "promedio": 5.9
    }
   }
  },
@@ -7633,7 +7659,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 17.5
+    "promedio": 17.4
    }
   }
  },
@@ -7642,11 +7668,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 76,
+    "ultimo_conteo": 73,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 71.0
+    "promedio": 71.4
    }
   }
  },
@@ -7666,11 +7692,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 6,
+    "ultimo_conteo": 8,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 5.2
+    "promedio": 5.8
    }
   }
  },
@@ -7679,11 +7705,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 1,
+    "ultimo_conteo": 2,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.6
+    "promedio": 2.5
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -7709,11 +7735,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 0,
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-13",
+    "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.2
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -7756,11 +7782,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 4,
+    "ultimo_conteo": 5,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 3.8
+    "promedio": 4.0
    }
   }
  },
@@ -7769,11 +7795,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 71,
+    "ultimo_conteo": 97,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 94.4
+    "promedio": 94.9
    }
   }
  },
@@ -7782,11 +7808,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 10,
+    "ultimo_conteo": 16,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 11.8
+    "promedio": 12.6
    }
   }
  },
@@ -7795,7 +7821,7 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 9,
+    "ultimo_conteo": 10,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
@@ -7808,11 +7834,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 9,
+    "ultimo_conteo": 13,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 9.3
+    "promedio": 10.0
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -7877,11 +7903,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 21,
+    "ultimo_conteo": 32,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 28.6
+    "promedio": 29.3
    }
   }
  },
@@ -7890,11 +7916,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 13,
+    "ultimo_conteo": 24,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 19.6
+    "promedio": 20.5
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -7920,11 +7946,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 2,
+    "ultimo_conteo": 4,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.6
+    "promedio": 2.9
    }
   }
  },
@@ -7933,11 +7959,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 53,
+    "ultimo_conteo": 66,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 75.2
+    "promedio": 73.4
    }
   }
  },
@@ -7950,7 +7976,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 14.4
+    "promedio": 13.9
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -7987,11 +8013,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 134,
+    "ultimo_conteo": 126,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 148.2
+    "promedio": 143.8
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -8017,11 +8043,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 29,
+    "ultimo_conteo": 33,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 30.8
+    "promedio": 31.2
    }
   }
  },
@@ -8030,11 +8056,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 59,
+    "ultimo_conteo": 35,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 59.0
+    "promedio": 54.2
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -8060,11 +8086,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 30,
+    "ultimo_conteo": 38,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 36.2
+    "promedio": 36.6
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -8090,11 +8116,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 32,
+    "ultimo_conteo": 21,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 33.6
+    "promedio": 31.1
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -8120,11 +8146,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 29,
+    "ultimo_conteo": 28,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 32.4
+    "promedio": 31.5
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -8150,11 +8176,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 43,
+    "ultimo_conteo": 53,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 45.1
+    "promedio": 46.7
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -8210,11 +8236,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 49,
+    "ultimo_conteo": 56,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 48.9
+    "promedio": 50.3
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -8240,11 +8266,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 53,
+    "ultimo_conteo": 65,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 57.6
+    "promedio": 59.1
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -8270,11 +8296,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 54,
+    "ultimo_conteo": 67,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 56.1
+    "promedio": 58.3
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -8300,11 +8326,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 17,
+    "ultimo_conteo": 19,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 18.7
+    "promedio": 18.8
    }
   }
  },
@@ -8317,7 +8343,7 @@
     "error": null,
     "ultimo_dato": "2026-12-20",
     "caida": false,
-    "promedio": 2.9
+    "promedio": 2.3
    }
   }
  },
@@ -8326,7 +8352,7 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 10,
+    "ultimo_conteo": 15,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
@@ -8339,7 +8365,7 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 31,
+    "ultimo_conteo": 30,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
@@ -8381,11 +8407,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 51,
+    "ultimo_conteo": 66,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 47.2
+    "promedio": 51.0
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -8422,11 +8448,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 131,
+    "ultimo_conteo": 115,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 112.1
+    "promedio": 112.7
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -8522,7 +8548,7 @@
     "error": null,
     "ultimo_dato": "2026-12-20",
     "caida": false,
-    "promedio": 0.6
+    "promedio": 0.5
    }
   }
  },
@@ -8548,7 +8574,7 @@
     "error": null,
     "ultimo_dato": "2026-12-21",
     "caida": false,
-    "promedio": 0.3
+    "promedio": 0.2
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -8578,7 +8604,7 @@
     "error": null,
     "ultimo_dato": "2026-12-19",
     "caida": false,
-    "promedio": 1.2
+    "promedio": 1.0
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -8604,11 +8630,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 0,
+    "ultimo_conteo": 1,
     "error": null,
     "caida": false,
-    "promedio": 0.3,
-    "ultimo_dato": "2026-12-20"
+    "promedio": 0.4,
+    "ultimo_dato": "2026-12-22"
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -8678,11 +8704,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 40,
+    "ultimo_conteo": 43,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 52.8
+    "promedio": 50.8
    }
   }
  },
@@ -8691,11 +8717,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 22,
+    "ultimo_conteo": 25,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 23.1
+    "promedio": 23.5
    }
   }
  },
@@ -8708,7 +8734,7 @@
     "error": null,
     "ultimo_dato": "2026-12-20",
     "caida": false,
-    "promedio": 0.7
+    "promedio": 0.6
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -8741,10 +8767,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 0,
+    "ultimo_conteo": 1,
     "error": null,
     "caida": false,
-    "promedio": 0.0
+    "promedio": 0.2,
+    "ultimo_dato": "2026-12-22"
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -9006,7 +9033,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 1.0
+    "promedio": 1.2
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -9093,7 +9120,7 @@
     "ultimo_conteo": 1,
     "error": null,
     "caida": false,
-    "promedio": 0.4,
+    "promedio": 0.5,
     "ultimo_dato": "2026-12-22"
    },
    "youtube": {
@@ -9147,11 +9174,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 9,
+    "ultimo_conteo": 13,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 18.9
+    "promedio": 17.7
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -9192,7 +9219,7 @@
     "error": null,
     "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.4
+    "promedio": 0.3
    }
   }
  },
@@ -9204,8 +9231,8 @@
     "ultimo_conteo": 1,
     "error": null,
     "ultimo_dato": "2026-12-22",
-    "caida": true,
-    "promedio": 4.4
+    "caida": false,
+    "promedio": 3.7
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -9296,7 +9323,7 @@
     "error": null,
     "ultimo_dato": "2026-12-19",
     "caida": false,
-    "promedio": 0.5
+    "promedio": 0.4
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -9337,7 +9364,7 @@
     "error": null,
     "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.3
+    "promedio": 0.2
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -9473,11 +9500,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 50,
+    "ultimo_conteo": 67,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 40.8
+    "promedio": 46.0
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -9503,11 +9530,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 11,
+    "ultimo_conteo": 16,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 13.2
+    "promedio": 13.8
    }
   }
  },
@@ -9516,11 +9543,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 9,
+    "ultimo_conteo": 20,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 10.8
+    "promedio": 12.6
    }
   }
  },
@@ -9656,18 +9683,18 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 11,
+    "ultimo_conteo": 12,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 13.2
+    "promedio": 13.0
    },
    "youtube": {
     "revisado": "2026-12-22",
     "ultimo_conteo": 1,
     "error": null,
     "caida": false,
-    "promedio": 0.6,
+    "promedio": 0.7,
     "ultimo_dato": "2026-12-22"
    },
    "instagram": {
@@ -9694,7 +9721,7 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 2,
+    "ultimo_conteo": 3,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
@@ -9732,11 +9759,11 @@
    },
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 7,
+    "ultimo_conteo": 8,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 6.5
+    "promedio": 6.8
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -9828,15 +9855,15 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 2,
+    "ultimo_conteo": 3,
     "error": null,
     "caida": false,
-    "promedio": 0.4,
+    "promedio": 0.9,
     "ultimo_dato": "2026-12-22"
    },
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 2,
+    "ultimo_conteo": 3,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
@@ -9895,11 +9922,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 3,
+    "ultimo_conteo": 2,
     "error": null,
     "ultimo_dato": "2026-12-22",
-    "caida": false,
-    "promedio": 6.7
+    "caida": true,
+    "promedio": 5.8
    }
   }
  },
@@ -9953,7 +9980,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 3.2
+    "promedio": 2.8
    }
   }
  },
@@ -9962,11 +9989,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 0,
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-19",
+    "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 0.2
+    "promedio": 0.4
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -9992,11 +10019,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 6,
+    "ultimo_conteo": 7,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 4.7
+    "promedio": 5.2
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -10004,7 +10031,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.6
+    "promedio": 2.9
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -10043,11 +10070,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 1,
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.7
+    "promedio": 2.2
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -10077,7 +10104,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 1.8
+    "promedio": 1.6
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -10133,11 +10160,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 8,
+    "ultimo_conteo": 11,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 6.6
+    "promedio": 7.5
    }
   }
  },
@@ -10167,7 +10194,7 @@
     "error": null,
     "ultimo_dato": "2026-12-21",
     "caida": false,
-    "promedio": 1.3
+    "promedio": 1.0
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -10304,7 +10331,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 10.5
+    "promedio": 9.6
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -10451,7 +10478,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 3.2
+    "promedio": 3.0
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -10477,11 +10504,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 4,
+    "ultimo_conteo": 7,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 3.0
+    "promedio": 3.8
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -10506,11 +10533,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 0,
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-21",
+    "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 0.4
+    "promedio": 1.1
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -10536,11 +10563,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 2,
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 1.0
+    "promedio": 0.8
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -10628,11 +10655,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 19,
+    "ultimo_conteo": 51,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 23.6
+    "promedio": 29.1
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -10657,7 +10684,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 13.3
+    "promedio": 13.6
    }
   }
  },
@@ -10670,7 +10697,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 3.3
+    "promedio": 3.2
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -10688,6 +10715,14 @@
      "mas_reciente": "2026-12-21",
      "mas_antigua": "2026-11-10"
     }
+   },
+   "youtube": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 3,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 3
    }
   }
  },
@@ -10696,11 +10731,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 1,
+    "ultimo_conteo": 2,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 1.5
+    "promedio": 1.6
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -10718,6 +10753,14 @@
      "mas_reciente": "2026-12-21",
      "mas_antigua": "2026-12-15"
     }
+   },
+   "youtube": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 15,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 15
    }
   }
  },
@@ -10726,11 +10769,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 1,
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 0.4
+    "promedio": 0.3
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -10768,7 +10811,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.4
+    "promedio": 2.1
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -10776,7 +10819,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.1
+    "promedio": 2.3
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -10929,7 +10972,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 1.4
+    "promedio": 1.5
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -10959,7 +11002,7 @@
     "error": null,
     "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.4
+    "promedio": 0.3
    }
   }
  },
@@ -11053,7 +11096,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 0.4
+    "promedio": 0.5
    }
   }
  },
@@ -11062,11 +11105,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 105,
+    "ultimo_conteo": 130,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 114.5
+    "promedio": 117.6
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -11155,7 +11198,7 @@
     "error": null,
     "ultimo_dato": "2026-12-19",
     "caida": false,
-    "promedio": 0.6
+    "promedio": 0.5
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -11192,7 +11235,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 9.3
+    "promedio": 9.4
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -11229,7 +11272,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 3.1
+    "promedio": 3.5
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -11291,11 +11334,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 75,
+    "ultimo_conteo": 86,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 91.3
+    "promedio": 90.2
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -11321,11 +11364,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 14,
+    "ultimo_conteo": 9,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 15.6
+    "promedio": 14.3
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -11391,7 +11434,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.0
+    "promedio": 2.2
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -11421,7 +11464,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.7
+    "promedio": 2.6
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -11489,7 +11532,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 8.9
+    "promedio": 8.7
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -11518,7 +11561,7 @@
     "ultimo_conteo": 1,
     "error": null,
     "caida": false,
-    "promedio": 0.4,
+    "promedio": 0.5,
     "ultimo_dato": "2026-12-22"
    },
    "youtube": {
@@ -11526,7 +11569,7 @@
     "ultimo_conteo": 2,
     "error": null,
     "caida": false,
-    "promedio": 1.5,
+    "promedio": 1.6,
     "ultimo_dato": "2026-12-22"
    },
    "instagram": {
@@ -11618,11 +11661,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 15,
+    "ultimo_conteo": 11,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 7.8
+    "promedio": 8.4
    }
   }
  },
@@ -11635,7 +11678,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 43.3
+    "promedio": 43.8
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -11661,11 +11704,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 53,
+    "ultimo_conteo": 73,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 58.6
+    "promedio": 61.5
    }
   }
  },
@@ -11674,11 +11717,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 8,
+    "ultimo_conteo": 12,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 7.2
+    "promedio": 8.2
    }
   }
  },
@@ -11700,10 +11743,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 0,
+    "ultimo_conteo": 10,
     "error": null,
     "caida": false,
-    "promedio": 0.0
+    "promedio": 2.0,
+    "ultimo_dato": "2026-12-22"
    }
   }
  },
@@ -11712,11 +11756,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 5,
+    "ultimo_conteo": 12,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 6.3
+    "promedio": 7.4
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -11742,11 +11786,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 0,
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-18",
+    "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 0.2
+    "promedio": 0.4
    }
   }
  },
@@ -11755,11 +11799,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 74,
+    "ultimo_conteo": 71,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 78.2
+    "promedio": 76.8
    }
   }
  },
@@ -11808,9 +11852,9 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 0,
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-20",
+    "ultimo_dato": "2026-12-22",
     "caida": false,
     "promedio": 0.9
    },
@@ -11875,11 +11919,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 1,
+    "ultimo_conteo": 2,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 0.7
+    "promedio": 1.0
    }
   }
  },
@@ -11984,7 +12028,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 6.4
+    "promedio": 6.5
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -12052,7 +12096,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 14.4
+    "promedio": 14.3
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -12082,7 +12126,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 1.4
+    "promedio": 1.3
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -12171,7 +12215,7 @@
     "error": null,
     "ultimo_dato": "2026-12-19",
     "caida": false,
-    "promedio": 0.5
+    "promedio": 0.4
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -12201,7 +12245,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.8
+    "promedio": 2.6
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -12398,10 +12442,11 @@
   "canales": {
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 0,
+    "ultimo_conteo": 11,
     "error": null,
     "caida": false,
-    "promedio": 0.0
+    "promedio": 2.2,
+    "ultimo_dato": "2026-12-22"
    }
   }
  },
@@ -12439,11 +12484,11 @@
   "canales": {
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 8,
+    "ultimo_conteo": 9,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 7.3
+    "promedio": 7.6
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -13573,7 +13618,7 @@
    },
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 1,
+    "ultimo_conteo": 2,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
@@ -13821,11 +13866,11 @@
    },
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 14,
+    "ultimo_conteo": 15,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 13.4
+    "promedio": 13.7
    }
   }
  },
@@ -14013,7 +14058,7 @@
     "error": null,
     "ultimo_dato": "2026-12-21",
     "caida": false,
-    "promedio": 1.0
+    "promedio": 0.8
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -14021,7 +14066,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 3.0
+    "promedio": 2.8
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -14047,11 +14092,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 10,
+    "ultimo_conteo": 11,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 10.6
+    "promedio": 10.7
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -14084,11 +14129,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 62,
+    "ultimo_conteo": 54,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 58.4
+    "promedio": 57.5
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -14096,7 +14141,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 11.8
+    "promedio": 11.6
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -14122,11 +14167,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 3,
+    "ultimo_conteo": 4,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 5.6
+    "promedio": 5.3
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -14155,7 +14200,7 @@
     "ultimo_conteo": 1,
     "error": null,
     "caida": false,
-    "promedio": 0.2,
+    "promedio": 0.4,
     "ultimo_dato": "2026-12-22"
    },
    "instagram": {
@@ -14219,11 +14264,11 @@
    },
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 12,
+    "ultimo_conteo": 14,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 12.0
+    "promedio": 12.4
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -14253,7 +14298,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 2.0
+    "promedio": 1.8
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -14358,7 +14403,7 @@
     "error": null,
     "ultimo_dato": "2026-12-18",
     "caida": false,
-    "promedio": 0.3
+    "promedio": 0.2
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -14384,11 +14429,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 15,
+    "ultimo_conteo": 13,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 12.3
+    "promedio": 12.4
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -14444,11 +14489,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 22,
+    "ultimo_conteo": 23,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 26.6
+    "promedio": 25.9
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -14474,11 +14519,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 17,
+    "ultimo_conteo": 19,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 24.8
+    "promedio": 23.6
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -14504,11 +14549,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 6,
+    "ultimo_conteo": 7,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 6.6
+    "promedio": 6.7
    }
   }
  },
@@ -14517,18 +14562,18 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 13,
+    "ultimo_conteo": 22,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 10.1
+    "promedio": 12.5
    },
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 9,
+    "ultimo_conteo": 10,
     "error": null,
     "caida": false,
-    "promedio": 3.6,
+    "promedio": 4.9,
     "ultimo_dato": "2026-12-22"
    },
    "instagram": {
@@ -14545,11 +14590,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 12,
+    "ultimo_conteo": 18,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 14.4
+    "promedio": 15.1
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -14557,7 +14602,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 1.4
+    "promedio": 1.3
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -14603,11 +14648,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 1,
+    "ultimo_conteo": 2,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 1.0
+    "promedio": 1.2
    }
   }
  },
@@ -14652,11 +14697,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 65,
+    "ultimo_conteo": 87,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 60.5
+    "promedio": 65.8
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -14707,14 +14752,14 @@
     "error": null,
     "ultimo_dato": "2026-12-17",
     "caida": false,
-    "promedio": 1.1
+    "promedio": 0.9
    },
    "youtube": {
     "revisado": "2026-12-22",
     "ultimo_conteo": 3,
     "error": null,
     "caida": false,
-    "promedio": 2.5,
+    "promedio": 2.6,
     "ultimo_dato": "2026-12-22"
    },
    "instagram": {
@@ -14754,11 +14799,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 6,
+    "ultimo_conteo": 7,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 6.0
+    "promedio": 6.2
    }
   }
  },
@@ -14767,11 +14812,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 70,
+    "ultimo_conteo": 73,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 97.7
+    "promedio": 92.8
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -14964,7 +15009,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 1.5
+    "promedio": 1.4
    },
    "instagram": {
     "revisado": "2026-12-20",
@@ -15018,7 +15063,7 @@
     "error": null,
     "ultimo_dato": "2026-12-20",
     "caida": false,
-    "promedio": 1.0
+    "promedio": 0.8
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -15105,7 +15150,7 @@
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
-    "promedio": 0.3,
+    "promedio": 0.2,
     "ultimo_dato": "2026-12-19"
    },
    "youtube": {
@@ -15212,11 +15257,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 14,
+    "ultimo_conteo": 18,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 17.4
+    "promedio": 17.5
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -15271,11 +15316,11 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 16,
+    "ultimo_conteo": 18,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 20.0
+    "promedio": 19.6
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -15324,7 +15369,7 @@
     "error": null,
     "ultimo_dato": "2026-12-20",
     "caida": false,
-    "promedio": 1.4
+    "promedio": 1.1
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -15361,7 +15406,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 1.5
+    "promedio": 1.4
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -15423,18 +15468,18 @@
   "canales": {
    "web": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 1,
+    "ultimo_conteo": 2,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 0.7
+    "promedio": 1.0
    },
    "youtube": {
     "revisado": "2026-12-22",
     "ultimo_conteo": 1,
     "error": null,
     "caida": false,
-    "promedio": 0.5,
+    "promedio": 0.6,
     "ultimo_dato": "2026-12-22"
    },
    "instagram": {
@@ -15536,7 +15581,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 6.5
+    "promedio": 5.8
    }
   }
  },
@@ -15575,11 +15620,11 @@
   "canales": {
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 14,
+    "ultimo_conteo": 15,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 13.9
+    "promedio": 14.1
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -15669,7 +15714,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 11.2
+    "promedio": 11.4
    },
    "instagram": {
     "revisado": "2026-12-22",
@@ -17385,11 +17430,11 @@
    },
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 11,
+    "ultimo_conteo": 12,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 10.6
+    "promedio": 10.9
    }
   }
  },
@@ -18218,11 +18263,11 @@
   "canales": {
    "youtube": {
     "revisado": "2026-12-22",
-    "ultimo_conteo": 13,
+    "ultimo_conteo": 14,
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 13.5
+    "promedio": 13.6
    },
    "instagram": {
     "revisado": "2026-12-17",
@@ -18426,7 +18471,7 @@
     "error": null,
     "ultimo_dato": "2026-12-20",
     "caida": false,
-    "promedio": 1.8
+    "promedio": 1.4
    },
    "youtube": {
     "revisado": "2026-12-22",
@@ -18434,7 +18479,7 @@
     "error": null,
     "ultimo_dato": "2026-12-22",
     "caida": false,
-    "promedio": 5.8
+    "promedio": 5.6
    },
    "instagram": {
     "revisado": "2026-12-21",
@@ -18487,6 +18532,14 @@
      "mas_reciente": "2026-12-21",
      "mas_antigua": "2026-12-11"
     }
+   },
+   "youtube": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 11,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 11
    }
   }
  },
@@ -18704,6 +18757,554 @@
      "mas_reciente": "2026-12-22",
      "mas_antigua": "2026-12-17"
     }
+   }
+  }
+ },
+ "Uno Punto Cinco": {
+  "nicho": "ambientalismo",
+  "canales": {
+   "web": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 0,
+    "error": null,
+    "caida": false,
+    "promedio": 0
+   },
+   "youtube": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 1,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 1
+   }
+  }
+ },
+ "Colegio de Kinesiólogos": {
+  "nicho": "salud",
+  "canales": {
+   "web": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 0,
+    "error": null,
+    "caida": false,
+    "promedio": 0
+   },
+   "instagram": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 2,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 23,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-18",
+     "mas_antigua": "2026-10-16"
+    },
+    "cuenta": "colkine"
+   }
+  }
+ },
+ "Colegio de Cirujanos Dentistas": {
+  "nicho": "salud",
+  "canales": {
+   "web": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 0,
+    "error": null,
+    "caida": false,
+    "promedio": 0
+   },
+   "instagram": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 6,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 6,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 19,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-19",
+     "mas_antigua": "2026-11-18"
+    },
+    "cuenta": "colegiodentistas"
+   }
+  }
+ },
+ "ONG Te Protejo": {
+  "nicho": "mascotas",
+  "canales": {
+   "web": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 0,
+    "error": null,
+    "caida": false,
+    "promedio": 0
+   },
+   "instagram": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 12,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 12,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 13,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-22",
+     "mas_antigua": "2026-12-03"
+    },
+    "cuenta": "teprotejo"
+   }
+  }
+ },
+ "Interpatagonia Noticias": {
+  "nicho": "regiones",
+  "canales": {
+   "web": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 19,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 19
+   }
+  }
+ },
+ "Radio Ventisqueros": {
+  "nicho": "regiones",
+  "canales": {
+   "web": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 0,
+    "error": null,
+    "caida": false,
+    "promedio": 0
+   }
+  }
+ },
+ "Fütawillimapu": {
+  "nicho": "pueblos",
+  "canales": {
+   "web": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 0,
+    "error": null,
+    "caida": false,
+    "promedio": 0
+   }
+  }
+ },
+ "Portaluz": {
+  "nicho": "fe",
+  "canales": {
+   "web": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 4,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 4
+   }
+  }
+ },
+ "Revista Átomo (FPP)": {
+  "nicho": "derecha",
+  "canales": {
+   "web": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 0,
+    "error": null,
+    "caida": false,
+    "promedio": 0
+   }
+  }
+ },
+ "La Izquierda Diario Chile": {
+  "nicho": "izquierda",
+  "canales": {
+   "web": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 49,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 49
+   }
+  }
+ },
+ "Fútbol y Parrilla": {
+  "nicho": "futbol",
+  "canales": {
+   "youtube": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 6,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 6
+   }
+  }
+ },
+ "Somos Chile (hinchas de Colo-Colo)": {
+  "nicho": "futbol",
+  "canales": {
+   "youtube": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 8,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 8
+   }
+  }
+ },
+ "Golazo FM": {
+  "nicho": "futbol",
+  "canales": {
+   "youtube": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 6,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 6
+   }
+  }
+ },
+ "BlueManiatics (hinchas de la U)": {
+  "nicho": "futbol",
+  "canales": {
+   "youtube": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 14,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 14
+   }
+  }
+ },
+ "Camino Financiero": {
+  "nicho": "finanzas",
+  "canales": {
+   "youtube": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 5,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 5
+   },
+   "instagram": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 8,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 8,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 17,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-21",
+     "mas_antigua": "2026-11-27"
+    },
+    "cuenta": "camino.financiero"
+   }
+  }
+ },
+ "Unión Cristiana (iglesia evangélica)": {
+  "nicho": "fe",
+  "canales": {
+   "youtube": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 0,
+    "error": null,
+    "caida": false,
+    "promedio": 0
+   }
+  }
+ },
+ "Viva Chile! (canal)": {
+  "nicho": "derecha",
+  "canales": {
+   "youtube": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 8,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 8
+   }
+  }
+ },
+ "Seba Left (Sebastián Izquierdo)": {
+  "nicho": "derecha",
+  "canales": {
+   "youtube": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 2
+   }
+  }
+ },
+ "Matías Walker": {
+  "nicho": "derecha",
+  "canales": {
+   "youtube": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 5,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 5
+   }
+  }
+ },
+ "La Arenga del Abuelo": {
+  "nicho": "futbol",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 25,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 25,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 0,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-22",
+     "mas_antigua": "2026-12-19"
+    },
+    "cuenta": "arengadelabuelo"
+   }
+  }
+ },
+ "Con Peras y Finanzas": {
+  "nicho": "finanzas",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 11,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 11,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 14,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-21",
+     "mas_antigua": "2026-12-01"
+    },
+    "cuenta": "perasyfinanzas"
+   }
+  }
+ },
+ "Javiera Quiroga": {
+  "nicho": "finanzas",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 10,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 10,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 15,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-22",
+     "mas_antigua": "2026-11-30"
+    },
+    "cuenta": "javieraquiroga"
+   }
+  }
+ },
+ "Con Mis Hijos No Te Metas": {
+  "nicho": "hogar",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 5,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 5,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 20,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-21",
+     "mas_antigua": "2026-11-12"
+    },
+    "cuenta": "conmishijosnocl"
+   }
+  }
+ },
+ "Fundación Sobrevivientes (megaincendio Viña del Mar)": {
+  "nicho": "hogar",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 6,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 6,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 19,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-22",
+     "mas_antigua": "2026-11-10"
+    },
+    "cuenta": "f.sobrevivientes"
+   }
+  }
+ },
+ "Enrique Paris (Dr.)": {
+  "nicho": "salud",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 2,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 2,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 23,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-21",
+     "mas_antigua": "2026-07-04"
+    },
+    "cuenta": "drenriqueparism"
+   }
+  }
+ },
+ "Catalina Fullerton (Dra.)": {
+  "nicho": "salud",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 6,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 6,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 18,
+     "sin_texto": 1,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-20",
+     "mas_antigua": "2026-10-28"
+    },
+    "cuenta": "dra.fullerton"
+   }
+  }
+ },
+ "Observatorio del Cáncer": {
+  "nicho": "salud",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 3,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 3,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 22,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-22",
+     "mas_antigua": "2026-10-28"
+    },
+    "cuenta": "observatoriodelcancer"
+   }
+  }
+ },
+ "Confederación Fenats Nacional": {
+  "nicho": "salud",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 6,
+    "error": null,
+    "ultimo_dato": "2026-12-22",
+    "caida": false,
+    "promedio": 6,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 19,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-21",
+     "mas_antigua": "2026-11-26"
+    },
+    "cuenta": "confederacionfenatsnacional"
+   }
+  }
+ },
+ "Juventud Evópoli RM": {
+  "nicho": "jovenes",
+  "canales": {
+   "instagram": {
+    "revisado": "2026-12-22",
+    "ultimo_conteo": 0,
+    "error": null,
+    "caida": false,
+    "promedio": 0,
+    "diagnostico": {
+     "entregadas": 25,
+     "viejas": 25,
+     "sin_texto": 0,
+     "sin_media": false,
+     "limite": "2026-12-12",
+     "mas_reciente": "2026-12-02",
+     "mas_antigua": "2026-10-26"
+    },
+    "cuenta": "juventudevopolirm"
    }
   }
  }

@@ -1,13 +1,7 @@
 {
  "fecha": "2026-12-22",
- "titulares": 1464,
+ "titulares": 2218,
  "fuentes_sin_datos": [
-  {
-   "fuente": "WWF Chile",
-   "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
   {
    "fuente": "Chile Desarrollo Sustentable",
    "nicho": "ambientalismo",
@@ -17,12 +11,6 @@
   {
    "fuente": "Sifup (Sindicato de Futbolistas Profesionales)",
    "nicho": "futbol",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "El Mostrador Mercados",
-   "nicho": "finanzas",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -39,12 +27,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Fenpruss",
-   "nicho": "salud",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "CIPS UDD (Centro de Investigación en Políticas Sociales)",
    "nicho": "salud",
    "canal": "web",
@@ -53,12 +35,6 @@
   {
    "fuente": "La Rata",
    "nicho": "jovenes",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "UCV TV",
-   "nicho": "regiones",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -75,7 +51,19 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Radio María Chile",
+   "nicho": "fe",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Opus Dei Chile",
+   "nicho": "fe",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Diócesis de Linares",
    "nicho": "fe",
    "canal": "web",
    "motivo": "sin titulares"
@@ -83,12 +71,6 @@
   {
    "fuente": "Pivotes",
    "nicho": "derecha",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Movilh",
-   "nicho": "izquierda",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -106,23 +88,26 @@
   }
  ],
  "caidas_bruscas": [
-  "Colegio Médico",
-  "Ladera Sur",
-  "TV+",
-  "TVU Concepción",
-  "TrendTIC"
+  "Fundación Nodo XXI",
+  "Irací Hassler",
+  "Obispado de Iquique",
+  "Obispado de Punta Arenas",
+  "Radio Universidad de Chile",
+  "Salesianos Chile",
+  "Tu Deporte Radio (TDR Conce)"
  ],
  "google": {
-  "consultadas": 322,
+  "consultadas": 316,
   "fallidas": 0,
   "caido": false
  },
  "instagram": {
-  "publicaciones": 689,
+  "publicaciones": 103,
   "cuentas_con_error": 0,
-  "consultas": 80,
-  "pendientes": 404,
-  "en_pausa": 15,
-  "parada": "presupuesto de 80 consultas"
+  "consultas": 15,
+  "pendientes": 489,
+  "en_pausa": 2,
+  "parada": "Meta informa 85% del tope usado",
+  "al_dia": 0
  }
 }

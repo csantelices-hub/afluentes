@@ -441,10 +441,10 @@
   "por": "ia"
  },
  "prob-e3ba0740cb1c": {
-  "nombre": "Investigación al exministro Poduje por reconstrucción",
+  "nombre": "Allanamientos por investigación a Poduje",
   "busqueda": "Poduje",
   "marco": "responsabilidad",
-  "resumen": "La PDI y la Fiscalía allanaron dependencias del Minvu, el Serviu y la Seremi de Vivienda en Valparaíso, en una investigación que involucra al exministro Iván Poduje por presunto fraude al Fisco en la reconstrucción de El Olivar, y se incautó su celular.",
+  "resumen": "La PDI y la Fiscalía allanaron dependencias del Minvu, Serviu y Seremi de Vivienda en Valparaíso y el celular del exministro Iván Poduje fue incautado en una investigación por presunto fraude al Fisco.",
   "por": "ia"
  },
  "anim-a0f288cac52d": {
@@ -476,10 +476,10 @@
   "por": "ia"
  },
  "prob-2f0ec896d9f4": {
-  "nombre": "Corte anula juicio del caso SQM",
+  "nombre": "Anulación del juicio del caso SQM",
   "busqueda": "caso SQM",
   "marco": "responsabilidad",
-  "resumen": "La Corte de Apelaciones de Santiago anuló el juicio que absolvió a Pablo Longueira, Marco Enríquez-Ominami y otros acusados en el caso SQM, y ordenó repetirlo.",
+  "resumen": "La Corte de Apelaciones de Santiago anuló la sentencia que absolvió a Pablo Longueira, Marco Enríquez-Ominami y otros acusados en el caso SQM, y ordenó repetir el juicio.",
   "por": "ia"
  },
  "medi-d343ccdf2a80": {
@@ -553,10 +553,10 @@
   "por": "ia"
  },
  "trab-ccfb421cc90e": {
-  "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
-  "busqueda": "Tomás Rau",
-  "marco": "economia",
-  "resumen": "El ministro del Trabajo, Tomás Rau, renunció a su cargo en medio de la crisis de desempleo y las diferencias con la política económica del Gobierno, y el Presidente José Antonio Kast aceptó la salida.",
+  "nombre": "Renuncia de Tomás Rau y nuevo ministro del Trabajo",
+  "busqueda": "Diego Schalper",
+  "marco": "responsabilidad",
+  "resumen": "Tomás Rau renunció al Ministerio del Trabajo en medio de la crisis de desempleo, y el Presidente Kast designó a Diego Schalper como su reemplazo.",
   "por": "ia"
  },
  "medi-3b5746705140": {
@@ -661,7 +661,7 @@
   "nombre": "Cuarto cambio de gabinete de Kast",
   "busqueda": "cambio gabinete",
   "marco": "conflicto",
-  "resumen": "El Presidente José Antonio Kast realizó su cuarto cambio de gabinete en nueve meses de gobierno, con ajustes en los ministerios de Trabajo, Economía y Energía.",
+  "resumen": "El presidente José Antonio Kast realizó su cuarto cambio de gabinete en nueve meses de gobierno, con modificaciones en varios ministerios.",
   "por": "ia"
  },
  "medi-31002bf15cf0": {
@@ -696,14 +696,14 @@
   "nombre": "Centenario de la coronación de la Virgen del Carmen",
   "busqueda": "Virgen del Carmen",
   "marco": "identidad",
-  "resumen": "Chile conmemora los 100 años de la coronación de la Virgen del Carmen como Reina y Patrona del país con misas, celebraciones y el lanzamiento de una ruta patrimonial con 100 hitos en distintas regiones.",
+  "resumen": "Chile conmemora cien años de la coronación de la Virgen del Carmen como Reina y Madre de Chile, con actos religiosos y el lanzamiento de una ruta patrimonial en distintas regiones.",
   "por": "ia"
  },
  "segu-baef6f3b5953": {
   "nombre": "Detención de Angélica Sepúlveda en calabozo",
   "busqueda": "Angélica Sepúlveda",
   "marco": "humano",
-  "resumen": "Angélica Sepúlveda relata su detención por Carabineros y su paso por un calabozo tras un altercado con una mujer venezolana que llamó a la policía.",
+  "resumen": "Angélica Sepúlveda relata su detención por Carabineros y su paso por un calabozo, tras una riña con una mujer venezolana que llamó a la policía.",
   "por": "ia"
  },
  "trab-df2616e62893": {
@@ -759,7 +759,7 @@
   "nombre": "Veto de Trump a archivos Epstein",
   "busqueda": "archivos Epstein",
   "marco": "conflicto",
-  "resumen": "Trump vetó una ley para divulgar más archivos del caso Jeffrey Epstein, y el Congreso de Estados Unidos anuló ese veto, mientras Melania Trump negó vínculos comprometedores en los documentos.",
+  "resumen": "La Cámara de Representantes de EEUU anuló el veto de Trump a la publicación de más archivos del caso Jeffrey Epstein, en medio de disputa política.",
   "por": "ia"
  },
  "gobi-1975596d4728": {
@@ -851,6 +851,62 @@
   "busqueda": "Guillermo Ramírez",
   "marco": "conflicto",
   "resumen": "El Presidente José Antonio Kast realizó un cambio de gabinete e incorporó a Guillermo Ramírez como ministro de Energía, en un proceso que también involucró a Diego Schalper.",
+  "por": "ia"
+ },
+ "medi-d2cf8e73ec5b": {
+  "nombre": "Contaminación del río Mapocho por Los Bronces",
+  "busqueda": "Mapocho",
+  "marco": "responsabilidad",
+  "resumen": "La contaminación del río Mapocho tras derrames en la faena Los Bronces de Anglo American, con investigaciones, acciones judiciales y el Comité de Emergencia Ambiental.",
+  "por": "ia"
+ },
+ "medi-9a2738577198": {
+  "nombre": "Descargas de Los Bronces al estero San Francisco",
+  "busqueda": "Los Bronces",
+  "marco": "responsabilidad",
+  "resumen": "Nuevas descargas de la minera Los Bronces, de Anglo American, al estero San Francisco, afluente del Mapocho, han generado cargos de la SMA, querellas y pedidos de paralización de faenas.",
+  "por": "ia"
+ },
+ "gobi-3203bcf641b3": {
+  "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
+  "busqueda": "Tomás Rau",
+  "marco": "conflicto",
+  "resumen": "El ministro Tomás Rau dejó el Ministerio del Trabajo por diferencias de criterio con Hacienda sobre prioridades económicas y presupuestarias, en medio de un nuevo cambio de gabinete del gobierno de Kast.",
+  "por": "ia"
+ },
+ "econ-cf98929c6c46": {
+  "nombre": "Bono extraordinario de apoyo a la niñez",
+  "busqueda": "Bono niñez",
+  "marco": "economia",
+  "resumen": "El Gobierno del Presidente Kast anunció un bono extraordinario de apoyo a la niñez de hasta $100 mil por hijo, con requisitos y forma de pago en discusión.",
+  "por": "ia"
+ },
+ "gobi-2675fc5ca81f": {
+  "nombre": "Cambio de gabinete: Diego Schalper reemplaza a Tomás Rau",
+  "busqueda": "Schalper Rau",
+  "marco": "conflicto",
+  "resumen": "El presidente José Antonio Kast aceptó la renuncia de Tomás Rau como ministro del Trabajo y Previsión Social, y Diego Schalper asumió el cargo en el marco de un cambio de gabinete.",
+  "por": "ia"
+ },
+ "ener-01d825a055c2": {
+  "nombre": "Crisis ambiental de Anglo American en Los Bronces",
+  "busqueda": "Anglo American",
+  "marco": "responsabilidad",
+  "resumen": "El CEO de Anglo American llega a Chile y se disculpa tras la emergencia por descargas en Los Bronces, mientras el Gobierno y autoridades exigen explicaciones e investigaciones.",
+  "por": "ia"
+ },
+ "trab-c2be0b0c2c53": {
+  "nombre": "Rechazo del Senado al IFE para cesantes",
+  "busqueda": "IFE cesantes",
+  "marco": "conflicto",
+  "resumen": "El Senado rechazó o declaró inadmisible la propuesta de IFE para cesantes aprobada por la Cámara de Diputados, en medio de críticas cruzadas entre el Gobierno y la oposición.",
+  "por": "ia"
+ },
+ "trab-da2d31bc5402": {
+  "nombre": "Ministro Schalper y revisión de la Ley de 40 Horas",
+  "busqueda": "Ley 40 horas",
+  "marco": "conflicto",
+  "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas y luego aclaró que se mantendrá el cronograma de reducción de la jornada, generando reacciones de distintos sectores.",
   "por": "ia"
  }
 }

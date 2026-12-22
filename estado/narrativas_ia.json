@@ -1,0 +1,226 @@
+{
+ "fecha": "2026-12-22",
+ "candidatas": 20,
+ "detalle": [
+  {
+   "id": "medi-d2cf8e73ec5b",
+   "tema": "medio_ambiente",
+   "nombre": "Contaminación del río Mapocho por Los Bronces",
+   "fuentes": [
+    80,
+    59
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "medi-9a2738577198",
+   "tema": "medio_ambiente",
+   "nombre": "Descargas de Los Bronces al estero San Francisco",
+   "fuentes": [
+    78,
+    49
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "depo-201ad9327892",
+   "tema": "deporte_espectaculos",
+   "nombre": "Titulares navideños sin tema común",
+   "fuentes": [
+    68,
+    0
+   ],
+   "queda": false,
+   "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "medi-398fdb3c9752",
+   "tema": "medio_ambiente",
+   "nombre": "Polémica por campaña de CONAF con IA",
+   "fuentes": [
+    46,
+    23
+   ],
+   "queda": false,
+   "motivo": "mezcla (48 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "gobi-1cdac8cd8a08",
+   "tema": "gobierno_politica",
+   "nombre": "Cuarto cambio de gabinete de Kast",
+   "fuentes": [
+    43,
+    41
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "trab-ccfb421cc90e",
+   "tema": "trabajo_pensiones",
+   "nombre": "Renuncia de Tomás Rau y nuevo ministro del Trabajo",
+   "fuentes": [
+    36,
+    34
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "gobi-3203bcf641b3",
+   "tema": "gobierno_politica",
+   "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
+   "fuentes": [
+    32,
+    31
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "econ-cf98929c6c46",
+   "tema": "economia",
+   "nombre": "Bono extraordinario de apoyo a la niñez",
+   "fuentes": [
+    31,
+    25
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "econ-d147c08aff7a",
+   "tema": "economia",
+   "nombre": "",
+   "fuentes": [
+    31,
+    31
+   ],
+   "queda": false,
+   "motivo": "la IA no le pudo poner nombre"
+  },
+  {
+   "id": "gobi-2675fc5ca81f",
+   "tema": "gobierno_politica",
+   "nombre": "Cambio de gabinete: Diego Schalper reemplaza a Tomás Rau",
+   "fuentes": [
+    30,
+    29
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "prob-e3ba0740cb1c",
+   "tema": "probidad_justicia",
+   "nombre": "Allanamientos por investigación a Poduje",
+   "fuentes": [
+    29,
+    24
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "ener-01d825a055c2",
+   "tema": "energia_mineria",
+   "nombre": "Crisis ambiental de Anglo American en Los Bronces",
+   "fuentes": [
+    28,
+    19
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "econ-08b4f6a7fdac",
+   "tema": "economia",
+   "nombre": "Nominación de Fontaine al Banco Central",
+   "fuentes": [
+    28,
+    17
+   ],
+   "queda": false,
+   "motivo": "mezcla (52 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "trab-c2be0b0c2c53",
+   "tema": "trabajo_pensiones",
+   "nombre": "Rechazo del Senado al IFE para cesantes",
+   "fuentes": [
+    28,
+    25
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "segu-37ff16afe68c",
+   "tema": "seguridad",
+   "nombre": "",
+   "fuentes": [
+    26,
+    26
+   ],
+   "queda": false,
+   "motivo": "la IA no le pudo poner nombre"
+  },
+  {
+   "id": "trab-da2d31bc5402",
+   "tema": "trabajo_pensiones",
+   "nombre": "Ministro Schalper y revisión de la Ley de 40 Horas",
+   "fuentes": [
+    25,
+    24
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "prob-2f0ec896d9f4",
+   "tema": "probidad_justicia",
+   "nombre": "Anulación del juicio del caso SQM",
+   "fuentes": [
+    24,
+    24
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "reli-2836e4c8a6c3",
+   "tema": "religion",
+   "nombre": "Centenario de la coronación de la Virgen del Carmen",
+   "fuentes": [
+    23,
+    23
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "segu-baef6f3b5953",
+   "tema": "seguridad",
+   "nombre": "Detención de Angélica Sepúlveda en calabozo",
+   "fuentes": [
+    19,
+    19
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "inte-c0f9326472f2",
+   "tema": "internacional",
+   "nombre": "Veto de Trump a archivos Epstein",
+   "fuentes": [
+    19,
+    18
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  }
+ ]
+}
