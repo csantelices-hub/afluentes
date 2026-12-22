@@ -4,13 +4,13 @@ comprueba que hayan publicado en los últimos `dias`.
 Entrada: un JSON con una lista de fuentes:
     {"id": "...", "nicho": "...", "nombre": "...",
      "dominio": "...", "instagram": "...", "youtube": "...",   # candidatos conocidos (opcionales)
-     "buscar_web": true, "buscar_ig": true, "buscar_yt": true} # qué buscar si falta o falla
+     "buscar_web": true, "buscar_ig": true}                    # qué buscar si falta o falla
 
 Cómo busca:
 - Wikidata: sitio oficial (P856), Instagram (P2003) y canal de YouTube (P2397), si la
   entidad es de Chile.
 - Buscadores (DuckDuckGo, y Bing si DuckDuckGo bloquea): el primer sitio que no sea red
-  social, cuentas de instagram.com y, con buscar_yt, canales de youtube.com.
+  social, y cuentas de instagram.com.
 - El propio sitio: sus enlaces a Instagram y YouTube, y su feed RSS.
 
 Cómo verifica:
@@ -52,7 +52,7 @@ _busq_lock = threading.Lock()
 _busq_ultimo = [0.0]
 _gn_lock = threading.Lock()
 _ig_lock = threading.Lock()
-IG_PAUSA = 35  # segundos entre llamadas: el tope real de esta cuenta es más bajo que el documentado
+IG_PAUSA = 19  # segundos entre llamadas: la API permite unas 200 por hora
 _estado = {"ig_limite": False, "ig_llamadas": 0}
 SES = requests.Session()
 SES.headers.update(CABECERAS | {"Accept-Language": "es-CL,es;q=0.9"})
@@ -311,7 +311,7 @@ def revisar_ig(handle: str) -> dict:
         try:
             g = Graph()
             d = g.get(g.yo, fields=f"business_discovery.username({handle}){{username,name,followers_count,media_count,"
-                                   f"media.limit(5){{timestamp}}}}")["business_discovery"]
+                                   f"media.limit(25){{timestamp}}}}")["business_discovery"]
         except Exception as exc:
             msg = limpiar(exc)
             if re.match(r"(4|17|32|613|80002):", msg) or "limit" in msg.lower():
@@ -319,7 +319,7 @@ def revisar_ig(handle: str) -> dict:
                 time.sleep(1200)
                 try:
                     d = g.get(g.yo, fields=f"business_discovery.username({handle}){{username,name,followers_count,media_count,"
-                                           f"media.limit(5){{timestamp}}}}")["business_discovery"]
+                                           f"media.limit(25){{timestamp}}}}")["business_discovery"]
                 except Exception as exc2:
                     msg = limpiar(exc2)
                     if re.match(r"(4|17|32|613|80002):", msg):
@@ -329,7 +329,14 @@ def revisar_ig(handle: str) -> dict:
                 return {"handle": handle, "error": msg[:100]}
     fechas = [m["timestamp"][:10] for m in (d.get("media") or {}).get("data", [])]
     return {"handle": d.get("username", handle), "nombre": d.get("name", ""), "seguidores": d.get("followers_count"),
-            "publicaciones": d.get("media_count"), "ultima": max(fechas, default=None)}
+            "publicaciones": d.get("media_count"), "ultima": max(fechas, default=None), "ultimos_30": _recientes(fechas)}
+
+
+def _recientes(fechas: list, dias: int = 30) -> int:
+    """Cuántas publicaciones hubo en los últimos `dias` (de las que entrega la API o el feed: hasta 25 o 15).
+    Sirve para preferir fuentes que publican seguido, no solo que publicaron alguna vez hace poco."""
+    desde = (hoy() - dt.timedelta(days=dias)).isoformat()
+    return sum(1 for f in fechas if f and f >= desde)
 
 
 def revisar_yt(ref: str) -> dict:
@@ -347,7 +354,8 @@ def revisar_yt(ref: str) -> dict:
             cid = m.group(1)
         feed = _feed(URL_YT.format(cid=cid))
         fechas = [_fecha(e) for e in feed.entries]
-        return {"ref": ref, "cid": cid, "titulo": feed.feed.get("title", ""), "ultima": max(fechas, default=None)}
+        return {"ref": ref, "cid": cid, "titulo": feed.feed.get("title", ""), "ultima": max(fechas, default=None),
+                "ultimos_30": _recientes(fechas)}
     except Exception as exc:
         return {"ref": ref, "error": type(exc).__name__}
 
@@ -465,25 +473,6 @@ def procesar(item: dict, dias: int) -> dict:
         if not r.get("error"):
             out["youtube"] = r
             break
-    # Sin canal conocido: buscar «nombre youtube» en los buscadores y probar los canales que aparezcan.
-    # Solo se acepta un canal cuyo título se parezca al nombre buscado.
-    if not out.get("youtube") and item.get("buscar_yt"):
-        probados_yt = set(yts)
-        for u in buscar(f"{nombre} youtube")[:12]:
-            m = re.search(r"youtube\.com/(@[\w.-]{2,40}|channel/UC[\w-]{22}|c/[\w.-]+|user/[\w.-]+)", u)
-            if not m or m.group(1) in probados_yt:
-                continue
-            probados_yt.add(m.group(1))
-            r = revisar_yt(m.group(1))
-            if not r.get("error"):
-                r["parecido"] = parecido(nombre, r.get("titulo", ""), m.group(1).lstrip("@"))
-                r["origen"] = "buscador"
-                if r["parecido"] >= 0.5:
-                    out["youtube"] = r
-                    break
-                out.setdefault("yt_descartados", []).append(r)
-            if len(probados_yt) >= len(yts) + 4:
-                break
 
     ultimas = [c.get("ultima") for c in (out.get("web"), out.get("instagram"), out.get("youtube")) if c and c.get("ultima")]
     out["ultima"] = max(ultimas, default=None)
