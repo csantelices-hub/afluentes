@@ -112,3 +112,15 @@ def test_instagram_revisa_menos_las_cuentas_inactivas():
     assert not toca_revisar(muerta, "c", hoy) and toca_revisar(muerta, "c", dt.date(2026, 12, 25))
     assert toca_revisar(muerta, "c_nueva", hoy)  # cambió la cuenta: se revisa ya
     assert toca_revisar({}, "x", hoy)            # nunca revisada
+
+
+def test_vias_que_no_sirven_se_prueban_una_vez_por_semana(monkeypatch):
+    import datetime as dt
+    from afluentes import recolectar_medios as rm
+    hoy = dt.date(2026, 12, 23)
+    monkeypatch.setattr(rm, "hoy", lambda: hoy)
+    assert rm._toca({}, "rss_fallas", 3, "rss_probado")
+    assert rm._toca({"rss_fallas": 2, "rss_probado": "2026-12-22"}, "rss_fallas", 3, "rss_probado")
+    assert not rm._toca({"rss_fallas": 3, "rss_probado": "2026-12-22"}, "rss_fallas", 3, "rss_probado")
+    assert rm._toca({"rss_fallas": 9, "rss_probado": "2026-12-16"}, "rss_fallas", 3, "rss_probado")  # una vez por semana
+    assert not rm._toca({"google_vacio": 14, "google_probado": "2026-12-20"}, "google_vacio", 14, "google_probado")

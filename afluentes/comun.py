@@ -87,20 +87,25 @@ def escribir_json(ruta: Path, datos) -> None:
 _hilo = threading.local()
 
 
-def sesion() -> requests.Session:
+def sesion(rapida: bool = False) -> requests.Session:
     """Una sesión HTTP por hilo, con conexiones reutilizadas y reintentos ante fallas pasajeras
     (cortes de conexión y errores 500/502/503/504). Los 429 (demasiadas consultas) no se reintentan
-    aquí: cada recolector decide cuánto esperar."""
-    s = getattr(_hilo, "s", None)
+    aquí: cada recolector decide cuánto esperar. `rapida`: un solo reintento, para los feeds de sitios
+    chicos (si no responden, se lee lo suyo por Google Noticias: no vale la pena esperarlos)."""
+    clave = "r" if rapida else "s"
+    s = getattr(_hilo, clave, None)
     if s is None:
         s = requests.Session()
-        reintentos = Retry(total=3, connect=3, read=2, status=2, backoff_factor=1.5,
-                           status_forcelist=(500, 502, 503, 504), allowed_methods=("GET", "HEAD"),
-                           respect_retry_after_header=True, raise_on_status=False)
+        reintentos = (Retry(total=1, connect=1, read=1, status=1, backoff_factor=1,
+                            status_forcelist=(500, 502, 503, 504), allowed_methods=("GET", "HEAD"),
+                            raise_on_status=False) if rapida else
+                      Retry(total=3, connect=3, read=2, status=2, backoff_factor=1.5,
+                            status_forcelist=(500, 502, 503, 504), allowed_methods=("GET", "HEAD"),
+                            respect_retry_after_header=True, raise_on_status=False))
         adaptador = HTTPAdapter(max_retries=reintentos, pool_connections=16, pool_maxsize=16)
         s.mount("https://", adaptador)
         s.mount("http://", adaptador)
-        _hilo.s = s
+        setattr(_hilo, clave, s)
     return s
 
 

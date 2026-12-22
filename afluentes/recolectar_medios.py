@@ -59,10 +59,11 @@ class Limitado(Exception):
     """El servidor respondió 429 (demasiadas consultas) incluso después de esperar."""
 
 
-def _feed(url: str, esperas_429: int = 0) -> feedparser.FeedParserDict:
-    """Descarga y lee un feed. Con esperas_429 > 0, ante un 429 espera y reintenta esas veces."""
+def _feed(url: str, esperas_429: int = 0, rapido: bool = False) -> feedparser.FeedParserDict:
+    """Descarga y lee un feed. Con esperas_429 > 0, ante un 429 espera y reintenta esas veces. `rapido`: espera
+    10 s en vez de 30 y reintenta una vez en vez de tres (para los RSS propios de las fuentes)."""
     for intento in range(esperas_429 + 1):
-        r = sesion().get(url, headers=CABECERAS, timeout=30)
+        r = sesion(rapido).get(url, headers=CABECERAS, timeout=10 if rapido else 30)
         if r.status_code != 429:
             r.raise_for_status()
             return feedparser.parse(r.content)
@@ -153,7 +154,7 @@ def rss_propio(url: str, dias: int = 7) -> list[dict]:
     if "/wp-json/" in url:
         return wordpress(url, limite)
     return [{"titulo": e.get("title", "").strip(), "enlace": e.get("link", ""), "fecha": _fecha(e)}
-            for e in _feed(url).entries if e.get("title") and _fecha(e) >= limite]
+            for e in _feed(url, rapido=True).entries if e.get("title") and _fecha(e) >= limite]
 
 
 def wordpress(url: str, limite: str, paginas: int = 5) -> list[dict]:
@@ -333,24 +334,53 @@ def _en_paralelo(fn, tareas: list, hilos: int | None = None) -> list:
         return list(ex.map(uno, tareas))
 
 
+INTENTOS = DATOS / "estado" / "web_intentos.json"
+RSS_FALLAS_PARA_SALTAR = 3   # días seguidos con el RSS fallando: desde ahí se va directo a Google Noticias
+GOOGLE_VACIO_PARA_SALTAR = 14  # días seguidos sin nada en Google Noticias: desde ahí se le consulta una vez por semana
+REPROBAR_DIAS = 7
+
+
+def _toca(registro: dict, fallas: str, umbral: int, probado: str) -> bool:
+    """Si hoy se consulta esta vía: siempre, salvo que lleve `umbral` días seguidos sin servir; entonces, una vez por
+    semana (para darse cuenta si vuelve a funcionar)."""
+    if registro.get(fallas, 0) < umbral:
+        return True
+    ultimo = registro.get(probado)
+    return not ultimo or ultimo <= (hoy() - dt.timedelta(days=REPROBAR_DIAS)).isoformat()
+
+
 def recolectar(dias: int = 2) -> dict:
     cfg = ajustes()
     salud = leer_json(SALUD, {})
+    # Qué vías no están sirviendo (RSS que no responde, Google que nunca trae nada): ver _toca.
+    intentos = leer_json(INTENTOS, {})
     todo, caidas = [], []
     fuentes = list(todas_las_fuentes())
     t0 = time.time()
 
-    # 1. RSS propios, en paralelo
+    # 1. RSS propios, en paralelo. Los que fallan hace 3 días o más se prueban una vez por semana; mientras tanto la
+    #    fuente se lee por Google Noticias (antes se esperaban 30 s, cuatro veces, a cada sitio caído: 4 min al día).
     resultados: dict[str, tuple[list[dict], str, str | None]] = {}
     con_rss = [(nid, f) for nid, f in fuentes if f.get("rss")]
-    for (nid, f), (items, error) in zip(con_rss, _en_paralelo(lambda x: rss_propio(x[1]["rss"], max(dias, 7)), con_rss)):
+    probar = [(nid, f) for nid, f in con_rss
+              if _toca(intentos.get(f["nombre"], {}), "rss_fallas", RSS_FALLAS_PARA_SALTAR, "rss_probado")]
+    for (nid, f), (items, error) in zip(probar, _en_paralelo(lambda x: rss_propio(x[1]["rss"], max(dias, 7)), probar)):
         resultados[f["nombre"]] = (utiles(items or [], f, "rss"), "rss", error)
-    log.info("RSS: %s feeds en %.0f s", len(con_rss), time.time() - t0)
+        r = intentos.setdefault(f["nombre"], {})
+        r["rss_fallas"] = r.get("rss_fallas", 0) + 1 if error else 0
+        r["rss_probado"] = hoy().isoformat()
+    log.info("RSS: %s feeds en %.0f s (%s que no responden hace días, por Google Noticias)", len(probar),
+             time.time() - t0, len(con_rss) - len(probar))
 
     # 2. Google Noticias en lotes, de a uno (un solo servidor: en paralelo nos bloquea).
     #    Si responde 429, _feed espera y reintenta; además se alarga la pausa entre consultas.
     t1 = time.time()
     pendientes = [(nid, f) for nid, f in fuentes if f.get("dominio") and not resultados.get(f["nombre"], ([],))[0]]
+    # Las que Google nunca encuentra (14 días seguidos sin nada) se consultan una vez por semana: el resto de los días
+    # van directo a su sitio (paso 3). Así hay menos consultas y Google pide menos pausas.
+    sin_google = {f["nombre"] for _, f in pendientes
+                  if not _toca(intentos.get(f["nombre"], {}), "google_vacio", GOOGLE_VACIO_PARA_SALTAR, "google_probado")}
+    pendientes = [x for x in pendientes if x[1]["nombre"] not in sin_google]
     simples = [x for x in pendientes if "/" not in x[1]["dominio"]]
     con_ruta = [x for x in pendientes if "/" in x[1]["dominio"]]
     n = cfg.get("google_por_consulta", 6)
@@ -370,6 +400,9 @@ def recolectar(dias: int = 2) -> dict:
                 por_dom = google_lote([f["dominio"] for _, f in lote], dias)
             for _, f in lote:
                 resultados[f["nombre"]] = (utiles(por_dom.get(f["dominio"], []), f, "google"), "google", None)
+                r = intentos.setdefault(f["nombre"], {})
+                r["google_vacio"] = 0 if resultados[f["nombre"]][0] else r.get("google_vacio", 0) + 1
+                r["google_probado"] = hoy().isoformat()
             pausa = max(1.5, pausa * 0.8)
             seguidos = 0
         except Exception as exc:
@@ -384,7 +417,11 @@ def recolectar(dias: int = 2) -> dict:
                 log.warning("Google Noticias falló %s veces seguidas: no se consulta más en esta corrida "
                             "(se pasa directo al feed o sitemap de cada sitio).", seguidos)
         time.sleep(pausa)
-    log.info("Google Noticias: %s consultas en %.0f s", len(lotes), time.time() - t1)
+    log.info("Google Noticias: %s consultas en %.0f s (%s fuentes que Google no encuentra, solo por su sitio hoy)",
+             len(lotes), time.time() - t1, len(sin_google))
+    for nombre in sin_google:  # como si Google no hubiera traído nada (lo de siempre para ellas): su sitio, paso 3
+        resultados.setdefault(nombre, ([], "google", None))
+    escribir_json(INTENTOS, intentos)
     fallidas = sum(1 for v in resultados.values() if v[1] == "google" and v[2])
     total_google = sum(1 for v in resultados.values() if v[1] == "google")
 
