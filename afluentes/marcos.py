@@ -185,12 +185,31 @@ def parecidas(narrativas: list[dict], umbral: float = 0.5) -> list[tuple[int, in
     return pares
 
 
+def similitud_contenido(narrativas: list[dict]) -> np.ndarray:
+    """Cuánto se parecen los titulares de cada par de narrativas (0 a 1), con un vocabulario común a todas.
+    Medido el 22-dic-2026: los mismos casos partidos en dos temas daban 0,19 a 0,44 (Rau en «Gobierno» y en
+    «Trabajo»; Los Bronces en «Medio ambiente» y en «Energía»), y noticias distintas 0,12 o menos."""
+    from sklearn.feature_extraction.text import TfidfVectorizer
+    from . import narrativas as _narr
+    textos = [" ".join(normalizar(a["titulo"]) for a in (x.get("articulos") or [])[:300]) or normalizar(x.get("nombre") or "")
+              for x in narrativas]
+    try:
+        X = TfidfVectorizer(stop_words=list(_narr.PARADAS), max_df=0.5, sublinear_tf=True).fit_transform(textos)
+    except ValueError:  # vocabulario vacío (por ejemplo, en pruebas con pocos titulares)
+        return np.zeros((len(narrativas), len(narrativas)))
+    return cosine_similarity(X)
+
+
 def unir_repetidas(narrativas: list[dict]) -> list[dict]:
     """Después de nombrarlas: une narrativas que son el mismo hecho y quedaron separadas.
 
     Las narrativas se buscan dentro de cada tema, y una misma noticia puede caer en dos temas (la renuncia de un
-    ministro, en «Gobierno» y en «Trabajo»): quedaban dos narrativas con el mismo nombre y se contaban dos veces.
-    Primero se unen las que tienen igual término de búsqueda o igual nombre; después la IA revisa nombres y resúmenes."""
+    ministro, en «Gobierno» y en «Trabajo»). Se unen, en este orden:
+    1. las que tienen igual término de búsqueda o igual nombre;
+    2. las que tienen titulares muy parecidos (similitud ≥ union_contenido.unir, por defecto 0,25);
+    3. las dudosas (similitud entre union_contenido.dudar y unir, o nombres muy parecidos): las decide la IA, par
+       por par. Antes la IA revisaba la lista entera y su juicio cambiaba de una corrida a otra.
+    Con similitud menor que union_contenido.dudar no se unen nunca."""
     n = len(narrativas)
     if n < 2:
         return narrativas
@@ -214,33 +233,45 @@ def unir_repetidas(narrativas: list[dict]) -> list[dict]:
                     unir(i, visto[k])
                 else:
                     visto[k] = i
-    cliente = _cliente()
+    u = ajustes().get("union_contenido") or {}
+    umbral_unir, umbral_dudar = u.get("unir", 0.25), u.get("dudar", 0.15)
+    S = similitud_contenido(narrativas)
+    por_nombre = set(parecidas(narrativas))
+    dudosos = []
+    for i in range(n):
+        for j in range(i + 1, n):
+            if raiz(i) == raiz(j):
+                continue
+            if S[i, j] >= umbral_unir:
+                log.info("Narrativas unidas por contenido (%.2f): «%s» + «%s»", S[i, j], narrativas[i].get("nombre"),
+                         narrativas[j].get("nombre"))
+                unir(i, j)
+            elif S[i, j] >= umbral_dudar or ((i, j) in por_nombre and S[i, j] >= umbral_dudar / 2):
+                dudosos.append((i, j))
+    dudosos = [(i, j) for i, j in dudosos if raiz(i) != raiz(j)]
+    cliente = _cliente() if dudosos else None
     if cliente:
-        def linea(i, x):
+        def linea(i):
+            x = narrativas[i]
             tits = " / ".join(a["titulo"][:110] for a in _muestra(x)[:2]) if x.get("articulos") else ""
-            return (f"{i}: {x.get('nombre', '')} — {x.get('resumen', '')}"
-                    + (f" [búsqueda: {x['busqueda']}]" if x.get("busqueda") else "") + (f" [titulares: {tits}]" if tits else ""))
-        lista = "\n".join(linea(i, x) for i, x in enumerate(narrativas))
-        pares = parecidas(narrativas)
-        aviso = ("\n\nRevisa con especial cuidado estos pares, que tienen nombres parecidos: "
-                 + ", ".join(f"[{i}, {j}]" for i, j in pares) + "." if pares else "")
-        prompt = ("Cada línea es una narrativa de la semana en medios y redes chilenas (número: nombre — resumen, con su "
-                  "término de búsqueda y dos titulares). Algunas pueden ser el mismo hecho contado dos veces. Responde solo "
-                  "con JSON: una lista de listas con los números que son el mismo hecho concreto, por ejemplo [[0, 4]]. "
-                  "Une si es el mismo hecho o debate (la misma renuncia, el mismo cambio de gabinete, el mismo proyecto), "
-                  "también cuando una lo cuenta en general y otra por un detalle del mismo hecho (por ejemplo, «Cuarto cambio "
-                  "de gabinete» y «Cambio de gabinete con nuevo ministro de Energía» son el mismo cambio de gabinete). No unas "
-                  "por compartir área o protagonista (dos decisiones distintas del Banco Central no se unen; una renuncia "
-                  "anunciada días antes de un cambio de gabinete es otro hecho). Si no hay ninguna, responde []."
-                  + aviso + "\n\n" + lista)
+            return f"«{x.get('nombre', '')}» — {x.get('resumen', '')}" + (f" [titulares: {tits}]" if tits else "")
+        lista = "\n".join(f"{k}: A) {linea(i)}\n   B) {linea(j)}" for k, (i, j) in enumerate(dudosos))
+        prompt = ("Cada número es un par de narrativas de la semana en medios y redes chilenas (A y B: nombre — resumen y "
+                  "dos titulares). Responde solo con JSON: la lista de los números de los pares donde A y B son el mismo "
+                  "hecho o debate concreto (la misma renuncia, el mismo cambio de gabinete, el mismo caso de "
+                  "contaminación), también si una lo cuenta en general y la otra por un detalle. No son el mismo si solo "
+                  "comparten área o protagonista (dos decisiones distintas del mismo ministro no se unen). Si ninguno, [].\n\n"
+                  + lista)
         try:
-            texto = preguntar_claude("fusion", prompt, 400, cliente)
-            for u in extraer_json(texto, "[") or []:
-                idx = [i for i in u if isinstance(i, int) and 0 <= i < n]
-                for i in idx[1:]:
-                    unir(i, idx[0])
+            texto = preguntar_claude("fusion", prompt, 300, cliente)
+            for k in extraer_json(texto, "[") or []:
+                if isinstance(k, int) and 0 <= k < len(dudosos):
+                    i, j = dudosos[k]
+                    log.info("Narrativas unidas por la IA (%.2f): «%s» + «%s»", S[i, j], narrativas[i].get("nombre"),
+                             narrativas[j].get("nombre"))
+                    unir(i, j)
         except Exception as exc:
-            log.warning("Claude no pudo revisar narrativas repetidas: %s", exc)
+            log.warning("Claude no pudo revisar narrativas dudosas: %s", exc)
     grupos = {}
     for i in range(n):
         grupos.setdefault(raiz(i), []).append(narrativas[i])

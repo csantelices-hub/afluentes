@@ -127,21 +127,28 @@ def test_unir_repetidas(monkeypatch):
     assert len(rau["articulos"]) == 4  # sin repetir la publicación que estaba en los dos
 
 
-def test_parecidas_se_senalan_a_la_ia(monkeypatch):
+def test_union_por_contenido(monkeypatch):
     from afluentes import marcos
     a = lambda f, t: {"fuente": f, "titulo": t, "enlace": f + t}
-    n1 = {"nombre": "Cuarto cambio de gabinete de Kast", "busqueda": "cambio gabinete", "articulos": [a("x", "1")]}
-    n2 = {"nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo", "busqueda": "Tomás Rau", "articulos": [a("y", "2")]}
-    n3 = {"nombre": "Cambio de gabinete de Kast con Ramírez", "busqueda": "Guillermo Ramírez", "articulos": [a("z", "3")]}
-    n4 = {"nombre": "Banco Central sube la tasa de interés", "busqueda": "TPM", "articulos": [a("w", "4")]}
-    assert marcos.parecidas([n1, n2, n3, n4]) == [(0, 2)]
+    gab = ["Kast anuncia cuarto cambio de gabinete con nuevos ministros", "Juran Schalper y Ramírez en el cambio de gabinete",
+           "Cambio de gabinete: Schalper asume Trabajo y Ramírez Energía"]
+    n1 = {"nombre": "Cuarto cambio de gabinete de Kast", "busqueda": "cambio gabinete", "articulos": [a("x", t) for t in gab]}
+    n2 = {"nombre": "Banco Central sube la tasa", "busqueda": "TPM",
+          "articulos": [a("y", "Banco Central sube la tasa de política monetaria"), a("z", "Consejo del Banco Central eleva la TPM")]}
+    n3 = {"nombre": "Cambio de gabinete con Ramírez", "busqueda": "Guillermo Ramírez",
+          "articulos": [a("w", "Guillermo Ramírez jura como ministro de Energía en el cambio de gabinete"),
+                        a("v", "Schalper y Ramírez, los nuevos ministros del cambio de gabinete")]}
+    n4 = {"nombre": "Copa Chile", "busqueda": "Copa Chile", "articulos": [a("q", "Colo Colo gana la final de Copa Chile")]}
     pedidos = []
     monkeypatch.setattr(marcos, "_cliente", lambda: object())
-    monkeypatch.setattr(marcos, "preguntar_claude", lambda t, prompt, *x: pedidos.append(prompt) or "[[0, 2]]")
+    # la IA «quiere» unir todo: igual no puede unir pares con contenido distinto
+    monkeypatch.setattr(marcos, "preguntar_claude", lambda t, prompt, *x: pedidos.append(prompt) or "[0, 1, 2, 3, 4, 5]")
+    S = marcos.similitud_contenido([n1, n2, n3, n4])
+    assert S[0, 2] >= 0.25 and S[0, 1] < 0.15 and S[1, 3] < 0.15
     salida = marcos.unir_repetidas([n1, n2, n3, n4])
-    assert "[0, 2]" in pedidos[0] and "Guillermo Ramírez" in pedidos[0]
-    assert len(salida) == 3 and len(salida[0]["articulos"]) == 2
-
+    assert len(salida) == 3
+    assert any(len(s["articulos"]) == 5 for s in salida)  # gabinete unido, sin pasar por la IA
+    assert not pedidos  # no había pares dudosos
 
 def test_cruce_y_cuadrante(monkeypatch):
     from afluentes import metricas

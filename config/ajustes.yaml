@@ -73,6 +73,10 @@ max_narrativas: 12
 # Narrativas: se revisan 8 de más (la IA descarta las que son mezclas) y hay un máximo por tema de agenda.
 narrativas_extra: 8
 narrativas_tope: 3
+# Unión de narrativas repetidas (marcos.unir_repetidas): con titulares tan parecidos como `unir` se unen solas;
+# entre `dudar` y `unir` las decide la IA par por par; bajo `dudar` no se unen nunca. Medido el 22-dic-2026:
+# los mismos casos partidos en dos temas daban 0,19 a 0,44, y noticias distintas 0,12 o menos.
+union_contenido: {unir: 0.25, dudar: 0.15}
 narrativas_tope_tema: {otros: 2, deporte_espectaculos: 1, tecnologia: 1, animales: 1}
 # Qué tan parecidos deben ser dos titulares para ir a la misma narrativa
 # (distancia coseno: más alto = grupos más grandes y más mezclados).
