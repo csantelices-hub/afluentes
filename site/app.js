@@ -172,10 +172,13 @@
 
   function pintarTabla() {
     const narr = S.datos.narrativas, reg = S.territorio, tot = Object.keys(S.datos.nichos_info).length;
-    const filas = narr.map((n) => {
+    const BLOQUE = { arriba: "Medio ambiente, energía y minería", otros: "Otros temas" };
+    const filas = narr.map((n, i) => {
       const b = reg ? (n.regiones || {})[reg] : n.busquedas;
       const flecha = n.nueva ? "Nueva" : n.tendencia;
-      return `<tr class="${n.id === S.sel ? "sel" : ""}">
+      const sep = n.bloque && (i === 0 || narr[i - 1].bloque !== n.bloque)
+        ? `<tr class="bloque"><td colspan="7" class="small" style="font-weight:600;background:#F1F3F5">${esc(BLOQUE[n.bloque] || "")}</td></tr>` : "";
+      return `${sep}<tr class="${n.id === S.sel ? "sel" : ""}">
         <td><button type="button" class="linknar" data-id="${esc(n.id)}" aria-pressed="${n.id === S.sel}">${esc(n.nombre)}</button></td>
         <td><details><summary>${n.n_nichos} de ${tot}</summary><ul>${n.nichos.length ? n.nichos.map((x) => `<li>${esc(nNicho(x))}</li>`).join("") : "<li>Ninguno con 2 fuentes o más</li>"}</ul></details></td>
         <td>${b == null ? `<span class="muted">${!reg && n.sin_volumen ? "pocas búsquedas" : "sin dato"}</span>` : reg ? b : fmtB(b) + (b >= (S.datos.ajustes.trasciende.max_busquedas || 1e9) ? " o más" : "") + (n.busquedas_nuevo ? ' <span class="xs muted">(nuevo)</span>' : "")}${!reg && n.busquedas_viejas ? ' <span class="xs muted">(dato anterior)</span>' : ""}</td>
@@ -185,7 +188,7 @@
         <td><span class="t-${esc(flecha)}">${esc(flecha)}</span></td></tr>`;
     }).join("");
     $("narrativas").innerHTML = `
-      <div class="fila"><h2>Narrativas transversales</h2><span class="small muted">Clic en el nombre para ver su detalle; en el número de nichos para ver cuáles</span></div>
+      <div class="fila"><h2>Narrativas transversales</h2><span class="small muted">Primero medio ambiente, energía y minería; dentro de cada bloque, de más a menos publicaciones. Clic en el nombre para ver su detalle; en el número de nichos para ver cuáles</span></div>
       <div class="tabla"><table><thead><tr>
         <th>Narrativa</th>
         <th>Nichos${tip("En cuántos nichos apareció la narrativa, contando solo los nichos donde la mencionan al menos 2 fuentes distintas de su canasta.")}</th>

@@ -44,9 +44,15 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
                                        cfg.get("narrativas_tope_tema"), cfg.get("narrativas_tope", 3))
     uso = marcos.clasificar(candidatas)
     # Por qué quedó o se descartó cada candidata: para la revisión semanal y para auditar a la IA.
-    escribir_json(DATOS / "estado" / "narrativas_ia.json", {"fecha": fecha.isoformat(), "candidatas": len(candidatas),
-                                                           "detalle": uso.pop("detalle", [])})
-    top = marcos.unir_repetidas([n for n in candidatas if not n.get("descartar")])
+    uniones = []
+    top = marcos.unir_repetidas([n for n in candidatas if not n.get("descartar")], uniones)
+    registro_ia = {"fecha": fecha.isoformat(), "candidatas": len(candidatas), "detalle": uso.pop("detalle", []),
+                   "uniones": uniones}
+    escribir_json(DATOS / "estado" / "narrativas_ia.json", registro_ia)
+    # Los últimos 8 días, para que la revisión semanal le muestre a Cata las decisiones dudosas de la semana.
+    semana_ia = leer_json(DATOS / "estado" / "narrativas_ia_semana.json", {})
+    semana_ia[fecha.isoformat()] = registro_ia
+    escribir_json(DATOS / "estado" / "narrativas_ia_semana.json", dict(sorted(semana_ia.items())[-8:]))
     # La comparación con la semana anterior se hace con los grupos ya limpios (antes se hacía con los grupos crudos).
     narrativas.semana_anterior(top, previos)
     top.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
@@ -72,6 +78,7 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     for r in narr:
         r["tema"] = agenda.tema_de(r["_arts"])
         r["actores"] = actores.resumen(r["_arts"], 5)["total"]
+    metricas.ordenar(narr, cfg)  # con el tema ya puesto: medio ambiente y energía arriba, luego por publicaciones
     total_fuentes = sum(1 for _ in recolectar_medios.todas_las_fuentes())
     previo = leer_json(DATOS / "historial" / f"{fecha.fromordinal(fecha.toordinal() - 7).isoformat()}.json", {})
 

@@ -60,6 +60,15 @@ def marcos() -> list[dict]:
     return leer_yaml("marcos.yaml")["marcos"]
 
 
+def correcciones() -> dict:
+    """Criterios y ejemplos que el equipo le corrigió a la IA (config/correcciones_ia.yaml)."""
+    try:
+        c = leer_yaml("correcciones_ia.yaml") or {}
+    except FileNotFoundError:
+        c = {}
+    return {"criterios": [str(x) for x in c.get("criterios") or []], "ejemplos": list(c.get("ejemplos") or [])}
+
+
 def hoy() -> dt.date:
     return dt.datetime.now(dt.timezone.utc).date()
 

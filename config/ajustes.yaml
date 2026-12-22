@@ -70,6 +70,8 @@ confianza:
 
 # Cuántas narrativas se muestran y se consultan en Google Trends.
 max_narrativas: 12
+# Orden del tablero: estos temas van arriba y el resto en «Otros temas»; dentro de cada bloque, por publicaciones.
+temas_arriba: [medio_ambiente, energia_mineria]
 # Narrativas: se revisan 8 de más (la IA descarta las que son mezclas) y hay un máximo por tema de agenda.
 narrativas_extra: 8
 narrativas_tope: 3

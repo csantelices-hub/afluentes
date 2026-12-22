@@ -227,9 +227,18 @@ def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=
             "regiones": regiones_de(tr), "medios_regionales": medios_regionales(arts),
             "titulares": muestra_titulares(arts, referencia=f"{n.get('nombre', '')} {n.get('resumen', '')}"), "_arts": arts,
         })
-    orden = {"trascendio": 0, "conversa": 1, "busca": 2, "burbuja": 3}
-    salida.sort(key=lambda r: (orden[r["cuadrante"]], -r["n_nichos"], -(r["busquedas"] or 0), -r["fuentes"]))
+    ordenar(salida, cfg)
     return salida
+
+
+def ordenar(narrativas: list[dict], cfg: dict) -> None:
+    """Orden del tablero (decisión de Cata, 22-dic-2026): primero los temas de `temas_arriba` (medio ambiente y
+    energía y minería), después el resto («otros temas»); dentro de cada bloque, de más a menos publicaciones y,
+    a igualdad, más interacciones. Marca r["bloque"] = "arriba" u "otros"."""
+    arriba = set(cfg.get("temas_arriba") or ["medio_ambiente", "energia_mineria"])
+    for r in narrativas:
+        r["bloque"] = "arriba" if r.get("tema") in arriba else "otros"
+    narrativas.sort(key=lambda r: (r["bloque"] != "arriba", -(r.get("intensidad") or 0), -(r.get("interacciones") or 0)))
 
 
 def calcular_temas(trends: dict, cfg: dict, hasta: dt.date, minimo=None) -> list[dict]:

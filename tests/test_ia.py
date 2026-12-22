@@ -113,3 +113,35 @@ def test_temperatura_cero_y_respaldo_si_el_modelo_no_la_acepta(monkeypatch):
 def test_extraer_json_tolera_texto_extra():
     assert comun.extraer_json('Aquí va: [[0, 4]]\n\n[[1, 2]] nota', "[") == [[0, 4]]
     assert comun.extraer_json('{"a": 1} y algo más {"b": 2}') == {"a": 1}
+
+
+def test_criterios_del_equipo_y_ruido(monkeypatch):
+    import json
+    from afluentes import marcos
+    arts = [{"fuente": f"F{i}", "nicho": "farandula", "titulo": f"Reality: final del programa {i}", "enlace": str(i)} for i in range(6)]
+    n = {"id": "x", "articulos": arts, "palabras": ["reality"]}
+    pedidos = []
+    resp = {"coherente": True, "fuera": [], "nombre": "Final del reality", "busqueda": "reality", "marco": "humor",
+            "resumen": "Termina el reality.", "ruido": "farándula sin debate público"}
+    monkeypatch.setattr(marcos, "preguntar_claude", lambda t, p, *a: pedidos.append(p) or json.dumps(resp))
+    res = marcos._con_claude(object(), "m", n)
+    assert not res["coherente"] and "farándula" in res["_motivo"]
+    assert "Criterios del equipo" in pedidos[0] and "Angélica Sepúlveda" in pedidos[0]  # ejemplos de correcciones_ia.yaml
+    assert "[Farándula" in pedidos[0] or "[farandula" in pedidos[0].lower()
+
+
+def test_orden_por_bloque_y_volumen():
+    from afluentes import metricas
+    ns = [{"tema": "economia", "intensidad": 900}, {"tema": "medio_ambiente", "intensidad": 50},
+          {"tema": "energia_mineria", "intensidad": 300}, {"tema": "seguridad", "intensidad": 1200}]
+    metricas.ordenar(ns, {"temas_arriba": ["medio_ambiente", "energia_mineria"]})
+    assert [x["tema"] for x in ns] == ["energia_mineria", "medio_ambiente", "seguridad", "economia"]
+    assert [x["bloque"] for x in ns] == ["arriba", "arriba", "otros", "otros"]
+
+
+def test_version_4_solo_rehace_economia_y_trabajo():
+    from afluentes import agenda
+    assert agenda._vieja("economia", 3) and agenda._vieja("trabajo_pensiones", 3)
+    assert not agenda._vieja("seguridad", 3) and agenda._vieja("seguridad", 2)
+    assert not agenda._vieja("economia", 4)
+    assert "IFE para cesantes" in agenda._prompt_temas([{"titulo": "x"}])

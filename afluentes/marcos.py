@@ -19,7 +19,8 @@ from collections import Counter
 import numpy as np
 from sklearn.metrics.pairwise import cosine_similarity
 
-from .comun import DATOS, preguntar_claude, ajustes, contiene, escribir_json, extraer_json, leer_json, log, marcos, normalizar
+from .comun import (DATOS, preguntar_claude, ajustes, contiene, correcciones, escribir_json, extraer_json, leer_json, log,
+                    marcos, nichos, normalizar)
 
 CACHE = DATOS / "estado" / "marcos_cache.json"
 
@@ -65,12 +66,41 @@ def _muestra(n: dict) -> list[dict]:
     return (primero + resto)[:MUESTRA]
 
 
+def _etiquetas() -> tuple[dict, dict]:
+    """Nombre de cada nicho y postura política declarada de cada fuente (config/nichos.yaml)."""
+    nom, post = {}, {}
+    for nid, nicho in nichos().items():
+        nom[nid] = nicho.get("nombre", nid)
+        for f in nicho.get("fuentes") or []:
+            if f.get("postura"):
+                post[f["nombre"]] = f["postura"]
+    return nom, post
+
+
+def _criterios_equipo() -> str:
+    """Los criterios y ejemplos (queda / fuera) que el equipo corrigió, para el prompt de cada narrativa."""
+    c = correcciones()
+    ej = [e for e in c["ejemplos"] if str(e.get("decision", "")) in ("queda", "fuera")]
+    if not c["criterios"] and not ej:
+        return ""
+    return ("\n\nCriterios del equipo de Afluentes:\n" + "\n".join(f"- {x}" for x in c["criterios"]) +
+            ("\nCasos ya decididos por el equipo:\n" +
+             "\n".join(f"- «{e['narrativa']}»: {e['decision']}" + (f" ({e['motivo']})" if e.get("motivo") else "") for e in ej)
+             if ej else ""))
+
+
 def _con_claude(cliente, modelo: str, n: dict) -> dict:
     ids = {m["id"]: m["definicion"] for m in marcos()}
     muestra = _muestra(n)
-    lista = "\n".join(f"{i}. {a['titulo'][:160]}" for i, a in enumerate(muestra))
+    nom, post = _etiquetas()
+
+    def etiqueta(a):
+        e = nom.get(a.get("nicho"), a.get("nicho") or "")
+        return f"[{e}{', ' + post[a['fuente']] if a.get('fuente') in post else ''}] "
+    lista = "\n".join(f"{i}. {etiqueta(a)}{a['titulo'][:160]}" for i, a in enumerate(muestra))
     prompt = (
-        "Estos titulares de medios y cuentas chilenas de la última semana quedaron agrupados como un mismo tema.\n"
+        "Estos titulares de medios y cuentas chilenas de la última semana quedaron agrupados como un mismo tema. "
+        "Entre corchetes, el nicho de la fuente y, si la tiene declarada, su postura política.\n"
         f"{lista}\n\n"
         "Responde solo con un objeto JSON con estas claves:\n"
         '"coherente": true si la mayoría trata de una misma noticia, hecho o debate concreto; false si es una mezcla '
@@ -80,22 +110,29 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
         '"busqueda": 1 o 2 palabras que una persona en Chile escribiría de verdad en Google para buscarlo, como un '
         'nombre propio o una palabra clave («Mapocho», «Poduje», «IFE»); nunca una frase descriptiva;\n'
         f'"marco": el marco principal con que se cuenta, uno de {list(ids)} ({json.dumps(ids, ensure_ascii=False)});\n'
-        '"resumen": una frase neutra de qué trata.\n\n'
+        '"resumen": una frase neutra con el hecho. Si fuentes de distintas posturas o nichos lo cuentan de forma claramente '
+        'distinta, agrega una segunda frase con el contraste más fuerte (por ejemplo: «Los medios de derecha lo presentan '
+        'como…; las organizaciones ambientales, como…»), basada solo en los titulares. Si todos lo cuentan parecido, no la agregues;\n'
+        '"ruido": "" si la narrativa debe mostrarse; si cae en un criterio de exclusión del equipo (abajo), ese criterio '
+        'en pocas palabras.\n\n'
         "Reglas para nombre y resumen: usa solo hechos que aparezcan en al menos 2 de estos titulares; no agregues "
         "años, cifras, causas ni lugares que no estén en ellos; nombra la institución exacta (la Cámara o el Senado, no "
         "«el Congreso» si solo actuó una); no uses calificativos de gravedad («irregularidades», «alto riesgo», «escándalo») "
-        "si los titulares no los usan."
+        "si los titulares no los usan." + _criterios_equipo()
     )
-    texto = preguntar_claude("narrativas", prompt, 900, cliente)
+    texto = preguntar_claude("narrativas", prompt, 1100, cliente)
     datos = extraer_json(texto)
     if datos.get("marco") not in ids:
         datos["marco"] = por_palabras([a["titulo"] for a in n["articulos"]])
     fuera = {muestra[i]["enlace"] for i in datos.get("fuera") or [] if isinstance(i, int) and 0 <= i < len(muestra)}
     res = {k: datos.get(k, "") or "" for k in ("nombre", "busqueda", "marco", "resumen")}
+    ruido = str(datos.get("ruido") or "").strip()
     if not res["nombre"].strip():
         # A veces la IA no nombra un grupo (sin decir por qué): se pide de nuevo una vez (clasificar reintenta).
         raise ValueError("la IA no le puso nombre al grupo")
     coherente, fuera, motivo = decidir(bool(datos.get("coherente", True)), fuera, len(muestra), res["nombre"])
+    if coherente and ruido:
+        coherente, motivo = False, f"criterio del equipo: {ruido}"
     res.update({"por": "ia", "coherente": coherente, "_fuera": fuera, "_motivo": motivo,
                 "_muestra": {a["enlace"] for a in muestra}})
     return res
@@ -200,7 +237,7 @@ def similitud_contenido(narrativas: list[dict]) -> np.ndarray:
     return cosine_similarity(X)
 
 
-def unir_repetidas(narrativas: list[dict]) -> list[dict]:
+def unir_repetidas(narrativas: list[dict], registro: list | None = None) -> list[dict]:
     """Después de nombrarlas: une narrativas que son el mismo hecho y quedaron separadas.
 
     Las narrativas se buscan dentro de cada tema, y una misma noticia puede caer en dos temas (la renuncia de un
@@ -209,7 +246,13 @@ def unir_repetidas(narrativas: list[dict]) -> list[dict]:
     2. las que tienen titulares muy parecidos (similitud ≥ union_contenido.unir, por defecto 0,25);
     3. las dudosas (similitud entre union_contenido.dudar y unir, o nombres muy parecidos): las decide la IA, par
        por par. Antes la IA revisaba la lista entera y su juicio cambiaba de una corrida a otra.
-    Con similitud menor que union_contenido.dudar no se unen nunca."""
+    Con similitud menor que union_contenido.dudar no se unen nunca. Si se pasa `registro`, se anota ahí cada unión
+    y cada par que la IA separó (para la revisión semanal)."""
+    registro = registro if registro is not None else []
+
+    def anotar(i, j, por):
+        registro.append({"a": narrativas[i].get("nombre"), "b": narrativas[j].get("nombre"),
+                         "similitud": round(float(S[i, j]), 2), "por": por})
     n = len(narrativas)
     if n < 2:
         return narrativas
@@ -245,6 +288,7 @@ def unir_repetidas(narrativas: list[dict]) -> list[dict]:
             if S[i, j] >= umbral_unir:
                 log.info("Narrativas unidas por contenido (%.2f): «%s» + «%s»", S[i, j], narrativas[i].get("nombre"),
                          narrativas[j].get("nombre"))
+                anotar(i, j, "contenido")
                 unir(i, j)
             elif S[i, j] >= umbral_dudar or ((i, j) in por_nombre and S[i, j] >= umbral_dudar / 2):
                 dudosos.append((i, j))
@@ -271,6 +315,8 @@ def unir_repetidas(narrativas: list[dict]) -> list[dict]:
         # Los pares que la IA separó no pueden quedar juntos por encadenamiento (A=B y B=C uniría A con C aunque
         # la IA dijo que A y C son hechos distintos). Se aplican primero los pares más parecidos.
         separados = [dudosos[k] for k in range(len(dudosos)) if k not in si]
+        for i, j in separados:
+            anotar(i, j, "la IA las separó")
 
         def choca(i, j):
             ri, rj = raiz(i), raiz(j)
@@ -286,6 +332,7 @@ def unir_repetidas(narrativas: list[dict]) -> list[dict]:
                 continue
             log.info("Narrativas unidas por la IA (%.2f): «%s» + «%s»", S[i, j], narrativas[i].get("nombre"),
                      narrativas[j].get("nombre"))
+            anotar(i, j, "ia")
             unir(i, j)
     grupos = {}
     for i in range(n):

@@ -1,0 +1,25 @@
+# Correcciones del equipo a la IA de Afluentes. Cada corrida las lee y se las da a la IA como criterio y ejemplos.
+# Se alimenta en la revisión semanal: Cata revisa las narrativas dudosas de la semana y lo que diga se anota acá.
+#
+# criterios: reglas generales que la IA aplica al revisar cada narrativa candidata.
+# ejemplos:  casos reales corregidos o confirmados. `decision` es queda / fuera / tema:<id> / nombre:<nombre correcto>.
+
+criterios:
+  - "Afluentes muestra todo lo que circula en Chile, también lo internacional, ordenado: medio ambiente y energía y
+    minería arriba, el resto abajo."
+  - "Deporte, espectáculos y farándula quedan fuera, salvo que se vuelvan debate público (discriminación, migración,
+    seguridad, política, medio ambiente)."
+  - "Efemérides, aniversarios, días internacionales y saludos quedan fuera, salvo que traigan un anuncio, una polémica
+    o una decisión."
+  - "Bonos, IFE, subsidios y ayudas del Estado en plata van en economía, aunque sean para cesantes."
+
+ejemplos:
+  - {fecha: 2026-12-22, narrativa: "Rechazo al IFE para cesantes en el Senado", decision: "tema:economia",
+     motivo: "las ayudas del Estado en plata van en economía, como el bono por hijo"}
+  - {fecha: 2026-12-22, narrativa: "Bono extraordinario por hijo anunciado por Kast", decision: "tema:economia"}
+  - {fecha: 2026-12-22, narrativa: "Detención de Angélica Sepúlveda en calabozo", decision: queda,
+     motivo: "es una figura de reality, pero el caso cruza a seguridad y migración (riña con una mujer venezolana)"}
+  - {fecha: 2026-12-22, narrativa: "Centenario de la coronación de la Virgen del Carmen", decision: queda,
+     motivo: "no es solo una efeméride: trae misas, jubileos y una Ruta Patrimonial nueva"}
+  - {fecha: 2026-12-22, narrativa: "Debate sobre revisar la Ley de 40 Horas", decision: queda,
+     motivo: "es otro hecho que la renuncia de Rau y el cambio de gabinete: no se unen"}

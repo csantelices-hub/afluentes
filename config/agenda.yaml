@@ -16,9 +16,8 @@ temas:
                pdi, carcel, carceles, gendarmeria, tren de aragua, seguridad publica, estado de excepcion, detenido, detenidos]
   - id: economia
     nombre: Economía y costo de vida
-    definicion: "Economía de Chile: precios, inflación, impuestos, presupuesto, Banco Central, empresas y mercados, consumo y deudas. Economía de otro país también va aquí."
-    palabras: [inflacion, ipc, costo de la vida, precios, alza de precios, sueldo minimo, salario minimo, desempleo, empleo,
-               cesantia, impuestos, tributaria, reforma tributaria, crecimiento economico, pib, imacec, banco central, tasa de interes,
+    definicion: "Economía de Chile: precios, inflación, impuestos, presupuesto, Banco Central, empresas y mercados, consumo y deudas. También bonos, IFE, subsidios y ayudas del Estado en plata, aunque sean para cesantes. Economía de otro país también va aquí."
+    palabras: [inflacion, ipc, costo de la vida, precios, alza de precios, bono, bonos, ife, subsidio, subsidios, impuestos, tributaria, reforma tributaria, crecimiento economico, pib, imacec, banco central, tasa de interes,
                dolar, bencina, combustibles, endeudamiento, deudores, presupuesto, gasto fiscal, recaudacion, inversion]
   - id: medio_ambiente
     nombre: Medio ambiente y clima
@@ -45,8 +44,8 @@ temas:
                paes, cae, gratuidad, mineduc, slep, matricula, estudiantes, apoderados, clases, jardin infantil, junji]
   - id: trabajo_pensiones
     nombre: Trabajo y pensiones
-    definicion: "Empleo y desempleo, sueldos, condiciones laborales, sindicatos y huelgas, pensiones y AFP, licencias y beneficios laborales."
-    palabras: [pensiones, pension, afp, pgu, reforma previsional, jubilacion, jubilados, sindicato, sindicatos, huelga, paro,
+    definicion: "Empleo y desempleo (cifras, despidos), sueldos, condiciones laborales, sindicatos y huelgas, pensiones y AFP, licencias y beneficios laborales. No: bonos, IFE y ayudas del Estado en plata (economia)."
+    palabras: [pensiones, pension, afp, pgu, desempleo, empleo, cesantia, sueldo minimo, salario minimo, reforma previsional, jubilacion, jubilados, sindicato, sindicatos, huelga, paro,
                40 horas, trabajadores, trabajadoras, despidos, despido, codigo del trabajo, teletrabajo, cut]
   - id: vivienda_ciudad
     nombre: Vivienda, ciudad y transporte

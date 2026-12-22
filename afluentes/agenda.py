@@ -19,7 +19,7 @@ import os
 import re
 from collections import Counter, defaultdict
 
-from .comun import DATOS, ajustes, extraer_json, preguntar_claude, articulos_recientes, escribir_json, leer_json, leer_yaml, log, normalizar
+from .comun import DATOS, ajustes, correcciones, extraer_json, preguntar_claude, articulos_recientes, escribir_json, leer_json, leer_yaml, log, normalizar
 
 OTROS = "otros"
 
@@ -59,15 +59,27 @@ def _ruta_cache(fecha: str):
 
 # Versión del prompt de temas. Cada clasificación guardada lleva la versión con que se hizo: al cambiar el
 # prompt, las antiguas se vuelven a clasificar de a poco (primero las más recientes) y nunca se mezclan sin saberlo.
-VERSION_TEMAS = 3
+VERSION_TEMAS = 4
+# Qué temas tocó cada cambio del prompt (None: todos). Una clasificación guardada se rehace solo si un cambio
+# posterior a su versión tocó su tema: la versión 4 (bonos y ayudas del Estado van en economía) no obliga a
+# reclasificar las 80 mil publicaciones, solo las de economía y trabajo.
+CAMBIOS_TEMAS = {2: None, 3: None, 4: {"economia", "trabajo_pensiones"}}
+
+
+def _vieja(tema: str, version: int) -> bool:
+    return any(t is None or tema in t for v, t in CAMBIOS_TEMAS.items() if v > version)
 
 
 def _prompt_temas(lote: list[dict]) -> str:
     defs = "\n".join(f"- {t['id']}: {t['nombre']}. {t.get('definicion', '')}" for t in temas())
     lista = "\n".join(f"{i}. {a['titulo'][:200]}" for i, a in enumerate(lote))
+    ej = [e for e in correcciones()["ejemplos"] if str(e.get("decision", "")).startswith("tema:")]
+    casos = ("\n\nCasos ya corregidos por el equipo (aplica el mismo criterio a titulares parecidos):\n" +
+             "\n".join(f"- «{e['narrativa']}» → {e['decision'][5:]}" + (f" ({e['motivo']})" if e.get("motivo") else "")
+                       for e in ej)) if ej else ""
     return ("Clasifica cada titular chileno en UN tema de agenda, según el asunto principal del titular (no según quién "
             "habla ni dónde ocurre). Temas:\n" + defs + f"\n- {OTROS}: saludos, avisos, publicidad o cualquier cosa que no "
-            "calce en los anteriores.\n\nSi dudas de verdad entre dos temas o el titular no se entiende, agrega «?» al final "
+            "calce en los anteriores." + casos + "\n\nSi dudas de verdad entre dos temas o el titular no se entiende, agrega «?» al final "
             "del id (por ejemplo \"salud?\").\n\n" + lista +
             "\n\nResponde solo con un objeto JSON {\"número\": \"id_del_tema\"} para todos los titulares.")
 
@@ -121,7 +133,7 @@ def clasificar(arts: list[dict], con_ia: bool = True) -> dict:
             a["tema"], a["tema_duda"], a["tema_por"] = guardado[0], guardado[1], "ia"
             a["tema_version"] = guardado[2]
             uso["cache"] += 1
-            if guardado[2] < VERSION_TEMAS:
+            if _vieja(guardado[0], guardado[2]):
                 viejas.append(a)
         else:
             a["tema"], a["tema_duda"], a["tema_por"] = por_palabras(a["titulo"]), False, "palabras"
@@ -158,7 +170,7 @@ def clasificar(arts: list[dict], con_ia: bool = True) -> dict:
                 escribir_json(_ruta_cache(fecha), c)
     uso["palabras"] = sum(1 for a in arts if a["tema_por"] == "palabras")
     uso["dudosas"] = sum(1 for a in arts if a.get("tema_duda"))
-    uso["version_vieja"] = sum(1 for a in arts if a["tema_por"] == "ia" and a.get("tema_version", 1) < VERSION_TEMAS)
+    uso["version_vieja"] = sum(1 for a in arts if a["tema_por"] == "ia" and _vieja(a["tema"], a.get("tema_version", 1)))
     return dict(uso)
 
 
@@ -335,7 +347,7 @@ def calcular(arts: list[dict], previos: list[dict], minimos: dict | None = None,
     clasificados_ia = sum(1 for a in arts if a.get("tema_por") == "ia")
     return {"temas": filas, "por_ia": round(100 * clasificados_ia / max(1, len(arts))), "peso_fuente": ajustes().get("peso_fuente", "raiz"),
             "dudosas": dudosas, "version_prompt": VERSION_TEMAS,
-            "version_vieja": sum(1 for a in arts if a.get("tema_por") == "ia" and a.get("tema_version", 1) < VERSION_TEMAS),
+            "version_vieja": sum(1 for a in arts if a.get("tema_por") == "ia" and _vieja(a.get("tema"), a.get("tema_version", 1))),
             "publicaciones": len(arts), "otros_pct": next((f["peso_total"] for f in filas if f["id"] == OTROS), 0)}
 
 

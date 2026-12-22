@@ -20,6 +20,11 @@
   (7:17) queda de respaldo y no repite si ya hay datos del día. La segunda y tercera tanda de Instagram son la acción
   «Instagram», con horas de GitHub a las 7:47 y 16:43 de Chile (si se atrasan no importa).
 - «Diagnóstico IA» muestra por qué la IA deja o descarta cada narrativa candidata, sin publicar nada.
+- Criterios de la IA: `config/correcciones_ia.yaml` (criterios y casos que Cata decidió). La IA los lee en cada
+  corrida; la revisión de los lunes le muestra a Cata las decisiones dudosas de la semana y anota ahí sus respuestas.
+  El tablero muestra todo, ordenado: medio ambiente y energía y minería arriba (`temas_arriba` en ajustes), luego
+  «Otros temas»; dentro de cada bloque, por publicaciones. Deporte, farándula y efemérides quedan fuera salvo que
+  crucen a debate público.
 
 ## Fuentes: el repositorio y la planilla van siempre juntos
 
