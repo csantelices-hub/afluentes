@@ -47,6 +47,7 @@ def _respaldo(n: dict) -> dict:
 
 
 MUESTRA = 40
+RUIDO = {"deporte_farandula": "deporte o farándula sin debate público", "efemeride": "efeméride sin anuncio ni polémica"}
 
 
 def _muestra(n: dict) -> list[dict]:
@@ -113,8 +114,10 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
         '"resumen": una frase neutra con el hecho. Si fuentes de distintas posturas o nichos lo cuentan de forma claramente '
         'distinta, agrega una segunda frase con el contraste más fuerte (por ejemplo: «Los medios de derecha lo presentan '
         'como…; las organizaciones ambientales, como…»), basada solo en los titulares. Si todos lo cuentan parecido, no la agregues;\n'
-        '"ruido": "" si la narrativa debe mostrarse; si cae en un criterio de exclusión del equipo (abajo), ese criterio '
-        'en pocas palabras.\n\n'
+        '"ruido": exactamente uno de "no", "deporte_farandula" o "efemeride". "deporte_farandula" solo si la noticia '
+        'principal es deporte, espectáculos o farándula y no cruzó a un debate público; "efemeride" solo si es un '
+        'aniversario, día internacional o saludo sin anuncio, polémica ni decisión. Cualquier otro caso, incluidas las '
+        'mezclas y los titulares ajenos (eso va en "coherente" y "fuera"), es "no".\n\n'
         "Reglas para nombre y resumen: usa solo hechos que aparezcan en al menos 2 de estos titulares; no agregues "
         "años, cifras, causas ni lugares que no estén en ellos; nombra la institución exacta (la Cámara o el Senado, no "
         "«el Congreso» si solo actuó una); no uses calificativos de gravedad («irregularidades», «alto riesgo», «escándalo») "
@@ -126,7 +129,8 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
         datos["marco"] = por_palabras([a["titulo"] for a in n["articulos"]])
     fuera = {muestra[i]["enlace"] for i in datos.get("fuera") or [] if isinstance(i, int) and 0 <= i < len(muestra)}
     res = {k: datos.get(k, "") or "" for k in ("nombre", "busqueda", "marco", "resumen")}
-    ruido = str(datos.get("ruido") or "").strip()
+    # Solo valores fijos: el 22-dic la IA usó el campo para comentar titulares sueltos y descartó el IFE y Epstein.
+    ruido = RUIDO.get(str(datos.get("ruido") or "").strip().lower(), "")
     if not res["nombre"].strip():
         # A veces la IA no nombra un grupo (sin decir por qué): se pide de nuevo una vez (clasificar reintenta).
         raise ValueError("la IA no le puso nombre al grupo")

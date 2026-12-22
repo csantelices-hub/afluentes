@@ -122,7 +122,7 @@ def test_criterios_del_equipo_y_ruido(monkeypatch):
     n = {"id": "x", "articulos": arts, "palabras": ["reality"]}
     pedidos = []
     resp = {"coherente": True, "fuera": [], "nombre": "Final del reality", "busqueda": "reality", "marco": "humor",
-            "resumen": "Termina el reality.", "ruido": "farándula sin debate público"}
+            "resumen": "Termina el reality.", "ruido": "deporte_farandula"}
     monkeypatch.setattr(marcos, "preguntar_claude", lambda t, p, *a: pedidos.append(p) or json.dumps(resp))
     res = marcos._con_claude(object(), "m", n)
     assert not res["coherente"] and "farándula" in res["_motivo"]
@@ -145,3 +145,14 @@ def test_version_4_solo_rehace_economia_y_trabajo():
     assert not agenda._vieja("seguridad", 3) and agenda._vieja("seguridad", 2)
     assert not agenda._vieja("economia", 4)
     assert "IFE para cesantes" in agenda._prompt_temas([{"titulo": "x"}])
+
+
+def test_ruido_solo_acepta_valores_fijos(monkeypatch):
+    import json
+    from afluentes import marcos
+    arts = [{"fuente": f"F{i}", "nicho": "economia", "titulo": f"Senado rechaza el IFE para cesantes {i}", "enlace": str(i)} for i in range(6)]
+    n = {"id": "y", "articulos": arts, "palabras": ["ife"]}
+    resp = {"coherente": True, "fuera": [5], "nombre": "Rechazo al IFE", "busqueda": "IFE", "marco": "economia",
+            "resumen": "El Senado rechazó el IFE.", "ruido": "El titular 5 trata de otra cosa."}
+    monkeypatch.setattr(marcos, "preguntar_claude", lambda *a: json.dumps(resp))
+    assert marcos._con_claude(object(), "m", n)["coherente"]
