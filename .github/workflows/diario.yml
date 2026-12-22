@@ -2,7 +2,9 @@ name: Diario
 
 on:
   schedule:
-    - cron: "17 10 * * *"   # todos los días, 7:17 de la mañana en Chile (verano)
+    # Respaldo de la corrida de las 6:33. GitHub usa hora universal: 11:17 UTC son las 8:17 en verano y las 7:17 en
+    # invierno, siempre después de las 6:33 (con 10:17 quedaba a las 6:17 en invierno y la corrida se duplicaba).
+    - cron: "17 11 * * *"
   workflow_dispatch:
     inputs:
       lectura:
@@ -11,6 +13,10 @@ on:
         default: false
       publicar_igual:
         description: "Publicar aunque falle un control de calidad"
+        type: boolean
+        default: false
+      forzar:
+        description: "Correr aunque ya haya datos de hoy"
         type: boolean
         default: false
 
@@ -27,7 +33,8 @@ concurrency:
 jobs:
   # La corrida principal la lanza cada mañana una tarea programada de Claude (6:33 en Chile), porque GitHub
   # largaba la programada con 5 a 9 horas de atraso. La hora de GitHub queda de respaldo: si ya hay datos de
-  # hoy, no se repite la corrida. La segunda y tercera tanda de Instagram son la acción «Instagram» (7:47 y 16:43
+  # hoy, no se repite la corrida, venga de donde venga (salvo con «forzar»). La segunda y tercera tanda de
+  # Instagram son la acción «Instagram» (8:47 y 17:43 en verano, 7:47 y 16:43 en invierno
   # de Chile); antes la segunda era un trabajo aquí que esperaba 50 minutos sin hacer nada.
   revisar:
     runs-on: ubuntu-latest
@@ -42,8 +49,10 @@ jobs:
       - id: r
         run: |
           generado=$(python3 -c "import json; print(json.load(open('site/data/latest.json')).get('generado', ''))" 2>/dev/null || true)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$generado" = "$(date -u +%F)" ]; then
-            echo "Ya hay datos de hoy ($generado): la corrida de respaldo no se repite."
+          # Ninguna corrida se repite si ya hay datos de hoy (la de respaldo, o una segunda que lance la tarea de las
+          # 6:33), salvo que se lance a mano con «forzar».
+          if [ "${{ inputs.forzar }}" != "true" ] && [ "$generado" = "$(date -u +%F)" ]; then
+            echo "Ya hay datos de hoy ($generado): no se repite la corrida (para repetirla, lanzarla con «forzar»)."
             echo "correr=false" >> "$GITHUB_OUTPUT"
           else
             echo "correr=true" >> "$GITHUB_OUTPUT"

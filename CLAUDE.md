@@ -17,8 +17,10 @@
 ## Corridas
 
 - La corrida «Diario» la lanza la tarea programada «Lanzar Diario de Afluentes» a las 6:33 de Chile; la hora de GitHub
-  (7:17) queda de respaldo y no repite si ya hay datos del día. La segunda y tercera tanda de Instagram son la acción
-  «Instagram», con horas de GitHub a las 7:47 y 16:43 de Chile (si se atrasan no importa).
+  (11:17 UTC: 8:17 en verano, 7:17 en invierno) queda de respaldo. Ninguna corrida se repite si ya hay datos del día:
+  para repetirla a mano, lánzala con `-f "inputs[forzar]=true"`. La segunda y tercera tanda de Instagram son la acción
+  «Instagram» (11:47 y 20:43 UTC: 8:47 y 17:43 en verano, 7:47 y 16:43 en invierno; si se atrasan no importa).
+  GitHub usa hora universal: las horas en Chile cambian una hora con el horario de invierno.
 - «Diagnóstico IA» muestra por qué la IA deja o descarta cada narrativa candidata, sin publicar nada.
 - Criterios de la IA: `config/correcciones_ia.yaml` (criterios y casos que Cata decidió). La IA los lee en cada
   corrida; la revisión de los lunes le muestra a Cata las decisiones dudosas de la semana y anota ahí sus respuestas.
