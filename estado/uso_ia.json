@@ -417,6 +417,29 @@
    "entrada": 135007,
    "salida": 14995,
    "llamadas": 36
+  },
+  {
+   "fecha": "2026-12-22",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 3,
+     "entrada": 12896,
+     "salida": 1908
+    },
+    "fusion": {
+     "llamadas": 1,
+     "entrada": 8548,
+     "salida": 627
+    },
+    "narrativas": {
+     "llamadas": 20,
+     "entrada": 53193,
+     "salida": 3336
+    }
+   },
+   "entrada": 74637,
+   "salida": 5871,
+   "llamadas": 24
   }
  ]
 }

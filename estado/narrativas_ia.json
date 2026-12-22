@@ -3,22 +3,22 @@
  "candidatas": 20,
  "detalle": [
   {
-   "id": "medi-62cac9ed8e26",
+   "id": "medi-c99a018bd959",
    "tema": "medio_ambiente",
    "nombre": "Contaminación del río Mapocho por Anglo American",
    "fuentes": [
-    127,
-    46
+    139,
+    45
    ],
    "queda": true,
    "motivo": "coherente"
   },
   {
-   "id": "depo-8e47ccea980b",
+   "id": "depo-aea841b6fb47",
    "tema": "deporte_espectaculos",
-   "nombre": "Titulares sin tema común",
+   "nombre": "Titulares sobre Navidad sin noticia común",
    "fuentes": [
-    70,
+    57,
     0
    ],
    "queda": false,
@@ -30,7 +30,7 @@
    "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
    "fuentes": [
     43,
-    39
+    38
    ],
    "queda": true,
    "motivo": "coherente"
@@ -40,11 +40,33 @@
    "tema": "gobierno_politica",
    "nombre": "Cuarto cambio de gabinete de Kast",
    "fuentes": [
-    41,
-    32
+    43,
+    35
    ],
    "queda": true,
    "motivo": "coherente"
+  },
+  {
+   "id": "medi-398fdb3c9752",
+   "tema": "medio_ambiente",
+   "nombre": "Polémica por campaña de CONAF con IA",
+   "fuentes": [
+    40,
+    22
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "medi-4995d5ec9d1d",
+   "tema": "medio_ambiente",
+   "nombre": "Zona de catástrofe por El Niño en el norte",
+   "fuentes": [
+    33,
+    22
+   ],
+   "queda": true,
+   "motivo": "la IA dijo mezcla, pero 70 % de la muestra es la misma noticia"
   },
   {
    "id": "econ-cf98929c6c46",
@@ -52,29 +74,7 @@
    "nombre": "Bono extraordinario por hijo anunciado por Kast",
    "fuentes": [
     33,
-    33
-   ],
-   "queda": true,
-   "motivo": "coherente"
-  },
-  {
-   "id": "medi-e31831f19565",
-   "tema": "medio_ambiente",
-   "nombre": "Sin tema común claro",
-   "fuentes": [
-    32,
-    0
-   ],
-   "queda": false,
-   "motivo": "mezcla (0 % de la muestra en la noticia principal)"
-  },
-  {
-   "id": "medi-8ac74eb5e383",
-   "tema": "medio_ambiente",
-   "nombre": "Tornado EF0 afecta viviendas en Puerto Montt",
-   "fuentes": [
-    32,
-    31
+    29
    ],
    "queda": true,
    "motivo": "coherente"
@@ -82,13 +82,24 @@
   {
    "id": "prob-e3ba0740cb1c",
    "tema": "probidad_justicia",
-   "nombre": "Investigación por reconstrucción de El Olivar",
+   "nombre": "Investigación contra exministro Poduje por reconstrucción",
    "fuentes": [
     29,
-    24
+    28
    ],
    "queda": true,
    "motivo": "coherente"
+  },
+  {
+   "id": "econ-49dcf7f11561",
+   "tema": "economia",
+   "nombre": "Asunción de Antonio Walker en la CPC",
+   "fuentes": [
+    28,
+    28
+   ],
+   "queda": true,
+   "motivo": "la IA dijo mezcla, pero 95 % de la muestra es la misma noticia"
   },
   {
    "id": "econ-08b4f6a7fdac",
@@ -96,18 +107,29 @@
    "nombre": "Nominación de Fontaine al Banco Central",
    "fuentes": [
     28,
-    16
+    17
    ],
    "queda": false,
-   "motivo": "mezcla (62 % de la muestra en la noticia principal)"
+   "motivo": "mezcla (65 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "segu-37ff16afe68c",
+   "tema": "seguridad",
+   "nombre": "Sindicato mafioso y Fadechi en Biobío",
+   "fuentes": [
+    27,
+    8
+   ],
+   "queda": false,
+   "motivo": "mezcla (32 % de la muestra en la noticia principal)"
   },
   {
    "id": "trab-1dcbed5de72a",
    "tema": "trabajo_pensiones",
-   "nombre": "Ministro Schalper y revisión de la Ley de 40 Horas",
+   "nombre": "Debate sobre revisar la Ley de 40 Horas",
    "fuentes": [
     25,
-    22
+    20
    ],
    "queda": true,
    "motivo": "coherente"
@@ -115,10 +137,10 @@
   {
    "id": "gobi-f5134c57f4d3",
    "tema": "gobierno_politica",
-   "nombre": "Cambio de gabinete con Ramírez en Energía",
+   "nombre": "Nuevos ministros Ramírez y Schalper en gabinete",
    "fuentes": [
     25,
-    17
+    25
    ],
    "queda": true,
    "motivo": "coherente"
@@ -137,10 +159,10 @@
   {
    "id": "trab-c2be0b0c2c53",
    "tema": "trabajo_pensiones",
-   "nombre": "Rechazo del IFE para cesantes",
+   "nombre": "Rechazo al IFE para cesantes en el Senado",
    "fuentes": [
     24,
-    22
+    23
    ],
    "queda": true,
    "motivo": "coherente"
@@ -157,12 +179,12 @@
    "motivo": "coherente"
   },
   {
-   "id": "trab-db3d40661d72",
+   "id": "trab-2f10234062d8",
    "tema": "trabajo_pensiones",
-   "nombre": "Nuevo ministro del Trabajo Diego Schalper",
+   "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
    "fuentes": [
-    23,
-    21
+    22,
+    19
    ],
    "queda": true,
    "motivo": "coherente"
@@ -181,7 +203,7 @@
   {
    "id": "tecn-95e6302af204",
    "tema": "tecnologia",
-   "nombre": "Inteligencia artificial en la sociedad chilena",
+   "nombre": "Inteligencia artificial en la actualidad",
    "fuentes": [
     19,
     19

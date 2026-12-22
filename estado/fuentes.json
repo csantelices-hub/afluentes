@@ -1,13 +1,7 @@
 {
  "fecha": "2026-12-22",
- "titulares": 619,
+ "titulares": 238,
  "fuentes_sin_datos": [
-  {
-   "fuente": "La Rata",
-   "nicho": "jovenes",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
   {
    "fuente": "El Austral de Osorno",
    "nicho": "regiones",
@@ -15,19 +9,7 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Asociación Chilena de Municipalidades",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Radio María Chile",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Opus Dei Chile",
    "nicho": "fe",
    "canal": "web",
    "motivo": "sin titulares"
@@ -54,17 +36,17 @@
   "Tu Deporte Radio (TDR Conce)"
  ],
  "google": {
-  "consultadas": 316,
+  "consultadas": 315,
   "fallidas": 0,
   "caido": false
  },
  "instagram": {
-  "publicaciones": 438,
+  "publicaciones": 54,
   "cuentas_con_error": 0,
-  "consultas": 80,
-  "pendientes": 423,
-  "en_pausa": 2,
-  "parada": "presupuesto de 80 consultas",
-  "al_dia": 1
+  "consultas": 22,
+  "pendientes": 467,
+  "en_pausa": 8,
+  "parada": "Meta informa 85% del tope usado",
+  "al_dia": 9
  }
 }
