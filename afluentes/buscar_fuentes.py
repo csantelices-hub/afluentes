@@ -311,7 +311,7 @@ def revisar_ig(handle: str) -> dict:
         try:
             g = Graph()
             d = g.get(g.yo, fields=f"business_discovery.username({handle}){{username,name,followers_count,media_count,"
-                                   f"media.limit(5){{timestamp}}}}")["business_discovery"]
+                                   f"media.limit(25){{timestamp}}}}")["business_discovery"]
         except Exception as exc:
             msg = limpiar(exc)
             if re.match(r"(4|17|32|613|80002):", msg) or "limit" in msg.lower():
@@ -319,7 +319,7 @@ def revisar_ig(handle: str) -> dict:
                 time.sleep(1200)
                 try:
                     d = g.get(g.yo, fields=f"business_discovery.username({handle}){{username,name,followers_count,media_count,"
-                                           f"media.limit(5){{timestamp}}}}")["business_discovery"]
+                                           f"media.limit(25){{timestamp}}}}")["business_discovery"]
                 except Exception as exc2:
                     msg = limpiar(exc2)
                     if re.match(r"(4|17|32|613|80002):", msg):
@@ -329,7 +329,14 @@ def revisar_ig(handle: str) -> dict:
                 return {"handle": handle, "error": msg[:100]}
     fechas = [m["timestamp"][:10] for m in (d.get("media") or {}).get("data", [])]
     return {"handle": d.get("username", handle), "nombre": d.get("name", ""), "seguidores": d.get("followers_count"),
-            "publicaciones": d.get("media_count"), "ultima": max(fechas, default=None)}
+            "publicaciones": d.get("media_count"), "ultima": max(fechas, default=None), "ultimos_30": _recientes(fechas)}
+
+
+def _recientes(fechas: list, dias: int = 30) -> int:
+    """Cuántas publicaciones hubo en los últimos `dias` (de las que entrega la API o el feed: hasta 25 o 15).
+    Sirve para preferir fuentes que publican seguido, no solo que publicaron alguna vez hace poco."""
+    desde = (hoy() - dt.timedelta(days=dias)).isoformat()
+    return sum(1 for f in fechas if f and f >= desde)
 
 
 def revisar_yt(ref: str) -> dict:
@@ -347,7 +354,8 @@ def revisar_yt(ref: str) -> dict:
             cid = m.group(1)
         feed = _feed(URL_YT.format(cid=cid))
         fechas = [_fecha(e) for e in feed.entries]
-        return {"ref": ref, "cid": cid, "titulo": feed.feed.get("title", ""), "ultima": max(fechas, default=None)}
+        return {"ref": ref, "cid": cid, "titulo": feed.feed.get("title", ""), "ultima": max(fechas, default=None),
+                "ultimos_30": _recientes(fechas)}
     except Exception as exc:
         return {"ref": ref, "error": type(exc).__name__}
 
