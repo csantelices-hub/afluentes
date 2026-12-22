@@ -34,7 +34,7 @@ nichos:
       - {nombre: FIMA, dominio: fima.cl, rss: 'https://www.fima.cl/feed/', instagram: fima_ong}
       - {nombre: Greenpeace Chile, dominio: greenpeace.org/chile, rss: 'https://www.greenpeace.org/chile/feed/', instagram: greenpeacecl, youtube: UCiCV6gIkG9wtUHLz6Km7jxA}
       - {nombre: Fundación Terram, dominio: terram.cl, instagram: fundacion_terram}
-      - {nombre: Chile Sustentable, dominio: chilesustentable.net}
+      - {nombre: Chile Sustentable, dominio: chilesustentable.net, youtube: UCbBRfzu0XWqNdM1uJsvaoqQ}
       - {nombre: OLCA, dominio: olca.cl, instagram: olca_chile}
       - {nombre: Ladera Sur, dominio: laderasur.com, instagram: laderasur}
       - {nombre: País Circular, dominio: paiscircular.cl, instagram: paiscircular}
@@ -63,8 +63,8 @@ nichos:
       - {nombre: Gabriel León, instagram: gabrielleon_p}
       - {nombre: José Maza, instagram: therealprofemaza}
       - {nombre: Maisa Rojas, instagram: maisarojas}
-      - {nombre: Estefanía González, instagram: estefaniagglez}
       - {nombre: Diego Ibáñez, instagram: diegoibnz}
+      - {nombre: Uno Punto Cinco, dominio: unopuntocinco.org, youtube: '@uno.cincolatam'}
 
   futbol:
     nombre: Fútbol y deportes
@@ -94,9 +94,6 @@ nichos:
       - {nombre: 'Manuela Urroz (hockey césped, capitana de las Diablas)', instagram: manuurroz}
       - {nombre: Revista Boxeadores, dominio: boxeadores.cl, instagram: revistaboxeadores, youtube: '@revistaboxeadores', x: boxeadorescl}
       - {nombre: 'Eduardo "Nazareno" Zuleta (boxeo, Copiapó)', instagram: nazareno_team, region: Atacama}
-      - {nombre: Francisca Zúñiga (tenis playa), instagram: franzuniga_beachtennis}
-      - {nombre: 'Cristóbal Henríquez (ajedrez, gran maestro)', instagram: c.henriquez.v}
-      - {nombre: 'Javiera Gómez (ajedrez, Valdivia)', instagram: javigomez_maestra_ajedrez, region: Los Ríos}
       - {nombre: Fernando González (tenis), dominio: fernandogonzalez.cl, instagram: fergonzalezel}
       - {nombre: Paulina Contreras Cazenave (atletismo), instagram: paulicaze}
       - {nombre: Katherinne Wollermann (paracanotaje), instagram: wollermannn}
@@ -104,12 +101,10 @@ nichos:
       - {nombre: Asojub (Asociación de Jugadores de Básquetbol de Chile), instagram: asojubchile}
       - {nombre: Séptimo Game, dominio: septimogame.cl, instagram: septimo_game, x: Septimo_Game}
       - {nombre: El Deportero, dominio: eldeportero.cl}
-      - {nombre: Juan Cristóbal Guarello (periodista), instagram: guarellomasquefutbol}
       - {nombre: Magallanes Deportes (noticias), dominio: magallanesdeportes.cl, rss: 'https://www.magallanesdeportes.cl/feeds/posts/default', instagram: magallanesdeportescl, region: Magallanes}
       - {nombre: Picado TV Chile, instagram: picadotv_chile, youtube: '@picadotv_chile'}
       - {nombre: Ciclismo Laboral, dominio: ciclismolaboral.cl, rss: 'https://ciclismolaboral.cl/feed/', instagram: ciclismolaboralchile, x: ciclismolaboral}
       - {nombre: Contragolpe, dominio: contragolpe.cl, instagram: contragolpe.cl, x: contragolpecl}
-      - {nombre: Christiane (Tiane) Endler, instagram: tianeendler}
       - {nombre: Arturo Vidal, instagram: kingarturo23oficial}
       - {nombre: Alexis Sánchez, instagram: alexis_officia1}
       - {nombre: Claudio Bravo, instagram: claudiobravo1}
@@ -118,6 +113,11 @@ nichos:
       - {nombre: Alejandro Tabilo, instagram: tabilo97}
       - {nombre: Francisca Crovetto, instagram: fran.crovetto}
       - {nombre: Marcelo Salas, instagram: marcelosalas11}
+      - {nombre: Fútbol y Parrilla, youtube: UCbEguSuLpiwXDlyzt0vnKgA}
+      - {nombre: Somos Chile (hinchas de Colo-Colo), youtube: UCxajQHYgVtJ0Lkrlbp8oo7A}
+      - {nombre: Golazo FM, youtube: UCZn2tzdghsziqaZphYiN_hw}
+      - {nombre: BlueManiatics (hinchas de la U), youtube: UCyevyzTy9tiy14Y3edMpOkQ}
+      - {nombre: La Arenga del Abuelo, instagram: arengadelabuelo}
 
   farandula:
     nombre: Farándula y entretenimiento
@@ -142,7 +142,7 @@ nichos:
       - {nombre: Fotech, dominio: fotech.cl, instagram: fotech.cl, x: Fotechcl}
       - {nombre: Rockaxis, dominio: rockaxis.com, instagram: rockaxisoficial, x: rockaxisoficial}
       - {nombre: El Shot con Juanma Astorga, rss: 'https://anchor.fm/s/10ba986f0/podcast/rss'}
-      - {nombre: TVenserio, dominio: tvenserio.com, instagram: tvenserio_, youtube: '@TVenseriocom', x: tvenseriocom}
+      - {nombre: TVenserio, dominio: tvenserio.com, instagram: tvenseriocom_, youtube: '@TVenseriocom', x: tvenseriocom}
       - {nombre: Expertas en Nada, rss: 'https://www.omnycontent.com/d/playlist/672e6887-baad-4a3e-967a-aeb700df215a/63ccd047-d490-46c9-b99a-aebc0148262d/1aa8e59d-5e1c-4072-b18f-aebc014b6c40/podcast.rss', instagram: expertas_ennada}
       - {nombre: Bombastic con Cecilia Gutiérrez, rss: 'https://www.omnycontent.com/d/playlist/672e6887-baad-4a3e-967a-aeb700df215a/644ed6ce-11b0-490a-a8ab-b0ae010b333f/ab6d844c-089b-4cc3-a35a-b0ae010b336e/podcast.rss'}
       - {nombre: Katteyes, instagram: katteyes}
@@ -215,7 +215,6 @@ nichos:
       - {nombre: Sofofa, dominio: sofofa.cl, instagram: sofofachile, youtube: '@SofofaChile', postura: derecha}
       - {nombre: Cámara Chilena de la Construcción, dominio: cchc.cl, instagram: camarachilenadelaconstruccion}
       - {nombre: Cámara Nacional de Comercio, dominio: cnc.cl, instagram: camaranacionalfg}
-      - {nombre: Conapyme, dominio: conapyme.cl, instagram: conapyme}
       - {nombre: Asech Asociación de Emprendedores, dominio: asech.cl, instagram: asech_ag, youtube: UCxXIECOlduJGm6TTiwTxd3g}
       - {nombre: Endeavor Chile, dominio: endeavor.cl, rss: 'https://endeavor.cl/feed/', instagram: endeavorcl, youtube: '@endeavorCL'}
       - {nombre: Fundación Sol, dominio: fundacionsol.cl, instagram: lafundacionsol, youtube: UCfUApk-idUSz0Nzc8qn0bOg, postura: izquierda}
@@ -234,13 +233,12 @@ nichos:
       - {nombre: Rankia Chile, dominio: rankia.cl, instagram: rankialatam, youtube: '@Rankialatam'}
       - {nombre: Cámara de Comercio y Turismo de Valparaíso, dominio: cctvalpo.cl, rss: 'https://cctvalpo.cl/feed/', instagram: cctvalpo.cl, region: Valparaíso}
       - {nombre: Cámara de la Producción y del Comercio de Concepción, dominio: cpcc.cl, instagram: cpcbiobio, region: Biobío}
-      - {nombre: Asociación de Industriales de Antofagasta, dominio: aia.cl, instagram: Industrialesdeantofagasta, region: Antofagasta}
+      - {nombre: Asociación de Industriales de Antofagasta, dominio: aia.cl, instagram: industrialesdeantofagasta, region: Antofagasta}
       - {nombre: Corproa Atacama, dominio: corproa.cl, instagram: corproa.cl, region: Atacama}
       - {nombre: Consejo Minero, dominio: consejominero.cl, instagram: consejominero}
       - {nombre: Sonami, dominio: sonami.cl, instagram: sonamicl}
       - {nombre: Chocale, dominio: chocale.cl, rss: 'https://chocale.cl/feed/', instagram: chocalecl, youtube: UCuD3OzD_aNcTJ5M_epEewYA}
       - {nombre: Fundación ChileMujeres, dominio: chilemujeres.cl, rss: 'https://www.chilemujeres.cl/feed/', instagram: fundacion_chilemujeres, youtube: UCDnBBiq7Ya_Qzt9PXxey63g}
-      - {nombre: Conupia (Confederación Nacional de la Pequeña Industria y Artesanado), instagram: conupia}
       - {nombre: CNDC Confederación Nacional de Dueños de Camiones, dominio: cndc.cl, x: cndcchile}
       - {nombre: Bloomberg Línea, dominio: bloomberglinea.com, instagram: bloomberglinea, youtube: UCt4iMhUHxnKfxJXIW36Y4Rw}
       - {nombre: Sociedad Nacional de Agricultura, dominio: sna.cl, instagram: sna_chile, secundario: regiones}
@@ -253,6 +251,9 @@ nichos:
       - {nombre: Reporte Minero, dominio: reporteminero.cl, instagram: reporteminero}
       - {nombre: Revista Electricidad, dominio: revistaei.cl}
       - {nombre: Revista Nueva Minería y Energía, dominio: nuevamineria.com}
+      - {nombre: Camino Financiero, instagram: camino.financiero, youtube: '@camino.financiero'}
+      - {nombre: Con Peras y Finanzas, instagram: perasyfinanzas}
+      - {nombre: Javiera Quiroga, instagram: javieraquiroga}
 
   hogar:
     nombre: Hogar, familia y consumo
@@ -288,11 +289,10 @@ nichos:
       - {nombre: Fundación Crianza Compartida, dominio: fundacioncrianzacompartidachile.cl, instagram: fundacion_crianza_compartida, youtube: '@Fundacioncrianzacompartidacl', x: CrianzaCl}
       - {nombre: Francisco Ackermann, instagram: francisco.ackermann}
       - {nombre: El Pincoyazo, dominio: pincoyazo.cl, instagram: elpincoyazo, region: Metropolitana, postura: izquierda}
-      - {nombre: Confepa (Confederación de Padres y Apoderados), instagram: confepa_chile, x: confepachile, postura: derecha}
-      - {nombre: Mi Derecho a Educar, dominio: miderechoaeducar.cl, instagram: miderechoaeducar, x: MiDerechoEducar, postura: derecha}
-      - {nombre: Sobrevivientes Megaincendio (Viña del Mar), instagram: sobrevivientesmegaincendio, region: Valparaíso}
       - {nombre: Criar sin morir en el intento (Emilia Aguilera), dominio: criarsinmorirenelintento.com, instagram: criarsinmorirenelintento}
       - {nombre: Red Chilena de Crianza Respetuosa, dominio: redcrianzarespetuosa.cl, rss: 'https://redcrianzarespetuosa.cl/feed/', instagram: redcrianzarespetuosa.cl}
+      - {nombre: Con Mis Hijos No Te Metas, instagram: conmishijosnocl, postura: derecha}
+      - {nombre: Fundación Sobrevivientes (megaincendio Viña del Mar), instagram: f.sobrevivientes, region: Valparaíso}
 
   salud:
     nombre: Salud y bienestar
@@ -300,20 +300,17 @@ nichos:
     fuentes:
       - {nombre: Sebastián Ugarte, instagram: ugarte.sebastian}
       - {nombre: Colegio Médico, dominio: colegiomedico.cl, instagram: colmed_chile}
-      - {nombre: Carolina Herrera (Dra.), instagram: dracaroherrera}
+      - {nombre: Carolina Herrera (Dra.), instagram: doctoracarolinaherrera}
       - {nombre: María Luisa Cordero, instagram: dra.marialuisacordero, postura: derecha}
-      - {nombre: Jaime Mañalich, dominio: manalich.cl, postura: derecha}
-      - {nombre: Marcia Otto (matrona), instagram: sexualidadymatroneria}
       - {nombre: Andrés Tapia Mingo, instagram: urotapiamingo}
       - {nombre: Elizabeth Zúñiga (Dra.), instagram: draelizabethzuniga, region: Biobío}
       - {nombre: Dr. Nico Soto, instagram: drnicosoto}
       - {nombre: Dr. Ricardo Soto, instagram: dr.ricardosoto}
       - {nombre: Soledad Grunert, instagram: psicologa.solegrunert}
-      - {nombre: Isapres de Chile, dominio: isapresdechile.cl, postura: derecha}
+      - {nombre: Isapres de Chile, dominio: isapresdechile.cl, instagram: lasisapresdechile, postura: derecha}
       - {nombre: Camilo Aguilera (Psicología Geek), instagram: psico.camiloperegrino}
-      - {nombre: Soledad Mella, instagram: ps.soledadmellam, region: Biobío}
       - {nombre: Macarena Samhan (Dra.), instagram: macasamhan}
-      - {nombre: María Ignacia Carrasco (Dra.), instagram: doctora.micarrasco}
+      - {nombre: María Ignacia Carrasco (Dra.), instagram: mariacarrasco}
       - {nombre: Colegio de Enfermeras, dominio: colegiodeenfermeras.cl, instagram: colegiodeenfermeras}
       - {nombre: Colegio de Psicólogos, dominio: colpsi.cl, rss: 'https://www.colpsi.cl/feed/', instagram: colpsichile, youtube: '@colpsichile'}
       - {nombre: Colegio de Nutricionistas, dominio: colegiodenutricionistas.cl, rss: 'https://colegiodenutricionistas.cl/feed/', instagram: colegio_de_nutricionistas}
@@ -324,15 +321,13 @@ nichos:
       - {nombre: Sociedad Chilena de Enfermedades Respiratorias, dominio: serchile.cl, instagram: s.e.r.chile}
       - {nombre: Escuela de Salud Pública UChile, dominio: saludpublica.uchile.cl, instagram: esp.uchile}
       - {nombre: Centro de Políticas Públicas UC (Salud), dominio: politicaspublicas.uc.cl, instagram: centrodepoliticaspublicasuc}
-      - {nombre: Observatorio Chileno de Salud Pública, dominio: ochisap.cl, rss: 'https://www.ochisap.cl/feed/'}
       - {nombre: Fundación Todo Mejora, dominio: todomejora.org, instagram: todomejora}
       - {nombre: Fundación José Ignacio, dominio: fundacionjoseignacio.org, instagram: fundacionjoseignacio, youtube: UCiwDDM--NZbEbUtmzn1CY8w}
       - {nombre: Leyla Facuse, instagram: nutricionista.leylafacuse}
       - {nombre: Gabriel Aedo (Dr.), instagram: dermaedo}
-      - {nombre: Podcast Lista de Espera, rss: 'https://listadeespera.libsyn.com/rss'}
       - {nombre: CIPS UDD (Centro de Investigación en Políticas Sociales), dominio: gobierno.udd.cl/cips, instagram: cips_udd}
       - {nombre: Médichi (UChile), dominio: medichi.cl, rss: 'https://medichi.uchile.cl/feed/', instagram: medichi_uchile, youtube: UCp0XNkZWUMW55QDo57EzUyg}
-      - {nombre: Ginecólogas Chile, instagram: ginecologaschile}
+      - {nombre: Ginecólogas Chile, instagram: ginecologas_chile}
       - {nombre: FECHER Federación Chilena de Enfermedades Raras, instagram: fecher.cl}
       - {nombre: FENPOF Chile, instagram: fenpof_chile}
       - {nombre: Fundación Me Muevo, dominio: memuevo.cl, instagram: memuevocl}
@@ -346,6 +341,12 @@ nichos:
       - {nombre: Fundación Duchenne Chile, instagram: duchennechile}
       - {nombre: Corporación Esclerosis Múltiple Chile, instagram: corpemchile}
       - {nombre: Fundación Diabetes Juvenil, dominio: diabeteschile.cl, rss: 'https://diabeteschile.cl/feed/', instagram: diabeteschile, youtube: UC7emhrbOGEIDl_N1hEGNsOA}
+      - {nombre: Enrique Paris (Dr.), instagram: drenriqueparism, postura: derecha}
+      - {nombre: Catalina Fullerton (Dra.), instagram: dra.fullerton}
+      - {nombre: Observatorio del Cáncer, instagram: observatoriodelcancer}
+      - {nombre: Confederación Fenats Nacional, instagram: confederacionfenatsnacional, postura: izquierda}
+      - {nombre: Colegio de Kinesiólogos, dominio: ckch.cl, instagram: colkine}
+      - {nombre: Colegio de Cirujanos Dentistas, dominio: colegiodentistas.cl, instagram: colegiodentistas}
 
   mascotas:
     nombre: Mascotas y animales
@@ -358,8 +359,8 @@ nichos:
       - {nombre: Fundación Vegetarianos Hoy, instagram: vegetarianos_hoy}
       - {nombre: Mestizos Magazine, dominio: mestizos.cl, rss: 'https://www.mestizos.cl/rss/global.xml', instagram: mestizosmagazine, x: mestizos_cl}
       - {nombre: Dr. Enzo Roubaud, instagram: dr.roubaud}
-      - {nombre: Corporación ACLAS (Animalistas Coquimbo-La Serena), dominio: corporacionaclas.com, instagram: corporacion.aclas, x: AdoptaLaSerena, region: Coquimbo}
       - {nombre: Ladera Sur Fauna, dominio: laderasur.com/fauna, youtube: UCQ-gQTzv3XhoFdVnrdJXAdg}
+      - {nombre: ONG Te Protejo, dominio: ongteprotejo.org, instagram: teprotejo}
 
   jovenes:
     nombre: Jóvenes y cultura urbana
@@ -388,7 +389,7 @@ nichos:
       - {nombre: FEUACh Valdivia (Federación de Estudiantes U. Austral), instagram: feuachvaldivia, region: Los Ríos}
       - {nombre: ACES (Asamblea Coordinadora de Estudiantes Secundarios), instagram: aceschile, postura: izquierda}
       - {nombre: El PUClítico, dominio: elpuclitico.cl, instagram: el_puclitico, youtube: '@El_PUCliticoChile', x: El_PUClitico}
-      - {nombre: Movimiento Gremial UC, instagram: mguc, x: mguc, postura: derecha}
+      - {nombre: Movimiento Gremial UC, instagram: movimientogremialuc, x: mguc, postura: derecha}
       - {nombre: Solidaridad UC, dominio: solidaridaduc.cl, instagram: solidaridaduc, x: SolidaridadUC, postura: derecha}
       - {nombre: Juventudes Comunistas, dominio: jjcc.cl, instagram: jjcc_chile, postura: izquierda, secundario: izquierda}
       - {nombre: Juventud Republicana, instagram: jurepublicana, postura: derecha}
@@ -397,7 +398,7 @@ nichos:
       - {nombre: Pablo Chill-E, instagram: shishibosspaulito}
       - {nombre: DrefQuila, instagram: dref_kun, youtube: UCCJ0kCaWlCtL6fSaPDr2-_A}
       - {nombre: Cristopher Rojas, instagram: cris._rojas, region: Metropolitana, postura: derecha, secundario: derecha}
-      - {nombre: Los Jóvenes Politiqueros, postura: derecha, secundario: derecha}
+      - {nombre: Juventud Evópoli RM, instagram: juventudevopolirm, region: Metropolitana, postura: derecha}
 
   regiones:
     nombre: Regiones y mundo rural
@@ -450,7 +451,6 @@ nichos:
       - {nombre: El Austral de Osorno, dominio: soychile.cl/osorno, region: Los Lagos}
       - {nombre: La Estrella de Chiloé, dominio: soychile.cl/chiloe, region: Los Lagos}
       - {nombre: El Divisadero, dominio: eldivisadero.cl, instagram: eldivisadero.cl, region: Aysén}
-      - {nombre: El Diario de Aysén, dominio: diarioaysen.cl, region: Aysén}
       - {nombre: El Pingüino, dominio: elpinguino.com, instagram: elpinguinomultimedia, region: Magallanes}
       - {nombre: Radio Cooperativa Regiones, dominio: cooperativa.cl, instagram: cooperativa}
       - {nombre: ANAMURI (mujeres rurales e indígenas), dominio: anamuri.cl, rss: 'https://anamuri.cl/feed/', instagram: anamuriag, youtube: '@anamuriasociacion', postura: izquierda}
@@ -462,6 +462,8 @@ nichos:
       - {nombre: Asociación de Municipalidades de Chile (AMUCH), dominio: amuch.cl, instagram: amuchchile}
       - {nombre: Soy Valparaíso, dominio: soychile.cl/valparaiso, region: Valparaíso}
       - {nombre: Soy Puerto Montt, dominio: soychile.cl/puerto-montt, region: Los Lagos}
+      - {nombre: Interpatagonia Noticias, dominio: interpatagonia.com, instagram: interpatagonia.noticias, region: Aysén}
+      - {nombre: Radio Ventisqueros, dominio: radioventisqueros.cl, region: Aysén}
 
   pueblos:
     nombre: Pueblos originarios
@@ -472,10 +474,7 @@ nichos:
       - {nombre: Radio Kurruf, dominio: radiokurruf.org, instagram: radiokurruf, youtube: UCTvSUsaQ1rBu5gj2TPXP0Mg, x: RadioKurruf, region: La Araucanía, postura: izquierda}
       - {nombre: Centro de Estudios Interculturales e Indígenas CIIR, dominio: ciir.cl, rss: 'https://ciir.cl/feed/', instagram: centro_ciir, youtube: UCcxz6cvflEqzCoYevuKmU-Q}
       - {nombre: Radio AYNI, dominio: radioayni.cl, instagram: radioayni, youtube: UCbQurlfQ8Hn1pOrLV_iWZiA, x: RadioAyni, region: Arica y Parinacota}
-      - {nombre: Elisa Loncon, instagram: elisa_loncon}
-      - {nombre: Kimeltuwe, dominio: kimeltuwe.cl, instagram: kimeltuwe, youtube: UCDO-4e9OWbbq1dYkrSAf1fQ}
-      - {nombre: Ñuke Mapu (archivo), dominio: mapuche.info, rss: 'https://mapuche.info/?format=feed&type=rss', instagram: f_nukemapu}
-      - {nombre: Comunidad de Historia Mapuche, instagram: chmapuche, region: La Araucanía}
+      - {nombre: Elisa Loncon, instagram: elisalonconantileo}
       - {nombre: Fundación Aitue, dominio: aitue.cl, instagram: fundacionaitue, region: La Araucanía, postura: centro}
       - {nombre: Moe Varua Rapa Nui, dominio: moevarua.com, rss: 'https://moevarua.com/feed/', instagram: moevarua_rapanui, region: Valparaíso}
       - {nombre: Diario Mapuche, dominio: mapuchediario.cl, rss: 'https://www.mapuchediario.cl/feed/', instagram: diariomapuche}
@@ -483,26 +482,19 @@ nichos:
       - {nombre: Consejo de Pueblos Atacameños, dominio: consejodepueblos.cl, rss: 'https://consejodepueblos.cl/?feed=rss2', instagram: comunicaciones_cpa}
       - {nombre: Fundación Pueblo Kawésqar, dominio: pueblokawesqar.org, instagram: pueblo_kawesqar}
       - {nombre: Instituto de Estudios Indígenas e Interculturales UFRO, dominio: estudiosindigenas.ufro.cl, rss: 'https://estudiosindigenas.ufro.cl/feed/', instagram: ieii_ufro, youtube: UC1r3rR0lF0198Sil7QCyk1g}
-      - {nombre: Francisco Huenchumilla (senador), instagram: senadorhuenchumilla, region: La Araucanía, postura: centro}
       - {nombre: Emilia Nuyado (diputada), instagram: diputadanuyado, region: Los Lagos, postura: izquierda}
       - {nombre: Ericka Ñanco (diputada), instagram: ericka.nanco, region: La Araucanía, postura: izquierda}
       - {nombre: Alex Nahuelquín (diputado), instagram: alex_nahuelquin, region: Los Lagos}
-      - {nombre: Ignacio Malig (director nacional CONADI)}
-      - {nombre: Herta Licán (consejera CONADI), region: Los Lagos}
-      - {nombre: Elba Matuz (consejera CONADI)}
-      - {nombre: Karen Manson (consejera CONADI)}
-      - {nombre: Javier Marihuén (consejero CONADI)}
-      - {nombre: Fabián Hilaja (consejero CONADI)}
-      - {nombre: Lila Colamar (consejera CONADI), region: Antofagasta}
-      - {nombre: Valeria Pakarati (consejera CONADI), region: Valparaíso}
-      - {nombre: Alfredo Llafquén (consejero CONADI)}
+      - {nombre: Aucán Huilcamán, instagram: aucanhuilcaman, region: La Araucanía}
+      - {nombre: Diego Ancalao, instagram: diegoancalaog, region: La Araucanía}
+      - {nombre: Fütawillimapu, dominio: futawillimapu.org, region: Los Lagos}
 
   tecnologia:
     nombre: Tecnología y gaming
     grupo: identitario
     fuentes:
       - {nombre: FayerWayer, dominio: fayerwayer.com, instagram: fayerwayeroficial}
-      - {nombre: ZeeMods, youtube: '@ZeeMods'}
+      - {nombre: ZeeMods, youtube: UCi-__gVLxwf0D0BbJl8xxCw}
       - {nombre: Emol Tecnología, dominio: emol.com/noticias/Tecnologia}
       - {nombre: TrendTIC, dominio: trendtic.cl, instagram: revistatrendtic}
       - {nombre: País Digital, dominio: paisdigital.org, instagram: fpaisdigital}
@@ -523,7 +515,6 @@ nichos:
       - {nombre: Obispado de Temuco, dominio: obispadodetemuco.cl, instagram: diocesisdetemuco, region: La Araucanía}
       - {nombre: Obispado de Punta Arenas, dominio: iglesiademagallanes.cl, region: Magallanes}
       - {nombre: Obispado de Iquique, dominio: iglesiadeiquique.cl, instagram: iglesiadeiquique, region: Tarapacá}
-      - {nombre: Arzobispado de La Serena, dominio: arzobispadodelaserena.cl, region: Coquimbo}
       - {nombre: Obispado de Rancagua, dominio: obispadoderancagua.cl, region: O'Higgins}
       - {nombre: Obispado de Talca, dominio: diocesisdetalca.cl, instagram: diocesisdetalca, region: Maule}
       - {nombre: Obispado de Chillán, dominio: diocesisdechillan.cl, rss: 'https://diocesisdechillan.cl/feed/', instagram: diocesisdechillan, youtube: UC_jr5rMoImbfn6t4acIoyVQ, region: Ñuble}
@@ -548,7 +539,8 @@ nichos:
       - {nombre: Diócesis de Los Ángeles, dominio: obispadolosangeles.cl, instagram: diocesis_stamariadelosangeles}
       - {nombre: Diócesis de Villarrica, instagram: diocesisvillarrica}
       - {nombre: Diócesis de Ancud, dominio: obispadodeancud.cl, rss: 'https://www.obispadodeancud.cl/feed/'}
-      - {nombre: Instituto de Pastoral Juvenil, dominio: institutopastoraljuvenil.cl}
+      - {nombre: Portaluz, dominio: portaluz.org}
+      - {nombre: Unión Cristiana (iglesia evangélica), youtube: UC-wwU93xQVE175shmbhU6Zg}
 
   derecha:
     nombre: Derecha digital
@@ -556,7 +548,7 @@ nichos:
     fuentes:
       - {nombre: El Líbero, dominio: ellibero.cl, rss: 'https://ellibero.cl/wp-json/wp/v2/posts', instagram: elliberocl, youtube: UCbZNo0dHLynunjSpvdAEJDA, postura: derecha}
       - {nombre: Libertad y Desarrollo, dominio: lyd.org, instagram: lydchile, youtube: UC1kBn-pkSepyMFMbLh0xRWg, postura: derecha}
-      - {nombre: Fundación para el Progreso, dominio: fppchile.org, instagram: fppchile, postura: derecha}
+      - {nombre: Fundación para el Progreso, dominio: fppchile.org, instagram: fppchile, youtube: UCc8TbSged5O_G8_eVD-YmbQ, postura: derecha}
       - {nombre: Instituto de Estudios de la Sociedad, dominio: ieschile.cl, instagram: ieschile, youtube: UCE49hneJl2fcUEdppaoFFaw, postura: derecha}
       - {nombre: Partido Republicano, dominio: partidorepublicanodechile.cl, rss: 'https://partidorepublicanodechile.cl/feed/', instagram: p_republicano, youtube: UCVp5edbX4gShxKMHCuwjCrQ, postura: derecha}
       - {nombre: UDI, dominio: udi.cl, instagram: udipopular, postura: derecha}
@@ -585,14 +577,10 @@ nichos:
       - {nombre: Arturo Squella, instagram: arturosquella, postura: derecha}
       - {nombre: Iván Poduje, instagram: ipoduje, postura: derecha}
       - {nombre: José Antonio Kast, instagram: presidente_kast, postura: derecha}
-      - {nombre: Partido Social Cristiano, dominio: partidosocialcristiano.cl, postura: derecha}
-      - {nombre: Demócratas, dominio: partidodemocratas.cl, postura: centro}
-      - {nombre: Amarillos por Chile, dominio: amarillosporchile.cl, postura: centro}
       - {nombre: Axel Kaiser, instagram: axelkaiserb, postura: derecha}
-      - {nombre: Teresa Marinovic, instagram: teremarinovic, postura: derecha}
       - {nombre: Rojo Edwards, instagram: rojoedwards, postura: derecha}
       - {nombre: Vanessa Kaiser, instagram: vanessakaiserbarents, postura: derecha}
-      - {nombre: Revista Átomo (FPP), postura: derecha}
+      - {nombre: Revista Átomo (FPP), dominio: revistaatomo.com, instagram: revistaatomo, postura: derecha}
       - {nombre: Chiara Barchiesi, instagram: barchiesi.diputada, postura: derecha}
       - {nombre: Jorge Alessandri, instagram: jorge_alessandri, postura: derecha}
       - {nombre: Andrés Longton, instagram: andreslongton, postura: derecha}
@@ -606,10 +594,8 @@ nichos:
       - {nombre: Alfredo Moreno, instagram: moreno_alfredo_, postura: derecha}
       - {nombre: Ximena Ossandón, instagram: ximenaossandon.oficial, postura: derecha}
       - {nombre: Pablo Zeballos, instagram: pablozeballos10, postura: derecha}
-      - {nombre: Juan Antonio Coloma, instagram: juanantoniocoloma, postura: derecha}
       - {nombre: Marcela Cubillos, instagram: marcelacubillossigall, postura: derecha}
       - {nombre: Guillermo Ramírez, instagram: guillermoramirezdiez, postura: derecha}
-      - {nombre: Felipe Alessandri, instagram: felipealessandri, postura: derecha}
       - {nombre: Cristián Monckeberg, instagram: cristianmonckeberg, postura: derecha}
       - {nombre: Pivotes, dominio: pivotes.cl, instagram: pivotes_cl, youtube: UCR8UKxkbkqn4NQiGgzRz52w, postura: derecha}
       - {nombre: Fundación Nueva Mente, instagram: fnuevamente, youtube: UCG49OLmyMU5Zr5-BxeJeZdQ, postura: derecha}
@@ -625,6 +611,11 @@ nichos:
       - {nombre: Viva Chile! (canal), youtube: UCwNnutxeIqT2n39lcyLGU7Q, postura: derecha}
       - {nombre: Seba Left (Sebastián Izquierdo), youtube: UCHKT946BQoqs30qs5eA1Ojw, postura: derecha}
       - {nombre: Patriotas por Chile, instagram: patriotas_por_chile, postura: derecha}
+      - {nombre: Matías Walker, instagram: matiaswalkerprieto, youtube: UCKqrLRMXwNFRfCnPQ6ZP51g, postura: centro}
+      - {nombre: Javier Olivares, instagram: javierolivaresnews, postura: derecha}
+      - {nombre: Hans Marowski, instagram: hans_marowski, postura: derecha}
+      - {nombre: Pier Karlezi, instagram: pierkarlezi, postura: derecha}
+      - {nombre: Hotuiti Teao, instagram: hotuititeao, postura: derecha}
 
   izquierda:
     nombre: Izquierda digital
@@ -645,7 +636,7 @@ nichos:
       - {nombre: El Ciudadano, dominio: elciudadano.com, postura: izquierda}
       - {nombre: Interferencia, dominio: interferencia.cl, postura: izquierda}
       - {nombre: Revista Rosa, dominio: revistarosa.cl, postura: izquierda}
-      - {nombre: Radio Nuevo Mundo, dominio: rnm.cl, postura: izquierda}
+      - {nombre: Radio Nuevo Mundo, dominio: radionuevomundo.cl, rss: 'https://radionuevomundo.cl/feed/', instagram: rnuevomundo, postura: izquierda}
       - {nombre: Resumen Chile, dominio: resumen.cl, instagram: resumen.cl, postura: izquierda}
       - {nombre: CUT Central Unitaria de Trabajadores, dominio: cut.cl, postura: izquierda}
       - {nombre: ANEF, dominio: anef.cl, postura: izquierda}
@@ -653,7 +644,7 @@ nichos:
       - {nombre: Movilh, dominio: movilh.cl, instagram: movilh, postura: izquierda}
       - {nombre: Fundación Iguales, dominio: iguales.cl, rss: 'https://iguales.cl/feed/', instagram: igualeschile, youtube: UCiyuMVzeoq7Rx6_Pz_teZ_g, postura: izquierda}
       - {nombre: Londres 38, dominio: londres38.cl, postura: izquierda}
-      - {nombre: Ukamau, dominio: ukamau.cl, postura: izquierda}
+      - {nombre: Ukamau, dominio: ukamau.cl, instagram: ukamauchile, postura: izquierda}
       - {nombre: Fundación Sol, dominio: fundacionsol.cl, instagram: lafundacionsol, postura: izquierda}
       - {nombre: Pamela Jiles, instagram: pamelajilesdiputada, postura: izquierda}
       - {nombre: Resumen Concepción, dominio: resumen.cl/concepcion, youtube: UCo_KXHDLnBe1kF42eAy3K1w, region: Biobío, postura: izquierda}
@@ -683,9 +674,11 @@ nichos:
       - {nombre: Lucía Dammert, instagram: ldammert, postura: izquierda}
       - {nombre: Ignacio Achurra, instagram: ignacioachurra, postura: izquierda}
       - {nombre: Lautaro Carmona, instagram: lautaro.carmona.soto, postura: izquierda}
-      - {nombre: Fernando Atria, instagram: fernandoatrial, postura: izquierda}
       - {nombre: Rafael Cavada, instagram: rafa_cavada, postura: izquierda}
       - {nombre: Maite Orsini, instagram: maiteorsini, postura: izquierda}
       - {nombre: Jorge Brito, instagram: jorgebritoh, postura: izquierda}
       - {nombre: Emilia Schneider, instagram: emischneiderv, postura: izquierda}
       - {nombre: Tomás Hirsch, instagram: tomashirschg, postura: izquierda}
+      - {nombre: Jaime Bassa, instagram: jaime.a.bassa, postura: izquierda}
+      - {nombre: Marcos Barraza, instagram: marcosbarrazag, postura: izquierda}
+      - {nombre: La Izquierda Diario Chile, dominio: laizquierdadiario.cl, instagram: laizquierdadiariocl, postura: izquierda}
