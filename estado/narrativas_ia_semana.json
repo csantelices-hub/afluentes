@@ -4,26 +4,48 @@
   "candidatas": 20,
   "detalle": [
    {
-    "id": "medi-d2cf8e73ec5b",
+    "id": "medi-212a1bd63d6e",
     "tema": "medio_ambiente",
-    "nombre": "Contaminación del río Mapocho por Anglo American",
+    "nombre": "Contaminación del río Mapocho por Los Bronces",
     "fuentes": [
-     145,
-     47
+     130,
+     66
     ],
     "queda": true,
     "motivo": "coherente"
    },
    {
-    "id": "depo-27aeb9c568cc",
-    "tema": "deporte_espectaculos",
-    "nombre": "Sin noticia principal común",
+    "id": "medi-1f2f8373d050",
+    "tema": "medio_ambiente",
+    "nombre": "Derrames de Anglo American en Los Bronces",
     "fuentes": [
-     70,
-     0
+     96,
+     57
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 100 % de la muestra es la misma noticia"
+   },
+   {
+    "id": "depo-34e6e3652fcf",
+    "tema": "deporte_espectaculos",
+    "nombre": "Rechazo del IFE para cesantes",
+    "fuentes": [
+     88,
+     27
     ],
     "queda": false,
-    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (68 % de la muestra en la noticia principal)"
+   },
+   {
+    "id": "medi-398fdb3c9752",
+    "tema": "medio_ambiente",
+    "nombre": "Campaña de Conaf con IA contra incendios",
+    "fuentes": [
+     58,
+     25
+    ],
+    "queda": false,
+    "motivo": "mezcla (48 % de la muestra en la noticia principal)"
    },
    {
     "id": "gobi-1cdac8cd8a08",
@@ -31,10 +53,10 @@
     "nombre": "Cuarto cambio de gabinete de Kast",
     "fuentes": [
      44,
-     40
+     42
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas"
    },
    {
     "id": "gobi-fe621e7d30bd",
@@ -48,28 +70,6 @@
     "motivo": "coherente"
    },
    {
-    "id": "medi-4995d5ec9d1d",
-    "tema": "medio_ambiente",
-    "nombre": "Zona de catástrofe por El Niño en la pesca",
-    "fuentes": [
-     35,
-     26
-    ],
-    "queda": true,
-    "motivo": "la IA dijo mezcla, pero 78 % de la muestra es la misma noticia"
-   },
-   {
-    "id": "econ-8631fcf2dedd",
-    "tema": "economia",
-    "nombre": "Rechazo al IFE para cesantes en el Senado",
-    "fuentes": [
-     35,
-     34
-    ],
-    "queda": false,
-    "motivo": "criterio del equipo: Titular 34 trata sobre la capitalización de TVN, otro hecho que no corresponde a este debate. Titular 8 y 28 describen posibles montos y requisitos de IFE futuros, pero se incluyen por tratar el mismo debate. Titular 0 también se mantiene por referirse al IFE para cesantes."
-   },
-   {
     "id": "econ-cc0927e447a0",
     "tema": "economia",
     "nombre": "Nuevo bono por hijo anunciado por Kast",
@@ -81,48 +81,37 @@
     "motivo": "coherente"
    },
    {
-    "id": "medi-08ec9162cc70",
-    "tema": "medio_ambiente",
-    "nombre": "Campaña de prevención de incendios de Conaf",
+    "id": "econ-423ef76aa142",
+    "tema": "economia",
+    "nombre": "Antonio Walker asume presidencia de la CPC",
     "fuentes": [
-     31,
-     15
-    ],
-    "queda": false,
-    "motivo": "mezcla (35 % de la muestra en la noticia principal)"
-   },
-   {
-    "id": "prob-e3ba0740cb1c",
-    "tema": "probidad_justicia",
-    "nombre": "Investigación contra exministro Iván Poduje",
-    "fuentes": [
-     29,
+     28,
      28
     ],
     "queda": true,
     "motivo": "coherente"
    },
    {
-    "id": "econ-423ef76aa142",
-    "tema": "economia",
-    "nombre": "Cambio de presidencia en la CPC",
-    "fuentes": [
-     28,
-     28
-    ],
-    "queda": false,
-    "motivo": "criterio del equipo: Los titulares mezclan dos cambios de directiva distintos (CPC y SNA) y otros hechos no relacionados, como cargos de la SMA contra Anglo American, el recambio de Susana Jiménez y una nota sobre Fedefruta, por lo que el conjunto no trata de un único hecho."
-   },
-   {
     "id": "segu-37ff16afe68c",
     "tema": "seguridad",
-    "nombre": "Caso Fadechi: prisión preventiva a dirigentes",
+    "nombre": "Prisiones preventivas por delitos diversos",
     "fuentes": [
      27,
-     5
+     17
     ],
     "queda": false,
-    "motivo": "mezcla (20 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (57 % de la muestra en la noticia principal)"
+   },
+   {
+    "id": "econ-7dc37b4d5436",
+    "tema": "economia",
+    "nombre": "Proyecciones del IPoM de diciembre",
+    "fuentes": [
+     27,
+     23
+    ],
+    "queda": true,
+    "motivo": "coherente"
    },
    {
     "id": "gobi-f5134c57f4d3",
@@ -138,7 +127,7 @@
    {
     "id": "prob-2f0ec896d9f4",
     "tema": "probidad_justicia",
-    "nombre": "Anulación del juicio por caso SQM",
+    "nombre": "Anulación del juicio caso SQM",
     "fuentes": [
      24,
      24
@@ -147,7 +136,7 @@
     "motivo": "coherente"
    },
    {
-    "id": "trab-da2d31bc5402",
+    "id": "trab-7e828bdec126",
     "tema": "trabajo_pensiones",
     "nombre": "Debate sobre revisar la Ley de 40 Horas",
     "fuentes": [
@@ -160,10 +149,10 @@
    {
     "id": "trab-ccfb421cc90e",
     "tema": "trabajo_pensiones",
-    "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
+    "nombre": "Cambio de ministro del Trabajo tras renuncia de Rau",
     "fuentes": [
      24,
-     23
+     24
     ],
     "queda": true,
     "motivo": "coherente"
@@ -180,9 +169,20 @@
     "motivo": "coherente"
    },
    {
-    "id": "segu-baef6f3b5953",
-    "tema": "seguridad",
-    "nombre": "Detención de figura pública en calabozo",
+    "id": "ener-01d825a055c2",
+    "tema": "energia_mineria",
+    "nombre": "Crisis ambiental de Anglo American en Los Bronces",
+    "fuentes": [
+     21,
+     21
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "ener-ec6d597e9e62",
+    "tema": "energia_mineria",
+    "nombre": "Crisis por derrame de Anglo American en Los Bronces",
     "fuentes": [
      19,
      19
@@ -191,15 +191,26 @@
     "motivo": "coherente"
    },
    {
-    "id": "tecn-cde2d13a60ca",
+    "id": "segu-baef6f3b5953",
+    "tema": "seguridad",
+    "nombre": "Detención de Angélica Sepúlveda en calabozo",
+    "fuentes": [
+     19,
+     19
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "tecn-856e9ea22755",
     "tema": "tecnologia",
     "nombre": "Inteligencia artificial en Chile",
     "fuentes": [
      19,
-     1
+     5
     ],
     "queda": false,
-    "motivo": "mezcla (4 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (19 % de la muestra en la noticia principal)"
    },
    {
     "id": "inte-c0f9326472f2",
@@ -209,38 +220,21 @@
      19,
      18
     ],
-    "queda": false,
-    "motivo": "criterio del equipo: El titular 0 es una columna de opinión sobre la debilidad de Trump en general, no sobre la noticia del veto y la anulación de los archivos Epstein."
-   },
-   {
-    "id": "ener-55fc77cf83a1",
-    "tema": "energia_mineria",
-    "nombre": "Emergencia ambiental en Los Bronces",
-    "fuentes": [
-     18,
-     18
-    ],
     "queda": true,
     "motivo": "coherente"
    }
   ],
   "uniones": [
    {
-    "a": "Contaminación del río Mapocho por Anglo American",
-    "b": "Emergencia ambiental en Los Bronces",
-    "similitud": 0.26,
+    "a": "Contaminación del río Mapocho por Los Bronces",
+    "b": "Derrames de Anglo American en Los Bronces",
+    "similitud": 0.28,
     "por": "contenido"
    },
    {
     "a": "Cuarto cambio de gabinete de Kast",
     "b": "Renuncia de Tomás Rau al Ministerio del Trabajo",
-    "similitud": 0.32,
-    "por": "contenido"
-   },
-   {
-    "a": "Cuarto cambio de gabinete de Kast",
-    "b": "Cambio de gabinete con Ramírez y Schalper",
-    "similitud": 0.39,
+    "similitud": 0.33,
     "por": "contenido"
    }
   ]
