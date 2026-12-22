@@ -26,8 +26,8 @@ concurrency:
 jobs:
   # La corrida principal la lanza cada mañana una tarea programada de Claude (6:33 en Chile), porque GitHub
   # largaba la programada con 5 a 9 horas de atraso. La hora de GitHub queda de respaldo: si ya hay datos de
-  # hoy, no se repite la corrida. La segunda tanda de Instagram es la acción «Instagram», que otra tarea
-  # programada lanza una hora después (antes era un trabajo aquí que esperaba 50 minutos sin hacer nada).
+  # hoy, no se repite la corrida. La segunda y tercera tanda de Instagram son la acción «Instagram» (7:47 y 16:43
+  # de Chile); antes la segunda era un trabajo aquí que esperaba 50 minutos sin hacer nada.
   revisar:
     runs-on: ubuntu-latest
     outputs:

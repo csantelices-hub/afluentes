@@ -1,12 +1,12 @@
 name: Instagram
 
 # Tandas extra de cuentas de Instagram. Meta deja unas 90 consultas por hora, así que la corrida diaria lee una
-# parte y esta lee las siguientes: la segunda tanda la lanza una tarea programada de Claude a las 7:47 de Chile
-# (una hora después de la diaria) y la tercera es la hora programada de GitHub (que a veces se atrasa). Los datos
-# entran a las narrativas en la corrida diaria del día siguiente.
+# parte y esta lee las siguientes, dos veces al día. Si GitHub las atrasa no importa: estos datos entran a las
+# narrativas en la corrida diaria del día siguiente, y si Meta todavía no liberó consultas, la tanda se detiene sola.
 on:
   schedule:
-    - cron: "43 19 * * *"   # 16:43 en Chile (verano)
+    - cron: "47 10 * * *"   # 7:47 en Chile (verano): segunda tanda, una hora después de la diaria
+    - cron: "43 19 * * *"   # 16:43 en Chile (verano): tercera tanda
   workflow_dispatch:
 
 permissions:

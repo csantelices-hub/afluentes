@@ -17,8 +17,8 @@
 ## Corridas
 
 - La corrida «Diario» la lanza la tarea programada «Lanzar Diario de Afluentes» a las 6:33 de Chile; la hora de GitHub
-  (7:17) queda de respaldo y no repite si ya hay datos del día. La segunda tanda de Instagram (acción «Instagram») la
-  lanza la tarea «Segunda tanda de Instagram» a las 7:47; la hora de GitHub de esa acción (16:43) es una tercera tanda.
+  (7:17) queda de respaldo y no repite si ya hay datos del día. La segunda y tercera tanda de Instagram son la acción
+  «Instagram», con horas de GitHub a las 7:47 y 16:43 de Chile (si se atrasan no importa).
 - «Diagnóstico IA» muestra por qué la IA deja o descarta cada narrativa candidata, sin publicar nada.
 
 ## Fuentes: el repositorio y la planilla van siempre juntos
