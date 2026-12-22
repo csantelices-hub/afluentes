@@ -43,10 +43,13 @@ Procedimiento:
 2. Compara: `python herramientas/planilla_a_nichos.py filas.json --revisar`. Lo que el informe llama
    «agregadas» está en la planilla y no en el repo; «quitadas», en el repo y no en la planilla; «cambiadas»,
    distinto en los dos. Revisa cada diferencia contra `config/nichos.yaml`.
-3. Escribe en la planilla solo las diferencias, en un único `applyEdits`:
+3. Escribe en la planilla solo las diferencias, en un único `applyEdits`. `python herramientas/nichos_a_planilla.py
+   filas.json <revisión> [extras.json]` lo arma (celdas que cambian, filas nuevas al final de la hoja, filas quitadas
+   de abajo hacia arriba y la pestaña de cambios); `extras.json` trae estado, última publicación, notas y de dónde
+   sale el dato para cada fuente nueva o cambiada. Revisa el resultado antes de enviarlo:
    - fuentes cambiadas: las celdas que cambian, y en «Verificado en» de dónde sale el dato (por ejemplo,
      «API de Instagram 22 dic: @cuenta, última publicación …»);
-   - fuentes nuevas: una fila al final de su nicho, con «Estado» y «Notas»;
+   - fuentes nuevas: una fila al final de la hoja, con «Estado» y «Notas»;
    - fuentes quitadas: borra la fila (no la dejes con otro estado: el script la volvería a copiar);
    - lee antes la columna «Notas» de cada fila que toques: si dice algo que choca con el cambio (por
      ejemplo «cuenta personal, no la del Gobierno»), pregúntale a Cata antes de escribir;
