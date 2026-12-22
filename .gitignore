@@ -4,5 +4,5 @@ __pycache__/
 .env
 .DS_Store
 
-# Estadísticas internas de Instagram: nunca al repositorio público.
-data/instagram/propia.json
+# Los datos crudos viven en la rama `datos` (se bajan dentro de data/: ver CLAUDE.md).
+/data/

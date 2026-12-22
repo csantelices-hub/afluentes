@@ -1,5 +1,26 @@
 # Afluentes: instrucciones para Claude
 
+## Dónde están los datos
+
+- `main` tiene el código, la configuración (`config/`) y el tablero (`site/`, con `site/data/latest.json` y el historial
+  que muestra la página).
+- Los datos crudos (publicaciones, cachés de IA, estado de las fuentes, tendencias) están en la rama **`datos`**, cuya
+  raíz es lo que el código espera en `data/`. Para trabajar con ellos:
+  `git clone --depth 1 -b datos https://github.com/csantelices-hub/afluentes.git data` (desde la raíz del repo;
+  `data/` está en `.gitignore`). Para leer un archivo suelto: `git fetch origin datos` y
+  `git show origin/datos:estado/salud_fuentes.json`.
+- Las acciones bajan esa rama dentro de `data/` y la guardan con `herramientas/guardar_datos.sh`. Los lunes la corrida
+  diaria compacta su historia a un solo commit, después de subir un respaldo como release `respaldo-datos-AAAA-MM-DD`
+  (quedan los últimos 4). Antes los datos estaban en `main` y el repositorio crecía unos 7 MB al día.
+- No escribas en la rama `datos` a mano salvo para reparar algo: la escriben las acciones.
+
+## Corridas
+
+- La corrida «Diario» la lanza la tarea programada «Lanzar Diario de Afluentes» a las 6:33 de Chile; la hora de GitHub
+  (7:17) queda de respaldo y no repite si ya hay datos del día. La segunda tanda de Instagram (acción «Instagram») la
+  lanza la tarea «Segunda tanda de Instagram» a las 7:47; la hora de GitHub de esa acción (16:43) es una tercera tanda.
+- «Diagnóstico IA» muestra por qué la IA deja o descarta cada narrativa candidata, sin publicar nada.
+
 ## Fuentes: el repositorio y la planilla van siempre juntos
 
 Las fuentes están en dos lugares que deben coincidir siempre:

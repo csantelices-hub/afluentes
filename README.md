@@ -41,8 +41,8 @@ Las cuentas de referentes se leen con "Business Discovery": solo funcionan las c
 
 ## Seguridad
 
-- El repositorio y el dashboard son **públicos**: todo lo que entra a `data/` y `site/` lo puede ver cualquiera.
-- Por eso las estadísticas internas de @siguealchungungo (`cuenta_propia` en `config/ajustes.yaml`) vienen apagadas, y `data/instagram/propia.json` está en `.gitignore`.
+- El repositorio y el dashboard son **públicos**: todo lo que entra a la rama `datos` (que las acciones bajan en `data/`) y a `site/` lo puede ver cualquiera.
+- Por eso las estadísticas internas de @siguealchungungo (`cuenta_propia` en `config/ajustes.yaml`) vienen apagadas, y `instagram/propia.json` está en el `.gitignore` de la rama `datos`.
 - Los errores de Instagram se limpian antes de guardarse (`instagram.limpiar`): los mensajes de conexión traen la dirección de la consulta, que lleva el token.
 - Los workflows solo corren por horario o a mano, nunca con aportes de terceros, así que nadie de afuera puede usar los secretos.
 - Si el token se filtra: en Facebook, Configuración → Integraciones comerciales, elimina la app. Después genera uno nuevo y actualiza `IG_TOKEN`.
@@ -51,6 +51,7 @@ Las cuentas de referentes se leen con "Business Discovery": solo funcionan las c
 
 | Archivo | Qué se cambia |
 |---|---|
+| Datos crudos | En la rama `datos`, no en `main` (ver `CLAUDE.md`): `git clone --depth 1 -b datos <repo> data`. |
 | `config/nichos.yaml` | **Va siempre igual a la planilla** [Fuentes de Afluentes](https://claude.ai/artifact/JEUBe3zuNQ7LTZRmXmwQLf): cada cambio de fuentes se hace en los dos lados en el mismo momento (no hay copia diaria; ver `CLAUDE.md`). Nichos y sus canastas (unas 700 fuentes, con región y, cuando corresponde, postura política). Las que no traen datos aparecen en "Estado de las fuentes". |
 | `config/temas_fijos.yaml` | Los 8 temas que se siguen siempre. |
 | `config/marcos.yaml` | Los 7 marcos narrativos. |

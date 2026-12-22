@@ -26,7 +26,8 @@ concurrency:
 jobs:
   # La corrida principal la lanza cada mañana una tarea programada de Claude (6:33 en Chile), porque GitHub
   # largaba la programada con 5 a 9 horas de atraso. La hora de GitHub queda de respaldo: si ya hay datos de
-  # hoy, no se repite la corrida.
+  # hoy, no se repite la corrida. La segunda tanda de Instagram es la acción «Instagram», que otra tarea
+  # programada lanza una hora después (antes era un trabajo aquí que esperaba 50 minutos sin hacer nada).
   revisar:
     runs-on: ubuntu-latest
     outputs:
@@ -61,6 +62,11 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      # Los datos crudos viven en la rama `datos` (ver herramientas/guardar_datos.sh): se bajan dentro de data/.
+      - uses: actions/checkout@v4
+        with:
+          ref: datos
+          path: data
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -77,15 +83,20 @@ jobs:
       # Se guarda lo recolectado aunque un control impida publicar; si falló, site/data no cambió.
       - name: Guardar datos en el repositorio
         if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          set -euo pipefail
+          set -uo pipefail
+          falla=0
+          bash herramientas/guardar_datos.sh "Datos del $(date -u +%F)" compactar || { echo "::error::No se pudieron guardar los datos en la rama datos"; falla=1; }
+          set -e
           git config user.name "afluentes-bot"
           git config user.email "afluentes-bot@users.noreply.github.com"
-          git add data site/data
-          git diff --cached --quiet && exit 0
-          git commit -m "Datos del $(date -u +%F)"
+          git add site/data
+          git diff --cached --quiet && exit $falla
+          git commit -m "Tablero del $(date -u +%F)"
           for i in 1 2 3; do
-            if git pull --rebase -X theirs && git push; then exit 0; fi
+            if git pull --rebase -X theirs && git push; then exit $falla; fi
             git rebase --abort 2>/dev/null || true
             sleep 10
           done
@@ -107,42 +118,3 @@ jobs:
       - id: deploy2
         if: ${{ !cancelled() && steps.deploy.outcome == 'failure' }}
         uses: actions/deploy-pages@v4
-
-  # Segunda tanda de Instagram: Meta deja ~90 consultas por hora a la cuenta, así que se espera una hora
-  # desde la primera tanda. No depende de la hora programada de instagram.yml, que GitHub a veces se salta.
-  instagram2:
-    needs: [revisar, correr]
-    if: ${{ !cancelled() && needs.revisar.outputs.correr == 'true' }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 90
-    steps:
-      - name: Esperar a que Meta libere consultas
-        run: sleep 3000
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-          cache: pip
-      - run: pip install -r requirements.txt
-      - name: Leer cuentas
-        env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          AFLUENTES_CLAVE: ${{ secrets.AFLUENTES_CLAVE }}
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
-        run: python -m afluentes.instagram
-      - name: Guardar
-        run: |
-          set -euo pipefail
-          git config user.name "afluentes-bot"
-          git config user.email "afluentes-bot@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet && exit 0
-          git commit -m "Instagram (segunda tanda) $(date -u +%F)"
-          for i in 1 2 3; do
-            if git pull --rebase -X theirs && git push; then exit 0; fi
-            git rebase --abort 2>/dev/null || true
-            sleep 10
-          done
-          exit 1
