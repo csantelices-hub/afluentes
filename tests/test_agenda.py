@@ -150,6 +150,23 @@ def test_union_por_contenido(monkeypatch):
     assert any(len(s["articulos"]) == 5 for s in salida)  # gabinete unido, sin pasar por la IA
     assert not pedidos  # no había pares dudosos
 
+def test_ia_no_une_por_encadenamiento(monkeypatch):
+    import numpy as np
+    from afluentes import marcos
+    ns = [{"nombre": "Renuncia de Rau"}, {"nombre": "Nuevo ministro Schalper"}, {"nombre": "Schalper y las 40 horas"}]
+    S = np.array([[1, 0.21, 0.17], [0.21, 1, 0.23], [0.17, 0.23, 1]])
+    monkeypatch.setattr(marcos, "similitud_contenido", lambda x: S)
+    monkeypatch.setattr(marcos, "_cliente", lambda: object())
+    monkeypatch.setattr(marcos, "_juntar", lambda g: {"nombre": " + ".join(x["nombre"] for x in g)})
+    monkeypatch.setattr(marcos, "_muestra", lambda x: [])
+    pedidos = []
+    # pares: 0 = Rau/Schalper, 1 = Rau/40 horas, 2 = Schalper/40 horas; la IA separa Rau de las 40 horas
+    monkeypatch.setattr(marcos, "preguntar_claude", lambda t, prompt, *x: pedidos.append(prompt) or "[0, 2]")
+    salida = sorted(x["nombre"] for x in marcos.unir_repetidas(ns))
+    assert len(pedidos) == 1 and len(salida) == 2
+    assert "Renuncia de Rau" in salida  # Schalper se une con las 40 horas (el par más parecido), no con Rau
+
+
 def test_cruce_y_cuadrante(monkeypatch):
     from afluentes import metricas
     monkeypatch.setattr(metricas, "_MEDIOS", {"Radio X", "Diario Y"})

@@ -264,14 +264,29 @@ def unir_repetidas(narrativas: list[dict]) -> list[dict]:
                   + lista)
         try:
             texto = preguntar_claude("fusion", prompt, 300, cliente)
-            for k in extraer_json(texto, "[") or []:
-                if isinstance(k, int) and 0 <= k < len(dudosos):
-                    i, j = dudosos[k]
-                    log.info("Narrativas unidas por la IA (%.2f): «%s» + «%s»", S[i, j], narrativas[i].get("nombre"),
-                             narrativas[j].get("nombre"))
-                    unir(i, j)
+            si = {k for k in extraer_json(texto, "[") or [] if isinstance(k, int) and 0 <= k < len(dudosos)}
         except Exception as exc:
             log.warning("Claude no pudo revisar narrativas dudosas: %s", exc)
+            si = set()
+        # Los pares que la IA separó no pueden quedar juntos por encadenamiento (A=B y B=C uniría A con C aunque
+        # la IA dijo que A y C son hechos distintos). Se aplican primero los pares más parecidos.
+        separados = [dudosos[k] for k in range(len(dudosos)) if k not in si]
+
+        def choca(i, j):
+            ri, rj = raiz(i), raiz(j)
+            return any({raiz(a), raiz(b)} == {ri, rj} for a, b in separados)
+
+        for k in sorted(si, key=lambda k: -S[dudosos[k]]):
+            i, j = dudosos[k]
+            if raiz(i) == raiz(j):
+                continue
+            if choca(i, j):
+                log.info("No se unen «%s» y «%s»: juntarlas uniría narrativas que la IA separó",
+                         narrativas[i].get("nombre"), narrativas[j].get("nombre"))
+                continue
+            log.info("Narrativas unidas por la IA (%.2f): «%s» + «%s»", S[i, j], narrativas[i].get("nombre"),
+                     narrativas[j].get("nombre"))
+            unir(i, j)
     grupos = {}
     for i in range(n):
         grupos.setdefault(raiz(i), []).append(narrativas[i])
