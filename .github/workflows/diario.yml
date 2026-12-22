@@ -24,7 +24,32 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # La corrida principal la lanza cada mañana una tarea programada de Claude (6:33 en Chile), porque GitHub
+  # largaba la programada con 5 a 9 horas de atraso. La hora de GitHub queda de respaldo: si ya hay datos de
+  # hoy, no se repite la corrida.
+  revisar:
+    runs-on: ubuntu-latest
+    outputs:
+      correr: ${{ steps.r.outputs.correr }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: site/data/latest.json
+          sparse-checkout-cone-mode: false
+      - id: r
+        run: |
+          generado=$(python3 -c "import json; print(json.load(open('site/data/latest.json')).get('generado', ''))" 2>/dev/null || true)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$generado" = "$(date -u +%F)" ]; then
+            echo "Ya hay datos de hoy ($generado): la corrida de respaldo no se repite."
+            echo "correr=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "correr=true" >> "$GITHUB_OUTPUT"
+          fi
+
   correr:
+    needs: revisar
+    if: ${{ needs.revisar.outputs.correr == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     environment:
@@ -86,8 +111,8 @@ jobs:
   # Segunda tanda de Instagram: Meta deja ~90 consultas por hora a la cuenta, así que se espera una hora
   # desde la primera tanda. No depende de la hora programada de instagram.yml, que GitHub a veces se salta.
   instagram2:
-    needs: correr
-    if: ${{ !cancelled() }}
+    needs: [revisar, correr]
+    if: ${{ !cancelled() && needs.revisar.outputs.correr == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
