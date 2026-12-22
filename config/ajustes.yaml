@@ -32,6 +32,18 @@ proporcion_por_nicho:
 #   trascendio: la medida de búsquedas todavía tiene errores conocidos
 #   serie: las semanas antiguas tienen muy pocos datos
 en_revision: [inclinacion, trascendio, serie]
+# Medidas en revisión hasta una fecha (después se muestran solas, si pasan sus controles).
+#   comparacion: la comparación con la semana anterior se rehízo el 22-dic-2026 sobre un panel estable de fuentes;
+#   se oculta una semana para que el cambio de fuentes de ese día y las tandas nuevas de Instagram queden en ambas.
+en_revision_hasta: {comparacion: 2026-12-29}
+# Control de la comparación con la semana anterior (afluentes/comparacion.py): se compara solo si las fuentes que
+# publicaron las dos semanas cubren al menos min_cobertura de lo publicado y son al menos min_fuentes de las activas,
+# y si ningún canal con más de parte_canal del panel cambió su volumen fuera de razon_volumen (más de la mitad o el doble).
+comparacion:
+  min_cobertura: 0.7
+  min_fuentes: 0.6
+  parte_canal: 0.15
+  razon_volumen: [0.5, 2.0]
 # Término de referencia para Google Trends: cada narrativa se consulta junto a él, en la misma escala, para saber
 # si tiene volumen real. Debe ser algo que se busca parejo todos los días.
 trends_ancla: horoscopo

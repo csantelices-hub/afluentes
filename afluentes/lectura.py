@@ -362,6 +362,9 @@ def _con_claude(datos: dict, corregir: list[str] | None = None) -> dict:
                   "nicho equivocado: " + "; ".join(corregir)
                   + ". Usa solo cifras que aparezcan tal cual en los datos y atribuye cada una al nicho, tema o "
                   "narrativa al que corresponde en los datos. ")
+    if (datos.get("comparacion") or {}).get("confiable") is False:
+        extra += ("No compares con la semana anterior ni digas que un tema, actor o narrativa sube, baja, crece o es "
+                  "nueva: esta semana esa comparación no es confiable (cambió la recolección). Describe solo la semana actual. ")
     if "inclinacion" in rev:
         extra += "No uses ni menciones la inclinación entre derecha e izquierda: esa medida está en revisión. "
     if "trascendio" in rev:

@@ -162,11 +162,16 @@ def clasificar(arts: list[dict], con_ia: bool = True) -> dict:
     return dict(uso)
 
 
-def _factor_fuente(arts: list[dict]) -> dict[int, float]:
+def _factor_fuente(arts: list[dict], pesos: dict | None = None) -> dict[int, float]:
     """Peso de cada publicación según cuánto publica su fuente (ajuste peso_fuente):
     - raiz (por defecto): cada fuente pesa la raíz cuadrada de lo que publica; un medio que publica 100 veces
       más que otro pesa 10 veces más, no 100. Así un solo medio no decide el resultado de un nicho.
-    - plano: cada publicación pesa 1 (como antes)."""
+    - plano: cada publicación pesa 1 (como antes).
+    Con `pesos` (fuente -> peso), cada fuente pesa eso en total, sin importar cuánto publicó: lo usa la comparación
+    con la semana anterior, para que una fuente pese lo mismo las dos semanas."""
+    if pesos is not None:
+        n = Counter(a["fuente"] for a in arts)
+        return {id(a): pesos.get(a["fuente"], 0.0) / n[a["fuente"]] for a in arts}
     modo = ajustes().get("peso_fuente", "raiz")
     if modo == "plano":
         return {id(a): 1.0 for a in arts}
@@ -200,11 +205,11 @@ def _escala_tope(aporte: dict, tope: float) -> dict:
     return escala
 
 
-def _pesos(arts: list[dict], sin_fuente: str | None = None) -> tuple[dict, dict]:
+def _pesos(arts: list[dict], sin_fuente: str | None = None, pesos: dict | None = None) -> tuple[dict, dict]:
     """(peso por nicho y tema, total por nicho). Una fuente con nicho secundario suma la mitad a ese nicho.
     Ninguna fuente pesa más que `tope_fuente` (ajustes) de su nicho."""
     arts = [a for a in arts if a["fuente"] != sin_fuente] if sin_fuente else arts
-    factor = _factor_fuente(arts)
+    factor = _factor_fuente(arts, pesos)
     aporte = Counter()
     for a in arts:
         for nicho, w in ((a["nicho"], 1.0), (a.get("secundario"), 0.5)):
@@ -254,16 +259,39 @@ def _ejemplos(arts: list[dict], nicho: str, tema: str, k: int = 3) -> list[dict]
     return salida
 
 
-def calcular(arts: list[dict], previos: list[dict], minimos: dict | None = None) -> dict:
-    """Resumen de agenda de la semana para el dashboard."""
+def _comparable(comp: dict | None) -> dict | None:
+    """Pesos de cada tema (total y por nicho) en las dos semanas del panel, con peso fijo por fuente."""
+    if not comp:
+        return None
+    pesos = comp["pesos"]
+    salida = {}
+    for clave, xs in (("actual", comp["arts"]), ("previa", comp["previos"])):
+        xs = [a for a in xs if not a.get("tema_duda")]
+        fac = _factor_fuente(xs, pesos)
+        suma = sum(fac.values()) or 1e-9
+        total_tema = Counter()
+        for a in xs:
+            total_tema[a.get("tema", OTROS)] += fac[id(a)]
+        cuenta, total = _pesos(xs, pesos=pesos)
+        salida[clave] = ({t: 100 * v / suma for t, v in total_tema.items()},
+                         {n: {t: 100 * cuenta[n][t] / total[n] for t in cuenta[n]} for n in total if total[n]})
+    return salida
+
+
+def calcular(arts: list[dict], previos: list[dict], minimos: dict | None = None, comp: dict | None = None) -> dict:
+    """Resumen de agenda de la semana para el dashboard.
+
+    La semana anterior se informa solo con `comp` (el panel de comparacion.panel, si pasó el control): el «previo»
+    de cada tema es el peso de hoy menos el cambio medido en el panel, así la diferencia que se muestra es la
+    comparable. Sin `comp`, los campos de la semana anterior quedan vacíos."""
     from . import actores
     # Lo que la IA marcó con duda no cuenta en los pesos: mejor menos datos que datos mal asignados.
     dudosas = sum(1 for a in arts if a.get("tema_duda"))
     arts = [a for a in arts if not a.get("tema_duda")]
     previos = [a for a in previos if not a.get("tema_duda")]
     cuenta, total = _pesos(arts)
-    cuenta_p, total_p = _pesos(previos)
-    fac, fac_p = _factor_fuente(arts), _factor_fuente(previos)
+    fac = _factor_fuente(arts)
+    cmp_ = _comparable(comp)
     bruto = Counter((a["nicho"], a.get("tema", OTROS)) for a in arts)
     minimos = minimos or {}
     actores_tema = actores.por_tema(arts)
@@ -271,7 +299,11 @@ def calcular(arts: list[dict], previos: list[dict], minimos: dict | None = None)
     for t in temas() + [{"id": OTROS, "nombre": "Otros temas"}]:
         tid = t["id"]
         peso = {n: round(100 * cuenta[n][tid] / total[n], 1) for n in total if total[n]}
-        peso_p = {n: round(100 * cuenta_p[n][tid] / total_p[n], 1) for n in total_p if total_p[n]}
+        peso_p = {}
+        if cmp_:
+            (tot_a, nic_a), (tot_p, nic_p) = cmp_["actual"], cmp_["previa"]
+            peso_p = {n: round(peso[n] - (nic_a[n].get(tid, 0) - nic_p[n].get(tid, 0)), 1)
+                      for n in peso if n in nic_a and n in nic_p}
         fuentes_por_nicho = defaultdict(set)
         for a in arts:
             if a.get("tema") == tid:
@@ -283,11 +315,13 @@ def calcular(arts: list[dict], previos: list[dict], minimos: dict | None = None)
             inclinacion = None
         total_tema = sum(1 for a in arts if a.get("tema") == tid)
         total_tema_p = sum(1 for a in previos if a.get("tema") == tid)
+        peso_total = round(100 * sum(fac[id(a)] for a in arts if a.get("tema") == tid) / max(1e-9, sum(fac.values())), 1)
+        cambio = round(cmp_["actual"][0].get(tid, 0) - cmp_["previa"][0].get(tid, 0), 1) if cmp_ else None
         filas.append({
             "id": tid, "nombre": t["nombre"], "publicaciones": total_tema, "publicaciones_previas": total_tema_p,
-            "peso_total": round(100 * sum(fac[id(a)] for a in arts if a.get("tema") == tid) / max(1e-9, sum(fac.values())), 1),
-            "peso_total_previo": (round(100 * sum(fac_p[id(a)] for a in previos if a.get("tema") == tid)
-                                        / max(1e-9, sum(fac_p.values())), 1) if previos else None),
+            "peso_total": peso_total,
+            "peso_total_previo": round(peso_total - cambio, 1) if cambio is not None else None,
+            "cambio_comparable": cambio,
             "peso": peso, "peso_previo": peso_p, "nichos": alcanzados, "n_nichos": len(alcanzados),
             "inclinacion": inclinacion,
             "ejemplos": {"derecha": _ejemplos(arts, "derecha", tid), "izquierda": _ejemplos(arts, "izquierda", tid),

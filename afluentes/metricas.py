@@ -181,12 +181,15 @@ def medios_regionales(arts: list[dict]) -> dict[str, int]:
     return dict(Counter(a["region"] for a in arts if a.get("region")))
 
 
-def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=None) -> list[dict]:
+def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=None, panel: set | None = None) -> list[dict]:
+    """`panel`: las (fuente, canal) que publicaron las dos semanas, si la comparación con la semana anterior pasó el
+    control (comparacion.confiable). Sin panel, no se informa tendencia ni posición de la semana anterior."""
     minimo = minimo or cfg["min_fuentes_por_nicho"]
+    en_panel = (lambda xs: [a for a in xs if (a["fuente"], a.get("canal") or "?") in panel]) if panel is not None else None
     salida = []
     for n in narrativas:
         arts, prev = n["articulos"], n.get("articulos_previos", [])
-        reached, reached_prev = alcanzados(arts, minimo), alcanzados(prev, minimo)
+        reached = alcanzados(arts, minimo)
         tr = trends.get(n.get("busqueda", ""))
         rs = pico_serie((tr or {}).get("serie") or [], cfg["trasciende"].get("max_busquedas", 20), (tr or {}).get("ancla"),
                         cfg["trasciende"].get("min_volumen", 0.1), cfg["trasciende"].get("piso_busquedas", 0.05))
@@ -194,13 +197,17 @@ def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=
         fuentes = sorted({a["fuente"] for a in arts})
         nueva = len({a["fuente"] for a in prev}) < 2
         entrada = min(arts, key=lambda a: a["fecha"])["nicho"]
+        comparable = en_panel is not None
+        if comparable:  # alcance de las dos semanas medido solo con las fuentes del panel
+            prev_p = en_panel(prev)
+            alc_a, alc_p = alcanzados(en_panel(arts), minimo), alcanzados(prev_p, minimo)
         salida.append({
             "id": n["id"], "nombre": n.get("nombre") or n["id"], "resumen": n.get("resumen", ""),
             "busqueda": n.get("busqueda", ""), "marco": n.get("marco", ""), "clasificado_por": n.get("por", ""),
             "palabras": n["palabras"][:6],
             "nichos": reached, "n_nichos": len(reached),
             "nichos_mencion": sorted({a["nicho"] for a in arts}),
-            "nichos_previos": len(reached_prev),
+            "nichos_previos": len(alc_p) if comparable else None,
             "busquedas": b, "busquedas_previas": b_prev, "busquedas_nuevo": rs["nuevo"], "busquedas_alza": rs["alza"],
             "sin_volumen": rs["sin_volumen"], "busquedas_viejas": bool((tr or {}).get("viejo")),
             "intensidad": len(arts), "intensidad_previa": len(prev),
@@ -212,9 +219,11 @@ def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=
             "fuentes": len(fuentes), "lista_fuentes": fuentes, "confianza": confianza(len(fuentes), cfg),
             "grupos": (cr := cruce(arts, reached))["grupos"], "nichos_con_voces": cr["nichos_con_voces"],
             "cuadrante": cuadrante(len(reached), b, cfg, cr),
-            "cuadrante_previo": cuadrante(len(reached_prev), b_prev, cfg, cruce(prev, reached_prev)) if not nueva else None,
+            "cuadrante_previo": (cuadrante(len(alc_p), b_prev, cfg, cruce(prev_p, alc_p))
+                                 if comparable and not nueva else None),
             "entrada": entrada, "recorrido": recorrido(arts, reached),
-            "nueva": nueva, "tendencia": tendencia(len(reached), len(reached_prev), b, b_prev, nueva),
+            "nueva": nueva and comparable,
+            "tendencia": tendencia(len(alc_a), len(alc_p), b, b_prev, nueva) if comparable else None,
             "regiones": regiones_de(tr), "medios_regionales": medios_regionales(arts),
             "titulares": muestra_titulares(arts, referencia=f"{n.get('nombre', '')} {n.get('resumen', '')}"), "_arts": arts,
         })

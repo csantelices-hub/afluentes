@@ -98,32 +98,48 @@ def por_tema(arts: list[dict], k: int = 6) -> dict[str, dict]:
 MIN_PREVIAS = 10  # menciones de la semana anterior para calcular un porcentaje de cambio
 
 
-def semana(arts: list[dict], previos: list[dict], k: int = 15) -> list[dict]:
-    """Los actores más mencionados de la semana, con su reparto entre derecha, izquierda y ambientalismo."""
+def _indice(arts: list[dict], pesos: dict) -> tuple[dict, Counter]:
+    """(índice de cada actor, menciones). Índice = promedio, entre las fuentes del panel, de la parte de sus
+    publicaciones que nombra al actor, con el peso fijo de cada fuente: no sube porque una fuente publique más."""
+    n_fuente, m = Counter(a["fuente"] for a in arts), defaultdict(Counter)
+    menciones = Counter()
+    for a in arts:
+        for x in a["actores"]:
+            m[x][a["fuente"]] += 1
+            menciones[x] += 1
+    suma = sum(pesos.get(f, 0) for f in n_fuente) or 1e-9
+    return {x: sum(pesos.get(f, 0) * v / n_fuente[f] for f, v in fs.items()) / suma for x, fs in m.items()}, menciones
+
+
+def semana(arts: list[dict], previos: list[dict], k: int = 15, comp: dict | None = None) -> list[dict]:
+    """Los actores más mencionados de la semana, con su reparto entre derecha, izquierda y ambientalismo.
+
+    El cambio respecto de la semana anterior se mide solo con `comp` (el panel estable de comparacion.panel):
+    antes se medía con todo lo recolectado, y un cambio en la recolección parecía un actor que subía."""
     marcar(arts)
     marcar(previos)
-    c, cp = Counter(), Counter()
+    c = Counter()
     lados = defaultdict(Counter)
     for a in arts:
         for n in a["actores"]:
             c[n] += 1
             if a["nicho"] in LADOS:
                 lados[n][a["nicho"]] += 1
-    for a in previos:
-        for n in a["actores"]:
-            cp[n] += 1
+    cp = Counter(n for a in previos for n in a["actores"])
     t = tipos()
-    # El cambio se mide en menciones por cada 1.000 publicaciones: el total de publicaciones también cambia
-    # de una semana a otra (por ejemplo, cuando se agregan fuentes).
-    tasa = lambda v, n: 1000 * v / n if n else None
+    if comp:
+        ind_a, _ = _indice(comp["arts"], comp["pesos"])
+        ind_p, men_p = _indice(comp["previos"], comp["pesos"])
     salida = []
     for n, v in c.most_common(k):
-        ahora, antes = tasa(v, len(arts)), tasa(cp.get(n, 0), len(previos))
-        # Con muy pocas menciones la semana anterior el porcentaje no dice nada (de 1 a 188 daba «+14.774 %»):
-        # se marca como nuevo en la conversación, sin porcentaje.
-        nuevo = cp.get(n, 0) < MIN_PREVIAS
-        cambio = round(100 * (ahora - antes) / antes) if ahora is not None and antes and not nuevo else None
+        cambio, nuevo = None, False
+        if comp:
+            # Con muy pocas menciones la semana anterior el porcentaje no dice nada (de 1 a 188 daba «+14.774 %»):
+            # se marca como nuevo en la conversación, sin porcentaje.
+            nuevo = men_p.get(n, 0) < MIN_PREVIAS
+            if not nuevo and ind_p.get(n):
+                cambio = round(100 * (ind_a.get(n, 0) - ind_p[n]) / ind_p[n])
         salida.append({"nombre": n, "tipo": t.get(n, ""), "menciones": v, "previas": cp.get(n, 0),
-                       "por_mil": round(ahora, 1) if ahora is not None else None, "cambio_pct": cambio,
-                       "nuevo": nuevo and bool(previos), "lados": dict(lados[n])})
+                       "por_mil": round(1000 * v / len(arts), 1) if arts else None, "cambio_pct": cambio,
+                       "nuevo": nuevo, "lados": dict(lados[n])})
     return salida

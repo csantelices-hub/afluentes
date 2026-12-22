@@ -11,7 +11,7 @@ import argparse
 import json
 import statistics
 
-from . import actores, agenda, construir_sitio, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, tendencias
+from . import actores, agenda, comparacion, construir_sitio, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, tendencias
 from .comun import DATOS, ajustes, articulos_recientes, cifrar_guardados, escribir_json, guardar_uso, hoy, leer_json, log, temas_fijos
 
 
@@ -61,7 +61,13 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
 
     minimos = metricas.minimos_por_nicho(arts, cfg)
     min_narr = {n: (cfg.get("narrativa_minimo_por_nicho") or {}).get(n, cfg.get("narrativa_minimo_nicho", 2)) for n in minimos}
-    narr = metricas.calcular_narrativas(top, trends, cfg, min_narr)
+    # Comparación con la semana anterior: solo sobre el panel de fuentes que publicaron las dos semanas, y solo si
+    # pasa el control (ver comparacion.py). Si no, los campos de la semana anterior quedan vacíos y se avisa.
+    comp = comparacion.panel(arts, previos)
+    comparable, motivo_comp = comparacion.confiable(comp["info"], fecha)
+    if not comparable:
+        log.info("Sin comparación con la semana anterior: %s", motivo_comp)
+    narr = metricas.calcular_narrativas(top, trends, cfg, min_narr, panel=comp["claves"] if comparable else None)
     for r in narr:
         r["tema"] = agenda.tema_de(r["_arts"])
         r["actores"] = actores.resumen(r["_arts"], 5)["total"]
@@ -78,17 +84,18 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
         "cuenta_propia": (metricas.cuenta_propia(leer_json(DATOS / "instagram" / "propia.json"), narr)
                           if cfg.get("cuenta_propia", False) else None),
         "salud_fuentes": recolectar_medios.silenciosas(7),
-        "agenda": agenda.calcular(arts, previos, minimos),
+        "agenda": agenda.calcular(arts, previos, minimos, comp if comparable else None),
     }
     datos["agenda"]["series"] = agenda.series(fecha)
-    datos["actores"] = actores.semana(arts, previos)
+    datos["actores"] = actores.semana(arts, previos, comp=comp if comparable else None)
+    datos["comparacion"] = comp["info"] | {"confiable": comparable, "motivo": motivo_comp}
     datos["kpis"] = {
         # Narrativas que la IA confirmó como una misma noticia (sin mezclas) y que quedaron tras unir las repetidas,
         # entre los grupos más grandes revisados. Antes se contaban los grupos crudos de 5 o más fuentes (cientos,
         # con mezclas y repetidos): la versión 3 no se compara con las anteriores.
         "narrativas": confirmadas,
         "narrativas_def": 3,
-        "narrativas_previas": (previo.get("kpis") or {}).get("narrativas")
+        "narrativas_previas": (previo.get("kpis") or {}).get("narrativas") if comparable else None
         if (previo.get("kpis") or {}).get("narrativas_def") == 3 else None,
         "trascendieron": sum(1 for r in narr if r["cuadrante"] == "trascendio"),
         "nuevas_creciendo": sum(1 for r in narr if r["nueva"] and r["n_nichos"] >= 2),
@@ -99,6 +106,9 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
         "minimos_nicho": minimos,
     }
     datos["avisos"] = construir_sitio.avisos(estado_fuentes, estado_trends, uso, len(arts), total_fuentes, estado_ig)
+    if not comparable:
+        datos["avisos"].append({"tipo": "comparacion", "texto": f"No se compara con la semana anterior ({motivo_comp}): "
+                                "las alzas y bajas que se mostrarían reflejarían cambios en la recolección, no en lo publicado."})
     if datos["agenda"]["por_ia"] < 50:
         datos["avisos"].append({"tipo": "agenda", "texto": f"Los temas de agenda se asignaron por palabras clave: "
                                 f"{datos['agenda']['otros_pct']:.0f} % de las publicaciones quedó en «otros». Con la clave de Claude baja mucho."})
