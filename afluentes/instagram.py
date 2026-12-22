@@ -101,6 +101,24 @@ LIMITE_META = re.compile(r"^(4|17|32|613|80001|80002|80008):")
 USO_MAXIMO = 85  # % del tope: al llegar aquí se para, para no quedar bloqueados
 
 
+# Cada cuántos días se revisa una cuenta, según hace cuánto publicó por última vez (días: intervalo).
+INTERVALOS = ((14, 0), (60, 4), (None, 7))
+
+
+def toca_revisar(c: dict, cuenta: str, fecha: dt.date | None = None) -> bool:
+    """Si corresponde consultar esta cuenta hoy. Las que publicaron en las últimas 2 semanas, siempre (el orden por
+    última revisión las turna); las que no publican hace 2 semanas a 2 meses, cada 4 días; las demás, cada 7.
+    Una cuenta nueva, o cuyo nombre cambió, se revisa de inmediato."""
+    fecha = fecha or hoy()
+    revisado = c.get("revisado")
+    if not revisado or c.get("cuenta") != cuenta:
+        return True
+    ultima = (c.get("diagnostico") or {}).get("mas_reciente") or c.get("ultimo_dato")
+    edad = (fecha - dt.date.fromisoformat(ultima)).days if ultima else 10_000
+    intervalo = next(d for limite, d in INTERVALOS if limite is None or edad <= limite)
+    return (fecha - dt.date.fromisoformat(revisado)).days >= intervalo
+
+
 def referentes(dias: int = 2, g: Graph | None = None) -> dict:
     """Lee las cuentas de referentes con Business Discovery, dentro del tope de la API.
 
@@ -118,6 +136,10 @@ def referentes(dias: int = 2, g: Graph | None = None) -> dict:
     pausadas = [x for x in cuentas if (canal(x[1]).get("pausa_hasta") or "") > hoy_iso
                 and canal(x[1]).get("cuenta") == x[1]["instagram"]]
     cuentas = [x for x in cuentas if x not in pausadas]
+    # Las cuentas que no publican hace tiempo se revisan menos seguido: así el cupo de Meta (~90 consultas por hora)
+    # rinde para las que sí publican, que antes se revisaban cada 3 a 4 días.
+    al_dia = [x for x in cuentas if not toca_revisar(canal(x[1]), x[1]["instagram"])]
+    cuentas = [x for x in cuentas if x not in al_dia]
     cuentas.sort(key=lambda x: canal(x[1]).get("revisado") or "")
     presupuesto = ajustes().get("instagram_consultas_por_corrida", 80)
     usadas, parada = 0, None
@@ -156,6 +178,7 @@ def referentes(dias: int = 2, g: Graph | None = None) -> dict:
                               "seguidores_fuente": bd.get("followers_count")})
             anotar_salud(salud, f, nid, "instagram", len(items))
             salud[f["nombre"]]["canales"]["instagram"]["diagnostico"] = diag  # por qué trajo lo que trajo
+            salud[f["nombre"]]["canales"]["instagram"]["cuenta"] = cuenta  # si cambia la cuenta, se revisa de inmediato
             todo += con_fuente(items, nid, f, "instagram")
         except Exception as exc:
             msg = limpiar(exc)
@@ -180,8 +203,10 @@ def referentes(dias: int = 2, g: Graph | None = None) -> dict:
     estado["instagram"] = {"publicaciones": nuevos, "cuentas_con_error": len(caidas), "consultas": usadas,
                            "pendientes": max(pendientes, 0), "en_pausa": len(pausadas), "parada": parada}
     escribir_json(DATOS / "estado" / "fuentes.json", estado)
-    log.info("Instagram referentes: %s publicaciones nuevas · %s consultas · %s cuentas con error · %s en pausa",
-             nuevos, usadas, len(caidas), len(pausadas))
+    estado["instagram"]["al_dia"] = len(al_dia)
+    escribir_json(DATOS / "estado" / "fuentes.json", estado)
+    log.info("Instagram referentes: %s publicaciones nuevas · %s consultas · %s cuentas con error · %s en pausa · "
+             "%s inactivas que no tocaba revisar", nuevos, usadas, len(caidas), len(pausadas), len(al_dia))
     return estado
 
 

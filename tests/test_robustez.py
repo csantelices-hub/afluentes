@@ -96,4 +96,19 @@ def test_instagram_pausa_cuentas_inexistentes(datos, monkeypatch):
     monkeypatch.setattr(ig.time, "sleep", lambda s: None)
     assert ig.referentes(g=_GraphFalso())["instagram"]["cuentas_con_error"] == 1
     est = ig.referentes(g=_GraphFalso())["instagram"]
-    assert est["en_pausa"] == 1 and est["consultas"] == 4
+    # la inexistente queda en pausa; las otras 4 no tienen publicaciones y ya se revisaron hoy: no se repiten
+    assert est["en_pausa"] == 1 and est["consultas"] == 0 and est["al_dia"] == 4
+
+
+def test_instagram_revisa_menos_las_cuentas_inactivas():
+    import datetime as dt
+    from afluentes.instagram import toca_revisar
+    hoy = dt.date(2026, 12, 22)
+    activa = {"revisado": "2026-12-21", "cuenta": "a", "diagnostico": {"mas_reciente": "2026-12-20"}}
+    tibia = {"revisado": "2026-12-20", "cuenta": "b", "diagnostico": {"mas_reciente": "2026-11-20"}}
+    muerta = {"revisado": "2026-12-18", "cuenta": "c", "diagnostico": {"mas_reciente": "2017-06-15"}}
+    assert toca_revisar(activa, "a", hoy)
+    assert not toca_revisar(tibia, "b", hoy) and toca_revisar(tibia, "b", dt.date(2026, 12, 24))
+    assert not toca_revisar(muerta, "c", hoy) and toca_revisar(muerta, "c", dt.date(2026, 12, 25))
+    assert toca_revisar(muerta, "c_nueva", hoy)  # cambió la cuenta: se revisa ya
+    assert toca_revisar({}, "x", hoy)            # nunca revisada
