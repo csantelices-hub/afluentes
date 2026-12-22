@@ -1,37 +1,7 @@
 {
  "fecha": "2026-12-22",
- "titulares": 2218,
+ "titulares": 619,
  "fuentes_sin_datos": [
-  {
-   "fuente": "Chile Desarrollo Sustentable",
-   "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Sifup (Sindicato de Futbolistas Profesionales)",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Defensoría de la Niñez",
-   "nicho": "hogar",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Déficit Cero",
-   "nicho": "hogar",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "CIPS UDD (Centro de Investigación en Políticas Sociales)",
-   "nicho": "salud",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
   {
    "fuente": "La Rata",
    "nicho": "jovenes",
@@ -63,18 +33,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Diócesis de Linares",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Pivotes",
-   "nicho": "derecha",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Revista Boxeadores",
    "nicho": "futbol",
    "canal": "youtube",
@@ -91,7 +49,6 @@
   "Fundación Nodo XXI",
   "Irací Hassler",
   "Obispado de Iquique",
-  "Obispado de Punta Arenas",
   "Radio Universidad de Chile",
   "Salesianos Chile",
   "Tu Deporte Radio (TDR Conce)"
@@ -102,12 +59,12 @@
   "caido": false
  },
  "instagram": {
-  "publicaciones": 103,
+  "publicaciones": 438,
   "cuentas_con_error": 0,
-  "consultas": 15,
-  "pendientes": 489,
+  "consultas": 80,
+  "pendientes": 423,
   "en_pausa": 2,
-  "parada": "Meta informa 85% del tope usado",
-  "al_dia": 0
+  "parada": "presupuesto de 80 consultas",
+  "al_dia": 1
  }
 }
