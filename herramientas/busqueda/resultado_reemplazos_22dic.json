@@ -1,0 +1,1967 @@
+{
+ "fecha": "2026-12-22",
+ "dias": 30,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 72,
+  "motores": {
+   "yahoo": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "bing": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "r1",
+   "nicho": "pueblos",
+   "nombre": "Elisa Loncon (YouTube)",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "UCsrVJ7ny0brGn6uBAWBRQHQ",
+    "cid": "UCsrVJ7ny0brGn6uBAWBRQHQ",
+    "titulo": "Elisa Loncon - Constituyente Mapuche",
+    "ultima": "2021-05-14",
+    "ultimos_30": 0
+   },
+   "ultima": "2021-05-14",
+   "activa": false
+  },
+  {
+   "id": "r0",
+   "nicho": "pueblos",
+   "nombre": "Natividad Llanquileo",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "llanquileonatividad",
+    "nombre": "Natividad Llanquileo",
+    "seguidores": 3151,
+    "publicaciones": 160,
+    "ultima": "2026-07-15",
+    "ultimos_30": 0,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-07-15",
+   "activa": false
+  },
+  {
+   "id": "r2",
+   "nicho": "pueblos",
+   "nombre": "Diego Ancalao",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "diegoancalaog",
+    "nombre": "Diego Ancalao Gavilán",
+    "seguidores": 3454,
+    "publicaciones": 843,
+    "ultima": "2026-12-12",
+    "ultimos_30": 3,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-12",
+   "activa": true
+  },
+  {
+   "id": "r5",
+   "nicho": "pueblos",
+   "nombre": "Jaqueline Caniguan",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "shulngaw",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r3",
+   "nicho": "pueblos",
+   "nombre": "Adolfo Millabur",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "adolfomillabur",
+    "nombre": "Adolfo Millabur Ñancuil",
+    "seguidores": 4058,
+    "publicaciones": 725,
+    "ultima": "2026-04-15",
+    "ultimos_30": 0,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-04-15",
+   "activa": false
+  },
+  {
+   "id": "r4",
+   "nicho": "pueblos",
+   "nombre": "Aucán Huilcamán",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "aucanhuilcaman",
+    "nombre": "Aucan Huilcaman",
+    "seguidores": 854,
+    "publicaciones": 166,
+    "ultima": "2026-12-14",
+    "ultimos_30": 4,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-14",
+   "activa": true
+  },
+  {
+   "id": "r6",
+   "nicho": "pueblos",
+   "nombre": "Sofía Waikil (Quucho)",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "quucho",
+    "nombre": "Sofia Waikil 🦝",
+    "seguidores": 150455,
+    "publicaciones": 267,
+    "ultima": "2026-12-03",
+    "ultimos_30": 1,
+    "origen": "planilla",
+    "parecido": 0.67
+   },
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "r7",
+   "nicho": "pueblos",
+   "nombre": "Mapuzuguletuaiñ",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "mapuzuguletuain",
+    "nombre": "Mapuzuguletuaiñ",
+    "seguidores": 29328,
+    "publicaciones": 636,
+    "ultima": "2026-12-15",
+    "ultimos_30": 2,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "r8",
+   "nicho": "pueblos",
+   "nombre": "Tukulpan",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "tukulpan_",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r9",
+   "nicho": "pueblos",
+   "nombre": "Fütawillimapu",
+   "accion": null,
+   "web": {
+    "dominio": "futawillimapu.org",
+    "responde": true,
+    "final": "https://www.futawillimapu.org/",
+    "titulo": "Fütawillimapu – Espacio mapunche williche en Internet",
+    "site_name": "Fütawillimapu",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://www.futawillimapu.org/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-18",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "futawillimapu",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": "2026-12-18",
+   "activa": true
+  },
+  {
+   "id": "r10",
+   "nicho": "pueblos",
+   "nombre": "Consejo de Caciques Williche de Chiloé",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "konsejatuchafun_chilwe",
+    "nombre": "Consejo Caciques Mapuche Williche Chiloé",
+    "seguidores": 509,
+    "publicaciones": 96,
+    "ultima": "2024-08-15",
+    "ultimos_30": 0,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2024-08-15",
+   "activa": false
+  },
+  {
+   "id": "r11",
+   "nicho": "pueblos",
+   "nombre": "Tiare Aguilera",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "tiareaguilerahey",
+    "nombre": "Tiare Aguilera Hey",
+    "seguidores": 2428,
+    "publicaciones": 206,
+    "ultima": "2024-02-19",
+    "ultimos_30": 0,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2024-02-19",
+   "activa": false
+  },
+  {
+   "id": "r12",
+   "nicho": "pueblos",
+   "nombre": "Ma'u Henua",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "mauhenuarapanui",
+    "nombre": "Mau Henua Rapa Nui",
+    "seguidores": 17528,
+    "publicaciones": 1181,
+    "ultima": "2026-12-18",
+    "ultimos_30": 25,
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-18",
+   "activa": true
+  },
+  {
+   "id": "r13",
+   "nicho": "pueblos",
+   "nombre": "Ma'u Henua (b)",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "mau_henua",
+    "nombre": "Mau Henua",
+    "seguidores": 2216,
+    "publicaciones": 213,
+    "ultima": "2020-07-31",
+    "ultimos_30": 0,
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "ultima": "2020-07-31",
+   "activa": false
+  },
+  {
+   "id": "r14",
+   "nicho": "pueblos",
+   "nombre": "Margarita Vargas (kawésqar)",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "margarita_kawesqar",
+    "nombre": "Margarita Vargas López",
+    "seguidores": 504,
+    "publicaciones": 141,
+    "ultima": "2025-02-06",
+    "ultimos_30": 0,
+    "origen": "planilla",
+    "parecido": 0.67
+   },
+   "ultima": "2025-02-06",
+   "activa": false
+  },
+  {
+   "id": "r15",
+   "nicho": "pueblos",
+   "nombre": "Comunidad Yagán",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "puebloyagan",
+    "nombre": "Comunidad Yagán",
+    "seguidores": 7132,
+    "publicaciones": 62,
+    "ultima": "2026-11-30",
+    "ultimos_30": 1,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-30",
+   "activa": true
+  },
+  {
+   "id": "r16",
+   "nicho": "pueblos",
+   "nombre": "Constituyente lickanantay",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "constituyentelickanantay",
+    "nombre": "Desde Alto Loa, Atacama",
+    "seguidores": 1079,
+    "publicaciones": 400,
+    "ultima": "2022-09-06",
+    "ultimos_30": 0,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2022-09-06",
+   "activa": false
+  },
+  {
+   "id": "r17",
+   "nicho": "pueblos",
+   "nombre": "Cacicazgo Tacquia (diaguita)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cacicazgotacquia_comunidad",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r18",
+   "nicho": "pueblos",
+   "nombre": "Comunidad Selk'nam Aska Chogue",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "comunidadselknamaskachogue",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r19",
+   "nicho": "pueblos",
+   "nombre": "Recado Confidencial Wallmapu",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "recadoconfidencialwallmapu",
+    "nombre": "Recado Confidencial Podcast",
+    "seguidores": 1881,
+    "publicaciones": 116,
+    "ultima": "2024-02-15",
+    "ultimos_30": 0,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2024-02-15",
+   "activa": false
+  },
+  {
+   "id": "r20",
+   "nicho": "pueblos",
+   "nombre": "Verónica Figueroa Huencho",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "huenchoveronicaf",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r21",
+   "nicho": "pueblos",
+   "nombre": "Diario Mapuche",
+   "accion": null,
+   "web": {
+    "dominio": "mapuchediario.cl",
+    "responde": true,
+    "final": "https://www.mapuchediario.cl/",
+    "titulo": "Homepage - Diariomapuche",
+    "site_name": "DiarioMapuche",
+    "ig_enlazados": [
+     "diariomapuche"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://www.mapuchediario.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-20",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "diariomapuche",
+    "nombre": "DiarioMapuche - Periodismo territorial",
+    "seguidores": 20907,
+    "publicaciones": 406,
+    "ultima": "2026-12-20",
+    "ultimos_30": 5,
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-20",
+   "activa": true
+  },
+  {
+   "id": "r22",
+   "nicho": "salud",
+   "nombre": "Dra. Carolina Herrera",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "doctoracarolinaherrera",
+    "nombre": "Dra. Carolina Herrera",
+    "seguidores": 162966,
+    "publicaciones": 3521,
+    "ultima": "2026-12-22",
+    "ultimos_30": 25,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r23",
+   "nicho": "salud",
+   "nombre": "Marcia Otto",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "sanandotusexualidad",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r24",
+   "nicho": "salud",
+   "nombre": "Ginecólogas Chile",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "ginecologas_chile",
+    "nombre": "Ginecólogas Chile",
+    "seguidores": 130758,
+    "publicaciones": 1488,
+    "ultima": "2026-12-17",
+    "ultimos_30": 6,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-17",
+   "activa": true
+  },
+  {
+   "id": "r25",
+   "nicho": "salud",
+   "nombre": "María Ignacia Carrasco",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "mariacarrasco",
+    "nombre": "María Ignacia Carrasco D.",
+    "seguidores": 58666,
+    "publicaciones": 886,
+    "ultima": "2026-12-18",
+    "ultimos_30": 5,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-18",
+   "activa": true
+  },
+  {
+   "id": "r26",
+   "nicho": "salud",
+   "nombre": "Enrique Paris",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "drenriqueparism",
+    "nombre": "Dr. Enrique Paris M.",
+    "seguidores": 50664,
+    "publicaciones": 956,
+    "ultima": "2026-12-21",
+    "ultimos_30": 4,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-21",
+   "activa": true
+  },
+  {
+   "id": "r32",
+   "nicho": "salud",
+   "nombre": "Colegio de Matronas",
+   "accion": null,
+   "web": {
+    "dominio": "colegiodematronas.cl",
+    "responde": true,
+    "final": "https://colegiodematronas.cl/",
+    "titulo": "Colegio de Matronas y Matrones de Chile |",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://colegiodematronas.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-19",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ultima": "2026-12-19",
+   "activa": true
+  },
+  {
+   "id": "r27",
+   "nicho": "salud",
+   "nombre": "Isapres de Chile",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "lasisapresdechile",
+    "nombre": "Asociación de Isapres de Chile",
+    "seguidores": 692,
+    "publicaciones": 79,
+    "ultima": "2026-12-18",
+    "ultimos_30": 7,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-18",
+   "activa": true
+  },
+  {
+   "id": "r28",
+   "nicho": "salud",
+   "nombre": "Colegio de Kinesiólogos",
+   "accion": null,
+   "web": {
+    "dominio": "ckch.cl",
+    "responde": true,
+    "final": "https://ckch.cl/",
+    "titulo": "Colegio de Kinesiólogos de Chile",
+    "site_name": "",
+    "ig_enlazados": [
+     "colkine"
+    ],
+    "yt_enlazados": [],
+    "ultima": "2026-12-12",
+    "origen": "planilla",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "colkine",
+    "nombre": "Colegio de Kinesiologos de Chile A.G.",
+    "seguidores": 31493,
+    "publicaciones": 1804,
+    "ultima": "2026-12-18",
+    "ultimos_30": 10,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@ComunicacionesCKCH",
+    "cid": "UC1yd-CU90GoImuBr3Mu6I1Q",
+    "titulo": "Kinesiologia APS",
+    "ultima": "2014-04-26",
+    "ultimos_30": 0
+   },
+   "ultima": "2026-12-18",
+   "activa": true
+  },
+  {
+   "id": "r29",
+   "nicho": "salud",
+   "nombre": "Colegio de Kinesiólogos (b)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "colkinechile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r30",
+   "nicho": "salud",
+   "nombre": "Colegio de Tecnólogos Médicos",
+   "accion": null,
+   "web": {
+    "dominio": "colegiodetecnologosmedicos.cl",
+    "responde": true,
+    "final": "https://colegiodetecnologosmedicos.cl/",
+    "titulo": "Colegio de Tecnólogos Médicos de Chile AG - Inicio",
+    "site_name": "",
+    "ig_enlazados": [
+     "colegiodetecnologosmedicos"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://colegiodetecnologosmedicos.cl/index.php?format=feed&type=rss",
+    "fecha_por": "feed",
+    "ultima": "2026-12-16",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "colegiodetecnologosmedicos",
+    "nombre": "Colegio Tecnólogos Médicos de Chile A.G.",
+    "seguidores": 18726,
+    "publicaciones": 1042,
+    "ultima": "2026-12-22",
+    "ultimos_30": 6,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r33",
+   "nicho": "salud",
+   "nombre": "Confederación Fenats",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "confederacionfenatsnacional",
+    "nombre": "ConfederacionFenatsNacional",
+    "seguidores": 12672,
+    "publicaciones": 2512,
+    "ultima": "2026-12-21",
+    "ultimos_30": 25,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-21",
+   "activa": true
+  },
+  {
+   "id": "r34",
+   "nicho": "salud",
+   "nombre": "Foro Nacional de Cáncer",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "fncchile",
+    "nombre": "Foro Nacional de Cáncer 🇨🇱",
+    "seguidores": 3967,
+    "publicaciones": 508,
+    "ultima": "2026-12-15",
+    "ultimos_30": 3,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "r35",
+   "nicho": "salud",
+   "nombre": "Achago",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "achago_chile",
+    "nombre": "Achago",
+    "seguidores": 2199,
+    "publicaciones": 252,
+    "ultima": "2026-04-30",
+    "ultimos_30": 0,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-04-30",
+   "activa": false
+  },
+  {
+   "id": "r31",
+   "nicho": "salud",
+   "nombre": "Colegio de Cirujanos Dentistas",
+   "accion": null,
+   "notas": [
+    "sitio colegiodentistas.cl (planilla): ConnectTimeout"
+   ],
+   "instagram": {
+    "handle": "colegiodentistas",
+    "nombre": "Colegio de Cirujanas y Cirujanos Dentistas de Chile A.G.",
+    "seguidores": 33895,
+    "publicaciones": 3813,
+    "ultima": "2026-12-19",
+    "ultimos_30": 20,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@cdentistaschile",
+    "cid": "UCp0HE9aljFILZoYN63ffZyg",
+    "titulo": "Colegio Cirujanas y Cirujanos Dentistas de Chile",
+    "ultima": "2026-11-03",
+    "ultimos_30": 0
+   },
+   "ultima": "2026-12-19",
+   "activa": true
+  },
+  {
+   "id": "r36",
+   "nicho": "salud",
+   "nombre": "Observatorio del Cáncer",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "observatoriodelcancer",
+    "nombre": "Observatorio del Cáncer",
+    "seguidores": 11595,
+    "publicaciones": 1051,
+    "ultima": "2026-12-22",
+    "ultimos_30": 13,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r37",
+   "nicho": "salud",
+   "nombre": "Mamá Cultiva",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "mama_cultiva",
+    "nombre": "MamáCultiva",
+    "seguidores": 14402,
+    "publicaciones": 184,
+    "ultima": "2024-02-04",
+    "ultimos_30": 0,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2024-02-04",
+   "activa": false
+  },
+  {
+   "id": "r38",
+   "nicho": "salud",
+   "nombre": "Dra. Catalina Fullerton",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "dra.fullerton",
+    "nombre": "Catalina Fullerton | Médico Mg. Nutrición",
+    "seguidores": 118284,
+    "publicaciones": 1420,
+    "ultima": "2026-12-20",
+    "ultimos_30": 18,
+    "origen": "planilla",
+    "parecido": 0.67
+   },
+   "ultima": "2026-12-20",
+   "activa": true
+  },
+  {
+   "id": "r39",
+   "nicho": "salud",
+   "nombre": "Sociedad Chilena de Salud Pública",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "sochisal_chile",
+    "nombre": "Sociedad Chilena de Salud Pública",
+    "seguidores": 1777,
+    "publicaciones": 84,
+    "ultima": "2026-12-20",
+    "ultimos_30": 2,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-20",
+   "activa": true
+  },
+  {
+   "id": "r40",
+   "nicho": "hogar",
+   "nombre": "Con Mis Hijos No Te Metas",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "conmishijosnocl",
+    "nombre": "Con Mis Hijos No Te Metas CL",
+    "seguidores": 6820,
+    "publicaciones": 826,
+    "ultima": "2026-12-21",
+    "ultimos_30": 16,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-21",
+   "activa": true
+  },
+  {
+   "id": "r41",
+   "nicho": "hogar",
+   "nombre": "Movimiento Ukamau",
+   "accion": null,
+   "web": {
+    "dominio": "ukamau.cl",
+    "responde": true,
+    "final": "https://ukamau.cl/",
+    "titulo": "Ukamau | Movimiento Social y Popular",
+    "site_name": "Ukamau",
+    "ig_enlazados": [
+     "ukamauchile"
+    ],
+    "yt_enlazados": [
+     "user/MPUkamau"
+    ],
+    "rss": "https://ukamau.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-15",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "ukamauchile",
+    "nombre": "Ukamau",
+    "seguidores": 11708,
+    "publicaciones": 1738,
+    "ultima": "2026-12-22",
+    "ultimos_30": 25,
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "youtube": {
+    "ref": "user/MPUkamau",
+    "cid": "UCB969mHOe_dcfz_E0qEuwcw",
+    "titulo": "Movimiento UKAMAU",
+    "ultima": "2026-12-19",
+    "ultimos_30": 10
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r42",
+   "nicho": "hogar",
+   "nombre": "Deuda Educativa",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "deudaeducativacl",
+    "nombre": "Deuda Educativa 🎓",
+    "seguidores": 6121,
+    "publicaciones": 228,
+    "ultima": "2026-11-10",
+    "ultimos_30": 0,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-10",
+   "activa": false
+  },
+  {
+   "id": "r43",
+   "nicho": "hogar",
+   "nombre": "Fundación Sobrevivientes",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "f.sobrevivientes",
+    "nombre": "Fundación Sobrevivientes",
+    "seguidores": 3139,
+    "publicaciones": 1731,
+    "ultima": "2026-12-22",
+    "ultimos_30": 18,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r44",
+   "nicho": "hogar",
+   "nombre": "Agrupación Autismo Chile",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "agrupacion.autismochile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r50",
+   "nicho": "derecha",
+   "nombre": "Fundación para el Progreso (YouTube)",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "UCc8TbSged5O_G8_eVD-YmbQ",
+    "cid": "UCc8TbSged5O_G8_eVD-YmbQ",
+    "titulo": "Fundación para el Progreso",
+    "ultima": "2026-12-21",
+    "ultimos_30": 15
+   },
+   "ultima": "2026-12-21",
+   "activa": true
+  },
+  {
+   "id": "r45",
+   "nicho": "hogar",
+   "nombre": "No Más Hijos Rehenes",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "nomashijosrehenes.cl",
+    "nombre": "No más hijos rehenes Chile ®",
+    "seguidores": 6651,
+    "publicaciones": 237,
+    "ultima": "2026-12-21",
+    "ultimos_30": 3,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-21",
+   "activa": true
+  },
+  {
+   "id": "r46",
+   "nicho": "derecha",
+   "nombre": "Sara Concha",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "saraconcha_diputada",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r53",
+   "nicho": "derecha",
+   "nombre": "La Cofradía",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "UCpPXG_hVKUVEGAUDUoIlBzA",
+    "cid": "UCpPXG_hVKUVEGAUDUoIlBzA",
+    "titulo": "La Cofradía",
+    "ultima": "2026-12-22",
+    "ultimos_30": 15
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r47",
+   "nicho": "derecha",
+   "nombre": "Matías Walker",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "matiaswalkerprieto",
+    "nombre": "Matías Walker Prieto",
+    "seguidores": 11157,
+    "publicaciones": 6247,
+    "ultima": "2026-12-22",
+    "ultimos_30": 25,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UCKqrLRMXwNFRfCnPQ6ZP51g",
+    "cid": "UCKqrLRMXwNFRfCnPQ6ZP51g",
+    "titulo": "Matías Walker Prieto",
+    "ultima": "2026-12-22",
+    "ultimos_30": 10
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r48",
+   "nicho": "derecha",
+   "nombre": "Ex-Ante",
+   "accion": null,
+   "web": {
+    "dominio": "ex-ante.cl",
+    "responde": true,
+    "final": "https://www.ex-ante.cl/",
+    "titulo": "Ex-Ante | Las noticias que importan",
+    "site_name": "Ex-ante",
+    "ig_enlazados": [
+     "exantecl"
+    ],
+    "yt_enlazados": [
+     "channel/UChjwgLHnGrlxdsFRkiUWn1Q"
+    ],
+    "rss": "https://www.ex-ante.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-22",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "exantecl",
+    "nombre": "Ex-Ante",
+    "seguidores": 80083,
+    "publicaciones": 7919,
+    "ultima": "2026-12-22",
+    "ultimos_30": 25,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UChjwgLHnGrlxdsFRkiUWn1Q",
+    "cid": "UChjwgLHnGrlxdsFRkiUWn1Q",
+    "titulo": "Ex-Ante",
+    "ultima": "2026-12-22",
+    "ultimos_30": 13
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r56",
+   "nicho": "derecha",
+   "nombre": "Viva Chile! (revisión)",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "UCwNnutxeIqT2n39lcyLGU7Q",
+    "cid": "UCwNnutxeIqT2n39lcyLGU7Q",
+    "titulo": "Viva Chile!",
+    "ultima": "2026-12-22",
+    "ultimos_30": 15
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r57",
+   "nicho": "derecha",
+   "nombre": "Seba Left (revisión)",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "UCHKT946BQoqs30qs5eA1Ojw",
+    "cid": "UCHKT946BQoqs30qs5eA1Ojw",
+    "titulo": "Seba Left",
+    "ultima": "2026-12-22",
+    "ultimos_30": 15
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r49",
+   "nicho": "derecha",
+   "nombre": "Revista Átomo",
+   "accion": null,
+   "web": {
+    "dominio": "revistaatomo.com",
+    "responde": true,
+    "final": "https://revistaatomo.com/es/",
+    "titulo": "Revista Atomo",
+    "site_name": "Revista Átomo | Revista de arte y cultura",
+    "ig_enlazados": [
+     "magmaestudio_",
+     "revistaatomo"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://revistaatomo.com/es/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-17",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "revistaatomo",
+    "nombre": "Revista ÁTOMO",
+    "seguidores": 3077,
+    "publicaciones": 1906,
+    "ultima": "2026-12-17",
+    "ultimos_30": 10,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-17",
+   "activa": true
+  },
+  {
+   "id": "r51",
+   "nicho": "derecha",
+   "nombre": "Javier Olivares",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "javierolivaresnews",
+    "nombre": "Javier Olivares A",
+    "seguidores": 236221,
+    "publicaciones": 3393,
+    "ultima": "2026-12-22",
+    "ultimos_30": 22,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r52",
+   "nicho": "derecha",
+   "nombre": "Hans Marowski",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "hans_marowski",
+    "nombre": "Diputado Hans Marowski",
+    "seguidores": 21038,
+    "publicaciones": 802,
+    "ultima": "2026-12-21",
+    "ultimos_30": 25,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-21",
+   "activa": true
+  },
+  {
+   "id": "r54",
+   "nicho": "derecha",
+   "nombre": "Pier Karlezi",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "pierkarlezi",
+    "nombre": "Giuseppe Karlezi Hazleby",
+    "seguidores": 62525,
+    "publicaciones": 1447,
+    "ultima": "2026-12-22",
+    "ultimos_30": 25,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UCup-13fT-FHROpIbZUiEBeA",
+    "cid": "UCup-13fT-FHROpIbZUiEBeA",
+    "titulo": "Pier Karlezi El Irreverente",
+    "ultima": "2026-10-09",
+    "ultimos_30": 0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r55",
+   "nicho": "derecha",
+   "nombre": "Hotuiti Teao",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "hotuititeao",
+    "nombre": "Hotuiti Teao | Diputado D7",
+    "seguidores": 120167,
+    "publicaciones": 3312,
+    "ultima": "2026-12-22",
+    "ultimos_30": 25,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r58",
+   "nicho": "izquierda",
+   "nombre": "Radio Nuevo Mundo",
+   "accion": null,
+   "web": {
+    "dominio": "radionuevomundo.cl",
+    "responde": true,
+    "final": "https://radionuevomundo.cl/",
+    "titulo": "Radio Nuevo Mundo - Radio Nuevo Mundo",
+    "site_name": "Radio Nuevo Mundo",
+    "ig_enlazados": [
+     "rnuevomundo"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://radionuevomundo.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-22",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "rnuevomundo",
+    "nombre": "Radio Nuevo Mundo",
+    "seguidores": 15468,
+    "publicaciones": 2933,
+    "ultima": "2026-12-22",
+    "ultimos_30": 25,
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r64",
+   "nicho": "futbol",
+   "nombre": "Fútbol y Parrilla",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "UCbEguSuLpiwXDlyzt0vnKgA",
+    "cid": "UCbEguSuLpiwXDlyzt0vnKgA",
+    "titulo": "Fútbol y Parrilla",
+    "ultima": "2026-12-21",
+    "ultimos_30": 7
+   },
+   "ultima": "2026-12-21",
+   "activa": true
+  },
+  {
+   "id": "r65",
+   "nicho": "futbol",
+   "nombre": "Somos Chile",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "UCxajQHYgVtJ0Lkrlbp8oo7A",
+    "cid": "UCxajQHYgVtJ0Lkrlbp8oo7A",
+    "titulo": "Somos Chile",
+    "ultima": "2026-12-22",
+    "ultimos_30": 15
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r66",
+   "nicho": "futbol",
+   "nombre": "Golazo FM",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "UCZn2tzdghsziqaZphYiN_hw",
+    "cid": "UCZn2tzdghsziqaZphYiN_hw",
+    "titulo": "Golazo Fm",
+    "ultima": "2026-12-22",
+    "ultimos_30": 15
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r67",
+   "nicho": "futbol",
+   "nombre": "BlueManiatics",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "UCyevyzTy9tiy14Y3edMpOkQ",
+    "cid": "UCyevyzTy9tiy14Y3edMpOkQ",
+    "titulo": "BlueManiatics",
+    "ultima": "2026-12-21",
+    "ultimos_30": 15
+   },
+   "ultima": "2026-12-21",
+   "activa": true
+  },
+  {
+   "id": "r59",
+   "nicho": "izquierda",
+   "nombre": "Jaime Bassa",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "jaime.a.bassa",
+    "nombre": "Jaime Bassa",
+    "seguidores": 212981,
+    "publicaciones": 1355,
+    "ultima": "2026-12-22",
+    "ultimos_30": 13,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r60",
+   "nicho": "izquierda",
+   "nombre": "Marcos Barraza",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "marcosbarrazag",
+    "nombre": "Marcos Barraza Gómez",
+    "seguidores": 20938,
+    "publicaciones": 1804,
+    "ultima": "2026-12-21",
+    "ultimos_30": 25,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-21",
+   "activa": true
+  },
+  {
+   "id": "r61",
+   "nicho": "izquierda",
+   "nombre": "El Mostrador",
+   "accion": null,
+   "web": {
+    "dominio": "elmostrador.cl",
+    "responde": true,
+    "final": "https://www.elmostrador.cl/",
+    "titulo": "El Mostrador",
+    "site_name": "El Mostrador",
+    "ig_enlazados": [
+     "el_mostrador",
+     "embed.js"
+    ],
+    "yt_enlazados": [
+     "channel/UCAOZvFm0xSBcom35r6-mcEA"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-22",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "el_mostrador",
+    "nombre": "Diario El Mostrador",
+    "seguidores": 672132,
+    "publicaciones": 58515,
+    "ultima": "2026-12-22",
+    "ultimos_30": 25,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UCAOZvFm0xSBcom35r6-mcEA",
+    "cid": "UCAOZvFm0xSBcom35r6-mcEA",
+    "titulo": "El Mostrador",
+    "ultima": "2026-12-22",
+    "ultimos_30": 15
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r62",
+   "nicho": "izquierda",
+   "nombre": "La Izquierda Diario Chile",
+   "accion": null,
+   "web": {
+    "dominio": "laizquierdadiario.cl",
+    "responde": true,
+    "final": "https://www.laizquierdadiario.cl/Chile",
+    "titulo": "La Izquierda Diario - Red internacional",
+    "site_name": "",
+    "ig_enlazados": [
+     "laizquierdadiariocl"
+    ],
+    "yt_enlazados": [
+     "@LaIzquierdaDiarioChile"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-22",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "laizquierdadiariocl",
+    "nombre": "La Izquierda Diario Chile",
+    "seguidores": 191044,
+    "publicaciones": 20493,
+    "ultima": "2026-12-22",
+    "ultimos_30": 25,
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@LaIzquierdaDiarioChile",
+    "cid": "UCkGgcyUS8ZLmYOZKaiVISdw",
+    "titulo": "La Izquierda Diario Chile",
+    "ultima": "2026-12-22",
+    "ultimos_30": 15
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r63",
+   "nicho": "futbol",
+   "nombre": "Mauricio Pinilla",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "pinigol9",
+    "nombre": "MAURICIO PINILLA 🇨🇱🎙️🎥📺",
+    "seguidores": 1002673,
+    "publicaciones": 1656,
+    "ultima": "2026-11-13",
+    "ultimos_30": 0,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-13",
+   "activa": false
+  },
+  {
+   "id": "r68",
+   "nicho": "futbol",
+   "nombre": "La Arenga del Abuelo",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "arengadelabuelo",
+    "nombre": "La Arenga del Abuelo",
+    "seguidores": 950899,
+    "publicaciones": 53527,
+    "ultima": "2026-12-22",
+    "ultimos_30": 25,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r69",
+   "nicho": "jovenes",
+   "nombre": "Juventud Evópoli RM",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "juventudevopolirm",
+    "nombre": "Juventud Evópoli RM | Libertad en Movimiento",
+    "seguidores": 1798,
+    "publicaciones": 577,
+    "ultima": "2026-12-02",
+    "ultimos_30": 6,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-02",
+   "activa": true
+  },
+  {
+   "id": "r70",
+   "nicho": "jovenes",
+   "nombre": "Roberttson",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "roberttson2",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r76",
+   "nicho": "fe",
+   "nombre": "Unión Cristiana",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "UC-wwU93xQVE175shmbhU6Zg",
+    "cid": "UC-wwU93xQVE175shmbhU6Zg",
+    "titulo": "Unión Cristiana",
+    "ultima": "2026-12-21",
+    "ultimos_30": 9
+   },
+   "ultima": "2026-12-21",
+   "activa": true
+  },
+  {
+   "id": "r77",
+   "nicho": "fe",
+   "nombre": "Iglesia Bíblica Roca Grande",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "UCx3qccGZoSShDZVnXTKJDfQ",
+    "cid": "UCx3qccGZoSShDZVnXTKJDfQ",
+    "titulo": "Iglesia Bíblica Roca Grande",
+    "ultima": "2026-12-21",
+    "ultimos_30": 5
+   },
+   "ultima": "2026-12-21",
+   "activa": true
+  },
+  {
+   "id": "r71",
+   "nicho": "finanzas",
+   "nombre": "Camino Financiero",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "camino.financiero",
+    "nombre": "Camino Financiero | Finanzas e Inversión💰",
+    "seguidores": 602088,
+    "publicaciones": 1831,
+    "ultima": "2026-12-21",
+    "ultimos_30": 25,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@camino.financiero",
+    "cid": "UC5asYuXsq1NSsbuufh0u0rQ",
+    "titulo": "Camino Financiero - Finanzas Personales",
+    "ultima": "2026-12-20",
+    "ultimos_30": 10
+   },
+   "ultima": "2026-12-21",
+   "activa": true
+  },
+  {
+   "id": "r72",
+   "nicho": "finanzas",
+   "nombre": "Con Peras y Finanzas",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "perasyfinanzas",
+    "nombre": "con Peras y Finanzas",
+    "seguidores": 363215,
+    "publicaciones": 1981,
+    "ultima": "2026-12-21",
+    "ultimos_30": 25,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-21",
+   "activa": true
+  },
+  {
+   "id": "r73",
+   "nicho": "finanzas",
+   "nombre": "Economina",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "economina_cl",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r81",
+   "nicho": "regiones",
+   "nombre": "Radio Ventisqueros",
+   "accion": null,
+   "web": {
+    "dominio": "radioventisqueros.cl",
+    "responde": true,
+    "final": "https://www.radioventisqueros.cl/",
+    "titulo": "Radio Ventisqueros | Comprometidos con Aysen y su gente…",
+    "site_name": "",
+    "ig_enlazados": [],
+    "yt_enlazados": [],
+    "rss": "https://www.radioventisqueros.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-03",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ultima": "2026-12-03",
+   "activa": true
+  },
+  {
+   "id": "r74",
+   "nicho": "finanzas",
+   "nombre": "Javiera Quiroga",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "javieraquiroga",
+    "nombre": "Javiera Quiroga",
+    "seguidores": 470387,
+    "publicaciones": 2355,
+    "ultima": "2026-12-22",
+    "ultimos_30": 25,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r75",
+   "nicho": "fe",
+   "nombre": "Portaluz",
+   "accion": null,
+   "web": {
+    "dominio": "portaluz.org",
+    "responde": true,
+    "final": "https://portaluz.org/",
+    "titulo": "Portaluz",
+    "site_name": "Portaluz",
+    "ig_enlazados": [
+     "periodicoportaluz"
+    ],
+    "yt_enlazados": [
+     "channel/UCus8Q50mrDrgedhobq9HaVQ"
+    ],
+    "rss": "https://portaluz.org/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-22",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "periodicoportaluz",
+    "nombre": "Portaluz",
+    "seguidores": 179,
+    "publicaciones": 222,
+    "ultima": "2025-06-18",
+    "ultimos_30": 0,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UCus8Q50mrDrgedhobq9HaVQ",
+    "cid": "UCus8Q50mrDrgedhobq9HaVQ",
+    "titulo": "Portaluz",
+    "ultima": "2025-04-15",
+    "ultimos_30": 0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r84",
+   "nicho": "tecnologia",
+   "nombre": "ZeeMods",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "UCi-__gVLxwf0D0BbJl8xxCw",
+    "cid": "UCi-__gVLxwf0D0BbJl8xxCw",
+    "titulo": "ZeeMods",
+    "ultima": "2026-12-21",
+    "ultimos_30": 15
+   },
+   "ultima": "2026-12-21",
+   "activa": true
+  },
+  {
+   "id": "r85",
+   "nicho": "tecnologia",
+   "nombre": "La Tercera Tecnología",
+   "accion": null,
+   "notas": [
+    "sitio latercera.com/tecnologia (planilla): HTTP 404"
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r78",
+   "nicho": "ambientalismo",
+   "nombre": "Chile Sustentable",
+   "accion": null,
+   "web": {
+    "dominio": "chilesustentable.net",
+    "responde": true,
+    "final": "https://chilesustentable.net/",
+    "titulo": "ChileSustentable – Propuesta Ciudadana para el Cambio",
+    "site_name": "",
+    "ig_enlazados": [
+     "chile_sustentable"
+    ],
+    "yt_enlazados": [
+     "channel/UCbBRfzu0XWqNdM1uJsvaoqQ"
+    ],
+    "fecha_por": "google_noticias",
+    "ultima": "2026-11-30",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "chile_sustentable",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "youtube": {
+    "ref": "UCbBRfzu0XWqNdM1uJsvaoqQ",
+    "cid": "UCbBRfzu0XWqNdM1uJsvaoqQ",
+    "titulo": "Chile Sustentable",
+    "ultima": "2026-11-30",
+    "ultimos_30": 1
+   },
+   "ultima": "2026-11-30",
+   "activa": true
+  },
+  {
+   "id": "r79",
+   "nicho": "ambientalismo",
+   "nombre": "Uno Punto Cinco",
+   "accion": null,
+   "web": {
+    "dominio": "unopuntocinco.org",
+    "responde": true,
+    "final": "https://unopuntocinco.org/",
+    "titulo": "ONG Uno Punto Cinco",
+    "site_name": "Uno Punto Cinco",
+    "ig_enlazados": [
+     "uno.cinco_"
+    ],
+    "yt_enlazados": [
+     "@uno.cincolatam"
+    ],
+    "rss": "https://unopuntocinco.org/novedades/feed.xml",
+    "fecha_por": "feed",
+    "ultima": "2026-12-03",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "uno.cinco_",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "youtube": {
+    "ref": "@uno.cincolatam",
+    "cid": "UCGmK8gsmRRDDYsnzpB97ajQ",
+    "titulo": "ONG Uno Punto Cinco",
+    "ultima": "2026-12-15",
+    "ultimos_30": 10
+   },
+   "ultima": "2026-12-15",
+   "activa": true
+  },
+  {
+   "id": "r80",
+   "nicho": "ambientalismo",
+   "nombre": "Vida Sustentable Chile",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "vidasustentablechile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r83",
+   "nicho": "mascotas",
+   "nombre": "ONG Te Protejo",
+   "accion": null,
+   "web": {
+    "dominio": "ongteprotejo.org",
+    "responde": true,
+    "final": "https://ongteprotejo.org/",
+    "titulo": "Te Protejo",
+    "site_name": "Te Protejo",
+    "ig_enlazados": [
+     "teprotejo"
+    ],
+    "yt_enlazados": [
+     "@TeProtejoLatam"
+    ],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-17",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "teprotejo",
+    "nombre": "Te Protejo",
+    "seguidores": 138952,
+    "publicaciones": 6453,
+    "ultima": "2026-12-22",
+    "ultimos_30": 25,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@TeProtejoLatam",
+    "cid": "UCjtvNk2Msdkk6E7_7MjHRKQ",
+    "titulo": "Nathalie Galvani",
+    "ultima": "2017-11-07",
+    "ultimos_30": 0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r82",
+   "nicho": "regiones",
+   "nombre": "Interpatagonia Noticias",
+   "accion": null,
+   "web": {
+    "dominio": "interpatagonia.com",
+    "responde": true,
+    "final": "https://www.interpatagonia.com/",
+    "titulo": "Turismo en la Patagonia Argentina y Chilena - InterPatagonia",
+    "site_name": "InterPatagonia",
+    "ig_enlazados": [
+     "interpatagonia"
+    ],
+    "yt_enlazados": [],
+    "ultima": "2026-12-22",
+    "origen": "planilla",
+    "parecido": 0.5,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "interpatagonia.noticias",
+    "nombre": "Noticias de la Patagonia",
+    "seguidores": 83,
+    "publicaciones": 295,
+    "ultima": "2026-12-22",
+    "ultimos_30": 25,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r86",
+   "nicho": "tecnologia",
+   "nombre": "CHV Gaming",
+   "accion": null,
+   "web": {
+    "dominio": "chilevision.cl/chv-gaming",
+    "responde": true,
+    "final": "https://www.chilevision.cl/chv-gaming/",
+    "titulo": "CHV Gaming",
+    "site_name": "",
+    "ig_enlazados": [
+     "chilevision"
+    ],
+    "yt_enlazados": [],
+    "ultima": null,
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "chilevision",
+    "nombre": "Chilevisión",
+    "seguidores": 1995637,
+    "publicaciones": 91934,
+    "ultima": "2026-12-22",
+    "ultimos_30": 25,
+    "origen": "sitio",
+    "parecido": 0.0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  }
+ ]
+}
