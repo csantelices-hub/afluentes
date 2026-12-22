@@ -76,3 +76,35 @@ def test_lectura_rehace_porcentaje_invertido(monkeypatch):
     res = lectura.con_claude({})
     assert "dedica 58,5 %" in res["puntos"][0]
     assert "al revés" in pedidos[1]
+
+
+def test_decidir_corrige_contradicciones_de_la_ia():
+    from afluentes.marcos import decidir
+    todos = set(range(40))
+    # «coherente» pero con todo marcado como ajeno: se ignoran las marcas
+    assert decidir(True, todos, 40, "Cambio de gabinete") == (True, set(), decidir(True, todos, 40, "x")[2])
+    # «mezcla» pero sus propias marcas dicen que 31 de 38 son la misma noticia
+    coh, fuera, _ = decidir(False, set(range(7)), 38, "Ley de 40 horas")
+    assert coh and fuera == set(range(7))
+    # mezcla de verdad
+    assert decidir(False, set(range(23)), 31, "Prisión preventiva")[0] is False
+    # sin nombre no se publica
+    assert decidir(False, set(), 40, "")[0] is False
+
+
+def test_temperatura_cero_y_respaldo_si_el_modelo_no_la_acepta(monkeypatch):
+    comun._SIN_TEMPERATURA = False
+    llamadas = []
+
+    class Exigente(_Fake):
+        def create(self, **kw):
+            llamadas.append(kw.get("temperature"))
+            if "temperature" in kw:
+                raise ValueError("temperature is not supported for this model")
+            return super().create(**kw)
+
+    assert comun.preguntar_claude("agenda", "hola", 50, Exigente("ok")) == "ok"
+    assert llamadas == [0.0, None]
+    comun._SIN_TEMPERATURA = False
+    llamadas.clear()
+    comun.preguntar_claude("lectura", "hola", 50, _Fake("ok"))

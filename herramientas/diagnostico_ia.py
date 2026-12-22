@@ -41,11 +41,11 @@ def main() -> None:
             filas.append({"tema": n.get("tema"), "fuentes_antes": antes, "error": str(exc)[:200],
                           "ejemplos": [a["titulo"][:90] for a in n["articulos"][:3]]})
             continue
-        fuera, muestra = res.pop("_fuera"), res.pop("_muestra")
+        fuera, muestra, motivo = res.pop("_fuera"), res.pop("_muestra"), res.pop("_motivo", "")
         marcos.depurar(n, fuera, muestra)
         despues = len({a["fuente"] for a in n["articulos"]})
         queda = res["coherente"] and despues >= 3
-        filas.append({"tema": n.get("tema"), "nombre": res["nombre"], "coherente": res["coherente"],
+        filas.append({"tema": n.get("tema"), "nombre": res["nombre"], "coherente": res["coherente"], "motivo": motivo,
                       "muestra": len(muestra), "ajenos": len(fuera), "fuentes_antes": antes, "fuentes_despues": despues,
                       "queda": queda, "ejemplos": [a["titulo"][:90] for a in n["articulos"][:3]]})
     print(json.dumps({"fecha": fecha.isoformat(), "modelo": cfg["modelo_ia"], "candidatas": len(cand),

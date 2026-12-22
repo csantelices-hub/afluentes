@@ -370,6 +370,10 @@ def guardar_uso(fecha: str) -> dict:
             "corridas_mes": len(del_mes)}
 
 
+TEMPERATURA = {"lectura": 0.3}  # el resto (agenda, narrativas, fusión) va en 0
+_SIN_TEMPERATURA = False
+
+
 def preguntar_claude(tarea: str, prompt: str, max_tokens: int, cliente=None) -> str:
     """Llama a Claude sin razonamiento extendido (más barato) y devuelve solo el texto de la respuesta.
 
@@ -378,7 +382,22 @@ def preguntar_claude(tarea: str, prompt: str, max_tokens: int, cliente=None) -> 
     if cliente is None:
         import anthropic
         cliente = anthropic.Anthropic()
-    r = cliente.messages.create(model=ajustes()["modelo_ia"], max_tokens=max_tokens, thinking={"type": "disabled"},
-                                messages=[{"role": "user", "content": prompt}])
+    args = dict(model=ajustes()["modelo_ia"], max_tokens=max_tokens, thinking={"type": "disabled"},
+                messages=[{"role": "user", "content": prompt}])
+    # Clasificar sin azar: con la temperatura por defecto, el mismo grupo de titulares recibía un juicio distinto en
+    # cada corrida (el 22-dic-2026 quedaron 7 narrativas en una y 13 en otra, con los mismos datos). La minuta, que es
+    # redacción, queda con un poco de variación.
+    global _SIN_TEMPERATURA
+    if not _SIN_TEMPERATURA:
+        args["temperature"] = TEMPERATURA.get(tarea, 0.0)
+    try:
+        r = cliente.messages.create(**args)
+    except Exception as exc:
+        if "temperature" not in args or "temperature" not in str(exc).lower():
+            raise
+        log.warning("El modelo no acepta temperatura (%s): se llama sin ella.", str(exc)[:120])
+        _SIN_TEMPERATURA = True
+        args.pop("temperature")
+        r = cliente.messages.create(**args)
     registrar_uso(tarea, r)
     return "".join(getattr(b, "text", "") for b in r.content if getattr(b, "type", "") == "text")

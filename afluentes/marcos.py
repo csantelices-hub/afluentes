@@ -91,10 +91,27 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
     if datos.get("marco") not in ids:
         datos["marco"] = por_palabras([a["titulo"] for a in n["articulos"]])
     fuera = {muestra[i]["enlace"] for i in datos.get("fuera") or [] if isinstance(i, int) and 0 <= i < len(muestra)}
-    res = {k: datos.get(k, "") for k in ("nombre", "busqueda", "marco", "resumen")}
-    res.update({"por": "ia", "coherente": bool(datos.get("coherente", True)), "_fuera": fuera,
+    res = {k: datos.get(k, "") or "" for k in ("nombre", "busqueda", "marco", "resumen")}
+    coherente, fuera, motivo = decidir(bool(datos.get("coherente", True)), fuera, len(muestra), res["nombre"])
+    res.update({"por": "ia", "coherente": coherente, "_fuera": fuera, "_motivo": motivo,
                 "_muestra": {a["enlace"] for a in muestra}})
     return res
+
+
+def decidir(dice_coherente: bool, fuera: set, n_muestra: int, nombre: str) -> tuple[bool, set, str]:
+    """Si el grupo es una narrativa, según lo que la IA marcó titular por titular y no solo su sí/no global, que a
+    veces contradice sus propias marcas (22-dic-2026: «coherente» con los 40 titulares marcados como ajenos; «mezcla»
+    con 31 de 38 titulares sobre las 40 horas). Devuelve (coherente, ajenos que se sacan, motivo)."""
+    dentro = 1 - len(fuera) / n_muestra if n_muestra else 0
+    if not nombre.strip():
+        return False, fuera, "la IA no le pudo poner nombre"
+    if dice_coherente and dentro < 0.2:
+        return True, set(), "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas"
+    if not dice_coherente and dentro >= 0.75:
+        return True, fuera, f"la IA dijo mezcla, pero {round(100 * dentro)} % de la muestra es la misma noticia"
+    if dice_coherente:
+        return True, fuera, "coherente"
+    return False, fuera, f"mezcla ({round(100 * dentro)} % de la muestra en la noticia principal)"
 
 
 def depurar(n: dict, fuera: set[str], muestra: set[str], umbral: float = 0.2) -> None:
@@ -292,12 +309,22 @@ def clasificar(narrativas: list[dict], min_fuentes: int = 3) -> dict:
             res = _respaldo(n)
         else:
             antes = len(n["articulos"])
+            f_antes = len({a["fuente"] for a in n["articulos"]})
             depurar(n, res.pop("_fuera"), res.pop("_muestra"))
             if len(n["articulos"]) < antes:
                 uso["depuradas"] += 1
-            if not res.pop("coherente") or len({a["fuente"] for a in n["articulos"]}) < min_fuentes:
+            motivo = res.pop("_motivo", "")
+            f_despues = len({a["fuente"] for a in n["articulos"]})
+            if res["coherente"] and f_despues < min_fuentes:
+                motivo = f"quedó con {f_despues} fuentes tras sacar lo ajeno"
+            queda = res.pop("coherente") and f_despues >= min_fuentes
+            if not queda:
                 n["descartar"] = True
                 uso["descartadas"] += 1
+            uso.setdefault("detalle", []).append({"id": n["id"], "tema": n.get("tema"), "nombre": res.get("nombre"),
+                                                  "fuentes": [f_antes, f_despues], "queda": queda, "motivo": motivo})
+            log.info("Narrativa %s «%s» (%s → %s fuentes): %s — %s", n["id"], res.get("nombre") or "sin nombre",
+                     f_antes, f_despues, "queda" if queda else "fuera", motivo)
         uso[res["por"]] += 1
         n.update(res)
         if res["por"] == "ia" and not n.get("descartar"):

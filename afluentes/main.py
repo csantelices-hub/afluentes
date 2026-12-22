@@ -12,7 +12,7 @@ import json
 import statistics
 
 from . import actores, agenda, construir_sitio, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, tendencias
-from .comun import DATOS, ajustes, articulos_recientes, cifrar_guardados, guardar_uso, hoy, leer_json, log, temas_fijos
+from .comun import DATOS, ajustes, articulos_recientes, cifrar_guardados, escribir_json, guardar_uso, hoy, leer_json, log, temas_fijos
 
 
 def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publicar_igual: bool = False) -> dict:
@@ -42,6 +42,9 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     candidatas = narrativas.candidatas(todas, cfg["max_narrativas"] + cfg.get("narrativas_extra", 8),
                                        cfg.get("narrativas_tope_tema"), cfg.get("narrativas_tope", 3))
     uso = marcos.clasificar(candidatas)
+    # Por qué quedó o se descartó cada candidata: para la revisión semanal y para auditar a la IA.
+    escribir_json(DATOS / "estado" / "narrativas_ia.json", {"fecha": fecha.isoformat(), "candidatas": len(candidatas),
+                                                           "detalle": uso.pop("detalle", [])})
     top = marcos.unir_repetidas([n for n in candidatas if not n.get("descartar")])
     # La comparación con la semana anterior se hace con los grupos ya limpios (antes se hacía con los grupos crudos).
     narrativas.semana_anterior(top, previos)
