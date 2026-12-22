@@ -555,7 +555,7 @@ nichos:
     grupo: politico
     fuentes:
       - {nombre: El Líbero, dominio: ellibero.cl, rss: 'https://ellibero.cl/wp-json/wp/v2/posts', instagram: elliberocl, youtube: UCbZNo0dHLynunjSpvdAEJDA, postura: derecha}
-      - {nombre: Libertad y Desarrollo, dominio: lyd.org, instagram: lydchile, postura: derecha}
+      - {nombre: Libertad y Desarrollo, dominio: lyd.org, instagram: lydchile, youtube: UC1kBn-pkSepyMFMbLh0xRWg, postura: derecha}
       - {nombre: Fundación para el Progreso, dominio: fppchile.org, instagram: fppchile, postura: derecha}
       - {nombre: Instituto de Estudios de la Sociedad, dominio: ieschile.cl, instagram: ieschile, youtube: UCE49hneJl2fcUEdppaoFFaw, postura: derecha}
       - {nombre: Partido Republicano, dominio: partidorepublicanodechile.cl, rss: 'https://partidorepublicanodechile.cl/feed/', instagram: p_republicano, youtube: UCVp5edbX4gShxKMHCuwjCrQ, postura: derecha}
@@ -612,15 +612,19 @@ nichos:
       - {nombre: Felipe Alessandri, instagram: felipealessandri, postura: derecha}
       - {nombre: Cristián Monckeberg, instagram: cristianmonckeberg, postura: derecha}
       - {nombre: Pivotes, dominio: pivotes.cl, instagram: pivotes_cl, youtube: UCR8UKxkbkqn4NQiGgzRz52w, postura: derecha}
-      - {nombre: Fundación Nueva Mente, instagram: fnuevamente, postura: derecha}
+      - {nombre: Fundación Nueva Mente, instagram: fnuevamente, youtube: UCG49OLmyMU5Zr5-BxeJeZdQ, postura: derecha}
       - {nombre: Gonzalo de la Carrera, instagram: gonzalodelacarrera, postura: derecha}
-      - {nombre: Paralelo 33 (Rodrigo Prenafeta), youtube: UCJuwh_ZDpZKUxkjTDz8rh3A, x: rodrigo_prena, postura: derecha, secundario: jovenes}
+      - {nombre: Paralelo 33 (Rodrigo Prenafeta), instagram: paralelo033, youtube: UCJuwh_ZDpZKUxkjTDz8rh3A, x: rodrigo_prena, postura: derecha, secundario: jovenes}
       - {nombre: Política para Patriotas, youtube: UC8JubLmK_ihr226gDMNmyVA, postura: derecha}
       - {nombre: Luis Fernando Sánchez, instagram: sanchezdiputado, postura: derecha}
       - {nombre: Cristián Araya, instagram: cristianaraya45, postura: derecha}
       - {nombre: Marcela Sabat, instagram: marcelasabat, postura: derecha}
       - {nombre: Paulina Núñez, instagram: paulinanu, postura: derecha}
       - {nombre: Ignacio Briones, instagram: ignaciobriones_, postura: derecha}
+      - {nombre: Chileno Furioso, instagram: chilenofurioso9, postura: derecha}
+      - {nombre: Viva Chile! (canal), youtube: UCwNnutxeIqT2n39lcyLGU7Q, postura: derecha}
+      - {nombre: Seba Left (Sebastián Izquierdo), youtube: UCHKT946BQoqs30qs5eA1Ojw, postura: derecha}
+      - {nombre: Patriotas por Chile, instagram: patriotas_por_chile, postura: derecha}
 
   izquierda:
     nombre: Izquierda digital
