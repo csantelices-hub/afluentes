@@ -1,0 +1,1049 @@
+{
+ "fecha": "2026-12-22",
+ "dias": 30,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 62,
+  "motores": {
+   "yahoo": {
+    "ok": 11,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "bing": {
+    "ok": 0,
+    "vacio": 1,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 1,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "c1b",
+   "nicho": "futbol",
+   "nombre": "Francisca Zúñiga (tenis playa)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "franciscazuniga",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c1c",
+   "nicho": "futbol",
+   "nombre": "Francisca Zúñiga (tenis playa)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "fran.zuniga",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c1d",
+   "nicho": "futbol",
+   "nombre": "Francisca Zúñiga (tenis playa)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "franciscazunigaa",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c2b",
+   "nicho": "futbol",
+   "nombre": "Cristóbal Henríquez (ajedrez, gran maestro)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cristobal.henriquez",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c2a",
+   "nicho": "futbol",
+   "nombre": "Cristóbal Henríquez (ajedrez, gran maestro)",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cristobalhenriquezv",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c1a",
+   "nicho": "futbol",
+   "nombre": "Francisca Zúñiga (tenis playa)",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "franzuniga",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c2c",
+   "nicho": "futbol",
+   "nombre": "Cristóbal Henríquez (ajedrez, gran maestro)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "chilechessgm",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c2d",
+   "nicho": "futbol",
+   "nombre": "Cristóbal Henríquez (ajedrez, gran maestro)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cristobalhenriquez",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c3a",
+   "nicho": "futbol",
+   "nombre": "Juan Cristóbal Guarello (periodista)",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "guarello",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c3b",
+   "nicho": "futbol",
+   "nombre": "Juan Cristóbal Guarello (periodista)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "jcguarello",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c3c",
+   "nicho": "futbol",
+   "nombre": "Juan Cristóbal Guarello (periodista)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "juancristobalguarello",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c5b",
+   "nicho": "farandula",
+   "nombre": "Expertas en Nada",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "expertasennadapodcast",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c5c",
+   "nicho": "farandula",
+   "nombre": "Expertas en Nada",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "expertas.en.nada",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c6a",
+   "nicho": "finanzas",
+   "nombre": "Cámara de Comercio y Turismo de Valparaíso",
+   "accion": null,
+   "wikidata": [],
+   "web": {
+    "dominio": "cctvalpo.cl",
+    "responde": true,
+    "final": "https://cctvalpo.cl/",
+    "titulo": "CCTV | Cámara de Comercio y Turismo Valparaíso",
+    "site_name": "",
+    "ig_enlazados": [
+     "abogadaingridpmarin",
+     "asocomercar",
+     "avalpo.ag",
+     "barriocomercialavictoria",
+     "barriocumming"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://cctvalpo.cl/feed/",
+    "fecha_por": "google_noticias",
+    "ultima": "2026-12-12",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cctvalpo",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "abogadaingridpmarin",
+    "nombre": "Abogada Ingrid Peña Marín | Valparaíso, Chile",
+    "seguidores": 527,
+    "publicaciones": 125,
+    "ultima": "2026-12-20",
+    "origen": "sitio",
+    "parecido": 0.25
+   },
+   "ultima": "2026-12-20",
+   "activa": true
+  },
+  {
+   "id": "c4a",
+   "nicho": "farandula",
+   "nombre": "TVenserio",
+   "accion": null,
+   "wikidata": [],
+   "web": {
+    "dominio": "tvenserio.com",
+    "responde": true,
+    "final": "https://tvenserio.com/",
+    "titulo": "TVenserio | Estamos. Creemos.",
+    "site_name": "TVenserio",
+    "ig_enlazados": [
+     "tvenserio_"
+    ],
+    "yt_enlazados": [
+     "@TVenseriocom"
+    ],
+    "rss": "https://tvenserio.com/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-19",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "tvenserio",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    },
+    {
+     "handle": "tvenserio_",
+     "error": "110: Invalid user id",
+     "origen": "sitio"
+    }
+   ],
+   "instagram": {
+    "handle": "tvenseriocom_",
+    "nombre": "TVenserio.com",
+    "seguidores": 24732,
+    "publicaciones": 10782,
+    "ultima": "2026-12-22",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@TVenseriocom",
+    "cid": "UCc_o5qSjjrRDLs3Au83wHAg",
+    "titulo": "TVenserio",
+    "ultima": "2026-12-22"
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "c6b",
+   "nicho": "finanzas",
+   "nombre": "Cámara de Comercio y Turismo de Valparaíso",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "camaravalparaiso",
+    "nombre": "Câmara Municipal de Valparaíso",
+    "seguidores": 598,
+    "publicaciones": 5,
+    "ultima": "2019-05-16",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "ultima": "2019-05-16",
+   "activa": false
+  },
+  {
+   "id": "c6c",
+   "nicho": "finanzas",
+   "nombre": "Cámara de Comercio y Turismo de Valparaíso",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cctvalparaiso",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c4b",
+   "nicho": "farandula",
+   "nombre": "TVenserio",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "tvenseriocom",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c6d",
+   "nicho": "finanzas",
+   "nombre": "Cámara de Comercio y Turismo de Valparaíso",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "camaradecomerciovalparaiso",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c7a",
+   "nicho": "finanzas",
+   "nombre": "Asociación de Industriales de Antofagasta",
+   "accion": null,
+   "wikidata": [],
+   "web": {
+    "dominio": "aia.cl",
+    "responde": true,
+    "final": "https://www.aia.cl/",
+    "titulo": "Inicio - AIA",
+    "site_name": "AIA",
+    "ig_enlazados": [
+     "Industrialesdeantofagasta"
+    ],
+    "yt_enlazados": [],
+    "fecha_por": "sitemap",
+    "ultima": "2026-12-22",
+    "origen": "planilla",
+    "parecido": 0.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "industrialesdeantofagasta",
+    "nombre": "Asociación de Industriales de Antofagasta",
+    "seguidores": 14822,
+    "publicaciones": 3863,
+    "ultima": "2026-12-21",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "c5a",
+   "nicho": "farandula",
+   "nombre": "Expertas en Nada",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q124654887",
+     "label": "Expertas en nada",
+     "desc": "podcast chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "expertasennada",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    },
+    {
+     "handle": "expertas_ennada",
+     "error": "110: Invalid user id",
+     "origen": "buscador"
+    }
+   ],
+   "instagram": {
+    "handle": "expertasenada",
+    "nombre": "Expertas en nada",
+    "seguidores": 531,
+    "publicaciones": 61,
+    "ultima": "2026-11-08",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-11-08",
+   "activa": false
+  },
+  {
+   "id": "c7b",
+   "nicho": "finanzas",
+   "nombre": "Asociación de Industriales de Antofagasta",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "aia_antofagasta",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c7c",
+   "nicho": "finanzas",
+   "nombre": "Asociación de Industriales de Antofagasta",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "aiantofagasta",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c8a",
+   "nicho": "finanzas",
+   "nombre": "Conupia (Confederación Nacional de la Pequeña Industria y Artesanado)",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "conupiachile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c8b",
+   "nicho": "finanzas",
+   "nombre": "Conupia (Confederación Nacional de la Pequeña Industria y Artesanado)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "conupia_chile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c8c",
+   "nicho": "finanzas",
+   "nombre": "Conupia (Confederación Nacional de la Pequeña Industria y Artesanado)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "conupia.chile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c9a",
+   "nicho": "hogar",
+   "nombre": "Sobrevivientes Megaincendio (Viña del Mar)",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "sobrevivientes_megaincendio",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c9b",
+   "nicho": "hogar",
+   "nombre": "Sobrevivientes Megaincendio (Viña del Mar)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "sobrevivientesmegaincendiovina",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c9c",
+   "nicho": "hogar",
+   "nombre": "Sobrevivientes Megaincendio (Viña del Mar)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "sobrevivientes.megaincendio",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c10b",
+   "nicho": "salud",
+   "nombre": "Carolina Herrera (Dra.)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "dracarolinaherrera",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c10c",
+   "nicho": "salud",
+   "nombre": "Carolina Herrera (Dra.)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "dra.caroherrera",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c10d",
+   "nicho": "salud",
+   "nombre": "Carolina Herrera (Dra.)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "dracaroherrera_",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c11a",
+   "nicho": "salud",
+   "nombre": "Marcia Otto (matrona)",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "marciaotto",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c11b",
+   "nicho": "salud",
+   "nombre": "Marcia Otto (matrona)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "matronamarciaotto",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c10a",
+   "nicho": "salud",
+   "nombre": "Carolina Herrera (Dra.)",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "dra.carolinaherrera",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "doctoracarolinaherrera",
+    "nombre": "Dra. Carolina Herrera",
+    "seguidores": 162966,
+    "publicaciones": 3521,
+    "ultima": "2026-12-22",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "c11c",
+   "nicho": "salud",
+   "nombre": "Marcia Otto (matrona)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "marcia.otto",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c12b",
+   "nicho": "salud",
+   "nombre": "Ginecólogas Chile",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "ginecologas_chile",
+    "nombre": "Ginecólogas Chile",
+    "seguidores": 130758,
+    "publicaciones": 1488,
+    "ultima": "2026-12-17",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-17",
+   "activa": true
+  },
+  {
+   "id": "c12c",
+   "nicho": "salud",
+   "nombre": "Ginecólogas Chile",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ginecologaschile_",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c13b",
+   "nicho": "mascotas",
+   "nombre": "Corporación ACLAS (Animalistas Coquimbo-La Serena)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "aclas_laserena",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c13c",
+   "nicho": "mascotas",
+   "nombre": "Corporación ACLAS (Animalistas Coquimbo-La Serena)",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "aclaslaserena",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c12a",
+   "nicho": "salud",
+   "nombre": "Ginecólogas Chile",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "ginecologas.chile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "ginecologas_chile",
+    "nombre": "Ginecólogas Chile",
+    "seguidores": 130758,
+    "publicaciones": 1488,
+    "ultima": "2026-12-17",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-17",
+   "activa": true
+  },
+  {
+   "id": "c14b",
+   "nicho": "jovenes",
+   "nombre": "Movimiento Gremial UC",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "movimientogremialuc",
+    "nombre": "Movimiento Gremial UC",
+    "seguidores": 16615,
+    "publicaciones": 1201,
+    "ultima": "2026-12-20",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-20",
+   "activa": true
+  },
+  {
+   "id": "c14c",
+   "nicho": "jovenes",
+   "nombre": "Movimiento Gremial UC",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "mg.uc",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c14d",
+   "nicho": "jovenes",
+   "nombre": "Movimiento Gremial UC",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "mgucchile",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c15b",
+   "nicho": "pueblos",
+   "nombre": "Elisa Loncon",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "elisa.loncon",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c13a",
+   "nicho": "mascotas",
+   "nombre": "Corporación ACLAS (Animalistas Coquimbo-La Serena)",
+   "accion": null,
+   "wikidata": [],
+   "web": {
+    "dominio": "corporacionaclas.com",
+    "responde": true,
+    "final": "https://www.corporacionaclas.com/",
+    "titulo": "Animalistas Coquimbo-La Serena – Somos una Corporación sin fines de lucro que lucha por la dignidad animal.",
+    "site_name": "",
+    "ig_enlazados": [
+     "corporacion.aclas",
+     "iap_chile"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://www.corporacionaclas.com/feed/",
+    "fecha_por": "feed",
+    "ultima": "2023-09-15",
+    "origen": "planilla",
+    "parecido": 0.75
+   },
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "corporacionaclas",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    },
+    {
+     "handle": "corporacion.aclas",
+     "error": "110: Invalid user id",
+     "origen": "sitio"
+    }
+   ],
+   "instagram": {
+    "handle": "iap_chile",
+    "nombre": "iap_chile",
+    "seguidores": 1330,
+    "publicaciones": 147,
+    "ultima": "2026-12-16",
+    "origen": "sitio",
+    "parecido": 0.0
+   },
+   "ultima": "2026-12-16",
+   "activa": true
+  },
+  {
+   "id": "c15c",
+   "nicho": "pueblos",
+   "nombre": "Elisa Loncon",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "elisalonconantileo",
+    "nombre": "Elisa Loncon Antileo",
+    "seguidores": 22764,
+    "publicaciones": 534,
+    "ultima": "2026-12-22",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "c15d",
+   "nicho": "pueblos",
+   "nombre": "Elisa Loncon",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "elisaloncona",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "c14a",
+   "nicho": "jovenes",
+   "nombre": "Movimiento Gremial UC",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "gremialismouc",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "movimientogremialuc",
+    "nombre": "Movimiento Gremial UC",
+    "seguidores": 16615,
+    "publicaciones": 1201,
+    "ultima": "2026-12-20",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-20",
+   "activa": true
+  },
+  {
+   "id": "c15a",
+   "nicho": "pueblos",
+   "nombre": "Elisa Loncon",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q106904381",
+     "label": "Elisa Loncon",
+     "desc": "académica, activista y política chilena"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "elisaloncon",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    },
+    {
+     "handle": "elisa.loncon",
+     "error": "110: Invalid user id",
+     "origen": "wikidata"
+    }
+   ],
+   "instagram": {
+    "handle": "elisalonconantileo",
+    "nombre": "Elisa Loncon Antileo",
+    "seguidores": 22764,
+    "publicaciones": 534,
+    "ultima": "2026-12-22",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "UCsrVJ7ny0brGn6uBAWBRQHQ",
+    "cid": "UCsrVJ7ny0brGn6uBAWBRQHQ",
+    "titulo": "Elisa Loncon - Constituyente Mapuche",
+    "ultima": "2021-05-14"
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  }
+ ]
+}
