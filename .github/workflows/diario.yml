@@ -18,6 +18,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: read   # para ver si las pruebas del último cambio de código pasaron
 
 concurrency:
   group: afluentes
@@ -62,6 +63,14 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 200
+      # Si las pruebas del último cambio de código fallaron, se corre con el último código que las pasó (los datos
+      # y el tablero siguen al día) y el tablero lo avisa. Antes, un cambio roto llegaba directo a la corrida.
+      - name: Usar código que pasó las pruebas
+        id: codigo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash herramientas/codigo_probado.sh
       # Los datos crudos viven en la rama `datos` (ver herramientas/guardar_datos.sh): se bajan dentro de data/.
       - uses: actions/checkout@v4
         with:
@@ -79,6 +88,7 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           AFLUENTES_CLAVE: ${{ secrets.AFLUENTES_CLAVE }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          AVISO_CODIGO: ${{ steps.codigo.outputs.aviso }}
         run: python -m afluentes.main ${{ inputs.lectura && '--lectura' || '' }} ${{ inputs.publicar_igual && '--publicar-igual' || '' }}
       # Se guarda lo recolectado aunque un control impida publicar; si falló, site/data no cambió.
       - name: Guardar datos en el repositorio

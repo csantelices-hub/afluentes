@@ -8,6 +8,7 @@ Uso:
 from __future__ import annotations
 
 import argparse
+import os
 import json
 import statistics
 
@@ -106,6 +107,8 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
         "minimos_nicho": minimos,
     }
     datos["avisos"] = construir_sitio.avisos(estado_fuentes, estado_trends, uso, len(arts), total_fuentes, estado_ig)
+    if os.environ.get("AVISO_CODIGO"):  # lo deja herramientas/codigo_probado.sh si las pruebas del último cambio fallaron
+        datos["avisos"].append({"tipo": "codigo", "texto": os.environ["AVISO_CODIGO"]})
     if not comparable:
         datos["avisos"].append({"tipo": "comparacion", "texto": f"No se compara con la semana anterior ({motivo_comp}): "
                                 "las alzas y bajas que se mostrarían reflejarían cambios en la recolección, no en lo publicado."})
