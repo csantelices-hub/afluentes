@@ -1,8 +1,8 @@
 """Regenera config/nichos.yaml desde la planilla maestra de fuentes.
 
-La planilla "Fuentes de Afluentes" (Claude Sheets) es la fuente de verdad: lo que
-se edita ahí se copia a este repositorio. No edites las fuentes directamente en
-config/nichos.yaml, porque la próxima sincronización lo sobrescribe.
+La planilla "Fuentes de Afluentes" (Claude Sheets) y config/nichos.yaml deben tener
+siempre las mismas fuentes. No hay copia diaria: cada cambio se hace en los dos lados
+en el mismo momento (ver CLAUDE.md). Con --revisar sirve para comprobar que coinciden.
 
 Uso:
     python herramientas/planilla_a_nichos.py filas.json            # escribe config/nichos.yaml
