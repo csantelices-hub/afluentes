@@ -107,7 +107,7 @@ def decidir(dice_coherente: bool, fuera: set, n_muestra: int, nombre: str) -> tu
         return False, fuera, "la IA no le pudo poner nombre"
     if dice_coherente and dentro < 0.2:
         return True, set(), "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas"
-    if not dice_coherente and dentro >= 0.75:
+    if not dice_coherente and dentro >= 0.7:
         return True, fuera, f"la IA dijo mezcla, pero {round(100 * dentro)} % de la muestra es la misma noticia"
     if dice_coherente:
         return True, fuera, "coherente"
