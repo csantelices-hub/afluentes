@@ -1,0 +1,60 @@
+name: Ensayo de respaldo
+
+# Ensaya de punta a punta el respaldo y la compactación de la rama `datos`, sin tocarla: copia los datos a la rama
+# datos-ensayo, la compacta con herramientas/guardar_datos.sh (como los lunes), descarga el respaldo que subió,
+# lo restaura y lo compara archivo por archivo con los datos. Al final borra la rama y el respaldo de ensayo.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: afluentes
+  cancel-in-progress: false
+
+jobs:
+  ensayo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RAMA_DATOS: datos-ensayo
+      PREFIJO_RESPALDO: respaldo-ensayo
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/checkout@v4
+        with:
+          ref: datos
+          path: data
+      - name: Copiar los datos a la rama de ensayo
+        run: |
+          cd data
+          git push -q -f origin HEAD:refs/heads/datos-ensayo
+          git log --oneline -1
+      - name: Compactar como un lunes (con respaldo)
+        run: |
+          date -u +%FT%T > data/ensayo.txt
+          FORZAR_COMPACTAR=1 bash herramientas/guardar_datos.sh "Ensayo de respaldo" compactar
+      - name: Revisar la rama compactada
+        run: |
+          rm -rf /tmp/compactada && git clone -q --depth 5 -b datos-ensayo "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/compactada
+          n=$(git -C /tmp/compactada rev-list --count HEAD)
+          echo "Commits en la rama compactada: $n"
+          [ "$n" = "1" ] || { echo "::error::La rama no quedó compactada a un commit"; exit 1; }
+          diff -r --exclude=.git data /tmp/compactada && echo "La rama compactada tiene exactamente los mismos archivos"
+      - name: Restaurar desde el respaldo y comparar
+        run: |
+          tag="respaldo-ensayo-$(date -u +%F)"
+          rm -rf /tmp/rest && mkdir -p /tmp/rest
+          gh release download "$tag" --repo "$GITHUB_REPOSITORY" --dir /tmp/rest
+          mkdir /tmp/rest/datos && tar -xzf /tmp/rest/*.tar.gz -C /tmp/rest/datos
+          diff -r --exclude=.git data /tmp/rest/datos && echo "El respaldo restaura exactamente los mismos archivos"
+          echo "Archivos: $(find /tmp/rest/datos -type f | wc -l) · tamaño del respaldo: $(du -h /tmp/rest/*.tar.gz | cut -f1)"
+      - name: Limpiar
+        if: always()
+        run: |
+          gh release delete "respaldo-ensayo-$(date -u +%F)" --repo "$GITHUB_REPOSITORY" --cleanup-tag -y || true
+          git push -q origin --delete datos-ensayo || true
