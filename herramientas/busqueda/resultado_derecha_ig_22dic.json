@@ -1,0 +1,288 @@
+{
+ "fecha": "2026-12-22",
+ "dias": 30,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 12,
+  "motores": {
+   "yahoo": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "bing": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "k1",
+   "nicho": "derecha",
+   "nombre": "José Antonio Kast",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "presidente_kast",
+     "nombre": "Presidente Kast",
+     "seguidores": 272998,
+     "publicaciones": 508,
+     "ultima": "2026-12-21",
+     "origen": "planilla",
+     "parecido": 0.33
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "k2",
+   "nicho": "derecha",
+   "nombre": "José Antonio Kast",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "oficinapresidentekast",
+     "nombre": "",
+     "seguidores": 104745,
+     "publicaciones": 864,
+     "ultima": "2026-12-21",
+     "origen": "planilla",
+     "parecido": 0.33
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "a2",
+   "nicho": "derecha",
+   "nombre": "Axel Kaiser",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "axelkaiserb_",
+    "nombre": "Axel Kaiser",
+    "seguidores": 4983,
+    "publicaciones": 30,
+    "ultima": "2023-01-18",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2023-01-18",
+   "activa": false
+  },
+  {
+   "id": "a3",
+   "nicho": "derecha",
+   "nombre": "Axel Kaiser",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "axelkaiserb",
+    "nombre": "Axel Kaiser",
+    "seguidores": 405721,
+    "publicaciones": 896,
+    "ultima": "2026-12-17",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-17",
+   "activa": true
+  },
+  {
+   "id": "t1",
+   "nicho": "derecha",
+   "nombre": "Teresa Marinovic",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q106900657",
+     "label": "Teresa Marinovic",
+     "desc": "Columnista"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "teremarinovic",
+    "nombre": "Tere Marinovic",
+    "seguidores": 155709,
+    "publicaciones": 841,
+    "ultima": "2026-09-09",
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "ultima": "2026-09-09",
+   "activa": false
+  },
+  {
+   "id": "s1",
+   "nicho": "derecha",
+   "nombre": "Sin Filtros",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "sinfiltros_tv",
+    "nombre": "SIN FILTROS",
+    "seguidores": 375300,
+    "publicaciones": 6343,
+    "ultima": "2026-11-05",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@SINFILTROSTV",
+    "cid": "UC52U1CnbrvqyvM_C62OE-vg",
+    "titulo": "Sin Filtros Sports",
+    "ultima": "2026-08-20"
+   },
+   "ultima": "2026-11-05",
+   "activa": false
+  },
+  {
+   "id": "c1",
+   "nicho": "derecha",
+   "nombre": "Juan Antonio Coloma",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q5947246",
+     "label": "Juan Antonio Coloma",
+     "desc": "político chileno"
+    },
+    {
+     "qid": "Q16295677",
+     "label": "Juan Antonio Coloma Álamos",
+     "desc": "abogado y político chileno"
+    }
+   ],
+   "notas": [],
+   "instagram": {
+    "handle": "juanantoniocoloma",
+    "nombre": "Juan Antonio Coloma Alamos",
+    "seguidores": 17728,
+    "publicaciones": 2537,
+    "ultima": "2026-09-26",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-09-26",
+   "activa": false
+  },
+  {
+   "id": "f1",
+   "nicho": "derecha",
+   "nombre": "Felipe Alessandri",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q16938235",
+     "label": "Felipe Alessandri Vergara",
+     "desc": "alcalde de Lo Barnechea"
+    }
+   ],
+   "notas": [
+    "sitio felipealessandri.cl (wikidata): ConnectionError"
+   ],
+   "instagram": {
+    "handle": "felipealessandri",
+    "nombre": "Felipe Alessandri",
+    "seguidores": 44812,
+    "publicaciones": 3279,
+    "ultima": "2026-09-05",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "ultima": "2026-09-05",
+   "activa": false
+  },
+  {
+   "id": "h1",
+   "nicho": "derecha",
+   "nombre": "Hernán Larraín Matte",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "hernanlarrain",
+    "nombre": "Hernán Larraín M.",
+    "seguidores": 20140,
+    "publicaciones": 600,
+    "ultima": "2026-11-19",
+    "origen": "planilla",
+    "parecido": 0.67
+   },
+   "ultima": "2026-11-19",
+   "activa": false
+  },
+  {
+   "id": "l1",
+   "nicho": "derecha",
+   "nombre": "Luis Sánchez diputado",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "sanchezdiputado",
+    "nombre": "Luis Fernando Sánchez",
+    "seguidores": 28380,
+    "publicaciones": 2141,
+    "ultima": "2026-12-18",
+    "origen": "planilla",
+    "parecido": 0.67
+   },
+   "ultima": "2026-12-18",
+   "activa": true
+  },
+  {
+   "id": "a1",
+   "nicho": "derecha",
+   "nombre": "Axel Kaiser",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q27765731",
+     "label": "Axel Kaiser",
+     "desc": "abogado y escritor chileno"
+    }
+   ],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "axel_kaiser",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "axelkaiserb",
+    "nombre": "Axel Kaiser",
+    "seguidores": 405721,
+    "publicaciones": 896,
+    "ultima": "2026-12-17",
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-17",
+   "activa": true
+  }
+ ]
+}
