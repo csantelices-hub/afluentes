@@ -119,7 +119,7 @@
   "soluciones": "Soluciones"
  },
  "kpis": {
-  "narrativas": 10,
+  "narrativas": 12,
   "narrativas_def": 3,
   "narrativas_previas": null,
   "trascendieron": 2,
@@ -127,40 +127,64 @@
   "nichos": 16,
   "fuentes": 576,
   "fuentes_activas": 479,
-  "titulares": 26889,
+  "titulares": 26997,
   "minimos_nicho": {
-   "ambientalismo": 2,
-   "finanzas": 3,
    "futbol": 3,
-   "medios": 2,
+   "pueblos": 2,
    "derecha": 9,
-   "regiones": 4,
-   "jovenes": 2,
-   "tecnologia": 2,
-   "humor": 2,
-   "mascotas": 2,
+   "finanzas": 3,
+   "fe": 2,
    "izquierda": 8,
    "hogar": 2,
+   "humor": 2,
+   "regiones": 4,
+   "medios": 2,
+   "ambientalismo": 2,
+   "jovenes": 2,
+   "mascotas": 2,
    "farandula": 2,
-   "fe": 2,
-   "pueblos": 2,
-   "salud": 3
+   "salud": 3,
+   "tecnologia": 2
   }
  },
  "avisos": [
   {
    "tipo": "fuentes",
-   "texto": "4 de 576 fuentes que suelen traer datos no trajeron nada en algún canal en la última recolección, o su lectura falló (detalle en «Estado de las fuentes»). Las que publican poco y no aparecieron ese día no cuentan: es lo normal para ellas. Entre ellas, medios regionales (El Austral de Osorno): los resultados por región pueden estar subestimados.",
+   "texto": "7 de 576 fuentes que suelen traer datos no trajeron nada en algún canal en la última recolección, o su lectura falló (detalle en «Estado de las fuentes»). Las que publican poco y no aparecieron ese día no cuentan: es lo normal para ellas. Entre ellas, medios regionales (Canal 2 San Antonio): los resultados por región pueden estar subestimados.",
    "detalle": [
     {
-     "fuente": "El Austral de Osorno",
+     "fuente": "Costa Humboldt",
+     "nicho": "ambientalismo",
+     "canal": "web",
+     "motivo": "sin titulares"
+    },
+    {
+     "fuente": "Revista Boxeadores",
+     "nicho": "futbol",
+     "canal": "web",
+     "motivo": "sin titulares"
+    },
+    {
+     "fuente": "Mujeres Empresarias",
+     "nicho": "finanzas",
+     "canal": "web",
+     "motivo": "sin titulares"
+    },
+    {
+     "fuente": "Corporación Humanas",
+     "nicho": "hogar",
+     "canal": "web",
+     "motivo": "sin titulares"
+    },
+    {
+     "fuente": "Canal 2 San Antonio",
      "nicho": "regiones",
      "canal": "web",
      "motivo": "sin titulares"
     },
     {
-     "fuente": "Radio María Chile",
-     "nicho": "fe",
+     "fuente": "Diario Mapuche",
+     "nicho": "pueblos",
      "canal": "web",
      "motivo": "sin titulares"
     },
@@ -184,7 +208,7 @@
   },
   {
    "tipo": "fuentes",
-   "texto": "7 fuentes trajeron mucho menos que su promedio (bajaron más de 70 %): Conadecus (consumidores), Fundación Nodo XXI, Irací Hassler, Obispado de Iquique, Radio Universidad de Chile…. Puede que algo se haya roto en su lectura."
+   "texto": "10 fuentes trajeron mucho menos que su promedio (bajaron más de 70 %): Conadecus (consumidores), Confusam, Fundación Nodo XXI, Irací Hassler, Luis Fernando Sánchez…. Puede que algo se haya roto en su lectura."
   },
   {
    "tipo": "comparacion",
@@ -317,19 +341,19 @@
  },
  "narrativas": [
   {
-   "id": "medi-212a1bd63d6e",
-   "nombre": "Contaminación del río Mapocho por Los Bronces",
-   "resumen": "Tras un derrame en la minera Los Bronces de Anglo American, el río Mapocho presenta contaminación que afecta a la Región Metropolitana, con investigaciones de la Fiscalía y la PDI, allanamientos y el anuncio del Gobierno de formular cargos contra la empresa. Los medios de derecha lo presentan principalmente como un asunto de exigencia de respuestas al Gobierno y críticas al Ejecutivo; las organizaciones y medios de izquierda, como un caso de responsabilidad de la empresa y del Estado, con llamados a expulsar a Anglo American y a fortalecer la fiscalización ambiental.",
-   "busqueda": "Mapocho",
+   "id": "medi-82d32c07a467",
+   "nombre": "Derrames de Anglo American en Los Bronces",
+   "resumen": "La mina Los Bronces, de Anglo American, enfrenta cargos de la SMA y una querella por nuevos derrames que contaminaron el río Mapocho y el estero San Francisco, mientras el CEO mundial de la empresa viajó a Chile para responder por la crisis.",
+   "busqueda": "Anglo American",
    "marco": "responsabilidad",
    "clasificado_por": "ia",
    "palabras": [
-    "rio",
-    "rio mapocho",
-    "mapocho",
-    "contaminacion rio",
-    "contaminacion",
-    "manganeso"
+    "anglo",
+    "american",
+    "anglo american",
+    "bronces",
+    "derrame",
+    "sma"
    ],
    "nichos": [
     "ambientalismo",
@@ -338,11 +362,9 @@
     "finanzas",
     "hogar",
     "izquierda",
-    "jovenes",
-    "regiones",
-    "salud"
+    "regiones"
    ],
-   "n_nichos": 9,
+   "n_nichos": 7,
    "nichos_mencion": [
     "ambientalismo",
     "derecha",
@@ -354,118 +376,98 @@
     "jovenes",
     "medios",
     "pueblos",
-    "regiones",
-    "salud"
+    "regiones"
    ],
    "nichos_previos": null,
-   "busquedas": 20,
-   "busquedas_previas": 1.2,
-   "busquedas_nuevo": false,
-   "busquedas_alza": 20,
+   "busquedas": 19.2,
+   "busquedas_previas": 0.48,
+   "busquedas_nuevo": true,
+   "busquedas_alza": null,
    "sin_volumen": false,
    "busquedas_viejas": false,
-   "intensidad": 445,
-   "intensidad_previa": 14,
-   "interacciones": 698918,
-   "interacciones_previas": 2,
-   "vistas": 422680,
+   "intensidad": 309,
+   "intensidad_previa": 8,
+   "interacciones": 372202,
+   "interacciones_previas": 6,
+   "vistas": 85745,
    "canales": {
-    "web": 280,
-    "youtube": 38,
-    "instagram": 127
+    "instagram": 79,
+    "web": 215,
+    "youtube": 15
    },
    "cuentas": [
     {
      "fuente": "Meganoticias",
      "nicho": "medios",
-     "interacciones": 302093,
-     "posts": 10,
+     "interacciones": 191002,
+     "posts": 5,
      "enlace": "https://www.instagram.com/p/DhI4yQEIG5v/"
+    },
+    {
+     "fuente": "24 Horas",
+     "nicho": "medios",
+     "interacciones": 35107,
+     "posts": 4,
+     "enlace": "https://www.instagram.com/reel/DhQInUMg5PO/"
     },
     {
      "fuente": "ADN Radio",
      "nicho": "medios",
-     "interacciones": 64090,
-     "posts": 6,
-     "enlace": "https://www.instagram.com/reel/DhOmscJiSqp/"
+     "interacciones": 27091,
+     "posts": 5,
+     "enlace": "https://www.instagram.com/reel/DhJTzcyvv3G/"
     },
     {
      "fuente": "Radio Bío-Bío",
      "nicho": "medios",
-     "interacciones": 58006,
-     "posts": 8,
-     "enlace": "https://www.instagram.com/p/DhOm8pakeDI/"
-    },
-    {
-     "fuente": "The Clinic",
-     "nicho": "medios",
-     "interacciones": 43848,
+     "interacciones": 25634,
      "posts": 5,
-     "enlace": "https://www.instagram.com/p/DhIxlLjHc0e/"
+     "enlace": "https://www.instagram.com/p/DhIn1ywCdfW/"
     }
    ],
-   "fuentes": 89,
+   "fuentes": 61,
    "lista_fuentes": [
     "24 Horas",
     "ADN Radio",
-    "ANEF",
     "Antofagasta TV",
-    "Canal 13",
+    "Bloomberg Línea",
+    "CPC Confederación de la Producción y del Comercio",
     "Canal 2 San Antonio",
     "Canal 9 Biobío Televisión",
     "Chilevisión",
     "Chocale",
-    "Clapes UC",
-    "Colegio Médico",
-    "Colegio de Enfermeras",
-    "Colegio de Nutricionistas",
-    "Conadecus (consumidores)",
-    "Corporación Humanas",
     "Diario El Centro Talca",
     "Diario Financiero",
     "Diario Mapuche",
-    "Edición Cero Iquique",
     "El Ciudadano",
     "El Desconcierto",
     "El Dínamo",
     "El Líbero",
-    "El Morrocotudo",
     "El PUClítico",
     "El Pincoyazo",
-    "El Pingüino",
-    "El Siglo",
     "Emilia Schneider",
     "Emol Economía",
     "En Cancha",
-    "Escuela de Salud Pública UChile",
     "Ex-Ante",
-    "FECH",
+    "FIMA",
     "Fernando Villegas",
-    "Fundación Nueva Mente",
-    "Fundación Terram",
     "G5noticias",
-    "Hans Marowski",
+    "Ignacio Achurra",
     "Interferencia",
     "La Cuarta",
     "La Izquierda Diario Chile",
     "La Prensa Austral",
     "La Tribuna Los Ángeles",
-    "La Voz de los que Sobran",
     "Ladera Sur",
-    "Le Monde Diplomatique Chile",
-    "Mario Desbordes",
     "Mega",
     "Meganoticias",
     "Modatima",
     "Mujer (La Tercera)",
     "Mujeres de Zonas de Sacrificio en Resistencia",
     "OLCA",
-    "PPD",
     "Patriotas por Chile",
-    "Paulina Núñez",
     "Pauta",
     "País Circular",
-    "Política para Patriotas",
     "Pulso (La Tercera)",
     "Página 7",
     "Radio Agricultura",
@@ -473,9 +475,7 @@
     "Radio Concierto",
     "Radio Cooperativa Regiones",
     "Radio El Conquistador",
-    "Radio Futuro",
     "Radio Infinita",
-    "Radio Nuevo Mundo",
     "Radio Pudahuel",
     "Radio Rock & Pop",
     "Radio Universidad de Chile",
@@ -483,18 +483,11 @@
     "Resumen Chile",
     "Revista Capital",
     "Revista Nueva Minería y Energía",
-    "Revista Paula",
-    "Rojo Edwards",
     "Sabes.cl",
-    "Sociedad Nacional de Agricultura",
     "T13",
     "TVN",
-    "TVenserio",
     "The Clinic",
-    "Tomás Vodanovic",
-    "Turno",
-    "Vanessa Kaiser",
-    "Viva Chile! (canal)"
+    "Turno"
    ],
    "confianza": "Alta",
    "grupos": [
@@ -510,14 +503,16 @@
     "finanzas",
     "hogar",
     "izquierda",
-    "jovenes",
-    "regiones",
-    "salud"
+    "regiones"
    ],
    "cuadrante": "trascendio",
    "cuadrante_previo": null,
-   "entrada": "medios",
+   "entrada": "finanzas",
    "recorrido": [
+    {
+     "nicho": "derecha",
+     "fecha": "2026-12-16"
+    },
     {
      "nicho": "finanzas",
      "fecha": "2026-12-16"
@@ -531,104 +526,90 @@
      "fecha": "2026-12-16"
     },
     {
-     "nicho": "salud",
-     "fecha": "2026-12-16"
-    },
-    {
      "nicho": "ambientalismo",
      "fecha": "2026-12-17"
     },
     {
-     "nicho": "hogar",
-     "fecha": "2026-12-17"
-    },
-    {
-     "nicho": "derecha",
-     "fecha": "2026-12-18"
-    },
-    {
      "nicho": "farandula",
-     "fecha": "2026-12-18"
+     "fecha": "2026-12-19"
     },
     {
-     "nicho": "jovenes",
+     "nicho": "hogar",
      "fecha": "2026-12-21"
     }
    ],
    "nueva": false,
    "tendencia": null,
    "regiones": {
-    "Atacama": 31,
-    "La Araucanía": 40,
+    "Atacama": 54,
+    "La Araucanía": 38,
     "Metropolitana": 100,
-    "Antofagasta": 28,
+    "Antofagasta": 54,
     "Arica y Parinacota": 0,
-    "Coquimbo": 33,
-    "Magallanes": 37,
-    "Tarapacá": 31,
-    "Valparaíso": 59,
-    "Los Ríos": 39,
-    "Biobío": 35,
-    "O'Higgins": 51,
-    "Maule": 39,
-    "Los Lagos": 38,
-    "Aysén": 45
+    "Coquimbo": 45,
+    "Magallanes": 48,
+    "Tarapacá": 42,
+    "Valparaíso": 68,
+    "Los Ríos": 48,
+    "Biobío": 44,
+    "O'Higgins": 54,
+    "Maule": 38,
+    "Los Lagos": 42,
+    "Aysén": 46
    },
    "medios_regionales": {
-    "Valparaíso": 9,
-    "Arica y Parinacota": 2,
-    "Tarapacá": 1,
-    "Biobío": 13,
-    "Maule": 3,
-    "Antofagasta": 2,
+    "Biobío": 11,
+    "Valparaíso": 5,
     "Metropolitana": 1,
-    "Magallanes": 3
+    "Antofagasta": 1,
+    "Maule": 2,
+    "Magallanes": 2
    },
    "titulares": [
     {
-     "titulo": "Duncan Wanblad, CEO mundial de Anglo American, llegó a Santiago y pidió disculpas por la emergencia ambiental que afecta al río Mapocho, tras el derrame proveniente de la faena minera Los Bronces. En conversación con CHV",
-     "enlace": "https://www.instagram.com/p/DhQPHEwjY8M/",
-     "fuente": "Página 7",
-     "nicho": "medios",
+     "titulo": "#Nacional | El director ejecutivo mundial de Anglo American, Duncan Wanblad, llegó este martes 22 de diciembre a Chile para abordar la emergencia ambiental provocada por los derrames de la mina Los Bronces hacia la cuenc",
+     "enlace": "https://www.instagram.com/p/DhQSGpBpXe_/",
+     "fuente": "Radio Agricultura",
+     "nicho": "derecha",
      "fecha": "2026-12-22",
      "canal": "instagram",
-     "interacciones": 1406
+     "interacciones": 181
     },
     {
-     "titulo": "La crisis ambiental en la región Metropolitana, debido a la grave contaminación del río Mapocho por la empresa Anglo American, sigue causando preocupación a nivel nacional. Cumpliéndose 26 días desde el inicio de la situ",
-     "enlace": "https://www.instagram.com/p/DhOaUh4N-m0/",
-     "fuente": "Sabes.cl",
+     "titulo": "🚨 Manifestantes y Carabineros se enfrentaron afuera del Ministerio del Medio Ambiente durante una protesta por los derrames de la mina Los Bronces, de Anglo American, en el estero San Francisco, afluente del río Mapocho.",
+     "enlace": "https://www.instagram.com/reel/DhN3pKKFQya/",
+     "fuente": "Radio Cooperativa Regiones",
      "nicho": "regiones",
      "fecha": "2026-12-21",
      "canal": "instagram",
-     "interacciones": 0
+     "interacciones": 20659
     },
     {
-     "titulo": "La contaminación del río Mapocho por las descargas de Los Bronces escaló a una ofensiva sancionatoria contra Anglo American. La SMA formuló tres cargos contra la minera, uno de ellos gravísimo por obstaculizar la fiscali",
-     "enlace": "https://www.instagram.com/p/DhDsqkyh74g/",
-     "fuente": "Ex-Ante",
+     "titulo": "Una falla eléctrica en Los Bronces, de Anglo American, derramó en noviembre líquido con metales al estero San Francisco, afluente del Mapocho. La mina está paralizada por diez días y la SMA le formuló tres cargos: arries",
+     "enlace": "https://www.instagram.com/reel/DhObJ7sgm11/",
+     "fuente": "El Dínamo",
+     "nicho": "medios",
+     "fecha": "2026-12-21",
+     "canal": "instagram",
+     "interacciones": 81
+    },
+    {
+     "titulo": "#Actualidad | El director ejecutivo mundial de Anglo American, Duncan Wanblad, llegó este martes a Chile para abordar la crisis ambiental originada en la minera Los Bronces.",
+     "enlace": "https://www.instagram.com/p/DhQZ_E4nCEM/",
+     "fuente": "Pauta",
      "nicho": "finanzas",
-     "fecha": "2026-12-17",
+     "fecha": "2026-12-22",
      "canal": "instagram",
-     "interacciones": 43
+     "interacciones": 17
     },
     {
-     "titulo": "🚨 EN ESTE MOMENTO el gobierno de Kast reprime con mano dura la manifestación contra la contaminación del Río Mapocho por parte de la minera Anglo American, mientras recibe con alfombra roja a su gerente mundial.",
-     "enlace": "https://www.instagram.com/reel/DhN3VnuhNo1/",
-     "fuente": "El Pincoyazo",
-     "nicho": "hogar",
-     "fecha": "2026-12-21",
+     "titulo": "Nuestro Director Ejecutivo ezio_costa_cordella conversó con 24horascl sobre la crisis que afecta al río Mapocho producto de los vertimientos desde la mina Los Bronces de la empresa Anglo American.",
+     "enlace": "https://www.instagram.com/reel/DhJUDC9ROZ-/",
+     "fuente": "FIMA",
+     "nicho": "ambientalismo",
+     "fecha": "2026-12-19",
      "canal": "instagram",
-     "interacciones": 32490
-    },
-    {
-     "titulo": "🔵 Durante la mañana de este lunes, se realizó una manifestación en rechazo a la contaminación del río Mapocho tras las descargas de la faena minera Los Bronces, de Anglo American. La convocatoria fue a las 11:00 horas a ",
-     "enlace": "https://www.instagram.com/reel/DhOLqZuRCzm/",
-     "fuente": "El PUClítico",
-     "nicho": "jovenes",
-     "fecha": "2026-12-21",
-     "canal": "instagram",
-     "interacciones": 1070
+     "interacciones": 624
     }
    ],
    "bloque": "arriba",
@@ -637,36 +618,713 @@
     {
      "nombre": "Anglo American",
      "tipo": "empresa",
-     "menciones": 319
+     "menciones": 307
     },
     {
      "nombre": "Superintendencia del Medio Ambiente (SMA)",
      "tipo": "servicio",
-     "menciones": 62
+     "menciones": 74
     },
     {
      "nombre": "Gobierno / La Moneda",
      "tipo": "gobierno",
-     "menciones": 38
-    },
-    {
-     "nombre": "José Antonio Kast",
-     "tipo": "persona",
-     "menciones": 22
+     "menciones": 24
     },
     {
      "nombre": "Tribunales ambientales",
      "tipo": "congreso_justicia",
-     "menciones": 13
+     "menciones": 11
+    },
+    {
+     "nombre": "José Antonio Kast",
+     "tipo": "persona",
+     "menciones": 8
+    }
+   ]
+  },
+  {
+   "id": "medi-7e8ecbd9c041",
+   "nombre": "Alertas por altas temperaturas extremas en Chile",
+   "resumen": "Meteorología, Senapred y la DMC emiten alertas por calor extremo, con temperaturas de hasta 37 a 38 °C, en distintas regiones del norte y centro del país.",
+   "busqueda": "altas temperaturas",
+   "marco": "seguridad",
+   "clasificado_por": "ia",
+   "palabras": [
+    "temperaturas",
+    "altas",
+    "altas temperaturas",
+    "calor",
+    "alerta",
+    "calor extremo"
+   ],
+   "nichos": [
+    "farandula",
+    "finanzas",
+    "regiones"
+   ],
+   "n_nichos": 3,
+   "nichos_mencion": [
+    "derecha",
+    "farandula",
+    "finanzas",
+    "futbol",
+    "medios",
+    "regiones"
+   ],
+   "nichos_previos": null,
+   "busquedas": 0.21,
+   "busquedas_previas": 0.14,
+   "busquedas_nuevo": true,
+   "busquedas_alza": null,
+   "sin_volumen": false,
+   "busquedas_viejas": false,
+   "intensidad": 81,
+   "intensidad_previa": 14,
+   "interacciones": 13235,
+   "interacciones_previas": 42,
+   "vistas": 0,
+   "canales": {
+    "web": 70,
+    "instagram": 11
+   },
+   "cuentas": [
+    {
+     "fuente": "24 Horas",
+     "nicho": "medios",
+     "interacciones": 8670,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/Dg_Wy8Yg6t5/"
+    },
+    {
+     "fuente": "Chilevisión",
+     "nicho": "medios",
+     "interacciones": 3806,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/DhDL5JKIPMH/"
+    },
+    {
+     "fuente": "Timeline Antofagasta",
+     "nicho": "regiones",
+     "interacciones": 516,
+     "posts": 2,
+     "enlace": "https://www.instagram.com/p/DhD4qVHieI8/"
+    },
+    {
+     "fuente": "Antofagasta TV",
+     "nicho": "regiones",
+     "interacciones": 124,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhEDxv4D0m0/"
+    }
+   ],
+   "fuentes": 31,
+   "lista_fuentes": [
+    "24 Horas",
+    "ADN Radio",
+    "Antofagasta TV",
+    "Bloomberg Línea",
+    "Chilevisión",
+    "Diario El Ovallino",
+    "El Día La Serena",
+    "El Dínamo",
+    "El Longino",
+    "El Morrocotudo",
+    "El Observador Quillota",
+    "En Cancha",
+    "G5noticias",
+    "ITV Patagonia",
+    "La Estrella de Iquique",
+    "Mega",
+    "Meganoticias",
+    "Mundo Agro",
+    "Pauta",
+    "Página 7",
+    "Radio Agricultura",
+    "Radio Bío-Bío",
+    "Radio El Conquistador",
+    "Radio Rock & Pop",
+    "Radio Sago Osorno",
+    "Sabes.cl",
+    "Soy Antofagasta",
+    "Soy Puerto Montt",
+    "Soy Valparaíso",
+    "T13",
+    "Timeline Antofagasta"
+   ],
+   "confianza": "Media",
+   "grupos": [
+    "identitario",
+    "masivo",
+    "vida_cotidiana"
+   ],
+   "nichos_con_voces": [
+    "regiones"
+   ],
+   "cuadrante": "burbuja",
+   "cuadrante_previo": null,
+   "entrada": "medios",
+   "recorrido": [
+    {
+     "nicho": "farandula",
+     "fecha": "2026-12-16"
+    },
+    {
+     "nicho": "finanzas",
+     "fecha": "2026-12-16"
+    },
+    {
+     "nicho": "regiones",
+     "fecha": "2026-12-16"
+    }
+   ],
+   "nueva": false,
+   "tendencia": null,
+   "regiones": {
+    "Atacama": 100,
+    "La Araucanía": 0,
+    "Metropolitana": 10,
+    "Antofagasta": 37,
+    "Arica y Parinacota": 0,
+    "Coquimbo": 49,
+    "Magallanes": 0,
+    "Tarapacá": 65,
+    "Valparaíso": 11,
+    "Los Ríos": 0,
+    "Biobío": 9,
+    "O'Higgins": 12,
+    "Maule": 12,
+    "Los Lagos": 0,
+    "Aysén": 0
+   },
+   "medios_regionales": {
+    "Tarapacá": 2,
+    "Arica y Parinacota": 4,
+    "Los Lagos": 2,
+    "Magallanes": 1,
+    "Antofagasta": 8,
+    "Coquimbo": 5,
+    "Valparaíso": 4,
+    "Biobío": 1
+   },
+   "titulares": [
+    {
+     "titulo": "Alertan por calor extremo de hasta 37 °C en cinco regiones del norte y centro del país este lunes",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeXdUTTgzZG1say1iVjA3b2c1Y0NJTFIyOWFnX0JWaVhJOHhOZ0hHSE8xOHd5OF9xVDYtZTdBN0FvU1llUjhaSGZaNEdWLWpjVkNmOGRxVWNnTUVVd05ValBGUHdla1RqcHdKQUtFeXpWTTI4NWVjSUQwM0pFV1hNWjN5c29JVEg1WmRkVG5lbDc3SThMaHo2LVFWUmxTNVJzQjdJQTE4TTRybjBMRWdmcVF6dEVhNTlpNzZvc0RkOTQzSWt4bW04NlE5QdIB0AFBVV95cUxQeExlNE9RSjE0Sm1GUkVSVi13Q3l4Zk1XWEx5Y091ZjAtNE5wXzlhVzJ4djh3TUVOSWhRRDZfOWRyWjRDMG5LNU40QWVIY0JmU0pGNmZhVk9aZk9PLUo4aF9rR0V0V05lbEdVNF9ET1NtMHFqd2VlNlh4aHJ0UnNvenVlc29HNjdJb3hMUVVHa1dIZzZaQzhCdDlEMDNOajloRlVSQnhXTWhkWmhrclA2SmhKbVliWE5YVnRvcUktV3ptcElpMHUtVzgzaWNhY2dI?oc=5",
+     "fuente": "Página 7",
+     "nicho": "medios",
+     "fecha": "2026-12-21",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Hasta 35 °C en el norte y centro de Chile: Meteorología actualiza aviso por altas temperaturas",
+     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTVJTbGFFd0hXajlmTDcwOE1paU81TDF1Q01ab0hWUUcwNjNxSEZHVHllRzEtVnhEam42V20wbWFGOFB4LXJiZFNLVjhmVllsVEREVkpXUllZMTc0ZVpJS1BVZS1PbzgxV2xmcG1NN054TjY4NDRqa05ocllmWXdUcDV1SEJHbEE0UDdYQks0bEVvV0RXYm54LXNOYW9Eb2VVMlFRZ0tJZG5BeUZLd0FKcDc3VVJhY2xPQXdPOHVkNkQ3NE9ZRGhRak1UaXRLRTlDbHlyWnk4TWt0emJPSl92WHZtVzlBaTg?oc=5",
+     "fuente": "Radio Agricultura",
+     "nicho": "derecha",
+     "fecha": "2026-12-18",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "#Actualidad | La Dirección Meteorológica de Chile (DMC) mantiene una alerta por calor extremo para este martes 22 de diciembre en el norte del país, donde las temperaturas podrían alcanzar los 37 °C.",
+     "enlace": "https://www.instagram.com/p/DhQCgL6EWXB/",
+     "fuente": "Pauta",
+     "nicho": "finanzas",
+     "fecha": "2026-12-22",
+     "canal": "instagram",
+     "interacciones": 10
+    },
+    {
+     "titulo": "Calor extremo en el norte y centro: temperaturas llegarían hasta los 39°C desde el domingo",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWXdlRlpLcmFmdThBZkpOaGE3QjVocDljSUo0cVRSYU5jdFFLMlF0bkZtdEZzWU1kZ2VsLWRqSU5Qci1EeEZ0cE1KQ3lZYnA3MGlONkU1bEFnZi1LSGtVT2ZlRVhLZWRYdmVvLW5sRlo0SXJ2SkI3Wm1yVUQwWjVTcExUdW55dHFLb00wQXBkM3BLbVZhajVBa1VENHNqbTZnZ1VsRnRKSENJVG9WSTlRRVhYY3VlTnpHckx0V2RNU3hzY3gtYW5CLQ?oc=5",
+     "fuente": "El Morrocotudo",
+     "nicho": "regiones",
+     "fecha": "2026-12-18",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Alertan por temperaturas extremas en el norte: termómetros alcanzarán los 37 °C en estas regiones",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSWJONnhtcUZXZ0FoTlhMN0JoTThrb2pHMDVqWnFJNjc3TndKMi1yOUhEeDFIalBXWkxoSnhYdThUTUZEQmtxV1M1dFJlR0JoM2pJc19ibEJmUTdKejdVSUh1Z1V4MzJRMHZqVm9Sa20wdkttVmFWdW05anhMX1BnMU9wQ1ZaT3VGZGRhdDZEYlMzUmx4ZEMxZVpRbm9rNUJnYUFIakh6Uk9ZVk40dDZYbXQ1LXJZZTg1Tnpn?oc=5",
+     "fuente": "En Cancha",
+     "nicho": "futbol",
+     "fecha": "2026-12-22",
+     "canal": "web",
+     "interacciones": null
+    }
+   ],
+   "bloque": "arriba",
+   "tema": "medio_ambiente",
+   "actores": [
+    {
+     "nombre": "Senapred",
+     "tipo": "servicio",
+     "menciones": 10
+    },
+    {
+     "nombre": "Municipalidades",
+     "tipo": "gobierno",
+     "menciones": 1
+    },
+    {
+     "nombre": "Senado",
+     "tipo": "congreso_justicia",
+     "menciones": 1
+    },
+    {
+     "nombre": "Anglo American",
+     "tipo": "empresa",
+     "menciones": 1
+    }
+   ]
+  },
+  {
+   "id": "medi-4ed667311884",
+   "nombre": "Tornado en Puerto Montt",
+   "resumen": "Un presunto tornado EF0 dañó viviendas y techumbres en Puerto Montt, con personas lesionadas según reportes de Senapred.",
+   "busqueda": "Puerto Montt",
+   "marco": "seguridad",
+   "clasificado_por": "ia",
+   "palabras": [
+    "tornado",
+    "viviendas",
+    "afectadas",
+    "danos",
+    "dejo",
+    "registro"
+   ],
+   "nichos": [
+    "farandula",
+    "finanzas",
+    "regiones"
+   ],
+   "n_nichos": 3,
+   "nichos_mencion": [
+    "finanzas",
+    "izquierda",
+    "medios",
+    "regiones"
+   ],
+   "nichos_previos": null,
+   "busquedas": 20,
+   "busquedas_previas": 18.6,
+   "busquedas_nuevo": false,
+   "busquedas_alza": 1.5,
+   "sin_volumen": false,
+   "busquedas_viejas": false,
+   "intensidad": 49,
+   "intensidad_previa": 1,
+   "interacciones": 18116,
+   "interacciones_previas": 0,
+   "vistas": 22088,
+   "canales": {
+    "instagram": 14,
+    "web": 31,
+    "youtube": 4
+   },
+   "cuentas": [
+    {
+     "fuente": "Radio Bío-Bío",
+     "nicho": "medios",
+     "interacciones": 8562,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/DhDyWM4PWlG/"
+    },
+    {
+     "fuente": "Radio Cooperativa Regiones",
+     "nicho": "regiones",
+     "interacciones": 3831,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/DhEC0MHkigz/"
+    },
+    {
+     "fuente": "The Clinic",
+     "nicho": "medios",
+     "interacciones": 2136,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/DhD0rA8zEzN/"
+    },
+    {
+     "fuente": "ADN Radio",
+     "nicho": "medios",
+     "interacciones": 1686,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/DhD2zawvClK/"
+    }
+   ],
+   "fuentes": 28,
+   "lista_fuentes": [
+    "24 Horas",
+    "ADN Radio",
+    "Canal 2 San Antonio",
+    "Canal 9 Biobío Televisión",
+    "Chilevisión",
+    "Diario El Centro Talca",
+    "Diario Financiero",
+    "El Desconcierto",
+    "G5noticias",
+    "La Cuarta",
+    "La Discusión Chillán",
+    "La Tribuna Los Ángeles",
+    "Meganoticias",
+    "Pauta",
+    "Publimetro",
+    "Página 7",
+    "Radio Bío-Bío",
+    "Radio Cooperativa Regiones",
+    "Radio El Conquistador",
+    "Radio Sago Osorno",
+    "Radio Universidad de Chile",
+    "Revista Capital",
+    "Sabes.cl",
+    "Soy Puerto Montt",
+    "T13",
+    "TVN",
+    "The Clinic",
+    "Turno"
+   ],
+   "confianza": "Media",
+   "grupos": [
+    "identitario",
+    "masivo",
+    "vida_cotidiana"
+   ],
+   "nichos_con_voces": [
+    "finanzas",
+    "regiones"
+   ],
+   "cuadrante": "busca",
+   "cuadrante_previo": null,
+   "entrada": "regiones",
+   "recorrido": [
+    {
+     "nicho": "regiones",
+     "fecha": "2026-12-16"
+    },
+    {
+     "nicho": "finanzas",
+     "fecha": "2026-12-17"
+    }
+   ],
+   "nueva": false,
+   "tendencia": null,
+   "regiones": {
+    "Atacama": 1,
+    "La Araucanía": 2,
+    "Metropolitana": 1,
+    "Antofagasta": 1,
+    "Arica y Parinacota": 0,
+    "Coquimbo": 1,
+    "Magallanes": 7,
+    "Tarapacá": 1,
+    "Valparaíso": 1,
+    "Los Ríos": 5,
+    "Biobío": 1,
+    "O'Higgins": 1,
+    "Maule": 1,
+    "Los Lagos": 100,
+    "Aysén": 10
+   },
+   "medios_regionales": {
+    "Biobío": 4,
+    "Los Lagos": 3,
+    "Valparaíso": 2,
+    "Maule": 1,
+    "Ñuble": 1
+   },
+   "titulares": [
+    {
+     "titulo": "Tornado en Puerto Montt categoría EF0: 81 viviendas afectadas y tres personas lesionadas",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVGhnUWU2SHVZRWpPVTJucWRrOEQtOUZTcVlXQVdDck0zTndqRXNDRF9idks0NkxFdGRTbFRVZjVaeV8tcXJYNFBMbTRjRUdEZUEyZkl3MlJrUl9PR3ZHcEd0bHNhYVdJZ0hDaGMxMXl2N1QxYmU5QUI3UjJyMF9neFZfZjJiM1QtOFFDU0cyUmFiWURISklWM21ZOXMxUEtDbkdKR2tmMHJpbzJuT2g2OVFnYzFVYU8zbWdV?oc=5",
+     "fuente": "El Desconcierto",
+     "nicho": "izquierda",
+     "fecha": "2026-12-18",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Más de 60 viviendas afectadas y tres personas lesionadas dejó tornado EF0 en Puerto Montt",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWdBSDRPQUJuMVlIRXJuV0pobFU5Mi1iUTQyeHZaVmlabENIck82aVExRWZKUHZsUm0xNHZfTlRCelQzMm9GRzFqTk0tOHBEdXFKc0RDUXc0RnNQenZmWEVxTXlkTHlBa1NrRmtBb2RLUTIxUDNCUlN0Qk5IdXhFX1pYUm5JbVpUT1VhNlFWS1VnQXN3dWpGaTVQT1BLUQ?oc=5",
+     "fuente": "Sabes.cl",
+     "nicho": "regiones",
+     "fecha": "2026-12-17",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "🌪️ Un tornado sorprendió durante la tarde de este jueves a los habitantes de Puerto Montt, en la Región de Los Lagos, dejando viviendas dañadas y personas lesionadas.",
+     "enlace": "https://www.instagram.com/p/DhD-FoLk1bV/",
+     "fuente": "Turno",
+     "nicho": "medios",
+     "fecha": "2026-12-17",
+     "canal": "instagram",
+     "interacciones": 328
+    },
+    {
+     "titulo": "Tres lesionados y 81 viviendas afectadas: Senapred actualiza balance tras tornado en Puerto Montt",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOenZkbHhNNUFzVGRtS2hyaXFMTDdfbkJUOURESTY2bDg3Zm11V2tsSTd2UGJFWElLbU15azhwUVU4X1o3bXM0c2RVTk5zWHBHTW04VG5mRzhZbm4yZEdrZnBNZUc2MDUzOS1MY0NTalAxTFVBdE5lbndVc0Vueks2NFR6b0t2eTZzYTJxV293b0tlTmlqT0k2em1YNnAxZXI2SktSOTNsYzZlNy0yRXl6bmFMd2d3NnQyY205MkQ4RjJSbnhQUzIzOUhBam9RWnNOX3dXTmpSUTExOGpC?oc=5",
+     "fuente": "Pauta",
+     "nicho": "finanzas",
+     "fecha": "2026-12-17",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Puerto Montt: tornado dejó 76 viviendas afectadas y tres personas lesionadas",
+     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVTRSUm12eUQtQmpnV01ab3dFWFJnWEZSZjFlcy1yZ01ib2haSWgyZmhhNDdSVjdtaU1qUlNFWnJvcHNvb2o3Unh3Y3o5RDNmc0JkTnlURk9iX0VRSUptVzFHcVZ5Mm9yWWwwUlpvYUY0RGV1Vnpydm5FRzJQMzVYZU5uclhMQnVDbC03VVdlZ1BxR2JCbS12cElfalUyWmhuMnlSTVBhV2dtTDhfelpMYlUxYUpZUnZMU0FqLWJndW1ycElPMXNFMDlR0gHSAUFVX3lxTE9LUjRXeHFkTUd5aFhxQ1Q3TGp2YWtveTVQYjRaejg4dmpJaEdNTmx6RlBYNk54WEEtQWNNTkE3bHZ1TWE4QU9vb2stbmRfMTZpRF9waWdxTXV2RTBpYlhpQVQ4dWRrT2NFYTQxcFRMaGhBV3lYWTJhSEZpZERwbHBzZXFzMXZBalkwbi1YUE8xTG5GMTg0OEtFWkRCRHNoRm5kXzNISGctaGJfX3JiMkk0VHdOWnB2UzFCMGlnN0xZSTZwSkdZUFRoeWlkVzhUVzhCdw?oc=5",
+     "fuente": "La Tribuna Los Ángeles",
+     "nicho": "regiones",
+     "fecha": "2026-12-17",
+     "canal": "web",
+     "interacciones": null
+    }
+   ],
+   "bloque": "arriba",
+   "tema": "medio_ambiente",
+   "actores": [
+    {
+     "nombre": "Comunidades y vecinos",
+     "tipo": "organizacion",
+     "menciones": 2
+    },
+    {
+     "nombre": "Senapred",
+     "tipo": "servicio",
+     "menciones": 1
+    },
+    {
+     "nombre": "Municipalidades",
+     "tipo": "gobierno",
+     "menciones": 1
+    }
+   ]
+  },
+  {
+   "id": "medi-4995d5ec9d1d",
+   "nombre": "Zona de catástrofe por El Niño en el norte",
+   "resumen": "El Gobierno declaró zona afectada por catástrofe a comunas costeras del norte de Chile por los efectos de El Niño en la pesca artesanal.",
+   "busqueda": "Zona catástrofe",
+   "marco": "seguridad",
+   "clasificado_por": "ia",
+   "palabras": [
+    "nino",
+    "catastrofe",
+    "zona",
+    "zona catastrofe",
+    "fenomeno",
+    "fenomeno nino"
+   ],
+   "nichos": [
+    "finanzas",
+    "regiones"
+   ],
+   "n_nichos": 2,
+   "nichos_mencion": [
+    "derecha",
+    "finanzas",
+    "medios",
+    "regiones"
+   ],
+   "nichos_previos": null,
+   "busquedas": null,
+   "busquedas_previas": null,
+   "busquedas_nuevo": false,
+   "busquedas_alza": null,
+   "sin_volumen": true,
+   "busquedas_viejas": false,
+   "intensidad": 39,
+   "intensidad_previa": 0,
+   "interacciones": 3068,
+   "interacciones_previas": 0,
+   "vistas": 34,
+   "canales": {
+    "web": 35,
+    "instagram": 3,
+    "youtube": 1
+   },
+   "cuentas": [
+    {
+     "fuente": "Meganoticias",
+     "nicho": "medios",
+     "interacciones": 2923,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhP2MbslkRc/"
+    },
+    {
+     "fuente": "Timeline Antofagasta",
+     "nicho": "regiones",
+     "interacciones": 107,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhN5eDJiB4r/"
+    },
+    {
+     "fuente": "El Pingüino",
+     "nicho": "regiones",
+     "interacciones": 38,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhN4qaepBDn/"
+    }
+   ],
+   "fuentes": 24,
+   "lista_fuentes": [
+    "24 Horas",
+    "ADN Radio",
+    "Antofagasta TV",
+    "Diario Chañarcillo",
+    "Diario Financiero",
+    "Edición Cero Iquique",
+    "El Dínamo",
+    "El Longino",
+    "El Morrocotudo",
+    "El Pingüino",
+    "G5noticias",
+    "La Estrella de Iquique",
+    "Meganoticias",
+    "Pauta",
+    "Radio Agricultura",
+    "Radio Bienvenida Temuco",
+    "Radio Bío-Bío",
+    "Radio Cooperativa Regiones",
+    "Radio El Conquistador",
+    "Sabes.cl",
+    "Soy Antofagasta",
+    "T13",
+    "The Clinic",
+    "Timeline Antofagasta"
+   ],
+   "confianza": "Media",
+   "grupos": [
+    "identitario",
+    "vida_cotidiana"
+   ],
+   "nichos_con_voces": [
+    "regiones"
+   ],
+   "cuadrante": "burbuja",
+   "cuadrante_previo": null,
+   "entrada": "finanzas",
+   "recorrido": [
+    {
+     "nicho": "finanzas",
+     "fecha": "2026-12-16"
+    },
+    {
+     "nicho": "regiones",
+     "fecha": "2026-12-17"
+    }
+   ],
+   "nueva": false,
+   "tendencia": null,
+   "regiones": {
+    "Atacama": 0,
+    "La Araucanía": 0,
+    "Metropolitana": 0,
+    "Antofagasta": 0,
+    "Arica y Parinacota": 0,
+    "Coquimbo": 100,
+    "Magallanes": 0,
+    "Tarapacá": 0,
+    "Valparaíso": 0,
+    "Los Ríos": 0,
+    "Biobío": 0,
+    "O'Higgins": 0,
+    "Maule": 0,
+    "Los Lagos": 0,
+    "Aysén": 0
+   },
+   "medios_regionales": {
+    "Arica y Parinacota": 1,
+    "Atacama": 1,
+    "Tarapacá": 6,
+    "Antofagasta": 5,
+    "Valparaíso": 4,
+    "Magallanes": 3,
+    "Biobío": 1,
+    "La Araucanía": 1
+   },
+   "titulares": [
+    {
+     "titulo": "🌊⚠️ ¡Decreto en el norte de Chile! Este lunes, el Gobierno declaró zona afectada por catástrofe en sectores costeros de 19 comunas entre Arica y Coquimbo debido a los graves efectos del fenómeno de El Niño en la pesca ar",
+     "enlace": "https://www.instagram.com/p/DhN4qaepBDn/",
+     "fuente": "El Pingüino",
+     "nicho": "regiones",
+     "fecha": "2026-12-21",
+     "canal": "instagram",
+     "interacciones": 38
+    },
+    {
+     "titulo": "Gobierno decreta zona afectada por catástrofe en 19 comunas del norte grande por impacto de El Niño en la pesca artesanal",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3BKa1AtTHRTMjdQWGpyZXlNRDlPN3FKVlQ2ajFDNnE4Z0hTSTkxR2ctT3hySlQwQlBwQTdYcEdxdEE4aGNsWnYtZ1otYm1VRUxVSEExU2prZWE1TFZyQU9kN2VlSjFxRlpBYXBkMFo1aXRidHFldWZ5N0tERV9pdTlSZnJNQW5ZUk1vMXc4MUJyMUs2MVh2bUdXV01oQQ?oc=5",
+     "fuente": "Diario Financiero",
+     "nicho": "finanzas",
+     "fecha": "2026-12-21",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "🔴 El Gobierno declaró zona afectada por catástrofe en los sectores costeros de 19 comunas desde Arica y Parinacota hasta Coquimbo a raíz de los efectos del fenómeno de El Niño.",
+     "enlace": "https://www.instagram.com/p/DhP2MbslkRc/",
+     "fuente": "Meganoticias",
+     "nicho": "medios",
+     "fecha": "2026-12-22",
+     "canal": "instagram",
+     "interacciones": 2923
+    },
+    {
+     "titulo": "Fenómeno de El Niño: Gobierno decreta zona afectada por catástrofe en sectores de 19 comunas del norte",
+     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQUpsRFBEY2tRTWNKYkFKc0w5ajhhdTBvdTdfajliZG50Y3VLUTVla0hoUjZQR05FcXI0M0lYUFh6dVZfa295SGZSaXE2dFBnblpLRWFMX1ZzcGZrV2JGdS0wQWZGY01sOG1UV0FQNXpQXzhkTVUzRUlveFo4bHg5bzFwanFPWS05UVZZV0stNlFIMXZCWFVfcUhqdGJ4cGh5VDRqeDROOGxNRkFaNE04b2JLcTUzMks4aVZKcUQxSXQtbkpqMjRzbHhZZ3dZV1k1YWdBeDBzSU5scmtJenBvQ1pkSFY4bmVxWlhMbmhUZkpwTjg?oc=5",
+     "fuente": "Radio Agricultura",
+     "nicho": "derecha",
+     "fecha": "2026-12-21",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Gobierno declara zona de catástrofe en 19 comunas costeras del norte por daños de El Niño en la pesca",
+     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSUlhTXUtd2ZTb3dsQnVhWVB1eWNLLUplT2pYSVpvblZDN3NmX29nQmYyUmgzRXhOdnZONmt0N1lBQVRxd25RbGVuRzNmdDZlUGFONEpnNmpyNUFhZWhDMHl1djNGX0UyRmsyNlVMS3RtUVlPMnNZZVhOVkNHSzZNZnVkbEkwMDJiSzQ4a1Z5dHU0azVXbjZrRVNCTDRGQUV6SklVbUYyNXdZUFduZXUySnc1eVlicTdHR3Rkc2QtaUttdm00NWt0TlNIQWxIeFdiT3A40gHnAUFVX3lxTE9Zd0cydUx1bXIyWXVGSEJfUXN6cmRxV1hYNHZmaFoxLUhvQTlFank1VXI0N2U4YXVKVEdBVmpydlU1MlV0TDVlNkhjRVRuVVE1NkZjMFpLeGVlcUptNzROYXJwbEU3OEhXYml0aVdaZUxpRkFwX3V1cy0yUkRjRlFYVmZXeWxjaTVuZ0ZidlhfLW1HNGNGRzdiQjl4cVhITUZrR3lSNW1hRVN4ekQ5U3BWbFVGNmZ5ODktdlNFWGxYdnhORTRKQ3kwNGgxN0VoWUJfMFNVaEpkMFNyYUUtZTJxWG1Lb2d0SQ?oc=5",
+     "fuente": "ADN Radio",
+     "nicho": "medios",
+     "fecha": "2026-12-21",
+     "canal": "web",
+     "interacciones": null
+    }
+   ],
+   "bloque": "arriba",
+   "tema": "medio_ambiente",
+   "actores": [
+    {
+     "nombre": "Gobierno / La Moneda",
+     "tipo": "gobierno",
+     "menciones": 26
+    },
+    {
+     "nombre": "Cámara de Diputados",
+     "tipo": "congreso_justicia",
+     "menciones": 4
+    },
+    {
+     "nombre": "Congreso",
+     "tipo": "congreso_justicia",
+     "menciones": 1
+    },
+    {
+     "nombre": "Municipalidades",
+     "tipo": "gobierno",
+     "menciones": 1
+    },
+    {
+     "nombre": "Senado",
+     "tipo": "congreso_justicia",
+     "menciones": 1
     }
    ]
   },
   {
    "id": "gobi-1cdac8cd8a08",
    "nombre": "Cuarto cambio de gabinete de Kast",
-   "resumen": "El Presidente José Antonio Kast realizó su cuarto cambio de gabinete en nueve meses de gobierno, con modificaciones en varios ministerios.",
+   "resumen": "El presidente José Antonio Kast realizó su cuarto cambio de gabinete en nueve meses de gobierno, con Schalper reemplazando a Rau en Trabajo y Rincón asumiendo en Economía.",
    "busqueda": "cambio gabinete",
-   "marco": "responsabilidad",
+   "marco": "conflicto",
    "clasificado_por": "ia",
    "palabras": [
     "cambio gabinete",
@@ -702,22 +1360,22 @@
    "busquedas_alza": null,
    "sin_volumen": false,
    "busquedas_viejas": false,
-   "intensidad": 258,
-   "intensidad_previa": 36,
-   "interacciones": 103390,
-   "interacciones_previas": 10767,
-   "vistas": 46753,
+   "intensidad": 188,
+   "intensidad_previa": 46,
+   "interacciones": 94107,
+   "interacciones_previas": 8582,
+   "vistas": 26351,
    "canales": {
-    "web": 111,
-    "instagram": 126,
-    "youtube": 21
+    "web": 71,
+    "instagram": 106,
+    "youtube": 11
    },
    "cuentas": [
     {
      "fuente": "The Clinic",
      "nicho": "medios",
-     "interacciones": 21084,
-     "posts": 5,
+     "interacciones": 19675,
+     "posts": 3,
      "enlace": "https://www.instagram.com/reel/DhDRN3xzEEr/"
     },
     {
@@ -730,8 +1388,8 @@
     {
      "fuente": "Turno",
      "nicho": "medios",
-     "interacciones": 10501,
-     "posts": 11,
+     "interacciones": 11034,
+     "posts": 9,
      "enlace": "https://www.instagram.com/reel/DhEA8wjvjMm/"
     },
     {
@@ -742,23 +1400,20 @@
      "enlace": "https://www.instagram.com/p/DhFo9hwnXFX/"
     }
    ],
-   "fuentes": 64,
+   "fuentes": 53,
    "lista_fuentes": [
     "24 Horas",
     "ADN Radio",
     "Antofagasta TV",
-    "Bloomberg Línea",
     "Canal 13",
     "Canal 2 San Antonio",
     "Canal 9 Biobío Televisión",
     "Chilevisión",
     "Chocale",
-    "Cámara Chilena de la Construcción",
     "Diario Concepción",
     "Diario El Centro Talca",
     "Diario Financiero",
     "Diario Talca",
-    "Diego Schalper",
     "El Desconcierto",
     "El Día La Serena",
     "El Dínamo",
@@ -771,22 +1426,17 @@
     "Frente Amplio Chile",
     "G5noticias",
     "ITV Patagonia",
-    "IdeaPaís",
     "Ideas Republicanas",
     "Instituto Res Pública",
-    "La Cuarta",
     "La Discusión Chillán",
     "La Estrella de Arica",
-    "La Prensa Austral",
     "La Tribuna Los Ángeles",
     "La Voz de los que Sobran",
-    "Mega",
     "Meganoticias",
     "Mujer (La Tercera)",
     "Patriotas por Chile",
     "Pauta",
     "Publimetro",
-    "Pulso (La Tercera)",
     "Página 7",
     "Radio Agricultura",
     "Radio Bío-Bío",
@@ -796,11 +1446,8 @@
     "Radio Madero Iquique",
     "Radio Pudahuel",
     "Radio Sago Osorno",
-    "Radio Santa María Aysén",
     "Radio Universidad de Chile",
-    "Renovación Nacional",
     "Reporte Minero",
-    "Revista Capital",
     "Revista Paula",
     "Sabes.cl",
     "T13",
@@ -818,7 +1465,6 @@
    ],
    "nichos_con_voces": [
     "derecha",
-    "finanzas",
     "hogar",
     "izquierda",
     "regiones"
@@ -855,34 +1501,33 @@
    "nueva": false,
    "tendencia": null,
    "regiones": {
-    "Atacama": 32,
-    "La Araucanía": 60,
+    "Atacama": 36,
+    "La Araucanía": 59,
     "Metropolitana": 100,
     "Antofagasta": 48,
     "Arica y Parinacota": 0,
     "Coquimbo": 56,
     "Magallanes": 58,
     "Tarapacá": 36,
-    "Valparaíso": 87,
-    "Los Ríos": 61,
-    "Biobío": 59,
-    "O'Higgins": 61,
-    "Maule": 58,
-    "Los Lagos": 50,
-    "Aysén": 59
+    "Valparaíso": 86,
+    "Los Ríos": 64,
+    "Biobío": 60,
+    "O'Higgins": 60,
+    "Maule": 60,
+    "Los Lagos": 51,
+    "Aysén": 44
    },
    "medios_regionales": {
     "Arica y Parinacota": 4,
-    "Maule": 7,
+    "Maule": 6,
     "Antofagasta": 3,
-    "Valparaíso": 5,
+    "Valparaíso": 4,
     "Ñuble": 1,
-    "Biobío": 11,
-    "Magallanes": 6,
+    "Biobío": 10,
+    "Magallanes": 3,
     "Tarapacá": 2,
-    "Aysén": 1,
-    "Coquimbo": 4,
     "O'Higgins": 2,
+    "Coquimbo": 2,
     "Los Lagos": 1
    },
    "titulares": [
@@ -896,40 +1541,40 @@
      "interacciones": 910
     },
     {
-     "titulo": "🌐 SEÑAL DF | El Presidente de la República, José Antonio Kast, encabezó este viernes su cuarto cambio de gabinete, una cifra inédita para apenas nueve meses de gobierno.",
-     "enlace": "https://www.instagram.com/p/DhILdMYFCIM/",
-     "fuente": "Diario Financiero",
+     "titulo": "#Ahora | En su cuarto cambio de gabinete en nueve meses de mandato, el Presidente José Antonio Kast designó este viernes a Diego Schalper como ministro del Trabajo y Previsión Social.",
+     "enlace": "https://www.instagram.com/p/DhFqpimlKP3/",
+     "fuente": "Pauta",
      "nicho": "finanzas",
-     "fecha": "2026-12-19",
+     "fecha": "2026-12-18",
      "canal": "instagram",
-     "interacciones": 101
+     "interacciones": 39
     },
     {
-     "titulo": "El gobierno de José Antonio Kast concretó este viernes 18 de diciembre su cuarto cambio de gabinete, con 4 modificaciones en distintos ministerios.",
-     "enlace": "https://www.instagram.com/p/DhFuYQJpvuJ/",
-     "fuente": "Sabes.cl",
+     "titulo": "Este viernes 18 de diciembre se realizó un cambio de gabinete en el Gobierno del presidente José Antonio Kast, instancia en la que se confirmó el nombramiento de Diego Schalper como nuevo ministro del Trabajo y Previsión",
+     "enlace": "https://www.instagram.com/p/DhGiunMBb9I/",
+     "fuente": "El Tipógrafo",
      "nicho": "regiones",
      "fecha": "2026-12-18",
      "canal": "instagram",
-     "interacciones": 460
+     "interacciones": 223
     },
     {
-     "titulo": "🟠Este viernes 18 de diciembre, el Presidente José Antonio Kast concretó su cuarto cambio de gabinete desde el inicio de su administración, hace nueve meses, en una ceremonia que tendrá lugar en el Palacio de La Moneda.",
-     "enlace": "https://www.instagram.com/reel/DhFuEyFx_60/",
-     "fuente": "Radio Universidad de Chile",
+     "titulo": "Actualidad 🌱 | 🏛️ José Antonio Kast concretó este viernes su cuarto cambio de gabinete: el diputado RN Diego Schalper asumió en Trabajo y el presidente de la UDI, Guillermo Ramírez, en Energía. Ximena Rincón pasó a Econo",
+     "enlace": "https://www.instagram.com/p/DhFxnETj6EH/",
+     "fuente": "El Desconcierto",
      "nicho": "izquierda",
      "fecha": "2026-12-18",
      "canal": "instagram",
-     "interacciones": 96
+     "interacciones": 81
     },
     {
-     "titulo": "#Opinión | Alejandro San Francisco: “El Presidente José Antonio Kast ha realizado un nuevo cambio de gabinete, el cuarto de la administración, cuando recién se ha cumplido un año de la elección presidencial y apenas nuev",
-     "enlace": "https://www.instagram.com/p/DhLTH5VgD2w/",
-     "fuente": "El Líbero",
-     "nicho": "derecha",
-     "fecha": "2026-12-20",
+     "titulo": "El Presidente José Antonio Kast concretó este viernes su cuarto cambio de gabinete desde que llegó a La Moneda, en una ceremonia marcada por la salida de Tomás Rau del Ministerio del Trabajo y una reconfiguración de dist",
+     "enlace": "https://www.instagram.com/p/DhF17PLzfmq/",
+     "fuente": "Radio Pudahuel",
+     "nicho": "farandula",
+     "fecha": "2026-12-18",
      "canal": "instagram",
-     "interacciones": 10
+     "interacciones": 18
     }
    ],
    "bloque": "otros",
@@ -938,17 +1583,17 @@
     {
      "nombre": "José Antonio Kast",
      "tipo": "persona",
-     "menciones": 155
-    },
-    {
-     "nombre": "Ministerio del Trabajo",
-     "tipo": "gobierno",
-     "menciones": 99
+     "menciones": 142
     },
     {
      "nombre": "Gobierno / La Moneda",
      "tipo": "gobierno",
-     "menciones": 87
+     "menciones": 72
+    },
+    {
+     "nombre": "Ministerio del Trabajo",
+     "tipo": "gobierno",
+     "menciones": 50
     },
     {
      "nombre": "Ministerio de Energía",
@@ -965,8 +1610,8 @@
   {
    "id": "econ-cc0927e447a0",
    "nombre": "Nuevo bono por hijo anunciado por Kast",
-   "resumen": "El Presidente José Antonio Kast anunció y firmó un proyecto de ley para un bono extraordinario de apoyo a la niñez de hasta $100 mil por hijo, con un pago base de $50 mil que puede duplicarse en caso de cesantía prolongada.",
-   "busqueda": "Bono Niñez",
+   "resumen": "El Presidente José Antonio Kast anunció y firmó un proyecto de ley para un bono extraordinario de apoyo a la niñez, de hasta $100 mil por hijo según algunos titulares y de $50 mil según otros, con requisitos y criterios de entrega en discusión.",
+   "busqueda": "bono hijo",
    "marco": "economia",
    "clasificado_por": "ia",
    "palabras": [
@@ -994,19 +1639,19 @@
     "regiones"
    ],
    "nichos_previos": null,
-   "busquedas": 2.4,
-   "busquedas_previas": null,
-   "busquedas_nuevo": true,
-   "busquedas_alza": null,
+   "busquedas": 10.2,
+   "busquedas_previas": 0.61,
+   "busquedas_nuevo": false,
+   "busquedas_alza": 20,
    "sin_volumen": false,
    "busquedas_viejas": false,
-   "intensidad": 77,
+   "intensidad": 79,
    "intensidad_previa": 2,
    "interacciones": 76586,
    "interacciones_previas": 0,
    "vistas": 1412,
    "canales": {
-    "web": 65,
+    "web": 67,
     "instagram": 11,
     "youtube": 1
    },
@@ -1110,26 +1755,26 @@
    "nueva": false,
    "tendencia": null,
    "regiones": {
-    "Atacama": 42,
+    "Atacama": 88,
     "La Araucanía": 100,
-    "Metropolitana": 53,
-    "Antofagasta": 46,
-    "Arica y Parinacota": 0,
-    "Coquimbo": 72,
-    "Magallanes": 24,
-    "Tarapacá": 61,
-    "Valparaíso": 59,
-    "Los Ríos": 67,
-    "Biobío": 66,
-    "O'Higgins": 66,
-    "Maule": 76,
-    "Los Lagos": 65,
-    "Aysén": 0
+    "Metropolitana": 73,
+    "Antofagasta": 74,
+    "Arica y Parinacota": 94,
+    "Coquimbo": 94,
+    "Magallanes": 47,
+    "Tarapacá": 88,
+    "Valparaíso": 89,
+    "Los Ríos": 84,
+    "Biobío": 93,
+    "O'Higgins": 96,
+    "Maule": 97,
+    "Los Lagos": 82,
+    "Aysén": 65
    },
    "medios_regionales": {
+    "Biobío": 5,
     "Ñuble": 2,
     "Magallanes": 2,
-    "Biobío": 5,
     "O'Higgins": 2,
     "Arica y Parinacota": 5,
     "Valparaíso": 1,
@@ -1146,13 +1791,13 @@
      "interacciones": 38
     },
     {
-     "titulo": "⭕ El Presidente José Antonio Kast anunció un proyecto de ley para entregar un nuevo bono por hijo a las familias más vulnerables, similar al informado en la pasada Cuenta Pública, el cual podría dar más monto a quienes e",
-     "enlace": "https://www.instagram.com/p/DhFumLBg-pA/",
-     "fuente": "24 Horas",
+     "titulo": "En medio del cambio de gabinete de este viernes, el presidente José Antonio Kast anunció un proyecto de ley que contempla la entrega de un nuevo bono por hijo, destinado a apoyar económicamente a las familias más vulnera",
+     "enlace": "https://www.instagram.com/p/DhGEg13lP6i/",
+     "fuente": "Página 7",
      "nicho": "medios",
      "fecha": "2026-12-18",
      "canal": "instagram",
-     "interacciones": 3930
+     "interacciones": 37
     },
     {
      "titulo": "Presidente Kast anuncia nuevo Bono Extraordinario de Apoyo a la Niñez de hasta $100 mil",
@@ -1164,19 +1809,19 @@
      "interacciones": null
     },
     {
-     "titulo": "Bono Apoyo a la Niñez: Presidente Kast encabeza presentación y firma del proyecto de ley",
-     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMTdTc2lmby1xWEZIMHdWb0xpUUpvN3FvQktma1c0Z1lnUUVMU21TdUowclBOOWVPeEFxM3lWejZMZHZrM0UxdEExZmJzVElqeVN3X0J3MHpoRFUzdEY0VDIxZnhpLWxSaHJEVjRVeGluTHBpNUsyRFQwaV94Uk50YjNxODV4X3ZzUzJVc3BRQ1lvTmd0ajVTUTNNTFBEQ3M3Z3JhZVRBMXJXdXZpYlJ3cERnMVlmZ3d6Ynlvc1pTdHk?oc=5",
-     "fuente": "Radio Universidad de Chile",
-     "nicho": "izquierda",
+     "titulo": "Bono de hasta $100 mil por hijo sin postulación: estos son los requisitos para recibir el beneficio anunciado por Kast",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcV9sN2ZaNThtSElIRFRtN0JvSTBDQmR3dzA1bVFmdEtLdjVCVVRkNkpoVlZkYVZxdmdWblhrUkVna1hiblA4Um9fdE85bmc4N3NnNDkycGVlbmQyN09UdFc3ckRaVVN5VlhkQUFFdVR4WjFMU3FncHZ0ZHEwUDdQcW5JSW51Z3VyUTRLYUw3YnpyWEV5YUI4dGg3S3ZfUzU3NGV0YU45Rlo0c1NDd0l0UEcxRjJCZE9IcXhhUjMwZ0RBeWVSaGdXMnlBU3lHNWl3QUV2U1psZ1oyOUF1X0N3bVVHSzN2QdIBzwJBVV95cUxOZk5FbVFOdDdTeDRpUGRoS2ZNSjVKdUs1TlBvS2xPMzZObXlWZGRFamU0WENCVElhbl9aYm16ZHVNNW95bnRYcG1aZEo2a3BLN0F1RzMzZ0ttYXRRWnJSUmVMMERDdjNvc2lJUVBTR3k4NUh6aFVHRHlCZm9ZVTBycFBYczRaeV80SVhrZWdmdXRmOXE2anV1VllPZU5pcDFoUm5rOENpVU83aVVYM2dXaHp4Slc4anhqWHlEOWRxZUNwNWhDVEluYVNUODI5bEtSeUxZUHR0TWZWTVJadGRsWDhXelUzU3VnV3BidUlaaE1udzNnZFFNMVhvQ09MOWxPX0pHeFVYc19zQ0JIc3hDcktTQUJwV2Z2TGw1TS1PVzdfblMyWUFRZnNTR3ZOYlp1RThIWm5XYS12cjJRN2VrNzdqdTlSdGJCbkdNTEZwUQ?oc=5",
+     "fuente": "Radio Rock & Pop",
+     "nicho": "farandula",
      "fecha": "2026-12-21",
      "canal": "web",
      "interacciones": null
     },
     {
-     "titulo": "Bono de hasta $100 mil por hijo sin postulación: estos son los requisitos para recibir el beneficio anunciado por Kast",
-     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcV9sN2ZaNThtSElIRFRtN0JvSTBDQmR3dzA1bVFmdEtLdjVCVVRkNkpoVlZkYVZxdmdWblhrUkVna1hiblA4Um9fdE85bmc4N3NnNDkycGVlbmQyN09UdFc3ckRaVVN5VlhkQUFFdVR4WjFMU3FncHZ0ZHEwUDdQcW5JSW51Z3VyUTRLYUw3YnpyWEV5YUI4dGg3S3ZfUzU3NGV0YU45Rlo0c1NDd0l0UEcxRjJCZE9IcXhhUjMwZ0RBeWVSaGdXMnlBU3lHNWl3QUV2U1psZ1oyOUF1X0N3bVVHSzN2QdIBzwJBVV95cUxOZk5FbVFOdDdTeDRpUGRoS2ZNSjVKdUs1TlBvS2xPMzZObXlWZGRFamU0WENCVElhbl9aYm16ZHVNNW95bnRYcG1aZEo2a3BLN0F1RzMzZ0ttYXRRWnJSUmVMMERDdjNvc2lJUVBTR3k4NUh6aFVHRHlCZm9ZVTBycFBYczRaeV80SVhrZWdmdXRmOXE2anV1VllPZU5pcDFoUm5rOENpVU83aVVYM2dXaHp4Slc4anhqWHlEOWRxZUNwNWhDVEluYVNUODI5bEtSeUxZUHR0TWZWTVJadGRsWDhXelUzU3VnV3BidUlaaE1udzNnZFFNMVhvQ09MOWxPX0pHeFVYc19zQ0JIc3hDcktTQUJwV2Z2TGw1TS1PVzdfblMyWUFRZnNTR3ZOYlp1RThIWm5XYS12cjJRN2VrNzdqdTlSdGJCbkdNTEZwUQ?oc=5",
-     "fuente": "Radio Rock & Pop",
-     "nicho": "farandula",
+     "titulo": "Bono Apoyo a la Niñez: Presidente Kast encabeza presentación y firma del proyecto de ley",
+     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMTdTc2lmby1xWEZIMHdWb0xpUUpvN3FvQktma1c0Z1lnUUVMU21TdUowclBOOWVPeEFxM3lWejZMZHZrM0UxdEExZmJzVElqeVN3X0J3MHpoRFUzdEY0VDIxZnhpLWxSaHJEVjRVeGluTHBpNUsyRFQwaV94Uk50YjNxODV4X3ZzUzJVc3BRQ1lvTmd0ajVTUTNNTFBEQ3M3Z3JhZVRBMXJXdXZpYlJ3cERnMVlmZ3d6Ynlvc1pTdHk?oc=5",
+     "fuente": "Radio Universidad de Chile",
+     "nicho": "izquierda",
      "fecha": "2026-12-21",
      "canal": "web",
      "interacciones": null
@@ -1208,220 +1853,260 @@
    ]
   },
   {
-   "id": "reli-2836e4c8a6c3",
-   "nombre": "Centenario de la coronación de la Virgen del Carmen",
-   "resumen": "Chile conmemora los 100 años de la coronación canónica de la Virgen del Carmen como Reina y Patrona de Chile, con misas, jubileos, procesiones y el lanzamiento de una Ruta Patrimonial que reúne lugares de devoción en distintas regiones.",
-   "busqueda": "Virgen del Carmen",
-   "marco": "identidad",
+   "id": "econ-8631fcf2dedd",
+   "nombre": "Rechazo del IFE para cesantes",
+   "resumen": "El Senado rechazó (o declaró inadmisible) el IFE para cesantes tras la reserva de constitucionalidad del ministro Quiroz, y la propuesta vuelve a la Cámara de Diputados.",
+   "busqueda": "IFE cesantes",
+   "marco": "conflicto",
    "clasificado_por": "ia",
    "palabras": [
-    "virgen carmen",
-    "virgen",
-    "carmen",
-    "coronacion",
-    "coronacion virgen",
-    "ruta"
+    "ife",
+    "ife cesantes",
+    "cesantes",
+    "senado",
+    "rechazo",
+    "camara"
    ],
    "nichos": [
-    "farandula",
-    "fe",
-    "regiones"
-   ],
-   "n_nichos": 3,
-   "nichos_mencion": [
     "derecha",
-    "fe",
+    "finanzas",
     "izquierda",
     "regiones"
    ],
+   "n_nichos": 4,
+   "nichos_mencion": [
+    "derecha",
+    "finanzas",
+    "futbol",
+    "izquierda",
+    "medios",
+    "regiones"
+   ],
    "nichos_previos": null,
-   "busquedas": 0.33,
-   "busquedas_previas": 0.46,
+   "busquedas": 14.4,
+   "busquedas_previas": 0.14,
    "busquedas_nuevo": true,
    "busquedas_alza": null,
    "sin_volumen": false,
    "busquedas_viejas": false,
-   "intensidad": 53,
-   "intensidad_previa": 20,
-   "interacciones": 13999,
-   "interacciones_previas": 1624,
-   "vistas": 937,
+   "intensidad": 55,
+   "intensidad_previa": 63,
+   "interacciones": 8613,
+   "interacciones_previas": 27660,
+   "vistas": 14129,
    "canales": {
-    "web": 35,
-    "instagram": 12,
-    "youtube": 6
+    "youtube": 7,
+    "instagram": 8,
+    "web": 40
    },
    "cuentas": [
     {
-     "fuente": "Tomás Vodanovic",
+     "fuente": "Partido Comunista",
      "nicho": "izquierda",
-     "interacciones": 12342,
+     "interacciones": 2280,
      "posts": 1,
-     "enlace": "https://www.instagram.com/p/DhGayBEJCak/"
+     "enlace": "https://www.instagram.com/p/DhB4PnCyCj4/"
     },
     {
-     "fuente": "Chiara Barchiesi",
-     "nicho": "derecha",
-     "interacciones": 933,
-     "posts": 3,
-     "enlace": "https://www.instagram.com/reel/DhLvd6BP9mn/"
-    },
-    {
-     "fuente": "Obispado de Valparaíso",
-     "nicho": "fe",
-     "interacciones": 467,
-     "posts": 6,
-     "enlace": "https://www.instagram.com/p/DhJApxlCd6_/"
-    },
-    {
-     "fuente": "Obispado de Chillán",
-     "nicho": "fe",
-     "interacciones": 176,
+     "fuente": "Karol Cariola",
+     "nicho": "izquierda",
+     "interacciones": 2102,
      "posts": 1,
-     "enlace": "https://www.instagram.com/reel/DhJF4E7HEiE/"
+     "enlace": "https://www.instagram.com/reel/DhB7eLGxx7G/"
+    },
+    {
+     "fuente": "Radio Bío-Bío",
+     "nicho": "medios",
+     "interacciones": 1947,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhAb1s-F9YF/"
+    },
+    {
+     "fuente": "El Dínamo",
+     "nicho": "medios",
+     "interacciones": 1132,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhAr-SWBrCZ/"
     }
    ],
-   "fuentes": 24,
+   "fuentes": 34,
    "lista_fuentes": [
-    "Antofagasta TV",
+    "24 Horas",
+    "ADN Radio",
+    "Canal 2 San Antonio",
     "Canal 9 Biobío Televisión",
-    "Caritas Chile",
-    "Chiara Barchiesi",
-    "Conferencia Episcopal de Chile",
-    "Diario Austral de Valdivia",
-    "Diócesis de Ancud",
-    "El Austral de Temuco",
+    "Chilevisión",
+    "Diario Concepción",
+    "Diario Financiero",
+    "El Desconcierto",
+    "El Día La Serena",
+    "El Dínamo",
     "El Longino",
-    "El Rancagüino",
-    "El Tipógrafo",
-    "ITV Patagonia",
+    "El Líbero",
+    "El Morrocotudo",
+    "El Pingüino",
+    "El Siglo",
+    "Fundación para el Progreso",
+    "G5noticias",
+    "Gael Yeomans",
+    "Ignacio Achurra",
+    "Karol Cariola",
+    "La Discusión Chillán",
     "La Prensa Austral",
-    "Marcos Barraza",
-    "Obispado de Chillán",
-    "Obispado de Rancagua",
-    "Obispado de Valparaíso",
-    "Radio María Chile",
-    "Radio Sago Osorno",
-    "Radio Santa María Aysén",
-    "Radio Ñuble",
+    "La Tribuna Los Ángeles",
+    "Meganoticias",
+    "Partido Comunista",
+    "Pauta",
+    "Página 7",
+    "Radio Agricultura",
+    "Radio Bío-Bío",
+    "Radio Cooperativa Regiones",
+    "Radio Universidad de Chile",
     "Sabes.cl",
-    "Soy Valparaíso",
-    "Tomás Vodanovic"
+    "T13",
+    "TNT Sports Chile"
    ],
    "confianza": "Media",
    "grupos": [
     "identitario",
-    "masivo"
+    "politico",
+    "vida_cotidiana"
    ],
    "nichos_con_voces": [
-    "fe"
+    "derecha",
+    "izquierda",
+    "regiones"
    ],
-   "cuadrante": "burbuja",
+   "cuadrante": "busca",
    "cuadrante_previo": null,
-   "entrada": "fe",
+   "entrada": "regiones",
    "recorrido": [
     {
-     "nicho": "fe",
+     "nicho": "derecha",
      "fecha": "2026-12-16"
     },
     {
      "nicho": "regiones",
-     "fecha": "2026-12-18"
+     "fecha": "2026-12-16"
+    },
+    {
+     "nicho": "finanzas",
+     "fecha": "2026-12-17"
+    },
+    {
+     "nicho": "izquierda",
+     "fecha": "2026-12-17"
     }
    ],
    "nueva": false,
    "tendencia": null,
    "regiones": {
-    "Atacama": 0,
-    "La Araucanía": 34,
-    "Metropolitana": 70,
-    "Antofagasta": 45,
+    "Atacama": 56,
+    "La Araucanía": 100,
+    "Metropolitana": 66,
+    "Antofagasta": 70,
     "Arica y Parinacota": 0,
-    "Coquimbo": 37,
-    "Magallanes": 0,
-    "Tarapacá": 100,
-    "Valparaíso": 39,
-    "Los Ríos": 0,
-    "Biobío": 44,
-    "O'Higgins": 68,
-    "Maule": 61,
-    "Los Lagos": 29,
-    "Aysén": 0
+    "Coquimbo": 79,
+    "Magallanes": 56,
+    "Tarapacá": 80,
+    "Valparaíso": 85,
+    "Los Ríos": 95,
+    "Biobío": 92,
+    "O'Higgins": 95,
+    "Maule": 99,
+    "Los Lagos": 85,
+    "Aysén": 85
    },
    "medios_regionales": {
-    "Magallanes": 4,
-    "Los Lagos": 1,
-    "La Araucanía": 1,
-    "O'Higgins": 6,
+    "Biobío": 5,
     "Tarapacá": 1,
-    "Aysén": 1,
-    "Ñuble": 4,
-    "Biobío": 3,
-    "Valparaíso": 10,
-    "Los Ríos": 1,
-    "Antofagasta": 1
+    "Valparaíso": 3,
+    "Magallanes": 3,
+    "Arica y Parinacota": 1,
+    "Ñuble": 1,
+    "Coquimbo": 2
    },
    "titulares": [
     {
-     "titulo": "Hoy asistimos al lanzamiento de la Ruta Patrimonial Virgen del Carmen, realizado en el Templo Votivo de Maipú, en conmemoración de los 100 años de su coronación como Reina y Patrona de Chile. Esta iniciativa contempla 10",
-     "enlace": "https://www.instagram.com/reel/DhGrDdAoSRS/",
-     "fuente": "Marcos Barraza",
-     "nicho": "izquierda",
-     "fecha": "2026-12-18",
-     "canal": "instagram",
-     "interacciones": 81
+     "titulo": "Tras reserva de constitucionalidad de Quiroz: Senado declara inadmisible reponer IFE para cesantes",
+     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbTY4b05oTHNGNEQyQ29hNVMxRjRwTURfR0pHLUl6amJXLU5VUjA4Q2lwbktKcUxKbzV6aDZQZEgtdnVsRFdBTXJMa2RyS000S2p2VlFSYU1iR0VKSjh3Q3hRUXE2ZUl5UXpiV1AzRTFJU1psbW9lLU5JcV9MMDcwd0FOWWRBdDhsVlp0bVRrbDRzZEx6RGtORW40aDhxU0xmbG5XREFfaFNkUUw2NGViMmt4NkF3dEl3UWpCWkhqWkNQaWFrZEx4cjA2NWFfUWNSWmlrdlhnYW1pdTZUT3c?oc=5",
+     "fuente": "Pauta",
+     "nicho": "finanzas",
+     "fecha": "2026-12-17",
+     "canal": "web",
+     "interacciones": null
     },
     {
-     "titulo": "Centenario de coronación canónica de la Virgen del Carmén:¿Cómo llego a ser patrona de Chile?",
-     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSEpxUV9aV0d1U21iY3RQNUtHTzBROTJxcEhPZGpBYlU2UnMwNU9JaFYxNHJ4U1V3NF9jSHVzN2E3LUhwOFFwS3VxM3RCSkh3OVFWZ2otdTZ4QU5QaWZvMTBxbU5IWHlybnFNb1I1dmdCQjJfaWZjMmUzdm1ucVphYVVhUXNWczdfZE15emd1YTJtQ1RiSjNxNmZuTUczX1NLU1g2dW1PaWpaMGhNN0kzcDNILXlfM3NqR1dsZUcyV1F4Z3poczE3MVloQ1l4RnZGUHRBWjMzcVdrYUdBZUdj?oc=5",
-     "fuente": "Canal 9 Biobío Televisión",
+     "titulo": "Quiroz logra frenar el IFE para cesantes en el Congreso: Senado rechaza proyecto y vuelve a la Cámara de Diputados",
+     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVUVRSFBNdTk0VVhTNnpoblh3OEVEdkdvaE5OWEJCUjFBWUtQVFMxS2NubW0wZVFnRktDNk5PdHdscDVQeDNHaHVrV09qeGd1N3VOd3VpV1Vpa05lTFd0Q0NnZVJGNnpVZjBxYngyRDc0TnRXcEhNN0p4OXhvdWJINEhCN2loZ0tkaFFOYlI1Z1FkbjZtX2I2MXJBaDZZUjdDQnZIdzEwSzJoc2UtR1lZUXV4Q013bTlFWnhaNnhYTDhULUHSAcgBQVVfeXFMTkdtRXdjZVpuS3c1aVZCSEpvTmc2YkZEdFRqNnlxaWxtT29Ga1RRRjdLMkZKMUZEb0czZGdGSlR4OWNyamRXNFhWVE9nbVc1aHM2RDdvOWV5MzJhSEpiYWtfbGtoaWFPYklTX0tTSTAtZjhlUER1cUxyWEdab0NKR1lBbTVVdDByWWJMbGIzbDJtT3JnSEZCck52MkJHRlFxRU1Zbm5hcWFvY0w2M25RMl8weHdpUzdVRVV5dmsxLU5hZmpVSU9JUnM?oc=5",
+     "fuente": "Meganoticias",
+     "nicho": "medios",
+     "fecha": "2026-12-17",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Quiroz logra frenar los dos IFE para cesantes en el Senado y la disputa vuelve a la Cámara",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX2ZHRGctTWd5Z21JU0doOEZRNUN2S2pqV1k5azFXNmZXNFFYVVNIWGRwU0dleW56UmZ3OG1tUGdwb25QTU5BZjl1bVZ6N2RSb01xM1ByX3VMb2RfU2tXbG5YNnNPaklYbFRQRFBfX3BtZjhOYmpHd2llSHp0QTR4b2MzRl92ZTdJc2ltSF9tRVlkbjlOTWdhaGVQTW9hTTVrMjRVMHFRejhjZm5oekxEa0VaRE9CemVFbVR5bDhUU0hHTkhhZkdPRw?oc=5",
+     "fuente": "La Prensa Austral",
      "nicho": "regiones",
-     "fecha": "2026-12-18",
+     "fecha": "2026-12-17",
      "canal": "web",
      "interacciones": null
     },
     {
-     "titulo": "Diócesis de Valparaíso conmemoró los 100 años de la coronación de la Virgen del Carmen como Reina y Madre de Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ1J5NHNLXzZsengwckxyTk94UVNBenZHVXFiYTJrQmtFeDJLMXptbktjckxidUk1UzBTYlhIVmZoTE9PeGRjUzBYQ3ppZURRN2hQWGxVOE5falpxTzZMd3NFeFdwNWI4M3E2clgyb0xrT1pyMW1rZTNpRmUwUzBVWXlxZzZNTXRmTXdMVzJfdFhLMmJjUnRkaFV5OC1Ick0wbXk0TkpmcERzVjZhbmdyd05WdXhZc05oSlpkVVNWaDNUam1FV0dVdHpJbG83QWRhWEs4VGZ3SnFnYURkcFAzTjBB?oc=5",
-     "fuente": "Conferencia Episcopal de Chile",
-     "nicho": "fe",
-     "fecha": "2026-12-21",
+     "titulo": "\"No todo está perdido\": oposición insistirá con el IFE para cesantes en la Cámara tras rechazo del Senado",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORGlSU3JtUU1BdE52dXFzWmNGVXdaQU1pSGFwNU56MEFiTUJuT3hsOU5rY0dvUGp1LW1OOFpwX3Nkby1mYXJGWUNiMjE0X0ZMNlVfOEFHM1VLdW9rOEtUaVRvOVNmVkUxVThJTlhCeVdoWnFwNkJSRWZGeDJXWDZrT2NTV2hGRjh5MXNZQk5kcmQ4R3daX05SRU0xdzRjTVhXVjN1ejV1OEJ1Q0dfc2ZQZHdXWmN3bllqRWRaUGJLbWJPVWFKMkk1MWdKMkhKYTZQVG5kdg?oc=5",
+     "fuente": "Radio Universidad de Chile",
+     "nicho": "izquierda",
+     "fecha": "2026-12-17",
      "canal": "web",
      "interacciones": null
     },
     {
-     "titulo": "Fue un honor participar en la misa por el centenario de la coronación de la Virgen del Carmen, Reina y Patrona de Chile, en el Congreso Nacional.",
-     "enlace": "https://www.instagram.com/reel/DhLvd6BP9mn/",
-     "fuente": "Chiara Barchiesi",
+     "titulo": "Quiroz consigue respaldo en el Senado: rechazan propuesta del IFE para cesantes de hasta $250 mil mensuales",
+     "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOajhrbXFRbXZORmVlSlliMlMyYXVJWmZiZ09kN29XeXdJUkhwUnd4UXRjSVhyQlF6MEJYTzR1N0dOY2NlYmVqaVNRQjBoN3ZfV2dNRGtRTG94N1pRdXVQVDJBaGRHSUh3TzhzQ09sYjBqclJkLTlvd1JwOW1IaVI1UUM1SVNLTVVHQ25LekhBTFhOX0dVcG45VjlzNTRERDlTMTBIeFl4THA5bkVVRW5XRkRMX2F4ZmVWZ2QyellYY3A0RkFoY1ozd1hjSEFiWlhqbWZtMGN2cThwMFJhYWVteXpSYzdIN29JRi16eGtQbFhYMjFpaHpLSTJR?oc=5",
+     "fuente": "Radio Agricultura",
      "nicho": "derecha",
-     "fecha": "2026-12-20",
-     "canal": "instagram",
-     "interacciones": 373
-    },
-    {
-     "titulo": "Diócesis de Valparaíso conmemoró los 100 años de la coronación de la Virgen del Carmen como Reina y Madre de Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMS1Jd2V0QS1scXlXS1U0WkJVUld3M3R0c1d2X25jTXo0SldZMDl5SkRabnN3TE5xeUw3OHdqNEVGd3RkMktLYW1SdXZxSDFOeWNmZWEtSFpGRGFucHBDS2l6RTc0ZW1aQ0ZLMC05X1ZyTGZfLXV6b29UdXA1czNqelVyM09XR0NaLUpLcXpuMTk2RnV6RDVxeTUwY3Qtb0s0bzRtS0ZtbUNtVWhQQmNpd0ZfUnFlU2JST051di1LZjgwdHZyLUUxX2REZlpTdndibEtwaFhQUFJZQVdQVUswQ09tbGFhbTJIbzI3ZldpTQ?oc=5",
-     "fuente": "Obispado de Valparaíso",
-     "nicho": "fe",
-     "fecha": "2026-12-21",
+     "fecha": "2026-12-17",
      "canal": "web",
      "interacciones": null
     }
    ],
    "bloque": "otros",
-   "tema": "religion",
+   "tema": "economia",
    "actores": [
+    {
+     "nombre": "Senado",
+     "tipo": "congreso_justicia",
+     "menciones": 31
+    },
+    {
+     "nombre": "Cámara de Diputados",
+     "tipo": "congreso_justicia",
+     "menciones": 15
+    },
+    {
+     "nombre": "Ministerio de Hacienda",
+     "tipo": "gobierno",
+     "menciones": 4
+    },
+    {
+     "nombre": "Gobierno / La Moneda",
+     "tipo": "gobierno",
+     "menciones": 3
+    },
     {
      "nombre": "Congreso",
      "tipo": "congreso_justicia",
-     "menciones": 6
+     "menciones": 3
     }
    ]
   },
   {
    "id": "trab-7e828bdec126",
    "nombre": "Debate sobre revisar la Ley de 40 Horas",
-   "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas y luego aclaró que el cronograma de reducción de la jornada se mantiene.",
+   "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas, aunque luego aclaró que el cronograma de reducción de la jornada se mantiene.",
    "busqueda": "40 horas",
    "marco": "conflicto",
    "clasificado_por": "ia",
@@ -1448,18 +2133,18 @@
    ],
    "nichos_previos": null,
    "busquedas": 0.6,
-   "busquedas_previas": 0.4,
+   "busquedas_previas": 0.38,
    "busquedas_nuevo": false,
    "busquedas_alza": 1.8,
    "sin_volumen": false,
    "busquedas_viejas": false,
-   "intensidad": 50,
+   "intensidad": 53,
    "intensidad_previa": 14,
    "interacciones": 2819,
    "interacciones_previas": 12635,
    "vistas": 2819,
    "canales": {
-    "web": 40,
+    "web": 43,
     "youtube": 4,
     "instagram": 6
    },
@@ -1544,28 +2229,28 @@
    "nueva": false,
    "tendencia": null,
    "regiones": {
-    "Atacama": 58,
-    "La Araucanía": 71,
-    "Metropolitana": 70,
-    "Antofagasta": 61,
+    "Atacama": 51,
+    "La Araucanía": 66,
+    "Metropolitana": 68,
+    "Antofagasta": 59,
     "Arica y Parinacota": 0,
-    "Coquimbo": 63,
-    "Magallanes": 75,
-    "Tarapacá": 55,
-    "Valparaíso": 72,
-    "Los Ríos": 52,
-    "Biobío": 68,
-    "O'Higgins": 57,
-    "Maule": 61,
-    "Los Lagos": 79,
+    "Coquimbo": 65,
+    "Magallanes": 77,
+    "Tarapacá": 49,
+    "Valparaíso": 71,
+    "Los Ríos": 48,
+    "Biobío": 65,
+    "O'Higgins": 59,
+    "Maule": 53,
+    "Los Lagos": 72,
     "Aysén": 100
    },
    "medios_regionales": {
     "O'Higgins": 1,
     "Biobío": 4,
     "Magallanes": 1,
+    "Valparaíso": 2,
     "Arica y Parinacota": 1,
-    "Valparaíso": 1,
     "Ñuble": 1,
     "Coquimbo": 1
    },
@@ -1625,6 +2310,11 @@
      "menciones": 12
     },
     {
+     "nombre": "Senado",
+     "tipo": "congreso_justicia",
+     "menciones": 2
+    },
+    {
      "nombre": "Anglo American",
      "tipo": "empresa",
      "menciones": 2
@@ -1638,18 +2328,215 @@
      "nombre": "Gabriel Boric",
      "tipo": "persona",
      "menciones": 1
+    }
+   ]
+  },
+  {
+   "id": "reli-2836e4c8a6c3",
+   "nombre": "Centenario de la coronación de la Virgen del Carmen",
+   "resumen": "Se conmemoran los 100 años de la coronación de la Virgen del Carmen como Reina y Patrona de Chile, con misas, jubileos y el lanzamiento de una Ruta Patrimonial con lugares de devoción en distintas regiones del país.",
+   "busqueda": "Virgen del Carmen",
+   "marco": "identidad",
+   "clasificado_por": "ia",
+   "palabras": [
+    "virgen carmen",
+    "virgen",
+    "carmen",
+    "coronacion",
+    "coronacion virgen",
+    "ruta"
+   ],
+   "nichos": [
+    "farandula",
+    "fe",
+    "regiones"
+   ],
+   "n_nichos": 3,
+   "nichos_mencion": [
+    "derecha",
+    "fe",
+    "regiones"
+   ],
+   "nichos_previos": null,
+   "busquedas": 0.33,
+   "busquedas_previas": 0.46,
+   "busquedas_nuevo": true,
+   "busquedas_alza": null,
+   "sin_volumen": false,
+   "busquedas_viejas": false,
+   "intensidad": 51,
+   "intensidad_previa": 20,
+   "interacciones": 1203,
+   "interacciones_previas": 1624,
+   "vistas": 937,
+   "canales": {
+    "web": 36,
+    "instagram": 9,
+    "youtube": 6
+   },
+   "cuentas": [
+    {
+     "fuente": "Chiara Barchiesi",
+     "nicho": "derecha",
+     "interacciones": 560,
+     "posts": 2,
+     "enlace": "https://www.instagram.com/p/DhIvnxAJXd8/"
     },
     {
-     "nombre": "CUT",
-     "tipo": "organizacion",
-     "menciones": 1
+     "fuente": "Obispado de Valparaíso",
+     "nicho": "fe",
+     "interacciones": 467,
+     "posts": 6,
+     "enlace": "https://www.instagram.com/p/DhJApxlCd6_/"
+    },
+    {
+     "fuente": "Obispado de Chillán",
+     "nicho": "fe",
+     "interacciones": 176,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/DhJF4E7HEiE/"
+    }
+   ],
+   "fuentes": 23,
+   "lista_fuentes": [
+    "Antofagasta TV",
+    "Canal 9 Biobío Televisión",
+    "Caritas Chile",
+    "Chiara Barchiesi",
+    "Conferencia Episcopal de Chile",
+    "Diario Austral de Valdivia",
+    "Diócesis de Ancud",
+    "El Austral de Temuco",
+    "El Divisadero",
+    "El Longino",
+    "El Rancagüino",
+    "El Tipógrafo",
+    "ITV Patagonia",
+    "La Prensa Austral",
+    "Obispado de Chillán",
+    "Obispado de Rancagua",
+    "Obispado de Valparaíso",
+    "Radio María Chile",
+    "Radio Sago Osorno",
+    "Radio Santa María Aysén",
+    "Radio Ñuble",
+    "Sabes.cl",
+    "Soy Valparaíso"
+   ],
+   "confianza": "Media",
+   "grupos": [
+    "identitario",
+    "masivo"
+   ],
+   "nichos_con_voces": [
+    "fe"
+   ],
+   "cuadrante": "burbuja",
+   "cuadrante_previo": null,
+   "entrada": "fe",
+   "recorrido": [
+    {
+     "nicho": "fe",
+     "fecha": "2026-12-16"
+    },
+    {
+     "nicho": "regiones",
+     "fecha": "2026-12-18"
+    }
+   ],
+   "nueva": false,
+   "tendencia": null,
+   "regiones": {
+    "Atacama": 0,
+    "La Araucanía": 36,
+    "Metropolitana": 74,
+    "Antofagasta": 43,
+    "Arica y Parinacota": 0,
+    "Coquimbo": 35,
+    "Magallanes": 0,
+    "Tarapacá": 100,
+    "Valparaíso": 41,
+    "Los Ríos": 63,
+    "Biobío": 47,
+    "O'Higgins": 80,
+    "Maule": 61,
+    "Los Lagos": 39,
+    "Aysén": 0
+   },
+   "medios_regionales": {
+    "Magallanes": 4,
+    "Aysén": 2,
+    "Los Lagos": 1,
+    "La Araucanía": 1,
+    "O'Higgins": 6,
+    "Tarapacá": 1,
+    "Ñuble": 4,
+    "Biobío": 3,
+    "Valparaíso": 10,
+    "Los Ríos": 1,
+    "Antofagasta": 1
+   },
+   "titulares": [
+    {
+     "titulo": "Diócesis de Valparaíso conmemoró los 100 años de la coronación de la Virgen del Carmen como Reina y Madre de Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ1J5NHNLXzZsengwckxyTk94UVNBenZHVXFiYTJrQmtFeDJLMXptbktjckxidUk1UzBTYlhIVmZoTE9PeGRjUzBYQ3ppZURRN2hQWGxVOE5falpxTzZMd3NFeFdwNWI4M3E2clgyb0xrT1pyMW1rZTNpRmUwUzBVWXlxZzZNTXRmTXdMVzJfdFhLMmJjUnRkaFV5OC1Ick0wbXk0TkpmcERzVjZhbmdyd05WdXhZc05oSlpkVVNWaDNUam1FV0dVdHpJbG83QWRhWEs4VGZ3SnFnYURkcFAzTjBB?oc=5",
+     "fuente": "Conferencia Episcopal de Chile",
+     "nicho": "fe",
+     "fecha": "2026-12-21",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Fue un verdadero honor participar en la misa de conmemoración del centenario de la coronación de la Virgen del Carmen, Reina y Patrona de Chile, en el Salón de Honor del Congreso Nacional. Agradezco de corazón a la Dióce",
+     "enlace": "https://www.instagram.com/p/DhIvnxAJXd8/",
+     "fuente": "Chiara Barchiesi",
+     "nicho": "derecha",
+     "fecha": "2026-12-19",
+     "canal": "instagram",
+     "interacciones": 336
+    },
+    {
+     "titulo": "Centenario de coronación canónica de la Virgen del Carmén:¿Cómo llego a ser patrona de Chile?",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSEpxUV9aV0d1U21iY3RQNUtHTzBROTJxcEhPZGpBYlU2UnMwNU9JaFYxNHJ4U1V3NF9jSHVzN2E3LUhwOFFwS3VxM3RCSkh3OVFWZ2otdTZ4QU5QaWZvMTBxbU5IWHlybnFNb1I1dmdCQjJfaWZjMmUzdm1ucVphYVVhUXNWczdfZE15emd1YTJtQ1RiSjNxNmZuTUczX1NLU1g2dW1PaWpaMGhNN0kzcDNILXlfM3NqR1dsZUcyV1F4Z3poczE3MVloQ1l4RnZGUHRBWjMzcVdrYUdBZUdj?oc=5",
+     "fuente": "Canal 9 Biobío Televisión",
+     "nicho": "regiones",
+     "fecha": "2026-12-18",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Diócesis de Valparaíso conmemoró los 100 años de la coronación de la Virgen del Carmen como Reina y Madre de Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMS1Jd2V0QS1scXlXS1U0WkJVUld3M3R0c1d2X25jTXo0SldZMDl5SkRabnN3TE5xeUw3OHdqNEVGd3RkMktLYW1SdXZxSDFOeWNmZWEtSFpGRGFucHBDS2l6RTc0ZW1aQ0ZLMC05X1ZyTGZfLXV6b29UdXA1czNqelVyM09XR0NaLUpLcXpuMTk2RnV6RDVxeTUwY3Qtb0s0bzRtS0ZtbUNtVWhQQmNpd0ZfUnFlU2JST051di1LZjgwdHZyLUUxX2REZlpTdndibEtwaFhQUFJZQVdQVUswQ09tbGFhbTJIbzI3ZldpTQ?oc=5",
+     "fuente": "Obispado de Valparaíso",
+     "nicho": "fe",
+     "fecha": "2026-12-21",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Diócesis de Valparaíso conmemoró los 100 años de la coronación de la Virgen del Carmen como Reina y Madre de Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeDdIcUdKVzJPZmNEYU5oZkF6ajA2OW9fUmRMcl9keEp1RGs1TkEwNDFYaUY3MXctdkRTZkwwdGRGSnJ0VEF2WXE2SGlaZXJDN2JUWU9OZjZfbE5lVVQ3NlZmMHBNa2pmNlNvT3ZwWDZtRkM0NTNld2FhbGg2enVFa2podDJNMTMxdnZCdVd5SDhhS1YzeEJNVFl1Y0RTT09VTXpjMjU0d1NpVzEyVlgwTzRnSkZQaHpQY1U1b2dpaVdPc1ktOEJ1LUpRRTNVb1IwLXFHZEJYYzRoOVZ4alZkUG1MbjE0NlFW?oc=5",
+     "fuente": "Caritas Chile",
+     "nicho": "fe",
+     "fecha": "2026-12-21",
+     "canal": "web",
+     "interacciones": null
+    }
+   ],
+   "bloque": "otros",
+   "tema": "religion",
+   "actores": [
+    {
+     "nombre": "Congreso",
+     "tipo": "congreso_justicia",
+     "menciones": 5
     }
    ]
   },
   {
    "id": "prob-2f0ec896d9f4",
    "nombre": "Anulación del juicio caso SQM",
-   "resumen": "La Corte de Apelaciones de Santiago anuló la sentencia que absolvió a Pablo Longueira, Marco Enríquez-Ominami y otros acusados en el caso SQM, y ordenó repetir el juicio. Los acusados anunciaron recursos, como un recurso de amparo, y cuestionaron la decisión.",
+   "resumen": "La Corte de Apelaciones de Santiago anuló la sentencia que absolvió a Pablo Longueira, Marco Enríquez-Ominami y otros acusados en el caso SQM, y ordenó repetir el juicio oral.",
    "busqueda": "caso SQM",
    "marco": "responsabilidad",
    "clasificado_por": "ia",
@@ -1675,7 +2562,7 @@
     "regiones"
    ],
    "nichos_previos": null,
-   "busquedas": 0.23,
+   "busquedas": 0.22,
    "busquedas_previas": null,
    "busquedas_nuevo": true,
    "busquedas_alza": null,
@@ -1773,17 +2660,17 @@
    "regiones": {
     "Atacama": 0,
     "La Araucanía": 0,
-    "Metropolitana": 100,
-    "Antofagasta": 0,
+    "Metropolitana": 96,
+    "Antofagasta": 100,
     "Arica y Parinacota": 0,
     "Coquimbo": 0,
     "Magallanes": 0,
     "Tarapacá": 0,
-    "Valparaíso": 57,
+    "Valparaíso": 70,
     "Los Ríos": 0,
-    "Biobío": 34,
+    "Biobío": 43,
     "O'Higgins": 0,
-    "Maule": 0,
+    "Maule": 93,
     "Los Lagos": 0,
     "Aysén": 0
    },
@@ -1822,11 +2709,11 @@
      "interacciones": null
     },
     {
-     "titulo": "Pablo Longueira anuncia recurso de amparo tras anulación de absolución en caso SQM",
-     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV011bUQ1V2JRVzJBNVFXMXM4cG1udXZyQ3QwMWsxaHlMeTR5N1ZFV3NzVXdUUzB2WWpIOG9ybXItNk53Q2JMME14a2lhZnAtSTV3ZWJ4Qmt1eUJKRGJ1bzdybEFFd09rUjg4QlFGTi1mN1FjNHFzVVdJTlVUWkxqY0d1LXd3ZWFsenFCekNLZlhaZ3psdTljVE9UbVJmeE94ZlNiempISENWMDBjQzZWUmNGMFJERnpwMGc?oc=5",
-     "fuente": "Radio Universidad de Chile",
+     "titulo": "Caso SQM: Corte de Apelaciones deja sin efecto absolución de Longueira y ME-O y ordena repetir el juicio",
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUUhfVWExUXBPcTBJXzB4SXlJT241QUFQbzh3Rjc1WVVzZS1SQkctV0hzVlgxdm5BVTdSb2hqRHlUNG5KNTgxSFdzX3BJVDFjamlITHA0SzVxZk4tcW9rUWVSYU1FSWs4enlCOHZOOFZXdVQxZENtNGh1UGxkR0R6ZFA0dldmMDdlRUs2c1dKUkVVd09iR19KOXFoZmhZbW90MG50eE5LMGRGT2Npd0FPaXhlTklKb3BDUlg3SmZBbkhuWkh2T1JzeFBpMldEdEpISTVwRlpR?oc=5",
+     "fuente": "El Desconcierto",
      "nicho": "izquierda",
-     "fecha": "2026-12-21",
+     "fecha": "2026-12-16",
      "canal": "web",
      "interacciones": null
     },
@@ -1856,9 +2743,240 @@
    ]
   },
   {
+   "id": "prob-e3ba0740cb1c",
+   "nombre": "Allanamientos y querellas contra exministro Poduje",
+   "resumen": "La PDI y la Fiscalía allanaron oficinas del Minvu, Serviu y Seremi de Vivienda en Valparaíso en una investigación por querella contra el exministro Iván Poduje, cuyo celular fue incautado; el exministro ha respondido a las acusaciones. Los medios de derecha lo presentan como una investigación por irregularidades que el exministro desmiente, mientras que los medios de izquierda lo presentan como un imputado por fraude al Fisco en la reconstrucción de El Olivar.",
+   "busqueda": "Poduje",
+   "marco": "responsabilidad",
+   "clasificado_por": "ia",
+   "palabras": [
+    "poduje",
+    "ivan",
+    "ivan poduje",
+    "exministro",
+    "minvu",
+    "pdi"
+   ],
+   "nichos": [
+    "finanzas",
+    "izquierda",
+    "regiones"
+   ],
+   "n_nichos": 3,
+   "nichos_mencion": [
+    "derecha",
+    "finanzas",
+    "izquierda",
+    "medios",
+    "regiones"
+   ],
+   "nichos_previos": null,
+   "busquedas": 4.3,
+   "busquedas_previas": 7.0,
+   "busquedas_nuevo": false,
+   "busquedas_alza": 11.0,
+   "sin_volumen": false,
+   "busquedas_viejas": false,
+   "intensidad": 46,
+   "intensidad_previa": 11,
+   "interacciones": 3149,
+   "interacciones_previas": 3342,
+   "vistas": 2762,
+   "canales": {
+    "web": 38,
+    "instagram": 7,
+    "youtube": 1
+   },
+   "cuentas": [
+    {
+     "fuente": "La Cuarta",
+     "nicho": "medios",
+     "interacciones": 1270,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhDFF4jqscI/"
+    },
+    {
+     "fuente": "ADN Radio",
+     "nicho": "medios",
+     "interacciones": 1030,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhC7PqaPgsA/"
+    },
+    {
+     "fuente": "The Clinic",
+     "nicho": "medios",
+     "interacciones": 389,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhEa8qJT1xv/"
+    },
+    {
+     "fuente": "Pauta",
+     "nicho": "finanzas",
+     "interacciones": 311,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhCFZEllD51/"
+    }
+   ],
+   "fuentes": 28,
+   "lista_fuentes": [
+    "24 Horas",
+    "ADN Radio",
+    "Canal 9 Biobío Televisión",
+    "Chilevisión",
+    "Diario Financiero",
+    "El Ciudadano",
+    "El Desconcierto",
+    "El Dínamo",
+    "El Morrocotudo",
+    "Ex-Ante",
+    "G5noticias",
+    "Interferencia",
+    "La Cuarta",
+    "La Tribuna Los Ángeles",
+    "Paralelo 33 (Rodrigo Prenafeta)",
+    "Pauta",
+    "Página 7",
+    "Radio Agricultura",
+    "Radio Bío-Bío",
+    "Radio Cooperativa Regiones",
+    "Radio El Conquistador",
+    "Radio Universidad de Chile",
+    "Sabes.cl",
+    "Soy Valparaíso",
+    "T13",
+    "TVN",
+    "The Clinic",
+    "Turno"
+   ],
+   "confianza": "Media",
+   "grupos": [
+    "identitario",
+    "politico",
+    "vida_cotidiana"
+   ],
+   "nichos_con_voces": [],
+   "cuadrante": "busca",
+   "cuadrante_previo": null,
+   "entrada": "medios",
+   "recorrido": [
+    {
+     "nicho": "finanzas",
+     "fecha": "2026-12-16"
+    },
+    {
+     "nicho": "izquierda",
+     "fecha": "2026-12-16"
+    },
+    {
+     "nicho": "regiones",
+     "fecha": "2026-12-16"
+    }
+   ],
+   "nueva": false,
+   "tendencia": null,
+   "regiones": {
+    "Atacama": 50,
+    "La Araucanía": 81,
+    "Metropolitana": 87,
+    "Antofagasta": 47,
+    "Arica y Parinacota": 0,
+    "Coquimbo": 54,
+    "Magallanes": 58,
+    "Tarapacá": 64,
+    "Valparaíso": 95,
+    "Los Ríos": 77,
+    "Biobío": 68,
+    "O'Higgins": 71,
+    "Maule": 67,
+    "Los Lagos": 100,
+    "Aysén": 57
+   },
+   "medios_regionales": {
+    "Arica y Parinacota": 2,
+    "Biobío": 4,
+    "Valparaíso": 3
+   },
+   "titulares": [
+    {
+     "titulo": "🔴 El exministro de Vivienda, Iván Poduje, salió al paso de la investigación que lleva adelante la Fiscalía de Valparaíso, en la que figura como imputado por presuntas irregularidades en la reconstrucción de El Olivar, se",
+     "enlace": "https://www.instagram.com/p/DhFmH1OG1Xn/",
+     "fuente": "Turno",
+     "nicho": "medios",
+     "fecha": "2026-12-18",
+     "canal": "instagram",
+     "interacciones": 21
+    },
+    {
+     "titulo": "Allanan oficinas del Serviu, Minvu y Seremi de Vivienda en Valparaíso por investigación contra exministro Iván Poduje",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYVdabzNkOExBNXVXZnhtaHJQU0JIY3M2b2F6ZXdsbk9xZ01wQzg2MFpoQWFjWm43VW1Ub1o4akZ0b0xhY0FFYW1GenVhR0FHZWhLNl85UE5kZ00wOHlNR1R4SUV1Q2NIeVJpUDJFYWhWQ1ZWNUpHWmRzOXVzRElJSFgydXZWdElpc0NDRlpwcTB1QmpDOXVOMnJoYlBjM2RVNGhpbGJfZXQ1c1dISWl1UDA2LXpzS1VyQmR5a2dLd2xXZkNIZG5GMXlMMnFBby1EUGk0NnZENzNpb2REN2Y3UkhGU1I?oc=5",
+     "fuente": "G5noticias",
+     "nicho": "regiones",
+     "fecha": "2026-12-16",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Iván Poduje, imputado por fraude al Fisco: PDI allana Minvu, Serviu y Seremi de Valparaíso por caso El Olivar",
+     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHlPeE9POTBFbWdtMy10cnQzQnRNV1dZVFROSWZETmZlYzdwalFkYndyd0FrSzFlNFI2al91VW1aaFhMakJ4cFZ4Q05ZanV3R05SblZsZjI0QnZJOVAyd2M2WDNiWmRPRlVvNUJHOFBDVElRMTNZY1FOdkIxem9MVWRWVTUyZnY0NkJHdG5MQkl1M29POE9LY2NCWDEySDdRLXN1WVVnamlJSUV3LTZrZ2MxcndEcjBoWnMwSUg4a0FtZEdxaG42X0Fn?oc=5",
+     "fuente": "El Desconcierto",
+     "nicho": "izquierda",
+     "fecha": "2026-12-16",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "#Actualidad | La diligencia se realizó en Osorno, en paralelo a los allanamientos de dependencias del Minvu, el Serviu y la Seremi de Vivienda de Valparaíso. El exsecretario de Estado permanece en calidad de imputado, au",
+     "enlace": "https://www.instagram.com/p/DhCFZEllD51/",
+     "fuente": "Pauta",
+     "nicho": "finanzas",
+     "fecha": "2026-12-17",
+     "canal": "instagram",
+     "interacciones": 311
+    },
+    {
+     "titulo": "PDI incauta celular del exministro Iván Poduje en investigación por eventual fraude al Fisco y otros delitos",
+     "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUFYtdzhzeVVTRmFOOU05bW0xemhNOXN6bC1jTzNQZ2RhNDltY1kzLXhwRlVrTzU1THc1bnRmeVU5c1VYdTdNbmQzNDI3Tno1WmtsVnQyVmhDOHNRTm16R19fV2w4SmdNZXJRcE9iNFBKakJXemdZRjZkY3pTUVJVaTVERGdEVjF2NF9LZkN5T3pRNEQtYnZpa2d3dVFJQnFWcVhXZUJLeUtNczl6cUxyZ3JTMUl4a2otWDU2TVZrLTFNYnM4SmN3QXlCN05DV1BiTDQtN2NFOFhyUlgzdUZZWHE0N2JWV05UN09VUlNDNHhmck5adzBCZkprUEo?oc=5",
+     "fuente": "Radio Agricultura",
+     "nicho": "derecha",
+     "fecha": "2026-12-16",
+     "canal": "web",
+     "interacciones": null
+    }
+   ],
+   "bloque": "otros",
+   "tema": "probidad_justicia",
+   "actores": [
+    {
+     "nombre": "Iván Poduje",
+     "tipo": "persona",
+     "menciones": 41
+    },
+    {
+     "nombre": "Ministerio de Vivienda",
+     "tipo": "gobierno",
+     "menciones": 17
+    },
+    {
+     "nombre": "PDI",
+     "tipo": "servicio",
+     "menciones": 16
+    },
+    {
+     "nombre": "Fiscalía",
+     "tipo": "congreso_justicia",
+     "menciones": 6
+    },
+    {
+     "nombre": "Gobierno / La Moneda",
+     "tipo": "gobierno",
+     "menciones": 1
+    }
+   ]
+  },
+  {
    "id": "econ-423ef76aa142",
    "nombre": "Antonio Walker asume presidencia de la CPC",
-   "resumen": "Antonio Walker asume la presidencia de la Confederación de la Producción y del Comercio (CPC), con el empleo como primera prioridad, y José Miguel Stegmeier asume la presidencia de la Sociedad Nacional de Agricultura (SNA) tras ese cambio. Los medios de derecha lo presentan como un llamado a retomar la política de acuerdos; la prensa de izquierda lo cubre con un tono más crítico y, en un caso, con la mención de cargos de la SMA contra Anglo American en el mismo bloque informativo.",
+   "resumen": "Antonio Walker asumió la presidencia de la Confederación de la Producción y del Comercio (CPC), con el empleo como primera prioridad, y José Miguel Stegmeier asumió la presidencia de la Sociedad Nacional de Agricultura (SNA) tras esa elección.",
    "busqueda": "Antonio Walker",
    "marco": "responsabilidad",
    "clasificado_por": "ia",
@@ -1994,9 +3112,9 @@
     "Coquimbo": 0,
     "Magallanes": 0,
     "Tarapacá": 0,
-    "Valparaíso": 43,
+    "Valparaíso": 46,
     "Los Ríos": 0,
-    "Biobío": 56,
+    "Biobío": 60,
     "O'Higgins": 0,
     "Maule": 0,
     "Los Lagos": 0,
@@ -2010,13 +3128,13 @@
    },
    "titulares": [
     {
-     "titulo": "Antonio Walker asume la presidencia de la CPC con el empleo como primera urgencia y un llamado a retomar la política de los acuerdos",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR2poRTBhZGlrQ3JVOXhPZE5CYnNZMjR6V0pmY0ZmNlp1Z2doRnRWZ2RpNG5fRDYzcjJsdUhkdTk3azBabE9ablJCRWVfRlZuZVM0ODJvUXVTel95YmsyeTdkVHZPU1d1TW1aRWhPSEtsY01icGUwd3gxdUdWUVk2N2pqeTJRWExkS2tTYjJaN0hCUWZZcmtONjF1c2lCaExzVTRpaFFiMzNwZ0NHS01KTktVdEV5V1BVUXFxODR1VzV1ZUtZUkE?oc=5",
+     "titulo": "👉Antonio Walker asumió este jueves la presidencia de la Confederación de la Producción y del Comercio (CPC), con el empleo como una de las principales prioridades de su gestión. El expresidente de la Sociedad Nacional de",
+     "enlace": "https://www.instagram.com/reel/DhEE8AvT5M2/",
      "fuente": "Diario Financiero",
      "nicho": "finanzas",
      "fecha": "2026-12-17",
-     "canal": "web",
-     "interacciones": null
+     "canal": "instagram",
+     "interacciones": 30
     },
     {
      "titulo": "José Miguel Stegmeier asume la presidencia de la SNA tras elección de Antonio Walker como presidente de la CPC",
@@ -2028,11 +3146,11 @@
      "interacciones": null
     },
     {
-     "titulo": "José Miguel Stegmeier asume la presidencia de la Sociedad Nacional de Agricultura",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2NtV2NmNUEwZ1BDUE05Nkx3bDI2Rm1mZ0VEUmFsdC15dEtWc1prZjNXcVBlLW9ObUllWjRtVi1NcjBKMzJfYjAtTURLbHlxZ2lJbDlJTi03NktFM0I3bEZjTE5YbGlhZ0ktQm9hNm9WdWNuSFFYcjRUVEIzdFo0cUxtbHp2Tm42RmtlVkdMRzBJeGZlaGxBeTVUcGZGU3FybGh4Q1FydVZKQQ?oc=5",
-     "fuente": "Redagrícola",
+     "titulo": "José Miguel Stegmeier asumió la presidencia de la SNA tras elección de Antonio Walker como presidente de la CPC",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYTdmMVpPZEctemlGOHVDOFBSVklwRjk3bVdPc0tXWnpSbi1RaGZ0c2tjOTlNTWlLY2hVdV9EU1EtSWZxdC1PUDV1b1ZtLWpfUW1wMzlPNDlpVVVneFQtX1VOa3RRMFJ6MHJ6WnMtTlg2OXhMSGhnNjlrcm0wUXJUaUdqNURLXzk1bGFTQVdsOFJYMmFUbG5DcldxcXplMnB5YXZwTXVCM3lXVVE?oc=5",
+     "fuente": "Diario Concepción",
      "nicho": "regiones",
-     "fecha": "2026-12-18",
+     "fecha": "2026-12-17",
      "canal": "web",
      "interacciones": null
     },
@@ -2046,13 +3164,13 @@
      "interacciones": 48
     },
     {
-     "titulo": "Antonio Walker asume como presidente de la CPC - El Líbero",
-     "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRkZVbnZWLW1VX1gzUVEzLVNUaDJocm5lTzFONkpkQU9ySVRqRHhCcDBxVVQ3T05yQ05MUGgwVEtHRTVPd1BZMFRGVTk3bFJaRnJleFUxd1BMRG5oM1pJMHYtR3NTelVzLWJaaFpFLUxvenZNM1hLUmswNEJ5Q1NBdUhvd3dkY3poUV9pSjJTUTJhaWVBQ3hvYm1ac0pqa2tWSGstQVZXMHJ4X0VkT2lTNWRKR0JjQmotbW03WVAzUWM1cmxMUzlYWWJMVmxOWlNEZy1tMm0wMDUySDNENlNyZzZ5MFdOOWtER0NZbXZnTjVrWjl2S1d2RkNib01xNFot?oc=5",
-     "fuente": "El Líbero",
-     "nicho": "derecha",
-     "fecha": "2026-12-18",
-     "canal": "web",
-     "interacciones": null
+     "titulo": "El nuevo presidente de la Confederación de la Producción y del Comercio (CPC) asumió el jueves por un período de dos años, en un recambió que coincidió con otro ajuste ministerial del gobierno.",
+     "enlace": "https://www.instagram.com/p/DhLfyrwlEOj/",
+     "fuente": "Mujer (La Tercera)",
+     "nicho": "hogar",
+     "fecha": "2026-12-20",
+     "canal": "instagram",
+     "interacciones": 10
     }
    ],
    "bloque": "otros",
@@ -2079,607 +3197,6 @@
      "menciones": 1
     }
    ]
-  },
-  {
-   "id": "inte-c0f9326472f2",
-   "nombre": "Veto de Trump a archivos Epstein",
-   "resumen": "Trump vetó una ley que obligaba a publicar más archivos del caso Jeffrey Epstein, y la Cámara de Representantes anuló el veto por amplia mayoría. Melania Trump negó que los archivos la involucren en información comprometedora.",
-   "busqueda": "Epstein",
-   "marco": "conflicto",
-   "clasificado_por": "ia",
-   "palabras": [
-    "epstein",
-    "archivos",
-    "trump",
-    "veto",
-    "ley",
-    "archivos epstein"
-   ],
-   "nichos": [
-    "finanzas",
-    "izquierda",
-    "regiones"
-   ],
-   "n_nichos": 3,
-   "nichos_mencion": [
-    "derecha",
-    "finanzas",
-    "izquierda",
-    "medios",
-    "regiones"
-   ],
-   "nichos_previos": null,
-   "busquedas": 1.5,
-   "busquedas_previas": 0.74,
-   "busquedas_nuevo": false,
-   "busquedas_alza": 2.4,
-   "sin_volumen": false,
-   "busquedas_viejas": false,
-   "intensidad": 34,
-   "intensidad_previa": 3,
-   "interacciones": 3757,
-   "interacciones_previas": 967,
-   "vistas": 0,
-   "canales": {
-    "instagram": 7,
-    "web": 27
-   },
-   "cuentas": [
-    {
-     "fuente": "Meganoticias",
-     "nicho": "medios",
-     "interacciones": 2362,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/p/DhDxZt2jTFu/"
-    },
-    {
-     "fuente": "Bloomberg Línea",
-     "nicho": "finanzas",
-     "interacciones": 1110,
-     "posts": 3,
-     "enlace": "https://www.instagram.com/p/DhD_LKxDPKy/"
-    },
-    {
-     "fuente": "Turno",
-     "nicho": "medios",
-     "interacciones": 249,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/p/DhDITvmReUM/"
-    },
-    {
-     "fuente": "Pauta",
-     "nicho": "finanzas",
-     "interacciones": 36,
-     "posts": 2,
-     "enlace": "https://www.instagram.com/p/DhDM0SJjult/"
-    }
-   ],
-   "fuentes": 18,
-   "lista_fuentes": [
-    "24 Horas",
-    "ADN Radio",
-    "Bloomberg Línea",
-    "Canal 9 Biobío Televisión",
-    "Diario Financiero",
-    "El Ciudadano",
-    "El Desconcierto",
-    "El Dínamo",
-    "El Morrocotudo",
-    "Meganoticias",
-    "Pauta",
-    "Radio Agricultura",
-    "Radio Bío-Bío",
-    "Radio Cooperativa Regiones",
-    "Radio El Conquistador",
-    "Radio Universidad de Chile",
-    "TVN",
-    "Turno"
-   ],
-   "confianza": "Media",
-   "grupos": [
-    "identitario",
-    "politico",
-    "vida_cotidiana"
-   ],
-   "nichos_con_voces": [],
-   "cuadrante": "busca",
-   "cuadrante_previo": null,
-   "entrada": "finanzas",
-   "recorrido": [
-    {
-     "nicho": "finanzas",
-     "fecha": "2026-12-17"
-    },
-    {
-     "nicho": "izquierda",
-     "fecha": "2026-12-17"
-    },
-    {
-     "nicho": "regiones",
-     "fecha": "2026-12-17"
-    }
-   ],
-   "nueva": false,
-   "tendencia": null,
-   "regiones": {
-    "Atacama": 69,
-    "La Araucanía": 96,
-    "Metropolitana": 88,
-    "Antofagasta": 82,
-    "Arica y Parinacota": 0,
-    "Coquimbo": 85,
-    "Magallanes": 73,
-    "Tarapacá": 100,
-    "Valparaíso": 92,
-    "Los Ríos": 73,
-    "Biobío": 85,
-    "O'Higgins": 67,
-    "Maule": 80,
-    "Los Lagos": 98,
-    "Aysén": 82
-   },
-   "medios_regionales": {
-    "Biobío": 2,
-    "Arica y Parinacota": 1
-   },
-   "titulares": [
-    {
-     "titulo": "Cámara de Representantes de EEUU revoca por amplia mayoría el veto de Trump a la divulgación de más archivos de Epstein",
-     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWnA4UmkzZFdiYkk1TmVoM0hYVGV3dVVPcTBPb1hoMDcwVkc5ZEJ3YTA1M3VHNnpCVXJqdk94NzhrNndSa3J5U3E2WmFKNnNMUEdNUU53Mm5FSG1FcFBpR1FkV3F5NDhuNkR4WXpvR3ZWY0YwNjA2Q2NpcVNaUXhnY25zRkdPMmN2anRRQU03TlBOUDdwVklublJTall0cm13bjBZZDBDbnNUeGlN?oc=5",
-     "fuente": "Diario Financiero",
-     "nicho": "finanzas",
-     "fecha": "2026-12-17",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Melania Trump negó tener vínculos comprometedores en los archivos de Jeffrey Epstein",
-     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdVpZdkhYempiOThQaHZCVVRIWU4xQWVkbDkxSVRlMXJxTzNDN3BoRVFOdmphNjBMbjhoMENsV20waVBtSzNSUWFFcDRmMkpNWUVfWW91YlZoV2c0Q1lUYWFRb21jQkpza1o4NVVYTXR6UkpUNFlOdEFCdlYtYUtPR1VpeDllWExvX1dSbTNSYUlwWXRRemVNWFhOQjN2NFFBVk9FZWg1cXh6NXRDYUM5cG1PeWZIOFBSc2RsZ1BQZXVuVGI1aWN2MDZSeHFtd1E0U0dxeklCVDdBdlE1djhuMWxSTXcxUUHSAYwBQVVfeXFMT1dxanpHMnZsb0VwNklseFlvRjA4M21QOXNIRjNqQW9JNkZwRHBQYVRYUTdFRFRNYTg3RDhsU29lU1g2QVFrNEJpUWJwUnA5dDg1TV95UXJsSExqalh1aHBRN3dwR3dRRUlROVI1QTdLSjZSTkpZZlR0dDJfTGhQQTg1bTZFQ1NSXzZuTzg?oc=5",
-     "fuente": "Radio Cooperativa Regiones",
-     "nicho": "regiones",
-     "fecha": "2026-12-20",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Cámara de Representantes desafía a Trump y anula su veto a proyecto de ley para divulgar más archivos de Epstein: los documentos que faltan",
-     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa3pSbVlFeUREYlB1TGJNeHdzdlZ1SEVOZ2JVcC10ZFlfV19GQUZaTm5Lc281ZHlhal9xWHBRSkNLblpNOUZncEpBWFRQN19jUmVuaW9YQXZ3SXlaVGF1ZDA4ZDNiOHJrNjZCcjFCR2dNRmFDbW5ib3R0VkZELS1WbWZ5TWxuZEM2UzFkQV85MWRRXzJKTXR3WWJxOVRaXzRpaC1GenQwUFVNdXNXMC16RkxQSHF5MnBTMHc?oc=5",
-     "fuente": "Radio El Conquistador",
-     "nicho": "medios",
-     "fecha": "2026-12-17",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Congreso de EEUU anuló veto de Trump a Ley de Transparencia de los Archivos Epstein II",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN21KYXBwdy1iV2tnUUxWRjh1NHpabFI5bXk3aVhEeXZNSnZZVTRaTVBQRlB6RWpkaHJab3gtb01Xblo4REJSc05ORFI3a3d1RWFlQUFudk5XdDkxbngzX1hXYlVNY0xYeDRUNXZ0ay0yMllyek4xWl83ajJrTDRuV3NWR1VfZmZJU2FTVGluU0M4dFFiN09DVXl2YnV3eldXdkNWWktVME5JUmM3Snp6MXg1a2xlNTY5Zy0tZTdRVnoxQ1MybXc?oc=5",
-     "fuente": "El Ciudadano",
-     "nicho": "izquierda",
-     "fecha": "2026-12-17",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Donald Trump bloquea publicación de nuevos archivos de Jeffrey Epstein: Ley ya había sido aprobada",
-     "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZTktX1NvNExfb2twYVh0VVRESVU4WEFENUFlUkJ5MXBLYmc1Y21rOVoyR1JuSDdpZVFRdjFjdGc3bnBnOWxZbHdyNkFCQmtfYmxselMtSXhETlAxcWtQeTVXUzZKVlBmTmpwUm55OUJrdmV0aHRXT2xiS3o2YTZMd0paNjU1MkF3blpuYVhRYUY5S2M5aDBNRUlTNVBTSktQeURrem43T2wwWjdmdFU1X2N2Uk02TjlqVDFVY3dNVUc5SlZ3dHU1dFpzUWdRSlozWmtFY1VKSkQ3UGpsUDlTT0ZxbUNmTlVocF9YQkhLY0sxLUMt?oc=5",
-     "fuente": "Radio Agricultura",
-     "nicho": "derecha",
-     "fecha": "2026-12-17",
-     "canal": "web",
-     "interacciones": null
-    }
-   ],
-   "bloque": "otros",
-   "tema": "internacional",
-   "actores": [
-    {
-     "nombre": "Demócratas",
-     "tipo": "partido",
-     "menciones": 2
-    },
-    {
-     "nombre": "Congreso",
-     "tipo": "congreso_justicia",
-     "menciones": 2
-    },
-    {
-     "nombre": "Gobierno / La Moneda",
-     "tipo": "gobierno",
-     "menciones": 2
-    },
-    {
-     "nombre": "Partido Republicano",
-     "tipo": "partido",
-     "menciones": 1
-    }
-   ]
-  },
-  {
-   "id": "econ-7dc37b4d5436",
-   "nombre": "Proyecciones del IPoM de diciembre",
-   "resumen": "El Banco Central proyectó en su IPoM de diciembre una contracción de 0,5% del PIB en 2026, inflación cercana al 5% y una desaceleración del crecimiento para 2027, con la meta de inflación del 3% postergada hasta 2028.",
-   "busqueda": "IPoM Banco Central",
-   "marco": "economia",
-   "clasificado_por": "ia",
-   "palabras": [
-    "banco central",
-    "central",
-    "banco",
-    "2026",
-    "inflacion",
-    "proyecta"
-   ],
-   "nichos": [
-    "finanzas",
-    "izquierda",
-    "regiones"
-   ],
-   "n_nichos": 3,
-   "nichos_mencion": [
-    "derecha",
-    "finanzas",
-    "hogar",
-    "izquierda",
-    "medios",
-    "regiones"
-   ],
-   "nichos_previos": null,
-   "busquedas": 0.16,
-   "busquedas_previas": null,
-   "busquedas_nuevo": true,
-   "busquedas_alza": null,
-   "sin_volumen": false,
-   "busquedas_viejas": false,
-   "intensidad": 31,
-   "intensidad_previa": 17,
-   "interacciones": 3213,
-   "interacciones_previas": 418,
-   "vistas": 0,
-   "canales": {
-    "web": 19,
-    "instagram": 12
-   },
-   "cuentas": [
-    {
-     "fuente": "Diario Financiero",
-     "nicho": "finanzas",
-     "interacciones": 1339,
-     "posts": 2,
-     "enlace": "https://www.instagram.com/reel/DhBswtSIDnR/"
-    },
-    {
-     "fuente": "Fundación Sol",
-     "nicho": "izquierda",
-     "interacciones": 747,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/reel/DhByYDmtCaO/"
-    },
-    {
-     "fuente": "Economía en tres minutos (Felipe Salce)",
-     "nicho": "finanzas",
-     "interacciones": 483,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/p/DhAm5JbiHtU/"
-    },
-    {
-     "fuente": "El Desconcierto",
-     "nicho": "izquierda",
-     "interacciones": 326,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/p/DhBADcUCACT/"
-    }
-   ],
-   "fuentes": 23,
-   "lista_fuentes": [
-    "24 Horas",
-    "ADN Radio",
-    "Chocale",
-    "Conadecus (consumidores)",
-    "Diario Financiero",
-    "Economía en tres minutos (Felipe Salce)",
-    "El Ciudadano",
-    "El Desconcierto",
-    "El Dínamo",
-    "El Mercurio Inversiones",
-    "El Morrocotudo",
-    "El Mostrador Mercados",
-    "Fundación Sol",
-    "Meganoticias",
-    "Pauta",
-    "Publimetro",
-    "Pulso (La Tercera)",
-    "Radio Agricultura",
-    "Radio Bío-Bío",
-    "Radio Cooperativa Regiones",
-    "Radio El Conquistador",
-    "Radio Nuevo Mundo",
-    "Radio Sago Osorno"
-   ],
-   "confianza": "Media",
-   "grupos": [
-    "identitario",
-    "politico",
-    "vida_cotidiana"
-   ],
-   "nichos_con_voces": [
-    "finanzas",
-    "izquierda"
-   ],
-   "cuadrante": "burbuja",
-   "cuadrante_previo": null,
-   "entrada": "izquierda",
-   "recorrido": [
-    {
-     "nicho": "finanzas",
-     "fecha": "2026-12-16"
-    },
-    {
-     "nicho": "izquierda",
-     "fecha": "2026-12-16"
-    },
-    {
-     "nicho": "regiones",
-     "fecha": "2026-12-16"
-    }
-   ],
-   "nueva": false,
-   "tendencia": null,
-   "regiones": {
-    "Atacama": 0,
-    "La Araucanía": 0,
-    "Metropolitana": 100,
-    "Antofagasta": 0,
-    "Arica y Parinacota": 0,
-    "Coquimbo": 0,
-    "Magallanes": 0,
-    "Tarapacá": 0,
-    "Valparaíso": 67,
-    "Los Ríos": 0,
-    "Biobío": 0,
-    "O'Higgins": 0,
-    "Maule": 0,
-    "Los Lagos": 0,
-    "Aysén": 0
-   },
-   "medios_regionales": {
-    "Arica y Parinacota": 1,
-    "Los Lagos": 1
-   },
-   "titulares": [
-    {
-     "titulo": "El Banco Central proyectó una contracción de 0,5% del PIB para 2026, en su último Informe de Política Monetaria (IPoM). La estimación contrasta con el crecimiento de entre 0,25% y 0,75% que anticipaba en septiembre y res",
-     "enlace": "https://www.instagram.com/p/DhAzVa9BEbN/",
-     "fuente": "El Dínamo",
-     "nicho": "medios",
-     "fecha": "2026-12-16",
-     "canal": "instagram",
-     "interacciones": 12
-    },
-    {
-     "titulo": "📉 El Banco Central proyecta que Chile cierra 2026 en recesión (PIB -0,5%) y recorta su estimación de crecimiento para 2027 a 1,75%-2,75%. Además, la inflación cerraría el año en 5% y la vuelta a la meta de 3% se posterga",
-     "enlace": "https://www.instagram.com/reel/DhBswtSIDnR/",
-     "fuente": "Diario Financiero",
-     "nicho": "finanzas",
-     "fecha": "2026-12-16",
-     "canal": "instagram",
-     "interacciones": 924
-    },
-    {
-     "titulo": "Banco Central proyecta contracción económica de 0,5% para 2026 e inflación cercana al 5%",
-     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUXo4b1JmXzNSUHVYM2V2YktlV3Y5LVN6Zk1VNWdMeEoyUG1UbHZRaWM4OWx5UXB1M0VmdjZZQkxPUW5jTm9MMjhERkM3TjluNkYwUmZDZ0NSSE1zZnhtUi1ZalFnbG9HYmt5dUFqcWVIWTdSTXBLWGxkSGhpb2ZSSXREUG5JSzVmZHoybEY5a1ZQNGRxOFhoOExqSFFCdUFKbGRZZXRMWmxjNWVNNTJMUQ?oc=5",
-     "fuente": "Conadecus (consumidores)",
-     "nicho": "hogar",
-     "fecha": "2026-12-16",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Más caro vivir con Kast: Banco Central proyecta inflación cercana al 5% y posterga hasta mediados de 2028 el retorno a la meta del 3%",
-     "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRUdOcnpvMzUxWWxuLWJDaWVpaUd6ZzFSaFFybDB0bmxjSnktTDJZdVlMbm53MS1oN1ozTVJNeXhvMEU1N0JkODVWZ3Jod0dpODN3MThtMWRyNzRZM3JTNWx0LVM1ZEMwa1JsYmtCUnUtLU9WQ0FKTEhDM2xpU0NxMDY3RDRhUEF2MGN6eHVhQWs3Q0pTODluV0tJektwcFV2Q2dPVk8yWFk4NkpYM1N3VlJqRVhOaVlPTm1VTk9ES2lQa21lUE9OSmlHMFE1TFdTUTZMQmFxM2g3dURpdUVFTjRlR3RxUEhwSmhNaC03U2RCczlVVS0xN195TG4xNHBqOWRMbg?oc=5",
-     "fuente": "El Ciudadano",
-     "nicho": "izquierda",
-     "fecha": "2026-12-16",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Banco Central prevé caída de 0,5% en el PIB de 2026 y posterga retorno de la inflación al 3% hasta 2028",
-     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM1V2aWF0NFJIUTQtaF9kQVJjMlVpUUo4bnA3MlREaFdydnFLSDE4SW5aT1JKblpjeTNuQ0JQVm1aR0FjdGphWU42a015UTJZRGlQQ1lzQ0EzbVVUUUlVcU52dDhTVVJId0ZjS3E1eGJ1WngwR0xwcUhVMEJNSDRmTWJDOHhYTWcyYzVVY2oxNTF4RGRVYkl5QjBJVTduWHdlMlM5Qmo1czVDWlZ6TXFSdzRfV1V5dWtYa0xlVk5BTnRuc2Zt?oc=5",
-     "fuente": "Radio Sago Osorno",
-     "nicho": "regiones",
-     "fecha": "2026-12-16",
-     "canal": "web",
-     "interacciones": null
-    }
-   ],
-   "bloque": "otros",
-   "tema": "economia",
-   "actores": [
-    {
-     "nombre": "Banco Central",
-     "tipo": "servicio",
-     "menciones": 29
-    },
-    {
-     "nombre": "José Antonio Kast",
-     "tipo": "persona",
-     "menciones": 1
-    }
-   ]
-  },
-  {
-   "id": "segu-baef6f3b5953",
-   "nombre": "Detención de Angélica Sepúlveda en calabozo",
-   "resumen": "Angélica Sepúlveda fue detenida por Carabineros tras una riña con una mujer venezolana que llamó a la policía, y pasó una noche en un calabozo, según su propio relato.",
-   "busqueda": "Angélica Sepúlveda",
-   "marco": "seguridad",
-   "clasificado_por": "ia",
-   "palabras": [
-    "angelica",
-    "angelica sepulveda",
-    "sepulveda",
-    "calabozo",
-    "detenida",
-    "sepulveda detenida"
-   ],
-   "nichos": [
-    "farandula",
-    "regiones"
-   ],
-   "n_nichos": 2,
-   "nichos_mencion": [
-    "derecha",
-    "farandula",
-    "futbol",
-    "medios",
-    "regiones"
-   ],
-   "nichos_previos": null,
-   "busquedas": null,
-   "busquedas_previas": null,
-   "busquedas_nuevo": false,
-   "busquedas_alza": null,
-   "sin_volumen": true,
-   "busquedas_viejas": false,
-   "intensidad": 28,
-   "intensidad_previa": 0,
-   "interacciones": 1758,
-   "interacciones_previas": 0,
-   "vistas": 0,
-   "canales": {
-    "web": 27,
-    "instagram": 1
-   },
-   "cuentas": [
-    {
-     "fuente": "La Cuarta",
-     "nicho": "medios",
-     "interacciones": 1758,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/p/DhDtvFJkoVL/"
-    }
-   ],
-   "fuentes": 19,
-   "lista_fuentes": [
-    "24 Horas",
-    "Canal 13",
-    "Chilevisión",
-    "El Morrocotudo",
-    "En Cancha",
-    "La Cuarta",
-    "Meganoticias",
-    "Página 7",
-    "Radio Activa",
-    "Radio Agricultura",
-    "Radio Bío-Bío",
-    "Radio Cooperativa Regiones",
-    "Radio Corazón",
-    "Radio FM Dos",
-    "Radio Pudahuel",
-    "Sabes.cl",
-    "Soy Valparaíso",
-    "TV+",
-    "TVN"
-   ],
-   "confianza": "Media",
-   "grupos": [
-    "identitario",
-    "masivo"
-   ],
-   "nichos_con_voces": [],
-   "cuadrante": "burbuja",
-   "cuadrante_previo": null,
-   "entrada": "medios",
-   "recorrido": [
-    {
-     "nicho": "farandula",
-     "fecha": "2026-12-16"
-    },
-    {
-     "nicho": "regiones",
-     "fecha": "2026-12-17"
-    }
-   ],
-   "nueva": false,
-   "tendencia": null,
-   "regiones": {
-    "Atacama": 0,
-    "La Araucanía": 0,
-    "Metropolitana": 10,
-    "Antofagasta": 0,
-    "Arica y Parinacota": 0,
-    "Coquimbo": 0,
-    "Magallanes": 0,
-    "Tarapacá": 0,
-    "Valparaíso": 0,
-    "Los Ríos": 0,
-    "Biobío": 100,
-    "O'Higgins": 0,
-    "Maule": 0,
-    "Los Lagos": 0,
-    "Aysén": 0
-   },
-   "medios_regionales": {
-    "Arica y Parinacota": 1,
-    "Valparaíso": 1,
-    "Biobío": 1
-   },
-   "titulares": [
-    {
-     "titulo": "Angélica Sepúlveda vivió una dura experiencia tras ser detenida por Carabineros: Así relató su paso por un calabozo",
-     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQU1wS0NSNkZBdE1EUHRhVjE2ZFpIa2dpZVN3ZGdENlVEdGoxQTdNTG1JVHdET1lGOC14aVJqcUJJdWpfd1JONm1DeEJINGw3anowZ3czRjd4VTV1ZklvM0MzUm1qLXQycC1ZNnhwam4yOUk1OVgzMXRvSFBMdF9JaG1uUlZHcWhoVDBlckZwanByS1dsTXNLaVpNOWRXekUxc0MxUWttTTd2d3JRVU8xQTJDRGZzRk5n0gG-AUFVX3lxTE1XOG0wR3loanZZRFhBZUtPVk1RX3lLV29KUnBtejh3d3B3ZFNoN1NYSEJGalJlTWg3MHdsT24zU2JFdkxZSnNFb19vOExXS2lIQzlOYXdfazRmVkdfNVJuczNDdUU2d0N2ZGF6Z1NLLVliUW5UckNGcGhLaWc2RlZsWUExeEdsc2VPLVVBZVU2bEVyTVBHSmNtU0M2OFlpNzQ3MlhqRi1wNThfQkswaW4yWTdrNzdQRmFMdU9UQ0E?oc=5",
-     "fuente": "Meganoticias",
-     "nicho": "medios",
-     "fecha": "2026-12-19",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "La verdad tras la detención de Angélica Sepúlveda: una mujer llamó a Carabineros para acusarla",
-     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSTFpd3k2TGplbkFMZ1YwWlZBNVRDSzJzbVRpUXNlWW5rZU5KbGg2ejNqRDRjZUR3UzVrZTBJVTBUdk5yNW80ekg5S3J3QkZ0b0Rxd1hjUnlCN18yWE01WEdPci04YzE0MnpTSFZLLUhEVjlHTUo1dTVpNWtsT3c2Y1pDUEwxdEFQcmpmMy12X3g1U3pHTHFGYXAxeFMyYVQ0cXVndFlKdDFPSHNTb1JRaF90d2pYOXc?oc=5",
-     "fuente": "Canal 13",
-     "nicho": "farandula",
-     "fecha": "2026-12-18",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Angélica Sepúlveda fue detenida por Carabineros y pasó por calabozo: “No se lo deseo a nadie”",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcXZWNERWcnRVRzFpa3pfT1hncUhxbTVvaUdEcm9aT3A3OWZnTjlwekVkSExMdnVrR2lYR0ZVc1RUTFNmVXRsc3NldjM5b0dQLU9fMDRJZkRfeFhjMWgtREdKXzFtMGpsdUVLVlpscUJqeGd4aFFGYlZ6UEgweEwtLTdlaVFFX2NwQk95TFpoMzZzNmRvTnRxMGR6dmZiREt3WTdxd1p2VnpONkE?oc=5",
-     "fuente": "Soy Valparaíso",
-     "nicho": "regiones",
-     "fecha": "2026-12-17",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Angélica Sepúlveda revela que fue detenida por Carabineros y terminó en calabozo: “En shock”",
-     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaU5HOXgzYmstTVdkektVUUdLLVR4cmVCS3gydmtxajhYOTdidjZuY3dsZjVaZUJ2SWlEaG5zNzZyR3RoaFVWTXhqeDJrUTEwbkZVTGo0T01ROGpmT0JtdEpyWUN5NlVIdlFQZUZyRjRyTGlibjlUaXBZR2JpeVdVVXAzeXJHbDZCVUpLeGlNS1k1cWRvYmtqMFFtYTltUURCUGhsUDRR?oc=5",
-     "fuente": "Radio Agricultura",
-     "nicho": "derecha",
-     "fecha": "2026-12-17",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Impacto: revelan crudos detalles de la detención de Angélica Sepúlveda y la postura de su abogado",
-     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORURXUUlMeUNNZlpia1pSZmotM0cwYUN2NFlhSjlOdnROU0xTaGxiMjJJSFh4Y0dqRUV0MG93Wk9tMFJFallsa08wN2R5djRXTXF1TlZIYjBlenN4MmtUZy1vblZSYXNucU9rekt2RmRJbnFnSXFfN0hLUmloNWllUjk2Um1MMlphdU5PRmw0aWliQnBrSEUtc0V1RTJTRVkwY21YaGtUQ2w0RFoxcjU3RGo3QWdJVjJxSlJicERxZw?oc=5",
-     "fuente": "En Cancha",
-     "nicho": "futbol",
-     "fecha": "2026-12-18",
-     "canal": "web",
-     "interacciones": null
-    }
-   ],
-   "bloque": "otros",
-   "tema": "seguridad",
-   "actores": [
-    {
-     "nombre": "Carabineros",
-     "tipo": "servicio",
-     "menciones": 15
-    }
-   ]
   }
  ],
  "temas_fijos": [
@@ -2688,7 +3205,7 @@
    "nombre": "Agua y sequía",
    "busqueda": "sequía",
    "indice": 1,
-   "anterior": 1,
+   "anterior": 0,
    "semanas_busqueda": [
     0,
     0,
@@ -2696,7 +3213,7 @@
     0,
     0,
     0,
-    1,
+    0,
     1
    ],
    "semanas_titulares": [
@@ -2707,21 +3224,21 @@
     0,
     30,
     55,
-    141
+    143
    ],
    "nichos": [
     "farandula",
     "finanzas",
     "regiones"
    ],
-   "titulares": 141,
+   "titulares": 143,
    "regiones": {
     "Atacama": 0,
     "La Araucanía": 0,
-    "Metropolitana": 18,
+    "Metropolitana": 100,
     "Antofagasta": 0,
     "Arica y Parinacota": 0,
-    "Coquimbo": 100,
+    "Coquimbo": 0,
     "Magallanes": 0,
     "Tarapacá": 0,
     "Valparaíso": 0,
@@ -2773,7 +3290,7 @@
     0,
     0,
     0,
-    3,
+    0,
     0,
     0,
     4,
@@ -2787,29 +3304,29 @@
     0,
     129,
     179,
-    240
+    241
    ],
    "nichos": [
     "ambientalismo",
     "farandula",
     "regiones"
    ],
-   "titulares": 240,
+   "titulares": 241,
    "regiones": {
     "Atacama": 0,
-    "La Araucanía": 33,
+    "La Araucanía": 46,
     "Metropolitana": 23,
-    "Antofagasta": 46,
+    "Antofagasta": 24,
     "Arica y Parinacota": 0,
-    "Coquimbo": 25,
+    "Coquimbo": 34,
     "Magallanes": 0,
     "Tarapacá": 0,
     "Valparaíso": 100,
     "Los Ríos": 0,
-    "Biobío": 50,
-    "O'Higgins": 23,
-    "Maule": 28,
-    "Los Lagos": 33,
+    "Biobío": 48,
+    "O'Higgins": 22,
+    "Maule": 32,
+    "Los Lagos": 25,
     "Aysén": 0
    },
    "viejo": false,
@@ -2847,17 +3364,17 @@
    "id": "calor",
    "nombre": "Calor extremo",
    "busqueda": "ola de calor",
-   "indice": 19,
-   "anterior": 3,
+   "indice": 18,
+   "anterior": 2,
    "semanas_busqueda": [
     0,
     0,
-    13,
-    0,
     8,
     0,
-    3,
-    19
+    5,
+    0,
+    2,
+    18
    ],
    "semanas_titulares": [
     0,
@@ -2877,20 +3394,20 @@
    ],
    "titulares": 143,
    "regiones": {
-    "Atacama": 73,
-    "La Araucanía": 18,
+    "Atacama": 97,
+    "La Araucanía": 19,
     "Metropolitana": 24,
-    "Antofagasta": 46,
+    "Antofagasta": 51,
     "Arica y Parinacota": 0,
-    "Coquimbo": 87,
+    "Coquimbo": 83,
     "Magallanes": 0,
     "Tarapacá": 100,
     "Valparaíso": 28,
     "Los Ríos": 0,
     "Biobío": 22,
-    "O'Higgins": 28,
-    "Maule": 25,
-    "Los Lagos": 10,
+    "O'Higgins": 25,
+    "Maule": 17,
+    "Los Lagos": 8,
     "Aysén": 0
    },
    "viejo": false,
@@ -2928,17 +3445,17 @@
    "id": "aire",
    "nombre": "Aire y leña",
    "busqueda": "leña",
-   "indice": 46,
-   "anterior": 48,
+   "indice": 44,
+   "anterior": 45,
    "semanas_busqueda": [
-    50,
-    44,
+    49,
+    36,
+    54,
     56,
-    50,
-    42,
-    50,
-    48,
-    46
+    45,
+    44,
+    45,
+    44
    ],
    "semanas_titulares": [
     0,
@@ -2957,21 +3474,21 @@
    ],
    "titulares": 14,
    "regiones": {
-    "Atacama": 18,
+    "Atacama": 26,
     "La Araucanía": 84,
     "Metropolitana": 13,
-    "Antofagasta": 6,
+    "Antofagasta": 7,
     "Arica y Parinacota": 0,
     "Coquimbo": 16,
-    "Magallanes": 27,
-    "Tarapacá": 0,
-    "Valparaíso": 15,
-    "Los Ríos": 100,
+    "Magallanes": 29,
+    "Tarapacá": 9,
+    "Valparaíso": 13,
+    "Los Ríos": 96,
     "Biobío": 41,
-    "O'Higgins": 17,
-    "Maule": 33,
-    "Los Lagos": 75,
-    "Aysén": 93
+    "O'Higgins": 18,
+    "Maule": 30,
+    "Los Lagos": 78,
+    "Aysén": 100
    },
    "viejo": false,
    "muestra": [
@@ -3044,7 +3561,7 @@
     "Coquimbo": 0,
     "Magallanes": 0,
     "Tarapacá": 0,
-    "Valparaíso": 0,
+    "Valparaíso": 41,
     "Los Ríos": 0,
     "Biobío": 0,
     "O'Higgins": 0,
@@ -3087,17 +3604,17 @@
    "id": "litio",
    "nombre": "Litio y minería",
    "busqueda": "litio",
-   "indice": 46,
-   "anterior": 46,
+   "indice": 47,
+   "anterior": 45,
    "semanas_busqueda": [
-    55,
-    58,
-    61,
-    73,
     57,
-    51,
-    46,
-    46
+    60,
+    60,
+    69,
+    53,
+    54,
+    45,
+    47
    ],
    "semanas_titulares": [
     0,
@@ -3107,7 +3624,7 @@
     0,
     42,
     198,
-    475
+    476
    ],
    "nichos": [
     "ambientalismo",
@@ -3117,22 +3634,22 @@
     "izquierda",
     "regiones"
    ],
-   "titulares": 475,
+   "titulares": 476,
    "regiones": {
-    "Atacama": 73,
-    "La Araucanía": 44,
-    "Metropolitana": 46,
+    "Atacama": 79,
+    "La Araucanía": 40,
+    "Metropolitana": 50,
     "Antofagasta": 100,
     "Arica y Parinacota": 0,
-    "Coquimbo": 46,
-    "Magallanes": 26,
+    "Coquimbo": 44,
+    "Magallanes": 23,
     "Tarapacá": 53,
-    "Valparaíso": 45,
-    "Los Ríos": 44,
-    "Biobío": 43,
-    "O'Higgins": 34,
-    "Maule": 40,
-    "Los Lagos": 41,
+    "Valparaíso": 46,
+    "Los Ríos": 48,
+    "Biobío": 46,
+    "O'Higgins": 38,
+    "Maule": 44,
+    "Los Lagos": 43,
     "Aysén": 0
    },
    "viejo": false,
@@ -3170,7 +3687,7 @@
    "id": "mar",
    "nombre": "Mar y salmonicultura",
    "busqueda": "salmoneras",
-   "indice": 3,
+   "indice": 2,
    "anterior": 2,
    "semanas_busqueda": [
     0,
@@ -3180,7 +3697,7 @@
     0,
     0,
     2,
-    3
+    2
    ],
    "semanas_titulares": [
     0,
@@ -3199,19 +3716,19 @@
    "regiones": {
     "Atacama": 0,
     "La Araucanía": 0,
-    "Metropolitana": 5,
+    "Metropolitana": 7,
     "Antofagasta": 0,
     "Arica y Parinacota": 0,
     "Coquimbo": 0,
-    "Magallanes": 66,
+    "Magallanes": 100,
     "Tarapacá": 0,
-    "Valparaíso": 5,
+    "Valparaíso": 0,
     "Los Ríos": 0,
     "Biobío": 0,
     "O'Higgins": 0,
     "Maule": 0,
-    "Los Lagos": 30,
-    "Aysén": 100
+    "Los Lagos": 52,
+    "Aysén": 0
    },
    "viejo": false,
    "muestra": [
@@ -3251,12 +3768,12 @@
    "indice": 34,
    "anterior": 33,
    "semanas_busqueda": [
+    51,
+    54,
     53,
-    52,
-    53,
-    49,
-    39,
-    40,
+    42,
+    38,
+    37,
     33,
     34
    ],
@@ -3276,21 +3793,21 @@
    ],
    "titulares": 18,
    "regiones": {
-    "Atacama": 0,
-    "La Araucanía": 100,
-    "Metropolitana": 98,
-    "Antofagasta": 48,
+    "Atacama": 56,
+    "La Araucanía": 75,
+    "Metropolitana": 89,
+    "Antofagasta": 43,
     "Arica y Parinacota": 0,
-    "Coquimbo": 77,
-    "Magallanes": 50,
-    "Tarapacá": 37,
-    "Valparaíso": 77,
-    "Los Ríos": 57,
-    "Biobío": 60,
-    "O'Higgins": 67,
-    "Maule": 98,
-    "Los Lagos": 91,
-    "Aysén": 0
+    "Coquimbo": 69,
+    "Magallanes": 73,
+    "Tarapacá": 29,
+    "Valparaíso": 72,
+    "Los Ríos": 63,
+    "Biobío": 59,
+    "O'Higgins": 63,
+    "Maule": 100,
+    "Los Lagos": 73,
+    "Aysén": 98
    },
    "viejo": false,
    "muestra": [
@@ -3331,14 +3848,14 @@
    "grupo": "referencia",
    "fuentes_canasta": 34,
    "fuentes_activas": 27,
-   "fuentes_caidas": 0,
-   "titulares": 253,
+   "fuentes_caidas": 1,
+   "titulares": 255,
    "temas": [
     {
-     "id": "medi-212a1bd63d6e",
-     "nombre": "Contaminación del río Mapocho por Los Bronces",
+     "id": "medi-82d32c07a467",
+     "nombre": "Derrames de Anglo American en Los Bronces",
      "marco": "responsabilidad",
-     "menciones": 12
+     "menciones": 10
     }
    ]
   },
@@ -3349,11 +3866,17 @@
    "fuentes_canasta": 48,
    "fuentes_activas": 36,
    "fuentes_caidas": 1,
-   "titulares": 3701,
+   "titulares": 3710,
    "temas": [
     {
-     "id": "medi-212a1bd63d6e",
-     "nombre": "Contaminación del río Mapocho por Los Bronces",
+     "id": "medi-7e8ecbd9c041",
+     "nombre": "Alertas por altas temperaturas extremas en Chile",
+     "marco": "seguridad",
+     "menciones": 2
+    },
+    {
+     "id": "medi-82d32c07a467",
+     "nombre": "Derrames de Anglo American en Los Bronces",
      "marco": "responsabilidad",
      "menciones": 1
     },
@@ -3364,9 +3887,9 @@
      "menciones": 1
     },
     {
-     "id": "segu-baef6f3b5953",
-     "nombre": "Detención de Angélica Sepúlveda en calabozo",
-     "marco": "seguridad",
+     "id": "econ-8631fcf2dedd",
+     "nombre": "Rechazo del IFE para cesantes",
+     "marco": "conflicto",
      "menciones": 1
     }
    ]
@@ -3378,37 +3901,37 @@
    "fuentes_canasta": 24,
    "fuentes_activas": 22,
    "fuentes_caidas": 0,
-   "titulares": 2782,
+   "titulares": 2806,
    "temas": [
     {
-     "id": "medi-212a1bd63d6e",
-     "nombre": "Contaminación del río Mapocho por Los Bronces",
+     "id": "medi-82d32c07a467",
+     "nombre": "Derrames de Anglo American en Los Bronces",
      "marco": "responsabilidad",
-     "menciones": 84
+     "menciones": 47
     },
     {
      "id": "gobi-1cdac8cd8a08",
      "nombre": "Cuarto cambio de gabinete de Kast",
-     "marco": "responsabilidad",
-     "menciones": 54
+     "marco": "conflicto",
+     "menciones": 39
+    },
+    {
+     "id": "medi-7e8ecbd9c041",
+     "nombre": "Alertas por altas temperaturas extremas en Chile",
+     "marco": "seguridad",
+     "menciones": 19
+    },
+    {
+     "id": "medi-4ed667311884",
+     "nombre": "Tornado en Puerto Montt",
+     "marco": "seguridad",
+     "menciones": 13
     },
     {
      "id": "econ-cc0927e447a0",
      "nombre": "Nuevo bono por hijo anunciado por Kast",
      "marco": "economia",
-     "menciones": 12
-    },
-    {
-     "id": "prob-2f0ec896d9f4",
-     "nombre": "Anulación del juicio caso SQM",
-     "marco": "responsabilidad",
-     "menciones": 11
-    },
-    {
-     "id": "segu-baef6f3b5953",
-     "nombre": "Detención de Angélica Sepúlveda en calabozo",
-     "marco": "seguridad",
-     "menciones": 10
+     "menciones": 13
     }
    ]
   },
@@ -3419,37 +3942,37 @@
    "fuentes_canasta": 16,
    "fuentes_activas": 15,
    "fuentes_caidas": 0,
-   "titulares": 7024,
+   "titulares": 7049,
    "temas": [
     {
-     "id": "medi-212a1bd63d6e",
-     "nombre": "Contaminación del río Mapocho por Los Bronces",
+     "id": "medi-82d32c07a467",
+     "nombre": "Derrames de Anglo American en Los Bronces",
      "marco": "responsabilidad",
-     "menciones": 215
+     "menciones": 161
     },
     {
      "id": "gobi-1cdac8cd8a08",
      "nombre": "Cuarto cambio de gabinete de Kast",
-     "marco": "responsabilidad",
-     "menciones": 122
+     "marco": "conflicto",
+     "menciones": 89
     },
     {
      "id": "econ-cc0927e447a0",
      "nombre": "Nuevo bono por hijo anunciado por Kast",
      "marco": "economia",
-     "menciones": 35
+     "menciones": 36
     },
     {
-     "id": "prob-2f0ec896d9f4",
-     "nombre": "Anulación del juicio caso SQM",
-     "marco": "responsabilidad",
-     "menciones": 27
+     "id": "medi-7e8ecbd9c041",
+     "nombre": "Alertas por altas temperaturas extremas en Chile",
+     "marco": "seguridad",
+     "menciones": 33
     },
     {
-     "id": "trab-7e828bdec126",
-     "nombre": "Debate sobre revisar la Ley de 40 Horas",
-     "marco": "conflicto",
-     "menciones": 18
+     "id": "medi-4ed667311884",
+     "nombre": "Tornado en Puerto Montt",
+     "marco": "seguridad",
+     "menciones": 28
     }
    ]
   },
@@ -3469,20 +3992,20 @@
    "grupo": "vida_cotidiana",
    "fuentes_canasta": 51,
    "fuentes_activas": 44,
-   "fuentes_caidas": 0,
-   "titulares": 2535,
+   "fuentes_caidas": 1,
+   "titulares": 2541,
    "temas": [
     {
-     "id": "medi-212a1bd63d6e",
-     "nombre": "Contaminación del río Mapocho por Los Bronces",
+     "id": "medi-82d32c07a467",
+     "nombre": "Derrames de Anglo American en Los Bronces",
      "marco": "responsabilidad",
-     "menciones": 57
+     "menciones": 62
     },
     {
      "id": "gobi-1cdac8cd8a08",
      "nombre": "Cuarto cambio de gabinete de Kast",
-     "marco": "responsabilidad",
-     "menciones": 32
+     "marco": "conflicto",
+     "menciones": 23
     },
     {
      "id": "econ-423ef76aa142",
@@ -3497,10 +4020,10 @@
      "menciones": 14
     },
     {
-     "id": "econ-7dc37b4d5436",
-     "nombre": "Proyecciones del IPoM de diciembre",
+     "id": "econ-cc0927e447a0",
+     "nombre": "Nuevo bono por hijo anunciado por Kast",
      "marco": "economia",
-     "menciones": 12
+     "menciones": 8
     }
    ]
   },
@@ -3510,25 +4033,19 @@
    "grupo": "vida_cotidiana",
    "fuentes_canasta": 34,
    "fuentes_activas": 31,
-   "fuentes_caidas": 1,
-   "titulares": 346,
+   "fuentes_caidas": 2,
+   "titulares": 348,
    "temas": [
     {
      "id": "gobi-1cdac8cd8a08",
      "nombre": "Cuarto cambio de gabinete de Kast",
-     "marco": "responsabilidad",
-     "menciones": 10
-    },
-    {
-     "id": "medi-212a1bd63d6e",
-     "nombre": "Contaminación del río Mapocho por Los Bronces",
-     "marco": "responsabilidad",
+     "marco": "conflicto",
      "menciones": 7
     },
     {
-     "id": "econ-7dc37b4d5436",
-     "nombre": "Proyecciones del IPoM de diciembre",
-     "marco": "economia",
+     "id": "medi-82d32c07a467",
+     "nombre": "Derrames de Anglo American en Los Bronces",
+     "marco": "responsabilidad",
      "menciones": 2
     },
     {
@@ -3547,14 +4064,7 @@
    "fuentes_activas": 40,
    "fuentes_caidas": 0,
    "titulares": 193,
-   "temas": [
-    {
-     "id": "medi-212a1bd63d6e",
-     "nombre": "Contaminación del río Mapocho por Los Bronces",
-     "marco": "responsabilidad",
-     "menciones": 8
-    }
-   ]
+   "temas": []
   },
   {
    "id": "mascotas",
@@ -3573,17 +4083,23 @@
    "fuentes_canasta": 33,
    "fuentes_activas": 22,
    "fuentes_caidas": 0,
-   "titulares": 103,
+   "titulares": 105,
    "temas": [
     {
-     "id": "medi-212a1bd63d6e",
-     "nombre": "Contaminación del río Mapocho por Los Bronces",
+     "id": "medi-82d32c07a467",
+     "nombre": "Derrames de Anglo American en Los Bronces",
      "marco": "responsabilidad",
-     "menciones": 2
+     "menciones": 1
     },
     {
      "id": "gobi-1cdac8cd8a08",
      "nombre": "Cuarto cambio de gabinete de Kast",
+     "marco": "conflicto",
+     "menciones": 1
+    },
+    {
+     "id": "prob-e3ba0740cb1c",
+     "nombre": "Allanamientos y querellas contra exministro Poduje",
      "marco": "responsabilidad",
      "menciones": 1
     }
@@ -3596,37 +4112,37 @@
    "fuentes_canasta": 60,
    "fuentes_activas": 57,
    "fuentes_caidas": 1,
-   "titulares": 6759,
+   "titulares": 6788,
    "temas": [
-    {
-     "id": "medi-212a1bd63d6e",
-     "nombre": "Contaminación del río Mapocho por Los Bronces",
-     "marco": "responsabilidad",
-     "menciones": 64
-    },
     {
      "id": "gobi-1cdac8cd8a08",
      "nombre": "Cuarto cambio de gabinete de Kast",
+     "marco": "conflicto",
+     "menciones": 54
+    },
+    {
+     "id": "medi-82d32c07a467",
+     "nombre": "Derrames de Anglo American en Los Bronces",
      "marco": "responsabilidad",
-     "menciones": 64
+     "menciones": 53
     },
     {
-     "id": "econ-cc0927e447a0",
-     "nombre": "Nuevo bono por hijo anunciado por Kast",
-     "marco": "economia",
-     "menciones": 22
+     "id": "medi-7e8ecbd9c041",
+     "nombre": "Alertas por altas temperaturas extremas en Chile",
+     "marco": "seguridad",
+     "menciones": 32
     },
     {
-     "id": "reli-2836e4c8a6c3",
-     "nombre": "Centenario de la coronación de la Virgen del Carmen",
-     "marco": "identidad",
-     "menciones": 19
+     "id": "medi-4995d5ec9d1d",
+     "nombre": "Zona de catástrofe por El Niño en el norte",
+     "marco": "seguridad",
+     "menciones": 25
     },
     {
-     "id": "econ-423ef76aa142",
-     "nombre": "Antonio Walker asume presidencia de la CPC",
-     "marco": "responsabilidad",
-     "menciones": 19
+     "id": "econ-8631fcf2dedd",
+     "nombre": "Rechazo del IFE para cesantes",
+     "marco": "conflicto",
+     "menciones": 23
     }
    ]
   },
@@ -3636,12 +4152,12 @@
    "grupo": "identitario",
    "fuentes_canasta": 19,
    "fuentes_activas": 12,
-   "fuentes_caidas": 0,
+   "fuentes_caidas": 1,
    "titulares": 36,
    "temas": [
     {
-     "id": "medi-212a1bd63d6e",
-     "nombre": "Contaminación del río Mapocho por Los Bronces",
+     "id": "medi-82d32c07a467",
+     "nombre": "Derrames de Anglo American en Los Bronces",
      "marco": "responsabilidad",
      "menciones": 1
     }
@@ -3663,8 +4179,8 @@
    "grupo": "identitario",
    "fuentes_canasta": 35,
    "fuentes_activas": 29,
-   "fuentes_caidas": 1,
-   "titulares": 380,
+   "fuentes_caidas": 0,
+   "titulares": 381,
    "temas": [
     {
      "id": "reli-2836e4c8a6c3",
@@ -3681,19 +4197,25 @@
    "fuentes_canasta": 70,
    "fuentes_activas": 59,
    "fuentes_caidas": 0,
-   "titulares": 1100,
+   "titulares": 1103,
    "temas": [
     {
-     "id": "medi-212a1bd63d6e",
-     "nombre": "Contaminación del río Mapocho por Los Bronces",
+     "id": "medi-82d32c07a467",
+     "nombre": "Derrames de Anglo American en Los Bronces",
      "marco": "responsabilidad",
-     "menciones": 31
+     "menciones": 10
+    },
+    {
+     "id": "medi-7e8ecbd9c041",
+     "nombre": "Alertas por altas temperaturas extremas en Chile",
+     "marco": "seguridad",
+     "menciones": 10
     },
     {
      "id": "gobi-1cdac8cd8a08",
      "nombre": "Cuarto cambio de gabinete de Kast",
-     "marco": "responsabilidad",
-     "menciones": 14
+     "marco": "conflicto",
+     "menciones": 7
     },
     {
      "id": "econ-cc0927e447a0",
@@ -3706,12 +4228,6 @@
      "nombre": "Anulación del juicio caso SQM",
      "marco": "responsabilidad",
      "menciones": 5
-    },
-    {
-     "id": "reli-2836e4c8a6c3",
-     "nombre": "Centenario de la coronación de la Virgen del Carmen",
-     "marco": "identidad",
-     "menciones": 3
     }
    ]
   },
@@ -3722,37 +4238,37 @@
    "fuentes_canasta": 61,
    "fuentes_activas": 50,
    "fuentes_caidas": 0,
-   "titulares": 1343,
+   "titulares": 1348,
    "temas": [
     {
-     "id": "medi-212a1bd63d6e",
-     "nombre": "Contaminación del río Mapocho por Los Bronces",
+     "id": "medi-82d32c07a467",
+     "nombre": "Derrames de Anglo American en Los Bronces",
      "marco": "responsabilidad",
-     "menciones": 48
+     "menciones": 27
     },
     {
      "id": "gobi-1cdac8cd8a08",
      "nombre": "Cuarto cambio de gabinete de Kast",
-     "marco": "responsabilidad",
-     "menciones": 14
+     "marco": "conflicto",
+     "menciones": 10
     },
     {
-     "id": "econ-7dc37b4d5436",
-     "nombre": "Proyecciones del IPoM de diciembre",
-     "marco": "economia",
+     "id": "econ-8631fcf2dedd",
+     "nombre": "Rechazo del IFE para cesantes",
+     "marco": "conflicto",
+     "menciones": 8
+    },
+    {
+     "id": "prob-e3ba0740cb1c",
+     "nombre": "Allanamientos y querellas contra exministro Poduje",
+     "marco": "responsabilidad",
      "menciones": 6
     },
     {
-     "id": "prob-2f0ec896d9f4",
-     "nombre": "Anulación del juicio caso SQM",
-     "marco": "responsabilidad",
+     "id": "medi-4ed667311884",
+     "nombre": "Tornado en Puerto Montt",
+     "marco": "seguridad",
      "menciones": 5
-    },
-    {
-     "id": "econ-cc0927e447a0",
-     "nombre": "Nuevo bono por hijo anunciado por Kast",
-     "marco": "economia",
-     "menciones": 3
     }
    ]
   }
@@ -3760,29 +4276,15 @@
  "brechas": {
   "afuera": [
    "Cuarto cambio de gabinete de Kast",
-   "Nuevo bono por hijo anunciado por Kast"
+   "Nuevo bono por hijo anunciado por Kast",
+   "Rechazo del IFE para cesantes"
   ],
   "adentro": []
  },
  "fuentes_puente": [
   {
-   "fuente": "Pulso (La Tercera)",
+   "fuente": "Pauta",
    "nicho": "finanzas",
-   "narrativas": 2
-  },
-  {
-   "fuente": "El Desconcierto",
-   "nicho": "izquierda",
-   "narrativas": 2
-  },
-  {
-   "fuente": "G5noticias",
-   "nicho": "regiones",
-   "narrativas": 2
-  },
-  {
-   "fuente": "Mujer (La Tercera)",
-   "nicho": "hogar",
    "narrativas": 2
   },
   {
@@ -3791,18 +4293,13 @@
    "narrativas": 2
   },
   {
-   "fuente": "Radio Universidad de Chile",
-   "nicho": "izquierda",
-   "narrativas": 2
-  },
-  {
-   "fuente": "Pauta",
-   "nicho": "finanzas",
-   "narrativas": 2
-  },
-  {
    "fuente": "Radio Cooperativa Regiones",
    "nicho": "regiones",
+   "narrativas": 2
+  },
+  {
+   "fuente": "Diario Financiero",
+   "nicho": "finanzas",
    "narrativas": 2
   }
  ],
@@ -3997,13 +4494,6 @@
   },
   {
    "fuente": "Contivisión Maule",
-   "nicho": "regiones",
-   "canal": "web",
-   "ultimo_dato": null,
-   "error": null
-  },
-  {
-   "fuente": "Radio Bienvenida Temuco",
    "nicho": "regiones",
    "canal": "web",
    "ultimo_dato": null,
@@ -5399,7 +5889,7 @@
    {
     "id": "deporte_espectaculos",
     "nombre": "Deporte y espectáculos",
-    "publicaciones": 9232,
+    "publicaciones": 9271,
     "publicaciones_previas": 8503,
     "peso_total": 26.5,
     "peso_total_previo": null,
@@ -5407,18 +5897,18 @@
     "peso": {
      "futbol": 92.4,
      "farandula": 55.8,
-     "medios": 28.7,
-     "regiones": 17.1,
+     "medios": 28.8,
+     "regiones": 17.0,
      "finanzas": 2.4,
      "hogar": 5.7,
      "derecha": 6.8,
-     "izquierda": 6.1,
+     "izquierda": 6.0,
      "fe": 1.8,
      "humor": 38.7,
      "ambientalismo": 1.5,
      "salud": 3.0,
      "mascotas": 6.5,
-     "jovenes": 31.0,
+     "jovenes": 30.8,
      "pueblos": 5.7,
      "tecnologia": 5.6
     },
@@ -5571,26 +6061,26 @@
    {
     "id": "medio_ambiente",
     "nombre": "Medio ambiente y clima",
-    "publicaciones": 3168,
+    "publicaciones": 3187,
     "publicaciones_previas": 1213,
     "peso_total": 12.0,
     "peso_total_previo": null,
     "cambio_comparable": null,
     "peso": {
      "futbol": 0.3,
-     "farandula": 7.5,
+     "farandula": 7.6,
      "medios": 17.2,
      "regiones": 11.9,
-     "finanzas": 11.0,
-     "hogar": 8.3,
+     "finanzas": 10.9,
+     "hogar": 8.2,
      "derecha": 9.1,
-     "izquierda": 24.0,
-     "fe": 0.4,
+     "izquierda": 24.1,
+     "fe": 0.6,
      "humor": 1.5,
-     "ambientalismo": 67.2,
+     "ambientalismo": 66.8,
      "salud": 8.1,
      "mascotas": 16.5,
-     "jovenes": 7.5,
+     "jovenes": 8.1,
      "pueblos": 14.4,
      "tecnologia": 11.9
     },
@@ -5675,17 +6165,17 @@
       {
        "nombre": "Anglo American",
        "tipo": "empresa",
-       "menciones": 1154
+       "menciones": 1161
       },
       {
        "nombre": "Gobierno / La Moneda",
        "tipo": "gobierno",
-       "menciones": 254
+       "menciones": 256
       },
       {
        "nombre": "Superintendencia del Medio Ambiente (SMA)",
        "tipo": "servicio",
-       "menciones": 135
+       "menciones": 137
       },
       {
        "nombre": "José Antonio Kast",
@@ -5707,12 +6197,12 @@
       {
        "nombre": "Anglo American",
        "tipo": "empresa",
-       "menciones": 35
+       "menciones": 36
       },
       {
        "nombre": "Gobierno / La Moneda",
        "tipo": "gobierno",
-       "menciones": 10
+       "menciones": 11
       },
       {
        "nombre": "Senapred",
@@ -5739,7 +6229,7 @@
       {
        "nombre": "Anglo American",
        "tipo": "empresa",
-       "menciones": 151
+       "menciones": 152
       },
       {
        "nombre": "Gobierno / La Moneda",
@@ -5805,17 +6295,17 @@
    {
     "id": "economia",
     "nombre": "Economía y costo de vida",
-    "publicaciones": 2209,
+    "publicaciones": 2219,
     "publicaciones_previas": 1838,
     "peso_total": 8.5,
     "peso_total_previo": null,
     "cambio_comparable": null,
     "peso": {
      "futbol": 0.4,
-     "farandula": 3.5,
+     "farandula": 3.6,
      "medios": 7.5,
      "regiones": 8.8,
-     "finanzas": 34.1,
+     "finanzas": 34.2,
      "hogar": 8.2,
      "derecha": 7.8,
      "izquierda": 10.6,
@@ -5843,7 +6333,7 @@
      "tecnologia"
     ],
     "n_nichos": 11,
-    "inclinacion": -0.16,
+    "inclinacion": -0.15,
     "ejemplos": {
      "derecha": [
       {
@@ -5905,7 +6395,7 @@
       {
        "nombre": "Banco Central",
        "tipo": "servicio",
-       "menciones": 145
+       "menciones": 146
       },
       {
        "nombre": "Gobierno / La Moneda",
@@ -5920,7 +6410,7 @@
       {
        "nombre": "Senado",
        "tipo": "congreso_justicia",
-       "menciones": 92
+       "menciones": 93
       },
       {
        "nombre": "CPC",
@@ -6004,26 +6494,26 @@
    {
     "id": "gobierno_politica",
     "nombre": "Gobierno y política",
-    "publicaciones": 1821,
+    "publicaciones": 1822,
     "publicaciones_previas": 1286,
-    "peso_total": 7.7,
+    "peso_total": 7.6,
     "peso_total_previo": null,
     "cambio_comparable": null,
     "peso": {
      "futbol": 0.1,
-     "farandula": 4.9,
-     "medios": 10.4,
+     "farandula": 4.8,
+     "medios": 10.3,
      "regiones": 5.3,
      "finanzas": 7.4,
-     "hogar": 6.8,
-     "derecha": 27.5,
-     "izquierda": 18.8,
+     "hogar": 6.7,
+     "derecha": 27.4,
+     "izquierda": 18.7,
      "fe": 0.2,
      "humor": 1.5,
      "ambientalismo": 1.5,
      "salud": 2.2,
      "mascotas": 0.0,
-     "jovenes": 11.4,
+     "jovenes": 11.2,
      "pueblos": 7.8,
      "tecnologia": 1.2
     },
@@ -6202,15 +6692,15 @@
    {
     "id": "seguridad",
     "nombre": "Seguridad y delincuencia",
-    "publicaciones": 1782,
+    "publicaciones": 1785,
     "publicaciones_previas": 2143,
     "peso_total": 5.6,
     "peso_total_previo": null,
     "cambio_comparable": null,
     "peso": {
      "futbol": 0.1,
-     "farandula": 4.0,
-     "medios": 9.1,
+     "farandula": 3.9,
+     "medios": 9.0,
      "regiones": 13.4,
      "finanzas": 2.4,
      "hogar": 3.3,
@@ -6384,7 +6874,7 @@
    {
     "id": "salud",
     "nombre": "Salud",
-    "publicaciones": 826,
+    "publicaciones": 833,
     "publicaciones_previas": 741,
     "peso_total": 4.0,
     "peso_total_previo": null,
@@ -6403,7 +6893,7 @@
      "ambientalismo": 0.0,
      "salud": 44.5,
      "mascotas": 3.2,
-     "jovenes": 3.8,
+     "jovenes": 3.7,
      "pueblos": 2.9,
      "tecnologia": 0.0
     },
@@ -6475,21 +6965,21 @@
       {
        "nombre": "Congreso",
        "tipo": "congreso_justicia",
-       "menciones": 10
-      },
-      {
-       "nombre": "Anglo American",
-       "tipo": "empresa",
-       "menciones": 9
-      },
-      {
-       "nombre": "Municipalidades",
-       "tipo": "gobierno",
-       "menciones": 8
+       "menciones": 13
       },
       {
        "nombre": "Senado",
        "tipo": "congreso_justicia",
+       "menciones": 11
+      },
+      {
+       "nombre": "Anglo American",
+       "tipo": "empresa",
+       "menciones": 10
+      },
+      {
+       "nombre": "Municipalidades",
+       "tipo": "gobierno",
        "menciones": 8
       },
       {
@@ -6544,7 +7034,7 @@
    {
     "id": "religion",
     "nombre": "Religión y fe",
-    "publicaciones": 423,
+    "publicaciones": 424,
     "publicaciones_previas": 403,
     "peso_total": 3.9,
     "peso_total_previo": null,
@@ -6558,7 +7048,7 @@
      "hogar": 0.3,
      "derecha": 2.0,
      "izquierda": 1.0,
-     "fe": 79.8,
+     "fe": 79.6,
      "humor": 0.0,
      "ambientalismo": 0.0,
      "salud": 2.1,
@@ -6668,15 +7158,15 @@
    {
     "id": "vivienda_ciudad",
     "nombre": "Vivienda, ciudad y transporte",
-    "publicaciones": 1003,
+    "publicaciones": 1006,
     "publicaciones_previas": 1056,
-    "peso_total": 3.6,
+    "peso_total": 3.5,
     "peso_total_previo": null,
     "cambio_comparable": null,
     "peso": {
      "futbol": 0.3,
      "farandula": 3.1,
-     "medios": 3.2,
+     "medios": 3.3,
      "regiones": 9.8,
      "finanzas": 1.7,
      "hogar": 2.6,
@@ -6781,7 +7271,7 @@
       {
        "nombre": "Aguas Andinas",
        "tipo": "empresa",
-       "menciones": 16
+       "menciones": 17
       },
       {
        "nombre": "Ministerio de Obras Públicas",
@@ -6865,7 +7355,7 @@
    {
     "id": "energia_mineria",
     "nombre": "Energía y minería",
-    "publicaciones": 771,
+    "publicaciones": 775,
     "publicaciones_previas": 554,
     "peso_total": 3.2,
     "peso_total_previo": null,
@@ -6874,14 +7364,14 @@
      "futbol": 0.0,
      "farandula": 1.0,
      "medios": 2.0,
-     "regiones": 2.5,
+     "regiones": 2.4,
      "finanzas": 15.3,
      "hogar": 0.2,
      "derecha": 3.4,
      "izquierda": 3.0,
      "fe": 0.0,
      "humor": 1.9,
-     "ambientalismo": 6.5,
+     "ambientalismo": 6.7,
      "salud": 0.0,
      "mascotas": 1.0,
      "jovenes": 0.7,
@@ -6900,7 +7390,7 @@
      "regiones"
     ],
     "n_nichos": 8,
-    "inclinacion": 0.07,
+    "inclinacion": 0.06,
     "ejemplos": {
      "derecha": [
       {
@@ -6950,10 +7440,10 @@
        "fecha": "2026-12-22"
       },
       {
-       "titulo": "Tierras raras: Corfo ha entregado más de $1.000 millones en subsidios a minera en Penco",
-       "enlace": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zSTl5UjMtMjJXNXZwUjBOOFVBamdMMmRmemZTdlE4aTBCSnBieUFkSGVsdnh3UVluU21tZDBJTzZ4V3NDMnJlMWFtaGRTNmJwNS1OcXpR?oc=5",
-       "fuente": "OLCA",
-       "fecha": "2026-12-21"
+       "titulo": "La estrategia secreta de Dominga: millonario financiamiento para organizaciones que marchan a favor del proyecto minero",
+       "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONlJYYnNQbjh4WmMyanFzV3E0VzBxeFQ0VTBJSEQ2VHplNjNvdXA1Ql9vWFNSOXVIYk9mSzhsbmJzMkI1YXJpdlhCellDTmRoLWN1UmNfSm5wYlhuYzZ5RXFXLTRTUjJHVHlxdVRnUmxBYzN5M0JuTEo4MDdlbjA1bjgyM1ZHektHdW5HTmFMN0NWWDBMbGVlNU9KNEZkQnBqNzVMdHdwOWVSSjVaLVZoUWNSSzQ1QV9DZHBtTFVXeUNnVXJ6VFFRUHlB?oc=5",
+       "fuente": "Mongabay Latam",
+       "fecha": "2026-12-22"
       }
      ]
     },
@@ -6962,7 +7452,7 @@
       {
        "nombre": "Anglo American",
        "tipo": "empresa",
-       "menciones": 259
+       "menciones": 262
       },
       {
        "nombre": "Codelco",
@@ -7026,7 +7516,7 @@
       {
        "nombre": "Anglo American",
        "tipo": "empresa",
-       "menciones": 27
+       "menciones": 28
       },
       {
        "nombre": "José Antonio Kast",
@@ -7087,7 +7577,7 @@
    {
     "id": "trabajo_pensiones",
     "nombre": "Trabajo y pensiones",
-    "publicaciones": 650,
+    "publicaciones": 651,
     "publicaciones_previas": 622,
     "peso_total": 3.2,
     "peso_total_previo": null,
@@ -7096,7 +7586,7 @@
      "futbol": 0.1,
      "farandula": 1.2,
      "medios": 1.8,
-     "regiones": 2.8,
+     "regiones": 2.7,
      "finanzas": 6.8,
      "hogar": 1.4,
      "derecha": 8.2,
@@ -7106,7 +7596,7 @@
      "ambientalismo": 0.5,
      "salud": 2.9,
      "mascotas": 0.0,
-     "jovenes": 2.1,
+     "jovenes": 2.0,
      "pueblos": 0.0,
      "tecnologia": 0.0
     },
@@ -7199,7 +7689,7 @@
       {
        "nombre": "Senado",
        "tipo": "congreso_justicia",
-       "menciones": 12
+       "menciones": 13
       },
       {
        "nombre": "CPC",
@@ -7278,7 +7768,7 @@
    {
     "id": "educacion",
     "nombre": "Educación",
-    "publicaciones": 633,
+    "publicaciones": 636,
     "publicaciones_previas": 671,
     "peso_total": 3.1,
     "peso_total_previo": null,
@@ -7289,15 +7779,15 @@
      "medios": 1.4,
      "regiones": 4.9,
      "finanzas": 2.9,
-     "hogar": 12.3,
+     "hogar": 12.4,
      "derecha": 2.8,
-     "izquierda": 2.0,
+     "izquierda": 1.9,
      "fe": 5.9,
      "humor": 0.0,
      "ambientalismo": 0.0,
      "salud": 6.9,
      "mascotas": 1.6,
-     "jovenes": 9.1,
+     "jovenes": 8.9,
      "pueblos": 0.0,
      "tecnologia": 0.0
     },
@@ -7388,9 +7878,9 @@
        "menciones": 4
       },
       {
-       "nombre": "Contraloría",
+       "nombre": "Cámara de Diputados",
        "tipo": "congreso_justicia",
-       "menciones": 3
+       "menciones": 4
       }
      ],
      "derecha": [
@@ -7429,7 +7919,7 @@
    {
     "id": "tecnologia",
     "nombre": "Tecnología y ciencia",
-    "publicaciones": 663,
+    "publicaciones": 665,
     "publicaciones_previas": 638,
     "peso_total": 2.5,
     "peso_total_previo": null,
@@ -7441,14 +7931,14 @@
      "regiones": 1.8,
      "finanzas": 4.2,
      "hogar": 2.6,
-     "derecha": 1.8,
+     "derecha": 1.9,
      "izquierda": 1.7,
      "fe": 0.2,
      "humor": 1.5,
-     "ambientalismo": 1.1,
+     "ambientalismo": 1.3,
      "salud": 1.0,
      "mascotas": 0.0,
-     "jovenes": 2.7,
+     "jovenes": 2.6,
      "pueblos": 0.0,
      "tecnologia": 67.2
     },
@@ -7464,7 +7954,7 @@
      "tecnologia"
     ],
     "n_nichos": 8,
-    "inclinacion": 0.03,
+    "inclinacion": 0.06,
     "ejemplos": {
      "derecha": [
       {
@@ -7474,15 +7964,15 @@
        "fecha": "2026-12-22"
       },
       {
+       "titulo": "Matias Walker a favor de proyecto que regula los sistemas de inteligencia artificial ￼",
+       "enlace": "https://www.youtube.com/watch?v=S4lut58GCCI",
+       "fuente": "Matías Walker",
+       "fecha": "2026-12-22"
+      },
+      {
        "titulo": "Gerente Innovación BICE: \"Con la IA es más rápido construir, pero elegir mal sigue siendo caro\"",
        "enlace": "https://www.youtube.com/shorts/q3xZ3d-K66Q",
        "fuente": "El Líbero",
-       "fecha": "2026-12-21"
-      },
-      {
-       "titulo": "China quiere poner 10.000 robots humanoides a trabajar. 🤖🇨🇳",
-       "enlace": "https://www.instagram.com/reel/DhN2468xrib/",
-       "fuente": "Joaquín Lavín",
        "fecha": "2026-12-21"
       }
      ],
@@ -7508,16 +7998,16 @@
      ],
      "ambientalismo": [
       {
+       "titulo": "Las ratas gigantes africanas demuestran que su olfato sirve para detectar el tráfico de fauna",
+       "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3NJVTYxYUZoY1pPS082M2VIQWxGbk9hc0luUFk3QjZuTlhHN3kwYVpQTUluU1ZwVUtXNmt1U2IycExuM21YOWdCVzg3cGZUS3lEVVNkQ0lFa29LTVM5dDJsVy15YkZDQThuNnpaVGlxSG5HZDROaU1TQk9GazFsYzNBNEdEM0s0cFJEWktpbjFVVXJOampMNTNLN2N0ejhDWDdGYkR0clFCal9PYjVUTU9n?oc=5",
+       "fuente": "Mongabay Latam",
+       "fecha": "2026-12-22"
+      },
+      {
        "titulo": "Congreso Futuro presenta programación con 130 expositores",
        "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMUxTT1B1cTZRamJad0E0RlpQa25NUlBPWGFFZ2dxV2Z1TC1ORW1JeE5kYlk5dGdENUZEUXBqTDdJdDc1UlVSNjUyWXQ5cC1xMFlXWDM1Z1BvY2p3c3BTR3A3TUtacVJwUWtyMDlGWkJDdF9GNlRUcVhoc3VFLVl0ZlRfNk1lMUNhQ0pxWlNDdDIwd0Ftbm1yeE1WR0lkTmtGMTlmUWNxcW1Sb3luSWY2cE1YQno0WG15ZHFNMHlSM3JzX2habkpPOWRQU0Y2Yko0b2pCUnFKYWdLSEpTZlNTRTVQV0J2WkwxS3Y2dEhvNV9hemJBUGp5UUZteFhlZUJ0LVpWaDZDdXBhUQ?oc=5",
        "fuente": "País Circular",
        "fecha": "2026-12-18"
-      },
-      {
-       "titulo": "📡 Los centros de datos, la nueva frontera del saqueo en Chile",
-       "enlace": "https://www.instagram.com/reel/DhEBEXxS88Q/",
-       "fuente": "OLCA",
-       "fecha": "2026-12-17"
       }
      ]
     },
@@ -7575,7 +8065,7 @@
    {
     "id": "internacional",
     "nombre": "Internacional",
-    "publicaciones": 744,
+    "publicaciones": 746,
     "publicaciones_previas": 795,
     "peso_total": 2.1,
     "peso_total_previo": null,
@@ -7594,7 +8084,7 @@
      "ambientalismo": 0.0,
      "salud": 0.3,
      "mascotas": 0.0,
-     "jovenes": 4.4,
+     "jovenes": 4.9,
      "pueblos": 0.0,
      "tecnologia": 0.2
     },
@@ -7609,7 +8099,7 @@
      "regiones"
     ],
     "n_nichos": 7,
-    "inclinacion": -0.16,
+    "inclinacion": -0.17,
     "ejemplos": {
      "derecha": [
       {
@@ -7752,7 +8242,7 @@
    {
     "id": "probidad_justicia",
     "nombre": "Probidad y justicia",
-    "publicaciones": 563,
+    "publicaciones": 564,
     "publicaciones_previas": 404,
     "peso_total": 1.7,
     "peso_total_previo": null,
@@ -7765,13 +8255,13 @@
      "finanzas": 1.3,
      "hogar": 1.3,
      "derecha": 3.3,
-     "izquierda": 2.3,
+     "izquierda": 2.2,
      "fe": 0.4,
      "humor": 1.1,
      "ambientalismo": 0.6,
      "salud": 0.0,
      "mascotas": 0.0,
-     "jovenes": 1.1,
+     "jovenes": 1.0,
      "pueblos": 2.0,
      "tecnologia": 0.0
     },
@@ -7786,7 +8276,7 @@
      "regiones"
     ],
     "n_nichos": 7,
-    "inclinacion": 0.19,
+    "inclinacion": 0.2,
     "ejemplos": {
      "derecha": [
       {
@@ -7857,12 +8347,12 @@
       {
        "nombre": "Anglo American",
        "tipo": "empresa",
-       "menciones": 37
+       "menciones": 38
       },
       {
        "nombre": "Fiscalía",
        "tipo": "congreso_justicia",
-       "menciones": 32
+       "menciones": 33
       },
       {
        "nombre": "PDI",
@@ -7941,7 +8431,7 @@
    {
     "id": "genero_derechos",
     "nombre": "Género, diversidad y derechos humanos",
-    "publicaciones": 213,
+    "publicaciones": 215,
     "publicaciones_previas": 303,
     "peso_total": 1.5,
     "peso_total_previo": null,
@@ -7952,7 +8442,7 @@
      "medios": 0.6,
      "regiones": 1.1,
      "finanzas": 0.4,
-     "hogar": 10.9,
+     "hogar": 10.8,
      "derecha": 0.9,
      "izquierda": 3.8,
      "fe": 0.0,
@@ -7960,7 +8450,7 @@
      "ambientalismo": 2.2,
      "salud": 3.5,
      "mascotas": 0.0,
-     "jovenes": 5.0,
+     "jovenes": 4.9,
      "pueblos": 4.9,
      "tecnologia": 0.0
     },
@@ -8197,7 +8687,7 @@
      "izquierda": 0.9,
      "fe": 0.2,
      "humor": 0.0,
-     "ambientalismo": 2.4,
+     "ambientalismo": 2.3,
      "salud": 0.3,
      "mascotas": 0.0,
      "jovenes": 0.0,
@@ -8322,7 +8812,7 @@
    {
     "id": "migracion",
     "nombre": "Migración",
-    "publicaciones": 89,
+    "publicaciones": 91,
     "publicaciones_previas": 140,
     "peso_total": 0.4,
     "peso_total_previo": null,
@@ -8405,14 +8895,14 @@
        "menciones": 8
       },
       {
+       "nombre": "Gobierno / La Moneda",
+       "tipo": "gobierno",
+       "menciones": 8
+      },
+      {
        "nombre": "PDI",
        "tipo": "servicio",
        "menciones": 7
-      },
-      {
-       "nombre": "Gobierno / La Moneda",
-       "tipo": "gobierno",
-       "menciones": 6
       },
       {
        "nombre": "Cámara de Diputados",
@@ -8456,7 +8946,7 @@
    {
     "id": "otros",
     "nombre": "Otros temas",
-    "publicaciones": 1449,
+    "publicaciones": 1452,
     "publicaciones_previas": 1212,
     "peso_total": 8.9,
     "peso_total_previo": null,
@@ -8467,15 +8957,15 @@
      "medios": 4.3,
      "regiones": 8.0,
      "finanzas": 5.6,
-     "hogar": 23.7,
-     "derecha": 7.3,
+     "hogar": 23.8,
+     "derecha": 7.2,
      "izquierda": 6.4,
      "fe": 4.8,
      "humor": 50.1,
-     "ambientalismo": 12.9,
+     "ambientalismo": 12.8,
      "salud": 22.8,
      "mascotas": 8.9,
-     "jovenes": 19.5,
+     "jovenes": 19.3,
      "pueblos": 13.7,
      "tecnologia": 7.4
     },
@@ -8624,10 +9114,10 @@
   ],
   "por_ia": 100,
   "peso_fuente": "raiz",
-  "dudosas": 355,
+  "dudosas": 360,
   "version_prompt": 4,
   "version_vieja": 0,
-  "publicaciones": 26534,
+  "publicaciones": 26637,
   "otros_pct": 8.9,
   "series": {
    "semanas": [
@@ -8814,7 +9304,7 @@
       null,
       7.3,
       7.7,
-      24.0
+      24.1
      ],
      "ambientalismo": [
       null,
@@ -8829,7 +9319,7 @@
       null,
       60.8,
       58.2,
-      67.2
+      66.8
      ]
     },
     "energia_mineria": {
@@ -8891,7 +9381,7 @@
       null,
       11.0,
       4.5,
-      6.5
+      6.7
      ]
     },
     "salud": {
@@ -9000,7 +9490,7 @@
       null,
       2.1,
       3.0,
-      2.0
+      1.9
      ],
      "ambientalismo": [
       null,
@@ -9094,7 +9584,7 @@
       null,
       4.5,
       4.4,
-      3.6
+      3.5
      ],
      "derecha": [
       null,
@@ -9218,7 +9708,7 @@
       null,
       7.2,
       6.7,
-      7.7
+      7.6
      ],
      "derecha": [
       null,
@@ -9233,7 +9723,7 @@
       null,
       29.4,
       26.9,
-      27.5
+      27.4
      ],
      "izquierda": [
       null,
@@ -9248,7 +9738,7 @@
       null,
       19.2,
       20.0,
-      18.8
+      18.7
      ],
      "ambientalismo": [
       null,
@@ -9310,7 +9800,7 @@
       null,
       3.8,
       4.0,
-      2.3
+      2.2
      ],
      "ambientalismo": [
       null,
@@ -9449,7 +9939,7 @@
       null,
       0.0,
       2.3,
-      2.4
+      2.3
      ]
     },
     "internacional": {
@@ -9558,7 +10048,7 @@
       null,
       8.0,
       6.4,
-      6.1
+      6.0
      ],
      "ambientalismo": [
       null,
@@ -9605,7 +10095,7 @@
       null,
       2.7,
       2.5,
-      1.8
+      1.9
      ],
      "izquierda": [
       null,
@@ -9635,7 +10125,7 @@
       null,
       4.5,
       2.7,
-      1.1
+      1.3
      ]
     },
     "animales": {
@@ -9791,7 +10281,7 @@
       null,
       13.4,
       9.9,
-      7.3
+      7.2
      ],
      "izquierda": [
       null,
@@ -9821,7 +10311,7 @@
       null,
       1.7,
       11.1,
-      12.9
+      12.8
      ]
     }
    }
@@ -9831,27 +10321,27 @@
   {
    "nombre": "Anglo American",
    "tipo": "empresa",
-   "menciones": 1510,
+   "menciones": 1522,
    "previas": 141,
-   "por_mil": 56.2,
+   "por_mil": 56.4,
    "cambio_pct": null,
    "nuevo": false,
    "lados": {
-    "derecha": 63,
-    "izquierda": 183,
+    "derecha": 64,
+    "izquierda": 185,
     "ambientalismo": 48
    }
   },
   {
    "nombre": "Gobierno / La Moneda",
    "tipo": "gobierno",
-   "menciones": 895,
+   "menciones": 899,
    "previas": 561,
    "por_mil": 33.3,
    "cambio_pct": null,
    "nuevo": false,
    "lados": {
-    "derecha": 65,
+    "derecha": 66,
     "izquierda": 153,
     "ambientalismo": 9
    }
@@ -9861,7 +10351,7 @@
    "tipo": "persona",
    "menciones": 867,
    "previas": 473,
-   "por_mil": 32.2,
+   "por_mil": 32.1,
    "cambio_pct": null,
    "nuevo": false,
    "lados": {
@@ -9873,9 +10363,9 @@
   {
    "nombre": "Senado",
    "tipo": "congreso_justicia",
-   "menciones": 344,
+   "menciones": 349,
    "previas": 167,
-   "por_mil": 12.8,
+   "por_mil": 12.9,
    "cambio_pct": null,
    "nuevo": false,
    "lados": {
@@ -9887,9 +10377,9 @@
   {
    "nombre": "Cámara de Diputados",
    "tipo": "congreso_justicia",
-   "menciones": 302,
+   "menciones": 304,
    "previas": 178,
-   "por_mil": 11.2,
+   "por_mil": 11.3,
    "cambio_pct": null,
    "nuevo": false,
    "lados": {
@@ -9940,9 +10430,9 @@
   {
    "nombre": "Congreso",
    "tipo": "congreso_justicia",
-   "menciones": 166,
+   "menciones": 169,
    "previas": 86,
-   "por_mil": 6.2,
+   "por_mil": 6.3,
    "cambio_pct": null,
    "nuevo": false,
    "lados": {
@@ -9954,7 +10444,7 @@
   {
    "nombre": "Banco Central",
    "tipo": "servicio",
-   "menciones": 161,
+   "menciones": 162,
    "previas": 77,
    "por_mil": 6.0,
    "cambio_pct": null,
@@ -9967,7 +10457,7 @@
   {
    "nombre": "Superintendencia del Medio Ambiente (SMA)",
    "tipo": "servicio",
-   "menciones": 152,
+   "menciones": 154,
    "previas": 42,
    "por_mil": 5.7,
    "cambio_pct": null,
@@ -10008,9 +10498,9 @@
   {
    "nombre": "Fiscalía",
    "tipo": "congreso_justicia",
-   "menciones": 113,
+   "menciones": 115,
    "previas": 113,
-   "por_mil": 4.2,
+   "por_mil": 4.3,
    "cambio_pct": null,
    "nuevo": false,
    "lados": {
@@ -10039,14 +10529,20 @@
   "cobertura_actual": 0.98,
   "cobertura_previa": 0.99,
   "canales": {
+   "rss": {
+    "actual": 648,
+    "previa": 692,
+    "razon": 0.94,
+    "parte": 0.02
+   },
    "instagram": {
-    "actual": 6023,
+    "actual": 6024,
     "previa": 4730,
     "razon": 1.27,
     "parte": 0.23
    },
    "google": {
-    "actual": 17656,
+    "actual": 17730,
     "previa": 15931,
     "razon": 1.11,
     "parte": 0.67
@@ -10057,16 +10553,10 @@
     "razon": 1.68,
     "parte": 0.0
    },
-   "rss": {
-    "actual": 641,
-    "previa": 692,
-    "razon": 0.93,
-    "parte": 0.02
-   },
    "youtube": {
-    "actual": 1811,
+    "actual": 1832,
     "previa": 1537,
-    "razon": 1.18,
+    "razon": 1.19,
     "parte": 0.07
    }
   },
@@ -10078,29 +10568,24 @@
    "fecha": "2026-12-22",
    "por_tarea": {
     "agenda": {
-     "llamadas": 4,
-     "entrada": 18518,
-     "salida": 2734
-    },
-    "fusion": {
-     "llamadas": 1,
-     "entrada": 8624,
-     "salida": 142
+     "llamadas": 2,
+     "entrada": 7891,
+     "salida": 1265
     },
     "narrativas": {
      "llamadas": 21,
-     "entrada": 80583,
-     "salida": 5205
+     "entrada": 82749,
+     "salida": 3993
     }
    },
-   "entrada": 107725,
-   "salida": 8081,
-   "llamadas": 26
+   "entrada": 90640,
+   "salida": 5258,
+   "llamadas": 23
   },
   "mes": "2026-12",
-  "mes_entrada": 8128857,
-  "mes_salida": 1418896,
-  "mes_llamadas": 1871,
-  "corridas_mes": 19
+  "mes_entrada": 8219497,
+  "mes_salida": 1424154,
+  "mes_llamadas": 1894,
+  "corridas_mes": 20
  }
 }
