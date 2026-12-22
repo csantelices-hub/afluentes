@@ -554,7 +554,7 @@ nichos:
     nombre: Derecha digital
     grupo: politico
     fuentes:
-      - {nombre: El Líbero, dominio: ellibero.cl, instagram: elliberocl, youtube: UCbZNo0dHLynunjSpvdAEJDA, postura: derecha}
+      - {nombre: El Líbero, dominio: ellibero.cl, rss: 'https://ellibero.cl/wp-json/wp/v2/posts', instagram: elliberocl, youtube: UCbZNo0dHLynunjSpvdAEJDA, postura: derecha}
       - {nombre: Libertad y Desarrollo, dominio: lyd.org, instagram: lydchile, postura: derecha}
       - {nombre: Fundación para el Progreso, dominio: fppchile.org, instagram: fppchile, postura: derecha}
       - {nombre: Instituto de Estudios de la Sociedad, dominio: ieschile.cl, instagram: ieschile, youtube: UCE49hneJl2fcUEdppaoFFaw, postura: derecha}

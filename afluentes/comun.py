@@ -209,8 +209,14 @@ _CODIGO = re.compile(r"\b(?=[A-Z0-9-]*\d{3,})(?=[A-Z0-9-]*[A-Z]{2,})[A-Z0-9-]{6,
 _BASURA = re.compile(r"\.pdf\b|^b[uú]squeda:|results? with digital objects|\bpage \d+ of \d+|todos los derechos reservados|"
                      r"^untitled$|iniciar sesi[oó]n|^cerrar$|^suscr[ií]bete$|^suscribirse$|compra online|^edici[oó]n impresa$|"
                      # avisos de empleo y concursos (no son opinión)
-                     r"^se (busca|necesita|requiere)n? |proceso de (selecci[oó]n|admisi[oó]n)|^oferta(s)? (de )?(empleo|trabajo)|"
-                     r"llamado a concurso|^concurso p[uú]blico", re.I)
+                     r"^se (busca|necesita|requiere)n? (una? |unos |unas )?(m[eé]dic|profesional|t[eé]cnic|enfermer|docente|profesor|personal|"
+                     r"ingenier|abogad|psic[oó]log|asistente|secretari|vendedor|operari|conductor|guardia|kinesi|nutri|"
+                     r"matr[oó]n|tens\b|auxiliar|educador|trabajador|cuidador|administrativ|encargad|jefe|coordinador|analista)|proceso de (selecci[oó]n|admisi[oó]n)|^oferta(s)? (de )?(empleo|trabajo)|"
+                     r"llamado a concurso|^concurso p[uú]blico|"
+                     # avisos legales que algunos diarios publican como entradas (órdenes de no pago, extractos judiciales)
+                     r"^orden(es)? de no pago|^extracto( de)? (notificaci[oó]n|inscripci[oó]n|posesi[oó]n)|fe de erratas|"
+                     r"^citaci[oó]n( a)? junta|^aviso legal", re.I)
+_RUTA_AVISOS = re.compile(r"/avisos?[-_]legal(es)?/", re.I)
 _CANALES_WEB = ("google", "rss", "gdelt", "sitio")
 # Episodios de programas y guías de transmisión: se repiten con la fecha y no son narrativas
 _DIA = r"(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo|monday|tuesday|wednesday|thursday|friday|saturday|sunday)"
@@ -250,6 +256,8 @@ def es_ruido(a: dict) -> str | None:
         return "programa"
     if a.get("canal") not in _CANALES_WEB:
         return None
+    if _RUTA_AVISOS.search(a.get("enlace") or ""):
+        return "aviso legal"
     if titulo[:1] in "-–|":  # Google no encontró titular: solo queda el nombre del sitio
         return "vacío"
     base = _sin_sufijo(titulo, a.get("fuente", ""), a.get("dominio") or "")

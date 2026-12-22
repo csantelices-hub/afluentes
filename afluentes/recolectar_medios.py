@@ -150,8 +150,34 @@ def podar(dias: int) -> None:
 
 def rss_propio(url: str, dias: int = 7) -> list[dict]:
     limite = (hoy() - dt.timedelta(days=dias)).isoformat()
+    if "/wp-json/" in url:
+        return wordpress(url, limite)
     return [{"titulo": e.get("title", "").strip(), "enlace": e.get("link", ""), "fecha": _fecha(e)}
             for e in _feed(url).entries if e.get("title") and _fecha(e) >= limite]
+
+
+def wordpress(url: str, limite: str, paginas: int = 5) -> list[dict]:
+    """Entradas de un sitio WordPress por su API pública (/wp-json/wp/v2/posts), para sitios sin feed RSS.
+    Pide de a 100, de la más nueva a la más antigua, hasta pasar la fecha límite."""
+    import html as _html
+    sep = "&" if "?" in url else "?"
+    salida = []
+    for pagina in range(1, paginas + 1):
+        r = sesion().get(f"{url}{sep}per_page=100&page={pagina}&_fields=date,title,link", headers=CABECERAS, timeout=30)
+        if r.status_code == 400 and pagina > 1:  # no hay más páginas
+            break
+        r.raise_for_status()
+        entradas = r.json()
+        if not isinstance(entradas, list):
+            raise ValueError("la API de WordPress no devolvió una lista")
+        for e in entradas:
+            fecha = (e.get("date") or "")[:10]
+            titulo = re.sub(r"<[^>]+>", "", _html.unescape((e.get("title") or {}).get("rendered", ""))).strip()
+            if titulo and fecha >= limite:
+                salida.append({"titulo": titulo, "enlace": e.get("link", ""), "fecha": fecha})
+        if len(entradas) < 100 or min((e.get("date") or "")[:10] for e in entradas) < limite:
+            break
+    return salida
 
 
 _yt_lock = threading.Lock()
@@ -441,7 +467,8 @@ def cobertura(n: int = 15) -> dict:
             feed = f.get("rss") or (memoria.get(f["dominio"]) or {}).get("feed") or sitio_propio.descubrir(f["dominio"]).get("feed")
             if not feed:
                 continue
-            en_feed = [x for x in sitio_propio._leer_feed(feed, limite) if not es_ruido(x | {"canal": "rss", "fuente": nombre})]
+            leidos = wordpress(feed, limite) if "/wp-json/" in feed else sitio_propio._leer_feed(feed, limite)
+            en_feed = [x for x in leidos if not es_ruido(x | {"canal": "rss", "fuente": nombre})]
         except Exception as exc:
             log.info("Cobertura de %s: %s", nombre, exc)
             continue

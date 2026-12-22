@@ -30,5 +30,45 @@ def test_avisos_de_empleo_son_ruido():
     for t in ("Se busca médico/a cirujano/a para atención de urgencia en Los Ángeles",
               "Hospital Santiago Oriente invita a su proceso de selección para dos cargos"):
         assert es_ruido({"titulo": t, "canal": "sitio", "fuente": "Colegio Médico"})
+    assert not es_ruido({"titulo": "Se necesita saber la verdad sobre lo que pasó", "canal": "google", "fuente": "El Líbero"})
     assert not es_ruido({"titulo": "COLMED y FONASA acuerdan mesa de trabajo para revisar aranceles",
                          "canal": "sitio", "fuente": "Colegio Médico"})
+
+
+def test_avisos_legales_son_ruido():
+    from afluentes.comun import es_ruido
+    assert es_ruido({"titulo": "Orden de no pago: Banco BCI 21/12/2026", "canal": "rss", "fuente": "El Líbero"})
+    assert es_ruido({"titulo": "EMPRESA DE AGUA POTABLE S.A. «FE DE ERRATAS»", "canal": "rss", "fuente": "El Líbero"})
+    assert es_ruido({"titulo": "Junta de accionistas de una sociedad cualquiera del sur", "canal": "rss", "fuente": "El Líbero",
+                     "enlace": "https://ellibero.cl/aviso-legal/junta-de-accionistas/"})
+    assert not es_ruido({"titulo": "Pepe Auth: «La oposición hoy día está liderada por Orrego y Matthei»", "canal": "rss",
+                         "fuente": "El Líbero", "enlace": "https://ellibero.cl/actualidad/pepe-auth/"})
+
+
+def test_wordpress_lee_paginas_hasta_la_fecha(monkeypatch):
+    from afluentes import recolectar_medios as rm
+
+    class R:
+        def __init__(self, datos, codigo=200):
+            self.datos, self.status_code = datos, codigo
+        def json(self):
+            return self.datos
+        def raise_for_status(self):
+            pass
+
+    hoy = rm.hoy().isoformat()
+    viejo = "2000-01-01"
+    paginas = {1: [{"date": hoy + "T10:00:00", "title": {"rendered": "Uno &#8220;dos&#8221; <b>tres</b> cuatro"}, "link": "a"}] * 100,
+               2: [{"date": viejo + "T10:00:00", "title": {"rendered": "Viejo"}, "link": "b"}] * 100}
+    pedidas = []
+
+    class S:
+        def get(self, url, **kw):
+            import re
+            n = int(re.search(r"[?&]page=(\d+)", url).group(1))
+            pedidas.append(n)
+            return R(paginas.get(n, []))
+    monkeypatch.setattr(rm, "sesion", lambda: S())
+    items = rm.rss_propio("https://x.cl/wp-json/wp/v2/posts", 7)
+    assert len(items) == 100 and items[0]["titulo"] == "Uno “dos” tres cuatro"
+    assert pedidas == [1, 2]
