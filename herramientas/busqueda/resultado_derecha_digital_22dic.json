@@ -1,0 +1,448 @@
+{
+ "fecha": "2026-12-22",
+ "dias": 14,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 14,
+  "motores": {
+   "yahoo": {
+    "ok": 0,
+    "vacio": 4,
+    "bloqueado": true
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "bing": {
+    "ok": 8,
+    "vacio": 3,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 10,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "r2",
+   "nicho": "derecha",
+   "nombre": "Chilean Politics",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "@ChileanPolitics",
+    "cid": "UCWpSOZ78gVYnqZpOIq2Blag",
+    "titulo": "Chilean Politics",
+    "ultima": "2026-10-16"
+   },
+   "ultima": "2026-10-16",
+   "activa": false
+  },
+  {
+   "id": "r4",
+   "nicho": "derecha",
+   "nombre": "Viva Chile canal",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "@VivaChile",
+    "cid": "UCwNnutxeIqT2n39lcyLGU7Q",
+    "titulo": "Viva Chile!",
+    "ultima": "2026-12-22"
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r6",
+   "nicho": "derecha",
+   "nombre": "Política Chile",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "@PoliticaChile",
+    "cid": "UC-0pkBeaC8lZowrcWs4P6sg",
+    "titulo": "Política Chile",
+    "ultima": "2026-11-01"
+   },
+   "ultima": "2026-11-01",
+   "activa": false
+  },
+  {
+   "id": "r7",
+   "nicho": "derecha",
+   "nombre": "Esfera Pública Vanessa Kaiser",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "@EsferaPublica",
+    "cid": "UCtrw1fu1BytptqM_do2rBbg",
+    "titulo": "esferapublica",
+    "ultima": "2025-10-12"
+   },
+   "ultima": "2025-10-12",
+   "activa": false
+  },
+  {
+   "id": "r10",
+   "nicho": "derecha",
+   "nombre": "Sin Picarse Kaiser",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "@SinPicarse",
+    "cid": "UCi6p-HsHdalhIsS6r4mqWQA",
+    "titulo": "Sin Picarse",
+    "ultima": null
+   },
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r5",
+   "nicho": "derecha",
+   "nombre": "Androide Oficial",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "androideoficial",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "youtube": {
+    "ref": "UCawecReeS88jjl86N1uBdDA",
+    "cid": "UCawecReeS88jjl86N1uBdDA",
+    "titulo": "Androide Oficial",
+    "ultima": null
+   },
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r3",
+   "nicho": "derecha",
+   "nombre": "Contra Cultura TV",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "contraculturatv",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "youtube": {
+    "ref": "@ContraCulturaTV",
+    "cid": "UChwmo23aU8VtSIpoWI7YXfQ",
+    "titulo": "Contra Cultura",
+    "ultima": "2014-05-16"
+   },
+   "ultima": "2014-05-16",
+   "activa": false
+  },
+  {
+   "id": "r13",
+   "nicho": "derecha",
+   "nombre": "Fundación Nueva Mente",
+   "accion": null,
+   "notas": [],
+   "yt_descartados": [
+    {
+     "ref": "@fnm_chile",
+     "cid": "UCG49OLmyMU5Zr5-BxeJeZdQ",
+     "titulo": "FNM TV",
+     "ultima": "2026-12-22",
+     "parecido": 0.0,
+     "origen": "buscador"
+    }
+   ],
+   "youtube": {
+    "ref": "channel/UCtR1L-ZE7CHvpk3fUpLLlPQ",
+    "cid": "UCtR1L-ZE7CHvpk3fUpLLlPQ",
+    "titulo": "Fundación Nueva Mente - Topic",
+    "ultima": null,
+    "parecido": 1.0,
+    "origen": "buscador"
+   },
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r14",
+   "nicho": "derecha",
+   "nombre": "Fundación para el Progreso",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r15",
+   "nicho": "derecha",
+   "nombre": "Teresa Marinovic",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r16",
+   "nicho": "derecha",
+   "nombre": "Axel Kaiser",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r11",
+   "nicho": "derecha",
+   "nombre": "Capitalismo Revolucionario",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "capitalismorevolucionario",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "youtube": {
+    "ref": "@CapitalismoRevolucionario",
+    "cid": "UCHKT946BQoqs30qs5eA1Ojw",
+    "titulo": "Seba Left",
+    "ultima": "2026-12-22"
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r1",
+   "nicho": "derecha",
+   "nombre": "Chileno Furioso",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "chilenofurioso",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "chilenofurioso9",
+    "nombre": "",
+    "seguidores": 138723,
+    "publicaciones": 13005,
+    "ultima": "2026-12-22",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r19",
+   "nicho": "derecha",
+   "nombre": "Gonzalo de la Carrera",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r20",
+   "nicho": "derecha",
+   "nombre": "Rojo Edwards",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "@RojoEdwards",
+    "cid": "UCX0lVO360gOQ3W4w1cnQwSQ",
+    "titulo": "rojoedwards",
+    "ultima": "2010-11-18"
+   },
+   "ultima": "2010-11-18",
+   "activa": false
+  },
+  {
+   "id": "r21",
+   "nicho": "derecha",
+   "nombre": "Sebastián Izquierdo",
+   "accion": null,
+   "notas": [],
+   "yt_descartados": [
+    {
+     "ref": "@SebaLeft",
+     "cid": "UCX-mGi3PbIZpM1qiiJCmjmw",
+     "titulo": "Don Pelayo Ediciones",
+     "ultima": "2026-05-22",
+     "parecido": 0.0,
+     "origen": "buscador"
+    }
+   ],
+   "youtube": {
+    "ref": "@sebastianizquierdo-bl3mm",
+    "cid": "UCc4k8bTfYlBkU7AyZ201MLg",
+    "titulo": "sebastian izquierdo",
+    "ultima": "2026-12-21",
+    "parecido": 1.0,
+    "origen": "buscador"
+   },
+   "ultima": "2026-12-21",
+   "activa": true
+  },
+  {
+   "id": "r17",
+   "nicho": "derecha",
+   "nombre": "Política para Patriotas",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "politicaparapatriotas",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "r8",
+   "nicho": "derecha",
+   "nombre": "Portal Patriota",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "portalpatriota",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "portalpatriota.app",
+    "nombre": "Portal Patriota App® | Oficial",
+    "seguidores": 111007,
+    "publicaciones": 224,
+    "ultima": "2026-12-13",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@PortalPatriota",
+    "cid": "UC3mWSRkZKBgGoHXAvpKmTjQ",
+    "titulo": "ParaBellum",
+    "ultima": "2026-12-21"
+   },
+   "ultima": "2026-12-21",
+   "activa": true
+  },
+  {
+   "id": "r9",
+   "nicho": "derecha",
+   "nombre": "Patriotas Furiosos",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "patriotasfuriosos",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "patriotas_por_chile",
+    "nombre": "#Patriotas por Chile 🇨🇱",
+    "seguidores": 34348,
+    "publicaciones": 8941,
+    "ultima": "2026-12-22",
+    "origen": "buscador",
+    "parecido": 0.5
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "r12",
+   "nicho": "economia",
+   "nombre": "Felices y Forrados",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "felicesyforrados",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "felicesyforradoslive",
+    "nombre": "Gino Lorenzini",
+    "seguidores": 193928,
+    "publicaciones": 1875,
+    "ultima": "2026-11-25",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@FelicesyForradosFyF2.0",
+    "cid": "UCRoK-WRHjF_2ByyCCYKb27g",
+    "titulo": "Felices y Forrados 2.0",
+    "ultima": "2026-12-04",
+    "parecido": 1.0,
+    "origen": "buscador"
+   },
+   "ultima": "2026-12-04",
+   "activa": false
+  },
+  {
+   "id": "r18",
+   "nicho": "derecha",
+   "nombre": "Paralelo 33",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "paralelo33live",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "instagram": {
+    "handle": "paralelo033",
+    "nombre": "Paralelo 33 | Rodrigo Prenafeta",
+    "seguidores": 41513,
+    "publicaciones": 439,
+    "ultima": "2026-12-20",
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-20",
+   "activa": true
+  }
+ ]
+}
