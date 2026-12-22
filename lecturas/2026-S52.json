@@ -1,0 +1,124 @@
+{
+ "puntos": [
+  "Deporte y espectáculos concentra el 27,2 % de lo publicado en la semana, pero casi nada se publica sobre ello en el nicho ambientalista.",
+  "Medio ambiente y clima sube 4,2 puntos y es el tema donde el ambientalismo pesa más (65,7 % de su agenda), con Anglo American como actor más mencionado.",
+  "Anglo American es la entidad con más menciones (954) y casi cuadruplica su nivel de la semana anterior, con cargos de la SMA y el caso Los Bronces como ejes.",
+  "El gobierno concentra la mayor parte de las narrativas, con el cuarto cambio de gabinete de Kast y el IFE para cesantes como las de mayor alcance.",
+  "Tres narrativas aparecen fuera de la cobertura de los nichos observados: el cambio de gabinete, el rechazo al IFE y los allanamientos al Minvu."
+ ],
+ "temas": [
+  {
+   "id": "deporte_espectaculos",
+   "tema": "Deporte y espectáculos",
+   "peso": 27.2,
+   "cambio": -0.8,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Municipalidades"
+  },
+  {
+   "id": "medio_ambiente",
+   "tema": "Medio ambiente y clima",
+   "peso": 10.0,
+   "cambio": 4.2,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Anglo American"
+  },
+  {
+   "id": "economia",
+   "tema": "Economía y costo de vida",
+   "peso": 8.7,
+   "cambio": 0.2,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Banco Central"
+  },
+  {
+   "id": "gobierno_politica",
+   "tema": "Gobierno y política",
+   "peso": 7.9,
+   "cambio": 1.5,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "José Antonio Kast"
+  },
+  {
+   "id": "seguridad",
+   "tema": "Seguridad y delincuencia",
+   "peso": 5.7,
+   "cambio": -1.3,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Carabineros"
+  }
+ ],
+ "analisis": [
+  {
+   "titulo": "Los temas de la semana",
+   "texto": "Deporte y espectáculos encabeza la agenda con 27,2 % del total publicado, aunque baja 0,8 puntos. Le siguen medio ambiente y clima (10,0 %, con un alza de 4,2 puntos), economía y costo de vida (8,7 %), y gobierno y política (7,9 %, al alza de 1,5 puntos). Seguridad y trabajo y pensiones completan los temas con mayor peso."
+  },
+  {
+   "titulo": "Quién los empuja",
+   "texto": "Anglo American es la entidad más mencionada de la semana, con 954 menciones y un fuerte aumento, seguida por José Antonio Kast (773) y el Gobierno / La Moneda (719). En el nicho de izquierda, Anglo American y el Gobierno aparecen con más frecuencia; en derecha, el Gobierno, el Senado y el Congreso. Entre las personas públicas, Kast es el nombre más repetido."
+  },
+  {
+   "titulo": "Cómo lo cuenta cada lado",
+   "texto": "Por los titulares de muestra, la izquierda digital enmarca la contaminación del Mapocho y el caso Anglo American como fallas de fiscalización y vínculos con el gobierno, y la cobertura del IFE y las pensiones como derechos laborales. La derecha digital, según sus titulares de muestra, presta más atención a la presión sobre Los Bronces, a la seguridad y a temas de entretenimiento. Son muestras pequeñas y solo indican tendencias de encuadre."
+  },
+  {
+   "titulo": "El ángulo ambiental",
+   "texto": "El ambientalismo concentra su agenda en medio ambiente y clima (65,7 %), con la contaminación del río Mapocho, los cargos de la SMA contra Anglo American y el pedido de 40 alcaldes para revisar permisos de Los Bronces como temas recurrentes. Sus titulares también incluyen temas de consumo y producción, y de turismo y cine en regiones."
+  },
+  {
+   "titulo": "Qué mirar la próxima semana",
+   "texto": "Conviene seguir la evolución de los cargos de la SMA contra Anglo American y de la comisión mixta por el IFE para cesantes, así como la reacción al nuevo bono por hijo anunciado por el Presidente. También será relevante si el alza de menciones de Anglo American se mantiene."
+  },
+  {
+   "titulo": "Con cautela",
+   "texto": "Los porcentajes miden la agenda de cada nicho, no posturas. Hay 17 fuentes sin datos o con lectura fallida, entre ellas medios regionales, por lo que los resultados por región pueden estar subestimados. Algunos medios trajeron menos de lo habitual y cuatro medios tienen cobertura parcial de sus publicaciones. Las citas de titulares son muestras pequeñas."
+  }
+ ],
+ "por": "ia",
+ "semana": "2026-S52",
+ "fecha": "2026-12-22",
+ "titulares": [
+  {
+   "titulo": "PwC Chile presenta: Gobierno aumenta presión sobre Los Bronces por contaminación del río Mapocho / Los diputados que más llegan tarde al Congreso",
+   "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNWVNHck5wVEdkMHVvWDNPdGdKQmJKUWozNGc0X3pEMnVYVDUtNjVkTkQwQm1iS3ZZV2JHVVNFVXl0cWVZcUVFaHZhWVZWeldTX2ZCTGljRFUxYWZpRUFoNS1oV3NVTlFZQjJZTzJKUldpNE5yamp4NDUybFBRX1NqOUdMTTlFZjVFYThpVVg3MVdxeEtUZ2t3TUp3bEZmeDAtUXFsRk53eC1FTDR4b1ZHV0hkYmxfeWZQcG43V3RUMU1tVzBNTjBac1Q2VWw3QWh0ckJDdGlpYzBwYl82UlFlR1ZVRGlieWJLcXlaRm5tUENzdzdwQWk0OEk2aXMtZzl0ZDdwRw?oc=5",
+   "fuente": "El Líbero",
+   "fecha": "2026-12-21",
+   "lado": "derecha",
+   "tema": "Medio ambiente y clima"
+  },
+  {
+   "titulo": "Autopsia y despedida al río Mapocho . Por Pedro J. Salinas Quintana",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTZsVFNQRlpLb0pYMDQ2eHpHcG4yZGRDZHdRZTNZN01aMFdjcGJjNU9YdV9vbUNQNjdHbmlxYkczUTl2MlBSb00yMmFkMVdYbDFpZjVISXdZeGl1bjFsX2stVmFCUFBGNWFLNWVVQnVoa3JFWVM2Y3B0aHZaSTNqb1pDcE96aDJ5VzlraWtucWdodFJnZGpETl8yeXFYakZMUXRibzNZMA?oc=5",
+   "fuente": "Le Monde Diplomatique Chile",
+   "fecha": "2026-12-22",
+   "lado": "izquierda",
+   "tema": "Medio ambiente y clima"
+  },
+  {
+   "titulo": "Expertos analizan los desafíos del turismo en Chile y su potencial para impulsar la economía",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSWRoTTNHdFoxbFlIaDVsLW8zZ2pSZDlzVWhBRy1kRmowQmZtdTc1cENadkFnRUNfMlpQU29jaFFmaVZoajJRWHBONGV2Si1sWENNVGYyVElGV05DeEZINXo0ZGJNMWppSTJwY2diSmRKZ0M0QXpkVEt3UVR5aGlEOTIyQ05WdXFGWDBRTkZucW92aDZoUENVQzVTeFZLX2lEYm5vZFNHMGxrbFphVHNPbmpySEgzeVVMbWRhOV8yS2g?oc=5",
+   "fuente": "Radio Agricultura",
+   "fecha": "2026-12-21",
+   "lado": "derecha",
+   "tema": "Economía y costo de vida"
+  },
+  {
+   "titulo": "Sobreconsumo y domesticación social en Chile: cuando el mercado nos controla. Por Fernando Véliz Montero",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZERYcmZkUmlRQ3MxWDdqVmZqVkRTcXZnQWJUUW1Qc1l1a21DbHU2OWNuQ3llQ3VtU3VpeVI4ajZ1TTc3eDliRnQ3VTJEY3RIOURrd1liRVJXcHQtS05lRHV2LTVkbWIwMUhCU2JNNGRvTnFyTUhZajFZcktacnhkdGVESlJvMHlWcHNOSmE0dHkweXFacmxWenpRWU9PTFBuVlRrQW15Ri1uTEhKTXpGMzFPVjhnMXBvcnU0?oc=5",
+   "fuente": "Le Monde Diplomatique Chile",
+   "fecha": "2026-12-22",
+   "lado": "izquierda",
+   "tema": "Economía y costo de vida"
+  }
+ ],
+ "en_revision": [
+  "inclinacion",
+  "serie",
+  "trascendio"
+ ]
+}

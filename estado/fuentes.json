@@ -1,0 +1,128 @@
+{
+ "fecha": "2026-12-22",
+ "titulares": 1464,
+ "fuentes_sin_datos": [
+  {
+   "fuente": "WWF Chile",
+   "nicho": "ambientalismo",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Chile Desarrollo Sustentable",
+   "nicho": "ambientalismo",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Sifup (Sindicato de Futbolistas Profesionales)",
+   "nicho": "futbol",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "El Mostrador Mercados",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Defensoría de la Niñez",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Déficit Cero",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Fenpruss",
+   "nicho": "salud",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "CIPS UDD (Centro de Investigación en Políticas Sociales)",
+   "nicho": "salud",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "La Rata",
+   "nicho": "jovenes",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "UCV TV",
+   "nicho": "regiones",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "El Austral de Osorno",
+   "nicho": "regiones",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Asociación Chilena de Municipalidades",
+   "nicho": "regiones",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Opus Dei Chile",
+   "nicho": "fe",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Pivotes",
+   "nicho": "derecha",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Movilh",
+   "nicho": "izquierda",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Revista Boxeadores",
+   "nicho": "futbol",
+   "canal": "youtube",
+   "motivo": "error"
+  },
+  {
+   "fuente": "Fundación Crianza Compartida",
+   "nicho": "hogar",
+   "canal": "youtube",
+   "motivo": "error"
+  }
+ ],
+ "caidas_bruscas": [
+  "Colegio Médico",
+  "Ladera Sur",
+  "TV+",
+  "TVU Concepción",
+  "TrendTIC"
+ ],
+ "google": {
+  "consultadas": 322,
+  "fallidas": 0,
+  "caido": false
+ },
+ "instagram": {
+  "publicaciones": 266,
+  "cuentas_con_error": 0,
+  "consultas": 80,
+  "pendientes": 401,
+  "en_pausa": 17,
+  "parada": "presupuesto de 80 consultas"
+ }
+}
