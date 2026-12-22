@@ -108,3 +108,8 @@ def test_temperatura_cero_y_respaldo_si_el_modelo_no_la_acepta(monkeypatch):
     comun._SIN_TEMPERATURA = False
     llamadas.clear()
     comun.preguntar_claude("lectura", "hola", 50, _Fake("ok"))
+
+
+def test_extraer_json_tolera_texto_extra():
+    assert comun.extraer_json('Aquí va: [[0, 4]]\n\n[[1, 2]] nota', "[") == [[0, 4]]
+    assert comun.extraer_json('{"a": 1} y algo más {"b": 2}') == {"a": 1}

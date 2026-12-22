@@ -19,7 +19,7 @@ from collections import Counter
 import numpy as np
 from sklearn.metrics.pairwise import cosine_similarity
 
-from .comun import DATOS, preguntar_claude, ajustes, contiene, escribir_json, leer_json, log, marcos, normalizar
+from .comun import DATOS, preguntar_claude, ajustes, contiene, escribir_json, extraer_json, leer_json, log, marcos, normalizar
 
 CACHE = DATOS / "estado" / "marcos_cache.json"
 
@@ -87,11 +87,14 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
         "si los titulares no los usan."
     )
     texto = preguntar_claude("narrativas", prompt, 900, cliente)
-    datos = json.loads(texto[texto.find("{"): texto.rfind("}") + 1])
+    datos = extraer_json(texto)
     if datos.get("marco") not in ids:
         datos["marco"] = por_palabras([a["titulo"] for a in n["articulos"]])
     fuera = {muestra[i]["enlace"] for i in datos.get("fuera") or [] if isinstance(i, int) and 0 <= i < len(muestra)}
     res = {k: datos.get(k, "") or "" for k in ("nombre", "busqueda", "marco", "resumen")}
+    if not res["nombre"].strip():
+        # A veces la IA no nombra un grupo (sin decir por qué): se pide de nuevo una vez (clasificar reintenta).
+        raise ValueError("la IA no le puso nombre al grupo")
     coherente, fuera, motivo = decidir(bool(datos.get("coherente", True)), fuera, len(muestra), res["nombre"])
     res.update({"por": "ia", "coherente": coherente, "_fuera": fuera, "_motivo": motivo,
                 "_muestra": {a["enlace"] for a in muestra}})
@@ -232,7 +235,7 @@ def unir_repetidas(narrativas: list[dict]) -> list[dict]:
                   + aviso + "\n\n" + lista)
         try:
             texto = preguntar_claude("fusion", prompt, 400, cliente)
-            for u in json.loads(texto[texto.find("["): texto.rfind("]") + 1]) or []:
+            for u in extraer_json(texto, "[") or []:
                 idx = [i for i in u if isinstance(i, int) and 0 <= i < n]
                 for i in idx[1:]:
                     unir(i, idx[0])
@@ -262,7 +265,7 @@ def fusionar(narrativas: list[dict], maximo: int = 60) -> list[dict]:
               "expliques nada.\n\n" + lista)
     try:
         texto = preguntar_claude("fusion", prompt, 1500, cliente)
-        uniones = json.loads(texto[texto.find("["): texto.rfind("]") + 1])
+        uniones = extraer_json(texto, "[")
     except Exception as exc:
         log.warning("Claude no pudo juntar grupos: %s", exc)
         return narrativas

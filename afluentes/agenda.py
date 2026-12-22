@@ -19,7 +19,7 @@ import os
 import re
 from collections import Counter, defaultdict
 
-from .comun import DATOS, ajustes, preguntar_claude, articulos_recientes, escribir_json, leer_json, leer_yaml, log, normalizar
+from .comun import DATOS, ajustes, extraer_json, preguntar_claude, articulos_recientes, escribir_json, leer_json, leer_yaml, log, normalizar
 
 OTROS = "otros"
 
@@ -76,7 +76,7 @@ def _con_claude(lote: list[dict]) -> list[tuple[str, bool]]:
     """(tema, duda) de cada titular del lote."""
     validos = {t["id"] for t in temas()} | {OTROS}
     texto = preguntar_claude("agenda", _prompt_temas(lote), 45 * len(lote) + 100)
-    res = json.loads(texto[texto.find("{"): texto.rfind("}") + 1])
+    res = extraer_json(texto)
     salida = []
     for i, a in enumerate(lote):
         v = str(res.get(str(i)) or "").strip()

@@ -370,6 +370,15 @@ def guardar_uso(fecha: str) -> dict:
             "corridas_mes": len(del_mes)}
 
 
+def extraer_json(texto: str, abre: str = "{"):
+    """El primer objeto (o lista, con abre="[") JSON de una respuesta de la IA, aunque venga con texto antes o
+    después, o con un segundo bloque («Extra data»: así se perdió la unión de narrativas el 22-dic-2026)."""
+    i = texto.find(abre)
+    if i < 0:
+        raise ValueError("la respuesta no trae JSON")
+    return json.JSONDecoder().raw_decode(texto[i:])[0]
+
+
 TEMPERATURA = {"lectura": 0.3}  # el resto (agenda, narrativas, fusión) va en 0
 _SIN_TEMPERATURA = False
 
@@ -395,7 +404,8 @@ def preguntar_claude(tarea: str, prompt: str, max_tokens: int, cliente=None) -> 
     except Exception as exc:
         if "temperature" not in args or "temperature" not in str(exc).lower():
             raise
-        log.warning("El modelo no acepta temperatura (%s): se llama sin ella.", str(exc)[:120])
+        # Con el modelo y la librería actuales (dic-2026) no se acepta: la estabilidad la da marcos.decidir().
+        log.info("El modelo no acepta temperatura (%s): se llama sin ella.", str(exc)[:120])
         _SIN_TEMPERATURA = True
         args.pop("temperature")
         r = cliente.messages.create(**args)
