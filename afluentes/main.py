@@ -135,12 +135,14 @@ def controles(datos: dict, uso: dict, n_candidatas: int, fecha) -> list[str]:
     min_f = cfg.get("min_fraccion_fuentes", 0.5)
     if k["fuentes"] and k["fuentes_activas"] / k["fuentes"] < min_f:
         problemas.append(f"solo {k['fuentes_activas']} de {k['fuentes']} fuentes trajeron publicaciones")
+    # Se compara ayer con el mismo día de las semanas anteriores: los fines de semana se publica cerca de la mitad
+    # que en días hábiles, y compararlos con la semana completa bloqueaba el tablero cada sábado y domingo.
     ayer = _guardados(fecha.fromordinal(fecha.toordinal() - 1))
-    base = sorted(n for n in (_guardados(fecha.fromordinal(fecha.toordinal() - d)) for d in range(2, 9)) if n)
-    if len(base) >= 4:
+    base = sorted(n for n in (_guardados(fecha.fromordinal(fecha.toordinal() - 1 - 7 * k)) for k in (1, 2, 3, 4)) if n)
+    if len(base) >= 2:
         mediana = base[len(base) // 2]
         if ayer < cfg.get("min_fraccion_volumen", 0.5) * mediana:
-            problemas.append(f"ayer se guardaron {ayer} publicaciones, menos de la mitad de lo habitual ({mediana})")
+            problemas.append(f"ayer se guardaron {ayer} publicaciones, menos de la mitad de lo habitual para ese día de la semana ({mediana})")
     return problemas
 
 
