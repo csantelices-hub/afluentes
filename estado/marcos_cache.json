@@ -441,10 +441,10 @@
   "por": "ia"
  },
  "prob-e3ba0740cb1c": {
-  "nombre": "Investigación contra exministro Iván Poduje",
+  "nombre": "Allanamientos y querellas contra exministro Poduje",
   "busqueda": "Poduje",
   "marco": "responsabilidad",
-  "resumen": "La PDI y la Fiscalía de Valparaíso allanaron dependencias del Minvu, Serviu y Seremi de Vivienda de Valparaíso y ordenaron incautar el celular del exministro Iván Poduje, imputado en una investigación por presunto fraude al Fisco vinculada a la reconstrucción de El Olivar. El exministro ha negado las acusaciones y defendido sus decisiones.",
+  "resumen": "La PDI y la Fiscalía allanaron oficinas del Minvu, Serviu y Seremi de Vivienda en Valparaíso en una investigación por querella contra el exministro Iván Poduje, cuyo celular fue incautado; el exministro ha respondido a las acusaciones. Los medios de derecha lo presentan como una investigación por irregularidades que el exministro desmiente, mientras que los medios de izquierda lo presentan como un imputado por fraude al Fisco en la reconstrucción de El Olivar.",
   "por": "ia"
  },
  "anim-a0f288cac52d": {
@@ -479,7 +479,7 @@
   "nombre": "Anulación del juicio caso SQM",
   "busqueda": "caso SQM",
   "marco": "responsabilidad",
-  "resumen": "La Corte de Apelaciones de Santiago anuló la sentencia que absolvió a Pablo Longueira, Marco Enríquez-Ominami y otros acusados en el caso SQM, y ordenó repetir el juicio. Los acusados anunciaron recursos, como un recurso de amparo, y cuestionaron la decisión.",
+  "resumen": "La Corte de Apelaciones de Santiago anuló la sentencia que absolvió a Pablo Longueira, Marco Enríquez-Ominami y otros acusados en el caso SQM, y ordenó repetir el juicio oral.",
   "por": "ia"
  },
  "medi-d343ccdf2a80": {
@@ -553,10 +553,10 @@
   "por": "ia"
  },
  "trab-ccfb421cc90e": {
-  "nombre": "Cambio de ministro del Trabajo tras renuncia de Rau",
+  "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
   "busqueda": "Tomás Rau",
   "marco": "responsabilidad",
-  "resumen": "Tomás Rau renunció al Ministerio del Trabajo en medio de la crisis de desempleo, y el Presidente José Antonio Kast aceptó su salida; Diego Schalper asumió como reemplazo.",
+  "resumen": "El Presidente José Antonio Kast aceptó la renuncia de Tomás Rau al Ministerio del Trabajo en medio de la crisis de desempleo, y Diego Schalper asumió el cargo.",
   "por": "ia"
  },
  "medi-3b5746705140": {
@@ -660,8 +660,8 @@
  "gobi-1cdac8cd8a08": {
   "nombre": "Cuarto cambio de gabinete de Kast",
   "busqueda": "cambio gabinete",
-  "marco": "responsabilidad",
-  "resumen": "El Presidente José Antonio Kast realizó su cuarto cambio de gabinete en nueve meses de gobierno, con modificaciones en varios ministerios.",
+  "marco": "conflicto",
+  "resumen": "El presidente José Antonio Kast realizó su cuarto cambio de gabinete en nueve meses de gobierno, con Schalper reemplazando a Rau en Trabajo y Rincón asumiendo en Economía.",
   "por": "ia"
  },
  "medi-31002bf15cf0": {
@@ -687,16 +687,16 @@
  },
  "econ-cc0927e447a0": {
   "nombre": "Nuevo bono por hijo anunciado por Kast",
-  "busqueda": "Bono Niñez",
+  "busqueda": "bono hijo",
   "marco": "economia",
-  "resumen": "El Presidente José Antonio Kast anunció y firmó un proyecto de ley para un bono extraordinario de apoyo a la niñez de hasta $100 mil por hijo, con un pago base de $50 mil que puede duplicarse en caso de cesantía prolongada.",
+  "resumen": "El Presidente José Antonio Kast anunció y firmó un proyecto de ley para un bono extraordinario de apoyo a la niñez, de hasta $100 mil por hijo según algunos titulares y de $50 mil según otros, con requisitos y criterios de entrega en discusión.",
   "por": "ia"
  },
  "reli-2836e4c8a6c3": {
   "nombre": "Centenario de la coronación de la Virgen del Carmen",
   "busqueda": "Virgen del Carmen",
   "marco": "identidad",
-  "resumen": "Chile conmemora los 100 años de la coronación canónica de la Virgen del Carmen como Reina y Patrona de Chile, con misas, jubileos, procesiones y el lanzamiento de una Ruta Patrimonial que reúne lugares de devoción en distintas regiones.",
+  "resumen": "Se conmemoran los 100 años de la coronación de la Virgen del Carmen como Reina y Patrona de Chile, con misas, jubileos y el lanzamiento de una Ruta Patrimonial con lugares de devoción en distintas regiones del país.",
   "por": "ia"
  },
  "segu-baef6f3b5953": {
@@ -848,9 +848,9 @@
  },
  "gobi-f5134c57f4d3": {
   "nombre": "Cambio de gabinete con Ramírez y Schalper",
-  "busqueda": "cambio gabinete",
+  "busqueda": "Guillermo Ramírez",
   "marco": "conflicto",
-  "resumen": "El Presidente José Antonio Kast concretó un cambio de gabinete e incorporó a los diputados Guillermo Ramírez (UDI, nuevo ministro de Energía) y Diego Schalper (RN, ministro del Trabajo), en reemplazo de Ximena Rincón y Tomás Rau. Los titulares de medios de derecha lo presentan como una reincorporación de figuras de Chile Vamos al equipo ministerial; otros medios lo enmarcan como una polémica por la llegada de parlamentarios al gobierno y las críticas dentro del oficialismo.",
+  "resumen": "El Presidente José Antonio Kast concretó un cambio de gabinete con la incorporación de los diputados Guillermo Ramírez (UDI) como ministro de Energía y Diego Schalper (RN) como ministro del Trabajo, en reemplazo de Ximena Rincón y Tomás Rau. Medios de derecha y de izquierda coinciden en el hecho, pero varios titulares destacan la molestia al interior del Partido Republicano y las críticas por la llegada de dos parlamentarios de Chile Vamos al Ejecutivo.",
   "por": "ia"
  },
  "medi-d2cf8e73ec5b": {
@@ -889,10 +889,10 @@
   "por": "ia"
  },
  "ener-01d825a055c2": {
-  "nombre": "Crisis ambiental de Anglo American en Los Bronces",
+  "nombre": "Disculpas del CEO de Anglo American por Los Bronces",
   "busqueda": "Anglo American",
   "marco": "responsabilidad",
-  "resumen": "El CEO global de Anglo American, Duncan Wanblad, llegó a Chile para responder por la emergencia ambiental en Los Bronces, pidió disculpas y comprometió detener las descargas e investigar sus causas, mientras el ministro de Minería, Daniel Mas, respondió que se necesitan soluciones, no disculpas. Los medios de derecha y los de izquierda enfatizan respectivamente la respuesta de la empresa y las exigencias de rendición de cuentas.",
+  "resumen": "El CEO global de Anglo American, Duncan Wanblad, llegó a Chile, se disculpó con el país y comprometió detener las descargas e investigar la emergencia ambiental en Los Bronces, en medio de exigencias del Gobierno y la SMA.",
   "por": "ia"
  },
  "trab-c2be0b0c2c53": {
@@ -952,10 +952,10 @@
   "por": "ia"
  },
  "medi-4995d5ec9d1d": {
-  "nombre": "Zona de catástrofe por El Niño en la pesca",
-  "busqueda": "zona catástrofe",
-  "marco": "economia",
-  "resumen": "El Gobierno declara zona de catástrofe en comunas costeras del norte de Chile por los efectos de El Niño sobre la pesca artesanal.",
+  "nombre": "Zona de catástrofe por El Niño en el norte",
+  "busqueda": "Zona catástrofe",
+  "marco": "seguridad",
+  "resumen": "El Gobierno declaró zona afectada por catástrofe a comunas costeras del norte de Chile por los efectos de El Niño en la pesca artesanal.",
   "por": "ia"
  },
  "econ-49dcf7f11561": {
@@ -997,7 +997,7 @@
   "nombre": "Antonio Walker asume presidencia de la CPC",
   "busqueda": "Antonio Walker",
   "marco": "responsabilidad",
-  "resumen": "Antonio Walker asume la presidencia de la Confederación de la Producción y del Comercio (CPC), con el empleo como primera prioridad, y José Miguel Stegmeier asume la presidencia de la Sociedad Nacional de Agricultura (SNA) tras ese cambio. Los medios de derecha lo presentan como un llamado a retomar la política de acuerdos; la prensa de izquierda lo cubre con un tono más crítico y, en un caso, con la mención de cargos de la SMA contra Anglo American en el mismo bloque informativo.",
+  "resumen": "Antonio Walker asumió la presidencia de la Confederación de la Producción y del Comercio (CPC), con el empleo como primera prioridad, y José Miguel Stegmeier asumió la presidencia de la Sociedad Nacional de Agricultura (SNA) tras esa elección.",
   "por": "ia"
  },
  "econ-7dc37b4d5436": {
@@ -1011,7 +1011,7 @@
   "nombre": "Debate sobre revisar la Ley de 40 Horas",
   "busqueda": "40 horas",
   "marco": "conflicto",
-  "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas y luego aclaró que el cronograma de reducción de la jornada se mantiene.",
+  "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas, aunque luego aclaró que el cronograma de reducción de la jornada se mantiene.",
   "por": "ia"
  },
  "ener-ec6d597e9e62": {
@@ -1019,6 +1019,34 @@
   "busqueda": "Anglo American",
   "marco": "responsabilidad",
   "resumen": "La SMA, el Gobierno y autoridades regionales cuestionan a Anglo American por las descargas en Los Bronces y la información entregada, mientras la empresa asegura que se detuvieron el domingo y se abren diligencias e investigaciones sobre sus responsables. Los medios de derecha ponen el foco en el Gobierno de Boric y en la empresa que defiende su buena fe, mientras las voces de izquierda y ambientalistas exigen cierre y sanciones contra la compañía.",
+  "por": "ia"
+ },
+ "medi-82d32c07a467": {
+  "nombre": "Derrames de Anglo American en Los Bronces",
+  "busqueda": "Anglo American",
+  "marco": "responsabilidad",
+  "resumen": "La mina Los Bronces, de Anglo American, enfrenta cargos de la SMA y una querella por nuevos derrames que contaminaron el río Mapocho y el estero San Francisco, mientras el CEO mundial de la empresa viajó a Chile para responder por la crisis.",
+  "por": "ia"
+ },
+ "econ-8631fcf2dedd": {
+  "nombre": "Rechazo del IFE para cesantes",
+  "busqueda": "IFE cesantes",
+  "marco": "conflicto",
+  "resumen": "El Senado rechazó (o declaró inadmisible) el IFE para cesantes tras la reserva de constitucionalidad del ministro Quiroz, y la propuesta vuelve a la Cámara de Diputados.",
+  "por": "ia"
+ },
+ "medi-4ed667311884": {
+  "nombre": "Tornado en Puerto Montt",
+  "busqueda": "Puerto Montt",
+  "marco": "seguridad",
+  "resumen": "Un presunto tornado EF0 dañó viviendas y techumbres en Puerto Montt, con personas lesionadas según reportes de Senapred.",
+  "por": "ia"
+ },
+ "medi-7e8ecbd9c041": {
+  "nombre": "Alertas por altas temperaturas extremas en Chile",
+  "busqueda": "altas temperaturas",
+  "marco": "seguridad",
+  "resumen": "Meteorología, Senapred y la DMC emiten alertas por calor extremo, con temperaturas de hasta 37 a 38 °C, en distintas regiones del norte y centro del país.",
   "por": "ia"
  }
 }

@@ -4,70 +4,59 @@
   "candidatas": 20,
   "detalle": [
    {
-    "id": "medi-212a1bd63d6e",
-    "tema": "medio_ambiente",
-    "nombre": "Contaminación del río Mapocho por Los Bronces",
-    "fuentes": [
-     130,
-     66
-    ],
-    "queda": true,
-    "motivo": "coherente"
-   },
-   {
-    "id": "medi-1f2f8373d050",
+    "id": "medi-82d32c07a467",
     "tema": "medio_ambiente",
     "nombre": "Derrames de Anglo American en Los Bronces",
     "fuentes": [
-     96,
-     57
+     142,
+     59
     ],
     "queda": true,
-    "motivo": "la IA dijo mezcla, pero 100 % de la muestra es la misma noticia"
+    "motivo": "la IA dijo mezcla, pero 80 % de la muestra es la misma noticia"
    },
    {
     "id": "depo-34e6e3652fcf",
     "tema": "deporte_espectaculos",
-    "nombre": "Rechazo del IFE para cesantes",
+    "nombre": "Titulares navideños sin noticia común",
     "fuentes": [
-     88,
-     27
+     71,
+     0
     ],
     "queda": false,
-    "motivo": "mezcla (68 % de la muestra en la noticia principal)"
-   },
-   {
-    "id": "medi-398fdb3c9752",
-    "tema": "medio_ambiente",
-    "nombre": "Campaña de Conaf con IA contra incendios",
-    "fuentes": [
-     58,
-     25
-    ],
-    "queda": false,
-    "motivo": "mezcla (48 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
    },
    {
     "id": "gobi-1cdac8cd8a08",
     "tema": "gobierno_politica",
     "nombre": "Cuarto cambio de gabinete de Kast",
     "fuentes": [
-     44,
-     42
-    ],
-    "queda": true,
-    "motivo": "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas"
-   },
-   {
-    "id": "gobi-fe621e7d30bd",
-    "tema": "gobierno_politica",
-    "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
-    "fuentes": [
-     41,
-     41
+     57,
+     45
     ],
     "queda": true,
     "motivo": "coherente"
+   },
+   {
+    "id": "medi-4995d5ec9d1d",
+    "tema": "medio_ambiente",
+    "nombre": "Zona de catástrofe por El Niño en el norte",
+    "fuentes": [
+     36,
+     24
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 70 % de la muestra es la misma noticia"
+   },
+   {
+    "id": "econ-8631fcf2dedd",
+    "tema": "economia",
+    "nombre": "Rechazo del IFE para cesantes",
+    "fuentes": [
+     35,
+     34
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 98 % de la muestra es la misma noticia"
    },
    {
     "id": "econ-cc0927e447a0",
@@ -76,6 +65,61 @@
     "fuentes": [
      35,
      35
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "medi-4ed667311884",
+    "tema": "medio_ambiente",
+    "nombre": "Tornado en Puerto Montt",
+    "fuentes": [
+     33,
+     28
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 88 % de la muestra es la misma noticia"
+   },
+   {
+    "id": "medi-f9527f1135c5",
+    "tema": "medio_ambiente",
+    "nombre": "Campaña de prevención de incendios de Conaf",
+    "fuentes": [
+     32,
+     0
+    ],
+    "queda": false,
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+   },
+   {
+    "id": "medi-7e8ecbd9c041",
+    "tema": "medio_ambiente",
+    "nombre": "Alertas por altas temperaturas extremas en Chile",
+    "fuentes": [
+     31,
+     31
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "medi-fcd2cda25596",
+    "tema": "medio_ambiente",
+    "nombre": "Contaminación del río Mapocho por Los Bronces",
+    "fuentes": [
+     29,
+     17
+    ],
+    "queda": false,
+    "motivo": "mezcla (50 % de la muestra en la noticia principal)"
+   },
+   {
+    "id": "prob-e3ba0740cb1c",
+    "tema": "probidad_justicia",
+    "nombre": "Allanamientos y querellas contra exministro Poduje",
+    "fuentes": [
+     29,
+     28
     ],
     "queda": true,
     "motivo": "coherente"
@@ -94,24 +138,13 @@
    {
     "id": "segu-37ff16afe68c",
     "tema": "seguridad",
-    "nombre": "Prisiones preventivas por delitos diversos",
+    "nombre": "Prisiones preventivas en Chile",
     "fuentes": [
      27,
-     17
+     0
     ],
     "queda": false,
-    "motivo": "mezcla (57 % de la muestra en la noticia principal)"
-   },
-   {
-    "id": "econ-7dc37b4d5436",
-    "tema": "economia",
-    "nombre": "Proyecciones del IPoM de diciembre",
-    "fuentes": [
-     27,
-     23
-    ],
-    "queda": true,
-    "motivo": "coherente"
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
    },
    {
     "id": "gobi-f5134c57f4d3",
@@ -120,6 +153,17 @@
     "fuentes": [
      25,
      25
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "reli-2836e4c8a6c3",
+    "tema": "religion",
+    "nombre": "Centenario de la coronación de la Virgen del Carmen",
+    "fuentes": [
+     25,
+     23
     ],
     "queda": true,
     "motivo": "coherente"
@@ -149,76 +193,32 @@
    {
     "id": "trab-ccfb421cc90e",
     "tema": "trabajo_pensiones",
-    "nombre": "Cambio de ministro del Trabajo tras renuncia de Rau",
+    "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
     "fuentes": [
      24,
-     24
+     17
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "la IA dijo mezcla, pero 67 % de la muestra es la misma noticia"
    },
    {
-    "id": "reli-2836e4c8a6c3",
-    "tema": "religion",
-    "nombre": "Centenario de la coronación de la Virgen del Carmen",
+    "id": "gobi-c9733c9d7d93",
+    "tema": "gobierno_politica",
+    "nombre": "Matrimonio civil de Gabriel Boric en Punta Arenas",
     "fuentes": [
      24,
      24
     ],
-    "queda": true,
-    "motivo": "coherente"
+    "queda": false,
+    "motivo": "criterio del equipo: deporte o farándula sin debate público"
    },
    {
     "id": "ener-01d825a055c2",
     "tema": "energia_mineria",
-    "nombre": "Crisis ambiental de Anglo American en Los Bronces",
+    "nombre": "Disculpas del CEO de Anglo American por Los Bronces",
     "fuentes": [
      21,
      21
-    ],
-    "queda": true,
-    "motivo": "coherente"
-   },
-   {
-    "id": "ener-ec6d597e9e62",
-    "tema": "energia_mineria",
-    "nombre": "Crisis por derrame de Anglo American en Los Bronces",
-    "fuentes": [
-     19,
-     19
-    ],
-    "queda": true,
-    "motivo": "coherente"
-   },
-   {
-    "id": "segu-baef6f3b5953",
-    "tema": "seguridad",
-    "nombre": "Detención de Angélica Sepúlveda en calabozo",
-    "fuentes": [
-     19,
-     19
-    ],
-    "queda": true,
-    "motivo": "coherente"
-   },
-   {
-    "id": "tecn-856e9ea22755",
-    "tema": "tecnologia",
-    "nombre": "Inteligencia artificial en Chile",
-    "fuentes": [
-     19,
-     5
-    ],
-    "queda": false,
-    "motivo": "mezcla (19 % de la muestra en la noticia principal)"
-   },
-   {
-    "id": "inte-c0f9326472f2",
-    "tema": "internacional",
-    "nombre": "Veto de Trump a archivos Epstein",
-    "fuentes": [
-     19,
-     18
     ],
     "queda": true,
     "motivo": "coherente"
@@ -226,15 +226,15 @@
   ],
   "uniones": [
    {
-    "a": "Contaminación del río Mapocho por Los Bronces",
-    "b": "Derrames de Anglo American en Los Bronces",
-    "similitud": 0.28,
+    "a": "Cuarto cambio de gabinete de Kast",
+    "b": "Cambio de gabinete con Ramírez y Schalper",
+    "similitud": 0.41,
     "por": "contenido"
    },
    {
     "a": "Cuarto cambio de gabinete de Kast",
     "b": "Renuncia de Tomás Rau al Ministerio del Trabajo",
-    "similitud": 0.33,
+    "similitud": 0.36,
     "por": "contenido"
    }
   ]
