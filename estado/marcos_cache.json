@@ -686,10 +686,10 @@
   "por": "ia"
  },
  "econ-cc0927e447a0": {
-  "nombre": "Nuevo bono por hijo anunciado por Kast",
-  "busqueda": "bono hijo",
+  "nombre": "Nuevo bono extraordinario por hijo de Kast",
+  "busqueda": "Bono por hijo",
   "marco": "economia",
-  "resumen": "El Presidente José Antonio Kast anunció y firmó un proyecto de ley para un bono extraordinario de apoyo a la niñez, de hasta $100 mil por hijo según algunos titulares y de $50 mil según otros, con requisitos y criterios de entrega en discusión.",
+  "resumen": "El Presidente José Antonio Kast anunció un proyecto de ley para un bono extraordinario de apoyo a la niñez de hasta $100 mil por hijo, de $50 mil que sube a $100 mil en caso de cesantía prolongada, dirigido a familias vulnerables o con padres cesantes.",
   "por": "ia"
  },
  "reli-2836e4c8a6c3": {
@@ -847,10 +847,10 @@
   "por": "ia"
  },
  "gobi-f5134c57f4d3": {
-  "nombre": "Cambio de gabinete con Ramírez y Schalper",
+  "nombre": "Ingreso de Ramírez y Schalper al gabinete",
   "busqueda": "Guillermo Ramírez",
   "marco": "conflicto",
-  "resumen": "El Presidente José Antonio Kast concretó un cambio de gabinete con la incorporación de los diputados Guillermo Ramírez (UDI) como ministro de Energía y Diego Schalper (RN) como ministro del Trabajo, en reemplazo de Ximena Rincón y Tomás Rau. Medios de derecha y de izquierda coinciden en el hecho, pero varios titulares destacan la molestia al interior del Partido Republicano y las críticas por la llegada de dos parlamentarios de Chile Vamos al Ejecutivo.",
+  "resumen": "Guillermo Ramírez (UDI) y Diego Schalper (RN) se incorporan al gabinete del Presidente José Antonio Kast como ministros de Energía y Trabajo, en un nuevo cambio de gabinete. Ramírez deja la presidencia de la UDI y su escaño en la Cámara, y el nombramiento generó molestia en el Partido Republicano.",
   "por": "ia"
  },
  "medi-d2cf8e73ec5b": {
@@ -889,10 +889,10 @@
   "por": "ia"
  },
  "ener-01d825a055c2": {
-  "nombre": "Disculpas del CEO de Anglo American por Los Bronces",
-  "busqueda": "Anglo American",
+  "nombre": "Crisis ambiental por Los Bronces de Anglo American",
+  "busqueda": "Los Bronces",
   "marco": "responsabilidad",
-  "resumen": "El CEO global de Anglo American, Duncan Wanblad, llegó a Chile, se disculpó con el país y comprometió detener las descargas e investigar la emergencia ambiental en Los Bronces, en medio de exigencias del Gobierno y la SMA.",
+  "resumen": "El CEO global de Anglo American, Duncan Wanblad, llegó a Chile en medio de la crisis ambiental por descargas de Los Bronces que afectan el río Mapocho, donde ofreció disculpas, prometió una investigación y se reunió con el ministro de Minería, Daniel Mas. Los medios de derecha y los de izquierda enfatizan distintos aspectos del mismo hecho, según sus titulares.",
   "por": "ia"
  },
  "trab-c2be0b0c2c53": {
@@ -904,9 +904,9 @@
  },
  "trab-da2d31bc5402": {
   "nombre": "Debate sobre revisar la Ley de 40 Horas",
-  "busqueda": "40 horas",
-  "marco": "economia",
-  "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas y no descartó cambios en su implementación, para luego aclarar que se mantendrá el cronograma establecido por la ley.",
+  "busqueda": "Ley 40 horas",
+  "marco": "conflicto",
+  "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas y luego aclaró que se mantendrá el cronograma establecido por la ley, mientras la senadora Karol Cariola y la CUT rechazan cualquier flexibilización.",
   "por": "ia"
  },
  "medi-8ac74eb5e383": {
@@ -953,9 +953,9 @@
  },
  "medi-4995d5ec9d1d": {
   "nombre": "Zona de catástrofe por El Niño en el norte",
-  "busqueda": "Zona catástrofe",
-  "marco": "seguridad",
-  "resumen": "El Gobierno declaró zona afectada por catástrofe a comunas costeras del norte de Chile por los efectos de El Niño en la pesca artesanal.",
+  "busqueda": "zona catástrofe",
+  "marco": "economia",
+  "resumen": "El Gobierno declaró zona afectada por catástrofe a 19 comunas costeras del norte, desde Arica y Parinacota hasta Coquimbo, por los efectos de El Niño en la pesca artesanal.",
   "por": "ia"
  },
  "econ-49dcf7f11561": {
@@ -1047,6 +1047,55 @@
   "busqueda": "altas temperaturas",
   "marco": "seguridad",
   "resumen": "Meteorología, Senapred y la DMC emiten alertas por calor extremo, con temperaturas de hasta 37 a 38 °C, en distintas regiones del norte y centro del país.",
+  "por": "ia"
+ },
+ "medi-52ef171762de": {
+  "nombre": "Descargas mineras de Anglo American al Mapocho",
+  "busqueda": "Anglo American",
+  "marco": "conflicto",
+  "resumen": "Anglo American Los Bronces descargó solución con metales al estero San Francisco, afluente del río Mapocho, y la SMA ha pedido paralizar la faena y formulado cargos.",
+  "por": "ia"
+ },
+ "gobi-2f10234062d8": {
+  "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
+  "busqueda": "Tomás Rau",
+  "marco": "conflicto",
+  "resumen": "El ministro del Trabajo, Tomás Rau, renunció al gobierno de José Antonio Kast por diferencias de criterio con Hacienda sobre prioridades, y Diego Schalper asumió en su reemplazo.",
+  "por": "ia"
+ },
+ "medi-e1df69287fe4": {
+  "nombre": "Tornado EF0 afecta viviendas en Puerto Montt",
+  "busqueda": "tornado Puerto Montt",
+  "marco": "seguridad",
+  "resumen": "Un presunto tornado categoría EF0, con vientos de entre 105 y 137 km/h, dañó viviendas y techumbres en Puerto Montt, región de Los Lagos, y dejó personas lesionadas, con cifras de viviendas afectadas que varían entre 35 y 81 según los reportes.",
+  "por": "ia"
+ },
+ "econ-d147c08aff7a": {
+  "nombre": "Antonio Walker asume presidencia de la CPC",
+  "busqueda": "Antonio Walker",
+  "marco": "soluciones",
+  "resumen": "Antonio Walker fue elegido presidente de la Confederación de la Producción y del Comercio (CPC) para el período 2027-2028, con el empleo como primera prioridad, y José Miguel Stegmeier asumió la presidencia de la Sociedad Nacional de Agricultura (SNA).",
+  "por": "ia"
+ },
+ "econ-c2be0b0c2c53": {
+  "nombre": "Rechazo del Senado al IFE para cesantes",
+  "busqueda": "IFE cesantes",
+  "marco": "conflicto",
+  "resumen": "El Senado rechazó las propuestas de IFE para cesantes tras la reserva de constitucionalidad del ministro Quiroz, y el proyecto vuelve a la Cámara de Diputados. Los medios de derecha lo presentan como una contención frente a propuestas populistas, mientras los medios de izquierda lo presentan como un rechazo que deja sin apoyo a personas cesantes.",
+  "por": "ia"
+ },
+ "prob-cf5058b69b56": {
+  "nombre": "Crisis ambiental de Anglo American en Chile",
+  "busqueda": "Anglo American",
+  "marco": "responsabilidad",
+  "resumen": "Anglo American enfrenta investigaciones, querellas, imputaciones y consultas en Chile por contaminación del río Mapocho y otras denuncias ambientales, además de cuestionamientos por donaciones y vínculos políticos y legales.",
+  "por": "ia"
+ },
+ "trab-0fb8a89f5f0b": {
+  "nombre": "Cambio de ministro del Trabajo",
+  "busqueda": "Rau Schalper",
+  "marco": "responsabilidad",
+  "resumen": "El presidente José Antonio Kast aceptó la renuncia del ministro del Trabajo, Tomás Rau, en medio de la crisis de desempleo, y Diego Schalper asumió el cargo tras la salida.",
   "por": "ia"
  }
 }

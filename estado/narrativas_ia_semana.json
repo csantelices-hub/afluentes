@@ -238,5 +238,240 @@
     "por": "contenido"
    }
   ]
+ },
+ "2026-12-23": {
+  "fecha": "2026-12-23",
+  "candidatas": 20,
+  "detalle": [
+   {
+    "id": "medi-52ef171762de",
+    "tema": "medio_ambiente",
+    "nombre": "Descargas mineras de Anglo American al Mapocho",
+    "fuentes": [
+     139,
+     46
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 82 % de la muestra es la misma noticia"
+   },
+   {
+    "id": "depo-02541a5fcfee",
+    "tema": "deporte_espectaculos",
+    "nombre": "Sin noticia común entre titulares",
+    "fuentes": [
+     64,
+     0
+    ],
+    "queda": false,
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+   },
+   {
+    "id": "gobi-2f10234062d8",
+    "tema": "gobierno_politica",
+    "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
+    "fuentes": [
+     54,
+     43
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "medi-7e8ecbd9c041",
+    "tema": "medio_ambiente",
+    "nombre": "Alertas por calor extremo en Chile",
+    "fuentes": [
+     43,
+     20
+    ],
+    "queda": false,
+    "motivo": "mezcla (50 % de la muestra en la noticia principal)"
+   },
+   {
+    "id": "econ-cc0927e447a0",
+    "tema": "economia",
+    "nombre": "Nuevo bono extraordinario por hijo de Kast",
+    "fuentes": [
+     38,
+     38
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "medi-4995d5ec9d1d",
+    "tema": "medio_ambiente",
+    "nombre": "Zona de catástrofe por El Niño en el norte",
+    "fuentes": [
+     37,
+     27
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 75 % de la muestra es la misma noticia"
+   },
+   {
+    "id": "medi-398fdb3c9752",
+    "tema": "medio_ambiente",
+    "nombre": "Campaña de Conaf con IA sobre incendios",
+    "fuentes": [
+     35,
+     22
+    ],
+    "queda": false,
+    "motivo": "mezcla (40 % de la muestra en la noticia principal)"
+   },
+   {
+    "id": "medi-e1df69287fe4",
+    "tema": "medio_ambiente",
+    "nombre": "Tornado EF0 afecta viviendas en Puerto Montt",
+    "fuentes": [
+     31,
+     31
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "econ-d147c08aff7a",
+    "tema": "economia",
+    "nombre": "Antonio Walker asume presidencia de la CPC",
+    "fuentes": [
+     28,
+     28
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "medi-7146f31b744c",
+    "tema": "medio_ambiente",
+    "nombre": "Equipo fiscal contra delitos ambientales por Los Bronces",
+    "fuentes": [
+     25,
+     13
+    ],
+    "queda": false,
+    "motivo": "mezcla (45 % de la muestra en la noticia principal)"
+   },
+   {
+    "id": "ener-01d825a055c2",
+    "tema": "energia_mineria",
+    "nombre": "Crisis ambiental por Los Bronces de Anglo American",
+    "fuentes": [
+     25,
+     25
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "reli-2836e4c8a6c3",
+    "tema": "religion",
+    "nombre": "Centenario de la coronación de la Virgen del Carmen",
+    "fuentes": [
+     25,
+     25
+    ],
+    "queda": false,
+    "motivo": "criterio del equipo: efeméride sin anuncio ni polémica"
+   },
+   {
+    "id": "gobi-f5134c57f4d3",
+    "tema": "gobierno_politica",
+    "nombre": "Ingreso de Ramírez y Schalper al gabinete",
+    "fuentes": [
+     24,
+     24
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "gobi-c9733c9d7d93",
+    "tema": "gobierno_politica",
+    "nombre": "Matrimonio civil de Gabriel Boric en Punta Arenas",
+    "fuentes": [
+     24,
+     24
+    ],
+    "queda": false,
+    "motivo": "criterio del equipo: deporte o farándula sin debate público"
+   },
+   {
+    "id": "trab-da2d31bc5402",
+    "tema": "trabajo_pensiones",
+    "nombre": "Debate sobre revisar la Ley de 40 Horas",
+    "fuentes": [
+     24,
+     24
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "econ-c2be0b0c2c53",
+    "tema": "economia",
+    "nombre": "Rechazo del Senado al IFE para cesantes",
+    "fuentes": [
+     23,
+     23
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "prob-cf5058b69b56",
+    "tema": "probidad_justicia",
+    "nombre": "Crisis ambiental de Anglo American en Chile",
+    "fuentes": [
+     22,
+     22
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 100 % de la muestra es la misma noticia"
+   },
+   {
+    "id": "trab-0fb8a89f5f0b",
+    "tema": "trabajo_pensiones",
+    "nombre": "Cambio de ministro del Trabajo",
+    "fuentes": [
+     21,
+     15
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 66 % de la muestra es la misma noticia"
+   },
+   {
+    "id": "otro-68f695492056",
+    "tema": "otros",
+    "nombre": "Saludos y mensajes navideños",
+    "fuentes": [
+     19,
+     0
+    ],
+    "queda": false,
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+   }
+  ],
+  "uniones": [
+   {
+    "a": "Descargas mineras de Anglo American al Mapocho",
+    "b": "Crisis ambiental por Los Bronces de Anglo American",
+    "similitud": 0.26,
+    "por": "contenido"
+   },
+   {
+    "a": "Renuncia de Tomás Rau al Ministerio del Trabajo",
+    "b": "Ingreso de Ramírez y Schalper al gabinete",
+    "similitud": 0.28,
+    "por": "contenido"
+   },
+   {
+    "a": "Renuncia de Tomás Rau al Ministerio del Trabajo",
+    "b": "Cambio de ministro del Trabajo",
+    "similitud": 0.46,
+    "por": "contenido"
+   }
+  ]
  }
 }

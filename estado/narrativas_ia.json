@@ -1,36 +1,58 @@
 {
- "fecha": "2026-12-22",
+ "fecha": "2026-12-23",
  "candidatas": 20,
  "detalle": [
   {
-   "id": "medi-82d32c07a467",
+   "id": "medi-52ef171762de",
    "tema": "medio_ambiente",
-   "nombre": "Derrames de Anglo American en Los Bronces",
+   "nombre": "Descargas mineras de Anglo American al Mapocho",
    "fuentes": [
-    142,
-    59
+    139,
+    46
    ],
    "queda": true,
-   "motivo": "la IA dijo mezcla, pero 80 % de la muestra es la misma noticia"
+   "motivo": "la IA dijo mezcla, pero 82 % de la muestra es la misma noticia"
   },
   {
-   "id": "depo-34e6e3652fcf",
+   "id": "depo-02541a5fcfee",
    "tema": "deporte_espectaculos",
-   "nombre": "Titulares navideños sin noticia común",
+   "nombre": "Sin noticia común entre titulares",
    "fuentes": [
-    71,
+    64,
     0
    ],
    "queda": false,
    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
   },
   {
-   "id": "gobi-1cdac8cd8a08",
+   "id": "gobi-2f10234062d8",
    "tema": "gobierno_politica",
-   "nombre": "Cuarto cambio de gabinete de Kast",
+   "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
    "fuentes": [
-    57,
-    45
+    54,
+    43
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "medi-7e8ecbd9c041",
+   "tema": "medio_ambiente",
+   "nombre": "Alertas por calor extremo en Chile",
+   "fuentes": [
+    43,
+    20
+   ],
+   "queda": false,
+   "motivo": "mezcla (50 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "econ-cc0927e447a0",
+   "tema": "economia",
+   "nombre": "Nuevo bono extraordinario por hijo de Kast",
+   "fuentes": [
+    38,
+    38
    ],
    "queda": true,
    "motivo": "coherente"
@@ -40,60 +62,27 @@
    "tema": "medio_ambiente",
    "nombre": "Zona de catástrofe por El Niño en el norte",
    "fuentes": [
-    36,
-    24
+    37,
+    27
    ],
    "queda": true,
-   "motivo": "la IA dijo mezcla, pero 70 % de la muestra es la misma noticia"
+   "motivo": "la IA dijo mezcla, pero 75 % de la muestra es la misma noticia"
   },
   {
-   "id": "econ-8631fcf2dedd",
-   "tema": "economia",
-   "nombre": "Rechazo del IFE para cesantes",
+   "id": "medi-398fdb3c9752",
+   "tema": "medio_ambiente",
+   "nombre": "Campaña de Conaf con IA sobre incendios",
    "fuentes": [
     35,
-    34
-   ],
-   "queda": true,
-   "motivo": "la IA dijo mezcla, pero 98 % de la muestra es la misma noticia"
-  },
-  {
-   "id": "econ-cc0927e447a0",
-   "tema": "economia",
-   "nombre": "Nuevo bono por hijo anunciado por Kast",
-   "fuentes": [
-    35,
-    35
-   ],
-   "queda": true,
-   "motivo": "coherente"
-  },
-  {
-   "id": "medi-4ed667311884",
-   "tema": "medio_ambiente",
-   "nombre": "Tornado en Puerto Montt",
-   "fuentes": [
-    33,
-    28
-   ],
-   "queda": true,
-   "motivo": "la IA dijo mezcla, pero 88 % de la muestra es la misma noticia"
-  },
-  {
-   "id": "medi-f9527f1135c5",
-   "tema": "medio_ambiente",
-   "nombre": "Campaña de prevención de incendios de Conaf",
-   "fuentes": [
-    32,
-    0
+    22
    ],
    "queda": false,
-   "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+   "motivo": "mezcla (40 % de la muestra en la noticia principal)"
   },
   {
-   "id": "medi-7e8ecbd9c041",
+   "id": "medi-e1df69287fe4",
    "tema": "medio_ambiente",
-   "nombre": "Alertas por altas temperaturas extremas en Chile",
+   "nombre": "Tornado EF0 afecta viviendas en Puerto Montt",
    "fuentes": [
     31,
     31
@@ -102,29 +91,7 @@
    "motivo": "coherente"
   },
   {
-   "id": "medi-fcd2cda25596",
-   "tema": "medio_ambiente",
-   "nombre": "Contaminación del río Mapocho por Los Bronces",
-   "fuentes": [
-    29,
-    17
-   ],
-   "queda": false,
-   "motivo": "mezcla (50 % de la muestra en la noticia principal)"
-  },
-  {
-   "id": "prob-e3ba0740cb1c",
-   "tema": "probidad_justicia",
-   "nombre": "Allanamientos y querellas contra exministro Poduje",
-   "fuentes": [
-    29,
-    28
-   ],
-   "queda": true,
-   "motivo": "coherente"
-  },
-  {
-   "id": "econ-423ef76aa142",
+   "id": "econ-d147c08aff7a",
    "tema": "economia",
    "nombre": "Antonio Walker asume presidencia de la CPC",
    "fuentes": [
@@ -135,20 +102,20 @@
    "motivo": "coherente"
   },
   {
-   "id": "segu-37ff16afe68c",
-   "tema": "seguridad",
-   "nombre": "Prisiones preventivas en Chile",
+   "id": "medi-7146f31b744c",
+   "tema": "medio_ambiente",
+   "nombre": "Equipo fiscal contra delitos ambientales por Los Bronces",
    "fuentes": [
-    27,
-    0
+    25,
+    13
    ],
    "queda": false,
-   "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+   "motivo": "mezcla (45 % de la muestra en la noticia principal)"
   },
   {
-   "id": "gobi-f5134c57f4d3",
-   "tema": "gobierno_politica",
-   "nombre": "Cambio de gabinete con Ramírez y Schalper",
+   "id": "ener-01d825a055c2",
+   "tema": "energia_mineria",
+   "nombre": "Crisis ambiental por Los Bronces de Anglo American",
    "fuentes": [
     25,
     25
@@ -162,43 +129,21 @@
    "nombre": "Centenario de la coronación de la Virgen del Carmen",
    "fuentes": [
     25,
-    23
+    25
    ],
-   "queda": true,
-   "motivo": "coherente"
+   "queda": false,
+   "motivo": "criterio del equipo: efeméride sin anuncio ni polémica"
   },
   {
-   "id": "prob-2f0ec896d9f4",
-   "tema": "probidad_justicia",
-   "nombre": "Anulación del juicio caso SQM",
+   "id": "gobi-f5134c57f4d3",
+   "tema": "gobierno_politica",
+   "nombre": "Ingreso de Ramírez y Schalper al gabinete",
    "fuentes": [
     24,
     24
    ],
    "queda": true,
    "motivo": "coherente"
-  },
-  {
-   "id": "trab-7e828bdec126",
-   "tema": "trabajo_pensiones",
-   "nombre": "Debate sobre revisar la Ley de 40 Horas",
-   "fuentes": [
-    24,
-    24
-   ],
-   "queda": true,
-   "motivo": "coherente"
-  },
-  {
-   "id": "trab-ccfb421cc90e",
-   "tema": "trabajo_pensiones",
-   "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
-   "fuentes": [
-    24,
-    17
-   ],
-   "queda": true,
-   "motivo": "la IA dijo mezcla, pero 67 % de la muestra es la misma noticia"
   },
   {
    "id": "gobi-c9733c9d7d93",
@@ -212,28 +157,78 @@
    "motivo": "criterio del equipo: deporte o farándula sin debate público"
   },
   {
-   "id": "ener-01d825a055c2",
-   "tema": "energia_mineria",
-   "nombre": "Disculpas del CEO de Anglo American por Los Bronces",
+   "id": "trab-da2d31bc5402",
+   "tema": "trabajo_pensiones",
+   "nombre": "Debate sobre revisar la Ley de 40 Horas",
    "fuentes": [
-    21,
-    21
+    24,
+    24
    ],
    "queda": true,
    "motivo": "coherente"
+  },
+  {
+   "id": "econ-c2be0b0c2c53",
+   "tema": "economia",
+   "nombre": "Rechazo del Senado al IFE para cesantes",
+   "fuentes": [
+    23,
+    23
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "prob-cf5058b69b56",
+   "tema": "probidad_justicia",
+   "nombre": "Crisis ambiental de Anglo American en Chile",
+   "fuentes": [
+    22,
+    22
+   ],
+   "queda": true,
+   "motivo": "la IA dijo mezcla, pero 100 % de la muestra es la misma noticia"
+  },
+  {
+   "id": "trab-0fb8a89f5f0b",
+   "tema": "trabajo_pensiones",
+   "nombre": "Cambio de ministro del Trabajo",
+   "fuentes": [
+    21,
+    15
+   ],
+   "queda": true,
+   "motivo": "la IA dijo mezcla, pero 66 % de la muestra es la misma noticia"
+  },
+  {
+   "id": "otro-68f695492056",
+   "tema": "otros",
+   "nombre": "Saludos y mensajes navideños",
+   "fuentes": [
+    19,
+    0
+   ],
+   "queda": false,
+   "motivo": "mezcla (0 % de la muestra en la noticia principal)"
   }
  ],
  "uniones": [
   {
-   "a": "Cuarto cambio de gabinete de Kast",
-   "b": "Cambio de gabinete con Ramírez y Schalper",
-   "similitud": 0.41,
+   "a": "Descargas mineras de Anglo American al Mapocho",
+   "b": "Crisis ambiental por Los Bronces de Anglo American",
+   "similitud": 0.26,
    "por": "contenido"
   },
   {
-   "a": "Cuarto cambio de gabinete de Kast",
-   "b": "Renuncia de Tomás Rau al Ministerio del Trabajo",
-   "similitud": 0.36,
+   "a": "Renuncia de Tomás Rau al Ministerio del Trabajo",
+   "b": "Ingreso de Ramírez y Schalper al gabinete",
+   "similitud": 0.28,
+   "por": "contenido"
+  },
+  {
+   "a": "Renuncia de Tomás Rau al Ministerio del Trabajo",
+   "b": "Cambio de ministro del Trabajo",
+   "similitud": 0.46,
    "por": "contenido"
   }
  ]

@@ -1,40 +1,16 @@
 {
- "fecha": "2026-12-22",
- "titulares": 234,
+ "fecha": "2026-12-23",
+ "titulares": 1539,
  "fuentes_sin_datos": [
   {
-   "fuente": "Costa Humboldt",
-   "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Revista Boxeadores",
-   "nicho": "futbol",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Mujeres Empresarias",
+   "fuente": "CEP Centro de Estudios Públicos",
    "nicho": "finanzas",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Corporación Humanas",
-   "nicho": "hogar",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Canal 2 San Antonio",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Diario Mapuche",
-   "nicho": "pueblos",
+   "fuente": "El PUClítico",
+   "nicho": "jovenes",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -51,30 +27,19 @@
    "motivo": "error"
   }
  ],
- "caidas_bruscas": [
-  "Conadecus (consumidores)",
-  "Confusam",
-  "Fundación Nodo XXI",
-  "Irací Hassler",
-  "Luis Fernando Sánchez",
-  "Obispado de Iquique",
-  "Paulina Núñez",
-  "Radio Universidad de Chile",
-  "Salesianos Chile",
-  "Tu Deporte Radio (TDR Conce)"
- ],
+ "caidas_bruscas": [],
  "google": {
-  "consultadas": 324,
+  "consultadas": 316,
   "fallidas": 0,
   "caido": false
  },
  "instagram": {
-  "publicaciones": 1,
+  "publicaciones": 364,
   "cuentas_con_error": 0,
-  "consultas": 9,
-  "pendientes": 475,
+  "consultas": 80,
+  "pendientes": 399,
   "en_pausa": 8,
-  "parada": "Meta informa 88% del tope usado",
-  "al_dia": 14
+  "parada": "presupuesto de 80 consultas",
+  "al_dia": 19
  }
 }

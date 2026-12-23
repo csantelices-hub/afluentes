@@ -504,6 +504,29 @@
    "entrada": 90640,
    "salida": 5258,
    "llamadas": 23
+  },
+  {
+   "fecha": "2026-12-23",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 22,
+     "entrada": 121173,
+     "salida": 19782
+    },
+    "narrativas": {
+     "llamadas": 22,
+     "entrada": 81693,
+     "salida": 4167
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 9036,
+     "salida": 1401
+    }
+   },
+   "entrada": 211902,
+   "salida": 25350,
+   "llamadas": 45
   }
  ]
 }
