@@ -1,0 +1,169 @@
+{
+ "fecha": "2026-12-23",
+ "dias": 60,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 8,
+  "motores": {
+   "yahoo": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "bing": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "expertas_expertasennada",
+   "nicho": "x",
+   "nombre": "Expertas en Nada",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "expertasennada",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "expertas_expertasennadapodcast",
+   "nicho": "x",
+   "nombre": "Expertas en Nada",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "expertasennadapodcast",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "expertas_expertas.en.nada",
+   "nicho": "x",
+   "nombre": "Expertas en Nada",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "expertas.en.nada",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "cctvalpo_camaracomerciovalpo",
+   "nicho": "x",
+   "nombre": "Cámara de Comercio y Turismo de Valparaíso",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "camaracomerciovalpo",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "expertas_expertasennada_",
+   "nicho": "x",
+   "nombre": "Expertas en Nada",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "expertasennada_",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "cctvalpo_cctvalpo",
+   "nicho": "x",
+   "nombre": "Cámara de Comercio y Turismo de Valparaíso",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cctvalpo",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "cctvalpo_cctvalparaiso",
+   "nicho": "x",
+   "nombre": "Cámara de Comercio y Turismo de Valparaíso",
+   "accion": null,
+   "notas": [],
+   "ig_descartados": [
+    {
+     "handle": "cctvalparaiso",
+     "error": "110: Invalid user id",
+     "origen": "planilla"
+    }
+   ],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "cctvalpo_camaravalparaiso",
+   "nicho": "x",
+   "nombre": "Cámara de Comercio y Turismo de Valparaíso",
+   "accion": null,
+   "notas": [],
+   "instagram": {
+    "handle": "camaravalparaiso",
+    "nombre": "Câmara Municipal de Valparaíso",
+    "seguidores": 598,
+    "publicaciones": 5,
+    "ultima": "2019-05-16",
+    "ultimos_30": 0,
+    "origen": "planilla",
+    "parecido": 0.5
+   },
+   "ultima": "2019-05-16",
+   "activa": false
+  }
+ ]
+}
