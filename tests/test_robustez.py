@@ -124,3 +124,32 @@ def test_vias_que_no_sirven_se_prueban_una_vez_por_semana(monkeypatch):
     assert not rm._toca({"rss_fallas": 3, "rss_probado": "2026-12-22"}, "rss_fallas", 3, "rss_probado")
     assert rm._toca({"rss_fallas": 9, "rss_probado": "2026-12-16"}, "rss_fallas", 3, "rss_probado")  # una vez por semana
     assert not rm._toca({"google_vacio": 14, "google_probado": "2026-12-20"}, "google_vacio", 14, "google_probado")
+
+
+def test_guardar_descarta_fechas_viejas_salvo_instagram(tmp_path, monkeypatch):
+    import datetime as dt
+    from afluentes import recolectar_medios as rm
+    monkeypatch.setattr(rm, "DATOS", tmp_path)
+    (tmp_path / "articulos").mkdir()
+    monkeypatch.setattr(rm, "hoy", lambda: dt.date(2026, 12, 23))
+    monkeypatch.setattr(rm, "es_ruido", lambda it: False)
+    base = {"fuente": "F", "nicho": "x"}
+    items = [base | {"titulo": "Nota de hoy", "enlace": "a", "fecha": "2026-12-23", "canal": "google"},
+             base | {"titulo": "Nota de 2024 mal fechada", "enlace": "b", "fecha": "2024-07-25", "canal": "google"},
+             base | {"titulo": "Post de hace 10 días", "enlace": "c", "fecha": "2026-12-13", "canal": "instagram"}]
+    assert rm.guardar(items) == 2
+    assert not (tmp_path / "articulos" / "2024-07-25.jsonl").exists()
+    assert (tmp_path / "articulos" / "2026-12-13.jsonl").exists()
+
+
+def test_silenciosas_separa_errores_de_fuentes_que_publican_poco(tmp_path, monkeypatch):
+    import json
+    from afluentes import recolectar_medios as rm
+    salud = tmp_path / "salud.json"
+    salud.write_text(json.dumps({
+        "A": {"nicho": "n", "canales": {"youtube": {"ultimo_dato": None, "error": "HTTPError: 404"}}},
+        "B": {"nicho": "n", "canales": {"web": {"ultimo_dato": "2026-11-01", "error": None}}}}))
+    monkeypatch.setattr(rm, "SALUD", salud)
+    monkeypatch.setattr(rm, "todas_las_fuentes", lambda: [("n", {"nombre": "A", "youtube": "@a"}), ("n", {"nombre": "B", "dominio": "b.cl"})])
+    s = rm.silenciosas(7)
+    assert [(x["fuente"], x["tipo"]) for x in s] == [("A", "error"), ("B", "poco")]

@@ -431,9 +431,13 @@
   function pintarSalud() {
     const s = S.datos.salud_fuentes || [];
     const CAN = { web: "sitio web", youtube: "YouTube", instagram: "Instagram" };
-    $("salud").innerHTML = `<summary>Estado de las fuentes (${s.length ? s.length + " canales sin datos hace 7 días o más" : "todas trayendo datos"})</summary>
-      ${s.length ? `<p>Estos canales no han traído nada en la última semana. Puede ser un dominio o cuenta mal escrita, una cuenta que no es profesional (Instagram), una cuenta que dejó de publicar o un sitio que Google no indexa. Se corrigen en la planilla «Fuentes de Afluentes».</p>
-      <ul style="font-size:13px;color:var(--ink2)">${s.map((x) => `<li><strong>${esc(x.fuente)}</strong> (${esc(nNicho(x.nicho))}) · ${esc(CAN[x.canal] || x.canal)} · ${x.ultimo_dato ? "último dato " + esc(fechaLarga(x.ultimo_dato)) : "nunca ha traído datos"}${x.ultima_publicacion && x.ultima_publicacion !== x.ultimo_dato ? ` · la cuenta no publica desde ${esc(fechaAnio(x.ultima_publicacion))}` : ""}${x.pausa_hasta ? ` · en pausa hasta ${esc(fechaLarga(x.pausa_hasta))}` : ""}${x.error ? ` · <span class="muted">${esc(x.error.slice(0, 90))}</span>` : ""}</li>`).join("")}</ul>` : ""}`;
+    // «error»: el canal falló al leerlo (hay que revisarlo); «poco»: se leyó bien y no trajo nada (publica poco).
+    const err = s.filter((x) => (x.tipo || (x.error ? "error" : "poco")) === "error"), poco = s.filter((x) => !err.includes(x));
+    const item = (x) => `<li><strong>${esc(x.fuente)}</strong> (${esc(nNicho(x.nicho))}) · ${esc(CAN[x.canal] || x.canal)} · ${x.ultimo_dato ? "último dato " + esc(fechaLarga(x.ultimo_dato)) : "nunca ha traído datos"}${x.ultima_publicacion && x.ultima_publicacion !== x.ultimo_dato ? ` · la cuenta no publica desde ${esc(fechaAnio(x.ultima_publicacion))}` : ""}${x.pausa_hasta ? ` · en pausa hasta ${esc(fechaLarga(x.pausa_hasta))}` : ""}${x.error ? ` · <span class="muted">${esc(x.error.slice(0, 90))}</span>` : ""}</li>`;
+    const lista = (xs) => `<ul style="font-size:13px;color:var(--ink2)">${xs.map(item).join("")}</ul>`;
+    $("salud").innerHTML = `<summary>Estado de las fuentes (${err.length ? err.length + (err.length === 1 ? " canal con error" : " canales con error") : "ninguna con error"}${poco.length ? ` · ${poco.length} sin publicaciones esta semana` : ""})</summary>
+      ${err.length ? `<p><strong>Con error: hay que revisarlas.</strong> El canal falló al leerlo: dominio o cuenta mal escrita, cuenta de Instagram que no es profesional, o sitio caído o bloqueado. Se corrigen en la planilla «Fuentes de Afluentes».</p>${lista(err)}` : "<p>Ningún canal falló al leerlo.</p>"}
+      ${poco.length ? `<details><summary>Publican poco (${poco.length}): se leyeron bien, pero no trajeron nada en 7 días</summary><p class="small muted">Es lo normal en organizaciones que publican de vez en cuando o en sitios que Google no indexa. No es una falla: no hay que corregirlas.</p>${lista(poco)}</details>` : ""}`;
   }
 
   function descargarCSV() {

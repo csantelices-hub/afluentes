@@ -242,16 +242,29 @@ def _clave_titulo(a: dict) -> tuple:
     return (a.get("fuente"), normalizar(a.get("titulo") or "")[:120])
 
 
+ANTIGUEDAD_MAXIMA = 8
+
+
 def guardar(items: list[dict]) -> int:
     """Anexa por fecha de publicación, sin repetir enlaces ni el mismo titular de la misma fuente en 3 días
     (Google cambia el enlace de una misma nota). Si una publicación de YouTube o Instagram ya estaba,
     actualiza sus vistas e interacciones. Devuelve cuántas eran nuevas."""
     por_dia: dict[str, list[dict]] = {}
     manana = (hoy() + dt.timedelta(days=1)).isoformat()
+    # Ninguna vía mira más de 7 días atrás: lo que llega más antiguo viene mal fechado (Google Noticias devolvió en
+    # dic-2026 una nota de 2024 como reciente) y, guardado en su día, cambiaba las cifras de semanas ya cerradas.
+    # Instagram queda fuera: cada cuenta se lee cuando le toca y trae legítimamente hasta 10 días atrás.
+    viejo = (hoy() - dt.timedelta(days=ANTIGUEDAD_MAXIMA)).isoformat()
+    descartadas = 0
     for it in items:
         if it["fecha"] > manana:  # feeds mal fechados (a veces traen años futuros)
             it["fecha"] = hoy().isoformat()
+        if it["fecha"] < viejo and it.get("canal") != "instagram":
+            descartadas += 1
+            continue
         por_dia.setdefault(it["fecha"], []).append(it)
+    if descartadas:
+        log.info("Publicaciones con fecha de más de %s días: %s, no se guardan", ANTIGUEDAD_MAXIMA, descartadas)
     nuevos = 0
     for dia in list(por_dia):
         por_dia[dia] = [it for it in por_dia[dia] if not es_ruido(it)]
@@ -540,7 +553,9 @@ def silenciosas(dias: int = 7) -> list[dict]:
         nicho, canales = vigentes[nombre]
         for canal, c in s["canales"].items():
             if canal in canales and (c.get("ultimo_dato") or "0000") < limite:
-                fila = {"fuente": nombre, "nicho": nicho, "canal": canal,
+                # «error»: el canal falló en la última lectura (cuenta o sitio mal escrito, caído, bloqueado);
+                # «poco»: se leyó bien pero no trajo nada, lo normal en fuentes que publican poco.
+                fila = {"fuente": nombre, "nicho": nicho, "canal": canal, "tipo": "error" if c.get("error") else "poco",
                         "ultimo_dato": c.get("ultimo_dato"), "error": c.get("error")}
                 ultima = (c.get("diagnostico") or {}).get("mas_reciente")
                 if ultima:
@@ -548,6 +563,7 @@ def silenciosas(dias: int = 7) -> list[dict]:
                 if c.get("pausa_hasta"):
                     fila["pausa_hasta"] = c["pausa_hasta"]
                 salida.append(fila)
+    salida.sort(key=lambda x: (x["tipo"] != "error", x["nicho"], x["fuente"]))
     return salida
 
 
