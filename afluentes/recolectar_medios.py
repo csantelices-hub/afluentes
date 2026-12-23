@@ -115,12 +115,13 @@ def _dominio_de(url: str) -> str:
     return host[4:] if host.startswith("www.") else host
 
 
-def google_lote(dominios: list[str], dias: int = 2) -> dict[str, list[dict]]:
-    """Una consulta para varios dominios. Si viene llena (Google corta en ~100), se consulta uno por uno."""
+def google_lote(dominios: list[str], dias: int = 2, dividir: bool = True) -> dict[str, list[dict]]:
+    """Una consulta para varios dominios. Si viene llena (Google corta en ~100), se consulta uno por uno (salvo con
+    dividir=False: para saber solo la fecha más reciente basta con la primera consulta)."""
     cfg = ajustes()
     q = urllib.parse.quote("(" + " OR ".join(f"site:{d}" for d in dominios) + f") when:{dias}d")
     feed = _feed(URL_GN.format(q=q, hl=cfg["idioma"], gl=cfg["pais"], lang=cfg["idioma"].split("-")[0]), esperas_429=2)
-    if len(feed.entries) >= 90 and len(dominios) > 1:
+    if dividir and len(feed.entries) >= 90 and len(dominios) > 1:
         salida = {}
         for d in dominios:
             salida[d] = google_noticias(d, dias)

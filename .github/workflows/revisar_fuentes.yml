@@ -8,6 +8,10 @@ on:
       dias:
         description: "Días hacia atrás"
         default: "14"
+      sin_datos:
+        description: "Solo las fuentes con sitio web que no trajeron titulares en esos días"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -42,7 +46,8 @@ jobs:
           AFLUENTES_CLAVE: ${{ secrets.AFLUENTES_CLAVE }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           DIAS: ${{ inputs.dias }}
-        run: python -m afluentes.revisar_fuentes "$DIAS"
+          SIN_DATOS: ${{ inputs.sin_datos && '--sin-datos' || '' }}
+        run: python -m afluentes.revisar_fuentes "$DIAS" $SIN_DATOS
       - name: Guardar el resultado
         env:
           GH_TOKEN: ${{ github.token }}

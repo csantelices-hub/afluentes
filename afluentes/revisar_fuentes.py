@@ -23,8 +23,9 @@ from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
-from .comun import DATOS, escribir_json, hoy, log
-from .recolectar_medios import CABECERAS, _feed, _fecha, google_lote, google_noticias, todas_las_fuentes, youtube
+from .comun import DATOS, escribir_json, hoy, leer_json, log
+from .recolectar_medios import (CABECERAS, SALUD, _en_paralelo, _feed, _fecha, _google_consulta, google_lote,
+                                todas_las_fuentes, youtube)
 
 CANALES = ("web", "instagram", "youtube")
 
@@ -37,14 +38,14 @@ def _sitio(dominio: str, limite: str) -> dict:
     """Para fuentes que Google no trajo: ¿el sitio responde? ¿tiene un feed propio con fechas?"""
     base = f"https://{dominio.rstrip('/')}"
     try:
-        r = requests.get(base, headers=CABECERAS, timeout=20, allow_redirects=True)
+        r = requests.get(base, headers=CABECERAS, timeout=10, allow_redirects=True)
         if r.status_code >= 400:
             return {"estado": f"el sitio responde con error {r.status_code}"}
     except requests.RequestException as exc:
         return {"estado": f"el sitio no responde ({type(exc).__name__})"}
     for ruta in ("/feed/", "/rss", "/feed.xml", "/rss.xml", "/index.xml"):
         try:
-            feed = _feed(base + ruta)
+            feed = _feed(base + ruta, rapido=True)
         except Exception:
             continue
         fechas = [_fecha(e) for e in feed.entries if e.get("published_parsed") or e.get("updated_parsed")]
@@ -55,22 +56,31 @@ def _sitio(dominio: str, limite: str) -> dict:
     return {"estado": "el sitio responde, pero Google Noticias no lo encuentra y no tiene feed"}
 
 
-def revisar(dias: int = 14) -> list[dict]:
+def sin_datos_web(dias: int) -> set[str]:
+    """Fuentes con sitio web que no han traído titulares por la web en los últimos `dias` (según salud_fuentes)."""
     limite = (hoy() - dt.timedelta(days=dias)).isoformat()
-    fuentes = list(todas_las_fuentes())
+    salud = leer_json(SALUD, {})
+    return {f["nombre"] for _, f in todas_las_fuentes() if (f.get("dominio") or f.get("rss"))
+            and (((salud.get(f["nombre"]) or {}).get("canales") or {}).get("web") or {}).get("ultimo_dato", "") < limite}
+
+
+def revisar(dias: int = 14, solo: set[str] | None = None) -> list[dict]:
+    limite = (hoy() - dt.timedelta(days=dias)).isoformat()
+    fuentes = [(nid, f) for nid, f in todas_las_fuentes() if solo is None or f["nombre"] in solo]
     res = {f["nombre"]: {"nicho": nid, "fuente": f["nombre"]} for nid, f in fuentes}
 
-    # 1. Web: RSS propio
-    for nid, f in fuentes:
-        if f.get("rss"):
-            try:
-                feed = _feed(f["rss"])
-                fechas = [_fecha(e) for e in feed.entries]
-                u = max(fechas, default=None)
-                res[f["nombre"]]["web"] = {"ultima": u if u and u >= limite else None, "ultima_vista": u,
-                                           "estado": "activa (RSS)" if u and u >= limite else "sin publicaciones recientes (RSS)"}
-            except Exception as exc:
-                res[f["nombre"]]["web"] = {"estado": f"el RSS falló ({type(exc).__name__})"}
+    # 1. Web: RSS propio, en paralelo y sin esperar mucho a los sitios que no responden
+    con_rss = [f for _, f in fuentes if f.get("rss")]
+
+    def leer_rss(f):
+        return [_fecha(e) for e in _feed(f["rss"], rapido=True).entries]
+    for f, (fechas, error) in zip(con_rss, _en_paralelo(leer_rss, con_rss)):
+        if error:
+            res[f["nombre"]]["web"] = {"estado": f"el RSS falló ({error.split(':')[0]})"}
+            continue
+        u = max(fechas, default=None)
+        res[f["nombre"]]["web"] = {"ultima": u if u and u >= limite else None, "ultima_vista": u,
+                                   "estado": "activa (RSS)" if u and u >= limite else "sin publicaciones recientes (RSS)"}
 
     # 2. Web: Google Noticias, en lotes
     pendientes = [(nid, f) for nid, f in fuentes if f.get("dominio") and "web" not in res[f["nombre"]]]
@@ -79,7 +89,9 @@ def revisar(dias: int = 14) -> list[dict]:
     for i in range(0, len(simples), 6):
         lote = simples[i:i + 6]
         try:
-            por_dom = google_lote([f["dominio"] for _, f in lote], dias)
+            # Sin dividir: para la fecha más reciente basta la primera consulta (con 30 días, dividir día por día
+            # eran cientos de consultas y Google bloqueaba la revisión entera: 22-dic-2026).
+            por_dom = google_lote([f["dominio"] for _, f in lote], dias, dividir=False)
         except Exception as exc:
             log.warning("Google Noticias (lote %s): %s", i // 6, exc)
             por_dom = {}
@@ -90,7 +102,7 @@ def revisar(dias: int = 14) -> list[dict]:
         time.sleep(1.5)
     for _, f in con_ruta:
         try:
-            u = _mas_reciente(google_noticias(f["dominio"], dias))
+            u = _mas_reciente(_google_consulta(f"site:{f['dominio']} when:{dias}d"))
             if u:
                 res[f["nombre"]]["web"] = {"ultima": u, "estado": "activa (Google Noticias)"}
         except Exception as exc:
@@ -166,7 +178,11 @@ def revisar(dias: int = 14) -> list[dict]:
 
 def main() -> None:
     dias = int(sys.argv[1]) if len(sys.argv) > 1 else 14
-    filas = revisar(dias)
+    # --sin-datos: solo las fuentes con sitio web que no trajeron titulares por la web en esos días
+    solo = sin_datos_web(dias) if "--sin-datos" in sys.argv else None
+    if solo is not None:
+        log.info("Se revisan solo %s fuentes sin titulares web en %s días", len(solo), dias)
+    filas = revisar(dias, solo)
     salida = DATOS / "estado" / "actividad_fuentes"
     escribir_json(salida.with_suffix(".json"), {"fecha": hoy().isoformat(), "dias": dias, "fuentes": filas})
     with open(salida.with_suffix(".csv"), "w", newline="", encoding="utf-8") as fh:
