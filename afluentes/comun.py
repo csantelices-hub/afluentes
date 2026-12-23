@@ -408,6 +408,7 @@ def extraer_json(texto: str, abre: str = "{"):
 
 TEMPERATURA = {"lectura": 0.3}  # el resto (agenda, narrativas, fusión) va en 0
 _SIN_TEMPERATURA = False
+_SIN_SISTEMA = False
 
 
 def preguntar_claude(tarea: str, prompt: str, max_tokens: int, cliente=None, sistema: str | None = None) -> str:
@@ -430,9 +431,17 @@ def preguntar_claude(tarea: str, prompt: str, max_tokens: int, cliente=None, sis
     global _SIN_TEMPERATURA
     if not _SIN_TEMPERATURA:
         args["temperature"] = TEMPERATURA.get(tarea, 0.0)
+    global _SIN_SISTEMA
+    if sistema and _SIN_SISTEMA:  # la librería no aceptó instrucciones aparte: van al comienzo del mensaje
+        args.pop("system", None)
+        args["messages"] = [{"role": "user", "content": sistema + "\n\n" + prompt}]
     try:
         r = cliente.messages.create(**args)
     except Exception as exc:
+        if "system" in args and any(x in str(exc).lower() for x in ("system", "cache_control")):
+            log.info("Claude no aceptó instrucciones con caché (%s): van en el mensaje.", str(exc)[:120])
+            _SIN_SISTEMA = True
+            return preguntar_claude(tarea, prompt, max_tokens, cliente, sistema)
         if "temperature" not in args or "temperature" not in str(exc).lower():
             raise
         # Con el modelo y la librería actuales (dic-2026) no se acepta: la estabilidad la da marcos.decidir().

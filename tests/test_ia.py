@@ -189,3 +189,23 @@ def test_ruido_solo_acepta_valores_fijos(monkeypatch):
             "resumen": "El Senado rechazó el IFE.", "ruido": "El titular 5 trata de otra cosa."}
     monkeypatch.setattr(marcos, "preguntar_claude", lambda *a: json.dumps(resp))
     assert marcos._con_claude(object(), "m", n)["coherente"]
+
+
+def test_instrucciones_aparte_con_respaldo():
+    from afluentes import comun
+
+    class Viejo:
+        def __init__(self):
+            self.messages = self
+            self.vistos = []
+
+        def create(self, **args):
+            self.vistos.append(args)
+            if "system" in args:
+                raise TypeError("create() got an unexpected keyword argument 'system'")
+            return type("R", (), {"content": [type("B", (), {"type": "text", "text": "ok"})()], "usage": None})()
+    comun._SIN_SISTEMA = False
+    c = Viejo()
+    assert comun.preguntar_claude("agenda", "lista", 50, c, sistema="definiciones") == "ok"
+    assert c.vistos[-1]["messages"][0]["content"].startswith("definiciones")
+    comun._SIN_SISTEMA = False
