@@ -1,0 +1,94 @@
+{
+ "fecha": "2026-12-23",
+ "dias": 60,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 1,
+  "motores": {
+   "yahoo": {
+    "ok": 0,
+    "vacio": 1,
+    "bloqueado": false
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "bing": {
+    "ok": 1,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "expertas",
+   "nicho": "farandula",
+   "nombre": "Expertas en Nada",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q124654887",
+     "label": "Expertas en nada",
+     "desc": "podcast chileno"
+    }
+   ],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "cctvalpo",
+   "nicho": "finanzas",
+   "nombre": "Cámara de Comercio y Turismo de Valparaíso",
+   "accion": null,
+   "wikidata": [],
+   "web": {
+    "dominio": "cctvalpo.cl",
+    "responde": true,
+    "final": "https://cctvalpo.cl/",
+    "titulo": "CCTV | Cámara de Comercio y Turismo Valparaíso",
+    "site_name": "",
+    "ig_enlazados": [
+     "abogadaingridpmarin",
+     "asocomercar",
+     "avalpo.ag",
+     "barriocomercialavictoria",
+     "barriocumming"
+    ],
+    "yt_enlazados": [],
+    "rss": "https://cctvalpo.cl/feed/",
+    "fecha_por": "google_noticias",
+    "ultima": "2026-12-12",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "abogadaingridpmarin",
+    "nombre": "Abogada Ingrid Peña Marín | Valparaíso, Chile",
+    "seguidores": 528,
+    "publicaciones": 127,
+    "ultima": "2026-12-23",
+    "ultimos_30": 18,
+    "origen": "sitio",
+    "parecido": 0.25
+   },
+   "ultima": "2026-12-23",
+   "activa": true
+  }
+ ]
+}
