@@ -153,3 +153,16 @@ def test_silenciosas_separa_errores_de_fuentes_que_publican_poco(tmp_path, monke
     monkeypatch.setattr(rm, "todas_las_fuentes", lambda: [("n", {"nombre": "A", "youtube": "@a"}), ("n", {"nombre": "B", "dominio": "b.cl"})])
     s = rm.silenciosas(7)
     assert [(x["fuente"], x["tipo"]) for x in s] == [("A", "error"), ("B", "poco")]
+
+
+def test_posts_a_pedir_sube_a_50_si_la_lectura_vino_cortada():
+    from afluentes.instagram import posts_a_pedir
+    assert posts_a_pedir({}) == 25
+    cortada = {"diagnostico": {"entregadas": 25, "pedidas": 25, "viejas": 0, "mas_antigua": "2026-12-22", "limite": "2026-12-21"}}
+    assert posts_a_pedir(cortada) == 50
+    completa = {"diagnostico": {"entregadas": 25, "pedidas": 25, "viejas": 10, "mas_antigua": "2026-12-10", "limite": "2026-12-21"}}
+    assert posts_a_pedir(completa) == 25
+    sigue = {"diagnostico": {"entregadas": 50, "pedidas": 50, "viejas": 12, "mas_antigua": "2026-12-19", "limite": "2026-12-21"}}
+    assert posts_a_pedir(sigue) == 50
+    baja = {"diagnostico": {"entregadas": 50, "pedidas": 50, "viejas": 40, "mas_antigua": "2026-12-10", "limite": "2026-12-21"}}
+    assert posts_a_pedir(baja) == 25

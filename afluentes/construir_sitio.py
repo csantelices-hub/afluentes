@@ -48,6 +48,13 @@ def avisos(estado_fuentes: dict, estado_trends: dict, uso_marcos: dict, n_titula
         if quedan <= 10:
             salida.append({"tipo": "instagram", "texto": f"El token de Instagram vence en {max(quedan, 0)} días "
                            f"({estado_ig['token_vence']}): hay que renovarlo y actualizar el secreto IG_TOKEN."})
+    if estado_ig and estado_ig.get("acceso_vence"):
+        import datetime as _dt
+        quedan = (_dt.date.fromisoformat(estado_ig["acceso_vence"]) - _dt.date.today()).days
+        if quedan <= 14:
+            salida.append({"tipo": "instagram", "texto": f"El permiso de Meta para leer datos de Instagram vence en "
+                           f"{max(quedan, 0)} días ({estado_ig['acceso_vence']}), aunque el token no venza: hay que volver "
+                           "a autorizar la app con la cuenta de @siguealchungungo y actualizar el secreto IG_TOKEN."})
     if estado_ig and estado_ig.get("error"):
         salida.append({"tipo": "instagram", "texto": "Instagram no respondió (puede que el token haya vencido): " + estado_ig["error"][:120]})
     if n_titulares < 300:

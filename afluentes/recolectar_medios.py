@@ -455,6 +455,29 @@ def recolectar(dias: int = 2) -> dict:
         items = utiles(items, f, "sitio")
         if items:
             resultados[f["nombre"]] = (items, "sitio", None)
+    # 3b. Medios donde la prueba de los lunes encontró que llega menos del 60 % de lo que publican y que tienen feed
+    #     conocido: se lee también su feed, además de Google (antes el feed solo se usaba si Google no traía nada:
+    #     PrensaFútbol llegaba al 20 % teniendo feed). Lo repetido no se guarda dos veces.
+    bajas = {m["fuente"] for m in (leer_json(DATOS / "estado" / "cobertura.json", {}).get("medios") or [])
+             if (m.get("pct") or 100) < 60}
+    refuerzo = [(nid, f) for nid, f in fuentes if f["nombre"] in bajas and f.get("dominio") and not f.get("rss")
+                and (memoria.get(f["dominio"]) or {}).get("feed")
+                and (resultados.get(f["nombre"]) or ([], "", None))[1] != "sitio"]
+    limite_feed = (hoy() - dt.timedelta(days=max(dias, 2))).isoformat()
+
+    def leer_refuerzo(x):
+        feed = memoria[x[1]["dominio"]]["feed"]
+        return wordpress(feed, limite_feed) if "/wp-json/" in feed else sitio_propio._leer_feed(feed, limite_feed)
+    sumadas = 0
+    for (nid, f), (items, error) in zip(refuerzo, _en_paralelo(leer_refuerzo, refuerzo)):
+        previos, via, err = resultados.get(f["nombre"]) or ([], "google", None)
+        vistos = {normalizar(i["titulo"])[:60] for i in previos}
+        extra = [i for i in utiles(items or [], f, "sitio") if normalizar(i["titulo"])[:60] not in vistos]
+        if extra:
+            resultados[f["nombre"]] = (previos + extra, via, err)
+            sumadas += len(extra)
+    if refuerzo:
+        log.info("Feed de medios con baja cobertura: %s medios, %s titulares que Google no trajo", len(refuerzo), sumadas)
     escribir_json(DATOS / "estado" / "sitios_propios.json", memoria)
     con_algo = sum(1 for v in memoria.values() if v.get("feed") or v.get("sitemap"))
     log.info("Sitio propio: %s sitios revisados en %.0f s (%s con feed o sitemap conocido)",

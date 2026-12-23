@@ -5,10 +5,15 @@ name: Instagram
 # narrativas en la corrida diaria del día siguiente, y si Meta todavía no liberó consultas, la tanda se detiene sola.
 on:
   schedule:
-    # Hora universal: 8:47 y 17:43 en verano, 7:47 y 16:43 en invierno. Siempre más de una hora después de la
-    # corrida de las 6:33, para que Meta haya liberado consultas y no choque con ella.
-    - cron: "47 11 * * *"   # segunda tanda
-    - cron: "43 20 * * *"   # tercera tanda
+    # Seis tandas (más la de la corrida diaria): Meta deja unas 60 cuentas por tanda y renueva el cupo cada hora, así
+    # que con tres cada cuenta activa se leía cada 2 días y los medios grandes perdían posts. Hora universal: en
+    # verano 8:47, 11:47, 14:47, 17:43, 20:43 y 23:43 de Chile (una hora antes en invierno); ninguna cerca de las 6:33.
+    - cron: "47 11 * * *"
+    - cron: "47 14 * * *"
+    - cron: "47 17 * * *"
+    - cron: "43 20 * * *"
+    - cron: "43 23 * * *"
+    - cron: "43 2 * * *"
   workflow_dispatch:
 
 permissions:

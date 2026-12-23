@@ -119,6 +119,17 @@ def toca_revisar(c: dict, cuenta: str, fecha: dt.date | None = None) -> bool:
     return (fecha - dt.date.fromisoformat(revisado)).days >= intervalo
 
 
+def posts_a_pedir(c: dict) -> int:
+    """Cuántos posts pedirle a una cuenta. Meta entrega los más recientes; con 25, los medios que publican decenas al
+    día perdían la mayor parte (31 cuentas el 23-dic-2026). Si la última lectura vino cortada (todo lo entregado era
+    más nuevo que el límite) o la cuenta sigue publicando más de 25 entre lecturas, se piden 50."""
+    d = c.get("diagnostico") or {}
+    pedidas = d.get("pedidas", 25)
+    cortada = (d.get("entregadas", 0) >= pedidas and d.get("mas_antigua") and d.get("limite")
+               and d["mas_antigua"] > d["limite"])
+    return 50 if cortada or (pedidas == 50 and d.get("entregadas", 0) - d.get("viejas", 0) > 25) else 25
+
+
 def referentes(dias: int = 2, g: Graph | None = None) -> dict:
     """Lee las cuentas de referentes con Business Discovery, dentro del tope de la API.
 
@@ -156,13 +167,20 @@ def referentes(dias: int = 2, g: Graph | None = None) -> dict:
         desde = max(ultima, (hoy() - dt.timedelta(days=10)).isoformat()) if ultima else (hoy() - dt.timedelta(days=10)).isoformat()
         limite = min(desde, (hoy() - dt.timedelta(days=dias)).isoformat())
         usadas += 1
+        pedidas = posts_a_pedir(canal(f))
         try:
-            d = g.get(g.yo, fields=f"business_discovery.username({cuenta}){{followers_count,media.limit(25){{{CAMPOS_MEDIA}}}}}")
+            try:
+                d = g.get(g.yo, fields=f"business_discovery.username({cuenta}){{followers_count,media.limit({pedidas}){{{CAMPOS_MEDIA}}}}}")
+            except RuntimeError as exc:
+                if pedidas == 25 or not str(exc).startswith("100:"):
+                    raise
+                pedidas = 25  # si Meta no aceptara 50, se vuelve a 25
+                d = g.get(g.yo, fields=f"business_discovery.username({cuenta}){{followers_count,media.limit(25){{{CAMPOS_MEDIA}}}}}")
             bd = d["business_discovery"]
             items = []
             medios = (bd.get("media") or {}).get("data", [])
             fechas = sorted(m["timestamp"][:10] for m in medios if m.get("timestamp"))
-            diag = {"entregadas": len(medios), "viejas": 0, "sin_texto": 0, "sin_media": "media" not in bd,
+            diag = {"entregadas": len(medios), "pedidas": pedidas, "viejas": 0, "sin_texto": 0, "sin_media": "media" not in bd,
                     "limite": limite, "mas_reciente": fechas[-1] if fechas else None, "mas_antigua": fechas[0] if fechas else None}
             for m in medios:
                 fecha = m["timestamp"][:10]
@@ -179,6 +197,7 @@ def referentes(dias: int = 2, g: Graph | None = None) -> dict:
             anotar_salud(salud, f, nid, "instagram", len(items))
             salud[f["nombre"]]["canales"]["instagram"]["diagnostico"] = diag  # por qué trajo lo que trajo
             salud[f["nombre"]]["canales"]["instagram"]["cuenta"] = cuenta  # si cambia la cuenta, se revisa de inmediato
+            salud[f["nombre"]]["canales"]["instagram"].pop("pausa_hasta", None)  # se leyó bien: ya no está en pausa
             todo += con_fuente(items, nid, f, "instagram")
         except Exception as exc:
             msg = limpiar(exc)
@@ -278,6 +297,10 @@ def correr(dias: int = 2) -> dict:
         vence = info.get("expires_at") or 0
         if vence:
             res["token_vence"] = dt.datetime.fromtimestamp(vence, dt.timezone.utc).date().isoformat()
+        # Meta además corta el acceso a los datos en otra fecha, aunque el token no venza: también se vigila.
+        acceso = info.get("data_access_expires_at") or 0
+        if acceso:
+            res["acceso_vence"] = dt.datetime.fromtimestamp(acceso, dt.timezone.utc).date().isoformat()
     except Exception as exc:
         log.info("Instagram: no se pudo revisar el vencimiento del token (%s)", limpiar(exc)[:80])
     try:

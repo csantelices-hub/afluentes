@@ -130,7 +130,7 @@ sitios_tienda:
   - tenpo.cl
 
 instagram_activo: true
-instagram_consultas_por_corrida: 80   # Meta deja ~90 por hora a esta cuenta; dos corridas al día (diario + instagram.yml)
+instagram_consultas_por_corrida: 80   # tope por tanda; Meta suele frenar antes (~60, al 85 % de su cupo por hora). Siete tandas al día (diario + 6 de instagram.yml)
 dias_guardados: 120             # días de publicaciones que se guardan en data/
 # Segunda pasada: junta grupos que son la misma noticia contada con otras palabras.
 umbral_fusion: 0.85
