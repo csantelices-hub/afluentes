@@ -1,0 +1,186 @@
+{
+ "fecha": "2026-12-23",
+ "dias": 60,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 4,
+  "motores": {
+   "yahoo": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "bing": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "boxeadores_b",
+   "nicho": "futbol",
+   "nombre": "Revista Boxeadores",
+   "accion": null,
+   "web": {
+    "dominio": "boxeadores.cl",
+    "responde": true,
+    "final": "https://boxeadores.cl/",
+    "titulo": "BOXEADORES – Todas las noticias del boxeo en Chile y el mundo.",
+    "site_name": "",
+    "ig_enlazados": [
+     "revistaboxeadores"
+    ],
+    "yt_enlazados": [
+     "@revistaboxeadores"
+    ],
+    "rss": "https://boxeadores.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-21",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "revistaboxeadores",
+    "nombre": "Revista Boxeadores",
+    "seguidores": 16625,
+    "publicaciones": 3999,
+    "ultima": "2026-12-23",
+    "ultimos_30": 3,
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-23",
+   "activa": true
+  },
+  {
+   "id": "boxeadores",
+   "nicho": "futbol",
+   "nombre": "Revista Boxeadores",
+   "accion": null,
+   "web": {
+    "dominio": "boxeadores.cl",
+    "responde": true,
+    "final": "https://boxeadores.cl/",
+    "titulo": "BOXEADORES – Todas las noticias del boxeo en Chile y el mundo.",
+    "site_name": "",
+    "ig_enlazados": [
+     "revistaboxeadores"
+    ],
+    "yt_enlazados": [
+     "@revistaboxeadores"
+    ],
+    "rss": "https://boxeadores.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-12-21",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "revistaboxeadores",
+    "nombre": "Revista Boxeadores",
+    "seguidores": 16625,
+    "publicaciones": 3999,
+    "ultima": "2026-12-23",
+    "ultimos_30": 3,
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-23",
+   "activa": true
+  },
+  {
+   "id": "crianza",
+   "nicho": "hogar",
+   "nombre": "Fundación Crianza Compartida",
+   "accion": null,
+   "web": {
+    "dominio": "fundacioncrianzacompartidachile.cl",
+    "responde": true,
+    "final": "https://fundacioncrianzacompartidachile.cl/",
+    "titulo": "Fundación Crianza Compartida – Orientación Jurídica | Acompañamiento psicológico | Talleres",
+    "site_name": "",
+    "ig_enlazados": [
+     "fundacion_crianza_compartida"
+    ],
+    "yt_enlazados": [
+     "@Fundacioncrianzacompartidacl"
+    ],
+    "rss": "https://fundacioncrianzacompartidachile.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-07-25",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "fundacion_crianza_compartida",
+    "nombre": "Crianza Compartida Chile | ONG",
+    "seguidores": 94103,
+    "publicaciones": 2791,
+    "ultima": "2026-12-22",
+    "ultimos_30": 12,
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  },
+  {
+   "id": "crianza_b",
+   "nicho": "hogar",
+   "nombre": "Fundación Crianza Compartida",
+   "accion": null,
+   "web": {
+    "dominio": "fundacioncrianzacompartidachile.cl",
+    "responde": true,
+    "final": "https://fundacioncrianzacompartidachile.cl/",
+    "titulo": "Fundación Crianza Compartida – Orientación Jurídica | Acompañamiento psicológico | Talleres",
+    "site_name": "",
+    "ig_enlazados": [
+     "fundacion_crianza_compartida"
+    ],
+    "yt_enlazados": [
+     "@Fundacioncrianzacompartidacl"
+    ],
+    "rss": "https://fundacioncrianzacompartidachile.cl/feed/",
+    "fecha_por": "feed",
+    "ultima": "2026-07-25",
+    "origen": "planilla",
+    "parecido": 1.0
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "fundacion_crianza_compartida",
+    "nombre": "Crianza Compartida Chile | ONG",
+    "seguidores": 94103,
+    "publicaciones": 2791,
+    "ultima": "2026-12-22",
+    "ultimos_30": 12,
+    "origen": "sitio",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-22",
+   "activa": true
+  }
+ ]
+}
