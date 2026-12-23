@@ -139,12 +139,45 @@ def test_orden_por_bloque_y_volumen():
     assert [x["bloque"] for x in ns] == ["arriba", "arriba", "otros", "otros"]
 
 
-def test_version_4_solo_rehace_economia_y_trabajo():
+def test_versiones_solo_rehacen_los_temas_que_tocaron():
     from afluentes import agenda
     assert agenda._vieja("economia", 3) and agenda._vieja("trabajo_pensiones", 3)
-    assert not agenda._vieja("seguridad", 3) and agenda._vieja("seguridad", 2)
-    assert not agenda._vieja("economia", 4)
-    assert "IFE para cesantes" in agenda._prompt_temas([{"titulo": "x"}])
+    assert not agenda._vieja("salud", 3) and agenda._vieja("salud", 2)
+    assert not agenda._vieja("economia", 4) and agenda._vieja("seguridad", 4) and agenda._vieja("vivienda_ciudad", 4)
+    assert not agenda._vieja("seguridad", 5)
+    assert "IFE para cesantes" in agenda._instrucciones_temas()
+    assert agenda._prompt_temas([{"titulo": "x"}]) == "0. x"
+
+
+def test_mismo_titular_un_solo_tema(tmp_path, monkeypatch):
+    from afluentes import agenda
+    monkeypatch.setattr(agenda, "DATOS", tmp_path)
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "x")
+    lotes = []
+    monkeypatch.setattr(agenda, "_con_claude", lambda lote: lotes.append([a["titulo"] for a in lote]) or [("economia", False)] * len(lote))
+    t = "Senado rechaza el IFE para cesantes"
+    arts = [{"titulo": t, "fuente": "A", "enlace": "a", "fecha": "2026-12-22"},
+            {"titulo": t + " ", "fuente": "B", "enlace": "b", "fecha": "2026-12-22"},
+            {"titulo": "Otra noticia distinta", "fuente": "C", "enlace": "c", "fecha": "2026-12-23"}]
+    agenda.clasificar(arts)
+    assert len(lotes) == 1 and sorted(x.strip() for x in lotes[0]) == sorted([t, "Otra noticia distinta"])  # una vez cada titular
+    assert {a["tema"] for a in arts} == {"economia"}
+    # al día siguiente, el mismo titular con otro enlace toma el tema guardado sin llamar a la IA
+    lotes.clear()
+    uso = agenda.clasificar([{"titulo": t, "fuente": "D", "enlace": "d", "fecha": "2026-12-23"}] + arts)
+    assert lotes == [] and uso.get("mismo_titular") == 1
+
+
+def test_publicidad_de_apuestas_es_ruido():
+    from afluentes.comun import es_ruido
+    for t in ["Código promocional Betano Bolavip: 100% hasta $200.000 CLP en diciembre 2026",
+              "Nuevas casas de apuestas Chile 2026: 5 nuevos sitios para conocer", "Casino Online Mobile Release and App Journey",
+              "Bulls vs. Heat (21 de Dic., 2026) Resultados en Vivo", "Meganoticias A La Hora 10 de Diciembre del 2026",
+              "Sigue aquí en VIVO el react de la Freestyle World Cup 2026"]:
+        assert es_ruido({"titulo": t, "fuente": "x", "canal": "google"}), t
+    for t in ["Senado aprueba ley que regula las casas de apuestas en línea", "Colo Colo gana en vivo ante su público la final",
+              "Bono por hijo: quiénes lo reciben y cuándo"]:
+        assert not es_ruido({"titulo": t, "fuente": "x", "canal": "google"}), t
 
 
 def test_ruido_solo_acepta_valores_fijos(monkeypatch):

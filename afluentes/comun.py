@@ -257,7 +257,15 @@ _MES = r"(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|n
 _PROGRAMA = re.compile(rf"\b{_DIA},?\s+\d{{1,2}}\s+(de\s+)?{_MES}(\s+(de\s+)?\d{{4}})?\.?\s*$|"
                        rf"[-–|]\s*{_DIA}?\s*\d{{1,2}}\s+de\s+{_MES}(\s+(de\s+)?\d{{4}})?\.?\s*$|"
                        r"\b\d{2}-\d{2}-\d{4}\b|^(d[oó]nde|c[oó]mo) ver\b|\bhor[oó]scopo\b|resultados? (del )?(kino|loto)\b|"
-                       r"\btramo de \d{1,2}:\d{2}\b", re.I)  # tramos de programas de radio («ADN Hoy (15/12 - Tramo de 08:00…)»)
+                       r"\btramo de \d{1,2}:\d{2}\b|"  # tramos de programas de radio («ADN Hoy (15/12 - Tramo de 08:00…)»)
+                       rf"\ba la hora,?\s+\d{{1,2}}\s+de\s+{_MES}\b|"  # noticieros con fecha («Meganoticias A La Hora 10 de Diciembre del 2026»)
+                       r"\bresultados? en vivo\b|^\W*en vivo\b|\bsigue (aqu[ií] )?en vivo\b", re.I)  # transmisiones
+# Publicidad de apuestas y casinos (unos 950 «titulares» en dos semanas de dic-2026, casi todos de medios deportivos):
+# no son noticias. Una noticia sobre la ley de apuestas en línea no calza con estas frases.
+_PUBLICIDAD = re.compile(r"\bc[oó]digos? (promocional(es)?|de (bono|promoci[oó]n|referido))\b|\bbonos? de bienvenida\b|"
+                         r"\b(nuevas |mejores )?casas? de apuestas? (online |en l[ií]nea )?(chile |en chile )?(20\d\d|para )|"
+                         r"\bcasinos? online\b|\bmejores casinos\b|\bapuestas? (deportivas )?(gratis|sin dep[oó]sito)\b|"
+                         r"\bfreebet\b|\bfree spins?\b|\bgiros gratis\b", re.I)
 
 
 def _sin_sufijo(titulo: str, fuente: str = "", dominio: str = "") -> str:
@@ -288,6 +296,8 @@ def es_ruido(a: dict) -> str | None:
     titulo = (a.get("titulo") or "").strip()
     if _PROGRAMA.search(titulo):
         return "programa"
+    if _PUBLICIDAD.search(titulo):
+        return "publicidad"
     if a.get("canal") not in _CANALES_WEB:
         return None
     if _RUTA_AVISOS.search(a.get("enlace") or ""):
@@ -364,7 +374,10 @@ def registrar_uso(tarea: str, respuesta) -> None:
     u = getattr(respuesta, "usage", None)
     d = USO_IA.setdefault(tarea, {"llamadas": 0, "entrada": 0, "salida": 0})
     d["llamadas"] += 1
-    d["entrada"] += int(getattr(u, "input_tokens", 0) or 0)
+    d["entrada"] += int(getattr(u, "input_tokens", 0) or 0) + int(getattr(u, "cache_creation_input_tokens", 0) or 0)
+    leidos = int(getattr(u, "cache_read_input_tokens", 0) or 0)  # tokens leídos de la caché: cuestan un décimo
+    if leidos:
+        d["cache"] = d.get("cache", 0) + leidos
     d["salida"] += int(getattr(u, "output_tokens", 0) or 0)
 
 
@@ -397,16 +410,20 @@ TEMPERATURA = {"lectura": 0.3}  # el resto (agenda, narrativas, fusión) va en 0
 _SIN_TEMPERATURA = False
 
 
-def preguntar_claude(tarea: str, prompt: str, max_tokens: int, cliente=None) -> str:
+def preguntar_claude(tarea: str, prompt: str, max_tokens: int, cliente=None, sistema: str | None = None) -> str:
     """Llama a Claude sin razonamiento extendido (más barato) y devuelve solo el texto de la respuesta.
 
     Algunos modelos devuelven primero un bloque de razonamiento: se ignoran los bloques que no son texto.
+    `sistema`: instrucciones fijas que se repiten en cada llamada (las definiciones de los temas): van aparte y
+    marcadas para la caché de Claude, que las cobra a una fracción desde la segunda llamada.
     """
     if cliente is None:
         import anthropic
         cliente = anthropic.Anthropic()
     args = dict(model=ajustes()["modelo_ia"], max_tokens=max_tokens, thinking={"type": "disabled"},
                 messages=[{"role": "user", "content": prompt}])
+    if sistema:
+        args["system"] = [{"type": "text", "text": sistema, "cache_control": {"type": "ephemeral"}}]
     # Clasificar sin azar: con la temperatura por defecto, el mismo grupo de titulares recibía un juicio distinto en
     # cada corrida (el 22-dic-2026 quedaron 7 narrativas en una y 13 en otra, con los mismos datos). La minuta, que es
     # redacción, queda con un poco de variación.

@@ -53,26 +53,32 @@ def _clave(a: dict) -> str:
     return a.get("enlace") or f"{a['fuente']}|{a['titulo']}"
 
 
+def _clave_titulo(a: dict) -> str:
+    """El titular normalizado: dos publicaciones con el mismo titular llevan el mismo tema."""
+    return " ".join(normalizar(a.get("titulo") or "").split())[:150]
+
+
 def _ruta_cache(fecha: str):
     return DATOS / "agenda" / f"{fecha}.json"
 
 
 # Versión del prompt de temas. Cada clasificación guardada lleva la versión con que se hizo: al cambiar el
 # prompt, las antiguas se vuelven a clasificar de a poco (primero las más recientes) y nunca se mezclan sin saberlo.
-VERSION_TEMAS = 4
+VERSION_TEMAS = 5
 # Qué temas tocó cada cambio del prompt (None: todos). Una clasificación guardada se rehace solo si un cambio
 # posterior a su versión tocó su tema: la versión 4 (bonos y ayudas del Estado van en economía) no obliga a
 # reclasificar las 80 mil publicaciones, solo las de economía y trabajo.
-CAMBIOS_TEMAS = {2: None, 3: None, 4: {"economia", "trabajo_pensiones"}}
+CAMBIOS_TEMAS = {2: None, 3: None, 4: {"economia", "trabajo_pensiones"},
+                 5: {"seguridad", "vivienda_ciudad"}}  # 5: los accidentes de tránsito van en vivienda_ciudad (Cata, 23-dic-2026)
 
 
 def _vieja(tema: str, version: int) -> bool:
     return any(t is None or tema in t for v, t in CAMBIOS_TEMAS.items() if v > version)
 
 
-def _prompt_temas(lote: list[dict]) -> str:
+def _instrucciones_temas() -> str:
+    """Lo fijo del prompt de temas (definiciones y casos corregidos): se manda como instrucciones con caché."""
     defs = "\n".join(f"- {t['id']}: {t['nombre']}. {t.get('definicion', '')}" for t in temas())
-    lista = "\n".join(f"{i}. {a['titulo'][:200]}" for i, a in enumerate(lote))
     ej = [e for e in correcciones()["ejemplos"] if str(e.get("decision", "")).startswith("tema:")]
     casos = ("\n\nCasos ya corregidos por el equipo (aplica el mismo criterio a titulares parecidos):\n" +
              "\n".join(f"- «{e['narrativa']}» → {e['decision'][5:]}" + (f" ({e['motivo']})" if e.get("motivo") else "")
@@ -80,14 +86,19 @@ def _prompt_temas(lote: list[dict]) -> str:
     return ("Clasifica cada titular chileno en UN tema de agenda, según el asunto principal del titular (no según quién "
             "habla ni dónde ocurre). Temas:\n" + defs + f"\n- {OTROS}: saludos, avisos, publicidad o cualquier cosa que no "
             "calce en los anteriores." + casos + "\n\nSi dudas de verdad entre dos temas o el titular no se entiende, agrega «?» al final "
-            "del id (por ejemplo \"salud?\").\n\n" + lista +
-            "\n\nResponde solo con un objeto JSON {\"número\": \"id_del_tema\"} para todos los titulares.")
+            "del id (por ejemplo \"salud?\").\n\nResponde solo con un objeto JSON {\"número\": \"id_del_tema\"} para todos los "
+            "titulares que te mande.")
+
+
+def _prompt_temas(lote: list[dict]) -> str:
+    """Lo que cambia en cada llamada: los titulares numerados."""
+    return "\n".join(f"{i}. {a['titulo'][:200]}" for i, a in enumerate(lote))
 
 
 def _con_claude(lote: list[dict]) -> list[tuple[str, bool]]:
     """(tema, duda) de cada titular del lote."""
     validos = {t["id"] for t in temas()} | {OTROS}
-    texto = preguntar_claude("agenda", _prompt_temas(lote), 45 * len(lote) + 100)
+    texto = preguntar_claude("agenda", _prompt_temas(lote), 45 * len(lote) + 100, sistema=_instrucciones_temas())
     res = extraer_json(texto)
     salida = []
     for i, a in enumerate(lote):
@@ -138,12 +149,29 @@ def clasificar(arts: list[dict], con_ia: bool = True) -> dict:
         else:
             a["tema"], a["tema_duda"], a["tema_por"] = por_palabras(a["titulo"]), False, "palabras"
             pendientes.append(a)
+    # Un titular, un tema: el mismo titular (de otra fuente o con otro enlace) toma el tema que ya tiene, en vez de
+    # clasificarse de nuevo. Antes, 306 titulares idénticos quedaron con temas distintos en dos semanas.
+    vigente = {}
+    for a in arts:
+        if a["tema_por"] == "ia" and not _vieja(a["tema"], a.get("tema_version", 1)):
+            vigente.setdefault(_clave_titulo(a), (a["tema"], a["tema_duda"], a.get("tema_version", VERSION_TEMAS)))
+    for a in list(pendientes):
+        g = vigente.get(_clave_titulo(a))
+        if g:
+            a["tema"], a["tema_duda"], a["tema_por"], a["tema_version"] = g[0], g[1], "ia", g[2]
+            caches[a["fecha"]][_clave(a)] = {"t": g[0], "d": g[1], "v": g[2]} if g[1] else {"t": g[0], "v": g[2]}
+            uso["mismo_titular"] += 1
+            pendientes.remove(a)
     if con_ia and os.environ.get("ANTHROPIC_API_KEY") and (pendientes or viejas):
         tam, maximo = cfg.get("agenda_lote_ia", 80), cfg.get("agenda_max_lotes_ia", 60)
         # Primero lo que no tiene tema, de lo más reciente a lo más antiguo; después lo clasificado con un prompt anterior.
         pendientes.sort(key=lambda a: a["fecha"], reverse=True)
         viejas.sort(key=lambda a: a["fecha"], reverse=True)
-        cola = pendientes + viejas
+        # Cada titular distinto va una sola vez a la IA; su tema se copia a las demás publicaciones con ese titular.
+        grupos: dict[str, list[dict]] = {}
+        for a in pendientes + viejas:
+            grupos.setdefault(_clave_titulo(a), []).append(a)
+        cola = [g[0] for g in grupos.values()]
         fallas_seguidas = 0
         for i in range(0, min(len(cola), tam * maximo), tam):
             lote = cola[i:i + tam]
@@ -161,10 +189,11 @@ def clasificar(arts: list[dict], con_ia: bool = True) -> dict:
                     break
                 continue
             fallas_seguidas = 0
-            for a, (tema, duda) in zip(lote, temas_lote):
-                a["tema"], a["tema_duda"], a["tema_por"], a["tema_version"] = tema, duda, "ia", VERSION_TEMAS
-                caches[a["fecha"]][_clave(a)] = {"t": tema, "d": duda, "v": VERSION_TEMAS} if duda else {"t": tema, "v": VERSION_TEMAS}
-                uso["ia"] += 1
+            for rep_, (tema, duda) in zip(lote, temas_lote):
+                for a in grupos[_clave_titulo(rep_)]:
+                    a["tema"], a["tema_duda"], a["tema_por"], a["tema_version"] = tema, duda, "ia", VERSION_TEMAS
+                    caches[a["fecha"]][_clave(a)] = {"t": tema, "d": duda, "v": VERSION_TEMAS} if duda else {"t": tema, "v": VERSION_TEMAS}
+                    uso["ia"] += 1
         for fecha, c in caches.items():
             if c:
                 escribir_json(_ruta_cache(fecha), c)

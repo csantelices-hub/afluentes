@@ -10,7 +10,7 @@
 temas:
   - id: seguridad
     nombre: Seguridad y delincuencia
-    definicion: "Delitos y violencia, crimen organizado, narcotráfico, contrabando, operativos y detenciones de Carabineros y PDI, cárceles, estafas y fraudes contra personas, ciberdelitos. No: fallos y casos de corrupción (probidad_justicia)."
+    definicion: "Delitos y violencia, crimen organizado, narcotráfico, contrabando, operativos y detenciones de Carabineros y PDI, cárceles, estafas y fraudes contra personas, ciberdelitos. No: fallos y casos de corrupción (probidad_justicia), ni accidentes de tránsito, aunque haya detenidos (vivienda_ciudad)."
     palabras: [delincuencia, delito, delitos, crimen, crimen organizado, homicidio, homicidios, asesinato, balacera, baleado,
                narcotrafico, narco, portonazo, encerrona, robo, robos, asalto, secuestro, extorsion, carabineros, carabinero,
                pdi, carcel, carceles, gendarmeria, tren de aragua, seguridad publica, estado de excepcion, detenido, detenidos]
@@ -49,10 +49,11 @@ temas:
                40 horas, trabajadores, trabajadoras, despidos, despido, codigo del trabajo, teletrabajo, cut]
   - id: vivienda_ciudad
     nombre: Vivienda, ciudad y transporte
-    definicion: "Vivienda, tomas y campamentos, barrios, urbanismo, transporte público, obras viales, servicios básicos en la ciudad (cortes de luz o agua), personas en situación de calle."
+    definicion: "Vivienda, tomas y campamentos, barrios, urbanismo, transporte público, obras viales, accidentes de tránsito (choques, atropellos, volcamientos), servicios básicos en la ciudad (cortes de luz o agua), personas en situación de calle."
     palabras: [vivienda, viviendas, campamento, campamentos, arriendo, arriendos, subsidio habitacional, minvu, deficit habitacional,
                transporte publico, metro, micro, micros, red movilidad, transantiago, transito, autopista, ciclovia, urbanismo,
-               plan regulador, toma de terreno, tomas de terreno, damnificados, reconstruccion]
+               plan regulador, toma de terreno, tomas de terreno, damnificados, reconstruccion, accidente de transito,
+               choque, colision, atropello, atropellado, volcamiento]
   - id: migracion
     nombre: Migración
     definicion: "Migrantes, extranjeros en situación irregular, expulsiones, frontera y políticas migratorias."

@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import datetime as dt
 import hashlib
+from collections import Counter
 
 import numpy as np
 from sklearn.cluster import AgglomerativeClustering
@@ -167,17 +168,23 @@ def detectar(hasta: dt.date | None = None, arts: list[dict] | None = None, previ
     if not any("tema" in a for a in arts):
         narrativas, _ = agrupar(arts, umbral=umbral, fusion=fusion)
     else:
+        # Temas vecinos se agrupan juntos (agrupar_temas_juntos en ajustes): una misma noticia, como Los Bronces, cae
+        # a veces en «medio ambiente» y a veces en «energía y minería», y agrupada por separado quedaba partida en
+        # varios grupos (4 el 22-dic-2026). Cada narrativa queda con el tema de la mayoría de sus publicaciones.
+        familia = {t: "+".join(g) for g in cfg.get("agrupar_temas_juntos") or [] for t in g}
         grupos: dict[str, list[dict]] = {}
         for a in arts:
-            grupos.setdefault(a.get("tema", "otros"), []).append(a)
+            t = a.get("tema", "otros")
+            grupos.setdefault(familia.get(t, t), []).append(a)
         narrativas = []
-        for tema, sub in grupos.items():
+        for clave, sub in grupos.items():
             if len(sub) < 15:
                 continue
             # Dentro de un tema, la palabra que define una noticia grande puede estar en más del 15 % de los
             # titulares del tema (pasó con «maximiliano»): el tope se sube para no borrarla.
             ns, _ = agrupar(sub, umbral=umbral, fusion=fusion, max_df=cfg.get("max_df_tema", 0.35))
             for n in ns:
+                tema = Counter(a.get("tema", "otros") for a in n["articulos"]).most_common(1)[0][0] if "+" in clave else clave
                 n["tema"] = tema
                 n["id"] = f"{tema[:4]}-{n['id']}"
             narrativas += ns

@@ -12,6 +12,8 @@ criterios:
   - "Efemérides, aniversarios, días internacionales y saludos quedan fuera, salvo que traigan un anuncio, una polémica
     o una decisión."
   - "Bonos, IFE, subsidios y ayudas del Estado en plata van en economía, aunque sean para cesantes."
+  - "Los accidentes de tránsito (choques, atropellos, volcamientos) van en vivienda_ciudad, aunque haya detenidos
+    (Cata, 23 dic)."
 
 ejemplos:
   - {fecha: 2026-12-22, narrativa: "Rechazo al IFE para cesantes en el Senado", decision: "tema:economia",
