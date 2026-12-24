@@ -1,16 +1,16 @@
 {
  "puntos": [
-  "El tema que más se publicó esta semana fue deporte y espectáculos (26,4 % del total), seguido de medio ambiente y clima (13,5 %) y economía (8,1 %).",
-  "El ambientalismo dedica 68,3 % de lo que publica a medio ambiente y clima, la mayor concentración de cualquier nicho en un solo tema.",
-  "Anglo American es el actor más mencionado de la semana, con 1.636 menciones, y aparece en los tres nichos analizados.",
-  "La descarga de solución con metales de Anglo American al estero San Francisco, afluente del Mapocho, es la narrativa que circula en más nichos (seis).",
-  "Las cifras de esta semana no permiten comparar con la anterior, así que solo describimos lo publicado en el período actual."
+  "La semana está dominada por la agenda del deporte y espectáculos (25,9 % de lo publicado), seguida de medio ambiente y clima (16,0 %), con la crisis de Los Bronces y el río Mapocho como eje ambiental.",
+  "Anglo American es el actor más mencionado (2.188 menciones), muy por encima del Gobierno (826) y de José Antonio Kast (739).",
+  "El ambientalismo dedica 73,8 % de lo que publica a medio ambiente y clima, frente a 14,6 % en la derecha digital y 32,6 % en la izquierda digital.",
+  "Las narrativas con más nichos son la crisis ambiental del río Mapocho (cinco nichos) y el cuarto cambio de gabinete de Kast (seis nichos).",
+  "La comparación con la semana anterior no está disponible esta semana, por lo que esta minuta describe solo la semana actual."
  ],
  "temas": [
   {
    "id": "deporte_espectaculos",
    "tema": "Deporte y espectáculos",
-   "peso": 26.4,
+   "peso": 25.9,
    "cambio": null,
    "inclinacion": null,
    "lado": "",
@@ -19,7 +19,7 @@
   {
    "id": "medio_ambiente",
    "tema": "Medio ambiente y clima",
-   "peso": 13.5,
+   "peso": 16.0,
    "cambio": null,
    "inclinacion": null,
    "lado": "",
@@ -28,7 +28,7 @@
   {
    "id": "economia",
    "tema": "Economía y costo de vida",
-   "peso": 8.1,
+   "peso": 8.0,
    "cambio": null,
    "inclinacion": null,
    "lado": "",
@@ -37,7 +37,7 @@
   {
    "id": "gobierno_politica",
    "tema": "Gobierno y política",
-   "peso": 7.4,
+   "peso": 6.6,
    "cambio": null,
    "inclinacion": null,
    "lado": "",
@@ -46,7 +46,7 @@
   {
    "id": "seguridad",
    "tema": "Seguridad y delincuencia",
-   "peso": 5.3,
+   "peso": 4.3,
    "cambio": null,
    "inclinacion": null,
    "lado": "",
@@ -56,62 +56,62 @@
  "analisis": [
   {
    "titulo": "Los temas de la semana",
-   "texto": "Deporte y espectáculos concentra 26,4 % de lo publicado, con titulares que van desde la muerte de Clint Eastwood hasta notas culturales en Chiloé y Estación Mapocho. Medio ambiente y clima ocupa 13,5 % y está ligado sobre todo al conflicto del Mapocho. Economía y costo de vida (8,1 %), gobierno y política (7,4 %) y seguridad (5,3 %) completan el grupo principal, con salud, religión y vivienda por debajo de 4 %."
+   "texto": "El tema con mayor peso es deporte y espectáculos, con 25,9 % de lo publicado, aunque sus titulares se concentran en farándula, la muerte de Clint Eastwood y actividades culturales. Le siguen medio ambiente y clima (16,0 %) y economía y costo de vida (8,0 %). Gobierno y política alcanza 6,6 %, seguridad y delincuencia 4,3 %, religión y fe 3,9 %, energía y minería 3,6 % y salud 3,5 %. En las narrativas destacan la crisis del río Mapocho, la controversia por la campaña de incendios de Conaf, el debate sobre la Ley de 40 Horas y la renuncia de Cristián Muga en ENAP."
   },
   {
    "titulo": "Quién los empuja",
-   "texto": "Anglo American lidera las menciones totales (1.636), con 186 en la izquierda digital, 76 en la derecha y 48 en el ambientalismo. El gobierno de La Moneda aparece con 841 menciones y José Antonio Kast con 743. Entre los actores que aparecen nuevos esta semana figuran algunos que casi no se nombraban antes, aunque la lista de actores de la semana no permite afirmar cambios respecto de la anterior."
+   "texto": "Anglo American es el actor más nombrado en la semana, con 2.188 menciones, y aparece en medio ambiente, energía y minería, y gobierno y política. Le siguen el Gobierno / La Moneda (826) y José Antonio Kast (739), presentes en varios temas. Otros actores con alta presencia son la Cámara de Diputados (285), las municipalidades (206) y el Senado (195). En la semana, algunos actores aparecen por primera vez en sus temas, pero el dato no permite comparar con semanas anteriores."
   },
   {
    "titulo": "Cómo lo cuenta cada lado",
-   "texto": "La derecha digital pone en primer plano la figura de Clint Eastwood, el debate sobre Anglo American en clave de expropiación y temas de crimen y seguridad, como un ataque incendiario en Cañete. La izquierda digital se concentra en la gestión del Mapocho, la falta de inversión en servicios y el bono que reemplazó al IFE, con titulares críticos del gobierno. El ambientalismo habla de «regresión ambiental» y de un gobierno «contra la naturaleza», con notas sobre turismo, cine y balances ambientales. Son muestras de titulares, así que describen tendencias y no el total de cada nicho."
+   "texto": "En medio ambiente, los titulares de la derecha digital tratan la crisis de Los Bronces con foco en la fiscalización, el plan de apoyo a agricultores y feriantes y la reacción de autoridades locales. Los titulares de la izquierda digital hablan de «ecocidio», de paralizar la faena y de protestas en la Región Metropolitana. En la muestra de la derecha, el tema aparece junto a noticias de farándula y deporte, mientras que la izquierda suma crítica a la empresa y a la fiscalización. Estos son ejemplos de titulares y no permiten generalizar el tono de cada nicho."
   },
   {
    "titulo": "El ángulo ambiental",
-   "texto": "En medio ambiente y clima, el ambientalismo publica 68,3 % de su agenda sobre este tema, la izquierda digital 26,6 % y la derecha digital 10,5 %. La narrativa central es la descarga de Anglo American al Mapocho, que la SMA investiga y por la que ha pedido paralizar la faena, y en la que el Senado y el Colegio Médico también aparecen. El tema también se conecta con verduras contaminadas y con la proliferación de zancudos en el Gran Concepción."
+   "texto": "El ambientalismo dedica 73,8 % de lo que publica a medio ambiente y clima. Sus titulares se centran en la crisis de Los Bronces, con llamados a limitar la minería, y en seminarios sobre planificación urbana en Santiago. Los actores más nombrados en este nicho son Anglo American, el Gobierno, Kast y la Superintendencia del Medio Ambiente. En energía y minería, el ambientalismo dedica 4,9 % de su publicación al tema, con titulares sobre el «espejo chileno» de la minería y la historia de Los Bronces."
   },
   {
    "titulo": "Qué mirar la próxima semana",
-   "texto": "Conviene seguir si la SMA avanza con la paralización de la faena de Anglo American, qué resuelve el Senado sobre la emergencia ambiental del Mapocho y cómo evoluciona el proyecto del bono por hijo que el Presidente anunció. También valdrá observar si el debate sobre la Ley de 40 Horas se mantiene en la agenda tras las declaraciones del ministro del Trabajo."
+   "texto": "Conviene observar si la crisis del río Mapocho y la respuesta de la empresa y del Gobierno siguen ocupando espacio en medio ambiente y en las narrativas de conflicto. También es relevante ver si el debate sobre la Ley de 40 Horas y la renuncia en ENAP continúan en finanzas y en regiones. Como la comparación semanal está en revisión, la lectura de tendencias deberá esperar a que se restablezca la base de comparación."
   },
   {
    "titulo": "Con cautela",
-   "texto": "Los porcentajes miden la agenda de cada nicho y no sus posturas. Los titulares citados son ejemplos y no reflejan el total publicado. Algunos medios no llegaron completos (G5noticias, PrensaFútbol, El Ciudadano y Diario Concepción). Esta semana no se hacen comparaciones con la anterior, y las medidas de inclinación política y de búsquedas en Google están en revisión, por lo que no se usan en esta minuta."
+   "texto": "Los titulares citados son muestras y no representan toda la publicación de cada nicho. Trece de 576 fuentes no entregaron datos o tuvieron fallas de lectura, y 19 fuentes trajeron bastante menos que su promedio, por lo que algunos resultados pueden estar subestimados. Medios como PrensaFútbol (20 %) y Diario Concepción (30 %) tienen baja cobertura en la prueba de lectura. Los porcentajes miden agenda, no posturas, y las medidas de inclinación y de búsquedas en Google están en revisión, por lo que no se utilizan en este informe."
   }
  ],
  "por": "ia",
  "semana": "2026-S52",
- "fecha": "2026-12-23",
+ "fecha": "2026-12-24",
  "titulares": [
   {
-   "titulo": "La derecha y la cuestión medioambiental",
-   "enlace": "https://ellibero.cl/columnas-de-opinion/la-derecha-y-la-cuestion-medioambiental/",
-   "fuente": "El Líbero",
-   "fecha": "2026-12-23",
+   "titulo": "#Nacional | La alcaldesa de Las Condes, Catalina San Martín, visitó el Club de Golf Los Leones, tras conocerse la muerte de aves y peces en una laguna del recinto que se abastecía de un canal proveniente del río Mapocho.",
+   "enlace": "https://www.instagram.com/p/DhUMPB5G_1S/",
+   "fuente": "Radio Agricultura",
+   "fecha": "2026-12-24",
    "lado": "derecha",
    "tema": "Medio ambiente y clima"
   },
   {
-   "titulo": "Sala del Senado trata la emergencia ambiental del Mapocho con presencia de ministros",
-   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX2gxVG5zUmRybXNvRnoyem5zbzFOQXhQSTVBOU5DT1JZOXp2bmpHTHUyMHdURkcyMXdLdlhTUE1HZEQ0MC1xV3h1NXY1dGtEcnFfMkUzUjVCS1dPYy0zaWc5WDYyWHFhZ2VfTlZ6M1plVEN5dk12LUdmZ29hTmdoRmc5bHZnYWRlQ2QzcVNGWlVEZDFseGhoQlJJeVpmZGpBWVN5Wkg0Xzlxa1pHZG1MODItRXgxVnJUS2ZzWENudkV5eVlNNlE?oc=5",
-   "fuente": "El Desconcierto",
-   "fecha": "2026-12-23",
+   "titulo": "🖊️ “De Los Bronces a la mesa: un problema de seguridad alimentaria”, una columna de Felipe Díaz (felipediazborquez) publicada en La Segunda (diariolasegunda), donde afirma que: “El derrame de Los Bronces es también un pr",
+   "enlace": "https://www.instagram.com/p/DhT7Bx-iHTT/",
+   "fuente": "Fundación Rumbo Colectivo",
+   "fecha": "2026-12-24",
    "lado": "izquierda",
    "tema": "Medio ambiente y clima"
   },
   {
-   "titulo": "Eduardo Ebensperger repasa sus 11 años en Banco de Chile en un nuevo encuentro de Libre Mercado",
-   "enlace": "https://ellibero.cl/sociales/eduardo-ebensperger-repasa-sus-11-anos-en-banco-de-chile-en-un-nuevo-encuentro-de-libre-mercado/",
-   "fuente": "El Líbero",
-   "fecha": "2026-12-22",
+   "titulo": "Un apoyo para las familias que lo necesitan hoy. El Congreso aprobó el Bono a la niñez: $50 mil por cada hijo de hasta 16 años (18 si tiene discapacidad) y $100 mil por hijo si en la casa faltó el trabajo entre junio y n",
+   "enlace": "https://www.instagram.com/p/DhTGVubEdL8/",
+   "fuente": "Renovación Nacional",
+   "fecha": "2026-12-23",
    "lado": "derecha",
    "tema": "Economía y costo de vida"
   },
   {
-   "titulo": "El bono que reemplazó al IFE: sólo uno de cada siete niños recibirá el monto por cesantía, y un desempleado sin hijos no recibe nada",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0dQUkJYM1hTZlVfcnZBXzhVUzk1My1sandQdVlhZlVBXzc2S3gzSFEzT3NDc2tEN1ZEMkg0a1hzN0JBaDFmb2NwSFFZbTdNYjZlSm5vUHVWeWFtMERSR3ZxWHpoUmFuTElWQjdZNnJTMkllZlBTaG4yc1haT3dSTDhSLW9OZjZvUVBxZFlsd1BCYjlWZDFnUzdMWlJPX1dlQjdYeWFSNkxjb1FrRkU2aFdlaFhrME4tck5Xc0p6Ykd4Mm8?oc=5",
-   "fuente": "Interferencia",
-   "fecha": "2026-12-23",
+   "titulo": "Quedan pocos días para postular al Subsidio Eléctrico: cómo acceder al descuento en tu cuenta de luz",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaDZHT2xmOUtFQXdQVk1JZTl1Zmg3Z2xMZ1JtVkxQaDE1RlgtdlJKQUdTdm5Ybm83S1pOVjZLTExZTTJVMExTdEFiMEt1dTB0Z3hhNXFLTmJJT2J3SGdOelBfV01DWWR2VFV0Z2lDUVBXOXhFOE9nSUVwWVNaOG02eDFJVml1UDlaR1dWT2d2Y3NWN2lPUm1BRUVULTlaQmNyYUkxT2ZIWEcyMjJQRGVWSjlHYlhvU0NXUngwdTBpVTZWaU1pWUgzOWcxSkQ1NEU?oc=5",
+   "fuente": "El Desconcierto",
+   "fecha": "2026-12-24",
    "lado": "izquierda",
    "tema": "Economía y costo de vida"
   }

@@ -660,8 +660,8 @@
  "gobi-1cdac8cd8a08": {
   "nombre": "Cuarto cambio de gabinete de Kast",
   "busqueda": "cambio gabinete",
-  "marco": "conflicto",
-  "resumen": "El presidente José Antonio Kast realizó su cuarto cambio de gabinete en nueve meses de gobierno, con Schalper reemplazando a Rau en Trabajo y Rincón asumiendo en Economía.",
+  "marco": "responsabilidad",
+  "resumen": "El presidente José Antonio Kast concretó su cuarto cambio de gabinete en nueve meses de gobierno, con ajustes en Trabajo, Economía y Energía, y la incorporación de Diego Schalper y Guillermo Ramírez.",
   "por": "ia"
  },
  "medi-31002bf15cf0": {
@@ -680,9 +680,9 @@
  },
  "gobi-db3d40661d72": {
   "nombre": "Diego Schalper asume como ministro del Trabajo",
-  "busqueda": "Diego Schalper",
-  "marco": "economia",
-  "resumen": "Diego Schalper, diputado de RN, asume como ministro del Trabajo y Previsión Social en reemplazo de Tomás Rau en el gobierno de José Antonio Kast.",
+  "busqueda": "Schalper ministro",
+  "marco": "conflicto",
+  "resumen": "Diego Schalper, diputado de Renovación Nacional, asumió como ministro del Trabajo y Previsión Social tras la renuncia de Tomás Rau al gabinete del Presidente José Antonio Kast. Algunos titulares destacan su recepción y primeras palabras, mientras otros recuerdan críticas previas de Kast hacia él y observaciones sobre su historial como diputado.",
   "por": "ia"
  },
  "econ-cc0927e447a0": {
@@ -906,7 +906,7 @@
   "nombre": "Debate sobre revisar la Ley de 40 Horas",
   "busqueda": "Ley 40 horas",
   "marco": "conflicto",
-  "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas y luego aclaró que se mantendrá el cronograma establecido por la ley, mientras la senadora Karol Cariola y la CUT rechazan cualquier flexibilización.",
+  "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas, y luego aclaró que se mantiene el cronograma de implementación establecido por la ley. Las reacciones de la oposición y de la CUT fueron críticas, mientras que algunos parlamentarios pidieron evitar la incertidumbre.",
   "por": "ia"
  },
  "medi-8ac74eb5e383": {
@@ -945,17 +945,17 @@
   "por": "ia"
  },
  "medi-398fdb3c9752": {
-  "nombre": "Polémica por campaña de CONAF con IA",
-  "busqueda": "Alto al Fuego",
+  "nombre": "Controversia por campaña de incendios de Conaf",
+  "busqueda": "Conaf IA",
   "marco": "conflicto",
-  "resumen": "La campaña de CONAF contra incendios forestales, titulada \"Juntos pongamos un Alto al Fuego\" y realizada con inteligencia artificial, generó críticas, parodias y cuestionamientos, incluido el de la Contraloría.",
+  "resumen": "La Conaf enfrenta críticas, burlas y una investigación de la Contraloría por su campaña de prevención de incendios forestales hecha con inteligencia artificial, que incluye la canción \"Alto al fuego\" de Pablo Herrera. Los medios de izquierda la presentan como un despilfarro de más de 800 millones de pesos, mientras que los medios generales se centran en la reacción de la directora ejecutiva, Aida Baldini.",
   "por": "ia"
  },
  "medi-4995d5ec9d1d": {
-  "nombre": "Zona de catástrofe por El Niño en el norte",
+  "nombre": "Declaración de zona de catástrofe por El Niño",
   "busqueda": "zona catástrofe",
-  "marco": "economia",
-  "resumen": "El Gobierno declaró zona afectada por catástrofe a 19 comunas costeras del norte, desde Arica y Parinacota hasta Coquimbo, por los efectos de El Niño en la pesca artesanal.",
+  "marco": "responsabilidad",
+  "resumen": "El Gobierno declaró zona afectada por catástrofe en comunas costeras del norte de Chile, por los efectos de El Niño sobre la pesca artesanal.",
   "por": "ia"
  },
  "econ-49dcf7f11561": {
@@ -1096,6 +1096,41 @@
   "busqueda": "Rau Schalper",
   "marco": "responsabilidad",
   "resumen": "El presidente José Antonio Kast aceptó la renuncia del ministro del Trabajo, Tomás Rau, en medio de la crisis de desempleo, y Diego Schalper asumió el cargo tras la salida.",
+  "por": "ia"
+ },
+ "medi-f2460893ac3f": {
+  "nombre": "Crisis ambiental del río Mapocho",
+  "busqueda": "Mapocho",
+  "marco": "conflicto",
+  "resumen": "Una crisis en el río Mapocho, vinculada a Anglo American y Los Bronces, ha generado protestas, medidas del Gobierno, cuestionamientos a la fiscalización y efectos en riego agrícola y agua potable. Los medios de derecha la enmarcan como una falla en la comunicación y la fiscalización del Gobierno, mientras que las organizaciones y medios de izquierda la presentan como resultado de la desregulación ambiental y el historial de conflictos de la minera.",
+  "por": "ia"
+ },
+ "medi-16fdfdfec0af": {
+  "nombre": "Pronóstico de lluvias y calor para Navidad",
+  "busqueda": "pronóstico Navidad",
+  "marco": "seguridad",
+  "resumen": "Los medios anuncian lluvias intensas por un río atmosférico y, en otras zonas, calor cercano a los 30 °C para la semana de Navidad en Chile.",
+  "por": "ia"
+ },
+ "econ-08b4f6a7fdac": {
+  "nombre": "Senado ratifica a Fontaine en Banco Central",
+  "busqueda": "Fontaine Banco Central",
+  "marco": "responsabilidad",
+  "resumen": "El Senado ratificó a Juan Andrés Fontaine como nuevo consejero del Banco Central, con 38 votos a favor, dos en contra y dos abstenciones.",
+  "por": "ia"
+ },
+ "econ-1b294e8f839d": {
+  "nombre": "Reforma al mercado de capitales (MK4)",
+  "busqueda": "MK4",
+  "marco": "economia",
+  "resumen": "El Congreso despachó a ley la reforma al mercado de capitales (MK4), que incluye un aporte estatal del 3% para el pie de la primera vivienda y la creación del Fondo Nacional para la Vivienda. El Senado rechazó la exención tributaria más alta propuesta por el ministro de Hacienda, Quiroz, para la reforma.",
+  "por": "ia"
+ },
+ "prob-2aaa9e309907": {
+  "nombre": "Renuncia de Cristián Muga en ENAP",
+  "busqueda": "Cristián Muga",
+  "marco": "conflicto",
+  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga como presidente del directorio de ENAP tras conocerse su participación en la defensa del CEO de Anglo American ante la Fiscalía, y la Contraloría abrió un procedimiento disciplinario en su contra. Los medios de derecha lo presentan como un caso de conflicto de interés; los medios de izquierda, como una exigencia de aclarar los vínculos de autoridades con Anglo American.",
   "por": "ia"
  }
 }

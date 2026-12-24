@@ -1,7 +1,19 @@
 {
- "fecha": "2026-12-23",
- "titulares": 1539,
+ "fecha": "2026-12-24",
+ "titulares": 3424,
  "fuentes_sin_datos": [
+  {
+   "fuente": "WWF Chile",
+   "nicho": "ambientalismo",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Revista Boxeadores",
+   "nicho": "futbol",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
   {
    "fuente": "CEP Centro de Estudios Públicos",
    "nicho": "finanzas",
@@ -9,37 +21,99 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "El PUClítico",
-   "nicho": "jovenes",
+   "fuente": "Sociedad Nacional de Agricultura",
+   "nicho": "finanzas",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Revista Boxeadores",
-   "nicho": "futbol",
-   "canal": "youtube",
-   "motivo": "error"
+   "fuente": "Sociedad Chilena de Pediatría",
+   "nicho": "salud",
+   "canal": "web",
+   "motivo": "sin titulares"
   },
   {
-   "fuente": "Fundación Crianza Compartida",
-   "nicho": "hogar",
-   "canal": "youtube",
-   "motivo": "error"
+   "fuente": "Médichi (UChile)",
+   "nicho": "salud",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "TrendTIC",
+   "nicho": "tecnologia",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Arzobispado de Santiago",
+   "nicho": "fe",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Obispado de Punta Arenas",
+   "nicho": "fe",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Diócesis de San Felipe",
+   "nicho": "fe",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Fundación para el Progreso",
+   "nicho": "derecha",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Partido Republicano",
+   "nicho": "derecha",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Partido Comunista",
+   "nicho": "izquierda",
+   "canal": "web",
+   "motivo": "sin titulares"
   }
  ],
- "caidas_bruscas": [],
+ "caidas_bruscas": [
+  "Chocale",
+  "Colegio de Cirujanos Dentistas",
+  "Con Peras y Finanzas",
+  "Confusam",
+  "FECH",
+  "Hans Marowski",
+  "Hotuiti Teao",
+  "Iglesia de Jesucristo de los Santos de los Últimos Días Chile",
+  "ONG Te Protejo",
+  "Obispado de Temuco",
+  "PPD",
+  "Patriotas por Chile",
+  "Paulina Núñez",
+  "Pier Karlezi",
+  "Radio Armonía (evangélica)",
+  "Radio Nuevo Mundo",
+  "Salesianos Chile",
+  "Sociedad Nacional de Agricultura",
+  "Somos Chile (hinchas de Colo-Colo)"
+ ],
  "google": {
-  "consultadas": 316,
+  "consultadas": 314,
   "fallidas": 0,
   "caido": false
  },
  "instagram": {
-  "publicaciones": 291,
+  "publicaciones": 25,
   "cuentas_con_error": 0,
-  "consultas": 80,
-  "pendientes": 365,
+  "consultas": 14,
+  "pendientes": 425,
   "en_pausa": 6,
-  "parada": "presupuesto de 80 consultas",
-  "al_dia": 53
+  "parada": "Meta informa 85% del tope usado",
+  "al_dia": 59
  }
 }

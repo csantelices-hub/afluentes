@@ -1,58 +1,58 @@
 {
- "fecha": "2026-12-23",
+ "fecha": "2026-12-24",
  "candidatas": 20,
  "detalle": [
   {
-   "id": "medi-52ef171762de",
+   "id": "medi-fcab2a3f2b3e",
    "tema": "medio_ambiente",
-   "nombre": "Descargas mineras de Anglo American al Mapocho",
+   "nombre": "Contaminación del río Mapocho por Anglo American",
    "fuentes": [
-    139,
-    46
+    191,
+    71
    ],
-   "queda": true,
-   "motivo": "la IA dijo mezcla, pero 82 % de la muestra es la misma noticia"
+   "queda": false,
+   "motivo": "mezcla (55 % de la muestra en la noticia principal)"
   },
   {
-   "id": "depo-02541a5fcfee",
+   "id": "depo-fe29e6963a34",
    "tema": "deporte_espectaculos",
-   "nombre": "Sin noticia común entre titulares",
+   "nombre": "Pedro Pascal y la Navidad chilena",
    "fuentes": [
-    64,
+    60,
     0
    ],
    "queda": false,
    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
   },
   {
-   "id": "gobi-2f10234062d8",
-   "tema": "gobierno_politica",
-   "nombre": "Renuncia de Tomás Rau al Ministerio del Trabajo",
+   "id": "econ-cf98929c6c46",
+   "tema": "economia",
+   "nombre": "Bono por hijo anunciado por Kast",
    "fuentes": [
-    54,
-    43
-   ],
-   "queda": true,
-   "motivo": "coherente"
-  },
-  {
-   "id": "medi-7e8ecbd9c041",
-   "tema": "medio_ambiente",
-   "nombre": "Alertas por calor extremo en Chile",
-   "fuentes": [
-    43,
-    20
+    42,
+    0
    ],
    "queda": false,
-   "motivo": "mezcla (50 % de la muestra en la noticia principal)"
+   "motivo": "mezcla (0 % de la muestra en la noticia principal)"
   },
   {
-   "id": "econ-cc0927e447a0",
-   "tema": "economia",
-   "nombre": "Nuevo bono extraordinario por hijo de Kast",
+   "id": "medi-398fdb3c9752",
+   "tema": "medio_ambiente",
+   "nombre": "Controversia por campaña de incendios de Conaf",
    "fuentes": [
-    38,
-    38
+    37,
+    26
+   ],
+   "queda": true,
+   "motivo": "la IA dijo mezcla, pero 62 % de la muestra es la misma noticia"
+  },
+  {
+   "id": "gobi-1cdac8cd8a08",
+   "tema": "gobierno_politica",
+   "nombre": "Cuarto cambio de gabinete de Kast",
+   "fuentes": [
+    37,
+    37
    ],
    "queda": true,
    "motivo": "coherente"
@@ -60,87 +60,98 @@
   {
    "id": "medi-4995d5ec9d1d",
    "tema": "medio_ambiente",
-   "nombre": "Zona de catástrofe por El Niño en el norte",
+   "nombre": "Declaración de zona de catástrofe por El Niño",
    "fuentes": [
-    37,
-    27
+    35,
+    26
    ],
    "queda": true,
    "motivo": "la IA dijo mezcla, pero 75 % de la muestra es la misma noticia"
   },
   {
-   "id": "medi-398fdb3c9752",
+   "id": "medi-f2460893ac3f",
    "tema": "medio_ambiente",
-   "nombre": "Campaña de Conaf con IA sobre incendios",
+   "nombre": "Crisis ambiental del río Mapocho",
    "fuentes": [
-    35,
+    34,
+    34
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "medi-125be268545f",
+   "tema": "medio_ambiente",
+   "nombre": "Mortandad de aves en laguna del Mapocho",
+   "fuentes": [
+    33,
     22
    ],
    "queda": false,
-   "motivo": "mezcla (40 % de la muestra en la noticia principal)"
+   "motivo": "mezcla (38 % de la muestra en la noticia principal)"
   },
   {
-   "id": "medi-e1df69287fe4",
+   "id": "medi-16fdfdfec0af",
    "tema": "medio_ambiente",
-   "nombre": "Tornado EF0 afecta viviendas en Puerto Montt",
+   "nombre": "Pronóstico de lluvias y calor para Navidad",
    "fuentes": [
-    31,
-    31
+    33,
+    19
    ],
    "queda": true,
    "motivo": "coherente"
   },
   {
-   "id": "econ-d147c08aff7a",
-   "tema": "economia",
-   "nombre": "Antonio Walker asume presidencia de la CPC",
+   "id": "otro-03d86ed21133",
+   "tema": "otros",
+   "nombre": "Saludos de Navidad y Año Nuevo",
    "fuentes": [
-    28,
-    28
-   ],
-   "queda": true,
-   "motivo": "coherente"
-  },
-  {
-   "id": "medi-7146f31b744c",
-   "tema": "medio_ambiente",
-   "nombre": "Equipo fiscal contra delitos ambientales por Los Bronces",
-   "fuentes": [
-    25,
-    13
+    30,
+    0
    ],
    "queda": false,
-   "motivo": "mezcla (45 % de la muestra en la noticia principal)"
+   "motivo": "mezcla (0 % de la muestra en la noticia principal)"
   },
   {
-   "id": "ener-01d825a055c2",
+   "id": "ener-3ec1e630b183",
    "tema": "energia_mineria",
-   "nombre": "Crisis ambiental por Los Bronces de Anglo American",
+   "nombre": "Contaminación del río Mapocho por minera",
    "fuentes": [
-    25,
-    25
+    28,
+    5
+   ],
+   "queda": false,
+   "motivo": "mezcla (10 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "trab-da2d31bc5402",
+   "tema": "trabajo_pensiones",
+   "nombre": "Debate sobre revisar la Ley de 40 Horas",
+   "fuentes": [
+    27,
+    26
    ],
    "queda": true,
    "motivo": "coherente"
   },
   {
-   "id": "reli-2836e4c8a6c3",
+   "id": "reli-c1ad4f92e210",
    "tema": "religion",
    "nombre": "Centenario de la coronación de la Virgen del Carmen",
    "fuentes": [
-    25,
-    25
+    26,
+    20
    ],
    "queda": false,
-   "motivo": "criterio del equipo: efeméride sin anuncio ni polémica"
+   "motivo": "mezcla (57 % de la muestra en la noticia principal)"
   },
   {
-   "id": "gobi-f5134c57f4d3",
+   "id": "gobi-db3d40661d72",
    "tema": "gobierno_politica",
-   "nombre": "Ingreso de Ramírez y Schalper al gabinete",
+   "nombre": "Diego Schalper asume como ministro del Trabajo",
    "fuentes": [
-    24,
-    24
+    25,
+    25
    ],
    "queda": true,
    "motivo": "coherente"
@@ -148,88 +159,82 @@
   {
    "id": "gobi-c9733c9d7d93",
    "tema": "gobierno_politica",
-   "nombre": "Matrimonio civil de Gabriel Boric en Punta Arenas",
+   "nombre": "Matrimonio civil de Gabriel Boric",
    "fuentes": [
     24,
-    24
+    11
    ],
    "queda": false,
    "motivo": "criterio del equipo: deporte o farándula sin debate público"
   },
   {
-   "id": "trab-da2d31bc5402",
-   "tema": "trabajo_pensiones",
-   "nombre": "Debate sobre revisar la Ley de 40 Horas",
-   "fuentes": [
-    24,
-    24
-   ],
-   "queda": true,
-   "motivo": "coherente"
-  },
-  {
-   "id": "econ-c2be0b0c2c53",
-   "tema": "economia",
-   "nombre": "Rechazo del Senado al IFE para cesantes",
+   "id": "ener-ac876a067fe0",
+   "tema": "energia_mineria",
+   "nombre": "Nombramiento de Guillermo Ramírez en Energía",
    "fuentes": [
     23,
-    23
+    1
+   ],
+   "queda": false,
+   "motivo": "mezcla (3 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "econ-08b4f6a7fdac",
+   "tema": "economia",
+   "nombre": "Senado ratifica a Fontaine en Banco Central",
+   "fuentes": [
+    22,
+    13
+   ],
+   "queda": true,
+   "motivo": "la IA dijo mezcla, pero 60 % de la muestra es la misma noticia"
+  },
+  {
+   "id": "econ-1b294e8f839d",
+   "tema": "economia",
+   "nombre": "Reforma al mercado de capitales (MK4)",
+   "fuentes": [
+    21,
+    21
    ],
    "queda": true,
    "motivo": "coherente"
   },
   {
-   "id": "prob-cf5058b69b56",
+   "id": "prob-2aaa9e309907",
    "tema": "probidad_justicia",
-   "nombre": "Crisis ambiental de Anglo American en Chile",
-   "fuentes": [
-    22,
-    22
-   ],
-   "queda": true,
-   "motivo": "la IA dijo mezcla, pero 100 % de la muestra es la misma noticia"
-  },
-  {
-   "id": "trab-0fb8a89f5f0b",
-   "tema": "trabajo_pensiones",
-   "nombre": "Cambio de ministro del Trabajo",
+   "nombre": "Renuncia de Cristián Muga en ENAP",
    "fuentes": [
     21,
-    15
+    21
    ],
    "queda": true,
-   "motivo": "la IA dijo mezcla, pero 66 % de la muestra es la misma noticia"
+   "motivo": "coherente"
   },
   {
-   "id": "otro-68f695492056",
-   "tema": "otros",
-   "nombre": "Saludos y mensajes navideños",
+   "id": "trab-db3d40661d72",
+   "tema": "trabajo_pensiones",
+   "nombre": "Nombramiento de Diego Schalper como ministro",
    "fuentes": [
-    19,
-    0
+    21,
+    13
    ],
    "queda": false,
-   "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+   "motivo": "mezcla (53 % de la muestra en la noticia principal)"
   }
  ],
  "uniones": [
   {
-   "a": "Descargas mineras de Anglo American al Mapocho",
-   "b": "Crisis ambiental por Los Bronces de Anglo American",
-   "similitud": 0.26,
+   "a": "Cuarto cambio de gabinete de Kast",
+   "b": "Diego Schalper asume como ministro del Trabajo",
+   "similitud": 0.31,
    "por": "contenido"
   },
   {
-   "a": "Renuncia de Tomás Rau al Ministerio del Trabajo",
-   "b": "Ingreso de Ramírez y Schalper al gabinete",
-   "similitud": 0.28,
-   "por": "contenido"
-  },
-  {
-   "a": "Renuncia de Tomás Rau al Ministerio del Trabajo",
-   "b": "Cambio de ministro del Trabajo",
-   "similitud": 0.46,
-   "por": "contenido"
+   "a": "Debate sobre revisar la Ley de 40 Horas",
+   "b": "Diego Schalper asume como ministro del Trabajo",
+   "similitud": 0.17,
+   "por": "la IA las separó"
   }
  ]
 }
