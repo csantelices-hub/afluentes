@@ -193,11 +193,32 @@ def detectar(hasta: dt.date | None = None, arts: list[dict] | None = None, previ
     return narrativas
 
 
-def candidatas(narrativas: list[dict], cuantas: int, topes: dict | None = None, tope: int = 3) -> list[dict]:
+def reagrupar(sobrantes: list[dict], previos: list[dict]) -> list[dict]:
+    """Agrupa entre sí los titulares que la IA sacó de los grupos revisados: si forman un grupo de 3 fuentes o más,
+    es una narrativa candidata más (una noticia chica que había quedado dentro de una grande)."""
+    cfg = ajustes()
+    vistos, unicos = set(), []
+    for a in sobrantes:
+        k = a.get("enlace") or (a.get("fuente"), a.get("titulo"))
+        if k not in vistos:
+            vistos.add(k)
+            unicos.append(a)
+    # Con pocos titulares, el tope de frecuencia borraría justo las palabras de la noticia rescatada.
+    ns, _ = agrupar(unicos, umbral=cfg.get("umbral_agrupacion", 0.7), fusion=cfg.get("umbral_fusion", 0.75),
+                    max_df=cfg.get("max_df_tema", 0.35) if len(unicos) >= 60 else 0.9)
+    for n in ns:
+        n["tema"] = Counter(a.get("tema", "otros") for a in n["articulos"]).most_common(1)[0][0]
+        n["id"] = f"{n['tema'][:4]}-{n['id']}"
+    semana_anterior(ns, previos)
+    return ns
+
+
+def candidatas(narrativas: list[dict], cuantas: int, topes: dict | None = None, tope: int = 3,
+               usados: dict | None = None) -> list[dict]:
     """Elige las narrativas a revisar, de mayor a menor número de fuentes, con un máximo por tema
-    para que el tema residual («otros») o el deporte no copen la lista."""
+    para que el tema residual («otros») o el deporte no copen la lista. `usados`: cupos ya ocupados por tema."""
     topes = topes or {}
-    elegidas, por_tema = [], {}
+    elegidas, por_tema = [], dict(usados or {})
     for n in narrativas:
         t = n.get("tema")
         if por_tema.get(t, 0) >= topes.get(t, tope):

@@ -76,6 +76,8 @@ temas_arriba: [medio_ambiente, energia_mineria]
 agrupar_temas_juntos: [[medio_ambiente, energia_mineria]]
 # Narrativas: se revisan 8 de más (la IA descarta las que son mezclas) y hay un máximo por tema de agenda.
 narrativas_extra: 8
+# Si después de descartar mezclas y unir repetidas quedan menos de max_narrativas, se revisan hasta estas más.
+narrativas_relleno: 8
 narrativas_tope: 3
 # Unión de narrativas repetidas (marcos.unir_repetidas): con titulares tan parecidos como `unir` se unen solas;
 # entre `dudar` y `unir` las decide la IA par por par; bajo `dudar` no se unen nunca. Medido el 22-dic-2026:

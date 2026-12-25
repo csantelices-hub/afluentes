@@ -131,8 +131,9 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
     res = {k: datos.get(k, "") or "" for k in ("nombre", "busqueda", "marco", "resumen")}
     # Solo valores fijos: el 22-dic la IA usó el campo para comentar titulares sueltos y descartó el IFE y Epstein.
     ruido = RUIDO.get(str(datos.get("ruido") or "").strip().lower(), "")
-    if not res["nombre"].strip():
-        # A veces la IA no nombra un grupo (sin decir por qué): se pide de nuevo una vez (clasificar reintenta).
+    if not res["nombre"].strip() and datos.get("coherente", True):
+        # A veces la IA no nombra un grupo que dice coherente: se pide de nuevo una vez (clasificar reintenta). Si ella
+        # misma dijo que es una mezcla, no se reintenta: queda fuera (el 25-dic se reintentaban 7 mezclas evidentes).
         raise ValueError("la IA no le puso nombre al grupo")
     coherente, fuera, motivo = decidir(bool(datos.get("coherente", True)), fuera, len(muestra), res["nombre"])
     if coherente and ruido:
@@ -412,7 +413,12 @@ def clasificar(narrativas: list[dict], min_fuentes: int = 3) -> dict:
         else:
             antes = len(n["articulos"])
             f_antes = len({a["fuente"] for a in n["articulos"]})
+            previos_grupo = list(n["articulos"])
             depurar(n, res.pop("_fuera"), res.pop("_muestra"))
+            # Lo que la IA sacó del grupo vuelve a la búsqueda (narrativas.reagrupar): un grupo grande se tragaba
+            # noticias más chicas que se perdían (el 24-dic, la mortandad de aves dentro del grupo del Mapocho).
+            quedan = {id(a) for a in n["articulos"]} if res["coherente"] else set()
+            uso.setdefault("sobrantes", []).extend(a for a in previos_grupo if id(a) not in quedan)
             if len(n["articulos"]) < antes:
                 uso["depuradas"] += 1
             motivo = res.pop("_motivo", "")

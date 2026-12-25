@@ -181,3 +181,16 @@ def test_cruce_y_cuadrante(monkeypatch):
     assert metricas.cuadrante(5, 2.0, cfg, cr) == "busca"          # 5 nichos, pero solo medios: no cruza
     voces = solo_medios + [{"fuente": "Colegio A", "nicho": "salud"}, {"fuente": "Fundación B", "nicho": "hogar"}]
     assert metricas.cuadrante(5, 2.0, cfg, metricas.cruce(voces, reached)) == "trascendio"
+
+
+def test_reagrupar_rescata_noticias_chicas():
+    from afluentes import narrativas
+    a = lambda f, t, tema: {"fuente": f, "titulo": t, "enlace": f + t, "tema": tema, "canal": "google", "fecha": "2026-12-24"}
+    aves = [a(f"M{i}", f"Mortandad de aves en la laguna del parque {x} preocupa a vecinos", "medio_ambiente")
+            for i, x in enumerate(["Mapocho", "Mapocho norte", "Mapocho sur", "de Quilicura"])]
+    otros = [a(f"O{i}", t, "medio_ambiente") for i, t in enumerate(
+        ["Anglo American anuncia plan de remediación", "Ministro visita Los Bronces", "Protesta en Las Condes por el agua",
+         "Vecinos de Lo Barnechea denuncian olores", "Codelco revisa relaves en Andina"])]
+    ns = narrativas.reagrupar(aves + otros + aves[:2], [])
+    assert any(len({x["fuente"] for x in n["articulos"]}) >= 3 and "aves" in n["central"].lower() for n in ns)
+    assert all(n["id"].startswith("medi-") and n["tema"] == "medio_ambiente" for n in ns)

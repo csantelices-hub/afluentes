@@ -11,6 +11,7 @@ import argparse
 import os
 import json
 import statistics
+from collections import Counter
 
 from . import actores, agenda, comparacion, construir_sitio, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, tendencias
 from .comun import DATOS, ajustes, articulos_recientes, cifrar_guardados, escribir_json, guardar_uso, hoy, leer_json, log, temas_fijos
@@ -43,9 +44,38 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     candidatas = narrativas.candidatas(todas, cfg["max_narrativas"] + cfg.get("narrativas_extra", 8),
                                        cfg.get("narrativas_tope_tema"), cfg.get("narrativas_tope", 3))
     uso = marcos.clasificar(candidatas)
+    sobrantes = uso.pop("sobrantes", [])
     # Por qué quedó o se descartó cada candidata: para la revisión semanal y para auditar a la IA.
     uniones = []
     top = marcos.unir_repetidas([n for n in candidatas if not n.get("descartar")], uniones)
+    # Si al unir repetidas o descartar mezclas quedaron menos de las que se muestran, se revisan más: las siguientes
+    # candidatas y los grupos que se forman con lo que la IA sacó de los grupos revisados (el 24-dic quedaron 9
+    # porque el Mapocho llegó partido en 6). Como máximo narrativas_relleno llamadas más.
+    falta = cfg["max_narrativas"] - len(top)
+    if falta > 0:
+        revisadas = {id(n) for n in candidatas}
+        pool = [n for n in todas if id(n) not in revisadas] + narrativas.reagrupar(sobrantes, previos)
+        pool.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
+        # Los cupos por tema cuentan lo que quedó (el Mapocho en 6 grupos ya unidos ocupa uno, así entra El Niño),
+        # salvo en los temas con cupo chico (otros, deporte…), donde cuenta todo lo revisado para no gastar en mezclas.
+        topes = cfg.get("narrativas_tope_tema") or {}
+        usados = Counter(n.get("tema") for n in top)
+        for t, cupo in topes.items():
+            if cupo <= 2:
+                usados[t] = max(usados[t], sum(1 for n in candidatas if n.get("tema") == t))
+        extra = narrativas.candidatas(pool, min(cfg.get("narrativas_relleno", 8), falta + 3),
+                                      cfg.get("narrativas_tope_tema"), cfg.get("narrativas_tope", 3), usados)
+        if extra:
+            uso_extra = marcos.clasificar(extra)
+            uso_extra.pop("sobrantes", None)
+            for k, v in uso_extra.items():
+                if k == "detalle":
+                    uso.setdefault("detalle", []).extend(v)
+                elif isinstance(v, int):
+                    uso[k] = uso.get(k, 0) + v
+            candidatas = candidatas + extra
+            top = marcos.unir_repetidas(top + [n for n in extra if not n.get("descartar")], uniones)
+            log.info("Faltaban %s narrativas: se revisaron %s candidatas más; quedan %s", falta, len(extra), len(top))
     registro_ia = {"fecha": fecha.isoformat(), "candidatas": len(candidatas), "detalle": uso.pop("detalle", []),
                    "uniones": uniones}
     escribir_json(DATOS / "estado" / "narrativas_ia.json", registro_ia)
