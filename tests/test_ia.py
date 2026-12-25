@@ -146,7 +146,7 @@ def test_versiones_solo_rehacen_los_temas_que_tocaron():
     assert not agenda._vieja("economia", 4) and agenda._vieja("seguridad", 4) and agenda._vieja("vivienda_ciudad", 4)
     assert not agenda._vieja("seguridad", 5)
     assert "IFE para cesantes" in agenda._instrucciones_temas()
-    assert agenda._prompt_temas([{"titulo": "x"}]) == "0. x"
+    assert agenda._prompt_temas([{"titulo": "x"}]).startswith("0. x\n\nResponde solo con el objeto JSON")
 
 
 def test_mismo_titular_un_solo_tema(tmp_path, monkeypatch):

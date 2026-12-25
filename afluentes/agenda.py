@@ -91,8 +91,10 @@ def _instrucciones_temas() -> str:
 
 
 def _prompt_temas(lote: list[dict]) -> str:
-    """Lo que cambia en cada llamada: los titulares numerados."""
-    return "\n".join(f"{i}. {a['titulo'][:200]}" for i, a in enumerate(lote))
+    """Lo que cambia en cada llamada: los titulares numerados, y el recordatorio del formato (sin él, a veces la IA
+    respondía en texto y el lote se perdía: un lote por corrida el 24 y 25-dic-2026)."""
+    return ("\n".join(f"{i}. {a['titulo'][:200]}" for i, a in enumerate(lote)) +
+            f"\n\nResponde solo con el objeto JSON {{\"número\": \"id_del_tema\"}} para los {len(lote)} titulares, sin texto antes ni después.")
 
 
 def _con_claude(lote: list[dict]) -> list[tuple[str, bool]]:
