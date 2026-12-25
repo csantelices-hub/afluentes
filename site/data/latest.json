@@ -119,38 +119,38 @@
   "soluciones": "Soluciones"
  },
  "kpis": {
-  "narrativas": 7,
+  "narrativas": 12,
   "narrativas_def": 3,
   "narrativas_previas": null,
-  "trascendieron": 1,
+  "trascendieron": 2,
   "nuevas_creciendo": 0,
   "nichos": 16,
   "fuentes": 576,
   "fuentes_activas": 467,
-  "titulares": 25673,
+  "titulares": 25731,
   "minimos_nicho": {
-   "fe": 2,
+   "finanzas": 3,
    "regiones": 4,
-   "hogar": 2,
-   "humor": 2,
+   "farandula": 2,
+   "jovenes": 2,
    "derecha": 9,
-   "tecnologia": 2,
+   "mascotas": 2,
+   "humor": 2,
+   "izquierda": 8,
+   "salud": 3,
+   "hogar": 2,
+   "pueblos": 2,
    "medios": 2,
    "futbol": 3,
-   "finanzas": 3,
-   "farandula": 2,
-   "ambientalismo": 2,
-   "salud": 3,
-   "jovenes": 2,
-   "pueblos": 2,
-   "izquierda": 8,
-   "mascotas": 2
+   "fe": 2,
+   "tecnologia": 2,
+   "ambientalismo": 2
   }
  },
  "avisos": [
   {
    "tipo": "fuentes",
-   "texto": "18 de 576 fuentes que suelen traer datos no trajeron nada en algún canal en la última recolección, o su lectura falló (detalle en «Estado de las fuentes»). Las que publican poco y no aparecieron ese día no cuentan: es lo normal para ellas. Entre ellas, medios regionales (El Diario de Atacama, La Estrella de Arica): los resultados por región pueden estar subestimados.",
+   "texto": "16 de 576 fuentes que suelen traer datos no trajeron nada en algún canal en la última recolección, o su lectura falló (detalle en «Estado de las fuentes»). Las que publican poco y no aparecieron ese día no cuentan: es lo normal para ellas. Entre ellas, medios regionales (El Diario de Atacama, La Estrella de Arica): los resultados por región pueden estar subestimados.",
    "detalle": [
     {
      "fuente": "Fundación Terram",
@@ -185,18 +185,6 @@
     {
      "fuente": "Asociación de Industriales de Antofagasta",
      "nicho": "finanzas",
-     "canal": "web",
-     "motivo": "sin titulares"
-    },
-    {
-     "fuente": "Corporación Humanas",
-     "nicho": "hogar",
-     "canal": "web",
-     "motivo": "sin titulares"
-    },
-    {
-     "fuente": "Fenpruss",
-     "nicho": "salud",
      "canal": "web",
      "motivo": "sin titulares"
     },
@@ -268,7 +256,7 @@
   },
   {
    "tipo": "fuentes",
-   "texto": "12 fuentes trajeron mucho menos que su promedio (bajaron más de 70 %): Asociación de Industriales de Antofagasta, Chocale, Colegio Médico, Crónica Chillán, Diario El Ovallino…. Puede que algo se haya roto en su lectura."
+   "texto": "13 fuentes trajeron mucho menos que su promedio (bajaron más de 70 %): Asociación de Industriales de Antofagasta, Chocale, Colegio Médico, Crónica Chillán, Diario El Ovallino…. Puede que algo se haya roto en su lectura."
   },
   {
    "tipo": "comparacion",
@@ -402,9 +390,9 @@
   {
    "id": "medi-fcab2a3f2b3e",
    "nombre": "Contaminación del río Mapocho por Anglo American",
-   "resumen": "El río Mapocho sufrió contaminación atribuida a la operación de Los Bronces de Anglo American, con investigaciones, protestas, alertas sanitarias y acciones judiciales en curso. Los medios de derecha y las organizaciones ambientales enfatizan distintos actores y responsabilidades en el conflicto.",
+   "resumen": "La contaminación del río Mapocho se atribuye a un derrame vinculado a la minera Los Bronces de Anglo American, con investigaciones de la Fiscalía y la PDI en curso.",
    "busqueda": "Mapocho",
-   "marco": "conflicto",
+   "marco": "responsabilidad",
    "clasificado_por": "ia",
    "palabras": [
     "contaminacion",
@@ -430,12 +418,12 @@
     "ambientalismo",
     "derecha",
     "farandula",
+    "fe",
     "finanzas",
     "futbol",
     "hogar",
     "izquierda",
     "jovenes",
-    "mascotas",
     "medios",
     "regiones",
     "salud"
@@ -447,47 +435,47 @@
    "busquedas_alza": 20,
    "sin_volumen": false,
    "busquedas_viejas": false,
-   "intensidad": 880,
-   "intensidad_previa": 17,
-   "interacciones": 1154161,
-   "interacciones_previas": 1462,
-   "vistas": 519716,
+   "intensidad": 457,
+   "intensidad_previa": 42,
+   "interacciones": 622009,
+   "interacciones_previas": 7796,
+   "vistas": 242523,
    "canales": {
-    "web": 576,
-    "instagram": 263,
-    "youtube": 41
+    "web": 294,
+    "instagram": 135,
+    "youtube": 28
    },
    "cuentas": [
     {
      "fuente": "La Cuarta",
      "nicho": "medios",
-     "interacciones": 152271,
-     "posts": 7,
+     "interacciones": 99469,
+     "posts": 2,
      "enlace": "https://www.instagram.com/p/DhTTJFuSsEF/"
     },
     {
      "fuente": "Meganoticias",
      "nicho": "medios",
-     "interacciones": 152116,
-     "posts": 10,
+     "interacciones": 88335,
+     "posts": 6,
      "enlace": "https://www.instagram.com/p/DhTUiJ-CXDU/"
     },
     {
-     "fuente": "The Clinic",
-     "nicho": "medios",
-     "interacciones": 135124,
-     "posts": 8,
-     "enlace": "https://www.instagram.com/reel/DhOjV26zRT8/"
+     "fuente": "Ladera Sur",
+     "nicho": "ambientalismo",
+     "interacciones": 66349,
+     "posts": 4,
+     "enlace": "https://www.instagram.com/p/DhOnO-EiJI-/"
     },
     {
      "fuente": "T13",
      "nicho": "medios",
-     "interacciones": 79658,
-     "posts": 19,
+     "interacciones": 60451,
+     "posts": 12,
      "enlace": "https://www.instagram.com/reel/DhTHS-7pVlt/"
     }
    ],
-   "fuentes": 128,
+   "fuentes": 111,
    "lista_fuentes": [
     "24 Horas",
     "ADN Radio",
@@ -495,64 +483,51 @@
     "Antofagasta TV",
     "Asociación Chilena de Municipalidades",
     "Asociación de Municipalidades de Chile (AMUCH)",
-    "Bloomberg Línea",
     "CIPS UDD (Centro de Investigación en Políticas Sociales)",
     "Canal 13",
     "Canal 2 San Antonio",
     "Canal 9 Biobío Televisión",
     "Chilevisión",
     "Chocale",
-    "Clapes UC",
     "Claudio Orrego",
-    "Colegio Médico",
     "Colegio de Enfermeras",
     "Colegio de Nutricionistas",
     "Conadecus (consumidores)",
-    "Coordinadora Feminista 8M",
+    "Conferencia Episcopal de Chile",
     "Corporación Humanas",
-    "Cámara de Comercio de Santiago",
     "Defensoría de la Niñez",
     "Diario Austral de Valdivia",
     "Diario Concepción",
     "Diario El Centro Talca",
     "Diario Financiero",
     "Diputados Republicanos",
-    "Dr. Ricardo Soto",
     "Edición Cero Iquique",
     "El Ciudadano",
     "El Desconcierto",
     "El Día La Serena",
     "El Dínamo",
-    "El Longino",
     "El Líbero",
-    "El Mercurio Inversiones",
     "El Morrocotudo",
     "El PUClítico",
     "El Pincoyazo",
     "El Pingüino",
-    "El Rancagüino",
     "El Siglo",
     "El Tipógrafo",
-    "Emilia Schneider",
-    "Emol Economía",
     "En Cancha",
     "Escazú Ahora",
     "Escuela de Salud Pública UChile",
-    "Evópoli",
     "Ex-Ante",
-    "FIMA",
     "Fabiola Campillai",
     "Frente Amplio Chile",
-    "Fundación Glaciares Chilenos",
     "Fundación Nueva Mente",
     "Fundación Sol",
     "Fundación Terram",
     "G5noticias",
+    "Gael Yeomans",
     "Greenpeace Chile",
     "Hans Marowski",
     "ITV Patagonia",
     "Interferencia",
-    "Irací Hassler",
     "Jaime Bassa",
     "La Cuarta",
     "La Discusión Chillán",
@@ -563,13 +538,10 @@
     "Ladera Sur",
     "Le Monde Diplomatique Chile",
     "Manuel José Ossandón",
-    "Marcos Barraza",
+    "Mario Desbordes",
     "Matías Walker",
     "Mega",
     "Meganoticias",
-    "Mestizos Magazine",
-    "Modatima",
-    "Mongabay Latam",
     "Mujer (La Tercera)",
     "OLCA",
     "Odecu (consumidores)",
@@ -578,12 +550,14 @@
     "Partido Comunista",
     "Paulina Núñez",
     "Pauta",
+    "Política para Patriotas",
     "Publimetro",
     "Pulso (La Tercera)",
     "Página 7",
     "Radio Activa",
     "Radio Agricultura",
     "Radio Bío-Bío",
+    "Radio Carolina",
     "Radio Concierto",
     "Radio Cooperativa Regiones",
     "Radio El Conquistador",
@@ -591,20 +565,17 @@
     "Radio Futuro",
     "Radio Infinita",
     "Radio Nuevo Mundo",
+    "Radio Polar Punta Arenas",
     "Radio Rock & Pop",
     "Radio Sago Osorno",
     "Radio Santa María Aysén",
     "Radio Universidad de Chile",
-    "Renovación Nacional",
     "Reporte Minero",
     "Resumen Chile",
     "Revista Capital",
-    "Revista Electricidad",
-    "Revista Nueva Minería y Energía",
-    "Rodolfo Carter",
+    "Revista Paula",
     "Rojo Edwards",
     "Sabes.cl",
-    "Sebastián Sichel",
     "Sociedad Nacional de Agricultura",
     "Soy Antofagasta",
     "T13",
@@ -629,6 +600,7 @@
    "nichos_con_voces": [
     "ambientalismo",
     "derecha",
+    "farandula",
     "finanzas",
     "hogar",
     "izquierda",
@@ -639,10 +611,6 @@
    "cuadrante_previo": null,
    "entrada": "medios",
    "recorrido": [
-    {
-     "nicho": "ambientalismo",
-     "fecha": "2026-12-19"
-    },
     {
      "nicho": "derecha",
      "fecha": "2026-12-19"
@@ -660,15 +628,19 @@
      "fecha": "2026-12-19"
     },
     {
+     "nicho": "farandula",
+     "fecha": "2026-12-20"
+    },
+    {
      "nicho": "regiones",
-     "fecha": "2026-12-19"
+     "fecha": "2026-12-20"
     },
     {
      "nicho": "salud",
      "fecha": "2026-12-20"
     },
     {
-     "nicho": "farandula",
+     "nicho": "ambientalismo",
      "fecha": "2026-12-21"
     },
     {
@@ -679,65 +651,47 @@
    "nueva": false,
    "tendencia": null,
    "regiones": {
-    "Atacama": 31,
-    "La Araucanía": 43,
+    "Atacama": 30,
+    "La Araucanía": 42,
     "Metropolitana": 100,
-    "Antofagasta": 31,
-    "Arica y Parinacota": 24,
+    "Antofagasta": 30,
+    "Arica y Parinacota": 20,
     "Coquimbo": 37,
-    "Magallanes": 40,
+    "Magallanes": 41,
     "Tarapacá": 30,
-    "Valparaíso": 69,
-    "Los Ríos": 44,
-    "Biobío": 40,
+    "Valparaíso": 68,
+    "Los Ríos": 43,
+    "Biobío": 38,
     "O'Higgins": 53,
-    "Maule": 43,
-    "Los Lagos": 43,
-    "Aysén": 45
+    "Maule": 42,
+    "Los Lagos": 42,
+    "Aysén": 42
    },
    "medios_regionales": {
-    "Maule": 2,
-    "Biobío": 43,
-    "Arica y Parinacota": 9,
-    "Valparaíso": 20,
-    "Magallanes": 9,
-    "Coquimbo": 5,
-    "Aysén": 1,
-    "Tarapacá": 5,
+    "Maule": 1,
+    "O'Higgins": 2,
+    "Los Lagos": 1,
+    "Biobío": 19,
+    "Arica y Parinacota": 7,
+    "Valparaíso": 16,
+    "Magallanes": 6,
+    "Coquimbo": 2,
+    "Tarapacá": 3,
     "Los Ríos": 1,
     "Metropolitana": 1,
-    "Los Lagos": 1,
-    "Antofagasta": 2,
+    "Aysén": 1,
     "Ñuble": 1,
-    "O'Higgins": 4
+    "Antofagasta": 2
    },
    "titulares": [
     {
-     "titulo": "⭕ El ministro de Minería, Daniel Mas, anunció que el Gobierno presentará una querella contra Anglo American, empresa responsable de la operación minera Los Bronces, por la contaminación del río Mapocho, al amparo de la L",
-     "enlace": "https://www.instagram.com/p/DhVjCZfAASf/",
-     "fuente": "24 Horas",
+     "titulo": "Una mujer increpó en inglés al CEO global de Anglo American, Duncan Wanblad, tras su declaración como imputado ante la Fiscalía por el desastre ambiental de la minera Los Bronces y la contaminación del río Mapocho.",
+     "enlace": "https://www.instagram.com/p/DhTTJFuSsEF/",
+     "fuente": "La Cuarta",
      "nicho": "medios",
-     "fecha": "2026-12-24",
+     "fecha": "2026-12-23",
      "canal": "instagram",
-     "interacciones": 5732
-    },
-    {
-     "titulo": "El lunes, organizaciones sociales, medioambientales y ciudadanos se manifestaron frente a las oficinas de Anglo American, en la Torre Titanium, para exigir responsabilidades por la contaminación del río Mapocho asociada ",
-     "enlace": "https://www.instagram.com/reel/DhRPnwBot76/",
-     "fuente": "Mestizos Magazine",
-     "nicho": "mascotas",
-     "fecha": "2026-12-22",
-     "canal": "instagram",
-     "interacciones": 321
-    },
-    {
-     "titulo": "La contaminación del río Mapocho, tras las descargas de Los Bronces, puso a Anglo American en el centro de los cuestionamientos en Chile. Pero no es la primera vez que la minera enfrenta conflictos ambientales: también h",
-     "enlace": "https://www.instagram.com/p/DhQfNyLn9EQ/",
-     "fuente": "El Desconcierto",
-     "nicho": "izquierda",
-     "fecha": "2026-12-22",
-     "canal": "instagram",
-     "interacciones": 1189
+     "interacciones": 99039
     },
     {
      "titulo": "#Nacional | El Ministerio de Obras Públicas (MOP) analiza una nueva alternativa para enfrentar la contaminación del río Mapocho tras los derrames provenientes de la faena minera Los Bronces, operada por Anglo American.",
@@ -749,13 +703,31 @@
      "interacciones": 112
     },
     {
-     "titulo": "📌 Las protestas por la contaminación del Río Mapocho llegaron hasta la orilla del Támesis, con una movilización afuera de las oficinas de Anglo American, a unas cuadras de la City de Londres.",
-     "enlace": "https://www.instagram.com/reel/DhTX8wNBpC6/",
-     "fuente": "Diario Financiero",
-     "nicho": "finanzas",
-     "fecha": "2026-12-23",
+     "titulo": "La contaminación del río Mapocho, tras las descargas de Los Bronces, puso a Anglo American en el centro de los cuestionamientos en Chile. Pero no es la primera vez que la minera enfrenta conflictos ambientales: también h",
+     "enlace": "https://www.instagram.com/p/DhQfNyLn9EQ/",
+     "fuente": "El Desconcierto",
+     "nicho": "izquierda",
+     "fecha": "2026-12-22",
      "canal": "instagram",
-     "interacciones": 49658
+     "interacciones": 1189
+    },
+    {
+     "titulo": "🔵 Durante la mañana de este lunes, se realizó una manifestación en rechazo a la contaminación del río Mapocho tras las descargas de la faena minera Los Bronces, de Anglo American. La convocatoria fue a las 11:00 horas a ",
+     "enlace": "https://www.instagram.com/reel/DhOLqZuRCzm/",
+     "fuente": "El PUClítico",
+     "nicho": "jovenes",
+     "fecha": "2026-12-21",
+     "canal": "instagram",
+     "interacciones": 2757
+    },
+    {
+     "titulo": "La contaminación del río Mapocho continúa generando preocupación debido a las descargas y filtraciones provenientes de la faena minera Los Bronces, operada por Anglo American, en la cordillera de la Región Metropolitana.",
+     "enlace": "https://www.instagram.com/reel/DhJ0EfmqBzq/",
+     "fuente": "Canal 2 San Antonio",
+     "nicho": "regiones",
+     "fecha": "2026-12-20",
+     "canal": "instagram",
+     "interacciones": 2153
     }
    ],
    "bloque": "arriba",
@@ -764,17 +736,17 @@
     {
      "nombre": "Anglo American",
      "tipo": "empresa",
-     "menciones": 524
-    },
-    {
-     "nombre": "Gobierno / La Moneda",
-     "tipo": "gobierno",
-     "menciones": 115
+     "menciones": 226
     },
     {
      "nombre": "Fiscalía",
      "tipo": "congreso_justicia",
-     "menciones": 100
+     "menciones": 68
+    },
+    {
+     "nombre": "Gobierno / La Moneda",
+     "tipo": "gobierno",
+     "menciones": 33
     },
     {
      "nombre": "José Antonio Kast",
@@ -782,17 +754,943 @@
      "menciones": 22
     },
     {
+     "nombre": "Senado",
+     "tipo": "congreso_justicia",
+     "menciones": 11
+    }
+   ]
+  },
+  {
+   "id": "medi-df520cfb6cb0",
+   "nombre": "Clausura provisional de mina Los Bronces",
+   "resumen": "El Sernageomin ordenó la clausura provisional de la mina Los Bronces, de Anglo American, tras constatar el incumplimiento de exigencias de seguridad y medidas correctivas, en medio de derrames al río Mapocho. Los medios de finanzas y emprendimiento lo presentan como una decisión que mantiene paralizada la operación hasta que la empresa cumpla las exigencias; las organizaciones ambientales, como una exigencia de cierre definitivo.",
+   "busqueda": "Los Bronces",
+   "marco": "responsabilidad",
+   "clasificado_por": "ia",
+   "palabras": [
+    "bronces",
+    "mina",
+    "sernageomin",
+    "mina bronces",
+    "cierre",
+    "clausura"
+   ],
+   "nichos": [
+    "ambientalismo",
+    "farandula",
+    "finanzas",
+    "hogar",
+    "regiones"
+   ],
+   "n_nichos": 5,
+   "nichos_mencion": [
+    "ambientalismo",
+    "derecha",
+    "finanzas",
+    "hogar",
+    "izquierda",
+    "jovenes",
+    "medios",
+    "regiones"
+   ],
+   "nichos_previos": null,
+   "busquedas": 17.3,
+   "busquedas_previas": 1.7,
+   "busquedas_nuevo": true,
+   "busquedas_alza": null,
+   "sin_volumen": false,
+   "busquedas_viejas": false,
+   "intensidad": 72,
+   "intensidad_previa": 1,
+   "interacciones": 100856,
+   "interacciones_previas": 0,
+   "vistas": 9398,
+   "canales": {
+    "instagram": 21,
+    "web": 45,
+    "youtube": 6
+   },
+   "cuentas": [
+    {
+     "fuente": "La Cuarta",
+     "nicho": "medios",
+     "interacciones": 25364,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/DhNhMRsscLu/"
+    },
+    {
+     "fuente": "Greenpeace Chile",
+     "nicho": "ambientalismo",
+     "interacciones": 18441,
+     "posts": 2,
+     "enlace": "https://www.instagram.com/p/DhQlNk7IP-3/"
+    },
+    {
+     "fuente": "FECH",
+     "nicho": "jovenes",
+     "interacciones": 17116,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/DhNyPqSiH60/"
+    },
+    {
+     "fuente": "Radio Bío-Bío",
+     "nicho": "medios",
+     "interacciones": 14788,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhTXOOZDHal/"
+    }
+   ],
+   "fuentes": 41,
+   "lista_fuentes": [
+    "24 Horas",
+    "ADN Radio",
+    "Bloomberg Línea",
+    "Canal 2 San Antonio",
+    "Canal 9 Biobío Televisión",
+    "Chilevisión",
+    "Chocale",
+    "Codeff",
+    "Diario Chañarcillo",
+    "Diario Financiero",
+    "El Desconcierto",
+    "El Día La Serena",
+    "El Dínamo",
+    "El Mercurio Inversiones",
+    "El Pincoyazo",
+    "El Pingüino",
+    "Ex-Ante",
+    "FECH",
+    "FIMA",
+    "G5noticias",
+    "Greenpeace Chile",
+    "La Cuarta",
+    "La Prensa Austral",
+    "Meganoticias",
+    "Mujer (La Tercera)",
+    "OLCA",
+    "Pauta",
+    "Pulso (La Tercera)",
+    "Página 7",
+    "Radio Agricultura",
+    "Radio Bío-Bío",
+    "Radio Cooperativa Regiones",
+    "Radio El Conquistador",
+    "Radio Polar Punta Arenas",
+    "Radio Universidad de Chile",
+    "Reporte Minero",
+    "Revista Capital",
+    "Revista Nueva Minería y Energía",
+    "Sabes.cl",
+    "T13",
+    "TVN"
+   ],
+   "confianza": "Alta",
+   "grupos": [
+    "identitario",
+    "masivo",
+    "referencia",
+    "vida_cotidiana"
+   ],
+   "nichos_con_voces": [
+    "ambientalismo",
+    "finanzas",
+    "hogar",
+    "regiones"
+   ],
+   "cuadrante": "trascendio",
+   "cuadrante_previo": null,
+   "entrada": "medios",
+   "recorrido": [
+    {
+     "nicho": "finanzas",
+     "fecha": "2026-12-19"
+    },
+    {
+     "nicho": "regiones",
+     "fecha": "2026-12-19"
+    },
+    {
+     "nicho": "hogar",
+     "fecha": "2026-12-21"
+    },
+    {
+     "nicho": "ambientalismo",
+     "fecha": "2026-12-22"
+    }
+   ],
+   "nueva": false,
+   "tendencia": null,
+   "regiones": {
+    "Atacama": 75,
+    "La Araucanía": 43,
+    "Metropolitana": 100,
+    "Antofagasta": 72,
+    "Arica y Parinacota": 0,
+    "Coquimbo": 68,
+    "Magallanes": 39,
+    "Tarapacá": 50,
+    "Valparaíso": 82,
+    "Los Ríos": 46,
+    "Biobío": 53,
+    "O'Higgins": 64,
+    "Maule": 48,
+    "Los Lagos": 41,
+    "Aysén": 47
+   },
+   "medios_regionales": {
+    "Magallanes": 3,
+    "Biobío": 2,
+    "Atacama": 1,
+    "Coquimbo": 3,
+    "Valparaíso": 2,
+    "Metropolitana": 1
+   },
+   "titulares": [
+    {
+     "titulo": "El Servicio Nacional de Geología y Minería (Sernageomin) ordenó la clausura provisional de la mina Los Bronces, de Anglo American, luego de constatar que la empresa no cumplió cuatro exigencias de seguridad cuyo plazo ve",
+     "enlace": "https://www.instagram.com/p/DhTXtnDgguH/",
+     "fuente": "El Dínamo",
+     "nicho": "medios",
+     "fecha": "2026-12-23",
+     "canal": "instagram",
+     "interacciones": 1069
+    },
+    {
+     "titulo": "Actualidad 🌱 | Sernageomin ordenó el cierre provisional de la mina Los Bronces, de Anglo American, luego de constatar en terreno que la empresa no cumplió las cuatro exigencias que debía resolver antes de la medianoche d",
+     "enlace": "https://www.instagram.com/p/DhTfvF5FA9d/",
+     "fuente": "El Desconcierto",
+     "nicho": "izquierda",
+     "fecha": "2026-12-23",
+     "canal": "instagram",
+     "interacciones": 327
+    },
+    {
+     "titulo": "⚠️ El ministro de Minería, Daniel Mas, anunció la clausura temporal de Los Bronces por parte de Sernageomin, tras constatar el incumplimiento de cuatro medidas correctivas exigidas a Anglo American.",
+     "enlace": "https://www.instagram.com/p/DhTX-QbRjUo/",
+     "fuente": "Reporte Minero",
+     "nicho": "finanzas",
+     "fecha": "2026-12-23",
+     "canal": "instagram",
+     "interacciones": 449
+    },
+    {
+     "titulo": "⚖️⚠️ ¡Doble golpe en el caso Los Bronces! El ministro de Minería anunció la clausura de la faena de Anglo American tras constatar que cuatro de las seis exigencias de seguridad de Sernageomin siguen sin cumplirse.⁠",
+     "enlace": "https://www.instagram.com/p/DhVoqlNlMCs/",
+     "fuente": "El Pingüino",
+     "nicho": "regiones",
+     "fecha": "2026-12-24",
+     "canal": "instagram",
+     "interacciones": 67
+    },
+    {
+     "titulo": "🔴 El ministro de Minería, Daniel Mas, informó que, tras el incumplimiento de las exigencias solicitadas por Sernageomin, el organismo decidió clausurar la mina Los Bronces hasta que las medidas sean cumplidas.",
+     "enlace": "https://www.instagram.com/p/DhTT88QxA9C/",
+     "fuente": "Mujer (La Tercera)",
+     "nicho": "hogar",
+     "fecha": "2026-12-23",
+     "canal": "instagram",
+     "interacciones": 3538
+    }
+   ],
+   "bloque": "arriba",
+   "tema": "medio_ambiente",
+   "actores": [
+    {
+     "nombre": "Anglo American",
+     "tipo": "empresa",
+     "menciones": 72
+    },
+    {
+     "nombre": "Sernageomin",
+     "tipo": "servicio",
+     "menciones": 37
+    },
+    {
      "nombre": "Ministerio de Minería",
      "tipo": "gobierno",
-     "menciones": 20
+     "menciones": 6
+    },
+    {
+     "nombre": "Gobierno / La Moneda",
+     "tipo": "gobierno",
+     "menciones": 6
+    },
+    {
+     "nombre": "Greenpeace",
+     "tipo": "organizacion",
+     "menciones": 2
+    }
+   ]
+  },
+  {
+   "id": "medi-babcecf7c1d9",
+   "nombre": "Pronóstico de lluvias y tormentas para Navidad",
+   "resumen": "La Dirección Meteorológica y medios chilenos anuncian lluvias y tormentas eléctricas en distintas regiones durante la Navidad, con alertas tempranas preventivas declaradas en varias zonas.",
+   "busqueda": "lluvia Navidad",
+   "marco": "seguridad",
+   "clasificado_por": "ia",
+   "palabras": [
+    "navidad",
+    "electricas",
+    "tormentas",
+    "tormentas electricas",
+    "lluvia",
+    "alerta temprana"
+   ],
+   "nichos": [
+    "farandula",
+    "regiones"
+   ],
+   "n_nichos": 2,
+   "nichos_mencion": [
+    "derecha",
+    "farandula",
+    "finanzas",
+    "futbol",
+    "izquierda",
+    "medios",
+    "regiones"
+   ],
+   "nichos_previos": null,
+   "busquedas": null,
+   "busquedas_previas": null,
+   "busquedas_nuevo": false,
+   "busquedas_alza": null,
+   "sin_volumen": true,
+   "busquedas_viejas": false,
+   "intensidad": 57,
+   "intensidad_previa": 33,
+   "interacciones": 3596,
+   "interacciones_previas": 839,
+   "vistas": 0,
+   "canales": {
+    "web": 50,
+    "instagram": 7
+   },
+   "cuentas": [
+    {
+     "fuente": "El Pingüino",
+     "nicho": "regiones",
+     "interacciones": 1697,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhVUD_Kji3R/"
+    },
+    {
+     "fuente": "La Tribuna Los Ángeles",
+     "nicho": "regiones",
+     "interacciones": 1081,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhONlMHDQhG/"
+    },
+    {
+     "fuente": "Diario Concepción",
+     "nicho": "regiones",
+     "interacciones": 642,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/DhOIBW8PI6T/"
+    },
+    {
+     "fuente": "Timeline Antofagasta",
+     "nicho": "regiones",
+     "interacciones": 141,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhV9IHNPHLb/"
+    }
+   ],
+   "fuentes": 36,
+   "lista_fuentes": [
+    "24 Horas",
+    "ADN Radio",
+    "Antofagasta TV",
+    "Canal 9 Biobío Televisión",
+    "Chilevisión",
+    "Diario Concepción",
+    "El Austral de Temuco",
+    "El Desconcierto",
+    "El Dínamo",
+    "El Morrocotudo",
+    "El Pingüino",
+    "El Sur",
+    "El Tipógrafo",
+    "En Cancha",
+    "La Cuarta",
+    "La Discusión Chillán",
+    "La Estrella de Iquique",
+    "La Tribuna Los Ángeles",
+    "Mega",
+    "Meganoticias",
+    "Pauta",
+    "Radio Agricultura",
+    "Radio Bío-Bío",
+    "Radio Concierto",
+    "Radio Cooperativa Regiones",
+    "Radio El Conquistador",
+    "Radio FM Dos",
+    "Radio Futuro",
+    "Radio Pudahuel",
+    "Radio Rock & Pop",
+    "Radio Sago Osorno",
+    "Sabes.cl",
+    "Soy Antofagasta",
+    "Soy Valparaíso",
+    "TVN",
+    "Timeline Antofagasta"
+   ],
+   "confianza": "Media",
+   "grupos": [
+    "identitario",
+    "masivo"
+   ],
+   "nichos_con_voces": [],
+   "cuadrante": "burbuja",
+   "cuadrante_previo": null,
+   "entrada": "regiones",
+   "recorrido": [
+    {
+     "nicho": "regiones",
+     "fecha": "2026-12-19"
+    },
+    {
+     "nicho": "farandula",
+     "fecha": "2026-12-21"
+    }
+   ],
+   "nueva": false,
+   "tendencia": null,
+   "regiones": {
+    "Atacama": 0,
+    "La Araucanía": 0,
+    "Metropolitana": 48,
+    "Antofagasta": 0,
+    "Arica y Parinacota": 0,
+    "Coquimbo": 0,
+    "Magallanes": 0,
+    "Tarapacá": 0,
+    "Valparaíso": 42,
+    "Los Ríos": 0,
+    "Biobío": 100,
+    "O'Higgins": 0,
+    "Maule": 0,
+    "Los Lagos": 0,
+    "Aysén": 0
+   },
+   "medios_regionales": {
+    "Antofagasta": 5,
+    "Arica y Parinacota": 2,
+    "Tarapacá": 1,
+    "Los Lagos": 3,
+    "La Araucanía": 1,
+    "Biobío": 10,
+    "O'Higgins": 1,
+    "Magallanes": 2,
+    "Valparaíso": 1,
+    "Ñuble": 1
+   },
+   "titulares": [
+    {
+     "titulo": "#Actualidad | La Dirección Meteorológica de Chile (DMC) actualizó un aviso por probables tormentas eléctricas que podrían afectar a tres regiones del norte durante las celebraciones de Navidad.",
+     "enlace": "https://www.instagram.com/p/DhSsQbVHQrX/",
+     "fuente": "Pauta",
+     "nicho": "finanzas",
+     "fecha": "2026-12-23",
+     "canal": "instagram",
+     "interacciones": 12
+    },
+    {
+     "titulo": "Lluvias y tormentas eléctricas en Navidad: estas son las regiones donde habrá precipitaciones, según el pronóstico de la DMC",
+     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPejM1clR6M0hIOFYta2txMGpsTDRZTVpIUVNkcmFDN1p1VVJtWlpMVTBtZFJGYlFGNU42TWxta25pRl9zWENFRW1vdDhSOHVCYzkwTlVmQlJrRHlsVV9FWE5aQUxTTzlUS1pOY0FuZlNVU1lZZFIzWEtqUU9OS0hIUjJoalgwRHhuaFVJT0hnYnhEYmhVMmwxQXRwa1dNNUR1WWVpNkRQdl9scUNsNFYtM3hXMFpkY3JEN2dRcG12SHdJZlJN0gHKAUFVX3lxTE9GbVVQVUVJMzNIcll0V2NzRWJNaS1Eakl6VkpJa2VDcm1VWld3c1RYb3pGSXVMRHlaaTRWTFpOT0pNZ3VNSFNYdnpqdUlWeW5FbllYX2FGNnZtZ2ZHUGQzdldoeXFOYUlIWThLaTAwWklHN3RxMzVBTnliQU1raTU3UHRmNTlnWjZnRTQxU191cGlTa3l6dTBQUjROdmdva29yX1lEMmVORjBkYzRuZkdrMzEtc2dfcVNXNDZSV1gybHdZc1dsNmtRMHc?oc=5",
+     "fuente": "Radio Concierto",
+     "nicho": "farandula",
+     "fecha": "2026-12-23",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Tormentas eléctricas durante Navidad: Meteorología emite aviso para tres regiones de Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMjlUSFhqSmNMSnR6RG1NLUp5SVM2cHpWMDVqTDhjNE1QUk1HOVlIeFdSWW15Vjg2Y3I5bUNwbkZIS09IcFowMGpYWUMySUVfZE5pOHF6dC14cGY1SHJCdjg5c05wRDhVZlRBRURCWEtaYkNERnMydHJVdmZVWHdyUE9qWFAzb18yMEQ5ZXlSQ2R4WFJvZkJ6XzRGb2Eyc3F1QVpWb0NwbXlmWXdwbDVmZmpDVnk4cFdadWZwN3Ztbkk5Q0dXTGZtektRQTlxdXlncHBYenFTZUlFMmNvX3UwYlZZdw?oc=5",
+     "fuente": "Radio Agricultura",
+     "nicho": "derecha",
+     "fecha": "2026-12-23",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Anuncian lluvias y tormentas eléctricas en cuatro regiones del centro-sur para este miércoles",
+     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb1V1RktyR0huajBLSEFUekhad2txSk1BcVQ4UHFFZnFzRVVmNFBlWGVhZVZ5dWlRa1ZrZ1JfNXJYNHpHQkhJbmtSeXpORXl6M3k2aTJORGoySTNnRlRQN2RESUZ1SFNYRDF5VjM2WDJNSmFIQ2dINXZOeHFxU0VKSEl2UVNUTTZuMDJGZ1VidTB5RmVmam9NbGtmM1dSTDJiUVlPQW9IZzhwMm1maXhVWnY1akwxazJzQk1JMTVubFZvOHE4RlIzcFE2ZTBYNHVRdFp3MjJZWmF0WExsOGc?oc=5",
+     "fuente": "Canal 9 Biobío Televisión",
+     "nicho": "regiones",
+     "fecha": "2026-12-22",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Meteorología actualiza aviso por 'probables tormentas eléctricas' para zonas de tres regiones del país",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOGlSa1drcXZaY0xKRDJqdzFmenFYb1ZCelhVV0dVbXlzYkxoLWVfc2x6QjJEZDdJZUduSV9WYy1SaHZZMUphS1VJQ0JXdzFwck1kM2dYZmJieGFhQm9La0ZQSHFQY0JtaTBDMjE5TnhoNmNQTUlnRG5JZGZmQ1pFczU3S2h6MC10Sy1XdDFWYnkzWUdaNHdQU3FTR1RQLUtRcmlGdTFKZDBkR2E3RUZfdGJkV0JEQXdfMFJIY0hfOTVhYl9IdDlZQVN4YTZETUFob3VWN2pjWWrSAd4BQVVfeXFMTTZHWU5rTU9wS2Q0ZEJMaEZHdG5KcEVxQU84eGZZYllOTGFlWHZIS2gtNDdIbTlXSUpvTzhWTTJKbTVic3YyWTNRZ21DSGtfYW9CLS1IbWZrR2ZQRGdXdWxKeTFjd2RVWjNlZzFOYWVOVC15YmVkVklHa2J4WmRYcldXTE9VN2FWU2VHbXJGTlFsMHFEa1QtZldEMHU4NEQyc3lvT05KV3pZWHlpYWxyQkxtZlk2YzlfblBpSnYwOC1pXzlSY2Z4TWl5Ym9Ka0tXWXlhMkx5UFYtd0lLYXpB?oc=5",
+     "fuente": "Meganoticias",
+     "nicho": "medios",
+     "fecha": "2026-12-25",
+     "canal": "web",
+     "interacciones": null
+    }
+   ],
+   "bloque": "arriba",
+   "tema": "medio_ambiente",
+   "actores": [
+    {
+     "nombre": "Senapred",
+     "tipo": "servicio",
+     "menciones": 9
+    }
+   ]
+  },
+  {
+   "id": "medi-2942c4590e60",
+   "nombre": "Manganeso en el río Maipo",
+   "resumen": "Estudios de la PUCV y la UPLA detectaron concentraciones de manganeso por sobre el límite para agua de riego en el río Maipo, mientras el Gobierno sostiene que los niveles están dentro de rangos históricos y de la norma.",
+   "busqueda": "Maipo manganeso",
+   "marco": "salud",
+   "clasificado_por": "ia",
+   "palabras": [
+    "maipo",
+    "rio maipo",
+    "manganeso",
+    "rio",
+    "manganeso rio",
+    "concentraciones"
+   ],
+   "nichos": [
+    "finanzas",
+    "regiones"
+   ],
+   "n_nichos": 2,
+   "nichos_mencion": [
+    "finanzas",
+    "hogar",
+    "izquierda",
+    "medios",
+    "regiones"
+   ],
+   "nichos_previos": null,
+   "busquedas": null,
+   "busquedas_previas": null,
+   "busquedas_nuevo": false,
+   "busquedas_alza": null,
+   "sin_volumen": true,
+   "busquedas_viejas": false,
+   "intensidad": 43,
+   "intensidad_previa": 3,
+   "interacciones": 4866,
+   "interacciones_previas": 0,
+   "vistas": 1865,
+   "canales": {
+    "web": 36,
+    "instagram": 5,
+    "youtube": 2
+   },
+   "cuentas": [
+    {
+     "fuente": "Canal 2 San Antonio",
+     "nicho": "regiones",
+     "interacciones": 2849,
+     "posts": 3,
+     "enlace": "https://www.instagram.com/p/DhTxiVNE8QW/"
+    },
+    {
+     "fuente": "Radio Bío-Bío",
+     "nicho": "medios",
+     "interacciones": 1891,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhVnTJhkY0p/"
+    },
+    {
+     "fuente": "La Tribuna Los Ángeles",
+     "nicho": "regiones",
+     "interacciones": 126,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhWz_RQjS7s/"
+    }
+   ],
+   "fuentes": 23,
+   "lista_fuentes": [
+    "24 Horas",
+    "ADN Radio",
+    "Canal 2 San Antonio",
+    "Canal 9 Biobío Televisión",
+    "Chilevisión",
+    "Diario El Centro Talca",
+    "Diario Financiero",
+    "El Ciudadano",
+    "El Dínamo",
+    "Ex-Ante",
+    "G5noticias",
+    "La Tribuna Los Ángeles",
+    "Meganoticias",
+    "Pauta",
+    "Página 7",
+    "Radio Bío-Bío",
+    "Radio Cooperativa Regiones",
+    "Radio El Conquistador",
+    "Revista Paula",
+    "Soy Valparaíso",
+    "T13",
+    "TVN",
+    "The Clinic"
+   ],
+   "confianza": "Media",
+   "grupos": [
+    "identitario",
+    "vida_cotidiana"
+   ],
+   "nichos_con_voces": [
+    "regiones"
+   ],
+   "cuadrante": "burbuja",
+   "cuadrante_previo": null,
+   "entrada": "medios",
+   "recorrido": [
+    {
+     "nicho": "regiones",
+     "fecha": "2026-12-21"
+    },
+    {
+     "nicho": "finanzas",
+     "fecha": "2026-12-23"
+    }
+   ],
+   "nueva": false,
+   "tendencia": null,
+   "regiones": {
+    "Atacama": 0,
+    "La Araucanía": 0,
+    "Metropolitana": 100,
+    "Antofagasta": 0,
+    "Arica y Parinacota": 0,
+    "Coquimbo": 0,
+    "Magallanes": 0,
+    "Tarapacá": 0,
+    "Valparaíso": 74,
+    "Los Ríos": 0,
+    "Biobío": 0,
+    "O'Higgins": 0,
+    "Maule": 0,
+    "Los Lagos": 0,
+    "Aysén": 0
+   },
+   "medios_regionales": {
+    "Valparaíso": 7,
+    "Biobío": 3,
+    "Maule": 1
+   },
+   "titulares": [
+    {
+     "titulo": "Gobierno responde a estudio que detectó altas concentraciones de manganeso en el río Maipo: “Los rangos están cumpliendo la norma de riego”",
+     "enlace": "https://www.theclinic.cl/2026/12/25/gobierno-responde-a-estudio-que-detecto-altas-concentraciones-de-manganeso-en-el-rio-maipo-los-rangos-estan-cumpliendo-la-norma-de-riego/",
+     "fuente": "The Clinic",
+     "nicho": "medios",
+     "fecha": "2026-12-25",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Gobernador Mundaca informa que muestras de agua del río Maipo superan la norma de manganeso para riego",
+     "enlace": "https://www.instagram.com/p/DhWwqAYFWi0/",
+     "fuente": "Canal 2 San Antonio",
+     "nicho": "regiones",
+     "fecha": "2026-12-25",
+     "canal": "instagram",
+     "interacciones": 314
+    },
+    {
+     "titulo": "Gobierno descarta vínculo entre niveles de manganeso detectados en el río Maipo y emergencia de Los Bronces y ampliará monitoreos agrícolas",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZXRYVnVLZWNhTTNJaWFadjdqcWlmQXZ1QU9Hay1rWFUta3VWbFh5Z00xdmZQdTNBMmQxUjU5UE9POHBvamk5bGhMUmpiTnlDdW9JYWhfVGp4V3VLUnF1OVhBT1ZRdWljTFFaSzE2MkUtdnh6ZXdPU2FYMWt4cDRKSEUzMUNHUTdfLWppMm94TzVWUEJvT2NMQ1hsUWg1LVJJcXhjT2JwbEVZNGc?oc=5",
+     "fuente": "Diario Financiero",
+     "nicho": "finanzas",
+     "fecha": "2026-12-25",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Gobierno de Kast descartó riesgo agrícola en el Maipo y dos universidades reportan hasta 5,4 veces el tope de manganeso para regar cultivos",
+     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMU13eFRBbGNZMTEzTllvRHlEdV9uZnNBVS1rcF9UU05SRWJyYTBmY1I4MG5MMFM1QTJyVjNHc1lrV2k2RmhaUHN6TnFOWVh5OWtEUk5pSkUwSzJvYXMyUzZkQk1HSWNDSktyM3BnamJxallaZVNfZ2V0d3QxVkZrQ2tlMVFpODBERTdrMV9XMm1leVBHM05JU19tb2xuREtzZVozZEFrbw?oc=5",
+     "fuente": "El Ciudadano",
+     "nicho": "izquierda",
+     "fecha": "2026-12-25",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Manganeso en el río Maipo: Ministro Mas descarta altas concentraciones informadas por estudio",
+     "enlace": "https://www.youtube.com/watch?v=Ms7Q-k5aPzg",
+     "fuente": "Revista Paula",
+     "nicho": "hogar",
+     "fecha": "2026-12-25",
+     "canal": "youtube",
+     "interacciones": null
+    }
+   ],
+   "bloque": "arriba",
+   "tema": "medio_ambiente",
+   "actores": [
+    {
+     "nombre": "Gobierno / La Moneda",
+     "tipo": "gobierno",
+     "menciones": 9
+    },
+    {
+     "nombre": "Anglo American",
+     "tipo": "empresa",
+     "menciones": 5
+    },
+    {
+     "nombre": "Dirección General de Aguas (DGA)",
+     "tipo": "servicio",
+     "menciones": 2
+    },
+    {
+     "nombre": "José Antonio Kast",
+     "tipo": "persona",
+     "menciones": 1
+    },
+    {
+     "nombre": "Fuerzas Armadas",
+     "tipo": "servicio",
+     "menciones": 1
+    }
+   ]
+  },
+  {
+   "id": "medi-4995d5ec9d1d",
+   "nombre": "Zona de catástrofe por El Niño en norte",
+   "resumen": "El Gobierno declaró zona afectada por catástrofe en comunas costeras del norte de Chile por los efectos de El Niño en la pesca artesanal.",
+   "busqueda": "zona catástrofe",
+   "marco": "responsabilidad",
+   "clasificado_por": "ia",
+   "palabras": [
+    "nino",
+    "catastrofe",
+    "zona",
+    "zona catastrofe",
+    "fenomeno nino",
+    "fenomeno"
+   ],
+   "nichos": [
+    "finanzas",
+    "regiones"
+   ],
+   "n_nichos": 2,
+   "nichos_mencion": [
+    "derecha",
+    "finanzas",
+    "medios",
+    "regiones"
+   ],
+   "nichos_previos": null,
+   "busquedas": null,
+   "busquedas_previas": null,
+   "busquedas_nuevo": false,
+   "busquedas_alza": null,
+   "sin_volumen": true,
+   "busquedas_viejas": false,
+   "intensidad": 38,
+   "intensidad_previa": 2,
+   "interacciones": 3649,
+   "interacciones_previas": 0,
+   "vistas": 34,
+   "canales": {
+    "youtube": 1,
+    "web": 32,
+    "instagram": 5
+   },
+   "cuentas": [
+    {
+     "fuente": "Meganoticias",
+     "nicho": "medios",
+     "interacciones": 2923,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhP2MbslkRc/"
+    },
+    {
+     "fuente": "Antofagasta TV",
+     "nicho": "regiones",
+     "interacciones": 420,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhOWAb6HPjP/"
+    },
+    {
+     "fuente": "Timeline Antofagasta",
+     "nicho": "regiones",
+     "interacciones": 160,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhN5eDJiB4r/"
+    },
+    {
+     "fuente": "Radio Madero Iquique",
+     "nicho": "regiones",
+     "interacciones": 108,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhQe7tWAY4v/"
+    }
+   ],
+   "fuentes": 24,
+   "lista_fuentes": [
+    "24 Horas",
+    "ADN Radio",
+    "Antofagasta TV",
+    "Diario Chañarcillo",
+    "Diario Financiero",
+    "El Día La Serena",
+    "El Dínamo",
+    "El Longino",
+    "El Morrocotudo",
+    "El Pingüino",
+    "G5noticias",
+    "La Estrella de Iquique",
+    "Meganoticias",
+    "Pauta",
+    "Radio Agricultura",
+    "Radio Bienvenida Temuco",
+    "Radio Bío-Bío",
+    "Radio Cooperativa Regiones",
+    "Radio El Conquistador",
+    "Radio Madero Iquique",
+    "Sabes.cl",
+    "Soy Antofagasta",
+    "T13",
+    "Timeline Antofagasta"
+   ],
+   "confianza": "Media",
+   "grupos": [
+    "identitario",
+    "vida_cotidiana"
+   ],
+   "nichos_con_voces": [
+    "regiones"
+   ],
+   "cuadrante": "burbuja",
+   "cuadrante_previo": null,
+   "entrada": "medios",
+   "recorrido": [
+    {
+     "nicho": "regiones",
+     "fecha": "2026-12-19"
+    },
+    {
+     "nicho": "finanzas",
+     "fecha": "2026-12-21"
+    }
+   ],
+   "nueva": false,
+   "tendencia": null,
+   "regiones": {
+    "Atacama": 0,
+    "La Araucanía": 0,
+    "Metropolitana": 0,
+    "Antofagasta": 0,
+    "Arica y Parinacota": 0,
+    "Coquimbo": 0,
+    "Magallanes": 0,
+    "Tarapacá": 0,
+    "Valparaíso": 0,
+    "Los Ríos": 0,
+    "Biobío": 0,
+    "O'Higgins": 0,
+    "Maule": 0,
+    "Los Lagos": 0,
+    "Aysén": 0
+   },
+   "medios_regionales": {
+    "Antofagasta": 6,
+    "Arica y Parinacota": 1,
+    "Atacama": 1,
+    "Tarapacá": 5,
+    "Valparaíso": 4,
+    "Magallanes": 3,
+    "Biobío": 1,
+    "La Araucanía": 1,
+    "Coquimbo": 1
+   },
+   "titulares": [
+    {
+     "titulo": "🌊⚠️ ¡Decreto en el norte de Chile! Este lunes, el Gobierno declaró zona afectada por catástrofe en sectores costeros de 19 comunas entre Arica y Coquimbo debido a los graves efectos del fenómeno de El Niño en la pesca ar",
+     "enlace": "https://www.instagram.com/p/DhN4qaepBDn/",
+     "fuente": "El Pingüino",
+     "nicho": "regiones",
+     "fecha": "2026-12-21",
+     "canal": "instagram",
+     "interacciones": 38
+    },
+    {
+     "titulo": "Gobierno decreta zona afectada por catástrofe en 19 comunas del norte grande por impacto de El Niño en la pesca artesanal",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3BKa1AtTHRTMjdQWGpyZXlNRDlPN3FKVlQ2ajFDNnE4Z0hTSTkxR2ctT3hySlQwQlBwQTdYcEdxdEE4aGNsWnYtZ1otYm1VRUxVSEExU2prZWE1TFZyQU9kN2VlSjFxRlpBYXBkMFo1aXRidHFldWZ5N0tERV9pdTlSZnJNQW5ZUk1vMXc4MUJyMUs2MVh2bUdXV01oQQ?oc=5",
+     "fuente": "Diario Financiero",
+     "nicho": "finanzas",
+     "fecha": "2026-12-21",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "🔴 El Gobierno declaró zona afectada por catástrofe en los sectores costeros de 19 comunas desde Arica y Parinacota hasta Coquimbo a raíz de los efectos del fenómeno de El Niño.",
+     "enlace": "https://www.instagram.com/p/DhP2MbslkRc/",
+     "fuente": "Meganoticias",
+     "nicho": "medios",
+     "fecha": "2026-12-22",
+     "canal": "instagram",
+     "interacciones": 2923
+    },
+    {
+     "titulo": "Fenómeno de El Niño: Gobierno decreta zona afectada por catástrofe en sectores de 19 comunas del norte",
+     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQUpsRFBEY2tRTWNKYkFKc0w5ajhhdTBvdTdfajliZG50Y3VLUTVla0hoUjZQR05FcXI0M0lYUFh6dVZfa295SGZSaXE2dFBnblpLRWFMX1ZzcGZrV2JGdS0wQWZGY01sOG1UV0FQNXpQXzhkTVUzRUlveFo4bHg5bzFwanFPWS05UVZZV0stNlFIMXZCWFVfcUhqdGJ4cGh5VDRqeDROOGxNRkFaNE04b2JLcTUzMks4aVZKcUQxSXQtbkpqMjRzbHhZZ3dZV1k1YWdBeDBzSU5scmtJenBvQ1pkSFY4bmVxWlhMbmhUZkpwTjg?oc=5",
+     "fuente": "Radio Agricultura",
+     "nicho": "derecha",
+     "fecha": "2026-12-21",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Gobierno declara zona de catástrofe en 19 comunas costeras del norte por daños de El Niño en la pesca",
+     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSUlhTXUtd2ZTb3dsQnVhWVB1eWNLLUplT2pYSVpvblZDN3NmX29nQmYyUmgzRXhOdnZONmt0N1lBQVRxd25RbGVuRzNmdDZlUGFONEpnNmpyNUFhZWhDMHl1djNGX0UyRmsyNlVMS3RtUVlPMnNZZVhOVkNHSzZNZnVkbEkwMDJiSzQ4a1Z5dHU0azVXbjZrRVNCTDRGQUV6SklVbUYyNXdZUFduZXUySnc1eVlicTdHR3Rkc2QtaUttdm00NWt0TlNIQWxIeFdiT3A40gHnAUFVX3lxTE9Zd0cydUx1bXIyWXVGSEJfUXN6cmRxV1hYNHZmaFoxLUhvQTlFank1VXI0N2U4YXVKVEdBVmpydlU1MlV0TDVlNkhjRVRuVVE1NkZjMFpLeGVlcUptNzROYXJwbEU3OEhXYml0aVdaZUxpRkFwX3V1cy0yUkRjRlFYVmZXeWxjaTVuZ0ZidlhfLW1HNGNGRzdiQjl4cVhITUZrR3lSNW1hRVN4ekQ5U3BWbFVGNmZ5ODktdlNFWGxYdnhORTRKQ3kwNGgxN0VoWUJfMFNVaEpkMFNyYUUtZTJxWG1Lb2d0SQ?oc=5",
+     "fuente": "ADN Radio",
+     "nicho": "medios",
+     "fecha": "2026-12-21",
+     "canal": "web",
+     "interacciones": null
+    }
+   ],
+   "bloque": "arriba",
+   "tema": "medio_ambiente",
+   "actores": [
+    {
+     "nombre": "Gobierno / La Moneda",
+     "tipo": "gobierno",
+     "menciones": 26
+    },
+    {
+     "nombre": "Cámara de Diputados",
+     "tipo": "congreso_justicia",
+     "menciones": 4
+    },
+    {
+     "nombre": "Congreso",
+     "tipo": "congreso_justicia",
+     "menciones": 1
+    },
+    {
+     "nombre": "Senado",
+     "tipo": "congreso_justicia",
+     "menciones": 1
+    },
+    {
+     "nombre": "PPD",
+     "tipo": "partido",
+     "menciones": 1
     }
    ]
   },
   {
    "id": "gobi-ade40d9d5ae6",
-   "nombre": "Renuncia del presidente de ENAP por defensa de Anglo American",
-   "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga, presidente del directorio de ENAP, tras conocerse que integra la defensa del CEO de Anglo American; Muga renunció y continúa en esa defensa.",
-   "busqueda": "Muga ENAP",
+   "nombre": "Renuncia de Muga a presidencia de ENAP",
+   "resumen": "El Presidente Kast pidió la renuncia de Cristián Muga, presidente del directorio de ENAP, tras conocerse que integraba la defensa del CEO de Anglo American, y el Gobierno dijo que no puede haber espacio para conflictos de interés.",
+   "busqueda": "Cristián Muga",
    "marco": "responsabilidad",
    "clasificado_por": "ia",
    "palabras": [
@@ -819,20 +1717,20 @@
     "regiones"
    ],
    "nichos_previos": null,
-   "busquedas": 1.3,
+   "busquedas": 0.49,
    "busquedas_previas": null,
    "busquedas_nuevo": true,
    "busquedas_alza": null,
    "sin_volumen": false,
    "busquedas_viejas": false,
-   "intensidad": 88,
+   "intensidad": 85,
    "intensidad_previa": 7,
-   "interacciones": 119898,
+   "interacciones": 119172,
    "interacciones_previas": 0,
-   "vistas": 5121,
+   "vistas": 5132,
    "canales": {
-    "instagram": 25,
-    "web": 62,
+    "web": 61,
+    "instagram": 23,
     "youtube": 1
    },
    "cuentas": [
@@ -865,7 +1763,7 @@
      "enlace": "https://www.instagram.com/p/DhS865_p6Cu/"
     }
    ],
-   "fuentes": 36,
+   "fuentes": 35,
    "lista_fuentes": [
     "24 Horas",
     "ADN Radio",
@@ -880,7 +1778,6 @@
     "El Día La Serena",
     "El Dínamo",
     "El Pingüino",
-    "Ex-Ante",
     "Francisco Orrego",
     "La Cuarta",
     "La Prensa Austral",
@@ -912,7 +1809,7 @@
     "vida_cotidiana"
    ],
    "nichos_con_voces": [],
-   "cuadrante": "busca",
+   "cuadrante": "burbuja",
    "cuadrante_previo": null,
    "entrada": "medios",
    "recorrido": [
@@ -937,19 +1834,19 @@
    "tendencia": null,
    "regiones": {
     "Atacama": 0,
-    "La Araucanía": 64,
-    "Metropolitana": 92,
-    "Antofagasta": 43,
+    "La Araucanía": 0,
+    "Metropolitana": 100,
+    "Antofagasta": 0,
     "Arica y Parinacota": 0,
-    "Coquimbo": 56,
-    "Magallanes": 100,
-    "Tarapacá": 72,
-    "Valparaíso": 84,
-    "Los Ríos": 53,
-    "Biobío": 60,
-    "O'Higgins": 64,
-    "Maule": 33,
-    "Los Lagos": 54,
+    "Coquimbo": 74,
+    "Magallanes": 0,
+    "Tarapacá": 0,
+    "Valparaíso": 62,
+    "Los Ríos": 0,
+    "Biobío": 50,
+    "O'Higgins": 0,
+    "Maule": 50,
+    "Los Lagos": 58,
     "Aysén": 0
    },
    "medios_regionales": {
@@ -961,13 +1858,13 @@
    },
    "titulares": [
     {
-     "titulo": "🔴 El Presidente José Antonio Kast pidió la renuncia al presidente del directorio de Enap, Cristián Muga, tras conocerse que integra el equipo legal de Anglo American en medio de la crisis ambiental por la contaminación d",
-     "enlace": "https://www.instagram.com/p/DhS7OvFzYYA/",
-     "fuente": "The Clinic",
+     "titulo": "El presidente José Antonio Kast solicitó la renuncia de Cristián Muga, presidente del directorio de ENAP, tras conocerse su participación en la defensa de Duncan Wanblad, CEO global de Anglo American. Según informó Radio",
+     "enlace": "https://www.instagram.com/p/DhS8kqgDu6H/",
+     "fuente": "Página 7",
      "nicho": "medios",
      "fecha": "2026-12-23",
      "canal": "instagram",
-     "interacciones": 12062
+     "interacciones": 903
     },
     {
      "titulo": "#Actualidad | El Presidente José Antonio Kast solicitó la renuncia de Cristián Muga como presidente del directorio de ENAP, tras conocerse su participación en la defensa legal del CEO de Anglo American.",
@@ -988,15 +1885,6 @@
      "interacciones": 127
     },
     {
-     "titulo": "🔴 El Presidente José Antonio Kast, solicitó este miércoles la renuncia del presidente del directorio de la Empresa Nacional del Petróleo (ENAP), Cristián Muga, tras revelarse que forma parte del equipo jurídico del CEO d",
-     "enlace": "https://www.instagram.com/p/DhTOA2tju8M/",
-     "fuente": "Diario Concepción",
-     "nicho": "regiones",
-     "fecha": "2026-12-23",
-     "canal": "instagram",
-     "interacciones": 330
-    },
-    {
      "titulo": "Kast pide renuncia al presidente de ENAP Cristián Muga tras integrar defensa del CEO de Anglo American",
      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbVFtM09rQVgtUFNSRXNBVExENkFQRVRRbnNqaVF4c29TS0w3NkhXbm5sTWV1M1R5NDhBNmlfVjhHZmNaRGYyVy1ielk5Rmo4cGRFM3k0SUFqeTc4UGFQdVBQYkd4SlBtVTNxeU9lRURGSmtuaWo3UG5TSTI1bEVZRWF6OWEtOFpFNFpHNjI5WXo1RUtjT05hSWljblVQUHdKV3VmUWlUUDlqcnY2VHJLNmFVaDhYZHdVcGg3YjNXaDdmUWJLMlc5bC1kSHZKd2VlRUZv?oc=5",
      "fuente": "El Desconcierto",
@@ -1004,30 +1892,39 @@
      "fecha": "2026-12-23",
      "canal": "web",
      "interacciones": null
+    },
+    {
+     "titulo": "Kast pide la renuncia del presidente del directorio de ENAP tras difusión de su participación en defensa del CEO de Anglo American",
+     "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPV0hGUm0tblVHNFRiVmdTMGp4eHRFT2o3ZUJPSnBJbFpHM25MZmVVeWdqRFJRejhDMjlkeUJleHk5Qm1Vc2MxaTVWRGY1dVpRd3lmRUgxeG9mczRWQ3hTY18yYVhjNzNhaWR6blRKUERsci13U0VELVR2MkFIX2wyNnpQenFNdThOSW9WWXBCUWk4NVI0UGkyVGZZYkFhMzJHd0k0SVVmM2RTM3F0QnFqZG1VSGJ6MlY1TGNSdGFNZ1B0cE9OdVg5Vnk3TGMyZGJRMGxKM2w4WGhGcGxaTDF1NGxTSjZ1ZTZRVW84azRCYlZ2UTFuM2pyOE1vS2VMak1iaXc?oc=5",
+     "fuente": "Diario El Centro Talca",
+     "nicho": "regiones",
+     "fecha": "2026-12-23",
+     "canal": "web",
+     "interacciones": null
     }
    ],
    "bloque": "otros",
-   "tema": "gobierno_politica",
+   "tema": "probidad_justicia",
    "actores": [
     {
      "nombre": "Enap",
      "tipo": "empresa",
-     "menciones": 77
+     "menciones": 74
     },
     {
      "nombre": "Anglo American",
      "tipo": "empresa",
-     "menciones": 74
+     "menciones": 73
     },
     {
      "nombre": "José Antonio Kast",
      "tipo": "persona",
-     "menciones": 45
+     "menciones": 44
     },
     {
      "nombre": "Gobierno / La Moneda",
      "tipo": "gobierno",
-     "menciones": 13
+     "menciones": 12
     },
     {
      "nombre": "Contraloría",
@@ -1038,9 +1935,9 @@
   },
   {
    "id": "econ-cf98929c6c46",
-   "nombre": "Bono por hijo de hasta $100 mil",
-   "resumen": "El Gobierno de Kast impulsa un bono de hasta $100 mil por hijo, de $50 mil base y duplicable en caso de cesantía, cuyo proyecto fue aprobado por el Congreso.",
-   "busqueda": "bono niñez",
+   "nombre": "Bono de apoyo a la niñez",
+   "resumen": "El Gobierno de Kast impulsa un bono de hasta $100 mil por hijo, de $50 mil con duplicación en caso de cesantía, y el Congreso lo aprobó tras un proyecto presentado por el Presidente.",
+   "busqueda": "Bono niñez",
    "marco": "economia",
    "clasificado_por": "ia",
    "palabras": [
@@ -1054,10 +1951,9 @@
    "nichos": [
     "farandula",
     "finanzas",
-    "izquierda",
     "regiones"
    ],
-   "n_nichos": 4,
+   "n_nichos": 3,
    "nichos_mencion": [
     "derecha",
     "farandula",
@@ -1074,15 +1970,15 @@
    "busquedas_alza": null,
    "sin_volumen": false,
    "busquedas_viejas": false,
-   "intensidad": 66,
+   "intensidad": 50,
    "intensidad_previa": 25,
-   "interacciones": 2380,
+   "interacciones": 1469,
    "interacciones_previas": 38331,
    "vistas": 1412,
    "canales": {
-    "web": 61,
+    "web": 46,
     "youtube": 1,
-    "instagram": 4
+    "instagram": 3
    },
    "cuentas": [
     {
@@ -1091,13 +1987,6 @@
      "interacciones": 1131,
      "posts": 1,
      "enlace": "https://www.instagram.com/reel/DhLJvoHnZyO/"
-    },
-    {
-     "fuente": "La Izquierda Diario Chile",
-     "nicho": "izquierda",
-     "interacciones": 911,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/p/DhIjmVUlOXU/"
     },
     {
      "fuente": "Vlado Mirosevic",
@@ -1114,7 +2003,7 @@
      "enlace": "https://www.instagram.com/p/DhTGVubEdL8/"
     }
    ],
-   "fuentes": 33,
+   "fuentes": 29,
    "lista_fuentes": [
     "24 Horas",
     "ADN Radio",
@@ -1127,12 +2016,10 @@
     "El Desconcierto",
     "El Morrocotudo",
     "El Pingüino",
-    "El Tipógrafo",
     "En Cancha",
     "Ex-Ante",
     "ITV Patagonia",
     "La Discusión Chillán",
-    "La Izquierda Diario Chile",
     "La Tribuna Los Ángeles",
     "Meganoticias",
     "Pauta",
@@ -1140,12 +2027,10 @@
     "Radio Agricultura",
     "Radio Bío-Bío",
     "Radio El Conquistador",
-    "Radio Rock & Pop",
     "Radio Sago Osorno",
     "Radio Ñuble",
     "Rankia Chile",
     "Renovación Nacional",
-    "Sabes.cl",
     "T13",
     "TVN",
     "Vlado Mirosevic"
@@ -1154,88 +2039,53 @@
    "grupos": [
     "identitario",
     "masivo",
-    "politico",
     "vida_cotidiana"
    ],
-   "nichos_con_voces": [
-    "izquierda"
-   ],
+   "nichos_con_voces": [],
    "cuadrante": "busca",
    "cuadrante_previo": null,
    "entrada": "regiones",
    "recorrido": [
     {
-     "nicho": "farandula",
+     "nicho": "regiones",
      "fecha": "2026-12-19"
     },
     {
      "nicho": "finanzas",
-     "fecha": "2026-12-19"
+     "fecha": "2026-12-21"
     },
     {
-     "nicho": "izquierda",
-     "fecha": "2026-12-19"
-    },
-    {
-     "nicho": "regiones",
-     "fecha": "2026-12-19"
+     "nicho": "farandula",
+     "fecha": "2026-12-22"
     }
    ],
    "nueva": false,
    "tendencia": null,
    "regiones": {
-    "Atacama": 41,
-    "La Araucanía": 57,
-    "Metropolitana": 30,
-    "Antofagasta": 29,
-    "Arica y Parinacota": 100,
-    "Coquimbo": 51,
-    "Magallanes": 29,
-    "Tarapacá": 36,
-    "Valparaíso": 43,
-    "Los Ríos": 38,
-    "Biobío": 42,
-    "O'Higgins": 43,
-    "Maule": 53,
-    "Los Lagos": 40,
-    "Aysén": 26
+    "Atacama": 72,
+    "La Araucanía": 100,
+    "Metropolitana": 52,
+    "Antofagasta": 49,
+    "Arica y Parinacota": 0,
+    "Coquimbo": 90,
+    "Magallanes": 70,
+    "Tarapacá": 74,
+    "Valparaíso": 74,
+    "Los Ríos": 71,
+    "Biobío": 74,
+    "O'Higgins": 77,
+    "Maule": 91,
+    "Los Lagos": 74,
+    "Aysén": 44
    },
    "medios_regionales": {
     "Magallanes": 2,
     "Los Lagos": 1,
-    "Biobío": 4,
+    "Biobío": 3,
     "Arica y Parinacota": 8,
-    "Ñuble": 2,
-    "O'Higgins": 1
+    "Ñuble": 2
    },
    "titulares": [
-    {
-     "titulo": "El Congreso aprobó el bono de $50.000 por hijo (y $100.000 con cesantía): ahora llega hasta los 16 años",
-     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSVdLOC1qdE5NM3drS1JRazNDV3dqLVlka3hXWVUtSDUtVVFQNmhlNGQ0Z2JSTGJtbkFrT2FPX0NjcjB1UFRFbVV4LTRZeS1NR1g3U2VnNXhVS0c5eHpCSmdQdjhjaGI3RlFHbUpibENLekRyVnN1WDRSaGprbGdvbHZCTTFZcDRQMURmenlNME96ZHdTMS1yR05uVlRkY1dyQ01PSHJ5aVFobWtiMW9RSGFtdzhyMVNiYmc?oc=5",
-     "fuente": "Rankia Chile",
-     "nicho": "finanzas",
-     "fecha": "2026-12-23",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Kast firma proyecto que crea bono de hasta $100 mil por hijo para familias vulnerables",
-     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObTJ1R0MwMFNJSHlOSjlDYWEtM2UxNE13VTZjai1SZEtfaVlyZ3FpZlpNVDgyR3V2cFpjcnBRNTBtbE1uOUROb2llN3g5dXZ0Q3k2Vnd3WVFPUU9TdHRYT2NvcWNaWE9tV0hjREhqaUZVb2JmRkRybFBhdlZzTG1yNVgzeWxwOW5DOEFMMFVueURDbUdDS3dUMV9VLWZtNTJDeVVpSDRHMmw3TTN2UVE?oc=5",
-     "fuente": "La Discusión Chillán",
-     "nicho": "regiones",
-     "fecha": "2026-12-22",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Kast firma proyecto que establece bono de hasta $100 mil por hijo para enfrentar crisis laboral",
-     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaHRlUGQzLUpuYUZULURxczA3NEg5U2xQRktOYUhEc1dONXhFdzEySDM3aFc3dEkzMU9UNFpNQnZWUHJqNmdvcVJ3OGlMUlcycTluUjNtekFvV1BGUHlvallUTklBVmo4MjZTVXVScHJZWDhGZE40dzFhZzN2dTVZcXhERkpQRlhEWk54T21wbWN6ZC1qamt0c1dGUzFURTUwbFFTQnZ0QWpqSk9wYmVTeU5BX2c?oc=5",
-     "fuente": "Radio El Conquistador",
-     "nicho": "medios",
-     "fecha": "2026-12-21",
-     "canal": "web",
-     "interacciones": null
-    },
     {
      "titulo": "Un apoyo para las familias que lo necesitan hoy. El Congreso aprobó el Bono a la niñez: $50 mil por cada hijo de hasta 16 años (18 si tiene discapacidad) y $100 mil por hijo si en la casa faltó el trabajo entre junio y n",
      "enlace": "https://www.instagram.com/p/DhTGVubEdL8/",
@@ -1246,11 +2096,38 @@
      "interacciones": 93
     },
     {
-     "titulo": "Bono de hasta $100 mil por hijo sin postulación: estos son los requisitos para recibir el beneficio anunciado por Kast",
-     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcV9sN2ZaNThtSElIRFRtN0JvSTBDQmR3dzA1bVFmdEtLdjVCVVRkNkpoVlZkYVZxdmdWblhrUkVna1hiblA4Um9fdE85bmc4N3NnNDkycGVlbmQyN09UdFc3ckRaVVN5VlhkQUFFdVR4WjFMU3FncHZ0ZHEwUDdQcW5JSW51Z3VyUTRLYUw3YnpyWEV5YUI4dGg3S3ZfUzU3NGV0YU45Rlo0c1NDd0l0UEcxRjJCZE9IcXhhUjMwZ0RBeWVSaGdXMnlBU3lHNWl3QUV2U1psZ1oyOUF1X0N3bVVHSzN2QdIBzwJBVV95cUxOZk5FbVFOdDdTeDRpUGRoS2ZNSjVKdUs1TlBvS2xPMzZObXlWZGRFamU0WENCVElhbl9aYm16ZHVNNW95bnRYcG1aZEo2a3BLN0F1RzMzZ0ttYXRRWnJSUmVMMERDdjNvc2lJUVBTR3k4NUh6aFVHRHlCZm9ZVTBycFBYczRaeV80SVhrZWdmdXRmOXE2anV1VllPZU5pcDFoUm5rOENpVU83aVVYM2dXaHp4Slc4anhqWHlEOWRxZUNwNWhDVEluYVNUODI5bEtSeUxZUHR0TWZWTVJadGRsWDhXelUzU3VnV3BidUlaaE1udzNnZFFNMVhvQ09MOWxPX0pHeFVYc19zQ0JIc3hDcktTQUJwV2Z2TGw1TS1PVzdfblMyWUFRZnNTR3ZOYlp1RThIWm5XYS12cjJRN2VrNzdqdTlSdGJCbkdNTEZwUQ?oc=5",
-     "fuente": "Radio Rock & Pop",
-     "nicho": "farandula",
+     "titulo": "En 24 horas Congreso aprueba Bono Extraordinario de Apoyo a la Niñez de hasta $100 mil por hijo",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWHFrNGI5ZHA4MnJLaEhKUGVaTU5XcmR0elFOZDMtNXpMS2w5bUJVQlJuM2JnUVZMZVVNdFpKckpOV2cxTC10U3BWQks4d195QXBpZmRxYWw2YzEybXFMbk5BNWF0ZXVWR0VnVWFLYTQ3T2kybUhZeXc4bVE4VzlFa2tidS1kUWJIUHJhTkhLTEprQmllWHh4bnNmem9SOHFfUjg4Qm5XMVByRzlqb1lYM3FmUHoyVy1lb2dscGhvYkNrUHNxTnNPdTVVYw?oc=5",
+     "fuente": "El Pingüino",
+     "nicho": "regiones",
+     "fecha": "2026-12-23",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "El bono de Kast: presidente presenta proyecto que entregaría hasta $100 mil por hijo a padres cesantes",
+     "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOUE5zd2VWRGpDSGlhdXo3VHMwRTdXaVgyMy1sQUhoelpWbWlqR2E4RGpLamVONXJOVW5lejkxb3IwTHRzQ1R5MXV0cUZfTUZIQl92WkxOU0owaDdEdWZ4cnc2QVRfT1UtOHlLZXJHTUN2S001YWwxc2UySUliY05tbHJUQlRqeDdEbEd1QTliQ1kwbmRaaS1tR0pRRWhfNTk1c1Fpbkx0X1lvOTRadzh5UlNiM1BhaXpJV0JhUTl0b3RuYTFRMGhXbnNNcW9ua2FVeS1nc3hKckxfTExucmhqOGgwUVpfeHJzWll3U0hDa0tTSTUyMEktOUZ2aEdlZWhfSTYzVGx6dmdFTkhSaExQUw?oc=5",
+     "fuente": "Radio Bío-Bío",
+     "nicho": "medios",
      "fecha": "2026-12-21",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Bono por hijo de hasta CLP$100.000 en Chile: quiénes recibirían el Bono de Apoyo a la Niñez y cómo se pagará",
+     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcmVTbWtOV1FsTnRlQjh5Q3NOZEhmamtaUnpOWE1BanFUMnh4NGFwbE1XVkVMaERjRkpOZ3pEY1YxLXAzQ1pVVDRfcGU4ZjNYSFd0MHJLVkcwdGpTY2w3SHpxeFVSTHc1ZUFSYWRmWTFwQk1ZVHpSaEtqTGpTVUJVb3lJYXllNDl3Q294LXp3dDdRd3Y5dWNlRjlhcTJlUFBhYnVONENKaDRhWHJrS3pDdWFzZTd1VlhvcTNWNGZYckJ5VkhVTlAwbG1HMmx4VlhHd1JEM0ttMHR3aDJTNGNvdWFVUEtiQkxuUGxZOXBn0gGCAkFVX3lxTE9VeUMxWlFTQWZGcktBbjZ3TVVBYld4MGh4d0g4aWJHWDgxNGZNQzZrVWl0cm9USXFiSExsWmxLZFVRNUNIaUZIankzUm5nUXZkZUR2WHpkdDZRV252a0xzdWRwRUpCSnBsZW9FckpVWlBfUWNER0c5aWVUcWZYMDFLeGpaWFNTV0hhRjI3RUlzeUpla1ZIOFZ1WjlaWTZoMmh2alhNdXhOYld4bGRVM2RsR2NDdGdFOU5BZnRHNmhNbFYzYm9qQ0E1WUVQeTV1dG1Xem9IQ2g5RTEtMmFJaFFoLUhVWFIxZWkyWXRVY0ZTVDREWWljZGxYbFlONW9uYUM4Zw?oc=5",
+     "fuente": "Bloomberg Línea",
+     "nicho": "finanzas",
+     "fecha": "2026-12-23",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Nuevo bono por hijo: revisa qué requisitos cumplir y quiénes recibirán el pago automático de hasta 100 mil",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRktFZExQd3ZBeHp1ZU1oeHpiYXNtcHY3MFRDTXFsLUZxSVhudHJNS1ZQVU81Tm9qUGEtd25NSFJJeVFIV2F2UEd5eGxkWHlVOHktN1QyWUZvUHVOS19pc181YWt6YlNxLWcxVnB4bm4zQ3BiUUVrUEFVY2NDVGVrMXpqRGhoRGdOaUxBbklLNU4tMUhOemZaejB1ZGVpTXVacFdha3gtOXpxcTY4YVB6NEpGQ0ZWZnA3Mi1UWG83OVNfWFpBbmxCNC1aYjdlUzRZTFh4Uw?oc=5",
+     "fuente": "El Desconcierto",
+     "nicho": "izquierda",
+     "fecha": "2026-12-23",
      "canal": "web",
      "interacciones": null
     }
@@ -1261,17 +2138,17 @@
     {
      "nombre": "José Antonio Kast",
      "tipo": "persona",
-     "menciones": 10
+     "menciones": 9
     },
     {
      "nombre": "Gobierno / La Moneda",
      "tipo": "gobierno",
-     "menciones": 6
+     "menciones": 5
     },
     {
      "nombre": "Congreso",
      "tipo": "congreso_justicia",
-     "menciones": 5
+     "menciones": 3
     },
     {
      "nombre": "Ministerio del Trabajo",
@@ -1281,9 +2158,468 @@
    ]
   },
   {
+   "id": "gobi-2fadfd4fa381",
+   "nombre": "Renuncia de ministra Toledo por crisis ambiental",
+   "resumen": "La Cámara aprobó un proyecto de resolución que solicita al presidente Kast la renuncia de la ministra de Medio Ambiente, Francisca Toledo, en medio de la crisis por derrames en el río Mapocho y la emergencia de Los Bronces; varios diputados oficialistas que votaron a favor dijeron después que no lo advirtieron. Los medios de izquierda lo presentan como un voto oficialista con error; los de derecha, como una aprobación de la solicitud de renuncia por contaminación.",
+   "busqueda": "Toledo",
+   "marco": "conflicto",
+   "clasificado_por": "ia",
+   "palabras": [
+    "ministra",
+    "toledo",
+    "renuncia",
+    "renuncia ministra",
+    "ministra toledo",
+    "ambiente"
+   ],
+   "nichos": [
+    "finanzas",
+    "izquierda",
+    "regiones"
+   ],
+   "n_nichos": 3,
+   "nichos_mencion": [
+    "derecha",
+    "finanzas",
+    "hogar",
+    "izquierda",
+    "medios",
+    "regiones"
+   ],
+   "nichos_previos": null,
+   "busquedas": 10.1,
+   "busquedas_previas": 0.81,
+   "busquedas_nuevo": false,
+   "busquedas_alza": 14.3,
+   "sin_volumen": false,
+   "busquedas_viejas": false,
+   "intensidad": 47,
+   "intensidad_previa": 1,
+   "interacciones": 119939,
+   "interacciones_previas": 0,
+   "vistas": 0,
+   "canales": {
+    "instagram": 14,
+    "web": 33
+   },
+   "cuentas": [
+    {
+     "fuente": "Radio Bío-Bío",
+     "nicho": "medios",
+     "interacciones": 82641,
+     "posts": 2,
+     "enlace": "https://www.instagram.com/p/DhScQWRD8w1/"
+    },
+    {
+     "fuente": "Radio Cooperativa Regiones",
+     "nicho": "regiones",
+     "interacciones": 11589,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhS1_5EheaS/"
+    },
+    {
+     "fuente": "Mujer (La Tercera)",
+     "nicho": "hogar",
+     "interacciones": 8790,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhSlZsrmbuC/"
+    },
+    {
+     "fuente": "La Cuarta",
+     "nicho": "medios",
+     "interacciones": 5977,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/DhVPuKZqzmX/"
+    }
+   ],
+   "fuentes": 24,
+   "lista_fuentes": [
+    "24 Horas",
+    "ADN Radio",
+    "Canal 9 Biobío Televisión",
+    "Chilevisión",
+    "Diario El Centro Talca",
+    "El Desconcierto",
+    "El Dínamo",
+    "Ex-Ante",
+    "La Cuarta",
+    "Meganoticias",
+    "Mujer (La Tercera)",
+    "Partido Comunista",
+    "Pauta",
+    "Radio Agricultura",
+    "Radio Bío-Bío",
+    "Radio Cooperativa Regiones",
+    "Radio El Conquistador",
+    "Radio Infinita",
+    "Radio Universidad de Chile",
+    "Sabes.cl",
+    "Soy Valparaíso",
+    "T13",
+    "The Clinic",
+    "Turno"
+   ],
+   "confianza": "Media",
+   "grupos": [
+    "identitario",
+    "politico",
+    "vida_cotidiana"
+   ],
+   "nichos_con_voces": [
+    "izquierda"
+   ],
+   "cuadrante": "busca",
+   "cuadrante_previo": null,
+   "entrada": "medios",
+   "recorrido": [
+    {
+     "nicho": "finanzas",
+     "fecha": "2026-12-23"
+    },
+    {
+     "nicho": "izquierda",
+     "fecha": "2026-12-23"
+    },
+    {
+     "nicho": "regiones",
+     "fecha": "2026-12-23"
+    }
+   ],
+   "nueva": false,
+   "tendencia": null,
+   "regiones": {
+    "Atacama": 72,
+    "La Araucanía": 63,
+    "Metropolitana": 100,
+    "Antofagasta": 56,
+    "Arica y Parinacota": 0,
+    "Coquimbo": 62,
+    "Magallanes": 63,
+    "Tarapacá": 53,
+    "Valparaíso": 90,
+    "Los Ríos": 78,
+    "Biobío": 71,
+    "O'Higgins": 63,
+    "Maule": 53,
+    "Los Lagos": 64,
+    "Aysén": 64
+   },
+   "medios_regionales": {
+    "Biobío": 4,
+    "Maule": 1,
+    "Valparaíso": 2
+   },
+   "titulares": [
+    {
+     "titulo": "Con respaldo de parlamentarios oficialistas, la Cámara de Diputadas y Diputados aprobó un proyecto de resolución que solicita al presidente José Antonio Kast la renuncia de la ministra del Medio Ambiente, Francisca Toled",
+     "enlace": "https://www.instagram.com/p/DhShpgpR4ru/",
+     "fuente": "Turno",
+     "nicho": "medios",
+     "fecha": "2026-12-23",
+     "canal": "instagram",
+     "interacciones": 725
+    },
+    {
+     "titulo": "#Nacional | La Cámara de Diputados aprobó un proyecto de resolución que solicita la renuncia de la ministra de Medio Ambiente, Francisca Toledo, en medio de los cuestionamientos por la gestión de la emergencia ambiental ",
+     "enlace": "https://www.instagram.com/p/DhSixeYItCM/",
+     "fuente": "Radio Agricultura",
+     "nicho": "derecha",
+     "fecha": "2026-12-23",
+     "canal": "instagram",
+     "interacciones": 2771
+    },
+    {
+     "titulo": "👉 En medio de la emergencia por la contaminación del Río Mapocho por Anglo American, la Cámara de Diputadas y Diputados aprobó un proyecto de resolución que pide la renuncia de la ministra del Medio Ambiente, Francisca T",
+     "enlace": "https://www.instagram.com/p/DhS1_5EheaS/",
+     "fuente": "Radio Cooperativa Regiones",
+     "nicho": "regiones",
+     "fecha": "2026-12-23",
+     "canal": "instagram",
+     "interacciones": 11589
+    },
+    {
+     "titulo": "La Cámara de Diputados aprobó, con cuatro votos oficialistas incluidos, una iniciativa impulsada por parlamentarios socialistas que solicita al presidente José Antonio Kast la renuncia de la ministra del Medio Ambiente, ",
+     "enlace": "https://www.instagram.com/p/DhSlZsrmbuC/",
+     "fuente": "Mujer (La Tercera)",
+     "nicho": "hogar",
+     "fecha": "2026-12-23",
+     "canal": "instagram",
+     "interacciones": 8790
+    },
+    {
+     "titulo": "Con cuatro votos oficialistas: Cámara aprueba pedir a Kast renuncia de ministra del Medio Ambiente Francisca Toledo",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQS0I0UHFEVm5NT1RNU25xOU14eHJPcV9LR255VGNUX2lXc0ZCREhWNndmVTJUdE9Sc0lWVzBYQ0s3QWVub2hUcXY3Tm1SM3lJRDlJLXFLczB4UC0xWTRBbHJPdzRKc19HSWtfV1hwVmRtbEwwOERhc3BmTVN0NTRuT2luQUlIWng2aEFWZnlHR2s4VkVpcHd3VjJmMjd4M2JFM1R6TTFfaDFqLWhzeW5DNWE0X2JkZUdEcHRPdWVnZV9oQm5oY3VjdVdtd2tNQS1HS3RCd1dwZjEtZHFnT3dzd1lBOUZSeGNiUGtXRG5UMHY?oc=5",
+     "fuente": "El Desconcierto",
+     "nicho": "izquierda",
+     "fecha": "2026-12-23",
+     "canal": "web",
+     "interacciones": null
+    }
+   ],
+   "bloque": "otros",
+   "tema": "gobierno_politica",
+   "actores": [
+    {
+     "nombre": "Cámara de Diputados",
+     "tipo": "congreso_justicia",
+     "menciones": 16
+    },
+    {
+     "nombre": "José Antonio Kast",
+     "tipo": "persona",
+     "menciones": 11
+    },
+    {
+     "nombre": "Ministerio del Medio Ambiente",
+     "tipo": "gobierno",
+     "menciones": 8
+    },
+    {
+     "nombre": "Anglo American",
+     "tipo": "empresa",
+     "menciones": 6
+    },
+    {
+     "nombre": "Congreso",
+     "tipo": "congreso_justicia",
+     "menciones": 5
+    }
+   ]
+  },
+  {
+   "id": "trab-1dcbed5de72a",
+   "nombre": "Debate sobre revisar la Ley de 40 Horas",
+   "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas y no descartó cambios, luego aclaró que se mantendrá el cronograma establecido por la ley.",
+   "busqueda": "40 horas",
+   "marco": "conflicto",
+   "clasificado_por": "ia",
+   "palabras": [
+    "horas",
+    "40 horas",
+    "40",
+    "schalper",
+    "ministro schalper",
+    "ley"
+   ],
+   "nichos": [
+    "derecha",
+    "finanzas",
+    "regiones"
+   ],
+   "n_nichos": 3,
+   "nichos_mencion": [
+    "derecha",
+    "farandula",
+    "finanzas",
+    "hogar",
+    "izquierda",
+    "medios",
+    "regiones"
+   ],
+   "nichos_previos": null,
+   "busquedas": 0.6,
+   "busquedas_previas": 0.51,
+   "busquedas_nuevo": false,
+   "busquedas_alza": 1.8,
+   "sin_volumen": false,
+   "busquedas_viejas": false,
+   "intensidad": 47,
+   "intensidad_previa": 22,
+   "interacciones": 209,
+   "interacciones_previas": 17879,
+   "vistas": 9633,
+   "canales": {
+    "web": 38,
+    "youtube": 6,
+    "instagram": 3
+   },
+   "cuentas": [
+    {
+     "fuente": "Diario Concepción",
+     "nicho": "regiones",
+     "interacciones": 135,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhQwYFbmMAN/"
+    },
+    {
+     "fuente": "El Líbero",
+     "nicho": "derecha",
+     "interacciones": 64,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhYfKP_joJv/"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "nicho": "derecha",
+     "interacciones": 10,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/reel/DhQEVZVSU4P/"
+    }
+   ],
+   "fuentes": 26,
+   "lista_fuentes": [
+    "24 Horas",
+    "ADN Radio",
+    "Canal 9 Biobío Televisión",
+    "Diario Concepción",
+    "Diario Financiero",
+    "El Día La Serena",
+    "El Dínamo",
+    "El Líbero",
+    "El Morrocotudo",
+    "Ex-Ante",
+    "Fundación para el Progreso",
+    "G5noticias",
+    "La Discusión Chillán",
+    "La Prensa Austral",
+    "Meganoticias",
+    "Pauta",
+    "Pulso (La Tercera)",
+    "Radio Agricultura",
+    "Radio Bío-Bío",
+    "Radio Concierto",
+    "Radio Cooperativa Regiones",
+    "Radio Universidad de Chile",
+    "Revista Capital",
+    "Revista Paula",
+    "T13",
+    "The Clinic"
+   ],
+   "confianza": "Media",
+   "grupos": [
+    "identitario",
+    "politico",
+    "vida_cotidiana"
+   ],
+   "nichos_con_voces": [
+    "derecha",
+    "finanzas"
+   ],
+   "cuadrante": "burbuja",
+   "cuadrante_previo": null,
+   "entrada": "medios",
+   "recorrido": [
+    {
+     "nicho": "finanzas",
+     "fecha": "2026-12-20"
+    },
+    {
+     "nicho": "regiones",
+     "fecha": "2026-12-20"
+    },
+    {
+     "nicho": "derecha",
+     "fecha": "2026-12-22"
+    }
+   ],
+   "nueva": false,
+   "tendencia": null,
+   "regiones": {
+    "Atacama": 59,
+    "La Araucanía": 60,
+    "Metropolitana": 70,
+    "Antofagasta": 65,
+    "Arica y Parinacota": 0,
+    "Coquimbo": 65,
+    "Magallanes": 100,
+    "Tarapacá": 65,
+    "Valparaíso": 77,
+    "Los Ríos": 58,
+    "Biobío": 66,
+    "O'Higgins": 68,
+    "Maule": 64,
+    "Los Lagos": 68,
+    "Aysén": 0
+   },
+   "medios_regionales": {
+    "Valparaíso": 2,
+    "Biobío": 5,
+    "Magallanes": 1,
+    "Ñuble": 1,
+    "Arica y Parinacota": 1,
+    "Coquimbo": 1
+   },
+   "titulares": [
+    {
+     "titulo": "🔴 En conversación con #LamananadeAgricultura, el ministro del Trabajo, Diego Schalper, abordó sus dichos sobre su intención de “revisar” la ley de 40 Horas, explicando que “hay una ley en marcha y esa ley se va a mantene",
+     "enlace": "https://www.instagram.com/reel/DhQEVZVSU4P/",
+     "fuente": "Radio Agricultura",
+     "nicho": "derecha",
+     "fecha": "2026-12-22",
+     "canal": "instagram",
+     "interacciones": 10
+    },
+    {
+     "titulo": "Ahora en DF | Ministro Schalper aclara sus dichos sobre las 40 horas y descarta cambios en el cronograma",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZUxCN1dWS1dGcTNoekRPaTV2RXdZeXBTTFdmUmtKNGk5ZXAyeG10dksyOU1sSTBnQ3Vza0U4cm1IZEJMdVd0RDh5eGxKYzZ1dUltZDc1MUZadFpXcnJVYkRTM19hbUNXQVdONXg1MjJ2ZWRidzJDeWZuVVlLdmtWWlE4Vl9QSF9jUk1nTklBbUtuUDQ1Y0xnOWtmX3Z5aGVyVUZCZUVn?oc=5",
+     "fuente": "Diario Financiero",
+     "nicho": "finanzas",
+     "fecha": "2026-12-21",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "\"Tenemos que revisar las 40 horas\": Ministro Schalper abre debate sobre la jornada laboral",
+     "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nYml3ZzhzRlg2RkRKX19zbHo0cDF6TUtOZ1NMLVZBSjdyNTlQbEIxSGt2WDg2djU1UDVnMmw3cnA1cThFRkxBa0RLUUZkSEpqQ0o0ajhLM05JZVBhQnZTYlJ6WWpxSWZic1VPXzVMNFZvVlBXVWlN0gF8QVVfeXFMTlMzLWI4SnZpMFVoSEgtZmlsT1RqYWtjUVZ0MllXMlZERzdiWGZNc2ZVMjYxS3pkNFg2WTg4UVBreUNCWFRYT1llOUQzdkF4WlZUSi1OOHduTks1eVJzY1ZJU1VmTVAwaVZ5dnpoVFNsZUFwa3ozX0lsVXgxbQ?oc=5",
+     "fuente": "24 Horas",
+     "nicho": "medios",
+     "fecha": "2026-12-20",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Tensión laboral en el Biobío: anuncio de Diego Schalper reabre el debate por las 40 horas",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYnVaUDhQMngtU2p5V0dham9RaVpzSVJBOHp6RjlxaFc5XzB3LUFBdDJwcmNaS1JTUXN4d1hiZ0d5SWZIT1BQckppdmV5cHZkNHpFX3k4Q2lTc0pvV3A2SjVUc2tVVlBvamlERHNvanhoaVVOU1B6NC1vSWh3cVhrc2ZlTXRFYU10aUZsekZzSFZldVFzTmlXRXh1RHJmeGxpNGg5SjV0RlE0ODA?oc=5",
+     "fuente": "Diario Concepción",
+     "nicho": "regiones",
+     "fecha": "2026-12-22",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "Schalper compromete mantener cronograma de las 40 horas y CUT rechaza propuestas de flexibilización laboral",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbmpnbWlnYzRoVktyT20zR0tKMTcycnVxLUxjSEtMaVRkSlJpblA3MXVZS2JQVlJJM2tnLUozX3lacUFIa0xPaVlEbndSWUZ5WnFNZDBXb0FGYm1LeGo1TFh4TGFyUUt4M2RzZVhTX3ZndkF6YTlrejlIcFpNOXUxRDlCYUJIaWJWa01JU3ExWlZJNkxHejN3UjVQRHVFcjZzMEVtQk9Ra0FxdUlPWW5nTHEtZGtzaVJjSm1kdFo3eHFGTER0WlpmcmJaRGlRWk1BQm9RazJVVnRxdFE?oc=5",
+     "fuente": "Radio Universidad de Chile",
+     "nicho": "izquierda",
+     "fecha": "2026-12-21",
+     "canal": "web",
+     "interacciones": null
+    }
+   ],
+   "bloque": "otros",
+   "tema": "trabajo_pensiones",
+   "actores": [
+    {
+     "nombre": "Senado",
+     "tipo": "congreso_justicia",
+     "menciones": 2
+    },
+    {
+     "nombre": "Ministerio del Trabajo",
+     "tipo": "gobierno",
+     "menciones": 2
+    },
+    {
+     "nombre": "Anglo American",
+     "tipo": "empresa",
+     "menciones": 2
+    },
+    {
+     "nombre": "CUT",
+     "tipo": "organizacion",
+     "menciones": 1
+    },
+    {
+     "nombre": "Gabriel Boric",
+     "tipo": "persona",
+     "menciones": 1
+    }
+   ]
+  },
+  {
    "id": "econ-64e05ff5f656",
    "nombre": "Horarios del comercio en Navidad 2026",
-   "resumen": "Supermercados y malls cambian sus horarios de atención durante la Navidad de 2026, con cierres anticipados el 24 de diciembre y algunas tiendas abriendo o cerrando el 25.",
+   "resumen": "Supermercados y malls en Chile modificarán sus horarios de atención por la Navidad, con cierres anticipados el 24 de diciembre y funcionamiento especial el 25.",
    "busqueda": "horario supermercados",
    "marco": "humano",
    "clasificado_por": "ia",
@@ -1411,20 +2747,20 @@
    "nueva": false,
    "tendencia": null,
    "regiones": {
-    "Atacama": 100,
-    "La Araucanía": 60,
-    "Metropolitana": 67,
-    "Antofagasta": 51,
+    "Atacama": 98,
+    "La Araucanía": 83,
+    "Metropolitana": 87,
+    "Antofagasta": 83,
     "Arica y Parinacota": 0,
-    "Coquimbo": 61,
+    "Coquimbo": 85,
     "Magallanes": 0,
-    "Tarapacá": 48,
-    "Valparaíso": 65,
-    "Los Ríos": 81,
-    "Biobío": 76,
-    "O'Higgins": 45,
-    "Maule": 75,
-    "Los Lagos": 67,
+    "Tarapacá": 60,
+    "Valparaíso": 87,
+    "Los Ríos": 100,
+    "Biobío": 96,
+    "O'Higgins": 59,
+    "Maule": 99,
+    "Los Lagos": 86,
     "Aysén": 0
    },
    "medios_regionales": {
@@ -1436,15 +2772,6 @@
    },
    "titulares": [
     {
-     "titulo": "Navidad 2026: revisa los horarios de supermercados y malls para el 24 y qué estará abierto el 25 de diciembre",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNDN5X2hYRFJjUlpkS2pBVS1rSkU2YzlubE1KYjlITnhBam16NVV4czVCTkxJd0RsS2J2dHA1eDNOd2ZRLTlWWFdScTl5Ql9Ydjh2LWtUMlJXdmNJTUh3cllUOFlYMzZVNDdRRlpCYk9QUnU4blNyelVlNnlzUW5GN3lLbUMxckc1dlZqRDJBQWJXVTRYSkJreUV1WExHSGZiU3NRMGQxV3U0eHBxdzg2U1pUNVpxaDNjcnE3VWNEeWVaRmVkNDdVNjIzVUN5Z0h3QS1seG5qTG5wYXpobkFvc1NB?oc=5",
-     "fuente": "TV+",
-     "nicho": "farandula",
-     "fecha": "2026-12-22",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
      "titulo": "Horarios de Navidad 2026 en Chile: así funcionarán malls y supermercados este 24 y 25 de diciembre",
      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMzItWVgtZ2lVVmJycEhqRDhKZmNSUVNINlpzRWs5aEpzRnlWS0ZUYWxPUkRydGNlbHdzeW9SMFhXQVc4YUgxX01aM1dmRDNFMFZYS0VNZDFFRkcyVzI0WGk3dC04a3hncWtVSDhkaEJ5MEUwRkpJVjFKSFZSX0RtcFI2UTJaZ2RHb3lJMk1Xd25HdXpJd0R5ZWZON0EySXdtRWMyZDdXMlRyTXltczd5R0dwcTA3Zm96YmtPd3ZTT3lWd0Jz?oc=5",
      "fuente": "Sabes.cl",
@@ -1454,9 +2781,18 @@
      "interacciones": null
     },
     {
-     "titulo": "Así funcionarán supermercados y malls durante Navidad: Revisa los horarios del 24 y 25 de diciembre",
-     "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQNElSOWxPQ0tFa2QwMl9yV1h2VlpkQXdLb3lWd1VmdzNuWFNVMWVYUE1VdDVnWnZQbTExZW5OZFpLOF80VGowaGpHV2pLTGllM1MtNkpIVDRKMzA5R2RscFJ0R2QtODd5Q1paVkJlRmtxYWY3Mlc1Z3Jwd0tqZExOQklFMFNJbGFqUnZMem5tT0h4LXRtQWpWV1hyRUhNNmg3Znc5OFNQcmw2Q2ozdWV3NE5oM2wzS2dETER2bWtZbFI2bHlVLWtzLWdMdlFBSDZLczNHV1ZSMjdYRWU5enVxSnNNUzZIVVZYTnBsWEN4bjNjcnY3Zy1ka3k5ZjNDVWVHVkxtU9IBigJBVV95cUxOY0ZnVDQ3ZnBpa2Fqb1JZOTB1b0E5SUpHdG9UcFpwRHZxT1I4QXVsMjFWQzJUbV9UZldUV1p4NjVRTmY4LUI0NnVhZENQcm9sMndMcVo0SE1SQ3E3YkU0OS1hdHBTcG9ZelA1Y3E4d2p6eTl4OTBaV2RLZk9qbTJnVEJEd2s0SG82SVRLZWhSMWNzOHo2LWMxQTBYN3puMzNfcmZrSUZaWkI2cjV4UlVzRnpyT296SU15REt3WTFvOEpLMGx3UzFSSnFOUWszVm5rWER1Wk9BN1FhdmdDWDRTRmlRS2U2dGk4N0pBUUR2Mk9BbGYwc2NfYXlENU01MUtNQUVXT1k4RmtTQQ?oc=5",
-     "fuente": "Meganoticias",
+     "titulo": "Navidad 2026: revisa los horarios de supermercados y malls para el 24 y qué estará abierto el 25 de diciembre",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNDN5X2hYRFJjUlpkS2pBVS1rSkU2YzlubE1KYjlITnhBam16NVV4czVCTkxJd0RsS2J2dHA1eDNOd2ZRLTlWWFdScTl5Ql9Ydjh2LWtUMlJXdmNJTUh3cllUOFlYMzZVNDdRRlpCYk9QUnU4blNyelVlNnlzUW5GN3lLbUMxckc1dlZqRDJBQWJXVTRYSkJreUV1WExHSGZiU3NRMGQxV3U0eHBxdzg2U1pUNVpxaDNjcnE3VWNEeWVaRmVkNDdVNjIzVUN5Z0h3QS1seG5qTG5wYXpobkFvc1NB?oc=5",
+     "fuente": "TV+",
+     "nicho": "farandula",
+     "fecha": "2026-12-22",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "¿Cómo funcionará el comercio en Navidad? Los horarios de supermercados y malls para el 24 y 25 de diciembre",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxON0tZZzVnQnFmTjhLNDFndnltb0p0bTF6RnZQQWNGb1JKYkFzbjNpRUZNTmZTQlAtZDBrNm9GVG5NU3ZrZGZKQVFNakNTaE1WTTRxTjhEMXRpMldac3NTQ0ozOWRIcVB5YmluUllLeGpob3ZGcmRpeEFpbEpGY3VnUHlHNEpidkJJd1B5Y3p0RG9PQmhlM1Nhc1Z1NTMwMEJSa3ZFUUJ2alA0MGNjNGVwRldBXzdpbFhzUTdXUFBueVRfWXJqZ20xeUNBb2xYVjZZWXJMUGVFZW5YNVNTUkNz?oc=5",
+     "fuente": "El Dínamo",
      "nicho": "medios",
      "fecha": "2026-12-21",
      "canal": "web",
@@ -1492,246 +2828,16 @@
    ]
   },
   {
-   "id": "trab-1dcbed5de72a",
-   "nombre": "Debate sobre revisar la Ley de 40 Horas",
-   "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas y no descartó cambios, y luego aclaró que se mantendrá el cronograma establecido por la ley.",
-   "busqueda": "40 horas",
-   "marco": "conflicto",
-   "clasificado_por": "ia",
-   "palabras": [
-    "horas",
-    "40 horas",
-    "40",
-    "schalper",
-    "ministro schalper",
-    "ley"
-   ],
-   "nichos": [
-    "derecha",
-    "finanzas",
-    "regiones"
-   ],
-   "n_nichos": 3,
-   "nichos_mencion": [
-    "derecha",
-    "farandula",
-    "finanzas",
-    "hogar",
-    "izquierda",
-    "medios",
-    "regiones"
-   ],
-   "nichos_previos": null,
-   "busquedas": 0.61,
-   "busquedas_previas": 0.52,
-   "busquedas_nuevo": false,
-   "busquedas_alza": 1.8,
-   "sin_volumen": false,
-   "busquedas_viejas": false,
-   "intensidad": 46,
-   "intensidad_previa": 22,
-   "interacciones": 209,
-   "interacciones_previas": 17879,
-   "vistas": 9633,
-   "canales": {
-    "web": 37,
-    "youtube": 6,
-    "instagram": 3
-   },
-   "cuentas": [
-    {
-     "fuente": "Diario Concepción",
-     "nicho": "regiones",
-     "interacciones": 135,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/p/DhQwYFbmMAN/"
-    },
-    {
-     "fuente": "El Líbero",
-     "nicho": "derecha",
-     "interacciones": 64,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/p/DhYfKP_joJv/"
-    },
-    {
-     "fuente": "Radio Agricultura",
-     "nicho": "derecha",
-     "interacciones": 10,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/reel/DhQEVZVSU4P/"
-    }
-   ],
-   "fuentes": 26,
-   "lista_fuentes": [
-    "24 Horas",
-    "ADN Radio",
-    "Canal 9 Biobío Televisión",
-    "Diario Concepción",
-    "Diario Financiero",
-    "El Día La Serena",
-    "El Dínamo",
-    "El Líbero",
-    "El Morrocotudo",
-    "Ex-Ante",
-    "Fundación para el Progreso",
-    "G5noticias",
-    "La Discusión Chillán",
-    "La Prensa Austral",
-    "Meganoticias",
-    "Pauta",
-    "Pulso (La Tercera)",
-    "Radio Agricultura",
-    "Radio Bío-Bío",
-    "Radio Concierto",
-    "Radio Cooperativa Regiones",
-    "Radio Universidad de Chile",
-    "Revista Capital",
-    "Revista Paula",
-    "T13",
-    "The Clinic"
-   ],
-   "confianza": "Media",
-   "grupos": [
-    "identitario",
-    "politico",
-    "vida_cotidiana"
-   ],
-   "nichos_con_voces": [
-    "derecha",
-    "finanzas"
-   ],
-   "cuadrante": "burbuja",
-   "cuadrante_previo": null,
-   "entrada": "medios",
-   "recorrido": [
-    {
-     "nicho": "finanzas",
-     "fecha": "2026-12-20"
-    },
-    {
-     "nicho": "regiones",
-     "fecha": "2026-12-20"
-    },
-    {
-     "nicho": "derecha",
-     "fecha": "2026-12-22"
-    }
-   ],
-   "nueva": false,
-   "tendencia": null,
-   "regiones": {
-    "Atacama": 84,
-    "La Araucanía": 53,
-    "Metropolitana": 64,
-    "Antofagasta": 62,
-    "Arica y Parinacota": 0,
-    "Coquimbo": 59,
-    "Magallanes": 100,
-    "Tarapacá": 51,
-    "Valparaíso": 68,
-    "Los Ríos": 41,
-    "Biobío": 60,
-    "O'Higgins": 59,
-    "Maule": 57,
-    "Los Lagos": 71,
-    "Aysén": 0
-   },
-   "medios_regionales": {
-    "Biobío": 5,
-    "Valparaíso": 2,
-    "Magallanes": 1,
-    "Ñuble": 1,
-    "Arica y Parinacota": 1,
-    "Coquimbo": 1
-   },
-   "titulares": [
-    {
-     "titulo": "🔴 En conversación con #LamananadeAgricultura, el ministro del Trabajo, Diego Schalper, abordó sus dichos sobre su intención de “revisar” la ley de 40 Horas, explicando que “hay una ley en marcha y esa ley se va a mantene",
-     "enlace": "https://www.instagram.com/reel/DhQEVZVSU4P/",
-     "fuente": "Radio Agricultura",
-     "nicho": "derecha",
-     "fecha": "2026-12-22",
-     "canal": "instagram",
-     "interacciones": 10
-    },
-    {
-     "titulo": "Ahora en DF | Ministro Schalper aclara sus dichos sobre las 40 horas y descarta cambios en el cronograma",
-     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZUxCN1dWS1dGcTNoekRPaTV2RXdZeXBTTFdmUmtKNGk5ZXAyeG10dksyOU1sSTBnQ3Vza0U4cm1IZEJMdVd0RDh5eGxKYzZ1dUltZDc1MUZadFpXcnJVYkRTM19hbUNXQVdONXg1MjJ2ZWRidzJDeWZuVVlLdmtWWlE4Vl9QSF9jUk1nTklBbUtuUDQ1Y0xnOWtmX3Z5aGVyVUZCZUVn?oc=5",
-     "fuente": "Diario Financiero",
-     "nicho": "finanzas",
-     "fecha": "2026-12-21",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "\"Tenemos que revisar las 40 horas\": Ministro Schalper abre debate sobre la jornada laboral",
-     "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nYml3ZzhzRlg2RkRKX19zbHo0cDF6TUtOZ1NMLVZBSjdyNTlQbEIxSGt2WDg2djU1UDVnMmw3cnA1cThFRkxBa0RLUUZkSEpqQ0o0ajhLM05JZVBhQnZTYlJ6WWpxSWZic1VPXzVMNFZvVlBXVWlN0gF8QVVfeXFMTlMzLWI4SnZpMFVoSEgtZmlsT1RqYWtjUVZ0MllXMlZERzdiWGZNc2ZVMjYxS3pkNFg2WTg4UVBreUNCWFRYT1llOUQzdkF4WlZUSi1OOHduTks1eVJzY1ZJU1VmTVAwaVZ5dnpoVFNsZUFwa3ozX0lsVXgxbQ?oc=5",
-     "fuente": "24 Horas",
-     "nicho": "medios",
-     "fecha": "2026-12-20",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Tensión laboral en el Biobío: anuncio de Diego Schalper reabre el debate por las 40 horas",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYnVaUDhQMngtU2p5V0dham9RaVpzSVJBOHp6RjlxaFc5XzB3LUFBdDJwcmNaS1JTUXN4d1hiZ0d5SWZIT1BQckppdmV5cHZkNHpFX3k4Q2lTc0pvV3A2SjVUc2tVVlBvamlERHNvanhoaVVOU1B6NC1vSWh3cVhrc2ZlTXRFYU10aUZsekZzSFZldVFzTmlXRXh1RHJmeGxpNGg5SjV0RlE0ODA?oc=5",
-     "fuente": "Diario Concepción",
-     "nicho": "regiones",
-     "fecha": "2026-12-22",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Schalper compromete mantener cronograma de las 40 horas y CUT rechaza propuestas de flexibilización laboral",
-     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbmpnbWlnYzRoVktyT20zR0tKMTcycnVxLUxjSEtMaVRkSlJpblA3MXVZS2JQVlJJM2tnLUozX3lacUFIa0xPaVlEbndSWUZ5WnFNZDBXb0FGYm1LeGo1TFh4TGFyUUt4M2RzZVhTX3ZndkF6YTlrejlIcFpNOXUxRDlCYUJIaWJWa01JU3ExWlZJNkxHejN3UjVQRHVFcjZzMEVtQk9Ra0FxdUlPWW5nTHEtZGtzaVJjSm1kdFo3eHFGTER0WlpmcmJaRGlRWk1BQm9RazJVVnRxdFE?oc=5",
-     "fuente": "Radio Universidad de Chile",
-     "nicho": "izquierda",
-     "fecha": "2026-12-21",
-     "canal": "web",
-     "interacciones": null
-    }
-   ],
-   "bloque": "otros",
-   "tema": "trabajo_pensiones",
-   "actores": [
-    {
-     "nombre": "Senado",
-     "tipo": "congreso_justicia",
-     "menciones": 2
-    },
-    {
-     "nombre": "Ministerio del Trabajo",
-     "tipo": "gobierno",
-     "menciones": 2
-    },
-    {
-     "nombre": "Anglo American",
-     "tipo": "empresa",
-     "menciones": 2
-    },
-    {
-     "nombre": "Gabriel Boric",
-     "tipo": "persona",
-     "menciones": 1
-    },
-    {
-     "nombre": "CUT",
-     "tipo": "organizacion",
-     "menciones": 1
-    }
-   ]
-  },
-  {
    "id": "econ-1b294e8f839d",
-   "nombre": "Reforma al mercado de capitales (MK4) despachada",
-   "resumen": "El Congreso despachó a ley la reforma al mercado de capitales y financiamiento de la casa propia (MK4), que incluye un aporte estatal del 3% para el pie de una primera vivienda y el Fondo Nacional para la Vivienda; el Senado rechazó una exención tributaria propuesta por el ministro Quiroz. Los medios de derecha la presentan como una victoria legislativa del Gobierno, mientras que la Radio de la Universidad de Chile la enmarca como una propuesta en disputa dentro del debate público.",
+   "nombre": "Reforma al mercado de capitales (MK4) en el Congreso",
+   "resumen": "El Congreso despachó a ley la reforma al mercado de capitales y acceso a la casa propia (MK4), que incluye un aporte estatal de 3% para el pie de la primera vivienda y crea el Fondo Nacional para la Vivienda.",
    "busqueda": "MK4",
    "marco": "responsabilidad",
    "clasificado_por": "ia",
    "palabras": [
     "capitales",
-    "mercado capitales",
     "reforma mercado",
+    "mercado capitales",
     "reforma",
     "mercado",
     "ley"
@@ -1750,7 +2856,7 @@
     "regiones"
    ],
    "nichos_previos": null,
-   "busquedas": 0.46,
+   "busquedas": 0.47,
    "busquedas_previas": 0.27,
    "busquedas_nuevo": true,
    "busquedas_alza": null,
@@ -1850,20 +2956,20 @@
    "nueva": false,
    "tendencia": null,
    "regiones": {
-    "Atacama": 63,
-    "La Araucanía": 55,
+    "Atacama": 54,
+    "La Araucanía": 53,
     "Metropolitana": 100,
-    "Antofagasta": 40,
+    "Antofagasta": 42,
     "Arica y Parinacota": 0,
-    "Coquimbo": 51,
+    "Coquimbo": 41,
     "Magallanes": 0,
-    "Tarapacá": 51,
-    "Valparaíso": 48,
-    "Los Ríos": 57,
-    "Biobío": 44,
-    "O'Higgins": 57,
-    "Maule": 33,
-    "Los Lagos": 42,
+    "Tarapacá": 47,
+    "Valparaíso": 51,
+    "Los Ríos": 42,
+    "Biobío": 39,
+    "O'Higgins": 58,
+    "Maule": 44,
+    "Los Lagos": 43,
     "Aysén": 0
    },
    "medios_regionales": {
@@ -1872,29 +2978,11 @@
    },
    "titulares": [
     {
-     "titulo": "La Cámara Baja despachó a ley la reforma al mercado de capitales propuesta por el #Gobierno, una significativa victoria legislativa para el ministro de Hacienda, Jorge #Quiroz 🏛️.",
-     "enlace": "https://www.instagram.com/p/DhRAIsVB7PG/",
-     "fuente": "Radio Cooperativa Regiones",
-     "nicho": "regiones",
-     "fecha": "2026-12-22",
-     "canal": "instagram",
-     "interacciones": 2338
-    },
-    {
-     "titulo": "Senado rechaza la exención tributaria más alta propuesta por Quiroz en reforma al mercado de capitales que costaría al fisco más de US$170 millones al año",
-     "enlace": "https://www.theclinic.cl/2026/12/22/senado-rechaza-la-exencion-tributaria-mas-alta-propuesta-por-quiroz-en-reforma-al-mercado-de-capitales-que-costaria-al-fisco-mas-de-us170-millones-al-ano/",
-     "fuente": "The Clinic",
+     "titulo": "Bonificación del 3% para el pie: Despachan a ley reforma al mercado de capitales que crea el Fondo Nacional para la Vivienda",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTGRZUHpmWllEWG51ZW1NNktaT2FSYjlQLUhrZm5oUGxxWUVzYkZ0MHphTDZhbnJvYVRTUXJJNjV5UmtCY3pHcXZnbkVfUWp6VWdhS1dSemZHYmFNdUFlbjdkR2xnMllGZDJPYVd5UmltRlQwbHVPbmk3STN2c3F3M0Q5Z2c1RG11ZkRrY2pySEloZl9HcVAyOHhiVFNsYnZBNWxYQnpfdm5GOVg2eTUxSzRQd193SmNZR0dmc1l30gHDAUFVX3lxTFBaclpibGlXYlEtUF9jNHduUmdKQXowQjVtb0tTTXV1eHYxalRtdmpRd1YwQW1aQ1ZVX3M2cWJiMWprc3BCT2RoeWdGTEVGLUxzQVZNbUZMdlVfNXlFcXk0bjBrczI2dGREaFhJZzVINWg5T2pTVUw4M1dGOGVCRVJMVkE3bENUamtJNnZUOUlwTVBBQUd6OHl4YlVIaEw1b2IxMXlqSWU1YXRSQXkxeEVldGR3d2xGZTk2WjlGWmQxNlNiYw?oc=5",
+     "fuente": "Meganoticias",
      "nicho": "medios",
      "fecha": "2026-12-22",
-     "canal": "web",
-     "interacciones": null
-    },
-    {
-     "titulo": "Congreso despacha reforma al Mercado de Capitales y Financiamiento de la Casa Propia",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQakt0ajg4OGVBQ3VpX1Y1dHgxVktJb1BGdGhhb2R5cTVLM0R3R2ZkRjlISlY0Q1UxMFZHenRRYmlialhrSl9yLU5XcW9aeTlCRGd5Q1hFXzFNOHN6SzhnYWp6ZHVoYjZ1UnhGaC1BNDB6d3hrSFJzTjZaS3dTdHJ5RnBBXzhVZkdYbEQ0bk5GQ2FrakJOYm9fWWotV282TVY3ejlmU2RQV3JyamVGdlVhUnBSamdYeDQ3ZEdJLXdGcms5dnFzSjhISmMweUpoeFR0RFJ6M0dlTEVMaFRU?oc=5",
-     "fuente": "Radio Agricultura",
-     "nicho": "derecha",
-     "fecha": "2026-12-24",
      "canal": "web",
      "interacciones": null
     },
@@ -1906,6 +2994,24 @@
      "fecha": "2026-12-23",
      "canal": "instagram",
      "interacciones": 520
+    },
+    {
+     "titulo": "Congreso despacha reforma al Mercado de Capitales y Financiamiento de la Casa Propia",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQakt0ajg4OGVBQ3VpX1Y1dHgxVktJb1BGdGhhb2R5cTVLM0R3R2ZkRjlISlY0Q1UxMFZHenRRYmlialhrSl9yLU5XcW9aeTlCRGd5Q1hFXzFNOHN6SzhnYWp6ZHVoYjZ1UnhGaC1BNDB6d3hrSFJzTjZaS3dTdHJ5RnBBXzhVZkdYbEQ0bk5GQ2FrakJOYm9fWWotV282TVY3ejlmU2RQV3JyamVGdlVhUnBSamdYeDQ3ZEdJLXdGcms5dnFzSjhISmMweUpoeFR0RFJ6M0dlTEVMaFRU?oc=5",
+     "fuente": "Radio Agricultura",
+     "nicho": "derecha",
+     "fecha": "2026-12-24",
+     "canal": "web",
+     "interacciones": null
+    },
+    {
+     "titulo": "🔴 Tras su paso por ambas cámaras del Congreso, la reforma al mercado de capitales y financiamiento de la casa propia, conocida como MK4, quedó despachada a ley. La Cámara de Diputadas y Diputados aprobó las modificacione",
+     "enlace": "https://www.instagram.com/p/DhTtHOolK3I/",
+     "fuente": "Diario Concepción",
+     "nicho": "regiones",
+     "fecha": "2026-12-23",
+     "canal": "instagram",
+     "interacciones": 106
     },
     {
      "titulo": "🔴 Hoy se vota la reforma al mercado de capitales y casa propia, MK4, en la Cámara de Diputados y Diputadas, que fue aprobada ayer en la Sala del Senado. En este post te explicamos las medidas propuestas por el ministro Q",
@@ -1950,7 +3056,7 @@
   {
    "id": "gobi-7c8223649a06",
    "nombre": "Reemplazo de Schalper en la Cámara",
-   "resumen": "Renovación Nacional designó al exconvencional Ruggero Cozzi como diputado en reemplazo de Diego Schalper, quien asumió como ministro del Trabajo; Cozzi ha sido cuestionado por su trabajo como abogado de Anglo American.",
+   "resumen": "Renovación Nacional designó al exconvencional Ruggero Cozzi como diputado en reemplazo de Diego Schalper, quien asumió como ministro del Trabajo; Cozzi asumió el escaño y respondió a cuestionamientos por su trabajo como abogado de la minera Anglo American. Los medios de derecha destacan su designación y bienvenida, mientras los medios de izquierda enfatizan sus vínculos con la minera y las críticas de legisladores socialistas.",
    "busqueda": "Ruggero Cozzi",
    "marco": "conflicto",
    "clasificado_por": "ia",
@@ -1963,10 +3069,9 @@
     "diego"
    ],
    "nichos": [
-    "izquierda",
     "regiones"
    ],
-   "n_nichos": 2,
+   "n_nichos": 1,
    "nichos_mencion": [
     "derecha",
     "finanzas",
@@ -1981,24 +3086,17 @@
    "busquedas_alza": null,
    "sin_volumen": false,
    "busquedas_viejas": false,
-   "intensidad": 25,
-   "intensidad_previa": 18,
-   "interacciones": 12749,
-   "interacciones_previas": 4067,
-   "vistas": 22745,
+   "intensidad": 22,
+   "intensidad_previa": 5,
+   "interacciones": 5898,
+   "interacciones_previas": 0,
+   "vistas": 22763,
    "canales": {
-    "web": 15,
-    "instagram": 9,
+    "web": 13,
+    "instagram": 8,
     "youtube": 1
    },
    "cuentas": [
-    {
-     "fuente": "ADN Radio",
-     "nicho": "medios",
-     "interacciones": 6851,
-     "posts": 1,
-     "enlace": "https://www.instagram.com/reel/DhQG8wePR24/"
-    },
     {
      "fuente": "The Clinic",
      "nicho": "medios",
@@ -2019,16 +3117,20 @@
      "interacciones": 1027,
      "posts": 1,
      "enlace": "https://www.instagram.com/p/DhSy9nRjGav/"
+    },
+    {
+     "fuente": "24 Horas",
+     "nicho": "medios",
+     "interacciones": 742,
+     "posts": 1,
+     "enlace": "https://www.instagram.com/p/DhRCV67gAh6/"
     }
    ],
-   "fuentes": 20,
+   "fuentes": 17,
    "lista_fuentes": [
     "24 Horas",
-    "ADN Radio",
     "Canal 9 Biobío Televisión",
     "Chilevisión",
-    "Diario Chañarcillo",
-    "El Ciudadano",
     "El Desconcierto",
     "El Dínamo",
     "El Líbero",
@@ -2046,18 +3148,13 @@
    ],
    "confianza": "Media",
    "grupos": [
-    "identitario",
-    "politico"
+    "identitario"
    ],
    "nichos_con_voces": [],
    "cuadrante": "burbuja",
    "cuadrante_previo": null,
    "entrada": "medios",
    "recorrido": [
-    {
-     "nicho": "izquierda",
-     "fecha": "2026-12-19"
-    },
     {
      "nicho": "regiones",
      "fecha": "2026-12-19"
@@ -2067,25 +3164,24 @@
    "tendencia": null,
    "regiones": {
     "Atacama": 0,
-    "La Araucanía": 53,
-    "Metropolitana": 100,
-    "Antofagasta": 0,
+    "La Araucanía": 55,
+    "Metropolitana": 95,
+    "Antofagasta": 44,
     "Arica y Parinacota": 0,
-    "Coquimbo": 44,
+    "Coquimbo": 59,
     "Magallanes": 0,
     "Tarapacá": 0,
     "Valparaíso": 100,
     "Los Ríos": 0,
-    "Biobío": 32,
-    "O'Higgins": 66,
-    "Maule": 42,
-    "Los Lagos": 32,
+    "Biobío": 28,
+    "O'Higgins": 65,
+    "Maule": 38,
+    "Los Lagos": 0,
     "Aysén": 0
    },
    "medios_regionales": {
     "Biobío": 1,
-    "Arica y Parinacota": 1,
-    "Atacama": 1
+    "Arica y Parinacota": 1
    },
    "titulares": [
     {
@@ -2145,7 +3241,7 @@
     {
      "nombre": "Cámara de Diputados",
      "tipo": "congreso_justicia",
-     "menciones": 14
+     "menciones": 13
     },
     {
      "nombre": "Anglo American",
@@ -2155,11 +3251,11 @@
     {
      "nombre": "Ministerio del Trabajo",
      "tipo": "gobierno",
-     "menciones": 4
+     "menciones": 2
     },
     {
-     "nombre": "Gobierno / La Moneda",
-     "tipo": "gobierno",
+     "nombre": "Congreso",
+     "tipo": "congreso_justicia",
      "menciones": 2
     }
    ]
@@ -2279,19 +3375,19 @@
    "titulares": 176,
    "regiones": {
     "Atacama": 0,
-    "La Araucanía": 50,
-    "Metropolitana": 37,
-    "Antofagasta": 34,
+    "La Araucanía": 47,
+    "Metropolitana": 36,
+    "Antofagasta": 37,
     "Arica y Parinacota": 0,
-    "Coquimbo": 35,
+    "Coquimbo": 34,
     "Magallanes": 0,
     "Tarapacá": 0,
     "Valparaíso": 100,
     "Los Ríos": 0,
-    "Biobío": 69,
-    "O'Higgins": 46,
-    "Maule": 68,
-    "Los Lagos": 37,
+    "Biobío": 66,
+    "O'Higgins": 50,
+    "Maule": 59,
+    "Los Lagos": 29,
     "Aysén": 0
    },
    "viejo": false,
@@ -2360,20 +3456,20 @@
    ],
    "titulares": 125,
    "regiones": {
-    "Atacama": 84,
-    "La Araucanía": 21,
+    "Atacama": 90,
+    "La Araucanía": 19,
     "Metropolitana": 21,
-    "Antofagasta": 49,
+    "Antofagasta": 51,
     "Arica y Parinacota": 0,
-    "Coquimbo": 67,
+    "Coquimbo": 69,
     "Magallanes": 0,
     "Tarapacá": 100,
-    "Valparaíso": 23,
-    "Los Ríos": 13,
-    "Biobío": 22,
-    "O'Higgins": 29,
-    "Maule": 22,
-    "Los Lagos": 14,
+    "Valparaíso": 24,
+    "Los Ríos": 0,
+    "Biobío": 21,
+    "O'Higgins": 24,
+    "Maule": 24,
+    "Los Lagos": 13,
     "Aysén": 0
    },
    "viejo": false,
@@ -2439,21 +3535,21 @@
    ],
    "titulares": 10,
    "regiones": {
-    "Atacama": 11,
-    "La Araucanía": 77,
-    "Metropolitana": 14,
-    "Antofagasta": 7,
+    "Atacama": 12,
+    "La Araucanía": 83,
+    "Metropolitana": 15,
+    "Antofagasta": 12,
     "Arica y Parinacota": 0,
     "Coquimbo": 14,
-    "Magallanes": 34,
-    "Tarapacá": 0,
-    "Valparaíso": 13,
+    "Magallanes": 39,
+    "Tarapacá": 10,
+    "Valparaíso": 14,
     "Los Ríos": 100,
-    "Biobío": 33,
+    "Biobío": 36,
     "O'Higgins": 19,
-    "Maule": 26,
-    "Los Lagos": 80,
-    "Aysén": 87
+    "Maule": 27,
+    "Los Lagos": 84,
+    "Aysén": 76
    },
    "viejo": false,
    "muestra": [
@@ -2525,9 +3621,9 @@
     "Coquimbo": 0,
     "Magallanes": 0,
     "Tarapacá": 0,
-    "Valparaíso": 68,
+    "Valparaíso": 63,
     "Los Ríos": 0,
-    "Biobío": 38,
+    "Biobío": 43,
     "O'Higgins": 0,
     "Maule": 0,
     "Los Lagos": 0,
@@ -2601,20 +3697,20 @@
    ],
    "titulares": 595,
    "regiones": {
-    "Atacama": 99,
-    "La Araucanía": 35,
-    "Metropolitana": 47,
+    "Atacama": 81,
+    "La Araucanía": 38,
+    "Metropolitana": 48,
     "Antofagasta": 100,
     "Arica y Parinacota": 0,
-    "Coquimbo": 50,
-    "Magallanes": 35,
-    "Tarapacá": 44,
-    "Valparaíso": 42,
-    "Los Ríos": 43,
-    "Biobío": 39,
-    "O'Higgins": 41,
-    "Maule": 41,
-    "Los Lagos": 41,
+    "Coquimbo": 52,
+    "Magallanes": 40,
+    "Tarapacá": 52,
+    "Valparaíso": 46,
+    "Los Ríos": 46,
+    "Biobío": 40,
+    "O'Higgins": 45,
+    "Maule": 43,
+    "Los Lagos": 48,
     "Aysén": 0
    },
    "viejo": false,
@@ -2681,7 +3777,7 @@
    "regiones": {
     "Atacama": 0,
     "La Araucanía": 0,
-    "Metropolitana": 11,
+    "Metropolitana": 16,
     "Antofagasta": 0,
     "Arica y Parinacota": 0,
     "Coquimbo": 0,
@@ -2689,7 +3785,7 @@
     "Tarapacá": 0,
     "Valparaíso": 0,
     "Los Ríos": 0,
-    "Biobío": 14,
+    "Biobío": 0,
     "O'Higgins": 0,
     "Maule": 0,
     "Los Lagos": 100,
@@ -2757,20 +3853,20 @@
    ],
    "titulares": 13,
    "regiones": {
-    "Atacama": 0,
-    "La Araucanía": 70,
-    "Metropolitana": 85,
-    "Antofagasta": 39,
+    "Atacama": 55,
+    "La Araucanía": 66,
+    "Metropolitana": 87,
+    "Antofagasta": 33,
     "Arica y Parinacota": 0,
-    "Coquimbo": 60,
-    "Magallanes": 81,
-    "Tarapacá": 49,
-    "Valparaíso": 70,
-    "Los Ríos": 62,
-    "Biobío": 58,
-    "O'Higgins": 62,
+    "Coquimbo": 79,
+    "Magallanes": 0,
+    "Tarapacá": 45,
+    "Valparaíso": 74,
+    "Los Ríos": 69,
+    "Biobío": 54,
+    "O'Higgins": 56,
     "Maule": 100,
-    "Los Lagos": 69,
+    "Los Lagos": 70,
     "Aysén": 0
    },
    "viejo": false,
@@ -2818,8 +3914,14 @@
     {
      "id": "medi-fcab2a3f2b3e",
      "nombre": "Contaminación del río Mapocho por Anglo American",
-     "marco": "conflicto",
-     "menciones": 23
+     "marco": "responsabilidad",
+     "menciones": 11
+    },
+    {
+     "id": "medi-df520cfb6cb0",
+     "nombre": "Clausura provisional de mina Los Bronces",
+     "marco": "responsabilidad",
+     "menciones": 9
     }
    ]
   },
@@ -2830,7 +3932,7 @@
    "fuentes_canasta": 48,
    "fuentes_activas": 36,
    "fuentes_caidas": 1,
-   "titulares": 3454,
+   "titulares": 3476,
    "temas": [
     {
      "id": "econ-64e05ff5f656",
@@ -2841,14 +3943,20 @@
     {
      "id": "medi-fcab2a3f2b3e",
      "nombre": "Contaminación del río Mapocho por Anglo American",
-     "marco": "conflicto",
+     "marco": "responsabilidad",
      "menciones": 2
     },
     {
+     "id": "medi-babcecf7c1d9",
+     "nombre": "Pronóstico de lluvias y tormentas para Navidad",
+     "marco": "seguridad",
+     "menciones": 1
+    },
+    {
      "id": "econ-cf98929c6c46",
-     "nombre": "Bono por hijo de hasta $100 mil",
+     "nombre": "Bono de apoyo a la niñez",
      "marco": "economia",
-     "menciones": 2
+     "menciones": 1
     }
    ]
   },
@@ -2859,37 +3967,37 @@
    "fuentes_canasta": 24,
    "fuentes_activas": 22,
    "fuentes_caidas": 1,
-   "titulares": 2585,
+   "titulares": 2592,
    "temas": [
     {
      "id": "medi-fcab2a3f2b3e",
      "nombre": "Contaminación del río Mapocho por Anglo American",
-     "marco": "conflicto",
-     "menciones": 188
+     "marco": "responsabilidad",
+     "menciones": 93
+    },
+    {
+     "id": "medi-babcecf7c1d9",
+     "nombre": "Pronóstico de lluvias y tormentas para Navidad",
+     "marco": "seguridad",
+     "menciones": 19
     },
     {
      "id": "gobi-ade40d9d5ae6",
-     "nombre": "Renuncia del presidente de ENAP por defensa de Anglo American",
+     "nombre": "Renuncia de Muga a presidencia de ENAP",
      "marco": "responsabilidad",
      "menciones": 14
     },
     {
-     "id": "econ-cf98929c6c46",
-     "nombre": "Bono por hijo de hasta $100 mil",
-     "marco": "economia",
-     "menciones": 14
-    },
-    {
-     "id": "econ-64e05ff5f656",
-     "nombre": "Horarios del comercio en Navidad 2026",
-     "marco": "humano",
-     "menciones": 6
-    },
-    {
-     "id": "trab-1dcbed5de72a",
-     "nombre": "Debate sobre revisar la Ley de 40 Horas",
+     "id": "gobi-2fadfd4fa381",
+     "nombre": "Renuncia de ministra Toledo por crisis ambiental",
      "marco": "conflicto",
-     "menciones": 4
+     "menciones": 12
+    },
+    {
+     "id": "medi-2942c4590e60",
+     "nombre": "Manganeso en el río Maipo",
+     "marco": "salud",
+     "menciones": 11
     }
    ]
   },
@@ -2900,24 +4008,30 @@
    "fuentes_canasta": 16,
    "fuentes_activas": 16,
    "fuentes_caidas": 0,
-   "titulares": 6975,
+   "titulares": 6983,
    "temas": [
     {
      "id": "medi-fcab2a3f2b3e",
      "nombre": "Contaminación del río Mapocho por Anglo American",
-     "marco": "conflicto",
-     "menciones": 415
+     "marco": "responsabilidad",
+     "menciones": 193
     },
     {
      "id": "gobi-ade40d9d5ae6",
-     "nombre": "Renuncia del presidente de ENAP por defensa de Anglo American",
+     "nombre": "Renuncia de Muga a presidencia de ENAP",
      "marco": "responsabilidad",
-     "menciones": 50
+     "menciones": 49
     },
     {
-     "id": "econ-cf98929c6c46",
-     "nombre": "Bono por hijo de hasta $100 mil",
-     "marco": "economia",
+     "id": "medi-2942c4590e60",
+     "nombre": "Manganeso en el río Maipo",
+     "marco": "salud",
+     "menciones": 24
+    },
+    {
+     "id": "gobi-2fadfd4fa381",
+     "nombre": "Renuncia de ministra Toledo por crisis ambiental",
+     "marco": "conflicto",
      "menciones": 24
     },
     {
@@ -2925,12 +4039,6 @@
      "nombre": "Horarios del comercio en Navidad 2026",
      "marco": "humano",
      "menciones": 24
-    },
-    {
-     "id": "trab-1dcbed5de72a",
-     "nombre": "Debate sobre revisar la Ley de 40 Horas",
-     "marco": "conflicto",
-     "menciones": 13
     }
    ]
   },
@@ -2951,13 +4059,19 @@
    "fuentes_canasta": 51,
    "fuentes_activas": 42,
    "fuentes_caidas": 3,
-   "titulares": 2049,
+   "titulares": 2050,
    "temas": [
     {
      "id": "medi-fcab2a3f2b3e",
      "nombre": "Contaminación del río Mapocho por Anglo American",
-     "marco": "conflicto",
-     "menciones": 107
+     "marco": "responsabilidad",
+     "menciones": 36
+    },
+    {
+     "id": "medi-df520cfb6cb0",
+     "nombre": "Clausura provisional de mina Los Bronces",
+     "marco": "responsabilidad",
+     "menciones": 17
     },
     {
      "id": "trab-1dcbed5de72a",
@@ -2967,21 +4081,15 @@
     },
     {
      "id": "econ-1b294e8f839d",
-     "nombre": "Reforma al mercado de capitales (MK4) despachada",
+     "nombre": "Reforma al mercado de capitales (MK4) en el Congreso",
      "marco": "responsabilidad",
      "menciones": 11
     },
     {
-     "id": "econ-cf98929c6c46",
-     "nombre": "Bono por hijo de hasta $100 mil",
-     "marco": "economia",
-     "menciones": 10
-    },
-    {
      "id": "gobi-ade40d9d5ae6",
-     "nombre": "Renuncia del presidente de ENAP por defensa de Anglo American",
+     "nombre": "Renuncia de Muga a presidencia de ENAP",
      "marco": "responsabilidad",
-     "menciones": 8
+     "menciones": 6
     }
    ]
   },
@@ -2991,14 +4099,32 @@
    "grupo": "vida_cotidiana",
    "fuentes_canasta": 34,
    "fuentes_activas": 30,
-   "fuentes_caidas": 1,
+   "fuentes_caidas": 0,
    "titulares": 329,
    "temas": [
     {
      "id": "medi-fcab2a3f2b3e",
      "nombre": "Contaminación del río Mapocho por Anglo American",
+     "marco": "responsabilidad",
+     "menciones": 11
+    },
+    {
+     "id": "medi-df520cfb6cb0",
+     "nombre": "Clausura provisional de mina Los Bronces",
+     "marco": "responsabilidad",
+     "menciones": 3
+    },
+    {
+     "id": "medi-2942c4590e60",
+     "nombre": "Manganeso en el río Maipo",
+     "marco": "salud",
+     "menciones": 1
+    },
+    {
+     "id": "gobi-2fadfd4fa381",
+     "nombre": "Renuncia de ministra Toledo por crisis ambiental",
      "marco": "conflicto",
-     "menciones": 16
+     "menciones": 1
     },
     {
      "id": "trab-1dcbed5de72a",
@@ -3014,14 +4140,14 @@
    "grupo": "vida_cotidiana",
    "fuentes_canasta": 49,
    "fuentes_activas": 39,
-   "fuentes_caidas": 2,
+   "fuentes_caidas": 1,
    "titulares": 164,
    "temas": [
     {
      "id": "medi-fcab2a3f2b3e",
      "nombre": "Contaminación del río Mapocho por Anglo American",
-     "marco": "conflicto",
-     "menciones": 11
+     "marco": "responsabilidad",
+     "menciones": 7
     }
    ]
   },
@@ -3033,14 +4159,7 @@
    "fuentes_activas": 8,
    "fuentes_caidas": 2,
    "titulares": 138,
-   "temas": [
-    {
-     "id": "medi-fcab2a3f2b3e",
-     "nombre": "Contaminación del río Mapocho por Anglo American",
-     "marco": "conflicto",
-     "menciones": 1
-    }
-   ]
+   "temas": []
   },
   {
    "id": "jovenes",
@@ -3054,8 +4173,14 @@
     {
      "id": "medi-fcab2a3f2b3e",
      "nombre": "Contaminación del río Mapocho por Anglo American",
-     "marco": "conflicto",
+     "marco": "responsabilidad",
      "menciones": 2
+    },
+    {
+     "id": "medi-df520cfb6cb0",
+     "nombre": "Clausura provisional de mina Los Bronces",
+     "marco": "responsabilidad",
+     "menciones": 1
     }
    ]
   },
@@ -3066,37 +4191,37 @@
    "fuentes_canasta": 60,
    "fuentes_activas": 57,
    "fuentes_caidas": 2,
-   "titulares": 6618,
+   "titulares": 6623,
    "temas": [
     {
      "id": "medi-fcab2a3f2b3e",
      "nombre": "Contaminación del río Mapocho por Anglo American",
-     "marco": "conflicto",
-     "menciones": 175
+     "marco": "responsabilidad",
+     "menciones": 98
+    },
+    {
+     "id": "medi-babcecf7c1d9",
+     "nombre": "Pronóstico de lluvias y tormentas para Navidad",
+     "marco": "seguridad",
+     "menciones": 30
     },
     {
      "id": "gobi-ade40d9d5ae6",
-     "nombre": "Renuncia del presidente de ENAP por defensa de Anglo American",
+     "nombre": "Renuncia de Muga a presidencia de ENAP",
      "marco": "responsabilidad",
      "menciones": 28
     },
     {
-     "id": "econ-cf98929c6c46",
-     "nombre": "Bono por hijo de hasta $100 mil",
-     "marco": "economia",
-     "menciones": 19
+     "id": "medi-4995d5ec9d1d",
+     "nombre": "Zona de catástrofe por El Niño en norte",
+     "marco": "responsabilidad",
+     "menciones": 26
     },
     {
-     "id": "trab-1dcbed5de72a",
-     "nombre": "Debate sobre revisar la Ley de 40 Horas",
-     "marco": "conflicto",
-     "menciones": 16
-    },
-    {
-     "id": "econ-64e05ff5f656",
-     "nombre": "Horarios del comercio en Navidad 2026",
-     "marco": "humano",
-     "menciones": 12
+     "id": "medi-df520cfb6cb0",
+     "nombre": "Clausura provisional de mina Los Bronces",
+     "marco": "responsabilidad",
+     "menciones": 17
     }
    ]
   },
@@ -3127,8 +4252,15 @@
    "fuentes_canasta": 35,
    "fuentes_activas": 29,
    "fuentes_caidas": 2,
-   "titulares": 380,
-   "temas": []
+   "titulares": 381,
+   "temas": [
+    {
+     "id": "medi-fcab2a3f2b3e",
+     "nombre": "Contaminación del río Mapocho por Anglo American",
+     "marco": "responsabilidad",
+     "menciones": 1
+    }
+   ]
   },
   {
    "id": "derecha",
@@ -3137,36 +4269,36 @@
    "fuentes_canasta": 70,
    "fuentes_activas": 57,
    "fuentes_caidas": 0,
-   "titulares": 1147,
+   "titulares": 1159,
    "temas": [
     {
      "id": "medi-fcab2a3f2b3e",
      "nombre": "Contaminación del río Mapocho por Anglo American",
-     "marco": "conflicto",
-     "menciones": 48
-    },
-    {
-     "id": "gobi-ade40d9d5ae6",
-     "nombre": "Renuncia del presidente de ENAP por defensa de Anglo American",
      "marco": "responsabilidad",
-     "menciones": 5
+     "menciones": 34
     },
     {
      "id": "trab-1dcbed5de72a",
      "nombre": "Debate sobre revisar la Ley de 40 Horas",
      "marco": "conflicto",
-     "menciones": 5
+     "menciones": 6
     },
     {
-     "id": "econ-1b294e8f839d",
-     "nombre": "Reforma al mercado de capitales (MK4) despachada",
+     "id": "gobi-ade40d9d5ae6",
+     "nombre": "Renuncia de Muga a presidencia de ENAP",
      "marco": "responsabilidad",
      "menciones": 5
     },
     {
-     "id": "econ-cf98929c6c46",
-     "nombre": "Bono por hijo de hasta $100 mil",
-     "marco": "economia",
+     "id": "econ-1b294e8f839d",
+     "nombre": "Reforma al mercado de capitales (MK4) en el Congreso",
+     "marco": "responsabilidad",
+     "menciones": 5
+    },
+    {
+     "id": "medi-df520cfb6cb0",
+     "nombre": "Clausura provisional de mina Los Bronces",
+     "marco": "responsabilidad",
      "menciones": 3
     }
    ]
@@ -3178,36 +4310,36 @@
    "fuentes_canasta": 61,
    "fuentes_activas": 50,
    "fuentes_caidas": 1,
-   "titulares": 1300,
+   "titulares": 1302,
    "temas": [
     {
      "id": "medi-fcab2a3f2b3e",
      "nombre": "Contaminación del río Mapocho por Anglo American",
-     "marco": "conflicto",
-     "menciones": 97
+     "marco": "responsabilidad",
+     "menciones": 54
     },
     {
      "id": "gobi-ade40d9d5ae6",
-     "nombre": "Renuncia del presidente de ENAP por defensa de Anglo American",
+     "nombre": "Renuncia de Muga a presidencia de ENAP",
      "marco": "responsabilidad",
      "menciones": 6
     },
     {
-     "id": "econ-cf98929c6c46",
-     "nombre": "Bono por hijo de hasta $100 mil",
-     "marco": "economia",
-     "menciones": 3
-    },
-    {
-     "id": "gobi-7c8223649a06",
-     "nombre": "Reemplazo de Schalper en la Cámara",
+     "id": "gobi-2fadfd4fa381",
+     "nombre": "Renuncia de ministra Toledo por crisis ambiental",
      "marco": "conflicto",
-     "menciones": 3
+     "menciones": 5
     },
     {
-     "id": "econ-1b294e8f839d",
-     "nombre": "Reforma al mercado de capitales (MK4) despachada",
+     "id": "medi-df520cfb6cb0",
+     "nombre": "Clausura provisional de mina Los Bronces",
      "marco": "responsabilidad",
+     "menciones": 4
+    },
+    {
+     "id": "econ-cf98929c6c46",
+     "nombre": "Bono de apoyo a la niñez",
+     "marco": "economia",
      "menciones": 2
     }
    ]
@@ -3215,12 +4347,22 @@
  ],
  "brechas": {
   "afuera": [
-   "Renuncia del presidente de ENAP por defensa de Anglo American",
-   "Bono por hijo de hasta $100 mil"
+   "Renuncia de Muga a presidencia de ENAP"
   ],
   "adentro": []
  },
- "fuentes_puente": [],
+ "fuentes_puente": [
+  {
+   "fuente": "Chocale",
+   "nicho": "finanzas",
+   "narrativas": 2
+  },
+  {
+   "fuente": "Canal 2 San Antonio",
+   "nicho": "regiones",
+   "narrativas": 2
+  }
+ ],
  "cuenta_propia_activa": false,
  "cuenta_propia": null,
  "salud_fuentes": [
@@ -5158,9 +6300,9 @@
    {
     "id": "deporte_espectaculos",
     "nombre": "Deporte y espectáculos",
-    "publicaciones": 8529,
+    "publicaciones": 8562,
     "publicaciones_previas": 8854,
-    "peso_total": 25.3,
+    "peso_total": 25.4,
     "peso_total_previo": null,
     "cambio_comparable": null,
     "peso": {
@@ -5310,7 +6452,7 @@
    {
     "id": "medio_ambiente",
     "nombre": "Medio ambiente y clima",
-    "publicaciones": 4465,
+    "publicaciones": 4472,
     "publicaciones_previas": 1568,
     "peso_total": 17.6,
     "peso_total_previo": null,
@@ -5363,15 +6505,15 @@
        "fecha": "2026-12-25"
       },
       {
+       "titulo": "Senador Luciano Cruz-Coke y rol de la oposición en crisis ambiental: «Siguen actuando con total mala fe y arteramente en cuanto huelen sangre»",
+       "enlace": "https://ellibero.cl/actualidad/senador-luciano-cruz-coke-y-rol-de-la-oposicion-en-crisis-ambiental-siguen-actuando-con-total-mala-fe-y-arteramente-en-cuanto-huelen-sangre/",
+       "fuente": "El Líbero",
+       "fecha": "2026-12-25"
+      },
+      {
        "titulo": "🤔🤯🤔🤯#PROTESTAS EN #PROVIDENCIA PARA #QUE #CIERREN LOS #BRONCES #shorts #viral #trending #ytshorts 🤔🤯",
        "enlace": "https://www.instagram.com/reel/DhT30y0uAZC/",
        "fuente": "Chileno Furioso",
-       "fecha": "2026-12-24"
-      },
-      {
-       "titulo": "VERTIMIENTOS LOS BRONCES: PLAN DE APOYO ECONÓMICO PARA AGRICULTORES Y FERIANTES🤝",
-       "enlace": "https://www.instagram.com/reel/DhULkcwlG6F/",
-       "fuente": "Hotuiti Teao",
        "fecha": "2026-12-24"
       }
      ],
@@ -5415,12 +6557,12 @@
       {
        "nombre": "Anglo American",
        "tipo": "empresa",
-       "menciones": 1710
+       "menciones": 1711
       },
       {
        "nombre": "Gobierno / La Moneda",
        "tipo": "gobierno",
-       "menciones": 442
+       "menciones": 443
       },
       {
        "nombre": "José Antonio Kast",
@@ -5457,7 +6599,7 @@
       {
        "nombre": "Senado",
        "tipo": "congreso_justicia",
-       "menciones": 11
+       "menciones": 12
       },
       {
        "nombre": "José Antonio Kast",
@@ -5545,7 +6687,7 @@
    {
     "id": "economia",
     "nombre": "Economía y costo de vida",
-    "publicaciones": 1836,
+    "publicaciones": 1839,
     "publicaciones_previas": 2326,
     "peso_total": 7.5,
     "peso_total_previo": null,
@@ -5560,7 +6702,7 @@
      "hogar": 5.4,
      "salud": 0.5,
      "fe": 1.5,
-     "derecha": 8.6,
+     "derecha": 8.7,
      "izquierda": 6.7,
      "jovenes": 0.3,
      "mascotas": 0.0,
@@ -5730,9 +6872,9 @@
        "menciones": 4
       },
       {
-       "nombre": "CUT",
-       "tipo": "organizacion",
-       "menciones": 2
+       "nombre": "Ministerio de Hacienda",
+       "tipo": "gobierno",
+       "menciones": 3
       }
      ],
      "ambientalismo": []
@@ -5742,7 +6884,7 @@
    {
     "id": "gobierno_politica",
     "nombre": "Gobierno y política",
-    "publicaciones": 1031,
+    "publicaciones": 1032,
     "publicaciones_previas": 1910,
     "peso_total": 4.8,
     "peso_total_previo": null,
@@ -5757,7 +6899,7 @@
      "hogar": 3.5,
      "salud": 0.6,
      "fe": 0.6,
-     "derecha": 21.0,
+     "derecha": 20.9,
      "izquierda": 11.6,
      "jovenes": 6.1,
      "mascotas": 0.0,
@@ -5934,7 +7076,7 @@
    {
     "id": "religion",
     "nombre": "Religión y fe",
-    "publicaciones": 513,
+    "publicaciones": 515,
     "publicaciones_previas": 421,
     "peso_total": 4.5,
     "peso_total_previo": null,
@@ -6060,7 +7202,7 @@
    {
     "id": "seguridad",
     "nombre": "Seguridad y delincuencia",
-    "publicaciones": 1280,
+    "publicaciones": 1281,
     "publicaciones_previas": 1757,
     "peso_total": 4.4,
     "peso_total_previo": null,
@@ -6075,7 +7217,7 @@
      "hogar": 1.5,
      "salud": 0.0,
      "fe": 0.3,
-     "derecha": 6.2,
+     "derecha": 6.1,
      "izquierda": 2.0,
      "jovenes": 0.0,
      "mascotas": 0.0,
@@ -6240,7 +7382,7 @@
    {
     "id": "energia_mineria",
     "nombre": "Energía y minería",
-    "publicaciones": 953,
+    "publicaciones": 954,
     "publicaciones_previas": 632,
     "peso_total": 3.6,
     "peso_total_previo": null,
@@ -6249,7 +7391,7 @@
      "futbol": 0.1,
      "farandula": 1.5,
      "medios": 3.6,
-     "regiones": 2.8,
+     "regiones": 2.7,
      "humor": 0.0,
      "finanzas": 14.2,
      "hogar": 0.5,
@@ -6275,7 +7417,7 @@
      "regiones"
     ],
     "n_nichos": 8,
-    "inclinacion": 0.0,
+    "inclinacion": -0.0,
     "ejemplos": {
      "derecha": [
       {
@@ -6337,7 +7479,7 @@
       {
        "nombre": "Anglo American",
        "tipo": "empresa",
-       "menciones": 562
+       "menciones": 563
       },
       {
        "nombre": "Gobierno / La Moneda",
@@ -6452,7 +7594,7 @@
    {
     "id": "salud",
     "nombre": "Salud",
-    "publicaciones": 827,
+    "publicaciones": 828,
     "publicaciones_previas": 876,
     "peso_total": 3.4,
     "peso_total_previo": null,
@@ -6467,7 +7609,7 @@
      "hogar": 5.8,
      "salud": 32.0,
      "fe": 0.8,
-     "derecha": 0.8,
+     "derecha": 0.9,
      "izquierda": 0.9,
      "jovenes": 0.0,
      "mascotas": 1.9,
@@ -6486,7 +7628,7 @@
      "salud"
     ],
     "n_nichos": 7,
-    "inclinacion": -0.02,
+    "inclinacion": 0.0,
     "ejemplos": {
      "derecha": [
       {
@@ -6496,16 +7638,16 @@
        "fecha": "2026-12-25"
       },
       {
+       "titulo": "El reloj silencioso de la longevidad: De Salamanca al Cono Sur, la urgente reforma que América Latina aún posterga",
+       "enlace": "https://ellibero.cl/tribuna/el-reloj-silencioso-de-la-longevidad-de-salamanca-al-cono-sur-la-urgente-reforma-que-america-latina-aun-posterga/",
+       "fuente": "El Líbero",
+       "fecha": "2026-12-25"
+      },
+      {
        "titulo": "“Mi hija se salvó por milímetros”.",
        "enlace": "https://www.instagram.com/reel/DhLHqilvDt-/",
        "fuente": "Felipe Kast",
        "fecha": "2026-12-20"
-      },
-      {
-       "titulo": "#Opinión | Pilar Lizana: “Con la salud no se juega. Pareciera algo evidente y hasta innecesario recordar, sin embargo, la realidad muestra todo lo contrario. La salud se ha transformado en un negocio ilícito que utilizan",
-       "enlace": "https://www.instagram.com/p/DhI77VLFJKS/",
-       "fuente": "El Líbero",
-       "fecha": "2026-12-19"
       }
      ],
      "izquierda": [
@@ -6604,7 +7746,7 @@
    {
     "id": "vivienda_ciudad",
     "nombre": "Vivienda, ciudad y transporte",
-    "publicaciones": 901,
+    "publicaciones": 904,
     "publicaciones_previas": 1016,
     "peso_total": 3.2,
     "peso_total_previo": null,
@@ -6618,7 +7760,7 @@
      "finanzas": 1.5,
      "hogar": 4.3,
      "salud": 0.0,
-     "fe": 0.8,
+     "fe": 0.7,
      "derecha": 2.8,
      "izquierda": 1.3,
      "jovenes": 0.0,
@@ -6786,7 +7928,7 @@
    {
     "id": "trabajo_pensiones",
     "nombre": "Trabajo y pensiones",
-    "publicaciones": 548,
+    "publicaciones": 549,
     "publicaciones_previas": 657,
     "peso_total": 2.6,
     "peso_total_previo": null,
@@ -6801,7 +7943,7 @@
      "hogar": 1.3,
      "salud": 3.1,
      "fe": 0.2,
-     "derecha": 5.8,
+     "derecha": 5.9,
      "izquierda": 6.2,
      "jovenes": 0.0,
      "mascotas": 0.0,
@@ -6969,7 +8111,7 @@
    {
     "id": "educacion",
     "nombre": "Educación",
-    "publicaciones": 491,
+    "publicaciones": 492,
     "publicaciones_previas": 702,
     "peso_total": 2.4,
     "peso_total_previo": null,
@@ -7006,7 +8148,7 @@
      "salud"
     ],
     "n_nichos": 10,
-    "inclinacion": 0.02,
+    "inclinacion": 0.03,
     "ejemplos": {
      "derecha": [
       {
@@ -7016,15 +8158,15 @@
        "fecha": "2026-12-25"
       },
       {
+       "titulo": "¿Qué esperar de Impulso Lector?",
+       "enlace": "https://ellibero.cl/tribuna/que-esperar-de-impulso-lector/",
+       "fuente": "El Líbero",
+       "fecha": "2026-12-25"
+      },
+      {
        "titulo": "🌟De parte del IES les deseamos a todos una feliz Navidad.",
        "enlace": "https://www.instagram.com/p/DhTR5Q_PHcT/",
        "fuente": "Instituto de Estudios de la Sociedad",
-       "fecha": "2026-12-23"
-      },
-      {
-       "titulo": "Pivotes Unplugged Cap. 4 | Liceos técnicos profesionales: lo que podemos aprender",
-       "enlace": "https://www.youtube.com/watch?v=YInhsa_VJCk",
-       "fuente": "Pivotes",
        "fecha": "2026-12-23"
       }
      ],
@@ -7104,7 +8246,7 @@
    {
     "id": "tecnologia",
     "nombre": "Tecnología y ciencia",
-    "publicaciones": 537,
+    "publicaciones": 538,
     "publicaciones_previas": 653,
     "peso_total": 2.1,
     "peso_total_previo": null,
@@ -7139,9 +8281,15 @@
      "tecnologia"
     ],
     "n_nichos": 8,
-    "inclinacion": 0.05,
+    "inclinacion": 0.06,
     "ejemplos": {
      "derecha": [
+      {
+       "titulo": "IA: del miedo a la acción",
+       "enlace": "https://ellibero.cl/tribuna/ia-del-miedo-a-la-accion/",
+       "fuente": "El Líbero",
+       "fecha": "2026-12-25"
+      },
       {
        "titulo": "Santiago y WOM firman convenio que incluye internet gratis para mipymes de la comuna y wifi para casetas de seguridad",
        "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOa0R5Y1ZGcERrbXZUVHEyWVZMN3BmUnZTaVJTX1JLdEJaOEhBZ0lUVXJ6RGVURll1NHIzNlp4aG9YU1l5c2N5X3BiMUFkbXpIZ1FPRnlocjVIQUNOX0prTjRxRk5tVF8wN0MzaVVVU0xzYzQwb1Y1NVJvRmFMdWFnRTlNdDlkSVozQVJlR1MyU1JJcjlSSUlHOEdDX1FEM1lJWXIwUEx1MWhuNGppZm55NUxReXg3cFROb1R5Y2tTSDJFSmVxMVlhejZ4ZlBTeno5TFZwYm1sMUxwWWpFZ2NTeGhrVXBDeGNFc0dkbHI5RWx6NENrZ0tnWnVvV3Q3UHJGMGJnWWZlRzY?oc=5",
@@ -7153,12 +8301,6 @@
        "enlace": "https://www.youtube.com/shorts/75c01jBQWVg",
        "fuente": "Fundación Nueva Mente",
        "fecha": "2026-12-24"
-      },
-      {
-       "titulo": "Amazon, IA y el giro copernicano que nadie podrá frenar",
-       "enlace": "https://www.youtube.com/shorts/97v6Qki1wr0",
-       "fuente": "Fernando Villegas",
-       "fecha": "2026-12-23"
       }
      ],
      "izquierda": [
@@ -7250,7 +8392,7 @@
    {
     "id": "internacional",
     "nombre": "Internacional",
-    "publicaciones": 663,
+    "publicaciones": 664,
     "publicaciones_previas": 848,
     "peso_total": 1.9,
     "peso_total_previo": null,
@@ -7265,7 +8407,7 @@
      "hogar": 2.8,
      "salud": 0.0,
      "fe": 0.4,
-     "derecha": 4.0,
+     "derecha": 3.9,
      "izquierda": 3.9,
      "jovenes": 4.6,
      "mascotas": 0.0,
@@ -7285,7 +8427,7 @@
      "regiones"
     ],
     "n_nichos": 8,
-    "inclinacion": 0.01,
+    "inclinacion": 0.0,
     "ejemplos": {
      "derecha": [
       {
@@ -7446,7 +8588,7 @@
      "regiones"
     ],
     "n_nichos": 8,
-    "inclinacion": 0.13,
+    "inclinacion": 0.12,
     "ejemplos": {
      "derecha": [
       {
@@ -7594,7 +8736,7 @@
    {
     "id": "genero_derechos",
     "nombre": "Género, diversidad y derechos humanos",
-    "publicaciones": 193,
+    "publicaciones": 194,
     "publicaciones_previas": 219,
     "peso_total": 1.3,
     "peso_total_previo": null,
@@ -7628,9 +8770,15 @@
      "salud"
     ],
     "n_nichos": 7,
-    "inclinacion": -0.58,
+    "inclinacion": -0.57,
     "ejemplos": {
      "derecha": [
+      {
+       "titulo": "Georgia prohíbe la maternidad subrogada",
+       "enlace": "https://ellibero.cl/carta/georgia-prohibe-la-maternidad-subrogada/",
+       "fuente": "El Líbero",
+       "fecha": "2026-12-25"
+      },
       {
        "titulo": "DISCURSO DE ACEPTACIÓN AL PREMIO ALMA LIBRE",
        "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ2F2XzZ0WUFqTEFDYzVDYWhhaG1sRWJ0ZW5CN3REcjM5eERtUC1jSE40c0NyLXp5cEdtQ3FEUWUxLVpQdnBhTUJISXRtaUxFblJFTW1EQXRTY2ZyZjlwaWlRY296VzF6M1BDY3drNjkzZ1N6eGpKeVpjOXEyTy1KektNUUZwbkRyRmhKRkI2d1RfdExzZXJ0WVE3NHJuSTU1bVNWTU5YdXNlekpLclRURWNySnRxOGtkZ0pkLTdjSmMwMUU?oc=5",
@@ -7642,12 +8790,6 @@
        "enlace": "https://www.instagram.com/reel/DhVj4m-xBFk/",
        "fuente": "Partido Republicano",
        "fecha": "2026-12-24"
-      },
-      {
-       "titulo": "Hacer política siendo mujer tiene un costo que no debería existir.",
-       "enlace": "https://www.instagram.com/p/DhS7ENVmo39/",
-       "fuente": "Paulina Núñez",
-       "fecha": "2026-12-23"
       }
      ],
      "izquierda": [
@@ -8080,14 +9222,14 @@
    {
     "id": "otros",
     "nombre": "Otros temas",
-    "publicaciones": 1742,
+    "publicaciones": 1743,
     "publicaciones_previas": 1291,
     "peso_total": 11.7,
     "peso_total_previo": null,
     "cambio_comparable": null,
     "peso": {
      "futbol": 4.3,
-     "farandula": 11.3,
+     "farandula": 11.2,
      "medios": 5.6,
      "regiones": 8.9,
      "humor": 62.2,
@@ -8268,7 +9410,7 @@
   "dudosas": 287,
   "version_prompt": 5,
   "version_vieja": 0,
-  "publicaciones": 25386,
+  "publicaciones": 25444,
   "otros_pct": 11.7,
   "series": {
    "semanas": [
@@ -8316,7 +9458,7 @@
       null,
       11.4,
       8.8,
-      6.2
+      6.1
      ],
      "izquierda": [
       null,
@@ -8378,7 +9520,7 @@
       null,
       9.0,
       10.0,
-      8.6
+      8.7
      ],
      "izquierda": [
       null,
@@ -8564,7 +9706,7 @@
       null,
       0.9,
       2.7,
-      0.8
+      0.9
      ],
      "izquierda": [
       null,
@@ -8688,7 +9830,7 @@
       null,
       1.4,
       7.1,
-      5.8
+      5.9
      ],
      "izquierda": [
       null,
@@ -8874,7 +10016,7 @@
       null,
       28.9,
       28.8,
-      21.0
+      20.9
      ],
      "izquierda": [
       null,
@@ -9122,7 +10264,7 @@
       null,
       6.0,
       5.5,
-      4.0
+      3.9
      ],
      "izquierda": [
       null,
@@ -9169,7 +10311,7 @@
       25.4,
       28.0,
       27.0,
-      25.3
+      25.4
      ],
      "derecha": [
       null,
@@ -9472,9 +10614,9 @@
   {
    "nombre": "Anglo American",
    "tipo": "empresa",
-   "menciones": 2591,
+   "menciones": 2593,
    "previas": 286,
-   "por_mil": 100.9,
+   "por_mil": 100.8,
    "cambio_pct": null,
    "nuevo": false,
    "lados": {
@@ -9486,7 +10628,7 @@
   {
    "nombre": "Gobierno / La Moneda",
    "tipo": "gobierno",
-   "menciones": 855,
+   "menciones": 856,
    "previas": 735,
    "por_mil": 33.3,
    "cambio_pct": null,
@@ -9514,7 +10656,7 @@
   {
    "nombre": "Cámara de Diputados",
    "tipo": "congreso_justicia",
-   "menciones": 259,
+   "menciones": 260,
    "previas": 284,
    "por_mil": 10.1,
    "cambio_pct": null,
@@ -9554,13 +10696,13 @@
   {
    "nombre": "Senado",
    "tipo": "congreso_justicia",
-   "menciones": 195,
+   "menciones": 196,
    "previas": 354,
    "por_mil": 7.6,
    "cambio_pct": null,
    "nuevo": false,
    "lados": {
-    "derecha": 28,
+    "derecha": 29,
     "izquierda": 19,
     "ambientalismo": 1
    }
@@ -9570,7 +10712,7 @@
    "tipo": "servicio",
    "menciones": 194,
    "previas": 273,
-   "por_mil": 7.6,
+   "por_mil": 7.5,
    "cambio_pct": null,
    "nuevo": false,
    "lados": {
@@ -9681,16 +10823,10 @@
   "cobertura_previa": 0.98,
   "canales": {
    "rss": {
-    "actual": 552,
+    "actual": 563,
     "previa": 582,
-    "razon": 0.95,
-    "parte": 0.02
-   },
-   "google": {
-    "actual": 16370,
-    "previa": 16822,
     "razon": 0.97,
-    "parte": 0.65
+    "parte": 0.02
    },
    "instagram": {
     "actual": 6700,
@@ -9698,17 +10834,23 @@
     "razon": 1.21,
     "parte": 0.27
    },
+   "youtube": {
+    "actual": 1398,
+    "previa": 1671,
+    "razon": 0.84,
+    "parte": 0.06
+   },
+   "google": {
+    "actual": 16415,
+    "previa": 16822,
+    "razon": 0.98,
+    "parte": 0.65
+   },
    "sitio": {
     "actual": 35,
     "previa": 56,
     "razon": 0.62,
     "parte": 0.0
-   },
-   "youtube": {
-    "actual": 1396,
-    "previa": 1671,
-    "razon": 0.84,
-    "parte": 0.06
    }
   },
   "confiable": false,
@@ -9719,35 +10861,29 @@
    "fecha": "2026-12-25",
    "por_tarea": {
     "agenda": {
-     "llamadas": 18,
-     "entrada": 67464,
-     "salida": 14564,
-     "cache": 29988
+     "llamadas": 1,
+     "entrada": 3850,
+     "salida": 703
     },
     "narrativas": {
-     "llamadas": 27,
-     "entrada": 105500,
-     "salida": 7205
+     "llamadas": 23,
+     "entrada": 89888,
+     "salida": 6572
     },
     "fusion": {
      "llamadas": 2,
-     "entrada": 2236,
-     "salida": 9
-    },
-    "lectura": {
-     "llamadas": 1,
-     "entrada": 9547,
-     "salida": 1230
+     "entrada": 2516,
+     "salida": 15
     }
    },
-   "entrada": 184747,
-   "salida": 23008,
-   "llamadas": 48
+   "entrada": 96254,
+   "salida": 7290,
+   "llamadas": 26
   },
   "mes": "2026-12",
-  "mes_entrada": 9551004,
-  "mes_salida": 1640044,
-  "mes_llamadas": 2224,
-  "corridas_mes": 24
+  "mes_entrada": 9647258,
+  "mes_salida": 1647334,
+  "mes_llamadas": 2250,
+  "corridas_mes": 25
  }
 }
