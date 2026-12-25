@@ -35,6 +35,9 @@ def clasificar(titulos: list[str]) -> list[tuple[str, bool]]:
 
 
 def medir(nombre: str, filas: list[dict], clave: str, claro=None) -> None:
+    if not filas:
+        print(f"\n{nombre}: sin titulares para medir")
+        return
     res = clasificar([f["titulo"] for f in filas])
     igual = [r[0] == f[clave] for r, f in zip(res, filas)]
     print(f"\n{nombre}: {sum(igual)} de {len(filas)} iguales ({100 * sum(igual) / len(filas):.0f} %)")
@@ -66,6 +69,9 @@ def con_titulos(filas: list[dict]) -> list[dict]:
 
 def medir_publico(filas: list[dict]) -> None:
     filas = [f for f in filas if f.get("publico") in ("si", "no")]
+    if not filas:
+        print("\nAsunto público: sin titulares para medir")
+        return
     marcas = []
     for i in range(0, len(filas), 80):
         lote = filas[i:i + 80]
