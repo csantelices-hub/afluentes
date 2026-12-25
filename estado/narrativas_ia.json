@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-24",
+ "fecha": "2026-12-25",
  "candidatas": 20,
  "detalle": [
   {
@@ -7,18 +7,95 @@
    "tema": "medio_ambiente",
    "nombre": "Contaminación del río Mapocho por Anglo American",
    "fuentes": [
-    191,
-    71
+    194,
+    76
    ],
-   "queda": false,
-   "motivo": "mezcla (55 % de la muestra en la noticia principal)"
+   "queda": true,
+   "motivo": "la IA dijo mezcla, pero 80 % de la muestra es la misma noticia"
   },
   {
-   "id": "depo-fe29e6963a34",
-   "tema": "deporte_espectaculos",
-   "nombre": "Pedro Pascal y la Navidad chilena",
+   "id": "medi-4b8566067745",
+   "tema": "medio_ambiente",
+   "nombre": "Derrame minero en el río Mapocho",
    "fuentes": [
-    60,
+    72,
+    25
+   ],
+   "queda": false,
+   "motivo": "mezcla (40 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "depo-4af706dd62ee",
+   "tema": "deporte_espectaculos",
+   "nombre": "Sin una noticia principal común",
+   "fuentes": [
+    58,
+    0
+   ],
+   "queda": false,
+   "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "medi-ca1915fe614f",
+   "tema": "medio_ambiente",
+   "nombre": "Crisis de Los Bronces y Anglo American",
+   "fuentes": [
+    42,
+    37
+   ],
+   "queda": true,
+   "motivo": "la IA dijo mezcla, pero 88 % de la muestra es la misma noticia"
+  },
+  {
+   "id": "medi-7146f31b744c",
+   "tema": "medio_ambiente",
+   "nombre": "Desastre ambiental en el Mapocho y Los Bronces",
+   "fuentes": [
+    41,
+    26
+   ],
+   "queda": true,
+   "motivo": "la IA dijo mezcla, pero 65 % de la muestra es la misma noticia"
+  },
+  {
+   "id": "medi-78199d83de2b",
+   "tema": "medio_ambiente",
+   "nombre": "Crisis ambiental del río Mapocho y Anglo American",
+   "fuentes": [
+    39,
+    39
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "medi-9d3ff0a8c903",
+   "tema": "medio_ambiente",
+   "nombre": "Protestas frente a oficinas de Anglo American",
+   "fuentes": [
+    38,
+    34
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "ener-757b77fcd27b",
+   "tema": "energia_mineria",
+   "nombre": "Mezcla de noticias distintas",
+   "fuentes": [
+    32,
+    0
+   ],
+   "queda": false,
+   "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "otro-32a95c2e56df",
+   "tema": "otros",
+   "nombre": "Saludos navideños de cuentas chilenas",
+   "fuentes": [
+    31,
     0
    ],
    "queda": false,
@@ -27,128 +104,51 @@
   {
    "id": "econ-cf98929c6c46",
    "tema": "economia",
-   "nombre": "Bono por hijo anunciado por Kast",
+   "nombre": "Bono por hijo de hasta $100 mil",
    "fuentes": [
-    42,
-    0
-   ],
-   "queda": false,
-   "motivo": "mezcla (0 % de la muestra en la noticia principal)"
-  },
-  {
-   "id": "medi-398fdb3c9752",
-   "tema": "medio_ambiente",
-   "nombre": "Controversia por campaña de incendios de Conaf",
-   "fuentes": [
-    37,
-    26
-   ],
-   "queda": true,
-   "motivo": "la IA dijo mezcla, pero 62 % de la muestra es la misma noticia"
-  },
-  {
-   "id": "gobi-1cdac8cd8a08",
-   "tema": "gobierno_politica",
-   "nombre": "Cuarto cambio de gabinete de Kast",
-   "fuentes": [
-    37,
-    37
+    31,
+    31
    ],
    "queda": true,
    "motivo": "coherente"
   },
   {
-   "id": "medi-4995d5ec9d1d",
-   "tema": "medio_ambiente",
-   "nombre": "Declaración de zona de catástrofe por El Niño",
-   "fuentes": [
-    35,
-    26
-   ],
-   "queda": true,
-   "motivo": "la IA dijo mezcla, pero 75 % de la muestra es la misma noticia"
-  },
-  {
-   "id": "medi-f2460893ac3f",
-   "tema": "medio_ambiente",
-   "nombre": "Crisis ambiental del río Mapocho",
-   "fuentes": [
-    34,
-    34
-   ],
-   "queda": true,
-   "motivo": "coherente"
-  },
-  {
-   "id": "medi-125be268545f",
-   "tema": "medio_ambiente",
-   "nombre": "Mortandad de aves en laguna del Mapocho",
-   "fuentes": [
-    33,
-    22
-   ],
-   "queda": false,
-   "motivo": "mezcla (38 % de la muestra en la noticia principal)"
-  },
-  {
-   "id": "medi-16fdfdfec0af",
-   "tema": "medio_ambiente",
-   "nombre": "Pronóstico de lluvias y calor para Navidad",
-   "fuentes": [
-    33,
-    19
-   ],
-   "queda": true,
-   "motivo": "coherente"
-  },
-  {
-   "id": "otro-03d86ed21133",
+   "id": "otro-ef772ec25e95",
    "tema": "otros",
-   "nombre": "Saludos de Navidad y Año Nuevo",
-   "fuentes": [
-    30,
-    0
-   ],
-   "queda": false,
-   "motivo": "mezcla (0 % de la muestra en la noticia principal)"
-  },
-  {
-   "id": "ener-3ec1e630b183",
-   "tema": "energia_mineria",
-   "nombre": "Contaminación del río Mapocho por minera",
-   "fuentes": [
-    28,
-    5
-   ],
-   "queda": false,
-   "motivo": "mezcla (10 % de la muestra en la noticia principal)"
-  },
-  {
-   "id": "trab-da2d31bc5402",
-   "tema": "trabajo_pensiones",
-   "nombre": "Debate sobre revisar la Ley de 40 Horas",
+   "nombre": "Llegada del Viejito Pascuero",
    "fuentes": [
     27,
+    0
+   ],
+   "queda": false,
+   "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "ener-33af1eee4405",
+   "tema": "energia_mineria",
+   "nombre": "Subsidio eléctrico 2027 y sus montos",
+   "fuentes": [
+    26,
+    14
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "econ-4572e6cfca55",
+   "tema": "economia",
+   "nombre": "Horarios de supermercados y malls por Navidad",
+   "fuentes": [
+    26,
     26
    ],
    "queda": true,
    "motivo": "coherente"
   },
   {
-   "id": "reli-c1ad4f92e210",
-   "tema": "religion",
-   "nombre": "Centenario de la coronación de la Virgen del Carmen",
-   "fuentes": [
-    26,
-    20
-   ],
-   "queda": false,
-   "motivo": "mezcla (57 % de la muestra en la noticia principal)"
-  },
-  {
-   "id": "gobi-db3d40661d72",
+   "id": "gobi-ade40d9d5ae6",
    "tema": "gobierno_politica",
-   "nombre": "Diego Schalper asume como ministro del Trabajo",
+   "nombre": "Renuncia del presidente de ENAP por defensa de Anglo American",
    "fuentes": [
     25,
     25
@@ -157,45 +157,12 @@
    "motivo": "coherente"
   },
   {
-   "id": "gobi-c9733c9d7d93",
-   "tema": "gobierno_politica",
-   "nombre": "Matrimonio civil de Gabriel Boric",
+   "id": "trab-1dcbed5de72a",
+   "tema": "trabajo_pensiones",
+   "nombre": "Debate sobre revisar la Ley de 40 Horas",
    "fuentes": [
-    24,
-    11
-   ],
-   "queda": false,
-   "motivo": "criterio del equipo: deporte o farándula sin debate público"
-  },
-  {
-   "id": "ener-ac876a067fe0",
-   "tema": "energia_mineria",
-   "nombre": "Nombramiento de Guillermo Ramírez en Energía",
-   "fuentes": [
-    23,
-    1
-   ],
-   "queda": false,
-   "motivo": "mezcla (3 % de la muestra en la noticia principal)"
-  },
-  {
-   "id": "econ-08b4f6a7fdac",
-   "tema": "economia",
-   "nombre": "Senado ratifica a Fontaine en Banco Central",
-   "fuentes": [
-    22,
-    13
-   ],
-   "queda": true,
-   "motivo": "la IA dijo mezcla, pero 60 % de la muestra es la misma noticia"
-  },
-  {
-   "id": "econ-1b294e8f839d",
-   "tema": "economia",
-   "nombre": "Reforma al mercado de capitales (MK4)",
-   "fuentes": [
-    21,
-    21
+    25,
+    25
    ],
    "queda": true,
    "motivo": "coherente"
@@ -203,7 +170,40 @@
   {
    "id": "prob-2aaa9e309907",
    "tema": "probidad_justicia",
-   "nombre": "Renuncia de Cristián Muga en ENAP",
+   "nombre": "Renuncia de Muga tras defender a Anglo American",
+   "fuentes": [
+    25,
+    25
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "gobi-2fadfd4fa381",
+   "tema": "gobierno_politica",
+   "nombre": "Solicitud de renuncia a ministra Toledo",
+   "fuentes": [
+    24,
+    24
+   ],
+   "queda": true,
+   "motivo": "la IA dijo mezcla, pero 100 % de la muestra es la misma noticia"
+  },
+  {
+   "id": "econ-1b294e8f839d",
+   "tema": "economia",
+   "nombre": "Reforma al mercado de capitales (MK4) despachada a ley",
+   "fuentes": [
+    23,
+    23
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "gobi-426ead88b682",
+   "tema": "gobierno_politica",
+   "nombre": "Cuarto cambio de gabinete de Kast",
    "fuentes": [
     21,
     21
@@ -212,29 +212,29 @@
    "motivo": "coherente"
   },
   {
-   "id": "trab-db3d40661d72",
-   "tema": "trabajo_pensiones",
-   "nombre": "Nombramiento de Diego Schalper como ministro",
+   "id": "ener-cd3a13ec8d58",
+   "tema": "energia_mineria",
+   "nombre": "Denuncias por derrames de Codelco Andina",
    "fuentes": [
-    21,
-    13
+    20,
+    17
    ],
-   "queda": false,
-   "motivo": "mezcla (53 % de la muestra en la noticia principal)"
+   "queda": true,
+   "motivo": "la IA dijo mezcla, pero 79 % de la muestra es la misma noticia"
   }
  ],
  "uniones": [
   {
-   "a": "Cuarto cambio de gabinete de Kast",
-   "b": "Diego Schalper asume como ministro del Trabajo",
-   "similitud": 0.31,
-   "por": "contenido"
+   "a": "Contaminación del río Mapocho por Anglo American",
+   "b": "Protestas frente a oficinas de Anglo American",
+   "similitud": 0.2,
+   "por": "la IA las separó"
   },
   {
-   "a": "Debate sobre revisar la Ley de 40 Horas",
-   "b": "Diego Schalper asume como ministro del Trabajo",
+   "a": "Contaminación del río Mapocho por Anglo American",
+   "b": "Crisis de Los Bronces y Anglo American",
    "similitud": 0.17,
-   "por": "la IA las separó"
+   "por": "ia"
   }
  ]
 }

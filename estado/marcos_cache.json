@@ -875,10 +875,10 @@
   "por": "ia"
  },
  "econ-cf98929c6c46": {
-  "nombre": "Bono extraordinario por hijo anunciado por Kast",
-  "busqueda": "Bono niñez",
+  "nombre": "Bono por hijo de hasta $100 mil",
+  "busqueda": "bono hijo",
   "marco": "economia",
-  "resumen": "El Gobierno del Presidente Kast anunció un bono extraordinario de apoyo a la niñez de $50 mil por niño, que podría subir a $100 mil en caso de cesantía, y que enviará al Congreso como proyecto de ley.",
+  "resumen": "El Gobierno de Kast impulsa un bono por hijo de hasta $50 mil o $100 mil para familias vulnerables o con padres cesantes, que el Congreso aprobó y que incluye requisitos de tramo del RSH, edad tope y montos que pueden duplicarse en caso de cesantía.",
   "por": "ia"
  },
  "gobi-2675fc5ca81f": {
@@ -918,9 +918,9 @@
  },
  "trab-1dcbed5de72a": {
   "nombre": "Debate sobre revisar la Ley de 40 Horas",
-  "busqueda": "Ley 40 horas",
+  "busqueda": "40 horas",
   "marco": "conflicto",
-  "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas y luego precisó que se mantendrá el cronograma de reducción de la jornada, lo que generó críticas de la CUT y de la senadora Cariola.",
+  "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas y no descartó cambios en su implementación, mientras aclaró que se mantendrá el cronograma vigente. Diversas autoridades y organizaciones respondieron defendiendo la ley.",
   "por": "ia"
  },
  "trab-db3d40661d72": {
@@ -1120,17 +1120,94 @@
   "por": "ia"
  },
  "econ-1b294e8f839d": {
-  "nombre": "Reforma al mercado de capitales (MK4)",
+  "nombre": "Reforma al mercado de capitales (MK4) despachada a ley",
   "busqueda": "MK4",
   "marco": "economia",
-  "resumen": "El Congreso despachó a ley la reforma al mercado de capitales (MK4), que incluye un aporte estatal del 3% para el pie de la primera vivienda y la creación del Fondo Nacional para la Vivienda. El Senado rechazó la exención tributaria más alta propuesta por el ministro de Hacienda, Quiroz, para la reforma.",
+  "resumen": "El Congreso despachó a ley la reforma al mercado de capitales y financiamiento de la casa propia (MK4), que incluye un aporte estatal del 3% para el pie de una primera vivienda. El Senado rechazó una exención tributaria propuesta por el ministro Quiroz que costaría más de US$170 millones al año al fisco.",
   "por": "ia"
  },
  "prob-2aaa9e309907": {
-  "nombre": "Renuncia de Cristián Muga en ENAP",
+  "nombre": "Renuncia de Muga tras defender a Anglo American",
   "busqueda": "Cristián Muga",
+  "marco": "responsabilidad",
+  "resumen": "El presidente José Antonio Kast pidió la renuncia de Cristián Muga como presidente del directorio de ENAP tras conocerse que integraba la defensa del CEO de Anglo American ante la Fiscalía, y la Contraloría abrió un procedimiento disciplinario en su contra. Los medios de derecha lo presentan como una falta de criterio que exigía salida inmediata; los de izquierda, como un caso de lealtad política y conflicto de interés bajo escrutinio.",
+  "por": "ia"
+ },
+ "medi-fcab2a3f2b3e": {
+  "nombre": "Contaminación del río Mapocho por Anglo American",
+  "busqueda": "Mapocho",
+  "marco": "responsabilidad",
+  "resumen": "Un derrame de la minera Anglo American (operación Los Bronces) contaminó el río Mapocho, lo que derivó en investigaciones, querellas y una alerta sanitaria en la Región Metropolitana.",
+  "por": "ia"
+ },
+ "medi-ca1915fe614f": {
+  "nombre": "Crisis de Los Bronces y Anglo American",
+  "busqueda": "Los Bronces",
   "marco": "conflicto",
-  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga como presidente del directorio de ENAP tras conocerse su participación en la defensa del CEO de Anglo American ante la Fiscalía, y la Contraloría abrió un procedimiento disciplinario en su contra. Los medios de derecha lo presentan como un caso de conflicto de interés; los medios de izquierda, como una exigencia de aclarar los vínculos de autoridades con Anglo American.",
+  "resumen": "La crisis por vertimientos de Los Bronces (Anglo American) afecta al río Mapocho, a agricultores y feriantes, con tensiones entre el Gobierno, la minera y autoridades sobre la respuesta institucional. Los medios de derecha la asocian a la \"permisología\" y a oportunismo político, mientras las organizaciones y medios de izquierda la vinculan a la negligencia de la minera y a la dependencia minera del país.",
+  "por": "ia"
+ },
+ "medi-7146f31b744c": {
+  "nombre": "Desastre ambiental en el Mapocho y Los Bronces",
+  "busqueda": "Los Bronces",
+  "marco": "responsabilidad",
+  "resumen": "La Fiscalía creó un equipo especializado contra delitos ambientales que investigará el derrame de Los Bronces en el río Mapocho, con Lorena Parra designada para dirigir la investigación.",
+  "por": "ia"
+ },
+ "medi-78199d83de2b": {
+  "nombre": "Crisis ambiental del río Mapocho y Anglo American",
+  "busqueda": "Mapocho",
+  "marco": "conflicto",
+  "resumen": "Una crisis de contaminación en el río Mapocho genera cuestionamientos sobre la responsabilidad de Anglo American, la fiscalización estatal, la calidad de las hortalizas y el suministro de agua en Santiago, con protestas y cacerolazos. Los medios de derecha y de izquierda enfatizan distintos responsables, y las organizaciones ambientales la presentan como consecuencia de la debilitación de la fiscalización ambiental.",
+  "por": "ia"
+ },
+ "medi-9d3ff0a8c903": {
+  "nombre": "Protestas frente a oficinas de Anglo American",
+  "busqueda": "Anglo American",
+  "marco": "conflicto",
+  "resumen": "Manifestantes se congregaron frente a las oficinas de Anglo American en Las Condes y en Londres para protestar por la contaminación del río Mapocho, con detenidos y enfrentamientos con Carabineros en algunas jornadas. Los medios de izquierda y las organizaciones ambientales presentan las protestas como una exigencia de responsabilidad y cierre de Los Bronces, mientras los titulares de derecha las enmarcan en el orden público y la contingencia de la empresa.",
+  "por": "ia"
+ },
+ "ener-33af1eee4405": {
+  "nombre": "Subsidio eléctrico 2027 y sus montos",
+  "busqueda": "Subsidio Eléctrico",
+  "marco": "economia",
+  "resumen": "Se informan plazos, montos y requisitos del Subsidio Eléctrico 2027, con ampliación de montos para beneficiarios de Magallanes y tres regiones del sur aprobada por el Congreso.",
+  "por": "ia"
+ },
+ "econ-4572e6cfca55": {
+  "nombre": "Horarios de supermercados y malls por Navidad",
+  "busqueda": "horario Navidad",
+  "marco": "soluciones",
+  "resumen": "Medios y cadenas informan los horarios de supermercados y malls para el 24 y 25 de diciembre de 2026, con cierres anticipados y funcionamiento especial en la previa a Navidad.",
+  "por": "ia"
+ },
+ "gobi-ade40d9d5ae6": {
+  "nombre": "Renuncia del presidente de ENAP por defensa de Anglo American",
+  "busqueda": "Cristián Muga",
+  "marco": "responsabilidad",
+  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga, presidente del directorio de ENAP, tras conocerse que integra la defensa del CEO de Anglo American por la crisis del río Mapocho, y Muga dejó el cargo.",
+  "por": "ia"
+ },
+ "gobi-2fadfd4fa381": {
+  "nombre": "Solicitud de renuncia a ministra Toledo",
+  "busqueda": "Toledo Mapocho",
+  "marco": "conflicto",
+  "resumen": "La Cámara de Diputados aprobó un proyecto de resolución que pide al presidente Kast la renuncia de la ministra de Medio Ambiente, Francisca Toledo, en medio de la crisis ambiental por derrames en Los Bronces y el río Mapocho; varios diputados oficialistas que votaron a favor afirmaron después que no leyeron el texto.",
+  "por": "ia"
+ },
+ "gobi-426ead88b682": {
+  "nombre": "Cuarto cambio de gabinete de Kast",
+  "busqueda": "cambio gabinete",
+  "marco": "conflicto",
+  "resumen": "El presidente José Antonio Kast realizó su cuarto cambio de gabinete en nueve meses, con la incorporación de Schalper y Ramírez como ministros, y la encuesta Cadem registra que solo un 24% cree que marcará un nuevo ciclo, mientras un 73% lo considera un ajuste menor. Los medios de derecha y los de centro-izquierda lo presentan de forma distinta: los primeros lo describen como un giro pragmático, mientras que las columnas más críticas hablan de un diseño político original que fracasó.",
+  "por": "ia"
+ },
+ "ener-cd3a13ec8d58": {
+  "nombre": "Denuncias por derrames de Codelco Andina",
+  "busqueda": "Codelco Andina",
+  "marco": "conflicto",
+  "resumen": "Codelco Andina enfrenta cuestionamientos por nuevos escurrimientos de aguas industriales y relaves al río Blanco y al río Coya, y por la demora en informar a las autoridades; la empresa ha negado algunos de los incidentes y reconocido otros.",
   "por": "ia"
  }
 }

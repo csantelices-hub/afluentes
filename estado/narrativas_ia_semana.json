@@ -713,5 +713,245 @@
     "por": "la IA las separó"
    }
   ]
+ },
+ "2026-12-25": {
+  "fecha": "2026-12-25",
+  "candidatas": 20,
+  "detalle": [
+   {
+    "id": "medi-fcab2a3f2b3e",
+    "tema": "medio_ambiente",
+    "nombre": "Contaminación del río Mapocho por Anglo American",
+    "fuentes": [
+     194,
+     76
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 80 % de la muestra es la misma noticia"
+   },
+   {
+    "id": "medi-4b8566067745",
+    "tema": "medio_ambiente",
+    "nombre": "Derrame minero en el río Mapocho",
+    "fuentes": [
+     72,
+     25
+    ],
+    "queda": false,
+    "motivo": "mezcla (40 % de la muestra en la noticia principal)"
+   },
+   {
+    "id": "depo-4af706dd62ee",
+    "tema": "deporte_espectaculos",
+    "nombre": "Sin una noticia principal común",
+    "fuentes": [
+     58,
+     0
+    ],
+    "queda": false,
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+   },
+   {
+    "id": "medi-ca1915fe614f",
+    "tema": "medio_ambiente",
+    "nombre": "Crisis de Los Bronces y Anglo American",
+    "fuentes": [
+     42,
+     37
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 88 % de la muestra es la misma noticia"
+   },
+   {
+    "id": "medi-7146f31b744c",
+    "tema": "medio_ambiente",
+    "nombre": "Desastre ambiental en el Mapocho y Los Bronces",
+    "fuentes": [
+     41,
+     26
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 65 % de la muestra es la misma noticia"
+   },
+   {
+    "id": "medi-78199d83de2b",
+    "tema": "medio_ambiente",
+    "nombre": "Crisis ambiental del río Mapocho y Anglo American",
+    "fuentes": [
+     39,
+     39
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "medi-9d3ff0a8c903",
+    "tema": "medio_ambiente",
+    "nombre": "Protestas frente a oficinas de Anglo American",
+    "fuentes": [
+     38,
+     34
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "ener-757b77fcd27b",
+    "tema": "energia_mineria",
+    "nombre": "Mezcla de noticias distintas",
+    "fuentes": [
+     32,
+     0
+    ],
+    "queda": false,
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+   },
+   {
+    "id": "otro-32a95c2e56df",
+    "tema": "otros",
+    "nombre": "Saludos navideños de cuentas chilenas",
+    "fuentes": [
+     31,
+     0
+    ],
+    "queda": false,
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+   },
+   {
+    "id": "econ-cf98929c6c46",
+    "tema": "economia",
+    "nombre": "Bono por hijo de hasta $100 mil",
+    "fuentes": [
+     31,
+     31
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "otro-ef772ec25e95",
+    "tema": "otros",
+    "nombre": "Llegada del Viejito Pascuero",
+    "fuentes": [
+     27,
+     0
+    ],
+    "queda": false,
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+   },
+   {
+    "id": "ener-33af1eee4405",
+    "tema": "energia_mineria",
+    "nombre": "Subsidio eléctrico 2027 y sus montos",
+    "fuentes": [
+     26,
+     14
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "econ-4572e6cfca55",
+    "tema": "economia",
+    "nombre": "Horarios de supermercados y malls por Navidad",
+    "fuentes": [
+     26,
+     26
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "gobi-ade40d9d5ae6",
+    "tema": "gobierno_politica",
+    "nombre": "Renuncia del presidente de ENAP por defensa de Anglo American",
+    "fuentes": [
+     25,
+     25
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "trab-1dcbed5de72a",
+    "tema": "trabajo_pensiones",
+    "nombre": "Debate sobre revisar la Ley de 40 Horas",
+    "fuentes": [
+     25,
+     25
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "prob-2aaa9e309907",
+    "tema": "probidad_justicia",
+    "nombre": "Renuncia de Muga tras defender a Anglo American",
+    "fuentes": [
+     25,
+     25
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "gobi-2fadfd4fa381",
+    "tema": "gobierno_politica",
+    "nombre": "Solicitud de renuncia a ministra Toledo",
+    "fuentes": [
+     24,
+     24
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 100 % de la muestra es la misma noticia"
+   },
+   {
+    "id": "econ-1b294e8f839d",
+    "tema": "economia",
+    "nombre": "Reforma al mercado de capitales (MK4) despachada a ley",
+    "fuentes": [
+     23,
+     23
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "gobi-426ead88b682",
+    "tema": "gobierno_politica",
+    "nombre": "Cuarto cambio de gabinete de Kast",
+    "fuentes": [
+     21,
+     21
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "ener-cd3a13ec8d58",
+    "tema": "energia_mineria",
+    "nombre": "Denuncias por derrames de Codelco Andina",
+    "fuentes": [
+     20,
+     17
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 79 % de la muestra es la misma noticia"
+   }
+  ],
+  "uniones": [
+   {
+    "a": "Contaminación del río Mapocho por Anglo American",
+    "b": "Protestas frente a oficinas de Anglo American",
+    "similitud": 0.2,
+    "por": "la IA las separó"
+   },
+   {
+    "a": "Contaminación del río Mapocho por Anglo American",
+    "b": "Crisis de Los Bronces y Anglo American",
+    "similitud": 0.17,
+    "por": "ia"
+   }
+  ]
  }
 }
