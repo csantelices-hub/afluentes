@@ -875,10 +875,10 @@
   "por": "ia"
  },
  "econ-cf98929c6c46": {
-  "nombre": "Bono por hijo de hasta $100 mil",
-  "busqueda": "bono niñez",
+  "nombre": "Bono de apoyo a la niñez",
+  "busqueda": "Bono niñez",
   "marco": "economia",
-  "resumen": "El Gobierno de Kast impulsa un bono de hasta $100 mil por hijo, de $50 mil base y duplicable en caso de cesantía, cuyo proyecto fue aprobado por el Congreso.",
+  "resumen": "El Gobierno de Kast impulsa un bono de hasta $100 mil por hijo, de $50 mil con duplicación en caso de cesantía, y el Congreso lo aprobó tras un proyecto presentado por el Presidente.",
   "por": "ia"
  },
  "gobi-2675fc5ca81f": {
@@ -920,7 +920,7 @@
   "nombre": "Debate sobre revisar la Ley de 40 Horas",
   "busqueda": "40 horas",
   "marco": "conflicto",
-  "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas y no descartó cambios, y luego aclaró que se mantendrá el cronograma establecido por la ley.",
+  "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas y no descartó cambios, luego aclaró que se mantendrá el cronograma establecido por la ley.",
   "por": "ia"
  },
  "trab-db3d40661d72": {
@@ -952,10 +952,10 @@
   "por": "ia"
  },
  "medi-4995d5ec9d1d": {
-  "nombre": "Declaración de zona de catástrofe por El Niño",
+  "nombre": "Zona de catástrofe por El Niño en norte",
   "busqueda": "zona catástrofe",
   "marco": "responsabilidad",
-  "resumen": "El Gobierno declaró zona afectada por catástrofe en comunas costeras del norte de Chile, por los efectos de El Niño sobre la pesca artesanal.",
+  "resumen": "El Gobierno declaró zona afectada por catástrofe en comunas costeras del norte de Chile por los efectos de El Niño en la pesca artesanal.",
   "por": "ia"
  },
  "econ-49dcf7f11561": {
@@ -1120,24 +1120,24 @@
   "por": "ia"
  },
  "econ-1b294e8f839d": {
-  "nombre": "Reforma al mercado de capitales (MK4) despachada",
+  "nombre": "Reforma al mercado de capitales (MK4) en el Congreso",
   "busqueda": "MK4",
   "marco": "responsabilidad",
-  "resumen": "El Congreso despachó a ley la reforma al mercado de capitales y financiamiento de la casa propia (MK4), que incluye un aporte estatal del 3% para el pie de una primera vivienda y el Fondo Nacional para la Vivienda; el Senado rechazó una exención tributaria propuesta por el ministro Quiroz. Los medios de derecha la presentan como una victoria legislativa del Gobierno, mientras que la Radio de la Universidad de Chile la enmarca como una propuesta en disputa dentro del debate público.",
+  "resumen": "El Congreso despachó a ley la reforma al mercado de capitales y acceso a la casa propia (MK4), que incluye un aporte estatal de 3% para el pie de la primera vivienda y crea el Fondo Nacional para la Vivienda.",
   "por": "ia"
  },
  "prob-2aaa9e309907": {
-  "nombre": "Renuncia de Muga a ENAP tras defender a Anglo",
+  "nombre": "Renuncia de Muga a presidencia de ENAP",
   "busqueda": "Cristián Muga",
-  "marco": "conflicto",
-  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga, presidente del directorio de ENAP, tras conocerse que participó en la defensa del CEO de Anglo American ante la Fiscalía, y la Contraloría abrió un procedimiento disciplinario en su contra. Los medios de derecha lo presentan como un caso de lealtad y de falta de respeto a la autoridad; los medios de izquierda, como un posible conflicto de interés.",
+  "marco": "responsabilidad",
+  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga como presidente del directorio de ENAP tras conocerse que integra la defensa del CEO de Anglo American ante la Fiscalía, y la Contraloría abrió un procedimiento disciplinario contra él.",
   "por": "ia"
  },
  "medi-fcab2a3f2b3e": {
   "nombre": "Contaminación del río Mapocho por Anglo American",
   "busqueda": "Mapocho",
-  "marco": "conflicto",
-  "resumen": "El río Mapocho sufrió contaminación atribuida a la operación de Los Bronces de Anglo American, con investigaciones, protestas, alertas sanitarias y acciones judiciales en curso. Los medios de derecha y las organizaciones ambientales enfatizan distintos actores y responsabilidades en el conflicto.",
+  "marco": "responsabilidad",
+  "resumen": "La contaminación del río Mapocho se atribuye a un derrame vinculado a la minera Los Bronces de Anglo American, con investigaciones de la Fiscalía y la PDI en curso.",
   "por": "ia"
  },
  "medi-ca1915fe614f": {
@@ -1148,10 +1148,10 @@
   "por": "ia"
  },
  "medi-7146f31b744c": {
-  "nombre": "Desastre ambiental en Los Bronces y el Mapocho",
-  "busqueda": "Los Bronces",
+  "nombre": "Crisis ambiental del Mapocho por Los Bronces",
+  "busqueda": "Mapocho",
   "marco": "responsabilidad",
-  "resumen": "La Fiscalía creó un equipo especializado en delitos ambientales que investigará el derrame de Los Bronces (Anglo American) que contaminó el río Mapocho, y se presentó una querella por estos hechos.",
+  "resumen": "La Fiscalía creó un equipo especializado en delitos ambientales que investigará el derrame de Los Bronces (Anglo American) en el río Mapocho, mientras se presenta una querella y se discuten las políticas ambientales del gobierno. Los medios de izquierda lo presentan como consecuencia de la desregulación y los \"chao guías ambientales\" de Kast; los medios de derecha y de la industria, como un asunto de cumplimiento de obligaciones ambientales por parte de la minería.",
   "por": "ia"
  },
  "medi-78199d83de2b": {
@@ -1183,17 +1183,17 @@
   "por": "ia"
  },
  "gobi-ade40d9d5ae6": {
-  "nombre": "Renuncia del presidente de ENAP por defensa de Anglo American",
-  "busqueda": "Muga ENAP",
+  "nombre": "Renuncia de Muga a presidencia de ENAP",
+  "busqueda": "Cristián Muga",
   "marco": "responsabilidad",
-  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga, presidente del directorio de ENAP, tras conocerse que integra la defensa del CEO de Anglo American; Muga renunció y continúa en esa defensa.",
+  "resumen": "El Presidente Kast pidió la renuncia de Cristián Muga, presidente del directorio de ENAP, tras conocerse que integraba la defensa del CEO de Anglo American, y el Gobierno dijo que no puede haber espacio para conflictos de interés.",
   "por": "ia"
  },
  "gobi-2fadfd4fa381": {
-  "nombre": "Solicitud de renuncia a ministra Toledo",
-  "busqueda": "Toledo Mapocho",
+  "nombre": "Renuncia de ministra Toledo por crisis ambiental",
+  "busqueda": "Toledo",
   "marco": "conflicto",
-  "resumen": "La Cámara de Diputados aprobó un proyecto de resolución que pide al presidente Kast la renuncia de la ministra de Medio Ambiente, Francisca Toledo, en medio de la crisis ambiental por derrames en Los Bronces y el río Mapocho; varios diputados oficialistas que votaron a favor afirmaron después que no leyeron el texto.",
+  "resumen": "La Cámara aprobó un proyecto de resolución que solicita al presidente Kast la renuncia de la ministra de Medio Ambiente, Francisca Toledo, en medio de la crisis por derrames en el río Mapocho y la emergencia de Los Bronces; varios diputados oficialistas que votaron a favor dijeron después que no lo advirtieron. Los medios de izquierda lo presentan como un voto oficialista con error; los de derecha, como una aprobación de la solicitud de renuncia por contaminación.",
   "por": "ia"
  },
  "gobi-426ead88b682": {
@@ -1225,31 +1225,31 @@
   "por": "ia"
  },
  "ener-757b77fcd27b": {
-  "nombre": "Contaminación del río Mapocho por Anglo American",
+  "nombre": "Derrame de solución industrial en el Mapocho",
   "busqueda": "Mapocho",
-  "marco": "conflicto",
-  "resumen": "Anglo American habría vertido 241 millones de litros de solución industrial al río Mapocho, y el SMA cuestiona la información entregada por la empresa; se alerta sobre posibles restricciones de agua y pérdidas para agricultores.",
+  "marco": "responsabilidad",
+  "resumen": "Anglo American habría vertido 241 millones de litros de solución industrial al río Mapocho, según reportes del SMA y medios, lo que genera alertas por posibles restricciones de agua y pérdidas para agricultores. Los medios de derecha lo presentan como un desastre causado por una minera privada, mientras que los medios de izquierda lo vinculan con el aporte de la empresa a la economía chilena y su limitada tributación.",
   "por": "ia"
  },
  "econ-64e05ff5f656": {
   "nombre": "Horarios del comercio en Navidad 2026",
   "busqueda": "horario supermercados",
   "marco": "humano",
-  "resumen": "Supermercados y malls cambian sus horarios de atención durante la Navidad de 2026, con cierres anticipados el 24 de diciembre y algunas tiendas abriendo o cerrando el 25.",
+  "resumen": "Supermercados y malls en Chile modificarán sus horarios de atención por la Navidad, con cierres anticipados el 24 de diciembre y funcionamiento especial el 25.",
   "por": "ia"
  },
  "prob-0c8176f00e66": {
   "nombre": "Imputación del CEO de Anglo American",
   "busqueda": "Anglo American",
   "marco": "responsabilidad",
-  "resumen": "El CEO global de Anglo American, Duncan Wanblad, declaró como imputado ante la Fiscalía Metropolitana Oriente por la contaminación del río Mapocho tras el desastre ambiental en Los Bronces.",
+  "resumen": "El CEO global de Anglo American, Duncan Wanblad, declaró como imputado ante la Fiscalía Metropolitana Oriente por la contaminación del río Mapocho tras el desastre ambiental de Los Bronces.",
   "por": "ia"
  },
  "gobi-7c8223649a06": {
   "nombre": "Reemplazo de Schalper en la Cámara",
   "busqueda": "Ruggero Cozzi",
   "marco": "conflicto",
-  "resumen": "Renovación Nacional designó al exconvencional Ruggero Cozzi como diputado en reemplazo de Diego Schalper, quien asumió como ministro del Trabajo; Cozzi ha sido cuestionado por su trabajo como abogado de Anglo American.",
+  "resumen": "Renovación Nacional designó al exconvencional Ruggero Cozzi como diputado en reemplazo de Diego Schalper, quien asumió como ministro del Trabajo; Cozzi asumió el escaño y respondió a cuestionamientos por su trabajo como abogado de la minera Anglo American. Los medios de derecha destacan su designación y bienvenida, mientras los medios de izquierda enfatizan sus vínculos con la minera y las críticas de legisladores socialistas.",
   "por": "ia"
  },
  "medi-e030f1ed2f61": {
@@ -1278,6 +1278,34 @@
   "busqueda": "Los Bronces",
   "marco": "seguridad",
   "resumen": "El Gobierno advierte que la emergencia por el derrame en Los Bronces no está contenida y que podrían producirse cortes de agua en Santiago, mientras endurece el tono con Anglo American. Medios de izquierda enfatizan la falta de inversión y las fallas de generadores como antecedentes de la crisis, mientras los medios generales se centran en la advertencia oficial.",
+  "por": "ia"
+ },
+ "medi-df520cfb6cb0": {
+  "nombre": "Clausura provisional de mina Los Bronces",
+  "busqueda": "Los Bronces",
+  "marco": "responsabilidad",
+  "resumen": "El Sernageomin ordenó la clausura provisional de la mina Los Bronces, de Anglo American, tras constatar el incumplimiento de exigencias de seguridad y medidas correctivas, en medio de derrames al río Mapocho. Los medios de finanzas y emprendimiento lo presentan como una decisión que mantiene paralizada la operación hasta que la empresa cumpla las exigencias; las organizaciones ambientales, como una exigencia de cierre definitivo.",
+  "por": "ia"
+ },
+ "medi-babcecf7c1d9": {
+  "nombre": "Pronóstico de lluvias y tormentas para Navidad",
+  "busqueda": "lluvia Navidad",
+  "marco": "seguridad",
+  "resumen": "La Dirección Meteorológica y medios chilenos anuncian lluvias y tormentas eléctricas en distintas regiones durante la Navidad, con alertas tempranas preventivas declaradas en varias zonas.",
+  "por": "ia"
+ },
+ "medi-2aed00c3ab14": {
+  "nombre": "Querella del CDE contra ejecutivos de Anglo American",
+  "busqueda": "Anglo American",
+  "marco": "responsabilidad",
+  "resumen": "El Consejo de Defensa del Estado presentó una querella criminal y demanda por daño ambiental contra ejecutivos y la empresa Anglo American por las descargas en el río Mapocho desde la faena Los Bronces, y pidió medidas cautelares para frenar nuevas descargas. Anglo American niega culpa o dolo.",
+  "por": "ia"
+ },
+ "medi-2942c4590e60": {
+  "nombre": "Manganeso en el río Maipo",
+  "busqueda": "Maipo manganeso",
+  "marco": "salud",
+  "resumen": "Estudios de la PUCV y la UPLA detectaron concentraciones de manganeso por sobre el límite para agua de riego en el río Maipo, mientras el Gobierno sostiene que los niveles están dentro de rangos históricos y de la norma.",
   "por": "ia"
  }
 }

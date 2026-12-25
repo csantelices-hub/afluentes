@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-25",
- "titulares": 978,
+ "titulares": 59,
  "fuentes_sin_datos": [
   {
    "fuente": "Fundación Terram",
@@ -35,18 +35,6 @@
   {
    "fuente": "Asociación de Industriales de Antofagasta",
    "nicho": "finanzas",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Corporación Humanas",
-   "nicho": "hogar",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Fenpruss",
-   "nicho": "salud",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -120,6 +108,7 @@
   "Emol Economía",
   "FayerWayer",
   "Fundación Terram",
+  "Paulina Núñez",
   "Redagrícola",
   "Salesianos Chile",
   "TNT Sports Chile",
@@ -131,12 +120,12 @@
   "caido": false
  },
  "instagram": {
-  "publicaciones": 4,
+  "publicaciones": 0,
   "cuentas_con_error": 0,
-  "consultas": 5,
-  "pendientes": 434,
+  "consultas": 0,
+  "pendientes": 439,
   "en_pausa": 3,
-  "parada": "Meta informa 95% del tope usado",
+  "parada": "Meta informa 96% del tope usado",
   "al_dia": 62
  }
 }
