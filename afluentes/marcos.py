@@ -243,7 +243,7 @@ def similitud_contenido(narrativas: list[dict]) -> np.ndarray:
     return cosine_similarity(X)
 
 
-def unir_repetidas(narrativas: list[dict], registro: list | None = None) -> list[dict]:
+def unir_repetidas(narrativas: list[dict], registro: list | None = None, distintas: int = 0) -> list[dict]:
     """Después de nombrarlas: une narrativas que son el mismo hecho y quedaron separadas.
 
     Las narrativas se buscan dentro de cada tema, y una misma noticia puede caer en dos temas (la renuncia de un
@@ -253,7 +253,9 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None) -> list
     3. las dudosas (similitud entre union_contenido.dudar y unir, o nombres muy parecidos): las decide la IA, par
        por par. Antes la IA revisaba la lista entera y su juicio cambiaba de una corrida a otra.
     Con similitud menor que union_contenido.dudar no se unen nunca. Si se pasa `registro`, se anota ahí cada unión
-    y cada par que la IA separó (para la revisión semanal)."""
+    y cada par que la IA separó (para la revisión semanal). Las primeras `distintas` ya se revisaron entre sí (al
+    llenar): no se juntan unas con otras, ni siquiera a través de una nueva parecida a dos de ellas (el 25-dic una
+    candidata de relleno pegó la querella contra Anglo con el Mapocho)."""
     registro = registro if registro is not None else []
 
     def anotar(i, j, por):
@@ -270,8 +272,15 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None) -> list
             i = padre[i]
         return i
 
+    def con_fija(r):
+        return any(raiz(k) == r for k in range(distintas))
+
     def unir(i, j):
-        padre[raiz(i)] = raiz(j)
+        ri, rj = raiz(i), raiz(j)
+        if ri == rj or (con_fija(ri) and con_fija(rj)):
+            return False
+        padre[ri] = rj
+        return True
 
     for campo in ("busqueda", "nombre"):
         visto = {}
@@ -292,10 +301,10 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None) -> list
             if raiz(i) == raiz(j):
                 continue
             if S[i, j] >= umbral_unir:
-                log.info("Narrativas unidas por contenido (%.2f): «%s» + «%s»", S[i, j], narrativas[i].get("nombre"),
-                         narrativas[j].get("nombre"))
-                anotar(i, j, "contenido")
-                unir(i, j)
+                if unir(i, j):
+                    log.info("Narrativas unidas por contenido (%.2f): «%s» + «%s»", S[i, j], narrativas[i].get("nombre"),
+                             narrativas[j].get("nombre"))
+                    anotar(i, j, "contenido")
             elif S[i, j] >= umbral_dudar or ((i, j) in por_nombre and S[i, j] >= umbral_dudar / 2):
                 dudosos.append((i, j))
     dudosos = [(i, j) for i, j in dudosos if raiz(i) != raiz(j)]
@@ -336,10 +345,10 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None) -> list
                 log.info("No se unen «%s» y «%s»: juntarlas uniría narrativas que la IA separó",
                          narrativas[i].get("nombre"), narrativas[j].get("nombre"))
                 continue
-            log.info("Narrativas unidas por la IA (%.2f): «%s» + «%s»", S[i, j], narrativas[i].get("nombre"),
-                     narrativas[j].get("nombre"))
-            anotar(i, j, "ia")
-            unir(i, j)
+            if unir(i, j):
+                log.info("Narrativas unidas por la IA (%.2f): «%s» + «%s»", S[i, j], narrativas[i].get("nombre"),
+                         narrativas[j].get("nombre"))
+                anotar(i, j, "ia")
     grupos = {}
     for i in range(n):
         grupos.setdefault(raiz(i), []).append(narrativas[i])

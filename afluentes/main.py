@@ -56,6 +56,13 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
         revisadas = {id(n) for n in candidatas}
         pool = [n for n in todas if id(n) not in revisadas] + narrativas.reagrupar(sobrantes, previos)
         pool.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
+        # Solo historias distintas de las que ya quedaron: una parecida (similitud ≥ union_contenido.dudar) terminaría
+        # unida a una de ellas y no llena nada (el 25-dic, 5 de 7 candidatas de relleno eran otra vez el Mapocho).
+        pool = pool[:60]
+        if top and pool:
+            S = marcos.similitud_contenido(top + pool)[len(top):, :len(top)]
+            dudar = (cfg.get("union_contenido") or {}).get("dudar", 0.15)
+            pool = [n for n, fila in zip(pool, S) if fila.max() < dudar]
         # Los cupos por tema cuentan lo que quedó (el Mapocho en 6 grupos ya unidos ocupa uno, así entra El Niño),
         # salvo en los temas con cupo chico (otros, deporte…), donde cuenta todo lo revisado para no gastar en mezclas.
         topes = cfg.get("narrativas_tope_tema") or {}
@@ -74,7 +81,7 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
                 elif isinstance(v, int):
                     uso[k] = uso.get(k, 0) + v
             candidatas = candidatas + extra
-            top = marcos.unir_repetidas(top + [n for n in extra if not n.get("descartar")], uniones)
+            top = marcos.unir_repetidas(top + [n for n in extra if not n.get("descartar")], uniones, distintas=len(top))
             log.info("Faltaban %s narrativas: se revisaron %s candidatas más; quedan %s", falta, len(extra), len(top))
     registro_ia = {"fecha": fecha.isoformat(), "candidatas": len(candidatas), "detalle": uso.pop("detalle", []),
                    "uniones": uniones}

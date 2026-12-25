@@ -194,3 +194,16 @@ def test_reagrupar_rescata_noticias_chicas():
     ns = narrativas.reagrupar(aves + otros + aves[:2], [])
     assert any(len({x["fuente"] for x in n["articulos"]}) >= 3 and "aves" in n["central"].lower() for n in ns)
     assert all(n["id"].startswith("medi-") and n["tema"] == "medio_ambiente" for n in ns)
+
+
+def test_al_llenar_no_se_juntan_las_que_ya_estaban(monkeypatch):
+    import numpy as np
+    from afluentes import marcos
+    ns = [{"nombre": "Mapocho"}, {"nombre": "Querella contra Anglo"}, {"nombre": "Derrames de Los Bronces"}]
+    S = np.array([[1, 0.10, 0.26], [0.10, 1, 0.35], [0.26, 0.35, 1]])
+    monkeypatch.setattr(marcos, "similitud_contenido", lambda x: S)
+    monkeypatch.setattr(marcos, "_juntar", lambda g: {"nombre": " + ".join(x["nombre"] for x in g)})
+    monkeypatch.setattr(marcos, "_cliente", lambda: None)
+    salida = marcos.unir_repetidas(ns, distintas=2)
+    assert len(salida) == 2  # la nueva se une a una sola; Mapocho y la querella siguen separadas
+    assert sum("Mapocho" in x["nombre"] for x in salida) == 1 and sum("Querella" in x["nombre"] for x in salida) == 1
