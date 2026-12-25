@@ -8,12 +8,14 @@ def _it(titulo, enlace, fuente="Medio", canal="google", **kw):
 
 def test_no_repite_titular_con_otro_enlace(tmp_path, monkeypatch):
     monkeypatch.setattr(rm, "DATOS", tmp_path)
+    monkeypatch.setattr(rm, "hoy", lambda: __import__("datetime").date(2026, 12, 16))  # fechas fijas: no envejecen
     t = "Gobierno anuncia nuevo plan de vivienda para familias de regiones"
     assert rm.guardar([_it(t, "https://a/1"), _it(t, "https://a/2"), _it(t, "https://a/3", fuente="Otro")]) == 2
 
 
 def test_actualiza_interacciones(tmp_path, monkeypatch):
     monkeypatch.setattr(rm, "DATOS", tmp_path)
+    monkeypatch.setattr(rm, "hoy", lambda: __import__("datetime").date(2026, 12, 16))  # fechas fijas: no envejecen
     t = "Video con muchas vistas sobre la sequía en el norte de Chile"
     rm.guardar([_it(t, "https://y/1", canal="youtube", vistas=10)])
     assert rm.guardar([_it(t, "https://y/1", canal="youtube", vistas=500)]) == 0
