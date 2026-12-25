@@ -876,9 +876,9 @@
  },
  "econ-cf98929c6c46": {
   "nombre": "Bono por hijo de hasta $100 mil",
-  "busqueda": "bono hijo",
+  "busqueda": "bono niñez",
   "marco": "economia",
-  "resumen": "El Gobierno de Kast impulsa un bono por hijo de hasta $50 mil o $100 mil para familias vulnerables o con padres cesantes, que el Congreso aprobó y que incluye requisitos de tramo del RSH, edad tope y montos que pueden duplicarse en caso de cesantía.",
+  "resumen": "El Gobierno de Kast impulsa un bono de hasta $100 mil por hijo, de $50 mil base y duplicable en caso de cesantía, cuyo proyecto fue aprobado por el Congreso.",
   "por": "ia"
  },
  "gobi-2675fc5ca81f": {
@@ -920,7 +920,7 @@
   "nombre": "Debate sobre revisar la Ley de 40 Horas",
   "busqueda": "40 horas",
   "marco": "conflicto",
-  "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas y no descartó cambios en su implementación, mientras aclaró que se mantendrá el cronograma vigente. Diversas autoridades y organizaciones respondieron defendiendo la ley.",
+  "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas y no descartó cambios, y luego aclaró que se mantendrá el cronograma establecido por la ley.",
   "por": "ia"
  },
  "trab-db3d40661d72": {
@@ -1120,24 +1120,24 @@
   "por": "ia"
  },
  "econ-1b294e8f839d": {
-  "nombre": "Reforma al mercado de capitales (MK4) despachada a ley",
+  "nombre": "Reforma al mercado de capitales (MK4) despachada",
   "busqueda": "MK4",
-  "marco": "economia",
-  "resumen": "El Congreso despachó a ley la reforma al mercado de capitales y financiamiento de la casa propia (MK4), que incluye un aporte estatal del 3% para el pie de una primera vivienda. El Senado rechazó una exención tributaria propuesta por el ministro Quiroz que costaría más de US$170 millones al año al fisco.",
+  "marco": "responsabilidad",
+  "resumen": "El Congreso despachó a ley la reforma al mercado de capitales y financiamiento de la casa propia (MK4), que incluye un aporte estatal del 3% para el pie de una primera vivienda y el Fondo Nacional para la Vivienda; el Senado rechazó una exención tributaria propuesta por el ministro Quiroz. Los medios de derecha la presentan como una victoria legislativa del Gobierno, mientras que la Radio de la Universidad de Chile la enmarca como una propuesta en disputa dentro del debate público.",
   "por": "ia"
  },
  "prob-2aaa9e309907": {
-  "nombre": "Renuncia de Muga tras defender a Anglo American",
+  "nombre": "Renuncia de Muga a ENAP tras defender a Anglo",
   "busqueda": "Cristián Muga",
-  "marco": "responsabilidad",
-  "resumen": "El presidente José Antonio Kast pidió la renuncia de Cristián Muga como presidente del directorio de ENAP tras conocerse que integraba la defensa del CEO de Anglo American ante la Fiscalía, y la Contraloría abrió un procedimiento disciplinario en su contra. Los medios de derecha lo presentan como una falta de criterio que exigía salida inmediata; los de izquierda, como un caso de lealtad política y conflicto de interés bajo escrutinio.",
+  "marco": "conflicto",
+  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga, presidente del directorio de ENAP, tras conocerse que participó en la defensa del CEO de Anglo American ante la Fiscalía, y la Contraloría abrió un procedimiento disciplinario en su contra. Los medios de derecha lo presentan como un caso de lealtad y de falta de respeto a la autoridad; los medios de izquierda, como un posible conflicto de interés.",
   "por": "ia"
  },
  "medi-fcab2a3f2b3e": {
   "nombre": "Contaminación del río Mapocho por Anglo American",
   "busqueda": "Mapocho",
-  "marco": "responsabilidad",
-  "resumen": "Un derrame de la minera Anglo American (operación Los Bronces) contaminó el río Mapocho, lo que derivó en investigaciones, querellas y una alerta sanitaria en la Región Metropolitana.",
+  "marco": "conflicto",
+  "resumen": "El río Mapocho sufrió contaminación atribuida a la operación de Los Bronces de Anglo American, con investigaciones, protestas, alertas sanitarias y acciones judiciales en curso. Los medios de derecha y las organizaciones ambientales enfatizan distintos actores y responsabilidades en el conflicto.",
   "por": "ia"
  },
  "medi-ca1915fe614f": {
@@ -1148,10 +1148,10 @@
   "por": "ia"
  },
  "medi-7146f31b744c": {
-  "nombre": "Desastre ambiental en el Mapocho y Los Bronces",
+  "nombre": "Desastre ambiental en Los Bronces y el Mapocho",
   "busqueda": "Los Bronces",
   "marco": "responsabilidad",
-  "resumen": "La Fiscalía creó un equipo especializado contra delitos ambientales que investigará el derrame de Los Bronces en el río Mapocho, con Lorena Parra designada para dirigir la investigación.",
+  "resumen": "La Fiscalía creó un equipo especializado en delitos ambientales que investigará el derrame de Los Bronces (Anglo American) que contaminó el río Mapocho, y se presentó una querella por estos hechos.",
   "por": "ia"
  },
  "medi-78199d83de2b": {
@@ -1184,9 +1184,9 @@
  },
  "gobi-ade40d9d5ae6": {
   "nombre": "Renuncia del presidente de ENAP por defensa de Anglo American",
-  "busqueda": "Cristián Muga",
+  "busqueda": "Muga ENAP",
   "marco": "responsabilidad",
-  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga, presidente del directorio de ENAP, tras conocerse que integra la defensa del CEO de Anglo American por la crisis del río Mapocho, y Muga dejó el cargo.",
+  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga, presidente del directorio de ENAP, tras conocerse que integra la defensa del CEO de Anglo American; Muga renunció y continúa en esa defensa.",
   "por": "ia"
  },
  "gobi-2fadfd4fa381": {
@@ -1208,6 +1208,76 @@
   "busqueda": "Codelco Andina",
   "marco": "conflicto",
   "resumen": "Codelco Andina enfrenta cuestionamientos por nuevos escurrimientos de aguas industriales y relaves al río Blanco y al río Coya, y por la demora en informar a las autoridades; la empresa ha negado algunos de los incidentes y reconocido otros.",
+  "por": "ia"
+ },
+ "medi-5bd1b136923d": {
+  "nombre": "Querella contra Anglo American por contaminación",
+  "busqueda": "Anglo American",
+  "marco": "responsabilidad",
+  "resumen": "El Gobierno anuncia una querella contra Anglo American, invocando la Ley de Seguridad del Estado, por los derrames y la contaminación del río Mapocho originados en la mina Los Bronces.",
+  "por": "ia"
+ },
+ "medi-16192f58b52e": {
+  "nombre": "Paralización de Los Bronces tras contaminación del Mapocho",
+  "busqueda": "Mapocho",
+  "marco": "conflicto",
+  "resumen": "Tras el derrame de metales al río Mapocho, la paralización de las faenas de Los Bronces de Anglo American se mantiene mientras 41 alcaldes de la Región Metropolitana piden extenderla y revisar sus permisos ambientales, y la SMA y el gobierno buscan prolongarla hasta resolver la emergencia.",
+  "por": "ia"
+ },
+ "ener-757b77fcd27b": {
+  "nombre": "Contaminación del río Mapocho por Anglo American",
+  "busqueda": "Mapocho",
+  "marco": "conflicto",
+  "resumen": "Anglo American habría vertido 241 millones de litros de solución industrial al río Mapocho, y el SMA cuestiona la información entregada por la empresa; se alerta sobre posibles restricciones de agua y pérdidas para agricultores.",
+  "por": "ia"
+ },
+ "econ-64e05ff5f656": {
+  "nombre": "Horarios del comercio en Navidad 2026",
+  "busqueda": "horario supermercados",
+  "marco": "humano",
+  "resumen": "Supermercados y malls cambian sus horarios de atención durante la Navidad de 2026, con cierres anticipados el 24 de diciembre y algunas tiendas abriendo o cerrando el 25.",
+  "por": "ia"
+ },
+ "prob-0c8176f00e66": {
+  "nombre": "Imputación del CEO de Anglo American",
+  "busqueda": "Anglo American",
+  "marco": "responsabilidad",
+  "resumen": "El CEO global de Anglo American, Duncan Wanblad, declaró como imputado ante la Fiscalía Metropolitana Oriente por la contaminación del río Mapocho tras el desastre ambiental en Los Bronces.",
+  "por": "ia"
+ },
+ "gobi-7c8223649a06": {
+  "nombre": "Reemplazo de Schalper en la Cámara",
+  "busqueda": "Ruggero Cozzi",
+  "marco": "conflicto",
+  "resumen": "Renovación Nacional designó al exconvencional Ruggero Cozzi como diputado en reemplazo de Diego Schalper, quien asumió como ministro del Trabajo; Cozzi ha sido cuestionado por su trabajo como abogado de Anglo American.",
+  "por": "ia"
+ },
+ "medi-e030f1ed2f61": {
+  "nombre": "Crisis ambiental en el río Mapocho por Los Bronces",
+  "busqueda": "Mapocho",
+  "marco": "seguridad",
+  "resumen": "Derrames desde la faena minera Los Bronces de Anglo American han contaminado el río Mapocho, generando una emergencia ambiental que sigue sin solución definitiva.",
+  "por": "ia"
+ },
+ "medi-ca80ac8156c0": {
+  "nombre": "Crisis ambiental por derrames de Los Bronces",
+  "busqueda": "Los Bronces",
+  "marco": "responsabilidad",
+  "resumen": "El CEO global de Anglo American, Duncan Wanblad, llegó a Chile en medio de la crisis ambiental por derrames de la mina Los Bronces que afectaron al río Mapocho, y fue citado por la Fiscalía a declarar.",
+  "por": "ia"
+ },
+ "medi-707ec64f652d": {
+  "nombre": "Contaminación del río Mapocho por derrame minero",
+  "busqueda": "Mapocho",
+  "marco": "responsabilidad",
+  "resumen": "Un derrame de metales pesados desde Los Bronces (Anglo American) contaminó el río Mapocho, generando alertas por riesgos para el ecosistema, la agricultura y la salud, y dudas sobre la respuesta del Gobierno y la responsabilidad de la empresa.",
+  "por": "ia"
+ },
+ "ener-c705c7d5eb10": {
+  "nombre": "Emergencia por derrame en Los Bronces",
+  "busqueda": "Los Bronces",
+  "marco": "seguridad",
+  "resumen": "El Gobierno advierte que la emergencia por el derrame en Los Bronces no está contenida y que podrían producirse cortes de agua en Santiago, mientras endurece el tono con Anglo American. Medios de izquierda enfatizan la falta de inversión y las fallas de generadores como antecedentes de la crisis, mientras los medios generales se centran en la advertencia oficial.",
   "por": "ia"
  }
 }

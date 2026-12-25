@@ -411,7 +411,8 @@
   "buscado": "2026-12-13"
  },
  "jjcc.cl": {
-  "buscado": "2026-12-11"
+  "feed": "https://jjcc.cl/feed/",
+  "buscado": "2026-12-25"
  },
  "ukamau.cl": {
   "feed": "https://ukamau.cl/feed/",
@@ -838,14 +839,20 @@
  "soychile.cl/concepcion": {},
  "soychile.cl/temuco": {},
  "laprensaaustral.cl": {},
- "soychile.cl/arica": {},
+ "soychile.cl/arica": {
+  "sitemap": "https://soychile.cl/sitemap.xml",
+  "buscado": "2026-12-25"
+ },
  "elmorrocotudo.cl": {},
  "soychile.cl/iquique": {},
  "edicioncero.cl": {},
  "soychile.cl/calama": {},
  "soychile.cl/antofagasta": {},
  "chanarcillo.cl": {},
- "soychile.cl/copiapo": {},
+ "soychile.cl/copiapo": {
+  "sitemap": "https://soychile.cl/sitemap.xml",
+  "buscado": "2026-12-25"
+ },
  "diarioeldia.cl": {},
  "elovallino.cl": {},
  "g5noticias.cl": {},
@@ -877,7 +884,10 @@
   "feed": "https://www.aitue.cl/feed/",
   "buscado": "2026-12-23"
  },
- "fayerwayer.com": {},
+ "fayerwayer.com": {
+  "feed": "https://www.fayerwayer.com/feed/",
+  "buscado": "2026-12-25"
+ },
  "iglesia.cl": {},
  "caritaschile.org": {},
  "ellibero.cl": {},

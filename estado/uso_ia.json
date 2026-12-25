@@ -585,6 +585,35 @@
    "entrada": 353412,
    "salida": 56913,
    "llamadas": 87
+  },
+  {
+   "fecha": "2026-12-25",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 18,
+     "entrada": 67464,
+     "salida": 14564,
+     "cache": 29988
+    },
+    "narrativas": {
+     "llamadas": 27,
+     "entrada": 105500,
+     "salida": 7205
+    },
+    "fusion": {
+     "llamadas": 2,
+     "entrada": 2236,
+     "salida": 9
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 9547,
+     "salida": 1230
+    }
+   },
+   "entrada": 184747,
+   "salida": 23008,
+   "llamadas": 48
   }
  ]
 }

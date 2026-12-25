@@ -1,13 +1,15 @@
 {
  "puntos": [
-  "Deporte y espectáculos fue el tema con más peso: 25,6 % de lo publicado.",
-  "Anglo American fue el actor más nombrado (2521 publicaciones)."
+  "Anglo American concentra la conversación de la semana, sobre todo por la contaminación del río Mapocho atribuida a Los Bronces.",
+  "El tema de medio ambiente y clima tiene 17,6 % del total publicado, con 75,1 % de lo del ambientalismo dedicado a él.",
+  "Las narrativas más extendidas son la contaminación del Mapocho, la renuncia en ENAP y el bono por hijo, cada una en varios nichos.",
+  "Los datos de esta semana no permiten comparaciones con la anterior, por lo que solo se describe lo publicado."
  ],
  "temas": [
   {
    "id": "deporte_espectaculos",
    "tema": "Deporte y espectáculos",
-   "peso": 25.6,
+   "peso": 25.3,
    "cambio": null,
    "inclinacion": null,
    "lado": "",
@@ -16,7 +18,7 @@
   {
    "id": "medio_ambiente",
    "tema": "Medio ambiente y clima",
-   "peso": 17.8,
+   "peso": 17.6,
    "cambio": null,
    "inclinacion": null,
    "lado": "",
@@ -34,54 +36,57 @@
   {
    "id": "gobierno_politica",
    "tema": "Gobierno y política",
-   "peso": 5.0,
+   "peso": 4.8,
    "cambio": null,
    "inclinacion": null,
    "lado": "",
    "actor": "José Antonio Kast"
   },
   {
-   "id": "seguridad",
-   "tema": "Seguridad y delincuencia",
-   "peso": 4.4,
+   "id": "religion",
+   "tema": "Religión y fe",
+   "peso": 4.5,
    "cambio": null,
    "inclinacion": null,
    "lado": "",
-   "actor": "Carabineros"
+   "actor": "Papa León XIV"
   }
  ],
  "analisis": [
   {
    "titulo": "Los temas de la semana",
-   "texto": "Los cinco temas con más peso: Deporte y espectáculos (25,6 %); Medio ambiente y clima (17,8 %); Economía y costo de vida (7,5 %); Gobierno y política (5,0 %); Seguridad y delincuencia (4,4 %)."
+   "texto": "El tema con mayor peso es «Deporte y espectáculos», con 25,3 % de todo lo publicado, aunque sus titulares son diversos y no tienen un hilo común claro. Le siguen «Medio ambiente y clima» (17,6 %), «Economía y costo de vida» (7,5 %) y «Gobierno y política» (4,8 %). Religión, seguridad, energía y minería, y salud aparecen en proporciones menores, entre 3 % y 5 % cada una."
   },
   {
    "titulo": "Quién los empuja",
-   "texto": "Los más nombrados en todos los nichos: Anglo American (2521), Gobierno / La Moneda (805), José Antonio Kast (541), Cámara de Diputados (250), Municipalidades (232). Por tema: en deporte y espectáculos, Municipalidades; en medio ambiente y clima, Anglo American; en economía y costo de vida, Gobierno / La Moneda."
+   "texto": "Anglo American es el actor más nombrado de la semana, con 2.591 menciones, seguido por el Gobierno / La Moneda (855) y José Antonio Kast (565). En derecha e izquierda digital aparecen también la Cámara de Diputados, el Senado y Carabineros. En ambientalismo, Anglo American, el Gobierno y la Superintendencia del Medio Ambiente son los actores más citados en medio ambiente."
   },
   {
    "titulo": "Cómo lo cuenta cada lado",
-   "texto": "Medio ambiente y clima: 16,8 % de lo que publicó la derecha digital y 37,9 % de la izquierda (más nombrado: derecha, Anglo American; izquierda, Anglo American). Ejemplos: «#Nacional | La alcaldesa de Las Condes, Catalina San Martín, visitó el Club de Golf Los Leones, tras conocerse la muerte de aves y peces en una laguna del recinto que se abastecía de un canal proveniente del río Mapocho.» (Radio Agricultura) / «Autopsia y despedida al río Mapocho. Por Pedro J. Salinas Quintana» (Le Monde Diplomatique Chile). Economía y costo de vida: 9,1 % de lo que publicó la derecha digital y 6,6 % de la izquierda (más nombrado: derecha, Gobierno / La Moneda; izquierda, Gobierno / La Moneda). Ejemplos: «Muy temprano, esta mañana del 24 de diciembre, nos reunimos con el Presidente José Antonio Kast y ocho ministros para revisar el Plan Económico del GobiernodeChile.» (Guillermo Ramírez) / «Quedan pocos días para postular al Subsidio Eléctrico: cómo acceder al descuento en tu cuenta de luz» (El Desconcierto). Gobierno y política: 23,2 % de lo que publicó la derecha digital y 11,6 % de la izquierda (más nombrado: derecha, José Antonio Kast; izquierda, José Antonio Kast). Ejemplos: «#Politica | El senador del Partido Socialista (PS), Juan Luis Castro, presentó un proyecto de ley que busca establecer inhabilidades para quienes desempeñan funciones en representación del Estado, tras la salida de Crist» (Radio Agricultura) / «Chile: Fallece el revolucionario e intelectual Gonzalo Toro Fernández, exmilitante del MIR» (El Ciudadano)."
+   "texto": "En la muestra de titulares, la derecha digital presenta el Mapocho como un asunto del Gobierno, con anuncios de apoyo económico a agricultores y ferianteros, y la izquierda digital pone el foco en la responsabilidad de Anglo American y en el valor del río, con ejemplos como «Autopsia y despedida al río Mapocho». Son muestras pequeñas, así que conviene leerlo como una orientación y no como una medición definitiva."
   },
   {
    "titulo": "El ángulo ambiental",
-   "texto": "Medio ambiente y clima pesa 75,3 % en el ambientalismo y 17,8 % en el total; fuera del ambientalismo, donde más pesa es Izquierda digital (37,9 %), Mascotas y animales (27,5 %), Medios generales (26,5 %); actor más nombrado: Anglo American. Energía y minería pesa 6,0 % en el ambientalismo y 3,7 % en el total; fuera del ambientalismo, donde más pesa es Finanzas y emprendimiento (14,4 %), Jóvenes y cultura urbana (7,5 %), Derecha digital (5,4 %); actor más nombrado: Anglo American. Narrativas grandes afuera que el ambientalismo no tocó: Renuncia del presidente de ENAP por defensa de Anglo American; Bono por hijo de hasta $100 mil."
+   "texto": "El ambientalismo dedica 75,1 % de lo que publica a medio ambiente y clima, y en sus titulares aparecen el caso del Mapocho, con la advertencia de que «esto va a volver a ocurrir», y la discusión sobre límites a la minería. La izquierda digital dedica 37,6 % de su publicación al mismo tema y la derecha digital 15,6 %. Las narrativas ambientales se concentran en la contaminación del Mapocho y en las concesiones mineras en el Biobío."
+  },
+  {
+   "titulo": "Qué mirar la próxima semana",
+   "texto": "Conviene seguir cómo evoluciona la narrativa sobre la contaminación del Mapocho y las acciones judiciales en curso, así como el debate sobre la renuncia en ENAP y el proyecto del bono por hijo. También será útil revisar si Anglo American mantiene su presencia en la conversación, una vez que la comparación con semanas anteriores vuelva a estar disponible."
   },
   {
    "titulo": "Con cautela",
-   "texto": "14 de 576 fuentes que suelen traer datos no trajeron nada en algún canal en la última recolección, o su lectura falló (detalle en «Estado de las fuentes»). Las que publican poco y no aparecieron ese día no cuentan: es lo normal para ellas. Medios donde llega menos del 60 % de lo que publican (prueba semanal contra su propio feed): G5noticias (58 %), PrensaFútbol (20 %), El Ciudadano (50 %), Diario Concepción (30 %). 7 fuentes trajeron mucho menos que su promedio (bajaron más de 70 %): Asociación de Industriales de Antofagasta, Chocale, Emol Economía, FayerWayer, Radio Carolina…. Puede que algo se haya roto en su lectura. No se compara con la semana anterior (la comparación con la semana anterior está en revisión hasta el 2026-12-29): las alzas y bajas que se mostrarían reflejarían cambios en la recolección, no en lo publicado."
+   "texto": "Esta semana no se compara con la anterior porque cambió la recolección, así que no hay tendencias. Además, 18 de 576 fuentes no aportaron datos o fallaron en su lectura, lo que puede subestimar resultados regionales. Algunos medios llegan a menos del 60 % de lo que publican y doce fuentes bajaron más de 70 % frente a su promedio. Los titulares citados son muestras y no representan el total de lo publicado."
   }
  ],
- "por": "plantilla",
- "motivo": "cifras sin respaldo o mal atribuidas en la versión de la IA",
+ "por": "ia",
  "semana": "2026-S52",
  "fecha": "2026-12-25",
  "titulares": [
   {
-   "titulo": "#Nacional | La alcaldesa de Las Condes, Catalina San Martín, visitó el Club de Golf Los Leones, tras conocerse la muerte de aves y peces en una laguna del recinto que se abastecía de un canal proveniente del río Mapocho.",
-   "enlace": "https://www.instagram.com/p/DhUMPB5G_1S/",
+   "titulo": "#Nacional | El Gobierno entregó este viernes 25 de diciembre un nuevo balance sobre la contaminación del Mapocho, tras los derrames provenientes de la faena minera Los Bronces de Anglo American. Durante un punto de prens",
+   "enlace": "https://www.instagram.com/p/DhYUjBqDpbH/",
    "fuente": "Radio Agricultura",
-   "fecha": "2026-12-24",
+   "fecha": "2026-12-25",
    "lado": "derecha",
    "tema": "Medio ambiente y clima"
   },
@@ -94,18 +99,18 @@
    "tema": "Medio ambiente y clima"
   },
   {
-   "titulo": "Muy temprano, esta mañana del 24 de diciembre, nos reunimos con el Presidente José Antonio Kast y ocho ministros para revisar el Plan Económico del GobiernodeChile.",
-   "enlace": "https://www.instagram.com/p/DhVb0R8kXmE/",
-   "fuente": "Guillermo Ramírez",
-   "fecha": "2026-12-24",
+   "titulo": "Matías Acevedo, exDipres: \"La dupla Quiroz-Schalper puede sacar a Chile de la emergencia laboral\" | #LibreMercado",
+   "enlace": "https://www.instagram.com/reel/DhYQYPuPq-1/",
+   "fuente": "El Líbero",
+   "fecha": "2026-12-25",
    "lado": "derecha",
    "tema": "Economía y costo de vida"
   },
   {
-   "titulo": "Quedan pocos días para postular al Subsidio Eléctrico: cómo acceder al descuento en tu cuenta de luz",
-   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaDZHT2xmOUtFQXdQVk1JZTl1Zmg3Z2xMZ1JtVkxQaDE1RlgtdlJKQUdTdm5Ybm83S1pOVjZLTExZTTJVMExTdEFiMEt1dTB0Z3hhNXFLTmJJT2J3SGdOelBfV01DWWR2VFV0Z2lDUVBXOXhFOE9nSUVwWVNaOG02eDFJVml1UDlaR1dWT2d2Y3NWN2lPUm1BRUVULTlaQmNyYUkxT2ZIWEcyMjJQRGVWSjlHYlhvU0NXUngwdTBpVTZWaU1pWUgzOWcxSkQ1NEU?oc=5",
-   "fuente": "El Desconcierto",
-   "fecha": "2026-12-24",
+   "titulo": "2026 en el bolsillo, 2027 en la sala. Por Gustavo Herrera Urízar",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcEw3Qy1iQ3ZCU2ZoLXBNbHBQbzlEdm4tWVd6UVlvUVZrS2E1Q0l3U3U2Vk9tTS1HQ2tpRk56bFhTX3JFeGFlN0VzOXlHVkxCbjhiNTAtSWE4YzFQcTRrdmtCTDlJQTl6OFdJRzBiQUtpZFlEblVwbHZCaXBwMEplRThzX1ZVNFA2LWJESFd1RUNwQS04bUpkLS0tNjZUZy1Mb2VBWg?oc=5",
+   "fuente": "Le Monde Diplomatique Chile",
+   "fecha": "2026-12-25",
    "lado": "izquierda",
    "tema": "Economía y costo de vida"
   }
