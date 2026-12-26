@@ -1,9 +1,15 @@
 {
- "fecha": "2026-12-25",
- "titulares": 59,
+ "fecha": "2026-12-26",
+ "titulares": 783,
  "fuentes_sin_datos": [
   {
    "fuente": "Fundación Terram",
+   "nicho": "ambientalismo",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Costa Humboldt",
    "nicho": "ambientalismo",
    "canal": "web",
    "motivo": "sin titulares"
@@ -27,19 +33,37 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "El Mostrador Mercados",
+   "fuente": "Cámara Nacional de Comercio",
    "nicho": "finanzas",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Asociación de Industriales de Antofagasta",
+   "fuente": "Mujeres Empresarias",
    "nicho": "finanzas",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Sociedad Chilena de Pediatría",
+   "fuente": "Cámara de Comercio de Santiago",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Conadecus (consumidores)",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Odecu (consumidores)",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Colegio Médico",
    "nicho": "salud",
    "canal": "web",
    "motivo": "sin titulares"
@@ -51,14 +75,14 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "ONG Te Protejo",
-   "nicho": "mascotas",
+   "fuente": "Juventudes Comunistas",
+   "nicho": "jovenes",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Juventudes Comunistas",
-   "nicho": "jovenes",
+   "fuente": "Redagrícola",
+   "nicho": "regiones",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -75,7 +99,19 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "TrendTIC",
+   "fuente": "Diario El Ovallino",
+   "nicho": "regiones",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Asociación de Municipalidades de Chile (AMUCH)",
+   "nicho": "regiones",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "FayerWayer",
    "nicho": "tecnologia",
    "canal": "web",
    "motivo": "sin titulares"
@@ -87,8 +123,32 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Jesuitas Chile",
+   "nicho": "fe",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Diócesis de San Felipe",
    "nicho": "fe",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Libertad y Desarrollo",
+   "nicho": "derecha",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "IdeaPaís",
+   "nicho": "derecha",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Pivotes",
+   "nicho": "derecha",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -97,35 +157,53 @@
    "nicho": "izquierda",
    "canal": "web",
    "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Londres 38",
+   "nicho": "izquierda",
+   "canal": "web",
+   "motivo": "sin titulares"
   }
  ],
  "caidas_bruscas": [
   "Asociación de Industriales de Antofagasta",
-  "Chocale",
+  "CEP Centro de Estudios Públicos",
   "Colegio Médico",
-  "Crónica Chillán",
+  "Con Peras y Finanzas",
+  "Corproa Atacama",
   "Diario El Ovallino",
+  "ESPN Chile",
+  "El Divisadero",
+  "El Dínamo",
   "Emol Economía",
   "FayerWayer",
   "Fundación Terram",
-  "Paulina Núñez",
+  "Glamorama",
+  "La Izquierda Diario Chile",
+  "Libertad y Desarrollo",
+  "Partido de la Gente",
+  "Picado TV Chile",
+  "Radio Ñuble",
+  "Rankia Chile",
   "Redagrícola",
-  "Salesianos Chile",
+  "Revista Electricidad",
+  "Revista Nueva Minería y Energía",
   "TNT Sports Chile",
-  "TVenserio"
+  "TVenserio",
+  "Turno"
  ],
  "google": {
-  "consultadas": 313,
+  "consultadas": 315,
   "fallidas": 0,
   "caido": false
  },
  "instagram": {
-  "publicaciones": 34,
+  "publicaciones": 5,
   "cuentas_con_error": 0,
-  "consultas": 80,
-  "pendientes": 364,
+  "consultas": 21,
+  "pendientes": 423,
   "en_pausa": 2,
-  "parada": "presupuesto de 80 consultas",
+  "parada": "Meta informa 85% del tope usado",
   "al_dia": 58
  }
 }

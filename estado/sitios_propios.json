@@ -218,7 +218,7 @@
   "buscado": "2026-12-11"
  },
  "fundacionjoseignacio.org": {
-  "buscado": "2026-12-12"
+  "buscado": "2026-12-26"
  },
  "gobierno.udd.cl/cips": {
   "feed": "https://gobierno.udd.cl/cips/feed/",
@@ -241,7 +241,7 @@
   "buscado": "2026-12-12"
  },
  "corfapes.cl": {
-  "buscado": "2026-12-12"
+  "buscado": "2026-12-26"
  },
  "fundaciondyda.com": {
   "sitemap": "https://fundaciondyda.com/sitemap_index.xml",
@@ -255,13 +255,14 @@
   "buscado": "2026-12-12"
  },
  "losbunkers.cl": {
-  "buscado": "2026-12-12"
+  "buscado": "2026-12-26"
  },
  "solidaridaduc.cl": {
-  "buscado": "2026-12-12"
+  "buscado": "2026-12-26"
  },
  "polimawestcoast.com": {
-  "buscado": "2026-12-12"
+  "sitemap": "https://polimawestcoast.com/sitemap.xml",
+  "buscado": "2026-12-26"
  },
  "fedefruta.cl": {
   "feed": "https://fedefruta.cl/feed/",
@@ -272,7 +273,7 @@
   "buscado": "2026-12-12"
  },
  "socabio.cl": {
-  "buscado": "2026-12-12"
+  "buscado": "2026-12-26"
  },
  "amuch.cl": {
   "sitemap": "https://amuch.cl/post-sitemap.xml",
@@ -306,21 +307,21 @@
   "buscado": "2026-12-12"
  },
  "generadoras.cl": {
-  "buscado": "2026-12-12"
+  "buscado": "2026-12-26"
  },
  "acera.cl": {
   "sitemap": "https://www.acera.cl/post-sitemap.xml",
   "buscado": "2026-12-12"
  },
  "imp.cl": {
-  "buscado": "2026-12-12"
+  "buscado": "2026-12-26"
  },
  "obispadodevalparaiso.cl": {
   "sitemap": "https://obispadodevalparaiso.cl/post-sitemap.xml",
   "buscado": "2026-12-12"
  },
  "obispadodetemuco.cl": {
-  "buscado": "2026-12-12"
+  "buscado": "2026-12-26"
  },
  "iglesiadeiquique.cl": {
   "sitemap": "https://www.iglesiadeiquique.cl/news-sitemap.xml",
@@ -342,13 +343,13 @@
   "buscado": "2026-12-12"
  },
  "iglesiadejesucristo.cl": {
-  "buscado": "2026-12-12"
+  "buscado": "2026-12-26"
  },
  "sbch.cl": {
-  "buscado": "2026-12-12"
+  "buscado": "2026-12-26"
  },
  "radioarmonia.cl": {
-  "buscado": "2026-12-12"
+  "buscado": "2026-12-26"
  },
  "templo.bahai.cl": {
   "sitemap": "https://bahai.cl/sitemap_index.xml",
@@ -359,10 +360,10 @@
   "buscado": "2026-12-12"
  },
  "salesianos.cl": {
-  "buscado": "2026-12-12"
+  "buscado": "2026-12-26"
  },
  "obispadolosangeles.cl": {
-  "buscado": "2026-12-12"
+  "buscado": "2026-12-26"
  },
  "institutopastoraljuvenil.cl": {
   "buscado": "2026-12-12"
@@ -434,7 +435,7 @@
   "buscado": "2026-12-12"
  },
  "tntsports.cl": {
-  "buscado": "2026-12-12"
+  "buscado": "2026-12-26"
  },
  "fundacionsol.cl": {
   "sitemap": "https://fundacionsol.cl/sitemap.xml",
@@ -854,7 +855,10 @@
   "buscado": "2026-12-25"
  },
  "diarioeldia.cl": {},
- "elovallino.cl": {},
+ "elovallino.cl": {
+  "feed": "https://www.elovallino.cl/rss.xml",
+  "buscado": "2026-12-26"
+ },
  "g5noticias.cl": {},
  "observador.cl": {},
  "elrancaguino.cl": {},

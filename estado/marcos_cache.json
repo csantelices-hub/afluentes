@@ -875,10 +875,10 @@
   "por": "ia"
  },
  "econ-cf98929c6c46": {
-  "nombre": "Bono de apoyo a la niñez",
-  "busqueda": "Bono niñez",
+  "nombre": "Bono por hijo de hasta $100 mil",
+  "busqueda": "bono hijo",
   "marco": "economia",
-  "resumen": "El Gobierno de Kast impulsa un bono de hasta $100 mil por hijo, de $50 mil con duplicación en caso de cesantía, y el Congreso lo aprobó tras un proyecto presentado por el Presidente.",
+  "resumen": "El Gobierno de Kast presentó un bono por hijo de $50 mil que puede duplicarse a $100 mil en hogares que cumplan ciertos requisitos, incluida la cesantía, y que el Congreso aprobó en el marco del reajuste.",
   "por": "ia"
  },
  "gobi-2675fc5ca81f": {
@@ -952,10 +952,10 @@
   "por": "ia"
  },
  "medi-4995d5ec9d1d": {
-  "nombre": "Zona de catástrofe por El Niño en norte",
+  "nombre": "Zona de catástrofe por El Niño en el norte",
   "busqueda": "zona catástrofe",
   "marco": "responsabilidad",
-  "resumen": "El Gobierno declaró zona afectada por catástrofe en comunas costeras del norte de Chile por los efectos de El Niño en la pesca artesanal.",
+  "resumen": "El Gobierno declaró zona afectada por catástrofe en sectores costeros de 19 comunas entre Arica y Parinacota y Coquimbo por los efectos de El Niño en la pesca artesanal.",
   "por": "ia"
  },
  "econ-49dcf7f11561": {
@@ -1127,10 +1127,10 @@
   "por": "ia"
  },
  "prob-2aaa9e309907": {
-  "nombre": "Renuncia de Muga a presidencia de ENAP",
+  "nombre": "Renuncia de Muga en ENAP",
   "busqueda": "Cristián Muga",
   "marco": "responsabilidad",
-  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga como presidente del directorio de ENAP tras conocerse que integra la defensa del CEO de Anglo American ante la Fiscalía, y la Contraloría abrió un procedimiento disciplinario contra él.",
+  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga como presidente del directorio de ENAP tras conocerse que integra la defensa del CEO de Anglo American ante la Fiscalía, y la Contraloría abrió un procedimiento disciplinario en su contra. Los medios de derecha presentan el caso como un \"impresentable\" en un conflicto de intereses, mientras medios de izquierda y regionales lo enmarcan en la lealtad de Muga a Kast y en el desastre ambiental de Anglo American.",
   "por": "ia"
  },
  "medi-fcab2a3f2b3e": {
@@ -1190,10 +1190,10 @@
   "por": "ia"
  },
  "gobi-2fadfd4fa381": {
-  "nombre": "Renuncia de ministra Toledo por crisis ambiental",
+  "nombre": "Petición de renuncia a ministra Toledo",
   "busqueda": "Toledo",
   "marco": "conflicto",
-  "resumen": "La Cámara aprobó un proyecto de resolución que solicita al presidente Kast la renuncia de la ministra de Medio Ambiente, Francisca Toledo, en medio de la crisis por derrames en el río Mapocho y la emergencia de Los Bronces; varios diputados oficialistas que votaron a favor dijeron después que no lo advirtieron. Los medios de izquierda lo presentan como un voto oficialista con error; los de derecha, como una aprobación de la solicitud de renuncia por contaminación.",
+  "resumen": "La Cámara de Diputados aprobó un proyecto de resolución que solicita al presidente Kast la renuncia de la ministra de Medio Ambiente, Francisca Toledo, en medio de la crisis por derrames en el Mapocho y Los Bronces; diputados oficialistas dijeron después que no advirtieron el contenido de la votación. Los medios de izquierda y el PS lo presentan como un respaldo oficialista a la petición, mientras la derecha y el gobierno lo relatan como un error de votación y defienden a la ministra.",
   "por": "ia"
  },
  "gobi-426ead88b682": {
@@ -1211,10 +1211,10 @@
   "por": "ia"
  },
  "medi-5bd1b136923d": {
-  "nombre": "Querella contra Anglo American por contaminación",
+  "nombre": "Querella contra Anglo American por contaminación del Mapocho",
   "busqueda": "Anglo American",
   "marco": "responsabilidad",
-  "resumen": "El Gobierno anuncia una querella contra Anglo American, invocando la Ley de Seguridad del Estado, por los derrames y la contaminación del río Mapocho originados en la mina Los Bronces.",
+  "resumen": "El Gobierno, a través del Consejo de Defensa del Estado, presentó una querella contra Anglo American y sus ejecutivos por la contaminación del río Mapocho tras derrames desde la mina Los Bronces, invocando la Ley de Seguridad del Estado.",
   "por": "ia"
  },
  "medi-16192f58b52e": {
@@ -1232,10 +1232,10 @@
   "por": "ia"
  },
  "econ-64e05ff5f656": {
-  "nombre": "Horarios del comercio en Navidad 2026",
+  "nombre": "Horarios de supermercados y malls por Navidad",
   "busqueda": "horario supermercados",
   "marco": "humano",
-  "resumen": "Supermercados y malls en Chile modificarán sus horarios de atención por la Navidad, con cierres anticipados el 24 de diciembre y funcionamiento especial el 25.",
+  "resumen": "Medios y cuentas informan los horarios de supermercados y centros comerciales en Chile para el 24 y 25 de diciembre de 2026, con cierres anticipados y apertura especial durante el feriado de Navidad.",
   "por": "ia"
  },
  "prob-0c8176f00e66": {
@@ -1306,6 +1306,55 @@
   "busqueda": "Maipo manganeso",
   "marco": "salud",
   "resumen": "Estudios de la PUCV y la UPLA detectaron concentraciones de manganeso por sobre el límite para agua de riego en el río Maipo, mientras el Gobierno sostiene que los niveles están dentro de rangos históricos y de la norma.",
+  "por": "ia"
+ },
+ "medi-b44c0cce5207": {
+  "nombre": "Contaminación del Mapocho por minera Los Bronces",
+  "busqueda": "Los Bronces",
+  "marco": "responsabilidad",
+  "resumen": "Derrames y descargas de la faena minera Los Bronces, de Anglo American, contaminan el río Mapocho y generan querellas, fiscalizaciones y cierre provisional de la faena.",
+  "por": "ia"
+ },
+ "trab-b3e717f98a3e": {
+  "nombre": "Debate sobre revisar la Ley de 40 Horas",
+  "busqueda": "40 horas",
+  "marco": "conflicto",
+  "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas y no descartó cambios, luego aclaró que se mantendrá el cronograma de reducción de la jornada laboral.",
+  "por": "ia"
+ },
+ "gobi-28c3c1f45242": {
+  "nombre": "Renuncia de Muga a presidencia de ENAP",
+  "busqueda": "Cristián Muga",
+  "marco": "responsabilidad",
+  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga como presidente del directorio de ENAP tras conocerse que integraba la defensa de Anglo American en la crisis del río Mapocho, y Muga confirmó su salida. Los medios de derecha presentan la salida como una decisión del Gobierno por incompatibilidad, mientras que otros titulares se centran en la falta de precisión del Gobierno sobre cuándo supo de los vínculos de Muga con Anglo American.",
+  "por": "ia"
+ },
+ "ener-688ea4d4f4bb": {
+  "nombre": "Suspensión de operaciones en Los Bronces",
+  "busqueda": "Los Bronces",
+  "marco": "responsabilidad",
+  "resumen": "Sernageomin ordenó la suspensión de operaciones de la mina Los Bronces, operada por Anglo American, tras vertimientos de agua en el río Mapocho, y la empresa confirmó que la paralización se extiende por 15 días hábiles.",
+  "por": "ia"
+ },
+ "econ-db7d2806a803": {
+  "nombre": "Bono Extraordinario de Apoyo a la Niñez",
+  "busqueda": "Bono Niñez",
+  "marco": "economia",
+  "resumen": "El Gobierno presentó y el Congreso avanzó en un bono extraordinario para la niñez, con pagos de hasta $100 mil por hijo y cobertura para millones de niños y adolescentes, con cifras variables según la fuente.",
+  "por": "ia"
+ },
+ "prob-3af2bb49f616": {
+  "nombre": "Fiscalía cita a declarar al CEO de Anglo American",
+  "busqueda": "Anglo American",
+  "marco": "responsabilidad",
+  "resumen": "El CEO global de Anglo American, Duncan Wanblad, declaró como imputado ante la Fiscalía Metropolitana Oriente por la contaminación del río Mapocho desde la minera Los Bronces.",
+  "por": "ia"
+ },
+ "medi-3ec459b360b8": {
+  "nombre": "Mortandad de animales en Club Los Leones",
+  "busqueda": "Mapocho",
+  "marco": "salud",
+  "resumen": "El Club de Golf Los Leones, en Las Condes, confirmó la muerte de cisnes, patos silvestres y peces en su laguna, la que se abastecía con aguas del río Mapocho en medio de su contaminación.",
   "por": "ia"
  }
 }
