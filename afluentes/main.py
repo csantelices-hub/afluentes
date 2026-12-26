@@ -221,6 +221,51 @@ def base_volumen(fecha, fuentes: set[str] | None = None) -> tuple[int, int | Non
     return ayer, semana, "los 7 días anteriores"
 
 
+def _pascua(anio: int):
+    """Domingo de Pascua (algoritmo anónimo gregoriano)."""
+    import datetime as dt
+    a, b, c = anio % 19, anio // 100, anio % 100
+    d, e = divmod(b, 4)
+    g = (8 * b + 13) // 25
+    h = (19 * a + b - d - g + 15) % 30
+    i, k = divmod(c, 4)
+    l = (32 + 2 * e + 2 * i - h - k) % 7
+    m = (a + 11 * h + 22 * l) // 451
+    mes, dia = divmod(h + l - 7 * m + 114, 31)
+    return dt.date(anio, mes, dia + 1)
+
+
+def feriados_chile(anio: int, extra=()) -> set:
+    """Feriados nacionales de Chile del año, para el control de volumen (los medios publican mucho menos).
+
+    Incluye los que se mueven por ley: San Pedro y San Pablo y el 12 de octubre (al lunes más cercano, ley 19.668),
+    Iglesias Evangélicas (ley 20.299), el 17 o 20 de septiembre (ley 20.215) y los Pueblos Indígenas (solsticio:
+    se toman el 20 y el 21 de junio, porque cambia según el año). Las elecciones y feriados especiales van en
+    `controles.feriados_extra` de ajustes (fechas AAAA-MM-DD)."""
+    import datetime as dt
+    f = lambda m, d: dt.date(anio, m, d)
+    dias = {f(1, 1), f(5, 1), f(5, 21), f(6, 20), f(6, 21), f(7, 16), f(8, 15), f(9, 18), f(9, 19), f(11, 1),
+            f(12, 8), f(12, 25)}
+    pascua = _pascua(anio)
+    dias |= {pascua - dt.timedelta(days=2), pascua - dt.timedelta(days=1)}
+    for m, d in ((6, 29), (10, 12)):  # martes a jueves: lunes anterior; viernes: lunes siguiente
+        dia = f(m, d)
+        corrimiento = {1: -1, 2: -2, 3: -3, 4: 3}.get(dia.weekday(), 0)
+        dias.add(dia + dt.timedelta(days=corrimiento))
+    evangelicas = f(10, 31)
+    dias.add(evangelicas + dt.timedelta(days={1: -4, 2: 2}.get(evangelicas.weekday(), 0)))
+    if f(9, 18).weekday() == 1:
+        dias.add(f(9, 17))
+    elif f(9, 18).weekday() == 2:
+        dias.add(f(9, 20))
+    for e in extra or ():
+        try:
+            dias.add(dt.date.fromisoformat(str(e)))
+        except ValueError:
+            log.warning("Feriado extra con fecha que no se entiende: %s", e)
+    return {d for d in dias if d.year == anio}
+
+
 def controles(datos: dict, uso: dict, n_candidatas: int, fecha) -> list[str]:
     """Lo mínimo que debe cumplir una corrida para reemplazar el tablero publicado."""
     cfg = ajustes().get("controles") or {}
@@ -236,9 +281,14 @@ def controles(datos: dict, uso: dict, n_candidatas: int, fecha) -> list[str]:
         problemas.append(f"solo {k['fuentes_activas']} de {k['fuentes']} fuentes trajeron publicaciones")
     vigentes = {f["nombre"] for _, f in recolectar_medios.todas_las_fuentes()}
     ayer, habitual, contra = base_volumen(fecha, vigentes or None)
-    if habitual and ayer < cfg.get("min_fraccion_volumen", 0.5) * habitual:
-        problemas.append(f"ayer se guardaron {ayer} publicaciones de medios, sitios y YouTube, menos de la mitad de lo "
-                         f"habitual ({habitual}, mediana de {contra})")
+    # Un feriado se publica mucho menos (el 25-dic-2026 fue 47 % de lo habitual y bloqueó la corrida del 26): ese día
+    # el mínimo es más bajo, pero sigue habiendo uno para que una caída real de la recolección no pase.
+    dia_anterior = fecha.fromordinal(fecha.toordinal() - 1)
+    feriado = dia_anterior in feriados_chile(dia_anterior.year, cfg.get("feriados_extra"))
+    minimo = cfg.get("min_fraccion_volumen_feriado", 0.25) if feriado else cfg.get("min_fraccion_volumen", 0.5)
+    if habitual and ayer < minimo * habitual:
+        problemas.append(f"ayer{' (feriado)' if feriado else ''} se guardaron {ayer} publicaciones de medios, sitios "
+                         f"y YouTube, menos del {minimo * 100:.0f} % de lo habitual ({habitual}, mediana de {contra})")
     return problemas
 
 

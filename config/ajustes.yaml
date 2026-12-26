@@ -154,6 +154,10 @@ controles:
   min_pct_ia: 80               # % de publicaciones clasificadas con IA
   min_fraccion_fuentes: 0.5    # fuentes con publicaciones / fuentes configuradas
   min_fraccion_volumen: 0.5    # publicaciones de ayer / mediana de los 7 días anteriores
+  min_fraccion_volumen_feriado: 0.25  # lo mismo cuando ayer fue feriado en Chile (se publica mucho menos)
+  # Los feriados nacionales se calculan solos (afluentes/main.py, feriados_chile). Aquí van los especiales,
+  # como días de elecciones o feriados nuevos por ley: fechas AAAA-MM-DD.
+  feriados_extra: []
 # Cómo pesa cada fuente en la agenda: raiz = según la raíz cuadrada de lo que publica (un medio muy
 # prolífico no decide solo el resultado de su nicho); plano = cada publicación pesa 1.
 peso_fuente: raiz

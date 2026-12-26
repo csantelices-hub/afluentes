@@ -55,3 +55,34 @@ def test_fuentes_sacadas_no_cuentan(tmp_path, monkeypatch):
         ruta = tmp_path / "articulos" / f"{(hoy - dt.timedelta(days=d)).isoformat()}.jsonl"
         ruta.write_text(ruta.read_text() + "".join(json.dumps(f) + "\n" for f in sacada))
     assert main.controles(_datos(), {"palabras": 0}, 20, hoy) == []
+
+
+def test_feriados_chile():
+    f = main.feriados_chile
+    assert dt.date(2026, 12, 25) in f(2026) and dt.date(2027, 1, 1) in f(2027)
+    assert {dt.date(2026, 4, 3), dt.date(2026, 4, 4)} <= f(2026)        # Viernes y Sábado Santo
+    assert {dt.date(2027, 3, 26), dt.date(2027, 3, 27)} <= f(2027)
+    assert dt.date(2026, 6, 29) in f(2026)                               # lunes: no se mueve
+    assert dt.date(2027, 6, 28) in f(2027) and dt.date(2027, 6, 29) not in f(2027)  # martes → lunes
+    assert dt.date(2026, 10, 12) in f(2026)                              # lunes
+    assert dt.date(2027, 10, 11) in f(2027)                              # martes → lunes
+    assert dt.date(2028, 10, 9) in f(2028)                               # jueves 12 → lunes 9
+    assert dt.date(2028, 10, 27) in f(2028)                              # 31 martes → viernes 27
+    assert dt.date(2029, 9, 17) in f(2029)                               # 18 martes → lunes 17
+    assert dt.date(2026, 12, 26) not in f(2026)
+    assert dt.date(2027, 4, 11) in f(2027, ["2027-04-11"])
+
+
+def test_feriado_baja_el_minimo(tmp_path, monkeypatch):
+    # El 25-dic-2026 se guardó 47 % de lo habitual y la corrida del 26 no publicó: un feriado no es una caída.
+    hoy = dt.date(2026, 12, 26)
+    _preparar(tmp_path, monkeypatch, {hoy - dt.timedelta(days=d): (47 if d == 1 else 100, 0) for d in range(1, 23)})
+    assert main.controles(_datos(), {"palabras": 0}, 20, hoy) == []
+    # Pero si ayer casi no llegó nada, aunque sea feriado, sigue bloqueando.
+    _preparar(tmp_path, monkeypatch, {hoy - dt.timedelta(days=d): (10 if d == 1 else 100, 0) for d in range(1, 23)})
+    p = main.controles(_datos(), {"palabras": 0}, 20, hoy)
+    assert len(p) == 1 and "feriado" in p[0]
+    # El mismo 47 % un día cualquiera sí bloquea.
+    hoy = dt.date(2026, 12, 17)
+    _preparar(tmp_path, monkeypatch, {hoy - dt.timedelta(days=d): (47 if d == 1 else 100, 0) for d in range(1, 23)})
+    assert len(main.controles(_datos(), {"palabras": 0}, 20, hoy)) == 1
