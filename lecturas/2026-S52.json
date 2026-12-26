@@ -1,7 +1,9 @@
 {
  "puntos": [
-  "Deporte y espectáculos fue el tema con más peso: 24,8 % de lo publicado.",
-  "Anglo American fue el actor más nombrado (2415 publicaciones)."
+  "La agenda de la semana estuvo dominada por la contaminación del río Mapocho y la crisis de Los Bronces de Anglo American, que aparece en Medio ambiente y clima con 17,7 % del total publicado.",
+  "Deporte y espectáculos concentra el mayor peso total (24,8 %), seguido de Medio ambiente y clima (17,7 %) y Economía y costo de vida (7,5 %).",
+  "El ambientalismo dedica 74,2 % de lo que publica a medio ambiente, frente a 38,2 % de la izquierda digital y 16,3 % de la derecha digital.",
+  "Anglo American es el actor más mencionado de la semana, con 2.427 menciones, muy por encima del Gobierno / La Moneda (842) y de José Antonio Kast (542)."
  ],
  "temas": [
   {
@@ -53,27 +55,30 @@
  "analisis": [
   {
    "titulo": "Los temas de la semana",
-   "texto": "Los cinco temas con más peso: Deporte y espectáculos (24,8 %); Medio ambiente y clima (17,7 %); Economía y costo de vida (7,5 %); Gobierno y política (4,5 %); Religión y fe (4,5 %)."
+   "texto": "Deporte y espectáculos encabeza la agenda con 24,8 % de lo publicado, seguido por Medio ambiente y clima con 17,7 % y Economía y costo de vida con 7,5 %. Gobierno y política (4,5 %), Religión y fe (4,5 %), Seguridad y delincuencia (4,4 %), Energía y minería (3,8 %) y Salud (3,6 %) completan el conjunto. Las narrativas principales giran en torno al derrame en el Mapocho, la querella contra Anglo American, el bono de hasta $100 mil por hijo, la zona de catástrofe por El Niño en el norte y los incidentes de Codelco Andina."
   },
   {
    "titulo": "Quién los empuja",
-   "texto": "Los más nombrados en todos los nichos: Anglo American (2415), Gobierno / La Moneda (834), José Antonio Kast (540), Cámara de Diputados (240), Municipalidades (227). Por tema: en deporte y espectáculos, Municipalidades; en medio ambiente y clima, Anglo American; en economía y costo de vida, Gobierno / La Moneda."
+   "texto": "Anglo American es el actor más mencionado de la semana, con 2.427 menciones, de las cuales 306 aparecen en la izquierda digital, 128 en la derecha digital y 55 en el ambientalismo. Le siguen el Gobierno / La Moneda (842 menciones) y José Antonio Kast (542), ambos presentes en los tres nichos observados. La Cámara de Diputados aparece con 240 menciones y el Senado con 187, mientras que la Superintendencia del Medio Ambiente se nombra en medio ambiente y clima. Municipalidades, Carabineros y Fiscalía tienen cifras intermedias en temas locales y de seguridad."
   },
   {
    "titulo": "Cómo lo cuenta cada lado",
-   "texto": "Medio ambiente y clima: 16,3 % de lo que publicó la derecha digital y 38,1 % de la izquierda (más nombrado: derecha, Anglo American; izquierda, Anglo American). Ejemplos: «#Nacional | El Gobierno entregó este viernes 25 de diciembre un nuevo balance sobre la contaminación del Mapocho, tras los derrames provenientes de la faena minera Los Bronces de Anglo American. Durante un punto de prens» (Radio Agricultura) / «Del río Mapocho al mar: urge vigilar nuestra costa» (Resumen Chile). Economía y costo de vida: 9,4 % de lo que publicó la derecha digital y 6,9 % de la izquierda (más nombrado: derecha, Gobierno / La Moneda; izquierda, Gobierno / La Moneda). Ejemplos: «Matías Acevedo, exDipres: \"La dupla Quiroz-Schalper puede sacar a Chile de la emergencia laboral\" | #LibreMercado» (El Líbero) / «Rebaja tributaria empresarial: ¿cuánto estímulo económico puede realmente generar? Por Nicolás Ignacio Bravo Maturana» (Le Monde Diplomatique Chile). Gobierno y política: 19,3 % de lo que publicó la derecha digital y 10,0 % de la izquierda (más nombrado: derecha, José Antonio Kast; izquierda, José Antonio Kast). Ejemplos: «#Actualidad | En entrevista con El Líbero, el presidente de Evópoli asegura que «nuevamente la oposición recurre al mismo libreto tóxico» del «estallido y la pandemia», agregando que esto «da cuenta de que siguen siendo » (El Líbero) / «El Legado de Ricardo Lagos a 39 Años del PPD» (PPD)."
+   "texto": "En los titulares de muestra, la derecha digital sobre medio ambiente y clima se concentra en la investigación a Anglo American y en la figura del senador Luciano Cruz-Coke, que habla de la crisis ambiental como un tema de la oposición. La izquierda digital titula sobre permisología, la vigilancia de la costa y el \"problema de la regla\" en Los Bronces, y cita al ministro Mas afirmando que Anglo American \"deberá pagar lo que hizo\". El ambientalismo prioriza el impacto en la agricultura y los alimentos, las concesiones mineras en el Biobío y la historia de la mina Los Bronces. Son muestras acotadas y no permiten generalizar."
   },
   {
    "titulo": "El ángulo ambiental",
-   "texto": "Medio ambiente y clima pesa 74,2 % en el ambientalismo y 17,7 % en el total; fuera del ambientalismo, donde más pesa es Izquierda digital (38,1 %), Mascotas y animales (27,7 %), Medios generales (26,4 %); actor más nombrado: Anglo American. Energía y minería pesa 6,5 % en el ambientalismo y 3,8 % en el total; fuera del ambientalismo, donde más pesa es Finanzas y emprendimiento (14,8 %), Jóvenes y cultura urbana (6,8 %), Derecha digital (5,6 %); actor más nombrado: Anglo American. Narrativas grandes afuera que el ambientalismo no tocó: Contaminación del Mapocho por minera Los Bronces; Bono por hijo de hasta $100 mil."
+   "texto": "El ambientalismo dedica 74,2 % de lo que publica a medio ambiente y clima, mientras la izquierda digital lo hace en 38,2 % y la derecha digital en 16,3 %. En energía y minería, el ambientalismo presenta 6,5 %, por encima de la derecha (5,6 %) y de la izquierda (5,3 %). Los temas ambientales de la semana se concentran en el río Mapocho, la minera Anglo American y la zona de catástrofe en las costas del norte por El Niño."
+  },
+  {
+   "titulo": "Qué mirar la próxima semana",
+   "texto": "Conviene seguir cómo se desarrolla la querella contra Anglo American, la presencia de Anglo American y del Gobierno en la agenda ambiental y la discusión sobre la renuncia de la ministra de Medio Ambiente, Francisca Toledo, solicitada por la Cámara. También vale observar si el bono por hijo y la zona de catástrofe en el norte ganan espacio en los nichos de economía y regiones."
   },
   {
    "titulo": "Con cautela",
-   "texto": "27 de 576 fuentes que suelen traer datos no trajeron nada en algún canal en la última recolección, o su lectura falló (detalle en «Estado de las fuentes»). Las que publican poco y no aparecieron ese día no cuentan: es lo normal para ellas. Entre ellas, medios regionales (Asociación de Municipalidades de Chile (AMUCH), Diario El Ovallino, El Diario de Atacama, La Estrella de Arica): los resultados por región pueden estar subestimados. Medios donde llega menos del 60 % de lo que publican (prueba semanal contra su propio feed): G5noticias (58 %), PrensaFútbol (20 %), El Ciudadano (50 %), Diario Concepción (30 %). 25 fuentes trajeron mucho menos que su promedio (bajaron más de 70 %): Asociación de Industriales de Antofagasta, CEP Centro de Estudios Públicos, Colegio Médico, Con Peras y Finanzas, Corproa Atacama…. Puede que algo se haya roto en su lectura. No se compara con la semana anterior (la comparación con la semana anterior está en revisión hasta el 2026-12-29): las alzas y bajas que se mostrarían reflejarían cambios en la recolección, no en lo publicado."
+   "texto": "Esta semana no se compara con la anterior porque cambió la recolección, así que no es posible afirmar que un tema, actor o narrativa suba, baje o sea nuevo. Varias fuentes regionales no trajeron datos y los resultados por región pueden estar subestimados. Algunos medios muestran baja cobertura de su propio feed, como PrensaFútbol (20 %) o Diario Concepción (30 %), y 22 fuentes bajaron más de 70 % respecto de su promedio. Los titulares son muestras y no representan el total de lo publicado."
   }
  ],
- "por": "plantilla",
- "motivo": "cifras sin respaldo o mal atribuidas en la versión de la IA",
+ "por": "ia",
  "semana": "2026-S52",
  "fecha": "2026-12-26",
  "titulares": [

@@ -1001,111 +1001,111 @@
  },
  "2026-12-26": {
   "fecha": "2026-12-26",
-  "candidatas": 26,
+  "candidatas": 23,
   "detalle": [
    {
     "id": "medi-fcab2a3f2b3e",
     "tema": "medio_ambiente",
-    "nombre": "Contaminación del río Mapocho por Anglo American",
+    "nombre": "",
     "fuentes": [
-     191,
-     0
+     200,
+     81
     ],
     "queda": false,
-    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+    "motivo": "la IA no le pudo poner nombre"
    },
    {
-    "id": "depo-322b795fa197",
+    "id": "depo-8266cf28bffc",
     "tema": "deporte_espectaculos",
-    "nombre": "Sin noticia común identificable",
+    "nombre": "Muerte de Clint Eastwood a los 96 años",
     "fuentes": [
-     63,
-     0
+     56,
+     48
     ],
     "queda": false,
-    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+    "motivo": "criterio del equipo: deporte o farándula sin debate público"
    },
    {
     "id": "otro-c56e2ac0f37e",
     "tema": "otros",
-    "nombre": "Saludos navideños de medios y cuentas",
+    "nombre": "Saludos navideños de medios y marcas",
     "fuentes": [
      52,
-     0
+     51
     ],
     "queda": false,
-    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+    "motivo": "criterio del equipo: efeméride sin anuncio ni polémica"
    },
    {
     "id": "medi-7146f31b744c",
     "tema": "medio_ambiente",
-    "nombre": "Fiscalía crea equipo contra delitos ambientales",
+    "nombre": "Crisis ambiental en el Mapocho y el caso Los Bronces",
     "fuentes": [
-     44,
-     24
-    ],
-    "queda": false,
-    "motivo": "mezcla (57 % de la muestra en la noticia principal)"
-   },
-   {
-    "id": "medi-3ec459b360b8",
-    "tema": "medio_ambiente",
-    "nombre": "",
-    "fuentes": [
-     40,
+     42,
      0
     ],
     "queda": false,
-    "motivo": "la IA no le pudo poner nombre"
-   },
-   {
-    "id": "medi-b44c0cce5207",
-    "tema": "medio_ambiente",
-    "nombre": "Contaminación del Mapocho por minera Los Bronces",
-    "fuentes": [
-     40,
-     24
-    ],
-    "queda": true,
-    "motivo": "la IA dijo mezcla, pero 60 % de la muestra es la misma noticia"
-   },
-   {
-    "id": "medi-b87662a5f5c1",
-    "tema": "medio_ambiente",
-    "nombre": "",
-    "fuentes": [
-     40,
-     0
-    ],
-    "queda": false,
-    "motivo": "la IA no le pudo poner nombre"
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
    },
    {
     "id": "medi-5bd1b136923d",
     "tema": "medio_ambiente",
     "nombre": "Querella contra Anglo American por contaminación del Mapocho",
     "fuentes": [
-     39,
-     39
+     40,
+     40
     ],
     "queda": true,
     "motivo": "coherente"
    },
    {
-    "id": "ener-757b77fcd27b",
+    "id": "medi-b87662a5f5c1",
+    "tema": "medio_ambiente",
+    "nombre": "Titulares sobre temas distintos",
+    "fuentes": [
+     40,
+     0
+    ],
+    "queda": false,
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+   },
+   {
+    "id": "medi-4995d5ec9d1d",
+    "tema": "medio_ambiente",
+    "nombre": "Zona de catástrofe por El Niño en costas del norte",
+    "fuentes": [
+     39,
+     26
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 68 % de la muestra es la misma noticia"
+   },
+   {
+    "id": "medi-078b572d3786",
+    "tema": "medio_ambiente",
+    "nombre": "Crisis de Los Bronces",
+    "fuentes": [
+     38,
+     38
+    ],
+    "queda": true,
+    "motivo": "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas"
+   },
+   {
+    "id": "ener-fae9cffbdebd",
     "tema": "energia_mineria",
     "nombre": "Contaminación del río Mapocho por Anglo American",
     "fuentes": [
-     34,
-     16
+     37,
+     5
     ],
     "queda": false,
-    "motivo": "mezcla (38 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (10 % de la muestra en la noticia principal)"
    },
    {
     "id": "econ-cf98929c6c46",
     "tema": "economia",
-    "nombre": "Bono por hijo de hasta $100 mil",
+    "nombre": "Bono de hasta $100 mil por hijo",
     "fuentes": [
      30,
      30
@@ -1125,7 +1125,7 @@
     "motivo": "coherente"
    },
    {
-    "id": "trab-b3e717f98a3e",
+    "id": "trab-8e7469b2570a",
     "tema": "trabajo_pensiones",
     "nombre": "Debate sobre revisar la Ley de 40 Horas",
     "fuentes": [
@@ -1138,10 +1138,10 @@
    {
     "id": "otro-ef772ec25e95",
     "tema": "otros",
-    "nombre": "Viejito Pascuero en Valparaíso",
+    "nombre": "Viejito Pascuero llega a Valparaíso",
     "fuentes": [
-     24,
-     24
+     25,
+     25
     ],
     "queda": false,
     "motivo": "criterio del equipo: efeméride sin anuncio ni polémica"
@@ -1149,7 +1149,7 @@
    {
     "id": "prob-2aaa9e309907",
     "tema": "probidad_justicia",
-    "nombre": "Renuncia de Muga en ENAP",
+    "nombre": "Renuncia de Cristián Muga en ENAP",
     "fuentes": [
      24,
      24
@@ -1160,10 +1160,10 @@
    {
     "id": "gobi-28c3c1f45242",
     "tema": "gobierno_politica",
-    "nombre": "Renuncia de Muga a presidencia de ENAP",
+    "nombre": "Renuncia de Muga a directorio de ENAP",
     "fuentes": [
      23,
-     23
+     22
     ],
     "queda": true,
     "motivo": "coherente"
@@ -1171,7 +1171,7 @@
    {
     "id": "gobi-2fadfd4fa381",
     "tema": "gobierno_politica",
-    "nombre": "Petición de renuncia a ministra Toledo",
+    "nombre": "Pedido de renuncia a ministra Toledo",
     "fuentes": [
      23,
      22
@@ -1180,42 +1180,9 @@
     "motivo": "la IA dijo mezcla, pero 92 % de la muestra es la misma noticia"
    },
    {
-    "id": "ener-688ea4d4f4bb",
-    "tema": "energia_mineria",
-    "nombre": "Suspensión de operaciones en Los Bronces",
-    "fuentes": [
-     22,
-     18
-    ],
-    "queda": true,
-    "motivo": "la IA dijo mezcla, pero 70 % de la muestra es la misma noticia"
-   },
-   {
-    "id": "ener-daac52dd6b08",
-    "tema": "energia_mineria",
-    "nombre": "Cortes de luz programados en Chile",
-    "fuentes": [
-     22,
-     7
-    ],
-    "queda": false,
-    "motivo": "mezcla (29 % de la muestra en la noticia principal)"
-   },
-   {
     "id": "econ-db7d2806a803",
     "tema": "economia",
     "nombre": "Bono Extraordinario de Apoyo a la Niñez",
-    "fuentes": [
-     22,
-     20
-    ],
-    "queda": true,
-    "motivo": "coherente"
-   },
-   {
-    "id": "prob-3af2bb49f616",
-    "tema": "probidad_justicia",
-    "nombre": "Fiscalía cita a declarar al CEO de Anglo American",
     "fuentes": [
      22,
      22
@@ -1224,83 +1191,95 @@
     "motivo": "coherente"
    },
    {
-    "id": "medi-3ec459b360b8",
-    "tema": "medio_ambiente",
-    "nombre": "Mortandad de animales en Club Los Leones",
+    "id": "prob-3af2bb49f616",
+    "tema": "probidad_justicia",
+    "nombre": "Fiscalía cita a CEO de Anglo American",
     "fuentes": [
-     39,
-     33
+     22,
+     22
     ],
     "queda": true,
-    "motivo": "la IA dijo mezcla, pero 85 % de la muestra es la misma noticia"
+    "motivo": "coherente"
    },
    {
-    "id": "medi-6ba079b6bcb9",
-    "tema": "medio_ambiente",
-    "nombre": "",
+    "id": "tecn-bc6162a75cda",
+    "tema": "tecnologia",
+    "nombre": "Titulares dispersos sobre inteligencia artificial",
     "fuentes": [
-     38,
-     38
-    ],
-    "queda": false,
-    "motivo": "la IA no le pudo poner nombre"
-   },
-   {
-    "id": "medi-4995d5ec9d1d",
-    "tema": "medio_ambiente",
-    "nombre": "Zona de catástrofe por El Niño en el norte",
-    "fuentes": [
-     37,
-     24
-    ],
-    "queda": true,
-    "motivo": "la IA dijo mezcla, pero 65 % de la muestra es la misma noticia"
-   },
-   {
-    "id": "medi-7146f31b744c",
-    "tema": "medio_ambiente",
-    "nombre": "",
-    "fuentes": [
-     37,
-     0
-    ],
-    "queda": false,
-    "motivo": "la IA no le pudo poner nombre"
-   },
-   {
-    "id": "ener-1fe4489db511",
-    "tema": "energia_mineria",
-    "nombre": "Subsidio eléctrico 2027 para Magallanes",
-    "fuentes": [
-     28,
-     5
+     21,
+     3
     ],
     "queda": false,
     "motivo": "mezcla (12 % de la muestra en la noticia principal)"
    },
    {
-    "id": "ener-757b77fcd27b",
+    "id": "ener-cd3a13ec8d58",
     "tema": "energia_mineria",
-    "nombre": "Inversiones energéticas y mineras en Chile",
+    "nombre": "Incidentes ambientales de Codelco Andina",
     "fuentes": [
-     27,
-     6
+     19,
+     17
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 78 % de la muestra es la misma noticia"
+   },
+   {
+    "id": "medi-5ca16a8a9880",
+    "tema": "medio_ambiente",
+    "nombre": "Contaminación del río Mapocho y agua potable",
+    "fuentes": [
+     60,
+     41
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "medi-79d043490f78",
+    "tema": "medio_ambiente",
+    "nombre": "Derrame minero de Los Bronces en el Mapocho",
+    "fuentes": [
+     42,
+     40
+    ],
+    "queda": true,
+    "motivo": "coherente"
+   },
+   {
+    "id": "medi-27cc0aa10444",
+    "tema": "medio_ambiente",
+    "nombre": "Temporada de verano 2026-2027 en Chile",
+    "fuentes": [
+     41,
+     2
     ],
     "queda": false,
-    "motivo": "mezcla (43 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (5 % de la muestra en la noticia principal)"
    }
   ],
   "uniones": [
    {
-    "a": "Bono por hijo de hasta $100 mil",
+    "a": "Bono de hasta $100 mil por hijo",
     "b": "Bono Extraordinario de Apoyo a la Niñez",
-    "similitud": 0.48,
+    "similitud": 0.46,
     "por": "contenido"
    },
    {
-    "a": "Renuncia de Muga en ENAP",
-    "b": "Fiscalía cita a declarar al CEO de Anglo American",
-    "similitud": 0.23,
+    "a": "Renuncia de Muga a directorio de ENAP",
+    "b": "Pedido de renuncia a ministra Toledo",
+    "similitud": 0.15,
+    "por": "la IA las separó"
+   },
+   {
+    "a": "Renuncia de Cristián Muga en ENAP",
+    "b": "Fiscalía cita a CEO de Anglo American",
+    "similitud": 0.25,
+    "por": "ia"
+   },
+   {
+    "a": "Contaminación del río Mapocho y agua potable",
+    "b": "Derrame minero de Los Bronces en el Mapocho",
+    "similitud": 0.22,
     "por": "ia"
    }
   ]

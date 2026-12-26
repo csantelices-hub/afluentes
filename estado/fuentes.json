@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-26",
- "titulares": 783,
+ "titulares": 186,
  "fuentes_sin_datos": [
   {
    "fuente": "Fundación Terram",
@@ -51,6 +51,12 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Revista Nueva Minería y Energía",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Conadecus (consumidores)",
    "nicho": "hogar",
    "canal": "web",
@@ -75,12 +81,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Juventudes Comunistas",
-   "nicho": "jovenes",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Redagrícola",
    "nicho": "regiones",
    "canal": "web",
@@ -88,6 +88,12 @@
   },
   {
    "fuente": "La Estrella de Arica",
+   "nicho": "regiones",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "El Mercurio de Calama",
    "nicho": "regiones",
    "canal": "web",
    "motivo": "sin titulares"
@@ -129,18 +135,6 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Diócesis de San Felipe",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Libertad y Desarrollo",
-   "nicho": "derecha",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "IdeaPaís",
    "nicho": "derecha",
    "canal": "web",
@@ -149,12 +143,6 @@
   {
    "fuente": "Pivotes",
    "nicho": "derecha",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "CUT Central Unitaria de Trabajadores",
-   "nicho": "izquierda",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -177,14 +165,11 @@
   "El Dínamo",
   "Emol Economía",
   "FayerWayer",
-  "Fundación Terram",
   "Glamorama",
-  "La Izquierda Diario Chile",
-  "Libertad y Desarrollo",
+  "ONG Te Protejo",
   "Partido de la Gente",
   "Picado TV Chile",
   "Radio Ñuble",
-  "Rankia Chile",
   "Redagrícola",
   "Revista Electricidad",
   "Revista Nueva Minería y Energía",
@@ -198,12 +183,12 @@
   "caido": false
  },
  "instagram": {
-  "publicaciones": 5,
+  "publicaciones": 81,
   "cuentas_con_error": 0,
-  "consultas": 21,
-  "pendientes": 423,
+  "consultas": 80,
+  "pendientes": 364,
   "en_pausa": 2,
-  "parada": "Meta informa 85% del tope usado",
+  "parada": "presupuesto de 80 consultas",
   "al_dia": 58
  }
 }

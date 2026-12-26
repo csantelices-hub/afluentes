@@ -875,10 +875,10 @@
   "por": "ia"
  },
  "econ-cf98929c6c46": {
-  "nombre": "Bono por hijo de hasta $100 mil",
+  "nombre": "Bono de hasta $100 mil por hijo",
   "busqueda": "bono hijo",
   "marco": "economia",
-  "resumen": "El Gobierno de Kast presentó un bono por hijo de $50 mil que puede duplicarse a $100 mil en hogares que cumplan ciertos requisitos, incluida la cesantía, y que el Congreso aprobó en el marco del reajuste.",
+  "resumen": "El Gobierno de Kast presentó y el Congreso aprobó un bono de $50 mil por cada niño, niña o adolescente, que puede llegar a $100 mil en hogares que cumplan ciertos requisitos, incluidos padres cesantes. Los medios de derecha destacan el apoyo a las familias que lo necesitan, mientras que algunos titulares advierten dificultades para acreditar la cesantía.",
   "por": "ia"
  },
  "gobi-2675fc5ca81f": {
@@ -952,10 +952,10 @@
   "por": "ia"
  },
  "medi-4995d5ec9d1d": {
-  "nombre": "Zona de catástrofe por El Niño en el norte",
+  "nombre": "Zona de catástrofe por El Niño en costas del norte",
   "busqueda": "zona catástrofe",
   "marco": "responsabilidad",
-  "resumen": "El Gobierno declaró zona afectada por catástrofe en sectores costeros de 19 comunas entre Arica y Parinacota y Coquimbo por los efectos de El Niño en la pesca artesanal.",
+  "resumen": "El gobierno declaró zona afectada por catástrofe a comunas costeras del norte de Chile por efectos del fenómeno de El Niño en la pesca artesanal, en un decreto que varía entre 19 comunas y cinco regiones según el medio.",
   "por": "ia"
  },
  "econ-49dcf7f11561": {
@@ -1127,10 +1127,10 @@
   "por": "ia"
  },
  "prob-2aaa9e309907": {
-  "nombre": "Renuncia de Muga en ENAP",
+  "nombre": "Renuncia de Cristián Muga en ENAP",
   "busqueda": "Cristián Muga",
-  "marco": "responsabilidad",
-  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga como presidente del directorio de ENAP tras conocerse que integra la defensa del CEO de Anglo American ante la Fiscalía, y la Contraloría abrió un procedimiento disciplinario en su contra. Los medios de derecha presentan el caso como un \"impresentable\" en un conflicto de intereses, mientras medios de izquierda y regionales lo enmarcan en la lealtad de Muga a Kast y en el desastre ambiental de Anglo American.",
+  "marco": "conflicto",
+  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga, presidente del directorio de ENAP, tras conocerse su participación en la defensa judicial del CEO de Anglo American, mientras la Contraloría inició un procedimiento disciplinario en su contra. Los medios de derecha lo presentan como un caso de deslealtad y conflicto de interés, mientras las fuentes de izquierda y regionales lo enmarcan en el daño ambiental de Anglo American y en las dudas sobre los vínculos del gobierno con la empresa.",
   "por": "ia"
  },
  "medi-fcab2a3f2b3e": {
@@ -1190,10 +1190,10 @@
   "por": "ia"
  },
  "gobi-2fadfd4fa381": {
-  "nombre": "Petición de renuncia a ministra Toledo",
+  "nombre": "Pedido de renuncia a ministra Toledo",
   "busqueda": "Toledo",
   "marco": "conflicto",
-  "resumen": "La Cámara de Diputados aprobó un proyecto de resolución que solicita al presidente Kast la renuncia de la ministra de Medio Ambiente, Francisca Toledo, en medio de la crisis por derrames en el Mapocho y Los Bronces; diputados oficialistas dijeron después que no advirtieron el contenido de la votación. Los medios de izquierda y el PS lo presentan como un respaldo oficialista a la petición, mientras la derecha y el gobierno lo relatan como un error de votación y defienden a la ministra.",
+  "resumen": "La Cámara de Diputados aprobó un proyecto de resolución que solicita al presidente Kast la renuncia de la ministra de Medio Ambiente, Francisca Toledo, en medio de la crisis por derrames en el río Mapocho y la emergencia en Los Bronces; varios diputados oficialistas que votaron a favor dijeron después que no advirtieron el contenido de la resolución, y el ministro Mas defendió a la ministra.",
   "por": "ia"
  },
  "gobi-426ead88b682": {
@@ -1204,17 +1204,17 @@
   "por": "ia"
  },
  "ener-cd3a13ec8d58": {
-  "nombre": "Denuncias por derrames de Codelco Andina",
+  "nombre": "Incidentes ambientales de Codelco Andina",
   "busqueda": "Codelco Andina",
   "marco": "conflicto",
-  "resumen": "Codelco Andina enfrenta cuestionamientos por nuevos escurrimientos de aguas industriales y relaves al río Blanco y al río Coya, y por la demora en informar a las autoridades; la empresa ha negado algunos de los incidentes y reconocido otros.",
+  "resumen": "Codelco Andina enfrenta cuestionamientos por derrames de aguas industriales y relaves en el río Blanco, y por la demora en informar a las autoridades; la empresa ha negado algunos incidentes y reconocido otros.",
   "por": "ia"
  },
  "medi-5bd1b136923d": {
   "nombre": "Querella contra Anglo American por contaminación del Mapocho",
   "busqueda": "Anglo American",
   "marco": "responsabilidad",
-  "resumen": "El Gobierno, a través del Consejo de Defensa del Estado, presentó una querella contra Anglo American y sus ejecutivos por la contaminación del río Mapocho tras derrames desde la mina Los Bronces, invocando la Ley de Seguridad del Estado.",
+  "resumen": "El Gobierno anunció una querella contra Anglo American invocando la Ley de Seguridad del Estado por los derrames desde la mina Los Bronces que contaminaron el río Mapocho, mientras el CDE, Sernageomin y Sernapesca también presentan acciones.",
   "por": "ia"
  },
  "medi-16192f58b52e": {
@@ -1234,8 +1234,8 @@
  "econ-64e05ff5f656": {
   "nombre": "Horarios de supermercados y malls por Navidad",
   "busqueda": "horario supermercados",
-  "marco": "humano",
-  "resumen": "Medios y cuentas informan los horarios de supermercados y centros comerciales en Chile para el 24 y 25 de diciembre de 2026, con cierres anticipados y apertura especial durante el feriado de Navidad.",
+  "marco": "soluciones",
+  "resumen": "Supermercados y centros comerciales informan horarios especiales de cierre y apertura durante el 24 y 25 de diciembre por el feriado de Navidad en Chile.",
   "por": "ia"
  },
  "prob-0c8176f00e66": {
@@ -1323,10 +1323,10 @@
   "por": "ia"
  },
  "gobi-28c3c1f45242": {
-  "nombre": "Renuncia de Muga a presidencia de ENAP",
+  "nombre": "Renuncia de Muga a directorio de ENAP",
   "busqueda": "Cristián Muga",
   "marco": "responsabilidad",
-  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga como presidente del directorio de ENAP tras conocerse que integraba la defensa de Anglo American en la crisis del río Mapocho, y Muga confirmó su salida. Los medios de derecha presentan la salida como una decisión del Gobierno por incompatibilidad, mientras que otros titulares se centran en la falta de precisión del Gobierno sobre cuándo supo de los vínculos de Muga con Anglo American.",
+  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga, presidente del directorio de ENAP, tras conocerse que integraba la defensa de Anglo American en la crisis ambiental del río Mapocho; Muga confirmó su salida.",
   "por": "ia"
  },
  "ener-688ea4d4f4bb": {
@@ -1340,11 +1340,11 @@
   "nombre": "Bono Extraordinario de Apoyo a la Niñez",
   "busqueda": "Bono Niñez",
   "marco": "economia",
-  "resumen": "El Gobierno presentó y el Congreso avanzó en un bono extraordinario para la niñez, con pagos de hasta $100 mil por hijo y cobertura para millones de niños y adolescentes, con cifras variables según la fuente.",
+  "resumen": "El Gobierno del Presidente Kast impulsó un bono extraordinario para niños y adolescentes, con pago de hasta $100 mil por hijo, que fue aprobado por el Congreso y despachado a ley, con cobertura ampliada a más de 2,9 millones de niños y adolescentes.",
   "por": "ia"
  },
  "prob-3af2bb49f616": {
-  "nombre": "Fiscalía cita a declarar al CEO de Anglo American",
+  "nombre": "Fiscalía cita a CEO de Anglo American",
   "busqueda": "Anglo American",
   "marco": "responsabilidad",
   "resumen": "El CEO global de Anglo American, Duncan Wanblad, declaró como imputado ante la Fiscalía Metropolitana Oriente por la contaminación del río Mapocho desde la minera Los Bronces.",
@@ -1355,6 +1355,34 @@
   "busqueda": "Mapocho",
   "marco": "salud",
   "resumen": "El Club de Golf Los Leones, en Las Condes, confirmó la muerte de cisnes, patos silvestres y peces en su laguna, la que se abastecía con aguas del río Mapocho en medio de su contaminación.",
+  "por": "ia"
+ },
+ "medi-078b572d3786": {
+  "nombre": "Crisis de Los Bronces",
+  "busqueda": "Los Bronces",
+  "marco": "conflicto",
+  "resumen": "Una crisis en la minera Los Bronces, de Anglo American, con descargas de agua y vertimientos que generan alertas sanitarias, agrícolas y de responsabilidad institucional.",
+  "por": "ia"
+ },
+ "trab-8e7469b2570a": {
+  "nombre": "Debate sobre revisar la Ley de 40 Horas",
+  "busqueda": "40 horas",
+  "marco": "conflicto",
+  "resumen": "El ministro del Trabajo, Diego Schalper, planteó revisar la Ley de 40 Horas y no descartó cambios en su implementación, para luego aclarar que se mantendrá el cronograma establecido por la ley.",
+  "por": "ia"
+ },
+ "medi-5ca16a8a9880": {
+  "nombre": "Contaminación del río Mapocho y agua potable",
+  "busqueda": "Mapocho",
+  "marco": "seguridad",
+  "resumen": "Tras derrames de residuos mineros en el río Mapocho, las autoridades sanitarias y de gobierno aseguran que el agua potable de la Región Metropolitana es segura, mientras se evalúa un eventual racionamiento y se revisan responsabilidades de la minera Anglo American.",
+  "por": "ia"
+ },
+ "medi-79d043490f78": {
+  "nombre": "Derrame minero de Los Bronces en el Mapocho",
+  "busqueda": "Los Bronces",
+  "marco": "salud",
+  "resumen": "Un derrame de la minera Anglo American en Los Bronces contaminó el río Mapocho, generando alertas sobre el agua, las hortalizas y el ecosistema fluvial. Los medios de derecha lo presentan como un problema que complica al gobierno, mientras que las organizaciones ambientales lo describen como una crisis con efectos potencialmente irreparables.",
   "por": "ia"
  }
 }
