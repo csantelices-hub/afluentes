@@ -48,7 +48,8 @@ def _respaldo(n: dict) -> dict:
 
 
 MUESTRA = 40
-RUIDO = {"deporte_farandula": "deporte o farándula sin debate público", "efemeride": "efeméride sin anuncio ni polémica"}
+RUIDO = {"deporte_farandula": "deporte o farándula sin debate público", "efemeride": "efeméride sin anuncio ni polémica",
+         "saludo": "saludos o mensajes de una fiesta", "servicio": "notas de servicio sin un hecho (anuncio, votación o polémica)"}
 
 
 def _muestra(n: dict) -> list[dict]:
@@ -115,10 +116,14 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
         '"resumen": una frase neutra con el hecho. Si fuentes de distintas posturas o nichos lo cuentan de forma claramente '
         'distinta, agrega una segunda frase con el contraste más fuerte (por ejemplo: «Los medios de derecha lo presentan '
         'como…; las organizaciones ambientales, como…»), basada solo en los titulares. Si todos lo cuentan parecido, no la agregues;\n'
-        '"ruido": exactamente uno de "no", "deporte_farandula" o "efemeride". "deporte_farandula" solo si la noticia '
-        'principal es deporte, espectáculos o farándula y no cruzó a un debate público; "efemeride" solo si es un '
-        'aniversario, día internacional o saludo sin anuncio, polémica ni decisión. Cualquier otro caso, incluidas las '
-        'mezclas y los titulares ajenos (eso va en "coherente" y "fuera"), es "no".\n\n'
+        '"ruido": exactamente uno de "no", "deporte_farandula", "efemeride", "saludo" o "servicio". "deporte_farandula" '
+        'solo si la noticia principal es deporte, espectáculos o farándula y no cruzó a un debate público (famosos, '
+        'humoristas o programas de farándula que comentan un caso de debate público, como el Mapocho, sí cruzaron: es '
+        '"no"); "efemeride" solo si es un aniversario, día internacional o fiesta (Navidad, el Viejito Pascuero) sin '
+        'anuncio, polémica ni decisión; "saludo" si son saludos o mensajes por una fiesta; "servicio" si son solo notas '
+        'de servicio (cómo postular, cuándo se paga, horarios, cierres, qué comprar) sin un anuncio, una votación o una '
+        'polémica. Cualquier otro caso, incluidas las mezclas y los titulares ajenos (eso va en "coherente" y "fuera"), '
+        'es "no".\n\n'
         "Reglas para nombre y resumen: usa solo hechos que aparezcan en al menos 2 de estos titulares; no agregues "
         "años, cifras, causas ni lugares que no estén en ellos; nombra la institución exacta (la Cámara o el Senado, no "
         "«el Congreso» si solo actuó una); no uses calificativos de gravedad («irregularidades», «alto riesgo», «escándalo») "
@@ -136,15 +141,33 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
         # A veces la IA no nombra un grupo que dice coherente: se pide de nuevo una vez (clasificar reintenta). Si ella
         # misma dijo que es una mezcla, no se reintenta: queda fuera (el 25-dic se reintentaban 7 mezclas evidentes).
         raise ValueError("la IA no le puso nombre al grupo")
-    coherente, fuera, motivo = decidir(bool(datos.get("coherente", True)), fuera, len(muestra), res["nombre"])
+    coherente, fuera, motivo = decidir(bool(datos.get("coherente", True)), fuera, len(muestra), res["nombre"],
+                                       n.get("tema"))
+    clave_ruido = str(datos.get("ruido") or "").strip().lower()
+    fuentes = len({a["fuente"] for a in n["articulos"] if a.get("enlace") not in fuera})
+    minimo = ajustes().get("efemeride_min_fuentes", 20)
+    if clave_ruido == "efemeride" and fuentes >= minimo:
+        # Cata (28-dic-2026): una efeméride de la que hablan 20 fuentes o más ocupa la conversación y queda (el
+        # Viejito Pascuero en Valparaíso, 25 fuentes). Los saludos quedan fuera siempre.
+        ruido, motivo = "", f"efeméride, pero con {fuentes} fuentes: queda"
     if coherente and ruido:
         coherente, motivo = False, f"criterio del equipo: {ruido}"
+    # Los casos que el equipo decidió (queda / fuera) mandan sobre el juicio de la IA si el nombre calza casi igual
+    # (el 23-dic la IA descartó como efeméride la Virgen del Carmen, que Cata había dejado). Una mezcla sigue fuera.
+    for e in correcciones()["ejemplos"]:
+        d = str(e.get("decision", ""))
+        if d in ("queda", "fuera") and coincide(res["nombre"], e.get("narrativa", ""), estricto=True):
+            if d == "fuera" and coherente:
+                coherente, motivo = False, f"decisión del equipo: fuera («{e['narrativa']}»)"
+            elif d == "queda" and not coherente and motivo.startswith("criterio del equipo"):
+                coherente, motivo = True, f"decisión del equipo: queda («{e['narrativa']}»)"
+            break
     res.update({"por": "ia", "coherente": coherente, "_fuera": fuera, "_motivo": motivo,
                 "_muestra": {a["enlace"] for a in muestra}})
     return res
 
 
-def decidir(dice_coherente: bool, fuera: set, n_muestra: int, nombre: str) -> tuple[bool, set, str]:
+def decidir(dice_coherente: bool, fuera: set, n_muestra: int, nombre: str, tema: str | None = None) -> tuple[bool, set, str]:
     """Si el grupo es una narrativa, según lo que la IA marcó titular por titular y no solo su sí/no global, que a
     veces contradice sus propias marcas (22-dic-2026: «coherente» con los 40 titulares marcados como ajenos; «mezcla»
     con 31 de 38 titulares sobre las 40 horas). Devuelve (coherente, ajenos que se sacan, motivo)."""
@@ -154,7 +177,8 @@ def decidir(dice_coherente: bool, fuera: set, n_muestra: int, nombre: str) -> tu
         return False, fuera, "mezcla sin noticia común (la IA no la nombró)"
     if dice_coherente and dentro < 0.2:
         return True, set(), "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas"
-    mayoria = ajustes().get("ia_mayoria_coherente", 0.6)
+    # Por tema (Cata, 28-dic-2026: en medio ambiente basta la mitad; se perdían alertas de calor y lluvias con 50-52 %).
+    mayoria = (ajustes().get("ia_mayoria_coherente_tema") or {}).get(tema, ajustes().get("ia_mayoria_coherente", 0.6))
     if not dice_coherente and dentro >= mayoria:
         return True, fuera, f"la IA dijo mezcla, pero {round(100 * dentro)} % de la muestra es la misma noticia"
     if dice_coherente:
@@ -387,7 +411,8 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
                   "y el otro por un detalle, o si uno es un efecto directo del otro. Por ejemplo, «Contaminación del río "
                   "Mapocho por Anglo American», «Crisis ambiental por derrames de Los Bronces», «Crisis hídrica del río "
                   "Mapocho» y «Muerte de aves y peces en Los Leones» son todas el mismo derrame y sus efectos: van juntas. "
-                  "También van juntas dos partes de la misma renuncia, la misma votación o el mismo cambio de gabinete. "
+                  "También van juntas dos partes de la misma renuncia, la misma votación o el mismo cambio de gabinete, "
+                  "y las notas de servicio de un hecho (cuándo se paga, cómo postular, qué hacer) con ese hecho. "
                   "Un relato general de la crisis o del caso (balances, cronologías, «crisis ambiental por…») va junto "
                   "con el hecho principal que relata (el derrame), aunque mencione de paso alguna decisión.\n"
                   "Van separados si uno de los dos es una decisión o acción concreta de una autoridad, un tribunal, el "
@@ -463,7 +488,9 @@ def asignar_casos(narrativas: list[dict], cliente=None) -> dict:
     prompt = ("Estas son las narrativas de la semana en medios y redes chilenas (número: nombre — resumen). Algunas "
               "pueden ser hechos distintos de un mismo caso más amplio: por ejemplo, el derrame de un río, la clausura de "
               "la mina responsable, la imputación de su gerente y la renuncia de un funcionario ligado a la empresa son "
-              "parte de un mismo caso. Solo es el mismo caso si un hecho viene del otro o todos vienen del mismo origen; "
+              "parte de un mismo caso, y también lo son las de otros temas que vienen de él (las verduras contaminadas, "
+              "las protestas, el impacto económico, los famosos que lo comentan). Solo es el mismo caso si un hecho viene "
+              "del otro o todos vienen del mismo origen; "
               "no basta con compartir área, gobierno o protagonista (dos medidas económicas distintas no son un caso).\n"
               "Responde solo con un objeto JSON {\"número\": \"nombre del caso\"} con las narrativas que comparten caso "
               "con al menos otra de la lista; las demás no van. Nombre del caso: de 2 a 5 palabras, neutro, el mismo "

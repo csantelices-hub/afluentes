@@ -339,3 +339,44 @@ def test_fallas_de_la_ia_se_avisan_en_el_tablero():
     av = construir_sitio.avisos({}, {}, {"fallidas": 2, "uniones_sin_ia": 1}, 1000, 500, None)
     textos = " ".join(a["texto"] for a in av)
     assert "falló dos veces al revisar 2 narrativas" in textos and "no respondió al decidir qué narrativas unir" in textos
+
+
+def _grupo(n_fuentes, tema="otros"):
+    return {"id": "x", "tema": tema, "articulos": [{"fuente": f"F{i}", "titulo": f"Titular {i}", "enlace": f"e{i}"}
+                                                    for i in range(n_fuentes)]}
+
+
+def _responde(monkeypatch, marcos, **datos):
+    import json
+    monkeypatch.setattr(marcos, "_muestra", lambda n: n["articulos"][:40])
+    monkeypatch.setattr(marcos, "_etiquetas", lambda: ({}, {}))
+    monkeypatch.setattr(marcos, "marcos", lambda: [{"id": "conflicto", "definicion": "x"}])
+    monkeypatch.setattr(marcos, "preguntar_claude", lambda *x, **k: json.dumps({"marco": "conflicto", **datos}))
+
+
+def test_efemeride_con_muchas_fuentes_queda_y_saludo_no(monkeypatch):
+    from afluentes import marcos
+    monkeypatch.setattr(marcos, "correcciones", _equipo())
+    _responde(monkeypatch, marcos, coherente=True, nombre="Viejito Pascuero llega a Valparaíso", ruido="efemeride")
+    assert marcos._con_claude(None, "m", _grupo(25))["coherente"] is True
+    assert marcos._con_claude(None, "m", _grupo(12))["coherente"] is False
+    _responde(monkeypatch, marcos, coherente=True, nombre="Saludos navideños de medios", ruido="saludo")
+    assert marcos._con_claude(None, "m", _grupo(51))["coherente"] is False
+
+
+def test_decision_del_equipo_manda(monkeypatch):
+    from afluentes import marcos
+    monkeypatch.setattr(marcos, "correcciones", lambda: {"criterios": [], "no_unir": [], "unir": [], "ejemplos": [
+        {"narrativa": "Centenario de la coronación de la Virgen del Carmen", "decision": "queda"},
+        {"narrativa": "Matrimonio civil de Gabriel Boric", "decision": "fuera"}]})
+    _responde(monkeypatch, marcos, coherente=True, nombre="Centenario de la coronación de la Virgen del Carmen", ruido="efemeride")
+    r = marcos._con_claude(None, "m", _grupo(10))
+    assert r["coherente"] is True and r["_motivo"].startswith("decisión del equipo: queda")
+    _responde(monkeypatch, marcos, coherente=True, nombre="Matrimonio civil de Gabriel Boric en Punta Arenas", ruido="no")
+    assert marcos._con_claude(None, "m", _grupo(24))["coherente"] is False
+
+
+def test_mayoria_mas_baja_en_medio_ambiente():
+    from afluentes.marcos import decidir
+    assert decidir(False, set(range(19)), 40, "Pronóstico de lluvias", "medio_ambiente")[0] is True   # 52 %
+    assert decidir(False, set(range(19)), 40, "Bono por hijo", "economia")[0] is False               # 52 % < 60 %

@@ -9,8 +9,14 @@ criterios:
     minería arriba, el resto abajo."
   - "Deporte, espectáculos y farándula quedan fuera, salvo que se vuelvan debate público (discriminación, migración,
     seguridad, política, medio ambiente)."
-  - "Efemérides, aniversarios, días internacionales y saludos quedan fuera, salvo que traigan un anuncio, una polémica
-    o una decisión."
+  - "Efemérides, aniversarios, días internacionales y fiestas quedan fuera, salvo que traigan un anuncio, una polémica
+    o una decisión, o que 20 fuentes o más hablen del mismo evento (el Viejito Pascuero llegando a Valparaíso). Los
+    saludos y mensajes de fiestas quedan fuera siempre, aunque sean muchos (Cata, 28 dic)."
+  - "Famosos, humoristas y programas de farándula que comentan un caso de debate público (como el Mapocho) no son
+    farándula sin debate: son parte del caso (Cata, 28 dic)."
+  - "Las notas de servicio (cómo postular, cuándo se paga, qué comprar, horarios y cierres) no son una narrativa por sí
+    solas: van con la narrativa del hecho (el bono, el subsidio, el caso). Sin un anuncio, una votación o una polémica,
+    quedan fuera (Cata, 28 dic)."
   - "Bonos, IFE, subsidios y ayudas del Estado en plata van en economía, aunque sean para cesantes."
   - "Los accidentes de tránsito (choques, atropellos, volcamientos) van en vivienda_ciudad, aunque haya detenidos
     (Cata, 23 dic)."
@@ -18,6 +24,14 @@ criterios:
     de aves y peces y la crisis hídrica). Las decisiones de autoridades sobre un caso (clausuras, imputaciones,
     querellas, renuncias, pedidos de renuncia) son narrativas aparte, distintas entre sí, y se agrupan bajo el caso
     (Cata, 28 dic)."
+
+# Criterios para el tema de agenda de cada titular (se dan a la IA que clasifica titulares, no a la de narrativas).
+criterios_tema:
+  - "El tema es el asunto principal del titular, aunque sea parte de un caso más grande: en el caso Mapocho, las
+    lechugas contaminadas van en salud, las protestas con detenidos en seguridad y el impacto económico en economía.
+    Son titulares y temas distintos, pero el caso los agrupa en el tablero (Cata, 28 dic)."
+  - "La operación de una faena minera (clausura, permisos, paralización, gremio minero) va en energia_mineria, aunque
+    sea por un daño ambiental; el daño ambiental mismo va en medio_ambiente (Cata, 28 dic)."
 
 ejemplos:
   - {fecha: 2026-12-22, narrativa: "Rechazo al IFE para cesantes en el Senado", decision: "tema:economia",
@@ -31,11 +45,16 @@ ejemplos:
      motivo: "es otro hecho que la renuncia de Rau y el cambio de gabinete: no se unen"}
   - {fecha: 2026-12-28, narrativa: "Trombas marinas en Tomé y Dichato", decision: queda,
      motivo: "sí, clima"}
-  - {fecha: 2026-12-28, narrativa: "Subsidio Eléctrico 2027: postulaciones y montos", decision: queda,
-     motivo: "se queda, en energía"}
+  - {fecha: 2026-12-28, narrativa: "Subsidio Eléctrico 2027: postulaciones y montos", decision: fuera,
+     motivo: "nota de servicio: sin un anuncio, una votación o una polémica no es narrativa (Cata cambió su primera
+     respuesta, «queda», al decidir la regla de notas de servicio)"}
   - {fecha: 2026-12-28, narrativa: "Subsidio Eléctrico 2027: postulaciones y montos", decision: "tema:energia_mineria",
      motivo: "se queda en energía"}
   - {fecha: 2026-12-28, narrativa: "Matrimonio civil de Gabriel Boric", decision: fuera, motivo: "farándula"}
+  - {fecha: 2026-12-28, narrativa: "Viejito Pascuero llega a Valparaíso", decision: queda,
+     motivo: "efeméride con 25 fuentes sobre lo mismo: ocupa la conversación"}
+  - {fecha: 2026-12-28, narrativa: "Saludos navideños de medios y marcas", decision: fuera,
+     motivo: "los saludos quedan fuera siempre, aunque sean muchos"}
   - {fecha: 2026-12-28, narrativa: "Muerte del actor Clint Eastwood", decision: fuera, motivo: "farándula"}
   - {fecha: 2026-12-28, narrativa: "Reajuste del sector público aprobado por el Congreso", decision: "tema:economia",
      motivo: "ambas son economía, como el bono por hijo"}

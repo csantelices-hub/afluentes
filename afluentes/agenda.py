@@ -79,10 +79,13 @@ def _vieja(tema: str, version: int) -> bool:
 def _instrucciones_temas() -> str:
     """Lo fijo del prompt de temas (definiciones y casos corregidos): se manda como instrucciones con caché."""
     defs = "\n".join(f"- {t['id']}: {t['nombre']}. {t.get('definicion', '')}" for t in temas())
-    ej = [e for e in correcciones()["ejemplos"] if str(e.get("decision", "")).startswith("tema:")]
+    c = correcciones()
+    ej = [e for e in c["ejemplos"] if str(e.get("decision", "")).startswith("tema:")]
     casos = ("\n\nCasos ya corregidos por el equipo (aplica el mismo criterio a titulares parecidos):\n" +
              "\n".join(f"- «{e['narrativa']}» → {e['decision'][5:]}" + (f" ({e['motivo']})" if e.get("motivo") else "")
                        for e in ej)) if ej else ""
+    if c.get("criterios_tema"):
+        casos = "\n\nCriterios del equipo:\n" + "\n".join(f"- {x}" for x in c["criterios_tema"]) + casos
     return ("Clasifica cada titular chileno en UN tema de agenda, según el asunto principal del titular (no según quién "
             "habla ni dónde ocurre). Temas:\n" + defs + f"\n- {OTROS}: saludos, avisos, publicidad o cualquier cosa que no "
             "calce en los anteriores." + casos + "\n\nSi dudas de verdad entre dos temas o el titular no se entiende, agrega «?» al final "

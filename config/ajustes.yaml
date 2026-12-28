@@ -94,6 +94,10 @@ narrativas_tope_tema: {otros: 2, deporte_espectaculos: 1, tecnologia: 1, animale
 # Si la IA dice «mezcla» pero al menos esta parte de la muestra es la misma noticia, la narrativa queda (sin los
 # titulares ajenos). Con 0,7 se perdía el IFE para cesantes (68 %); las mezclas reales quedan bajo 0,6.
 ia_mayoria_coherente: 0.6
+# Por tema (Cata, 28-dic-2026): en medio ambiente basta la mitad (se perdían alertas de calor y lluvias con 50-52 %).
+ia_mayoria_coherente_tema: {medio_ambiente: 0.5}
+# Una efeméride (fiesta, aniversario) queda si la cubren al menos estas fuentes (Cata, 28-dic-2026). Saludos: nunca.
+efemeride_min_fuentes: 20
 # Qué tan parecidos deben ser dos titulares para ir a la misma narrativa
 # (distancia coseno: más alto = grupos más grandes y más mezclados).
 umbral_agrupacion: 0.7
