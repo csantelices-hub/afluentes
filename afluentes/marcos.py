@@ -84,12 +84,16 @@ def _criterios_equipo() -> str:
     """Los criterios y ejemplos (queda / fuera) que el equipo corrigió, para el prompt de cada narrativa."""
     c = correcciones()
     ej = [e for e in c["ejemplos"] if str(e.get("decision", "")) in ("queda", "fuera")]
-    if not c["criterios"] and not ej:
+    nombres = [e for e in c["ejemplos"] if str(e.get("decision", "")).startswith("nombre:")]
+    if not c["criterios"] and not ej and not nombres:
         return ""
     return ("\n\nCriterios del equipo de Afluentes:\n" + "\n".join(f"- {x}" for x in c["criterios"]) +
             ("\nCasos ya decididos por el equipo:\n" +
              "\n".join(f"- «{e['narrativa']}»: {e['decision']}" + (f" ({e['motivo']})" if e.get("motivo") else "") for e in ej)
-             if ej else ""))
+             if ej else "") +
+            ("\nNombres corregidos por el equipo (nombra igual los casos parecidos):\n" +
+             "\n".join(f"- «{e['narrativa']}» → «{e['decision'][7:].strip()}»" + (f" ({e['motivo']})" if e.get("motivo") else "")
+                       for e in nombres) if nombres else ""))
 
 
 def _con_claude(cliente, modelo: str, n: dict) -> dict:
@@ -168,6 +172,13 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
         ruido, motivo = "", f"efeméride, pero con {fuentes} fuentes: queda"
     if coherente and ruido:
         coherente, motivo = False, f"criterio del equipo: {ruido}"
+    # Los nombres que el equipo corrigió se usan tal cual si el nombre calza casi igual (antes no se usaban: la revisión
+    # pedía «nombre: …» pero ningún paso lo leía, 28-dic-2026).
+    for e in correcciones()["ejemplos"]:
+        d = str(e.get("decision", ""))
+        if d.startswith("nombre:") and d[7:].strip() and coincide(res["nombre"], e.get("narrativa", ""), estricto=True):
+            res["nombre"] = d[7:].strip()
+            break
     # Los casos que el equipo decidió (queda / fuera) mandan sobre el juicio de la IA si el nombre calza casi igual
     # (el 23-dic la IA descartó como efeméride la Virgen del Carmen, que Cata había dejado). Una mezcla sigue fuera.
     for e in correcciones()["ejemplos"]:

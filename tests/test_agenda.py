@@ -483,3 +483,12 @@ def test_grupos_gigantes_se_separan_por_hecho(monkeypatch):
     salida = narrativas.dividir_grandes([grande, chica], [], registro=reg)
     assert len(salida) == 3 and reg[0]["subgrupos"] == 2
     assert all(x.get("de_grupo_grande") == "g" for x in salida if x["id"] != "c")
+
+
+def test_nombre_corregido_por_el_equipo(monkeypatch):
+    from afluentes import marcos
+    monkeypatch.setattr(marcos, "correcciones", lambda: {"criterios": [], "no_unir": [], "unir": [], "ejemplos": [
+        {"narrativa": "Reajuste del sector público aprobado por el Congreso",
+         "decision": "nombre:Reajuste de sueldos y aguinaldos del sector público"}]})
+    _responde(monkeypatch, marcos, coherente=True, nombre="Reajuste del sector público aprobado por el Congreso", ruido="no")
+    assert marcos._con_claude(None, "m", _grupo(15))["nombre"] == "Reajuste de sueldos y aguinaldos del sector público"

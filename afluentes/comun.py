@@ -267,7 +267,14 @@ _MES = r"(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|n
 _SIEMPRE_PROGRAMA = re.compile(r"\bhor[oó]scopo\b|resultados? (del )?(kino|loto)\b|"
                                r"\btramo de \d{1,2}:\d{2}\b|"  # tramos de radio («ADN Hoy (15/12 - Tramo de 08:00…)»)
                                rf"\ba la hora,?\s+\d{{1,2}}\s+de\s+{_MES}\b|"  # «Meganoticias A La Hora 10 de Diciembre»
-                               r"\bresultados? en vivo\b|\bsigue aqu[ií] en vivo\b", re.I)  # enlaces a transmisiones
+                               r"\bresultados? en vivo\b|\bsigue aqu[ií] en vivo\b|"  # enlaces a transmisiones
+                               # Prueba de dos semanas (15 a 28-dic-2026), unos 600 que pasaban: grillas de programación
+                               # («Programación de Boxeo para 26 de may. de 2027»), fichas automáticas de partidos de
+                               # ESPN («Fulham vs. Brighton (26 de Dic., 2026) Estadísticas…») y sorteos del Kino o Loto.
+                               r"^programaci[oó]n de .{1,50}? para (este |el )?.{0,12}\d{1,2} de [a-z]{3}|"
+                               r"\(\d{1,2} de [a-z]{3}\.,? \d{4}\)|"
+                               r"\bsorteo \d+ del? (kino|loto)\b|\b(kino|loto)\b.{0,20}\bsorteo \d+", re.I)
+_CAPITULO = re.compile(r"\bcap[ií]tulo \d+\b", re.I)
 # La fecha al final del titular, aunque después venga el nombre del medio («Tu Día | Martes 15 de Diciembre | Canal 13»).
 _TRAS_FECHA = r"(\s*[|•]\s*[^|•\n]{1,40})?\.?\s*$"
 _FECHA_FINAL = re.compile(rf"\b{_DIA},?\s+\d{{1,2}}\s+(de\s+)?{_MES}(\s+(de\s+|del\s+)?\d{{4}})?{_TRAS_FECHA}|"
@@ -293,6 +300,10 @@ def es_programa(titulo: str) -> bool:
     Un titular que trae una noticia y además una fecha («Corte de agua en Maipú este lunes 28 de diciembre») no lo es."""
     t = titulo.strip()
     if _SIEMPRE_PROGRAMA.search(t) or _LISTADO.search(t):
+        return True
+    # «Jet Set - Capítulo 82», «Gran Hermano Chile | Capítulo 6 | Temporada 3»: listados de episodios. Una nota sobre un
+    # capítulo («Andrea sufrirá… en el capítulo 87 de La Baronesa») tiene más texto y queda.
+    if _CAPITULO.search(t) and _n_palabras(_CAPITULO.sub(" ", t)) <= 6:
         return True
     for patron in (_FECHA_FINAL, _FECHA_NUMERICA):
         m = patron.search(t)

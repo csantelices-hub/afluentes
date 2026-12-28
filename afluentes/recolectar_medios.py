@@ -306,7 +306,26 @@ def guardar(items: list[dict]) -> int:
 # al final del titular sin que nadie lo notara (28-dic-2026).
 DESCARTES: dict[str, int] = {}
 EJEMPLOS_DESCARTE: dict[str, list[str]] = {}
+# Todo lo descartado de medios (no de Instagram), para revisar el filtro con dos semanas de datos (Cata, 28-dic-2026):
+# se guarda en data/descartes/AAAA-MM-DD.jsonl y se borra a los 14 días.
+DESCARTADOS: list[dict] = []
+DIAS_DESCARTES = 14
 _candado_descartes = threading.Lock()
+
+
+def guardar_descartados() -> None:
+    """Anexa lo descartado hoy (sin repetir) y borra los archivos de más de DIAS_DESCARTES días."""
+    carpeta = DATOS / "descartes"
+    carpeta.mkdir(parents=True, exist_ok=True)
+    ruta = carpeta / f"{hoy().isoformat()}.jsonl"
+    vistos = {(x.get("fuente"), x.get("titulo")) for x in leer_jsonl(ruta)} if ruta.exists() else set()
+    nuevos = [x for x in DESCARTADOS if (x["fuente"], x["titulo"]) not in vistos]
+    if nuevos:
+        anexar_jsonl(ruta, nuevos)
+    limite = (hoy() - dt.timedelta(days=DIAS_DESCARTES)).isoformat()
+    for viejo in carpeta.glob("*.jsonl"):
+        if viejo.stem < limite:
+            viejo.unlink()
 
 
 def utiles(items: list[dict], f: dict, canal: str) -> list[dict]:
@@ -320,8 +339,11 @@ def utiles(items: list[dict], f: dict, canal: str) -> list[dict]:
         with _candado_descartes:
             DESCARTES[motivo] = DESCARTES.get(motivo, 0) + 1
             ej = EJEMPLOS_DESCARTE.setdefault(motivo, [])
-            if canal != "instagram" and len(ej) < 15:
-                ej.append(f"{f['nombre']}: {(it.get('titulo') or '')[:120]}")
+            if canal != "instagram":
+                if len(ej) < 15:
+                    ej.append(f"{f['nombre']}: {(it.get('titulo') or '')[:120]}")
+                DESCARTADOS.append({"fuente": f["nombre"], "canal": canal, "motivo": motivo,
+                                    "titulo": (it.get("titulo") or "")[:200], "enlace": it.get("enlace")})
     return salida
 
 
@@ -549,6 +571,7 @@ def recolectar(dias: int = 2) -> dict:
               "google": {"consultadas": total_google, "fallidas": fallidas, "caido": google_caido},
               "descartes_ruido": dict(DESCARTES), "ejemplos_descarte": {k: v for k, v in EJEMPLOS_DESCARTE.items()}}
     log.info("Descartados por el filtro de ruido: %s", ", ".join(f"{k} {v}" for k, v in sorted(DESCARTES.items())) or "ninguno")
+    guardar_descartados()
     escribir_json(DATOS / "estado" / "fuentes.json", estado)
     log.info("Publicaciones nuevas: %s · canales sin datos: %s · medios en %.0f s", nuevos, len(caidas), time.time() - t0)
     return estado

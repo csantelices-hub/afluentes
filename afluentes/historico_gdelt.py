@@ -57,30 +57,39 @@ def consultar(dominio: str, desde: dt.date, hasta: dt.date, esperas: tuple = (15
     return salida
 
 
-def reconstruir(dias: int = 90, tramo: int = 30, nicho: str | None = None) -> None:
+def reconstruir(dias: int = 90, tramo: int = 30, nicho: str | None = None) -> dict:
+    """Devuelve el resumen de consultas. El 16-dic-2026 la acción marcó «éxito» con 990 de 1.025 consultas vacías y
+    543 limitadas por GDELT: ahora el resumen decide si el trabajo falla (ver __main__)."""
     fin = hoy()
     inicio = fin - dt.timedelta(days=dias)
     seguidas = 0
+    resumen = {"consultas": 0, "vacias": 0, "limitadas": 0, "fallidas": 0, "detenido": False}
     for nid, f in fuentes_web():
         if nicho and nid != nicho:
             continue
         desde = inicio
         while desde < fin:
             hasta = min(desde + dt.timedelta(days=tramo - 1), fin)
+            resumen["consultas"] += 1
             try:
                 items = consultar(f["dominio"], desde, hasta)
                 seguidas = 0
             except Saturado:
+                resumen["limitadas"] += 1
                 seguidas += 1
                 if seguidas >= 10:
                     log.warning("GDELT sigue limitando las consultas: se detiene el histórico y se guarda lo que hay.")
-                    return
+                    resumen["detenido"] = True
+                    return resumen
                 log.warning("GDELT limitó las consultas (%s seguidas): pausa de 2 minutos.", seguidas)
                 time.sleep(120)
                 items = []
             except Exception as exc:
+                resumen["fallidas"] += 1
                 log.warning("GDELT falló para %s (%s a %s): %s", f["dominio"], desde, hasta, exc)
                 items = []
+            if not items:
+                resumen["vacias"] += 1
             por_dia: dict[str, list[dict]] = {}
             for it in items:
                 if not it["titulo"]:
@@ -95,8 +104,26 @@ def reconstruir(dias: int = 90, tramo: int = 30, nicho: str | None = None) -> No
             log.info("%s %s→%s: %s titulares", f["dominio"], desde, hasta, len(items))
             desde = hasta + dt.timedelta(days=1)
             time.sleep(5.5)
+    return resumen
+
+
+def fallo(resumen: dict) -> str:
+    """Motivo para marcar el trabajo como fallido, o "": no se disfraza de éxito un histórico casi vacío."""
+    n = resumen["consultas"] or 1
+    if resumen["detenido"]:
+        return "GDELT siguió limitando las consultas y el histórico se detuvo"
+    if (resumen["limitadas"] + resumen["fallidas"]) / n > 0.2:
+        return f"{resumen['limitadas'] + resumen['fallidas']} de {resumen['consultas']} consultas limitadas o fallidas"
+    if resumen["vacias"] / n > 0.8:
+        return f"{resumen['vacias']} de {resumen['consultas']} consultas volvieron vacías"
+    return ""
 
 
 if __name__ == "__main__":
     import sys
-    reconstruir(int(sys.argv[1]) if len(sys.argv) > 1 else 90, nicho=sys.argv[2] if len(sys.argv) > 2 else None)
+    r = reconstruir(int(sys.argv[1]) if len(sys.argv) > 1 else 90, nicho=sys.argv[2] if len(sys.argv) > 2 else None)
+    log.info("Resumen del histórico: %s", r)
+    motivo = fallo(r)
+    if motivo:
+        log.error("Histórico incompleto: %s. Lo guardado se sube igual, pero no sirve para la serie.", motivo)
+        sys.exit(2)

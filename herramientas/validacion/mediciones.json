@@ -14,5 +14,21 @@
   "acuerdo": "102 de 159 (64 %)",
   "publico": "115 de 150 (77 %)",
   "nota": "con criterios_tema del 28-dic; 17 de 57 desacuerdos son otros→deporte_espectaculos (sin ellos, 75 %). Medio ambiente: la IA encontró los 8 de la persona y agregó 2; energía 3 de 3 (caché, 11 casos)"
+ },
+ {
+  "fecha": "2026-12-28",
+  "que": "5 narrativas al azar",
+  "semilla": 20261228,
+  "version_prompt_temas": 5,
+  "resultado": {
+   "M1 Ataque de Estados Unidos a Cuba": "ok",
+   "M2 Reajuste del sector público aprobado por el Congreso": "ok; nombre poco específico (qué se reajusta)",
+   "M3 Viejito Pascuero recorre Chile": "ok",
+   "M4 Crisis ambiental del río Mapocho": "falla de unión: mezcla con M5 (absorbió hechos del caso)",
+   "M5 Imputación del CEO de Anglo American": "sin calificar"
+  },
+  "porcentaje": "3 de 4 calificadas (75 %)",
+  "bajo_80": true,
+  "nota": "Corrida forzada del 28-dic, antes de separar los grupos gigantes por hecho (arreglo del mismo día)."
  }
 ]

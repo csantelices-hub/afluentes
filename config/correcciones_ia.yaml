@@ -25,6 +25,9 @@ criterios:
     querellas, renuncias, pedidos de renuncia) son narrativas aparte, distintas entre sí, y se agrupan bajo el caso
     (Cata, 28 dic)."
 
+  - "El nombre dice qué cambia concretamente, no solo el ámbito: «Reajuste de sueldos y aguinaldos del sector público»,
+    no «Reajuste del sector público» (Cata, 28 dic)."
+
 # Criterios para el tema de agenda de cada titular (se dan a la IA que clasifica titulares, no a la de narrativas).
 criterios_tema:
   - "El tema es el asunto principal del titular, aunque sea parte de un caso más grande: en el caso Mapocho, las
@@ -66,6 +69,9 @@ ejemplos:
      motivo: "pertenece a la crisis del Mapocho, pero es un tema distinto de la imputación del CEO de Anglo American: no se unen"}
   - {fecha: 2026-12-28, narrativa: "Cámara pide renuncia de ministra Toledo", decision: "tema:gobierno_politica",
      motivo: "gobierno"}
+  - {fecha: 2026-12-28, narrativa: "Reajuste del sector público aprobado por el Congreso",
+     decision: "nombre:Reajuste de sueldos y aguinaldos del sector público",
+     motivo: "sector público es muy amplio: qué es lo que se reajusta"}
 
 # Uniones que el equipo decidió (se reconocen por las palabras del nombre, aunque cambie un poco de un día a otro).
 # no_unir: hechos distintos, nunca se unen, ni siquiera con titulares muy parecidos.

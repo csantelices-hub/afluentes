@@ -130,3 +130,42 @@ def test_paginas_de_etiqueta_son_ruido():
               "Todo sobre anglo america"]:
         assert es_ruido(base | {"titulo": t}) == "no es noticia", t
     assert es_ruido(base | {"titulo": "Todo sobre el bono por hijo: quiénes lo reciben, cuándo se paga y cómo postular en enero"}) is None
+
+
+def test_descartados_se_guardan_sin_instagram(monkeypatch, tmp_path):
+    from afluentes import recolectar_medios as rm
+    monkeypatch.setattr(rm, "DATOS", tmp_path)
+    rm.DESCARTADOS.clear()
+    rm.utiles([{"titulo": "Meganoticias Prime - Lunes 28 de diciembre"}], {"nombre": "Mega"}, "google")
+    rm.utiles([{"titulo": "Horóscopo de hoy domingo 28 de diciembre"}], {"nombre": "Cuenta"}, "instagram")
+    viejo = tmp_path / "descartes" / "2000-01-01.jsonl"
+    viejo.parent.mkdir(parents=True)
+    viejo.write_text("{}\n")
+    rm.guardar_descartados()
+    archivos = sorted(p.name for p in (tmp_path / "descartes").glob("*.jsonl"))
+    assert len(archivos) == 1 and "2000-01-01.jsonl" not in archivos
+    texto = (tmp_path / "descartes" / archivos[0]).read_text()
+    assert "Meganoticias" in texto and "Horóscopo" not in texto
+
+
+
+def test_reglas_de_la_prueba_de_dos_semanas():
+    from afluentes.comun import es_ruido
+    base = {"fuente": "Medio", "canal": "google", "dominio": "medio.cl"}
+    for t in ["Programación de Hockey sobre césped para 26 de jul. de 2027",
+              "Programación de Mega para este domingo 27 de diciembre: Conoce el horario de Volverías con tu Ex? 2",
+              "Fulham vs. Brighton (26 de Dic., 2026) Estadísticas del equipo", "Resumen del partido Titans 20-14 Colts (20 de Dic., 2026)",
+              "Jet Set - Capítulo 82", "Gran Hermano Chile | Capítulo 6 | Temporada 3",
+              "Sorteo 3320 del Kino entregó premios de $1,4 millones: revisa los ganadores de este viernes"]:
+        assert es_ruido(base | {"titulo": t}) == "programa", t
+    for t in ["Andrea sufrirá descompensación tras ver la pieza de Javier sin sus juguetes en el capítulo 87 de La Baronesa",
+              "Los Bronces: gobierno reporta avances en medidas de mitigación, pero advierte que dejamos de creerle a la empresa",
+              "Avance del dengue por fenómeno de El Niño: quiénes son las víctimas preferidas de los mosquitos"]:
+        assert es_ruido(base | {"titulo": t}) is None, t
+
+
+def test_historico_casi_vacio_falla():
+    from afluentes.historico_gdelt import fallo
+    assert fallo({"consultas": 1025, "vacias": 990, "limitadas": 543, "fallidas": 0, "detenido": False})
+    assert fallo({"consultas": 100, "vacias": 85, "limitadas": 0, "fallidas": 0, "detenido": False})
+    assert fallo({"consultas": 100, "vacias": 30, "limitadas": 2, "fallidas": 0, "detenido": False}) == ""
