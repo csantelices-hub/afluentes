@@ -287,8 +287,8 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
     1. los pares que el equipo decidió en correcciones_ia.yaml: `no_unir` nunca se unen (ni por encadenamiento) y
        `unir` se unen siempre;
     2. las que tienen exactamente el mismo nombre;
-    3. las que tienen titulares casi iguales (similitud ≥ union_contenido.unir, 0,35): la misma noticia partida en dos
-       temas;
+    3. las que tienen titulares casi idénticos (similitud ≥ union_contenido.unir, 0,5): con 0,35 se unió sola la
+       imputación del CEO de Anglo con el Mapocho (0,37, diagnóstico del 28-dic);
     4. las dudosas los decide la IA, par por par, con el criterio y los casos del equipo: similitud entre
        union_contenido.dudar y unir, nombres muy parecidos o el mismo término de búsqueda. Antes el mismo término
        («Mapocho») las unía solo, y juntaba hechos distintos según la palabra que la IA eligiera ese día.
@@ -349,7 +349,7 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
             por_busqueda.setdefault(k, []).append(i)
     misma_busqueda = {(a, b) for idx in por_busqueda.values() for a in idx for b in idx if a < b}
     u = ajustes().get("union_contenido") or {}
-    umbral_unir, umbral_dudar = u.get("unir", 0.35), u.get("dudar", 0.15)
+    umbral_unir, umbral_dudar = u.get("unir", 0.5), u.get("dudar", 0.15)
     por_nombre = set(parecidas(narrativas))
     dudosos = []
     for i in range(n):
@@ -373,14 +373,20 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
             return f"«{x.get('nombre', '')}» — {x.get('resumen', '')}" + (f" [titulares: {tits}]" if tits else "")
         lista = "\n".join(f"{k}: A) {linea(i)}\n   B) {linea(j)}" for k, (i, j) in enumerate(dudosos))
         prompt = ("Cada número es un par de narrativas de la semana en medios y redes chilenas (A y B: nombre — resumen y "
-                  "dos titulares). Responde solo con JSON: la lista de los números de los pares que van juntos porque A y "
-                  "B son el mismo hecho concreto o uno es un efecto directo del otro: la misma renuncia, la misma votación, "
-                  "el mismo cambio de gabinete, el mismo derrame y lo que causó en el río (muerte de aves y peces, falta de "
-                  "agua); también si una lo cuenta en general y la otra por un detalle. No van juntos si solo comparten "
-                  "caso, área, lugar, empresa o protagonista: las decisiones de autoridades sobre un mismo caso (una "
-                  "clausura, una imputación, una querella, una renuncia, un pedido de renuncia) son hechos distintos entre "
-                  "sí y del hecho que las originó; dos leyes, bonos o nombramientos distintos tampoco se unen aunque se "
-                  "aprueben el mismo día; dos decisiones distintas del mismo ministro tampoco. Si ninguno, []."
+                  "dos titulares). Responde solo con JSON: la lista de los números de los pares que van juntos.\n"
+                  "Van juntos si A y B cuentan el mismo hecho, aunque lo nombren distinto, aunque uno lo cuente en general "
+                  "y el otro por un detalle, o si uno es un efecto directo del otro. Por ejemplo, «Contaminación del río "
+                  "Mapocho por Anglo American», «Crisis ambiental por derrames de Los Bronces», «Crisis hídrica del río "
+                  "Mapocho» y «Muerte de aves y peces en Los Leones» son todas el mismo derrame y sus efectos: van juntas. "
+                  "También van juntas dos partes de la misma renuncia, la misma votación o el mismo cambio de gabinete.\n"
+                  "Van separados si uno de los dos es una decisión o acción concreta de una autoridad, un tribunal, el "
+                  "Congreso o una institución sobre el caso (una clausura, una imputación, una querella, una renuncia, un "
+                  "pedido de renuncia): esa decisión es su propia narrativa, distinta del hecho que la originó y de las "
+                  "otras decisiones, aunque hable del mismo caso, empresa o lugar. Por ejemplo, «Clausura de Los Bronces "
+                  "por Sernageomin», «Imputación del CEO de Anglo American» y «Renuncia de Cristián Muga en ENAP» van "
+                  "separadas entre sí y del derrame. Tampoco se unen dos leyes, bonos o nombramientos distintos aunque se "
+                  "aprueben el mismo día, ni dos decisiones distintas del mismo ministro.\n"
+                  "Si ninguno va junto, responde []."
                   + _casos_union() + "\n\nPares:\n" + lista)
         try:
             texto = preguntar_claude("fusion", prompt, 300, cliente)
@@ -469,13 +475,13 @@ def asignar_casos(narrativas: list[dict], cliente=None) -> dict:
 
 def fusionar(narrativas: list[dict], maximo: int = 60, registro: list | None = None) -> list[dict]:
     """Antes de revisarlos con IA, junta los grupos que son claramente la misma noticia partida en dos temas
-    (titulares muy parecidos: similitud ≥ union_contenido.unir). Antes lo hacía la IA mirando 3 titulares por
+    (titulares muy parecidos: similitud ≥ union_contenido.previa). Antes lo hacía la IA mirando 3 titulares por
     grupo, y a veces juntaba cosas distintas: el 22-dic-2026 pegó un grupo de deporte con el IFE para cesantes y la
     mezcla se descartó. Las dudas finas se resuelven después, con los grupos ya limpios (unir_repetidas)."""
     cand = narrativas[:maximo]
     if len(cand) < 2:
         return narrativas
-    umbral = (ajustes().get("union_contenido") or {}).get("unir", 0.35)
+    umbral = (ajustes().get("union_contenido") or {}).get("previa", 0.25)
     S = similitud_contenido(cand)
     padre = list(range(len(cand)))
 

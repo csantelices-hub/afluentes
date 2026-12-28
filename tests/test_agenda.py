@@ -200,7 +200,7 @@ def test_al_llenar_no_se_juntan_las_que_ya_estaban(monkeypatch):
     import numpy as np
     from afluentes import marcos
     ns = [{"nombre": "Mapocho"}, {"nombre": "Querella contra Anglo"}, {"nombre": "Derrames de Los Bronces"}]
-    S = np.array([[1, 0.10, 0.26], [0.10, 1, 0.35], [0.26, 0.35, 1]])
+    S = np.array([[1, 0.10, 0.6], [0.10, 1, 0.7], [0.6, 0.7, 1]])  # las dos casi idénticas a la nueva
     monkeypatch.setattr(marcos, "similitud_contenido", lambda x: S)
     monkeypatch.setattr(marcos, "_juntar", lambda g: {"nombre": " + ".join(x["nombre"] for x in g)})
     monkeypatch.setattr(marcos, "_cliente", lambda: None)
