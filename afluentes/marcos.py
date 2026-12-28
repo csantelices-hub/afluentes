@@ -584,7 +584,8 @@ def clasificar(narrativas: list[dict], min_fuentes: int = 3) -> dict:
                 # Antes solo quedaba en el log: ahora sale en la revisión semanal y como aviso en el tablero.
                 uso.setdefault("detalle", []).append({"id": n["id"], "tema": n.get("tema"), "nombre": "",
                                                       "fuentes": [len({a["fuente"] for a in n["articulos"]})] * 2,
-                                                      "queda": False, "motivo": "la IA falló dos veces: no se revisó"})
+                                                      "queda": False, "motivo": "la IA falló dos veces: no se revisó",
+                                                      "ejemplos": [a["titulo"][:140] for a in n["articulos"][:3]]})
                 continue
         if res is None and n["id"] in cache:  # sin IA hoy: se usa el nombre que tuvo antes
             n.update(cache[n["id"]])
@@ -617,8 +618,10 @@ def clasificar(narrativas: list[dict], min_fuentes: int = 3) -> dict:
             if not queda:
                 n["descartar"] = True
                 uso["descartadas"] += 1
+            # Con titulares de ejemplo: la revisión de los lunes se los muestra a Cata para decidir sin abrir los datos.
             uso.setdefault("detalle", []).append({"id": n["id"], "tema": n.get("tema"), "nombre": res.get("nombre"),
-                                                  "fuentes": [f_antes, f_despues], "queda": queda, "motivo": motivo})
+                                                  "fuentes": [f_antes, f_despues], "queda": queda, "motivo": motivo,
+                                                  "ejemplos": [a["titulo"][:140] for a in (n["articulos"] or previos_grupo)[:3]]})
             log.info("Narrativa %s «%s» (%s → %s fuentes): %s — %s", n["id"], res.get("nombre") or "sin nombre",
                      f_antes, f_despues, "queda" if queda else "fuera", motivo)
         uso[res["por"]] += 1

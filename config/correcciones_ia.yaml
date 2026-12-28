@@ -60,12 +60,8 @@ ejemplos:
      motivo: "ambas son economía, como el bono por hijo"}
   - {fecha: 2026-12-28, narrativa: "Reajuste del sector público aprobado por el Congreso", decision: queda,
      motivo: "separar: es otro hecho que el bono de hasta $100 mil por hijo; no se unen"}
-  - {fecha: 2026-12-28, narrativa: "Imputación del CEO de Anglo American", decision: "tema:medio_ambiente",
-     motivo: "pertenece a la crisis del Mapocho"}
   - {fecha: 2026-12-28, narrativa: "Imputación del CEO de Anglo American", decision: queda,
      motivo: "pertenece a la crisis del Mapocho, pero es un tema distinto de la renuncia de Muga en ENAP: no se unen"}
-  - {fecha: 2026-12-28, narrativa: "Renuncia de Cristián Muga en ENAP", decision: "tema:medio_ambiente",
-     motivo: "medio ambiente: pertenece a la crisis del Mapocho"}
   - {fecha: 2026-12-28, narrativa: "Renuncia de Cristián Muga en ENAP", decision: queda,
      motivo: "pertenece a la crisis del Mapocho, pero es un tema distinto de la imputación del CEO de Anglo American: no se unen"}
   - {fecha: 2026-12-28, narrativa: "Cámara pide renuncia de ministra Toledo", decision: "tema:gobierno_politica",
