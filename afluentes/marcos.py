@@ -249,15 +249,19 @@ def _raices(texto: str) -> set[str]:
     return {w[:5] for w in normalizar(texto or "").split() if w not in _VACIAS and len(w) > 2}
 
 
-def coincide(nombre: str, referencia: str) -> bool:
+def coincide(nombre: str, referencia: str, estricto: bool = False) -> bool:
     """Si el nombre de una narrativa corresponde a uno anotado por el equipo: la IA cambia un poco el nombre de un día
-    a otro («Renuncia de Muga a directorio de ENAP» / «Renuncia de Cristián Muga en ENAP»)."""
+    a otro («Renuncia de Muga a directorio de ENAP» / «Renuncia de Cristián Muga en ENAP»). `estricto` (para unir a la
+    fuerza): casi las mismas palabras en los dos nombres; si no, «Clausura de Los Bronces por derrame en el río
+    Mapocho» calzaría con «Derrame minero en el río Mapocho»."""
     a, b = _raices(nombre), _raices(referencia)
     comunes = a & b
-    return bool(a and b) and len(comunes) >= 2 and len(comunes) / min(len(a), len(b)) >= 0.6
+    if not (a and b) or len(comunes) < 2:
+        return False
+    return len(comunes) / (len(a | b) if estricto else min(len(a), len(b))) >= 0.6
 
 
-def pares_del_equipo(narrativas: list[dict], clave: str) -> list[tuple[int, int, dict]]:
+def pares_del_equipo(narrativas: list[dict], clave: str, estricto: bool = False) -> list[tuple[int, int, dict]]:
     """Pares de la lista que el equipo anotó en correcciones_ia.yaml (`no_unir` o `unir`)."""
     salida = []
     for p in correcciones()[clave]:
@@ -265,7 +269,8 @@ def pares_del_equipo(narrativas: list[dict], clave: str) -> list[tuple[int, int,
             for j in range(i + 1, len(narrativas)):
                 y = narrativas[j]
                 nx, ny = x.get("nombre") or "", y.get("nombre") or ""
-                if (coincide(nx, p["a"]) and coincide(ny, p["b"])) or (coincide(nx, p["b"]) and coincide(ny, p["a"])):
+                if ((coincide(nx, p["a"], estricto) and coincide(ny, p["b"], estricto))
+                        or (coincide(nx, p["b"], estricto) and coincide(ny, p["a"], estricto))):
                     salida.append((i, j, p))
     return salida
 
@@ -285,7 +290,7 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
     con la muerte de aves y la crisis hídrica). Las decisiones de autoridades sobre un caso (clausura, imputación,
     renuncias) son narrativas aparte, que después se agrupan bajo el caso (asignar_casos). En este orden:
     1. los pares que el equipo decidió en correcciones_ia.yaml: `no_unir` nunca se unen (ni por encadenamiento) y
-       `unir` se unen siempre;
+       `unir` se unen si los nombres calzan casi igual (si calzan a medias, el par va a la IA);
     2. las que tienen exactamente el mismo nombre;
     3. las que tienen titulares casi idénticos (similitud ≥ union_contenido.unir, 0,5): con 0,35 se unió sola la
        imputación del CEO de Anglo con el Mapocho (0,37, diagnóstico del 28-dic);
@@ -332,9 +337,12 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
         padre[ri] = rj
         return True
 
-    for i, j, _ in pares_del_equipo(narrativas, "unir"):
+    # Los que el equipo unió se unen solos si el nombre calza casi igual; si calza a medias, los decide la IA (que ve
+    # los casos del equipo en el prompt).
+    for i, j, _ in pares_del_equipo(narrativas, "unir", estricto=True):
         if unir(i, j):
             anotar(i, j, "el equipo las unió")
+    unir_a_medias = {(i, j) for i, j, _ in pares_del_equipo(narrativas, "unir")}
     visto = {}
     for i, x in enumerate(narrativas):
         k = normalizar(x.get("nombre") or "").strip()
@@ -362,7 +370,7 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
                              narrativas[j].get("nombre"))
                     anotar(i, j, "contenido")
             elif (S[i, j] >= umbral_dudar or ((i, j) in por_nombre and S[i, j] >= umbral_dudar / 2)
-                  or (i, j) in misma_busqueda):
+                  or (i, j) in misma_busqueda or (i, j) in unir_a_medias):
                 dudosos.append((i, j))
     dudosos = [(i, j) for i, j in dudosos if raiz(i) != raiz(j) and not choca(raiz(i), raiz(j))]
     cliente = _cliente() if dudosos else None

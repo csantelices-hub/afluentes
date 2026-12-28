@@ -287,3 +287,17 @@ def test_casos_agrupan_y_ordenan(monkeypatch, tmp_path):
              {"id": "e", "caso": "", "tema": "economia", "intensidad": 80}]
     metricas.ordenar(filas, {"temas_arriba": ["medio_ambiente", "energia_mineria"]})
     assert [f["id"] for f in filas] == ["a", "c", "b", "e", "d"]  # el caso va junto dentro de su bloque
+
+
+def test_unir_del_equipo_no_fuerza_nombres_a_medias(monkeypatch):
+    import numpy as np
+    from afluentes import marcos
+    ns = [{"nombre": "Derrame minero en el río Mapocho"}, {"nombre": "Clausura de Los Bronces por derrame en el río Mapocho"}]
+    monkeypatch.setattr(marcos, "similitud_contenido", lambda x: np.array([[1, 0.05], [0.05, 1]]))
+    monkeypatch.setattr(marcos, "_juntar", lambda g: {"nombre": " + ".join(x["nombre"] for x in g)})
+    monkeypatch.setattr(marcos, "_muestra", lambda x: [])
+    monkeypatch.setattr(marcos, "_cliente", lambda: object())
+    monkeypatch.setattr(marcos, "correcciones", _equipo(unir=[("Derrame minero en el río Mapocho", "Crisis hídrica del río Mapocho")]))
+    pedidos = []
+    monkeypatch.setattr(marcos, "preguntar_claude", lambda t, prompt, *x: pedidos.append(prompt) or "[]")
+    assert len(marcos.unir_repetidas(ns)) == 2 and len(pedidos) == 1  # no se unen a la fuerza: decide la IA
