@@ -369,7 +369,7 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
     if cliente:
         def linea(i):
             x = narrativas[i]
-            tits = " / ".join(a["titulo"][:110] for a in _muestra(x)[:2]) if x.get("articulos") else ""
+            tits = " / ".join(a["titulo"][:110] for a in _muestra(x)[:4]) if x.get("articulos") else ""
             return f"«{x.get('nombre', '')}» — {x.get('resumen', '')}" + (f" [titulares: {tits}]" if tits else "")
         lista = "\n".join(f"{k}: A) {linea(i)}\n   B) {linea(j)}" for k, (i, j) in enumerate(dudosos))
         prompt = ("Cada número es un par de narrativas de la semana en medios y redes chilenas (A y B: nombre — resumen y "
@@ -378,7 +378,9 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
                   "y el otro por un detalle, o si uno es un efecto directo del otro. Por ejemplo, «Contaminación del río "
                   "Mapocho por Anglo American», «Crisis ambiental por derrames de Los Bronces», «Crisis hídrica del río "
                   "Mapocho» y «Muerte de aves y peces en Los Leones» son todas el mismo derrame y sus efectos: van juntas. "
-                  "También van juntas dos partes de la misma renuncia, la misma votación o el mismo cambio de gabinete.\n"
+                  "También van juntas dos partes de la misma renuncia, la misma votación o el mismo cambio de gabinete. "
+                  "Un relato general de la crisis o del caso (balances, cronologías, «crisis ambiental por…») va junto "
+                  "con el hecho principal que relata (el derrame), aunque mencione de paso alguna decisión.\n"
                   "Van separados si uno de los dos es una decisión o acción concreta de una autoridad, un tribunal, el "
                   "Congreso o una institución sobre el caso (una clausura, una imputación, una querella, una renuncia, un "
                   "pedido de renuncia): esa decisión es su propia narrativa, distinta del hecho que la originó y de las "
