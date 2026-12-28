@@ -207,3 +207,83 @@ def test_al_llenar_no_se_juntan_las_que_ya_estaban(monkeypatch):
     salida = marcos.unir_repetidas(ns, distintas=2)
     assert len(salida) == 2  # la nueva se une a una sola; Mapocho y la querella siguen separadas
     assert sum("Mapocho" in x["nombre"] for x in salida) == 1 and sum("Querella" in x["nombre"] for x in salida) == 1
+
+
+def _equipo(no_unir=(), unir=()):
+    return lambda: {"criterios": [], "ejemplos": [], "no_unir": [dict(a=a, b=b) for a, b in no_unir],
+                    "unir": [dict(a=a, b=b) for a, b in unir]}
+
+
+def test_nombres_del_equipo_se_reconocen_aunque_cambien():
+    from afluentes import marcos
+    assert marcos.coincide("Renuncia de Muga a directorio de ENAP", "Renuncia de Cristián Muga en ENAP")
+    assert marcos.coincide("Declaración como imputado de CEO de Anglo American", "Imputación del CEO de Anglo American")
+    assert not marcos.coincide("Querella del CDE contra ejecutivos de Anglo American", "Imputación del CEO de Anglo American")
+    assert not marcos.coincide("Cámara pide renuncia de ministra Toledo", "Renuncia de Cristián Muga en ENAP")
+
+
+def test_equipo_separa_aunque_se_parezcan_y_sin_encadenar(monkeypatch):
+    import numpy as np
+    from afluentes import marcos
+    ns = [{"nombre": "Bono de hasta $100 mil por hijo"}, {"nombre": "Reajuste del sector público aprobado"},
+          {"nombre": "Congreso despacha leyes antes del receso"}]
+    # muy parecidas todas: sin la decisión del equipo se unirían las tres por contenido
+    S = np.array([[1, 0.5, 0.5], [0.5, 1, 0.5], [0.5, 0.5, 1]])
+    monkeypatch.setattr(marcos, "similitud_contenido", lambda x: S)
+    monkeypatch.setattr(marcos, "_juntar", lambda g: {"nombre": " + ".join(x["nombre"] for x in g)})
+    monkeypatch.setattr(marcos, "_cliente", lambda: None)
+    monkeypatch.setattr(marcos, "correcciones", _equipo(no_unir=[("Reajuste del sector público aprobado por el Congreso",
+                                                                    "Bono de hasta $100 mil por hijo")]))
+    reg = []
+    salida = [x["nombre"] for x in marcos.unir_repetidas(ns, reg)]
+    assert len(salida) == 2 and not any("Bono" in x and "Reajuste" in x for x in salida)
+    assert reg[0]["por"] == "el equipo las separó"
+
+
+def test_equipo_une_efectos_directos(monkeypatch):
+    import numpy as np
+    from afluentes import marcos
+    ns = [{"nombre": "Derrame minero en el río Mapocho"}, {"nombre": "Muerte de aves y peces en Los Leones"}]
+    monkeypatch.setattr(marcos, "similitud_contenido", lambda x: np.array([[1, 0.05], [0.05, 1]]))
+    monkeypatch.setattr(marcos, "_juntar", lambda g: {"nombre": " + ".join(x["nombre"] for x in g)})
+    monkeypatch.setattr(marcos, "_cliente", lambda: None)
+    monkeypatch.setattr(marcos, "correcciones", _equipo(unir=[("Derrame minero en el río Mapocho",
+                                                                 "Muerte de aves y peces en Los Leones")]))
+    assert len(marcos.unir_repetidas(ns)) == 1
+
+
+def test_misma_busqueda_la_decide_la_ia(monkeypatch):
+    import numpy as np
+    from afluentes import marcos
+    ns = [{"nombre": "Derrame minero en el río Mapocho", "busqueda": "Mapocho"},
+          {"nombre": "Clausura de Los Bronces", "busqueda": "Mapocho"}]
+    monkeypatch.setattr(marcos, "similitud_contenido", lambda x: np.array([[1, 0.05], [0.05, 1]]))
+    monkeypatch.setattr(marcos, "_juntar", lambda g: {"nombre": " + ".join(x["nombre"] for x in g)})
+    monkeypatch.setattr(marcos, "_muestra", lambda x: [])
+    monkeypatch.setattr(marcos, "_cliente", lambda: object())
+    monkeypatch.setattr(marcos, "correcciones", _equipo(no_unir=[("Bono por hijo", "Reajuste sector público")]))
+    pedidos = []
+    monkeypatch.setattr(marcos, "preguntar_claude", lambda t, prompt, *x: pedidos.append(prompt) or "[]")
+    reg = []
+    assert len(marcos.unir_repetidas(ns, reg)) == 2  # antes la misma búsqueda las unía sola
+    assert len(pedidos) == 1 and "Bono por hijo" in pedidos[0]  # la IA ve los casos del equipo
+    assert reg[-1]["por"] == "la IA las separó"
+
+
+def test_casos_agrupan_y_ordenan(monkeypatch, tmp_path):
+    from afluentes import marcos, metricas
+    (tmp_path / "estado").mkdir()
+    monkeypatch.setattr(marcos, "DATOS", tmp_path)
+    ns = [{"nombre": "Derrame en el Mapocho", "id": "a"}, {"nombre": "Bono por hijo", "id": "b"},
+          {"nombre": "Clausura de Los Bronces", "id": "c"}]
+    monkeypatch.setattr(marcos, "preguntar_claude", lambda *x: '{"0": "Crisis del Mapocho", "2": "Crisis del Mapocho", "1": "Solo"}')
+    casos = marcos.asignar_casos(ns, object())
+    assert casos == {"Crisis del Mapocho": ["Derrame en el Mapocho", "Clausura de Los Bronces"]}
+    assert ns[1]["caso"] == ""  # un caso con una sola narrativa no agrupa
+    filas = [{"id": "a", "caso": "Crisis del Mapocho", "tema": "medio_ambiente", "intensidad": 200},
+             {"id": "b", "caso": "", "tema": "medio_ambiente", "intensidad": 100},
+             {"id": "c", "caso": "Crisis del Mapocho", "tema": "energia_mineria", "intensidad": 40},
+             {"id": "d", "caso": "Crisis del Mapocho", "tema": "gobierno_politica", "intensidad": 30},
+             {"id": "e", "caso": "", "tema": "economia", "intensidad": 80}]
+    metricas.ordenar(filas, {"temas_arriba": ["medio_ambiente", "energia_mineria"]})
+    assert [f["id"] for f in filas] == ["a", "c", "b", "e", "d"]  # el caso va junto dentro de su bloque

@@ -14,6 +14,10 @@ criterios:
   - "Bonos, IFE, subsidios y ayudas del Estado en plata van en economía, aunque sean para cesantes."
   - "Los accidentes de tránsito (choques, atropellos, volcamientos) van en vivienda_ciudad, aunque haya detenidos
     (Cata, 23 dic)."
+  - "Dos narrativas se unen solo si son el mismo hecho o sus efectos directos (el derrame del Mapocho junta la muerte
+    de aves y peces y la crisis hídrica). Las decisiones de autoridades sobre un caso (clausuras, imputaciones,
+    querellas, renuncias, pedidos de renuncia) son narrativas aparte, distintas entre sí, y se agrupan bajo el caso
+    (Cata, 28 dic)."
 
 ejemplos:
   - {fecha: 2026-12-22, narrativa: "Rechazo al IFE para cesantes en el Senado", decision: "tema:economia",
@@ -47,3 +51,20 @@ ejemplos:
      motivo: "pertenece a la crisis del Mapocho, pero es un tema distinto de la imputación del CEO de Anglo American: no se unen"}
   - {fecha: 2026-12-28, narrativa: "Cámara pide renuncia de ministra Toledo", decision: "tema:gobierno_politica",
      motivo: "gobierno"}
+
+# Uniones que el equipo decidió (se reconocen por las palabras del nombre, aunque cambie un poco de un día a otro).
+# no_unir: hechos distintos, nunca se unen, ni siquiera con titulares muy parecidos.
+# unir: el mismo hecho o un efecto directo; se unen siempre que aparezcan las dos.
+no_unir:
+  - {fecha: 2026-12-22, a: "Debate sobre revisar la Ley de 40 Horas", b: "Renuncia de Tomás Rau al Ministerio del Trabajo",
+     motivo: "es otro hecho que la renuncia de Rau y el cambio de gabinete"}
+  - {fecha: 2026-12-28, a: "Bono de hasta $100 mil por hijo", b: "Reajuste del sector público aprobado por el Congreso",
+     motivo: "separar: ambas son economía, pero son hechos distintos"}
+  - {fecha: 2026-12-28, a: "Imputación del CEO de Anglo American", b: "Renuncia de Cristián Muga en ENAP",
+     motivo: "pertenecen a la crisis del Mapocho, pero entre ellas son temas distintos"}
+
+unir:
+  - {fecha: 2026-12-28, a: "Derrame minero en el río Mapocho", b: "Muerte de aves y peces en Los Leones",
+     motivo: "efecto directo del derrame"}
+  - {fecha: 2026-12-28, a: "Derrame minero en el río Mapocho", b: "Crisis hídrica del río Mapocho",
+     motivo: "efecto directo del derrame"}

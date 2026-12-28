@@ -12,6 +12,7 @@ Sin clave o si falla, usa las palabras de cada marco de config/marcos.yaml.
 """
 from __future__ import annotations
 
+import datetime as dt
 import json
 import os
 from collections import Counter
@@ -19,8 +20,8 @@ from collections import Counter
 import numpy as np
 from sklearn.metrics.pairwise import cosine_similarity
 
-from .comun import (DATOS, preguntar_claude, ajustes, contiene, correcciones, escribir_json, extraer_json, leer_json, log,
-                    marcos, nichos, normalizar)
+from .comun import (DATOS, preguntar_claude, ajustes, contiene, correcciones, escribir_json, extraer_json, hoy, leer_json,
+                    log, marcos, nichos, normalizar)
 
 CACHE = DATOS / "estado" / "marcos_cache.json"
 
@@ -243,27 +244,67 @@ def similitud_contenido(narrativas: list[dict]) -> np.ndarray:
     return cosine_similarity(X)
 
 
+def _raices(texto: str) -> set[str]:
+    """Palabras del nombre recortadas a 5 letras: «imputación» e «imputado» cuentan como la misma."""
+    return {w[:5] for w in normalizar(texto or "").split() if w not in _VACIAS and len(w) > 2}
+
+
+def coincide(nombre: str, referencia: str) -> bool:
+    """Si el nombre de una narrativa corresponde a uno anotado por el equipo: la IA cambia un poco el nombre de un día
+    a otro («Renuncia de Muga a directorio de ENAP» / «Renuncia de Cristián Muga en ENAP»)."""
+    a, b = _raices(nombre), _raices(referencia)
+    comunes = a & b
+    return bool(a and b) and len(comunes) >= 2 and len(comunes) / min(len(a), len(b)) >= 0.6
+
+
+def pares_del_equipo(narrativas: list[dict], clave: str) -> list[tuple[int, int, dict]]:
+    """Pares de la lista que el equipo anotó en correcciones_ia.yaml (`no_unir` o `unir`)."""
+    salida = []
+    for p in correcciones()[clave]:
+        for i, x in enumerate(narrativas):
+            for j in range(i + 1, len(narrativas)):
+                y = narrativas[j]
+                nx, ny = x.get("nombre") or "", y.get("nombre") or ""
+                if (coincide(nx, p["a"]) and coincide(ny, p["b"])) or (coincide(nx, p["b"]) and coincide(ny, p["a"])):
+                    salida.append((i, j, p))
+    return salida
+
+
+def _casos_union() -> str:
+    """Los pares que el equipo ya decidió, para el prompt de la IA que une narrativas."""
+    c = correcciones()
+    lineas = [f"- «{p['a']}» y «{p['b']}»: {'van juntas' if k == 'unir' else 'van separadas'}"
+              + (f" ({p['motivo']})" if p.get("motivo") else "") for k in ("unir", "no_unir") for p in c[k]]
+    return "\n\nCasos ya decididos por el equipo (aplica el mismo criterio a pares parecidos):\n" + "\n".join(lineas) if lineas else ""
+
+
 def unir_repetidas(narrativas: list[dict], registro: list | None = None, distintas: int = 0) -> list[dict]:
     """Después de nombrarlas: une narrativas que son el mismo hecho y quedaron separadas.
 
-    Las narrativas se buscan dentro de cada tema, y una misma noticia puede caer en dos temas (la renuncia de un
-    ministro, en «Gobierno» y en «Trabajo»). Se unen, en este orden:
-    1. las que tienen igual término de búsqueda o igual nombre;
-    2. las que tienen titulares muy parecidos (similitud ≥ union_contenido.unir, por defecto 0,25);
-    3. las dudosas (similitud entre union_contenido.dudar y unir, o nombres muy parecidos): las decide la IA, par
-       por par. Antes la IA revisaba la lista entera y su juicio cambiaba de una corrida a otra.
-    Con similitud menor que union_contenido.dudar no se unen nunca. Si se pasa `registro`, se anota ahí cada unión
-    y cada par que la IA separó (para la revisión semanal). Las primeras `distintas` ya se revisaron entre sí (al
-    llenar): no se juntan unas con otras, ni siquiera a través de una nueva parecida a dos de ellas (el 25-dic una
-    candidata de relleno pegó la querella contra Anglo con el Mapocho)."""
+    Criterio de Cata (28-dic-2026): se unen solo si son el mismo hecho o sus efectos directos (el derrame del Mapocho
+    con la muerte de aves y la crisis hídrica). Las decisiones de autoridades sobre un caso (clausura, imputación,
+    renuncias) son narrativas aparte, que después se agrupan bajo el caso (asignar_casos). En este orden:
+    1. los pares que el equipo decidió en correcciones_ia.yaml: `no_unir` nunca se unen (ni por encadenamiento) y
+       `unir` se unen siempre;
+    2. las que tienen exactamente el mismo nombre;
+    3. las que tienen titulares casi iguales (similitud ≥ union_contenido.unir, 0,35): la misma noticia partida en dos
+       temas;
+    4. las dudosas los decide la IA, par por par, con el criterio y los casos del equipo: similitud entre
+       union_contenido.dudar y unir, nombres muy parecidos o el mismo término de búsqueda. Antes el mismo término
+       («Mapocho») las unía solo, y juntaba hechos distintos según la palabra que la IA eligiera ese día.
+    Con similitud menor que dudar no se unen nunca, salvo por el equipo. Todo se anota en `registro` (para la revisión
+    semanal). Las primeras `distintas` ya se revisaron entre sí (al llenar): no se juntan unas con otras, ni siquiera
+    a través de una nueva parecida a dos de ellas (el 25-dic una candidata de relleno pegó la querella contra Anglo con
+    el Mapocho)."""
     registro = registro if registro is not None else []
+    n = len(narrativas)
+    if n < 2:
+        return narrativas
+    S = similitud_contenido(narrativas)
 
     def anotar(i, j, por):
         registro.append({"a": narrativas[i].get("nombre"), "b": narrativas[j].get("nombre"),
                          "similitud": round(float(S[i, j]), 2), "por": por})
-    n = len(narrativas)
-    if n < 2:
-        return narrativas
     padre = list(range(n))
 
     def raiz(i):
@@ -275,25 +316,40 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
     def con_fija(r):
         return any(raiz(k) == r for k in range(distintas))
 
+    # Pares que no pueden quedar juntos, ni directo ni por encadenamiento (A=B y B=C uniría A con C).
+    separados = []
+    for i, j, _ in pares_del_equipo(narrativas, "no_unir"):
+        separados.append((i, j))
+        anotar(i, j, "el equipo las separó")
+
+    def choca(ri, rj):
+        return any({raiz(a), raiz(b)} == {ri, rj} for a, b in separados)
+
     def unir(i, j):
         ri, rj = raiz(i), raiz(j)
-        if ri == rj or (con_fija(ri) and con_fija(rj)):
+        if ri == rj or (con_fija(ri) and con_fija(rj)) or choca(ri, rj):
             return False
         padre[ri] = rj
         return True
 
-    for campo in ("busqueda", "nombre"):
-        visto = {}
-        for i, x in enumerate(narrativas):
-            k = normalizar(x.get(campo) or "").strip()
-            if k:
-                if k in visto:
-                    unir(i, visto[k])
-                else:
-                    visto[k] = i
+    for i, j, _ in pares_del_equipo(narrativas, "unir"):
+        if unir(i, j):
+            anotar(i, j, "el equipo las unió")
+    visto = {}
+    for i, x in enumerate(narrativas):
+        k = normalizar(x.get("nombre") or "").strip()
+        if k in visto and unir(i, visto[k]):
+            anotar(visto[k], i, "mismo nombre")
+        elif k:
+            visto.setdefault(k, i)
+    por_busqueda = {}
+    for i, x in enumerate(narrativas):
+        k = normalizar(x.get("busqueda") or "").strip()
+        if k:
+            por_busqueda.setdefault(k, []).append(i)
+    misma_busqueda = {(a, b) for idx in por_busqueda.values() for a in idx for b in idx if a < b}
     u = ajustes().get("union_contenido") or {}
-    umbral_unir, umbral_dudar = u.get("unir", 0.25), u.get("dudar", 0.15)
-    S = similitud_contenido(narrativas)
+    umbral_unir, umbral_dudar = u.get("unir", 0.35), u.get("dudar", 0.15)
     por_nombre = set(parecidas(narrativas))
     dudosos = []
     for i in range(n):
@@ -305,9 +361,10 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
                     log.info("Narrativas unidas por contenido (%.2f): «%s» + «%s»", S[i, j], narrativas[i].get("nombre"),
                              narrativas[j].get("nombre"))
                     anotar(i, j, "contenido")
-            elif S[i, j] >= umbral_dudar or ((i, j) in por_nombre and S[i, j] >= umbral_dudar / 2):
+            elif (S[i, j] >= umbral_dudar or ((i, j) in por_nombre and S[i, j] >= umbral_dudar / 2)
+                  or (i, j) in misma_busqueda):
                 dudosos.append((i, j))
-    dudosos = [(i, j) for i, j in dudosos if raiz(i) != raiz(j)]
+    dudosos = [(i, j) for i, j in dudosos if raiz(i) != raiz(j) and not choca(raiz(i), raiz(j))]
     cliente = _cliente() if dudosos else None
     if cliente:
         def linea(i):
@@ -316,39 +373,43 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
             return f"«{x.get('nombre', '')}» — {x.get('resumen', '')}" + (f" [titulares: {tits}]" if tits else "")
         lista = "\n".join(f"{k}: A) {linea(i)}\n   B) {linea(j)}" for k, (i, j) in enumerate(dudosos))
         prompt = ("Cada número es un par de narrativas de la semana en medios y redes chilenas (A y B: nombre — resumen y "
-                  "dos titulares). Responde solo con JSON: la lista de los números de los pares donde A y B son el mismo "
-                  "hecho o debate concreto (la misma renuncia, el mismo cambio de gabinete, el mismo caso de "
-                  "contaminación), también si una lo cuenta en general y la otra por un detalle. No son el mismo si solo "
-                  "comparten área o protagonista (dos decisiones distintas del mismo ministro no se unen). Si ninguno, [].\n\n"
-                  + lista)
+                  "dos titulares). Responde solo con JSON: la lista de los números de los pares que van juntos porque A y "
+                  "B son el mismo hecho concreto o uno es un efecto directo del otro: la misma renuncia, la misma votación, "
+                  "el mismo cambio de gabinete, el mismo derrame y lo que causó en el río (muerte de aves y peces, falta de "
+                  "agua); también si una lo cuenta en general y la otra por un detalle. No van juntos si solo comparten "
+                  "caso, área, lugar, empresa o protagonista: las decisiones de autoridades sobre un mismo caso (una "
+                  "clausura, una imputación, una querella, una renuncia, un pedido de renuncia) son hechos distintos entre "
+                  "sí y del hecho que las originó; dos leyes, bonos o nombramientos distintos tampoco se unen aunque se "
+                  "aprueben el mismo día; dos decisiones distintas del mismo ministro tampoco. Si ninguno, []."
+                  + _casos_union() + "\n\nPares:\n" + lista)
         try:
             texto = preguntar_claude("fusion", prompt, 300, cliente)
             si = {k for k in extraer_json(texto, "[") or [] if isinstance(k, int) and 0 <= k < len(dudosos)}
         except Exception as exc:
             log.warning("Claude no pudo revisar narrativas dudosas: %s", exc)
             si = set()
-        # Los pares que la IA separó no pueden quedar juntos por encadenamiento (A=B y B=C uniría A con C aunque
-        # la IA dijo que A y C son hechos distintos). Se aplican primero los pares más parecidos.
-        separados = [dudosos[k] for k in range(len(dudosos)) if k not in si]
-        for i, j in separados:
-            anotar(i, j, "la IA las separó")
-
-        def choca(i, j):
-            ri, rj = raiz(i), raiz(j)
-            return any({raiz(a), raiz(b)} == {ri, rj} for a, b in separados)
-
+        for k in range(len(dudosos)):
+            if k not in si:
+                separados.append(dudosos[k])
+                anotar(*dudosos[k], "la IA las separó")
+        # Se aplican primero los pares más parecidos.
         for k in sorted(si, key=lambda k: -S[dudosos[k]]):
             i, j = dudosos[k]
             if raiz(i) == raiz(j):
                 continue
-            if choca(i, j):
-                log.info("No se unen «%s» y «%s»: juntarlas uniría narrativas que la IA separó",
+            if choca(raiz(i), raiz(j)):
+                log.info("No se unen «%s» y «%s»: juntarlas uniría narrativas separadas",
                          narrativas[i].get("nombre"), narrativas[j].get("nombre"))
                 continue
             if unir(i, j):
                 log.info("Narrativas unidas por la IA (%.2f): «%s» + «%s»", S[i, j], narrativas[i].get("nombre"),
                          narrativas[j].get("nombre"))
                 anotar(i, j, "ia")
+    else:
+        # Sin IA (falta la clave): se mantiene lo de antes, el mismo término de búsqueda las une.
+        for i, j in dudosos:
+            if (i, j) in misma_busqueda and unir(i, j):
+                anotar(i, j, "misma búsqueda (sin IA)")
     grupos = {}
     for i in range(n):
         grupos.setdefault(raiz(i), []).append(narrativas[i])
@@ -359,7 +420,54 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
     return salida
 
 
-def fusionar(narrativas: list[dict], maximo: int = 60) -> list[dict]:
+def asignar_casos(narrativas: list[dict], cliente=None) -> dict:
+    """Agrupa bajo un caso las narrativas que son hechos distintos de un mismo caso más amplio (decisión de Cata,
+    28-dic-2026: el derrame, la clausura de Los Bronces, la imputación del CEO de Anglo y la renuncia de Muga son
+    narrativas separadas, agrupadas bajo «la crisis del Mapocho»). Marca n["caso"] (vacío si no comparte caso con
+    otra) y devuelve {caso: [nombres]}. Reusa los nombres de casos de los últimos 14 días para que no cambien."""
+    for x in narrativas:
+        x["caso"] = ""
+    if len(narrativas) < 2 or cliente is None:
+        return {}
+    ruta = DATOS / "estado" / "casos.json"
+    previos = leer_json(ruta, {})
+    lista = "\n".join(f"{k}: «{x.get('nombre', '')}» — {x.get('resumen', '')[:220]}" for k, x in enumerate(narrativas))
+    prompt = ("Estas son las narrativas de la semana en medios y redes chilenas (número: nombre — resumen). Algunas "
+              "pueden ser hechos distintos de un mismo caso más amplio: por ejemplo, el derrame de un río, la clausura de "
+              "la mina responsable, la imputación de su gerente y la renuncia de un funcionario ligado a la empresa son "
+              "parte de un mismo caso. Solo es el mismo caso si un hecho viene del otro o todos vienen del mismo origen; "
+              "no basta con compartir área, gobierno o protagonista (dos medidas económicas distintas no son un caso).\n"
+              "Responde solo con un objeto JSON {\"número\": \"nombre del caso\"} con las narrativas que comparten caso "
+              "con al menos otra de la lista; las demás no van. Nombre del caso: de 2 a 5 palabras, neutro, el mismo "
+              "para todas las del caso (por ejemplo, «Crisis del Mapocho»)."
+              + ("\nCasos de los días anteriores: usa el mismo nombre si es el mismo caso: " +
+                 ", ".join(f"«{c}»" for c in previos) if previos else "") + "\n\n" + lista)
+    try:
+        datos = extraer_json(preguntar_claude("casos", prompt, 300, cliente)) or {}
+    except Exception as exc:
+        log.warning("Claude no pudo agrupar las narrativas en casos: %s", exc)
+        return {}
+    casos = {}
+    for k, v in datos.items():
+        try:
+            i = int(k)
+        except (TypeError, ValueError):
+            continue
+        nombre = str(v or "").strip()
+        if 0 <= i < len(narrativas) and nombre:
+            casos.setdefault(nombre, []).append(i)
+    casos = {c: idx for c, idx in casos.items() if len(idx) >= 2}  # un caso con una sola narrativa no agrupa nada
+    for c, idx in casos.items():
+        for i in idx:
+            narrativas[i]["caso"] = c
+    hoy_ = hoy().isoformat()
+    limite = (hoy() - dt.timedelta(days=14)).isoformat()
+    previos = {c: f for c, f in previos.items() if f >= limite} | {c: hoy_ for c in casos}
+    escribir_json(ruta, previos)
+    return {c: [narrativas[i].get("nombre") for i in idx] for c, idx in casos.items()}
+
+
+def fusionar(narrativas: list[dict], maximo: int = 60, registro: list | None = None) -> list[dict]:
     """Antes de revisarlos con IA, junta los grupos que son claramente la misma noticia partida en dos temas
     (titulares muy parecidos: similitud ≥ union_contenido.unir). Antes lo hacía la IA mirando 3 titulares por
     grupo, y a veces juntaba cosas distintas: el 22-dic-2026 pegó un grupo de deporte con el IFE para cesantes y la
@@ -367,7 +475,7 @@ def fusionar(narrativas: list[dict], maximo: int = 60) -> list[dict]:
     cand = narrativas[:maximo]
     if len(cand) < 2:
         return narrativas
-    umbral = (ajustes().get("union_contenido") or {}).get("unir", 0.25)
+    umbral = (ajustes().get("union_contenido") or {}).get("unir", 0.35)
     S = similitud_contenido(cand)
     padre = list(range(len(cand)))
 
@@ -376,10 +484,15 @@ def fusionar(narrativas: list[dict], maximo: int = 60) -> list[dict]:
             padre[i] = padre[padre[i]]
             i = padre[i]
         return i
+    def ejemplo(x):
+        return (x.get("central") or (x.get("articulos") or [{}])[0].get("titulo") or x.get("id") or "")[:100]
     for i in range(len(cand)):
         for j in range(i + 1, len(cand)):
             if S[i, j] >= umbral and raiz(i) != raiz(j):
                 padre[raiz(j)] = raiz(i)
+                if registro is not None:  # para la revisión semanal: antes estas uniones no quedaban anotadas
+                    registro.append({"a": ejemplo(cand[i]), "b": ejemplo(cand[j]), "similitud": round(float(S[i, j]), 2),
+                                     "por": "antes de la IA"})
     grupos = {}
     for i in range(len(cand)):
         grupos.setdefault(raiz(i), []).append(cand[i])

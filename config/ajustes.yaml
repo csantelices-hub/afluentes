@@ -81,8 +81,10 @@ narrativas_relleno: 8
 narrativas_tope: 3
 # Unión de narrativas repetidas (marcos.unir_repetidas): con titulares tan parecidos como `unir` se unen solas;
 # entre `dudar` y `unir` las decide la IA par por par; bajo `dudar` no se unen nunca. Medido el 22-dic-2026:
-# los mismos casos partidos en dos temas daban 0,19 a 0,44, y noticias distintas 0,12 o menos.
-union_contenido: {unir: 0.25, dudar: 0.15}
+# los mismos casos partidos en dos temas daban 0,19 a 0,44, y noticias distintas 0,12 o menos. Cata (28-dic-2026):
+# solo se unen solas las casi iguales (0,35; con 0,25 se unieron el bono por hijo y el reajuste, con 0,26); lo demás
+# lo decide la IA con el criterio y los casos del equipo (config/correcciones_ia.yaml).
+union_contenido: {unir: 0.35, dudar: 0.15}
 # Los temas de arriba (temas_arriba) tienen más cupos: una noticia grande como Los Bronces se parte en varios grupos
 # y dejaba sin cupo a otras de medio ambiente (El Niño quedó fuera el 22-dic-2026).
 narrativas_tope_tema: {otros: 2, deporte_espectaculos: 1, tecnologia: 1, animales: 1, medio_ambiente: 6, energia_mineria: 5}

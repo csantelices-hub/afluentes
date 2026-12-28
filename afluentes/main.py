@@ -39,7 +39,8 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     previos = articulos_recientes(cfg["ventana_dias"], fecha.fromordinal(fecha.toordinal() - cfg["ventana_dias"]))
     agenda.clasificar(arts + previos)
 
-    todas = marcos.fusionar(narrativas.detectar(fecha, arts, previos))
+    previas = []  # grupos juntados antes de la IA (titulares casi iguales): se anotan para la revisión semanal
+    todas = marcos.fusionar(narrativas.detectar(fecha, arts, previos), registro=previas)
     # Se revisan algunas de más: la IA descarta las que son mezclas sin una noticia común.
     candidatas = narrativas.candidatas(todas, cfg["max_narrativas"] + cfg.get("narrativas_extra", 8),
                                        cfg.get("narrativas_tope_tema"), cfg.get("narrativas_tope", 3))
@@ -83,18 +84,20 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
             candidatas = candidatas + extra
             top = marcos.unir_repetidas(top + [n for n in extra if not n.get("descartar")], uniones, distintas=len(top))
             log.info("Faltaban %s narrativas: se revisaron %s candidatas más; quedan %s", falta, len(extra), len(top))
-    registro_ia = {"fecha": fecha.isoformat(), "candidatas": len(candidatas), "detalle": uso.pop("detalle", []),
-                   "uniones": uniones}
-    escribir_json(DATOS / "estado" / "narrativas_ia.json", registro_ia)
-    # Los últimos 8 días, para que la revisión semanal le muestre a Cata las decisiones dudosas de la semana.
-    semana_ia = leer_json(DATOS / "estado" / "narrativas_ia_semana.json", {})
-    semana_ia[fecha.isoformat()] = registro_ia
-    escribir_json(DATOS / "estado" / "narrativas_ia_semana.json", dict(sorted(semana_ia.items())[-8:]))
     # La comparación con la semana anterior se hace con los grupos ya limpios (antes se hacía con los grupos crudos).
     narrativas.semana_anterior(top, previos)
     top.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
     confirmadas = len(top)
     top = top[: cfg["max_narrativas"]]
+    # Hechos distintos de un mismo caso quedan separados, agrupados bajo el caso (Cata, 28-dic-2026).
+    casos = marcos.asignar_casos(top, marcos._cliente())
+    registro_ia = {"fecha": fecha.isoformat(), "candidatas": len(candidatas), "detalle": uso.pop("detalle", []),
+                   "uniones": uniones, "uniones_previas": previas, "casos": casos}
+    escribir_json(DATOS / "estado" / "narrativas_ia.json", registro_ia)
+    # Los últimos 8 días, para que la revisión semanal le muestre a Cata las decisiones dudosas de la semana.
+    semana_ia = leer_json(DATOS / "estado" / "narrativas_ia_semana.json", {})
+    semana_ia[fecha.isoformat()] = registro_ia
+    escribir_json(DATOS / "estado" / "narrativas_ia_semana.json", dict(sorted(semana_ia.items())[-8:]))
 
     terminos = [n["busqueda"] for n in top if n.get("busqueda")] + [t["busqueda"] for t in temas_fijos()]
     if con_red:

@@ -23,6 +23,10 @@
   no importa).
   GitHub usa hora universal: las horas en Chile cambian una hora con el horario de invierno.
 - «Diagnóstico IA» muestra por qué la IA deja o descarta cada narrativa candidata, sin publicar nada.
+- Uniones de narrativas (Cata, 28-dic-2026): se unen solo el mismo hecho o sus efectos directos; las decisiones de
+  autoridades sobre un caso (clausura, imputación, renuncias) son narrativas aparte, agrupadas bajo el caso («caso» en
+  cada narrativa). Solo se unen solas las casi iguales (`union_contenido.unir` 0,35); lo demás lo decide la IA con los
+  pares `no_unir` / `unir` de `config/correcciones_ia.yaml`, que se respetan siempre.
 - Criterios de la IA: `config/correcciones_ia.yaml` (criterios y casos que Cata decidió). La IA los lee en cada
   corrida; la revisión de los lunes le muestra a Cata las decisiones dudosas de la semana y anota ahí sus respuestas.
   El tablero muestra todo, ordenado: medio ambiente y energía y minería arriba (`temas_arriba` en ajustes), luego

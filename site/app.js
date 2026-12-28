@@ -176,10 +176,16 @@
     const filas = narr.map((n, i) => {
       const b = reg ? (n.regiones || {})[reg] : n.busquedas;
       const flecha = n.nueva ? "Nueva" : n.tendencia;
-      const sep = n.bloque && (i === 0 || narr[i - 1].bloque !== n.bloque)
+      const nuevoBloque = n.bloque && (i === 0 || narr[i - 1].bloque !== n.bloque);
+      const sep = nuevoBloque
         ? `<tr class="bloque"><td colspan="7" class="small" style="font-weight:600;background:#F1F3F5">${esc(BLOQUE[n.bloque] || "")}</td></tr>` : "";
-      return `${sep}<tr class="${n.id === S.sel ? "sel" : ""}">
-        <td><button type="button" class="linknar" data-id="${esc(n.id)}" aria-pressed="${n.id === S.sel}">${esc(n.nombre)}</button></td>
+      // Hechos distintos de un mismo caso van seguidos, bajo el nombre del caso (decisión de Cata, 28-dic-2026).
+      const delCaso = n.caso ? narr.filter((x) => x.caso === n.caso) : [];
+      const casoAca = delCaso.filter((x) => x.bloque === n.bloque).length;
+      const cab = n.caso && (nuevoBloque || i === 0 || narr[i - 1].caso !== n.caso)
+        ? `<tr class="caso"><td colspan="7" class="small" style="font-weight:600;padding-left:14px;border-left:4px solid var(--blue2)">Caso: ${esc(n.caso)} <span class="muted" style="font-weight:400">· ${delCaso.length} narrativas${delCaso.length > casoAca ? `, ${delCaso.length - casoAca} en el otro bloque` : ""}</span></td></tr>` : "";
+      return `${sep}${cab}<tr class="${n.id === S.sel ? "sel" : ""}">
+        <td${n.caso ? ' style="padding-left:14px;border-left:4px solid var(--blue2)"' : ""}><button type="button" class="linknar" data-id="${esc(n.id)}" aria-pressed="${n.id === S.sel}">${esc(n.nombre)}</button></td>
         <td><details><summary>${n.n_nichos} de ${tot}</summary><ul>${n.nichos.length ? n.nichos.map((x) => `<li>${esc(nNicho(x))}</li>`).join("") : "<li>Ninguno con 2 fuentes o más</li>"}</ul></details></td>
         <td>${b == null ? `<span class="muted">${!reg && n.sin_volumen ? "pocas búsquedas" : "sin dato"}</span>` : reg ? b : fmtB(b) + (b >= (S.datos.ajustes.trasciende.max_busquedas || 1e9) ? " o más" : "") + (n.busquedas_nuevo ? ' <span class="xs muted">(nuevo)</span>' : "")}${!reg && n.busquedas_viejas ? ' <span class="xs muted">(dato anterior)</span>' : ""}</td>
         <td>${num(n.intensidad)}${n.interacciones ? `<br><span class="xs muted">${num(n.interacciones)} interacciones IG</span>` : ""}${n.vistas ? `<br><span class="xs muted">${num(n.vistas)} vistas YouTube</span>` : ""}</td>
@@ -188,7 +194,7 @@
         <td><span class="t-${esc(flecha)}">${esc(flecha)}</span></td></tr>`;
     }).join("");
     $("narrativas").innerHTML = `
-      <div class="fila"><h2>Narrativas transversales</h2><span class="small muted">Primero medio ambiente, energía y minería; dentro de cada bloque, de más a menos publicaciones. Clic en el nombre para ver su detalle; en el número de nichos para ver cuáles</span></div>
+      <div class="fila"><h2>Narrativas transversales</h2><span class="small muted">Primero medio ambiente, energía y minería; dentro de cada bloque, de más a menos publicaciones. Los hechos distintos de un mismo caso van seguidos, bajo el nombre del caso. Clic en el nombre para ver su detalle; en el número de nichos para ver cuáles</span></div>
       <div class="tabla"><table><thead><tr>
         <th>Narrativa</th>
         <th>Nichos${tip("En cuántos nichos apareció la narrativa, contando solo los nichos donde la mencionan al menos 2 fuentes distintas de su canasta.")}</th>
@@ -219,7 +225,7 @@
     const tits = (n.titulares || []).map((t) => `<li><a class="ext" href="${url(t.enlace)}" target="_blank" rel="noopener noreferrer">${esc(t.titulo)}${EXT}</a> <span class="muted">· ${esc(t.fuente)} (${esc(nNicho(t.nicho))})</span></li>`).join("");
     $("detalle").innerHTML = `
       <div class="det-cab"><div style="display:flex;flex-direction:column;gap:4px"><div class="sobre">Detalle de la narrativa</div><h2 style="font-size:26px">${esc(n.nombre)}</h2>
-        <p class="small muted" style="margin:0">${n.resumen ? esc(n.resumen) + " · " : ""}${n.tema && n.tema !== "otros" ? "Tema: " + esc(((S.datos.agenda || {}).temas || []).find((t) => t.id === n.tema)?.nombre || n.tema) + " · " : ""}Marco: ${esc(nMarco(n.marco))} · ${CUAD[n.cuadrante]} · búsqueda en Google: «${esc(n.busqueda || "—")}»${n.grupos ? ` · grupos de nichos: ${n.grupos.length} de 5 · nichos con voces propias: ${(n.nichos_con_voces || []).length}` : ""}</p></div>
+        <p class="small muted" style="margin:0">${n.caso ? "Caso: " + esc(n.caso) + " (" + S.datos.narrativas.filter((x) => x.caso === n.caso).length + " narrativas) · " : ""}${n.resumen ? esc(n.resumen) + " · " : ""}${n.tema && n.tema !== "otros" ? "Tema: " + esc(((S.datos.agenda || {}).temas || []).find((t) => t.id === n.tema)?.nombre || n.tema) + " · " : ""}Marco: ${esc(nMarco(n.marco))} · ${CUAD[n.cuadrante]} · búsqueda en Google: «${esc(n.busqueda || "—")}»${n.grupos ? ` · grupos de nichos: ${n.grupos.length} de 5 · nichos con voces propias: ${(n.nichos_con_voces || []).length}` : ""}</p></div>
         <label class="campo">Narrativa <select id="selnar">${S.datos.narrativas.map((x) => `<option value="${esc(x.id)}"${x.id === n.id ? " selected" : ""}>${esc(corto(x.nombre))}</option>`).join("")}</select></label></div>
       <div class="det-cuerpo">
         <div style="display:flex;flex-direction:column;gap:8px;flex:none"><div style="font-weight:600">Búsquedas por región${tip("Índice de Google Trends por región en los últimos 7 días, de 0 a 100: 100 es la región donde el tema pesó más dentro de lo que se busca. No es la cantidad de búsquedas ni depende de la población.")}</div>
@@ -355,7 +361,7 @@
   function pintarUsoIA() {
     const u = S.datos.uso_ia;
     if (!u) { $("usoia").innerHTML = ""; return; }
-    const c = u.corrida || {}, NOM = { agenda: "temas de agenda", narrativas: "nombres de narrativas", fusion: "juntar narrativas", lectura: "minuta semanal" };
+    const c = u.corrida || {}, NOM = { agenda: "temas de agenda", narrativas: "nombres de narrativas", fusion: "juntar narrativas", casos: "agrupar en casos", lectura: "minuta semanal" };
     const filas = Object.entries(c.por_tarea || {}).map(([k, v]) => `<li>${esc(NOM[k] || k)}: ${num(v.llamadas)} llamadas, ${num(v.entrada)} tokens de entrada y ${num(v.salida)} de salida</li>`).join("");
     $("usoia").innerHTML = `<summary>Uso de IA (${num(u.mes_entrada + u.mes_salida)} tokens en ${esc(u.mes)})</summary>
       <p>Última corrida: ${num(c.llamadas || 0)} llamadas a Claude, ${num(c.entrada || 0)} tokens de entrada y ${num(c.salida || 0)} de salida.${filas ? "" : " Sin uso de IA (falta la clave o no hubo nada nuevo que clasificar)."}</p>
@@ -442,7 +448,7 @@
 
   function descargarCSV() {
     if (!S.datos) return;
-    const cols = ["nombre", "cuadrante", "n_nichos", "nichos", "busquedas", "intensidad", "interacciones", "vistas", "fuentes", "confianza", "marco", "tendencia", "entrada", "busqueda"];
+    const cols = ["nombre", "caso", "cuadrante", "n_nichos", "nichos", "busquedas", "intensidad", "interacciones", "vistas", "fuentes", "confianza", "marco", "tendencia", "entrada", "busqueda"];
     const celda = (v) => `"${String(Array.isArray(v) ? v.map(nNicho).join("; ") : v == null ? "" : v).replace(/"/g, '""')}"`;
     const filas = S.datos.narrativas.map((n) => cols.map((c) => celda(c === "marco" ? nMarco(n.marco) : c === "entrada" ? nNicho(n.entrada) : c === "cuadrante" ? CUAD[n.cuadrante] : n[c])).join(","));
     const blob = new Blob(["﻿" + [cols.join(","), ...filas].join("\n")], { type: "text/csv;charset=utf-8" });

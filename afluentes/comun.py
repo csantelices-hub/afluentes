@@ -66,7 +66,10 @@ def correcciones() -> dict:
         c = leer_yaml("correcciones_ia.yaml") or {}
     except FileNotFoundError:
         c = {}
-    return {"criterios": [str(x) for x in c.get("criterios") or []], "ejemplos": list(c.get("ejemplos") or [])}
+    return {"criterios": [str(x) for x in c.get("criterios") or []], "ejemplos": list(c.get("ejemplos") or []),
+            # Pares de narrativas que el equipo decidió separar o juntar (marcos.unir_repetidas los respeta siempre).
+            "no_unir": [p for p in c.get("no_unir") or [] if p.get("a") and p.get("b")],
+            "unir": [p for p in c.get("unir") or [] if p.get("a") and p.get("b")]}
 
 
 def hoy() -> dt.date:

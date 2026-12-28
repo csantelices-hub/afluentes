@@ -202,7 +202,7 @@ def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=
             prev_p = en_panel(prev)
             alc_a, alc_p = alcanzados(en_panel(arts), minimo), alcanzados(prev_p, minimo)
         salida.append({
-            "id": n["id"], "nombre": n.get("nombre") or n["id"], "resumen": n.get("resumen", ""),
+            "id": n["id"], "nombre": n.get("nombre") or n["id"], "resumen": n.get("resumen", ""), "caso": n.get("caso", ""),
             "busqueda": n.get("busqueda", ""), "marco": n.get("marco", ""), "clasificado_por": n.get("por", ""),
             "palabras": n["palabras"][:6],
             "nichos": reached, "n_nichos": len(reached),
@@ -234,11 +234,18 @@ def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=
 def ordenar(narrativas: list[dict], cfg: dict) -> None:
     """Orden del tablero (decisión de Cata, 22-dic-2026): primero los temas de `temas_arriba` (medio ambiente y
     energía y minería), después el resto («otros temas»); dentro de cada bloque, de más a menos publicaciones y,
-    a igualdad, más interacciones. Marca r["bloque"] = "arriba" u "otros"."""
+    a igualdad, más interacciones. Marca r["bloque"] = "arriba" u "otros". Las narrativas de un mismo caso van
+    seguidas dentro de su bloque, en el lugar de la más grande del caso (Cata, 28-dic-2026)."""
     arriba = set(cfg.get("temas_arriba") or ["medio_ambiente", "energia_mineria"])
     for r in narrativas:
         r["bloque"] = "arriba" if r.get("tema") in arriba else "otros"
-    narrativas.sort(key=lambda r: (r["bloque"] != "arriba", -(r.get("intensidad") or 0), -(r.get("interacciones") or 0)))
+    propia = lambda r: (r.get("intensidad") or 0, r.get("interacciones") or 0)
+    grupo = lambda r: (r["bloque"], r.get("caso") or r.get("id") or str(id(r)))
+    mayor = {}
+    for r in narrativas:
+        mayor[grupo(r)] = max(mayor.get(grupo(r), (0, 0)), propia(r))
+    narrativas.sort(key=lambda r: (r["bloque"] != "arriba", tuple(-v for v in mayor[grupo(r)]), grupo(r)[1],
+                                   tuple(-v for v in propia(r))))
 
 
 def calcular_temas(trends: dict, cfg: dict, hasta: dt.date, minimo=None) -> list[dict]:
