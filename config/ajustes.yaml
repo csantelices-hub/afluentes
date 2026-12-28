@@ -103,8 +103,9 @@ narrativas_tope: 3
 # el Mapocho llega en muchos pedazos y ocupa los cupos de candidatas (diagnóstico del 28-dic con 0,35).
 union_contenido: {previa: 0.25, unir: 0.5, dudar: 0.15}
 # Los temas de arriba (temas_arriba) tienen más cupos: una noticia grande como Los Bronces se parte en varios grupos
-# y dejaba sin cupo a otras de medio ambiente (El Niño quedó fuera el 22-dic-2026).
-narrativas_tope_tema: {otros: 2, deporte_espectaculos: 1, estilo_vida: 1, tecnologia: 1, animales: 1, medio_ambiente: 10, energia_mineria: 7}
+# y dejaba sin cupo a otras de medio ambiente (El Niño quedó fuera el 22-dic-2026). Con 10, en el diagnóstico del
+# 28-dic el Mapocho ocupó 7 de los 10 y quedó fuera el aviso de altas temperaturas: medio ambiente usa todo su bloque.
+narrativas_tope_tema: {otros: 2, deporte_espectaculos: 1, estilo_vida: 1, tecnologia: 1, animales: 1, medio_ambiente: 12, energia_mineria: 8}
 # Si la IA dice «mezcla» pero al menos esta parte de la muestra es la misma noticia, la narrativa queda (sin los
 # titulares ajenos). Con 0,7 se perdía el IFE para cesantes (68 %); las mezclas reales quedan bajo 0,6.
 ia_mayoria_coherente: 0.6

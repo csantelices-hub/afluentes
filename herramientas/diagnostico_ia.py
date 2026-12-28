@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import random
 import sys
 from pathlib import Path
 
@@ -54,7 +55,11 @@ def main() -> None:
                       "casos": casos,
                       "narrativas": [{"nombre": n.get("nombre"), "caso": n.get("caso"), "tema": n.get("tema"),
                                       "fuentes": len({a["fuente"] for a in n["articulos"]}),
-                                      "resumen": n.get("resumen")} for n in top],
+                                      "resumen": n.get("resumen"), "publicaciones": len(n["articulos"]),
+                                      # titulares al azar fijo (para ver qué quedó adentro: los agricultores, la prevención…)
+                                      "titulares": [a["titulo"][:110] for a in
+                                                    random.Random(0).sample(n["articulos"], min(12, len(n["articulos"])))]}
+                                     for n in top],
                       "respuestas_ia": respuestas},
                      ensure_ascii=False, indent=1))
 

@@ -104,7 +104,7 @@ ambiente), y al menos 3 fuentes después de sacar lo ajeno.
 **Cupos** [config/ajustes.yaml: max_narrativas_bloque]: hasta 12 narrativas de medio ambiente y energía y minería, y
 hasta 8 de los demás temas. Los dos bloques no compiten por tamaño: una narrativa ambiental de 3 fuentes puede entrar
 aunque haya noticias de otros temas más grandes. Dentro de cada bloque entran las de más fuentes, con un máximo por
-tema (medio ambiente 10, energía 7, otros 2, deporte y espectáculos 1…).
+tema (medio ambiente 12, energía 8, otros 2, deporte y espectáculos 1…).
 
 **Complemento** [afluentes/seleccion.py: completar]: después de elegir las narrativas, se le ofrecen a la IA hasta 20
 grupos chicos que se parecen a alguna (por ejemplo, los agricultores afectados por un derrame o las recomendaciones
