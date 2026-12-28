@@ -11,9 +11,8 @@ import argparse
 import os
 import json
 import statistics
-from collections import Counter
 
-from . import actores, agenda, comparacion, construir_sitio, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, tendencias
+from . import actores, agenda, comparacion, construir_sitio, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, seleccion, tendencias
 from .comun import DATOS, ajustes, articulos_recientes, cifrar_guardados, escribir_json, guardar_uso, hoy, leer_json, log, temas_fijos
 
 
@@ -43,54 +42,11 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     todas = marcos.fusionar(narrativas.detectar(fecha, arts, previos), registro=previas)
     divisiones = []  # grupos gigantes separados por hecho antes de la IA (Cata, 28-dic-2026)
     todas = narrativas.dividir_grandes(todas, previos, registro=divisiones)
-    # Se revisan algunas de más: la IA descarta las que son mezclas sin una noticia común.
-    candidatas = narrativas.candidatas(todas, cfg["max_narrativas"] + cfg.get("narrativas_extra", 8),
-                                       cfg.get("narrativas_tope_tema"), cfg.get("narrativas_tope", 3))
-    uso = marcos.clasificar(candidatas)
-    sobrantes = uso.pop("sobrantes", [])
-    # Por qué quedó o se descartó cada candidata: para la revisión semanal y para auditar a la IA.
-    uniones = []
-    top = marcos.unir_repetidas([n for n in candidatas if not n.get("descartar")], uniones)
-    # Si al unir repetidas o descartar mezclas quedaron menos de las que se muestran, se revisan más: las siguientes
-    # candidatas y los grupos que se forman con lo que la IA sacó de los grupos revisados (el 24-dic quedaron 9
-    # porque el Mapocho llegó partido en 6). Como máximo narrativas_relleno llamadas más.
-    falta = cfg["max_narrativas"] - len(top)
-    if falta > 0:
-        revisadas = {id(n) for n in candidatas}
-        pool = [n for n in todas if id(n) not in revisadas] + narrativas.reagrupar(sobrantes, previos)
-        pool.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
-        # Solo historias distintas de las que ya quedaron: una parecida (similitud ≥ union_contenido.dudar) terminaría
-        # unida a una de ellas y no llena nada (el 25-dic, 5 de 7 candidatas de relleno eran otra vez el Mapocho).
-        pool = pool[:60]
-        if top and pool:
-            S = marcos.similitud_contenido(top + pool)[len(top):, :len(top)]
-            dudar = (cfg.get("union_contenido") or {}).get("dudar", 0.15)
-            pool = [n for n, fila in zip(pool, S) if fila.max() < dudar]
-        # Los cupos por tema cuentan lo que quedó (el Mapocho en 6 grupos ya unidos ocupa uno, así entra El Niño),
-        # salvo en los temas con cupo chico (otros, deporte…), donde cuenta todo lo revisado para no gastar en mezclas.
-        topes = cfg.get("narrativas_tope_tema") or {}
-        usados = Counter(n.get("tema") for n in top)
-        for t, cupo in topes.items():
-            if cupo <= 2:
-                usados[t] = max(usados[t], sum(1 for n in candidatas if n.get("tema") == t))
-        extra = narrativas.candidatas(pool, min(cfg.get("narrativas_relleno", 8), falta + 3),
-                                      cfg.get("narrativas_tope_tema"), cfg.get("narrativas_tope", 3), usados)
-        if extra:
-            uso_extra = marcos.clasificar(extra)
-            uso_extra.pop("sobrantes", None)
-            for k, v in uso_extra.items():
-                if k == "detalle":
-                    uso.setdefault("detalle", []).extend(v)
-                elif isinstance(v, int):
-                    uso[k] = uso.get(k, 0) + v
-            candidatas = candidatas + extra
-            top = marcos.unir_repetidas(top + [n for n in extra if not n.get("descartar")], uniones, distintas=len(top))
-            log.info("Faltaban %s narrativas: se revisaron %s candidatas más; quedan %s", falta, len(extra), len(top))
-    # La comparación con la semana anterior se hace con los grupos ya limpios (antes se hacía con los grupos crudos).
-    narrativas.semana_anterior(top, previos)
-    top.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
-    confirmadas = len(top)
-    top = top[: cfg["max_narrativas"]]
+    # Candidatas por bloque, revisión de la IA, uniones, relleno y complemento (seleccion.py, compartido con el
+    # diagnóstico). Medio ambiente y energía tienen sus propios cupos (Cata, 28-dic-2026).
+    eleccion = seleccion.elegir(todas, previos, cfg)
+    top, candidatas, uso, uniones = eleccion["top"], eleccion["candidatas"], eleccion["uso"], eleccion["uniones"]
+    confirmadas = eleccion["confirmadas"]
     # Hechos distintos de un mismo caso quedan separados, agrupados bajo el caso (Cata, 28-dic-2026).
     casos = marcos.asignar_casos(top, marcos._cliente())
     uso["uniones_sin_ia"] = sum(1 for u in uniones if "sin IA" in u.get("por", ""))

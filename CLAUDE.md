@@ -28,6 +28,9 @@
   cada narrativa). Solo se unen solas las casi idénticas (`union_contenido.unir` 0,5; con 0,35 se unió sola la
   imputación del CEO de Anglo con el Mapocho); lo demás lo decide la IA con los pares `no_unir` / `unir` de
   `config/correcciones_ia.yaml` (`no_unir` se respeta siempre; `unir` se fuerza solo si el nombre calza casi igual).
+  Una narrativa incluye lo que rodea al hecho (reacciones, seguimientos, análisis, prevención) y las leyes económicas
+  similares de la misma semana van juntas (Cata, 28-dic-2026). Cupos: 12 de medio ambiente y energía y 8 del resto
+  (`max_narrativas_bloque`); la selección vive en `afluentes/seleccion.py`, que usan la corrida y el diagnóstico.
 - Criterios de la IA: `config/correcciones_ia.yaml` (criterios y casos que Cata decidió). La IA los lee en cada
   corrida; la revisión de los lunes le muestra a Cata las decisiones dudosas de la semana y anota ahí sus respuestas.
   El tablero muestra todo, ordenado: medio ambiente y energía y minería arriba (`temas_arriba` en ajustes), luego

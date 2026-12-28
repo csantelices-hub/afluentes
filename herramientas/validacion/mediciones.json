@@ -30,5 +30,32 @@
   "porcentaje": "4 de 5 (80 %)",
   "bajo_80": false,
   "nota": "Corrida forzada del 28-dic, antes de separar los grupos gigantes por hecho (arreglo del mismo día). Queda justo en el mínimo; la meta es 90 %."
+ },
+ {
+  "fecha": "2026-12-28",
+  "que": "10 narrativas al azar (revisión de prueba completa)",
+  "semilla": 202612282,
+  "version_prompt_temas": 6,
+  "fuente": "site/data/latest.json de la corrida forzada del 28-dic (12 narrativas; muestra de 10 sin repetir, en el orden del tablero)",
+  "resultado": {
+   "R1 Contaminación del río Mapocho y agua potable": "falla de unión: debe ir junto con R2 (la IA las separó como «decision»)",
+   "R2 Crisis ambiental del río Mapocho": "ok, pero junto con R1",
+   "R3 Avisos de altas temperaturas en regiones": "ok; incompleta: faltan las noticias de prevención de salud",
+   "R4 Efectos de El Niño en la región": "ok",
+   "R5 Bono de apoyo a la niñez por hijo": "ok",
+   "R6 Ataque de Estados Unidos a Cuba": "ok; incompleta: faltan las noticias de actualización",
+   "R7 Viejito Pascuero recorre Chile": "ok",
+   "R8 Encuestas de aprobación del presidente Kast": "ok; incompleta: faltan las noticias de los ámbitos de la caída y el decrecimiento",
+   "R9 Reforma al mercado de capitales (MK4) despachada a ley": "ok; incompleta: faltan las declaraciones de políticos",
+   "R10 Reajuste del sector público aprobado por el Congreso": "falla de unión: debe ir junto con R9 (reformas económicas similares)"
+  },
+  "omisiones": {
+   "problema de los agricultores (caso Mapocho)": "305 publicaciones, 66 fuentes en la semana; un grupo propio de 20 fuentes quedó sin cupo",
+   "deshielos (embalse Puclaro, riesgo de rebalse en Los Bronces)": "51 publicaciones, 27 fuentes; grupos de 11 y 7 fuentes sin cupo",
+   "relaves (tranque Pérez Caldera de Los Bronces)": "16 publicaciones, 13 fuentes por palabra clave; grupo de 22 fuentes sin cupo"
+  },
+  "porcentaje": "8 de 10 (80 %) sin fallas de unión; 4 de las 8 correctas, incompletas",
+  "bajo_80": false,
+  "nota": "Se cuenta como falla solo la unión (R1-R2 y R9-R10). Las incompletas y las 3 omisiones no entran en el porcentaje, pero son la base de los cambios del mismo día: criterio de narrativas completas (reacciones, seguimientos, análisis, prevención), leyes económicas similares juntas, cupos propios para medio ambiente y energía (12 + 8 otros) y complemento con grupos chicos."
  }
 ]

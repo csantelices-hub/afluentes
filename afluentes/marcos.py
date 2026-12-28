@@ -264,8 +264,9 @@ def _cliente():
 
 
 def _juntar(partes: list[dict]) -> dict:
-    """Une grupos que son la misma narrativa: queda el nombre del más grande y todas las publicaciones, sin repetir."""
-    partes = sorted(partes, key=lambda n: -len({a["fuente"] for a in n["articulos"]}))
+    """Une grupos que son la misma narrativa: queda el nombre del más grande y todas las publicaciones, sin repetir.
+    Un grupo sin nombre (los que se suman para completar una narrativa) nunca pone el nombre."""
+    partes = sorted(partes, key=lambda n: (not n.get("nombre"), -len({a["fuente"] for a in n["articulos"]})))
     base = dict(partes[0])
     for clave in ("articulos", "articulos_previos"):
         vistos, lista = set(), []
@@ -349,7 +350,9 @@ def pares_del_equipo(narrativas: list[dict], clave: str, estricto: bool = False)
 
 
 # Relaciones entre dos narrativas que van juntas (criterio de Cata, 28-dic-2026); "decision" y "distinto" no se unen.
-JUNTAS = {"mismo_hecho", "efecto", "relato"}
+# En la revisión de 10 narrativas del 28-dic Cata pidió narrativas más completas: con las reacciones y declaraciones,
+# los seguimientos, los análisis del mismo ámbito, la prevención que provoca el hecho y las leyes económicas similares.
+JUNTAS = {"mismo_hecho", "efecto", "relato", "reaccion", "seguimiento", "analisis", "prevencion", "ley_similar"}
 
 
 def _casos_union() -> str:
@@ -360,7 +363,8 @@ def _casos_union() -> str:
     return "\n\nCasos ya decididos por el equipo (aplica el mismo criterio a pares parecidos):\n" + "\n".join(lineas) if lineas else ""
 
 
-def unir_repetidas(narrativas: list[dict], registro: list | None = None, distintas: int = 0) -> list[dict]:
+def unir_repetidas(narrativas: list[dict], registro: list | None = None, distintas: int = 0,
+                   solo_sumar: bool = False) -> list[dict]:
     """Después de nombrarlas: une narrativas que son el mismo hecho y quedaron separadas.
 
     Criterio de Cata (28-dic-2026): se unen solo si son el mismo hecho o sus efectos directos (el derrame del Mapocho
@@ -377,15 +381,23 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
     Con similitud menor que dudar no se unen nunca, salvo por el equipo. Todo se anota en `registro` (para la revisión
     semanal). Las primeras `distintas` ya se revisaron entre sí (al llenar): no se juntan unas con otras, ni siquiera
     a través de una nueva parecida a dos de ellas (el 25-dic una candidata de relleno pegó la querella contra Anglo con
-    el Mapocho)."""
+    el Mapocho).
+
+    Con `solo_sumar` (para completar las narrativas que ya quedaron con grupos chicos que no revisó la IA), las nuevas
+    solo se suman a una de las primeras `distintas`: no se comparan entre sí y las que no se suman a ninguna se botan.
+    Cuando la unión es de leyes económicas similares, la IA le pone un nombre que diga qué cambia en cada una."""
     registro = registro if registro is not None else []
     n = len(narrativas)
     if n < 2:
         return narrativas
     S = similitud_contenido(narrativas)
 
+    def nombre(k):  # un grupo sin nombre (al completar) se anota con su primer titular
+        x = narrativas[k]
+        return x.get("nombre") or ("(grupo) " + x["articulos"][0]["titulo"][:100] if x.get("articulos") else "")
+
     def anotar(i, j, por):
-        registro.append({"a": narrativas[i].get("nombre"), "b": narrativas[j].get("nombre"),
+        registro.append({"a": nombre(i), "b": nombre(j),
                          "similitud": round(float(S[i, j]), 2), "por": por})
     padre = list(range(n))
 
@@ -416,9 +428,12 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
 
     # Los que el equipo unió se unen solos si el nombre calza casi igual; si calza a medias, los decide la IA (que ve
     # los casos del equipo en el prompt).
-    for i, j, _ in pares_del_equipo(narrativas, "unir", estricto=True):
+    leyes = set()  # uniones de leyes distintas: llevan un nombre nuevo que diga qué cambia en cada una
+    for i, j, p in pares_del_equipo(narrativas, "unir", estricto=True):
         if unir(i, j):
             anotar(i, j, "el equipo las unió")
+            if p.get("renombrar"):
+                leyes.update((i, j))
     unir_a_medias = {(i, j) for i, j, _ in pares_del_equipo(narrativas, "unir")}
     visto = {}
     for i, x in enumerate(narrativas):
@@ -441,6 +456,8 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
         for j in range(i + 1, n):
             if raiz(i) == raiz(j):
                 continue
+            if (i < distintas and j < distintas) or (solo_sumar and i >= distintas):
+                continue
             if S[i, j] >= umbral_unir:
                 if unir(i, j):
                     log.info("Narrativas unidas por contenido (%.2f): «%s» + «%s»", S[i, j], narrativas[i].get("nombre"),
@@ -449,33 +466,52 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
             elif (S[i, j] >= umbral_dudar or ((i, j) in por_nombre and S[i, j] >= umbral_dudar / 2)
                   or (i, j) in misma_busqueda or (i, j) in unir_a_medias):
                 dudosos.append((i, j))
-    dudosos = [(i, j) for i, j in dudosos if raiz(i) != raiz(j) and not choca(raiz(i), raiz(j))]
+    # Las primeras `distintas` ya se compararon entre sí (no se pregunta de nuevo: antes se repetía cada par en el
+    # registro); con solo_sumar, tampoco las nuevas entre sí.
+    dudosos = [(i, j) for i, j in dudosos if raiz(i) != raiz(j) and not choca(raiz(i), raiz(j))
+               and not (j < distintas) and not (solo_sumar and i >= distintas)]
     cliente = _cliente() if dudosos else None
     if cliente:
         def linea(i):
             x = narrativas[i]
             tits = " / ".join(a["titulo"][:110] for a in _muestra(x)[:4]) if x.get("articulos") else ""
+            if not x.get("nombre"):  # grupo chico sin revisar (al completar): solo sus titulares
+                return f"(grupo sin nombre) [titulares: {tits}]"
             return f"«{x.get('nombre', '')}» — {x.get('resumen', '')}" + (f" [titulares: {tits}]" if tits else "")
         lista = "\n".join(f"{k}: A) {linea(i)}\n   B) {linea(j)}" for k, (i, j) in enumerate(dudosos))
         prompt = ("Cada número es un par de narrativas de la semana en medios y redes chilenas (A y B: nombre — resumen y "
-                  "titulares). Para cada par, di cuál es la relación entre A y B, con una de estas palabras:\n"
+                  "titulares). Una narrativa es un hecho con todo lo que lo rodea. Para cada par, di cuál es la relación "
+                  "entre A y B, con una de estas palabras:\n"
                   "- \"mismo_hecho\": cuentan el mismo hecho, aunque lo nombren distinto o uno lo cuente en general y el "
                   "otro por un detalle («Contaminación del río Mapocho por Anglo American» y «Derrame minero de Los Bronces "
-                  "en el Mapocho»; dos partes de la misma renuncia, votación o cambio de gabinete; las notas de servicio de un "
-                  "hecho, como cuándo se paga o cómo postular, con ese hecho);\n"
-                  "- \"efecto\": uno es un efecto directo del otro sobre las personas o el territorio (la muerte de aves y "
-                  "peces, la crisis hídrica o las verduras contaminadas por un derrame);\n"
+                  "en el Mapocho»; el tranque de relaves de Los Bronces y el derrame; dos partes de la misma renuncia, "
+                  "votación o cambio de gabinete; las notas de servicio de un hecho, como cuándo se paga o cómo postular, "
+                  "con ese hecho);\n"
+                  "- \"seguimiento\": uno es una actualización del otro (nuevos datos, cifras, balances o noticias de los "
+                  "días siguientes sobre el mismo hecho: los «updates» de un ataque o de una emergencia);\n"
+                  "- \"efecto\": uno es un efecto directo del otro sobre las personas, la economía o el territorio (la "
+                  "muerte de aves y peces, la crisis hídrica, las verduras contaminadas o los agricultores afectados por un "
+                  "derrame; el riesgo de rebalse por deshielos en la misma faena);\n"
+                  "- \"reaccion\": uno son reacciones o declaraciones sobre el hecho del otro: políticos, parlamentarios, "
+                  "gremios, alcaldes u otros gobiernos que opinan, critican o piden algo, sin que eso sea una decisión;\n"
+                  "- \"analisis\": uno analiza o profundiza el mismo ámbito del otro (en una encuesta de aprobación, las "
+                  "notas sobre la caída o el alza y sus causas; en una ley, los análisis de sus efectos);\n"
+                  "- \"prevencion\": uno son recomendaciones de prevención o de salud que el otro provoca (con una ola de "
+                  "calor, cómo protegerse o reconocer un golpe de calor), aunque vengan de otro tema;\n"
                   "- \"relato\": uno es un relato general de la crisis o del caso (balances, cronologías, «crisis "
-                  "ambiental por…») que cuenta el hecho principal del otro;\n"
-                  "- \"decision\": uno es una decisión o acción concreta de una autoridad, un tribunal, el Congreso o una "
-                  "institución sobre el caso (una clausura, una imputación, una querella, una renuncia, un pedido de renuncia, "
-                  "una medida cautelar), distinta del otro: es su propia narrativa aunque hable del mismo caso, empresa o "
-                  "lugar («Querella contra Anglo American», «Imputación del CEO de Anglo American» y «Renuncia de Cristián "
-                  "Muga en ENAP» son decision entre sí y respecto del derrame). La decisión manda: si uno de los dos es una "
-                  "decisión de autoridad, responde decision aunque el otro sea un relato general de la crisis o el hecho "
-                  "que la originó;\n"
-                  "- \"distinto\": hechos distintos (dos leyes, bonos o nombramientos distintos aunque se aprueben el "
-                  "mismo día, dos decisiones distintas del mismo ministro, o temas que solo comparten área o protagonista)."
+                  "ambiental por…»), que cuenta el hecho principal del otro, aunque mencione de pasada decisiones de "
+                  "autoridades;\n"
+                  "- \"ley_similar\": son dos leyes o reformas económicas similares que se discuten o despachan la misma "
+                  "semana (el reajuste del sector público, la reforma al mercado de capitales MK4 y el bono por hijo);\n"
+                  "- \"decision\": uno trata principalmente de una decisión o acción concreta de una autoridad, un "
+                  "tribunal, el Congreso o una institución sobre el caso (una clausura, una imputación, una querella, una "
+                  "renuncia, un pedido de renuncia, una medida cautelar), distinta del otro: es su propia narrativa aunque "
+                  "hable del mismo caso, empresa o lugar («Querella contra Anglo American», «Imputación del CEO de Anglo "
+                  "American» y «Renuncia de Cristián Muga en ENAP» son decision entre sí y respecto del derrame). Si uno de "
+                  "los dos trata principalmente de esa decisión, responde decision aunque el otro sea un relato general; "
+                  "un relato general que solo menciona decisiones entre otras cosas no es decision;\n"
+                  "- \"distinto\": hechos distintos (dos nombramientos, dos decisiones distintas del mismo ministro, "
+                  "leyes de ámbitos distintos, o temas que solo comparten área o protagonista)."
                   + _casos_union() + "\n\nPares:\n" + lista +
                   "\n\nResponde solo con un objeto JSON {\"número del par\": \"relación\"} con todos los pares (por ejemplo "
                   "{\"0\": \"decision\", \"1\": \"mismo_hecho\"}), sin texto antes ni después.")
@@ -487,7 +523,7 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
         si, relacion = None, {}
         for intento in range(2):
             try:
-                texto = preguntar_claude("fusion", prompt, 600, cliente)
+                texto = preguntar_claude("fusion", prompt, max(600, 200 + 12 * len(dudosos)), cliente)
                 abre = min((p for p in (texto.find("{"), texto.find("[")) if p >= 0), default=-1)
                 if abre >= 0 and texto[abre] == "[":  # formato antiguo: lista de pares que van juntos
                     si = {k for k in extraer_json(texto, "[") or [] if isinstance(k, int) and 0 <= k < len(dudosos)}
@@ -521,6 +557,8 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
                 anotar(i, j, "ia")
                 if k in relacion:
                     registro[-1]["relacion"] = relacion[k]
+                    if relacion[k] == "ley_similar":
+                        leyes.update((i, j))
     else:
         # Sin IA (falta la clave o no respondió): se mantiene lo de antes, el mismo término de búsqueda las une. Queda
         # anotado («sin IA») y main lo muestra como aviso en el tablero.
@@ -531,12 +569,49 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
                 anotar(i, j, "misma búsqueda (sin IA)")
     grupos = {}
     for i in range(n):
-        grupos.setdefault(raiz(i), []).append(narrativas[i])
-    salida = [g[0] if len(g) == 1 else _juntar(g) for g in grupos.values()]
+        grupos.setdefault(raiz(i), []).append(i)
+    if solo_sumar:  # las nuevas que no se sumaron a ninguna de las primeras no quedan
+        grupos = {r: g for r, g in grupos.items() if min(g) < distintas}
+    salida = []
+    for g in grupos.values():
+        if len(g) == 1:
+            salida.append(narrativas[g[0]])
+            continue
+        junta = _juntar([narrativas[i] for i in g])
+        if leyes & set(g):
+            _nombrar_union(junta, [narrativas[i] for i in g if narrativas[i].get("nombre")], cliente or _cliente(),
+                           registro)
+        salida.append(junta)
     unidas = n - len(salida)
     if unidas:
         log.info("Narrativas repetidas unidas: %s", unidas)
     return salida
+
+
+def _nombrar_union(junta: dict, partes: list[dict], cliente, registro: list) -> None:
+    """Pone un nombre y un resumen a una narrativa que junta leyes distintas (Cata, 28-dic-2026: el reajuste, la MK4
+    y el bono por hijo van juntos). Con el nombre de la más grande, el reajuste quedaba escondido bajo «Bono…».
+    Si la IA no responde, queda el nombre de la más grande y se anota en el registro (no pasa en silencio)."""
+    lista = "\n".join(f"- «{p.get('nombre', '')}»: {p.get('resumen', '')}" for p in partes)
+    prompt = ("Estas narrativas de la semana en Chile se unieron en una sola porque son leyes o reformas económicas "
+              "similares:\n" + lista + "\n\nEscribe un nombre de 14 palabras o menos que diga qué cambia concretamente "
+              "en cada una (por ejemplo «Reajuste de sueldos públicos, bono por hijo y reforma MK4 despachados»), y un "
+              "resumen de una o dos oraciones fiel a los resúmenes, sin agregar datos. Responde solo con JSON "
+              "{\"nombre\": \"…\", \"resumen\": \"…\"}.")
+    try:
+        res = extraer_json(preguntar_claude("fusion", prompt, 300, cliente)) or {}
+        nombre, resumen = str(res.get("nombre") or "").strip(), str(res.get("resumen") or "").strip()
+        if not nombre:
+            raise ValueError("la respuesta no trae nombre")
+        registro.append({"a": " + ".join(p.get("nombre", "") for p in partes), "b": nombre, "similitud": 0,
+                         "por": "nombre de la unión de leyes"})
+        junta["nombre"] = nombre
+        if resumen:
+            junta["resumen"] = resumen
+    except Exception as exc:
+        log.warning("No se pudo nombrar la unión de leyes (%s): queda «%s»", exc, junta.get("nombre"))
+        registro.append({"a": " + ".join(p.get("nombre", "") for p in partes), "b": junta.get("nombre", ""),
+                         "similitud": 0, "por": "unión de leyes sin nombre nuevo (la IA no respondió)"})
 
 
 def asignar_casos(narrativas: list[dict], cliente=None) -> dict:

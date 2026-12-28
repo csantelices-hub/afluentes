@@ -1,6 +1,6 @@
 # Libro de códigos de Afluentes
 
-**Versión 1.1 · 28 de diciembre de 2026.** Reúne en un solo lugar cómo Afluentes decide qué es cada cosa. Sirve
+**Versión 1.2 · 28 de diciembre de 2026.** Reúne en un solo lugar cómo Afluentes decide qué es cada cosa. Sirve
 para tres usos: que las personas que codifican a mano apliquen las mismas reglas que la IA, que el equipo revise
 decisiones dudosas con un criterio común y que terceros entiendan el método.
 
@@ -79,6 +79,12 @@ religión devocional, programación de radio o TV.
 
 ## 5. Narrativas: qué queda y qué no [afluentes/marcos.py y criterios en config/correcciones_ia.yaml]
 
+Una narrativa es un hecho con todo lo que lo rodea: las reacciones y declaraciones de políticos, gremios y
+autoridades; los seguimientos y actualizaciones; los análisis del mismo ámbito (en una encuesta de aprobación, las
+notas sobre la caída y sus causas); y las notas de prevención o de salud que el hecho provoca (con el calor, cómo
+protegerse), aunque vengan de otro tema. Esos titulares no son ajenos a la narrativa (Cata, revisión de 10 narrativas
+del 28-dic).
+
 Las narrativas candidatas salen de agrupar titulares parecidos dentro de cada tema (sin IA). Luego la IA revisa cada
 grupo y decide:
 
@@ -95,6 +101,16 @@ ambiente), y al menos 3 fuentes después de sacar lo ajeno.
 | Saludo | Saludos y mensajes de fiestas: fuera siempre, aunque sean muchos | Saludos navideños (51 fuentes) |
 | Nota de servicio | Cómo postular, cuándo se paga, horarios, cierres, qué comprar: no es narrativa sola. Va con la narrativa de su hecho; sin anuncio, votación o polémica, fuera | Subsidio Eléctrico 2027: fuera |
 
+**Cupos** [config/ajustes.yaml: max_narrativas_bloque]: hasta 12 narrativas de medio ambiente y energía y minería, y
+hasta 8 de los demás temas. Los dos bloques no compiten por tamaño: una narrativa ambiental de 3 fuentes puede entrar
+aunque haya noticias de otros temas más grandes. Dentro de cada bloque entran las de más fuentes, con un máximo por
+tema (medio ambiente 10, energía 7, otros 2, deporte y espectáculos 1…).
+
+**Complemento** [afluentes/seleccion.py: completar]: después de elegir las narrativas, se le ofrecen a la IA hasta 20
+grupos chicos que se parecen a alguna (por ejemplo, los agricultores afectados por un derrame o las recomendaciones
+por el calor). La IA dice la relación con la tabla de la sección 6 y solo se suman los que van juntos; los demás no
+se muestran.
+
 Los casos que decidió el equipo (`ejemplos` con queda / fuera) mandan sobre el juicio de la IA cuando el nombre calza
 casi igual. Si la IA se contradice (nombra una noticia concreta pero dice mezcla y marca todo o nada como ajeno), se le
 pregunta de nuevo, en positivo, qué titulares tratan de esa noticia.
@@ -103,12 +119,17 @@ pregunta de nuevo, en positivo, qué titulares tratan de esa noticia.
 
 | Relación entre A y B | ¿Se unen? | Ejemplo |
 |---|---|---|
-| Mismo hecho (contado distinto, o en general y por un detalle) | Sí | «Contaminación del río Mapocho» y «Derrame minero de Los Bronces» |
-| Efecto directo (sobre personas o territorio) | Sí | El derrame y la muerte de aves y peces; el derrame y la crisis hídrica |
-| Relato general del caso que cuenta el hecho principal | Sí | «Crisis ambiental del río Mapocho» con el derrame |
+| Mismo hecho (contado distinto, o en general y por un detalle) | Sí | «Contaminación del río Mapocho» y «Derrame minero de Los Bronces»; el tranque de relaves de Los Bronces y el derrame |
+| Seguimiento (actualizaciones, nuevos datos de los días siguientes) | Sí | El ataque de Estados Unidos a Cuba y las noticias que lo actualizan |
+| Efecto directo (sobre personas, economía o territorio) | Sí | El derrame y la muerte de aves y peces, la crisis hídrica, los agricultores afectados |
+| Reacción o declaración (opinan, critican o piden algo, sin decidir) | Sí | La reforma MK4 y las declaraciones de parlamentarios |
+| Análisis del mismo ámbito | Sí | La encuesta de aprobación y las notas sobre la caída y sus causas |
+| Prevención o salud que provoca el hecho | Sí, aunque venga de otro tema | El aviso de altas temperaturas y cómo reconocer un golpe de calor |
+| Relato general del caso que cuenta el hecho principal, aunque mencione decisiones de pasada | Sí | «Crisis ambiental del río Mapocho» con «Contaminación del río Mapocho y agua potable» |
+| Leyes o reformas económicas similares de la misma semana | Sí, con un nombre que diga qué cambia en cada una | Reajuste del sector público, reforma MK4 y bono por hijo (Cata cambió el «separar» anterior) |
 | Nota de servicio de un hecho | Sí, con ese hecho | «Cuándo se paga el bono» con el bono |
-| **Decisión de autoridad** (clausura, imputación, querella, renuncia, pedido de renuncia, medida cautelar) | **No**: es su propia narrativa, aunque hable del mismo caso. La decisión manda sobre el relato | Querella, imputación del CEO y renuncia de Muga: separadas entre sí y del derrame |
-| Hechos distintos (dos leyes o bonos, dos decisiones del mismo ministro) | No | Bono por hijo y reajuste del sector público |
+| **Decisión de autoridad** (clausura, imputación, querella, renuncia, pedido de renuncia, medida cautelar) | **No**: es su propia narrativa, aunque hable del mismo caso. Manda sobre el relato solo si una de las dos trata principalmente de esa decisión | Querella, imputación del CEO y renuncia de Muga: separadas entre sí y del derrame |
+| Hechos distintos (dos nombramientos, dos decisiones del mismo ministro, leyes de ámbitos distintos) | No | Debate sobre la Ley de 40 Horas y renuncia de Rau |
 
 Se unen solas, sin IA, solo las de titulares casi idénticos (similitud ≥ 0,5). Lo demás lo decide la IA clasificando la
 relación, y el código une según esta tabla. Los pares `no_unir` del equipo no se unen nunca; los `unir`, si el nombre
@@ -141,8 +162,10 @@ tablero, las narrativas de un caso van seguidas dentro de su bloque, bajo «Caso
 **Cómo se mide el acierto** (nunca IA contra IA como prueba de calidad):
 
 1. **Temas contra personas** (herramientas/probar_temas.py, acción «Probar temas»), después de cada cambio del prompt.
-2. **5 narrativas al azar por semana**, en la revisión de los lunes: Cata marca si el hecho es real, si el nombre es
-   fiel, si la unión está bien, si el caso y el tema son correctos.
+2. **Narrativas al azar por semana** (5; 10 en la prueba del 28-dic), en la revisión de los lunes: Cata marca si el hecho es real, si el nombre es
+   fiel, si la unión está bien, si el caso y el tema son correctos, si le falta algo (reacciones, seguimientos,
+   prevención) y qué noticia de la semana falta en el tablero (omisiones). Se cuenta como acierto la narrativa sin
+   fallas de hecho, nombre, unión, caso ni tema; las incompletas y las omisiones se anotan aparte.
 3. **Una vez al mes**: 30 titulares descartados por el filtro de ruido, 10 narrativas descartadas por la IA, y el
    diagnóstico corrido dos veces con los mismos datos para medir estabilidad.
 
@@ -154,6 +177,8 @@ Cada medición se anota en herramientas/validacion/mediciones.json, con fecha y 
 | Tema en medio ambiente y energía (desde la caché, 11 casos) | Medio ambiente: la IA encontró los 8 de la persona y agregó 2 más; energía: 3 de 3 | Por definir; la muestra es muy chica |
 | Asunto público: IA contra persona A (150) | 77 % | Por definir |
 | Acuerdo entre dos personas | Sin medir: falta una segunda persona | Es el techo realista para la IA |
+| 5 narrativas al azar (semilla 20261228) | 4 de 5 (80 %): una falla de unión (la crisis del Mapocho absorbía la imputación) | 90 % meta, 80 % mínimo |
+| 10 narrativas al azar (semilla 202612282) | 8 de 10 (80 %): dos fallas de unión (dos narrativas del Mapocho separadas; MK4 y reajuste separados). 4 incompletas y 3 omisiones (agricultores, deshielos, relaves) | 90 % meta, 80 % mínimo |
 
 **Pendiente**: una segunda persona que codifique los mismos 200 titulares (techo realista); recodificar con el tema
 estilo_vida los titulares que la persona A puso en «otros»; decidir si los grupos gigantes de un caso se separan por
@@ -165,6 +190,7 @@ hecho antes de la IA.
 |---|---|---|
 | 1.0 | 28-dic-2026 | Primera versión: reúne los criterios de config/agenda.yaml, config/correcciones_ia.yaml, el filtro de ruido y las decisiones de Cata del 10, 16, 22 y 28 de diciembre |
 | 1.1 | 28-dic-2026 | Tema nuevo estilo_vida; criterio de la inclinación; «trascendió» separado en cruce de nichos (en uso) y búsquedas (contexto); serie oculta hasta fines de enero; umbral 90 % / 80 %; métodos de medición |
+| 1.2 | 28-dic-2026 | Revisión de 10 narrativas de Cata: una narrativa incluye reacciones, seguimientos, análisis y prevención; leyes económicas similares van juntas (reemplaza separar bono y reajuste); un relato que menciona decisiones de pasada no es decisión; cupos propios para medio ambiente y energía (12) y otros temas (8); complemento con grupos chicos |
 
 **Escalamiento**: lo que no calza en estas reglas va a la revisión semanal de los lunes como decisión dudosa; lo que
 Cata decide se anota en config/correcciones_ia.yaml y, si cambia una regla, en este libro con una versión nueva.

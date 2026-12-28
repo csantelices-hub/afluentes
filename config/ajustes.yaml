@@ -74,7 +74,16 @@ confianza:
   media: 15
 
 # Cuántas narrativas se muestran y se consultan en Google Trends.
-max_narrativas: 12
+# Cupos por bloque (Cata, 28-dic-2026): medio ambiente y energía y minería («arriba», ver temas_arriba) tienen 12 propios y
+# no compiten por tamaño con los demás temas; el resto, 8. Con 12 en total, el caso Mapocho partido por hecho dejaba
+# fuera los deshielos, el tranque de relaves y los agricultores. max_narrativas es la suma (lo usa lo que no distingue).
+max_narrativas: 20
+max_narrativas_bloque: {arriba: 12, otros: 8}
+# Candidatas de más que se revisan en cada bloque (la IA descarta las mezclas).
+narrativas_extra_bloque: {arriba: 5, otros: 3}
+# Completar (seleccion.completar): grupos chicos parecidos a una narrativa que se le ofrecen a la IA para sumarlos
+# (reacciones, seguimientos, prevención, efectos; Cata, 28-dic-2026). 0 = no se completa.
+completar_max: 20
 # Orden del tablero: estos temas van arriba y el resto en «Otros temas»; dentro de cada bloque, por publicaciones.
 temas_arriba: [medio_ambiente, energia_mineria]
 # Temas que se agrupan juntos al buscar narrativas: la misma noticia cae en uno u otro (Los Bronces, relaves).
@@ -95,7 +104,7 @@ narrativas_tope: 3
 union_contenido: {previa: 0.25, unir: 0.5, dudar: 0.15}
 # Los temas de arriba (temas_arriba) tienen más cupos: una noticia grande como Los Bronces se parte en varios grupos
 # y dejaba sin cupo a otras de medio ambiente (El Niño quedó fuera el 22-dic-2026).
-narrativas_tope_tema: {otros: 2, deporte_espectaculos: 1, estilo_vida: 1, tecnologia: 1, animales: 1, medio_ambiente: 6, energia_mineria: 5}
+narrativas_tope_tema: {otros: 2, deporte_espectaculos: 1, estilo_vida: 1, tecnologia: 1, animales: 1, medio_ambiente: 10, energia_mineria: 7}
 # Si la IA dice «mezcla» pero al menos esta parte de la muestra es la misma noticia, la narrativa queda (sin los
 # titulares ajenos). Con 0,7 se perdía el IFE para cesantes (68 %); las mezclas reales quedan bajo 0,6.
 ia_mayoria_coherente: 0.6
