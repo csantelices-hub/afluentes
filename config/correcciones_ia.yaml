@@ -25,3 +25,25 @@ ejemplos:
      motivo: "no es solo una efeméride: trae misas, jubileos y una Ruta Patrimonial nueva"}
   - {fecha: 2026-12-22, narrativa: "Debate sobre revisar la Ley de 40 Horas", decision: queda,
      motivo: "es otro hecho que la renuncia de Rau y el cambio de gabinete: no se unen"}
+  - {fecha: 2026-12-28, narrativa: "Trombas marinas en Tomé y Dichato", decision: queda,
+     motivo: "sí, clima"}
+  - {fecha: 2026-12-28, narrativa: "Subsidio Eléctrico 2027: postulaciones y montos", decision: queda,
+     motivo: "se queda, en energía"}
+  - {fecha: 2026-12-28, narrativa: "Subsidio Eléctrico 2027: postulaciones y montos", decision: "tema:energia_mineria",
+     motivo: "se queda en energía"}
+  - {fecha: 2026-12-28, narrativa: "Matrimonio civil de Gabriel Boric", decision: fuera, motivo: "farándula"}
+  - {fecha: 2026-12-28, narrativa: "Muerte del actor Clint Eastwood", decision: fuera, motivo: "farándula"}
+  - {fecha: 2026-12-28, narrativa: "Reajuste del sector público aprobado por el Congreso", decision: "tema:economia",
+     motivo: "ambas son economía, como el bono por hijo"}
+  - {fecha: 2026-12-28, narrativa: "Reajuste del sector público aprobado por el Congreso", decision: queda,
+     motivo: "separar: es otro hecho que el bono de hasta $100 mil por hijo; no se unen"}
+  - {fecha: 2026-12-28, narrativa: "Imputación del CEO de Anglo American", decision: "tema:medio_ambiente",
+     motivo: "pertenece a la crisis del Mapocho"}
+  - {fecha: 2026-12-28, narrativa: "Imputación del CEO de Anglo American", decision: queda,
+     motivo: "pertenece a la crisis del Mapocho, pero es un tema distinto de la renuncia de Muga en ENAP: no se unen"}
+  - {fecha: 2026-12-28, narrativa: "Renuncia de Cristián Muga en ENAP", decision: "tema:medio_ambiente",
+     motivo: "medio ambiente: pertenece a la crisis del Mapocho"}
+  - {fecha: 2026-12-28, narrativa: "Renuncia de Cristián Muga en ENAP", decision: queda,
+     motivo: "pertenece a la crisis del Mapocho, pero es un tema distinto de la imputación del CEO de Anglo American: no se unen"}
+  - {fecha: 2026-12-28, narrativa: "Cámara pide renuncia de ministra Toledo", decision: "tema:gobierno_politica",
+     motivo: "gobierno"}
