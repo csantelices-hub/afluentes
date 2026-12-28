@@ -143,8 +143,11 @@ def test_versiones_solo_rehacen_los_temas_que_tocaron():
     from afluentes import agenda
     assert agenda._vieja("economia", 3) and agenda._vieja("trabajo_pensiones", 3)
     assert not agenda._vieja("salud", 3) and agenda._vieja("salud", 2)
-    assert not agenda._vieja("economia", 4) and agenda._vieja("seguridad", 4) and agenda._vieja("vivienda_ciudad", 4)
+    assert not agenda._vieja("salud", 4) and agenda._vieja("seguridad", 4) and agenda._vieja("vivienda_ciudad", 4)
     assert not agenda._vieja("seguridad", 5)
+    # 6: tema nuevo estilo_vida: se rehacen deporte y espectáculos, otros y economía
+    assert agenda._vieja("economia", 5) and agenda._vieja("otros", 5) and agenda._vieja("deporte_espectaculos", 5)
+    assert not agenda._vieja("salud", 5) and not agenda._vieja("economia", 6)
     assert "IFE para cesantes" in agenda._instrucciones_temas()
     assert agenda._prompt_temas([{"titulo": "x"}]).startswith("0. x\n\nResponde solo con el objeto JSON")
 

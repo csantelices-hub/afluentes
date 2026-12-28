@@ -147,6 +147,8 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
         "narrativas_previas": (previo.get("kpis") or {}).get("narrativas") if comparable else None
         if (previo.get("kpis") or {}).get("narrativas_def") == 3 else None,
         "trascendieron": sum(1 for r in narr if r["cuadrante"] == "trascendio"),
+        # «Trascendió» separado en dos (Cata, 28-dic-2026): el cruce de nichos se informa solo.
+        "cruzaron": sum(1 for r in narr if r["cuadrante"] in ("trascendio", "conversa")),
         "nuevas_creciendo": sum(1 for r in narr if r["nueva"] and r["n_nichos"] >= 2),
         "nichos": len(datos["nichos"]),
         "fuentes": total_fuentes,
@@ -176,7 +178,7 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
             log.error("Control antes de publicar: %s", p)
         return {"controles": problemas}
     salida = construir_sitio.construir(datos)
-    log.info("Listo: %s narrativas (%s trascendieron)", len(narr), datos["kpis"]["trascendieron"])
+    log.info("Listo: %s narrativas (%s cruzaron a otras comunidades)", len(narr), datos["kpis"]["cruzaron"])
     return salida
 
 

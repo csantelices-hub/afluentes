@@ -16,7 +16,7 @@ temas:
                pdi, carcel, carceles, gendarmeria, tren de aragua, seguridad publica, estado de excepcion, detenido, detenidos]
   - id: economia
     nombre: Economía y costo de vida
-    definicion: "Economía de Chile: precios, inflación, impuestos, presupuesto, Banco Central, empresas y mercados, consumo y deudas. También bonos, IFE, subsidios y ayudas del Estado en plata, aunque sean para cesantes. Economía de otro país también va aquí."
+    definicion: "Economía de Chile: precios, inflación, impuestos, presupuesto, Banco Central, empresas y mercados, consumo de los hogares y deudas. También bonos, IFE, subsidios y ayudas del Estado en plata, aunque sean para cesantes. Economía de otro país también va aquí. No: ofertas, compras ni horarios del comercio (estilo_vida)."
     palabras: [inflacion, ipc, costo de la vida, precios, alza de precios, bono, bonos, ife, subsidio, subsidios, impuestos, tributaria, reforma tributaria, crecimiento economico, pib, imacec, banco central, tasa de interes,
                dolar, bencina, combustibles, endeudamiento, deudores, presupuesto, gasto fiscal, recaudacion, inversion]
   - id: medio_ambiente
@@ -90,10 +90,17 @@ temas:
                israel, gaza, palestina, iran, onu, union europea, brasil, lula, mexico, otan, guerra]
   - id: deporte_espectaculos
     nombre: Deporte y espectáculos
-    definicion: "Deporte, música, cine, televisión, farándula, cultura y espectáculos. No: videojuegos (tecnologia)."
+    definicion: "Deporte, música, cine, televisión, farándula, cultura y espectáculos. No: videojuegos (tecnologia); panoramas, gastronomía, compras ni vida cotidiana (estilo_vida)."
     palabras: [futbol, colo colo, colocolo, la u, universidad de chile, universidad catolica, la roja, seleccion chilena,
                copa chile, campeonato, libertadores, gol, goles, tenis, festival, concierto, conciertos, teleserie, reality, farandula,
                pelicula, serie, estreno, cantante, show]
+  # Cata, 28-dic-2026: lo que la persona que codificó ponía en «otros» y la IA en «deporte y espectáculos».
+  - id: estilo_vida
+    nombre: Estilo de vida y consumo
+    definicion: "Vida cotidiana y consumo: panoramas y paseos, gastronomía y recetas, moda y belleza, bienestar y autocuidado, compras, ofertas y horarios del comercio, viajes y turismo personal, curiosidades y tendencias. No: precios, inflación o deudas como tema económico (economia); el sistema de salud o enfermedades (salud); espectáculos y farándula (deporte_espectaculos)."
+    palabras: [panorama, panoramas, receta, recetas, gastronomia, restaurante, restaurantes, moda, belleza, maquillaje,
+               autocuidado, ofertas, descuentos, cyber, black friday, horario del comercio, supermercados, malls,
+               vacaciones, turismo, viaje, viajes, curiosidades, tendencia, tendencias]
   - id: tecnologia
     nombre: Tecnología y ciencia
     definicion: "Tecnología, internet, inteligencia artificial, videojuegos, ciencia y divulgación científica. No: estafas ni ciberdelitos (seguridad)."

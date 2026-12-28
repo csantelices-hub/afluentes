@@ -28,7 +28,7 @@ SECCIONES = ["Los temas de la semana", "Quién los empuja", "Cómo lo cuenta cad
              "Qué mirar la próxima semana", "Con cautela"]
 TEMAS_AMBIENTALES = ("medio_ambiente", "energia_mineria")
 # Temas que no se usan para comparar derecha e izquierda (cuentan en la agenda, pero no dicen mucho políticamente)
-NO_POLITICOS = ("deporte_espectaculos", "animales", "tecnologia")
+NO_POLITICOS = ("deporte_espectaculos", "estilo_vida", "animales", "tecnologia")
 
 
 def _nombre_nicho(nid: str) -> str:
@@ -170,9 +170,12 @@ def plantilla(datos: dict) -> dict:
     nuevas = [r["nombre"] for r in narr if r.get("nueva") and r["n_nichos"] >= 2][:2]
     if nuevas:
         mirar.append("Narrativas nuevas que ya cruzan nichos: " + "; ".join(nuevas) + ".")
-    tras = [r["nombre"] for r in narr if r["cuadrante"] == "trascendio"]
-    if tras:
-        mirar.append("Trascendieron (cruzan nichos y suben en Google): " + "; ".join(tras[:3]) + ".")
+    # «Trascendió» se separó en dos (Cata, 28-dic-2026): se informa el cruce de nichos; las búsquedas, solo si no están
+    # en revisión.
+    cruzan = [r["nombre"] for r in narr if r["cuadrante"] in ("trascendio", "conversa")]
+    if cruzan:
+        mirar.append("Cruzaron a otras comunidades (5 nichos o más, de al menos 3 grupos y con voces propias): "
+                     + "; ".join(cruzan[:3]) + ".")
     if mirar:
         secciones[SECCIONES[4]] = " ".join(mirar)
 
@@ -197,9 +200,11 @@ def _sin_medidas_en_revision(datos: dict) -> dict:
     if "inclinacion" in rev:
         for t in (d.get("agenda") or {}).get("temas") or []:
             t["inclinacion"] = None
-    if "trascendio" in rev:
+    if "busquedas" in rev or "trascendio" in rev:
+        # El cruce de nichos se puede usar; las búsquedas en Google no (dependen del término que eligió la IA).
         for r in d.get("narrativas") or []:
-            r["cuadrante"] = None
+            r["cuadrante"] = ("cruza" if r.get("cuadrante") in ("trascendio", "conversa") else
+                              "no_cruza" if r.get("cuadrante") else None)
             r["busquedas"] = None
     return d
 
@@ -427,9 +432,9 @@ def _con_claude(datos: dict, corregir: list[str] | None = None) -> dict:
                   "nueva: esta semana esa comparación no es confiable (cambió la recolección). Describe solo la semana actual. ")
     if "inclinacion" in rev:
         extra += "No uses ni menciones la inclinación entre derecha e izquierda: esa medida está en revisión. "
-    if "trascendio" in rev:
-        extra += ("No digas que una narrativa «trascendió» ni uses las búsquedas en Google: esa medida está en revisión; "
-                  "sí puedes decir en cuántos nichos aparece. ")
+    if "busquedas" in rev or "trascendio" in rev:
+        extra += ("No digas que una narrativa «trascendió» ni uses las búsquedas en Google: esa medida está en revisión. "
+                  "Sí puedes decir en cuántos nichos aparece y si cruzó a otras comunidades (cuadrante «cruza»). ")
     prompt = (
         "Eres analista de Afluentes, observatorio interno de Sigue al Chungungo (FIMA) que mira qué temas y narrativas "
         "circulan en Chile y cómo los cubren distintos nichos, en especial la derecha digital, la izquierda digital y el "

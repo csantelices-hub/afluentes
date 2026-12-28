@@ -5,7 +5,8 @@
   const REGIONES = [["Arica y Parinacota", 18], ["Tarapacá", 24], ["Antofagasta", 48], ["Atacama", 40], ["Coquimbo", 32],
     ["Valparaíso", 20], ["Metropolitana", 18], ["O'Higgins", 16], ["Maule", 20], ["Ñuble", 14], ["Biobío", 18],
     ["La Araucanía", 20], ["Los Ríos", 14], ["Los Lagos", 30], ["Aysén", 48], ["Magallanes", 56]];
-  const CUAD = { trascendio: "Trascendió", busca: "Se busca, pero no cruza", burbuja: "Se quedó en la burbuja", conversa: "Se conversa, pero no se busca" };
+  // «Trascendió» separado en dos (Cata, 28-dic-2026): el eje que importa es el cruce de nichos; las búsquedas son contexto.
+  const CUAD = { trascendio: "Cruzó nichos y se buscó", busca: "Se buscó, pero no cruzó", burbuja: "Se quedó en su burbuja", conversa: "Cruzó nichos, poco buscada" };
   const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
   const EXT = '<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M14 4h6v6"/><path d="M10 14 20 4"/><path d="M20 14v6H4V4h6"/></svg>';
   const WARN = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><path d="M12 3 2 21h20L12 3z"/><path d="M12 10v5"/><path d="M12 18h.01"/></svg>';
@@ -92,7 +93,7 @@
     const dif = k.narrativas_previas == null ? "sin comparación todavía" : `${k.narrativas - k.narrativas_previas >= 0 ? "+" : ""}${k.narrativas - k.narrativas_previas} respecto de la semana anterior`;
     $("kpis").innerHTML = `
       <div class="kpi"><div class="small muted">Narrativas confirmadas${tip("Entre los grupos de titulares más grandes de la semana, los que la IA confirmó como una misma noticia o debate, sin mezclas ni repetidas. Se muestran las " + d.narrativas.length + " con más fuentes.")}</div><div class="num">${num(k.narrativas)}</div><div class="xs muted">${esc(dif)}</div></div>
-      <div class="kpi dest"><div class="small" style="color:var(--blue2);font-weight:600">Trascendieron</div><div class="num" style="color:var(--blue2)">${rev("trascendio") ? "—" : num(k.trascendieron)}</div><div class="xs muted">${rev("trascendio") ? "en revisión: la medida de búsquedas se está corrigiendo" : `cruzaron ${d.ajustes.trasciende.min_nichos} o más nichos de ${d.ajustes.trasciende.min_grupos || 1} o más grupos, con voces propias, y se buscaron en Google`}</div></div>
+      <div class="kpi dest"><div class="small" style="color:var(--blue2);font-weight:600">Cruzaron a otras comunidades</div><div class="num" style="color:var(--blue2)">${num(k.cruzaron != null ? k.cruzaron : k.trascendieron)}</div><div class="xs muted">${d.ajustes.trasciende.min_nichos} o más nichos de ${d.ajustes.trasciende.min_grupos || 1} o más grupos, con voces propias${rev("busquedas") ? "" : ` · ${num(k.trascendieron)} además se buscaron en Google`}</div></div>
       <div class="kpi"><div class="small muted">Temas nuevos creciendo</div><div class="num" style="color:var(--warn)">${num(k.nuevas_creciendo)}</div><div class="xs muted">no estaban la semana anterior y ya cruzan 2 o más nichos</div></div>
       <div class="kpi"><div class="small muted">Fuentes analizadas</div><div class="num">${num(k.fuentes_activas)}<span style="font-size:18px" class="muted"> de ${num(k.fuentes)}</span></div><div class="xs muted">${num(k.titulares)} titulares en ${num(k.nichos)} nichos esta semana</div></div>`;
   }
@@ -157,7 +158,7 @@
       .map((v) => `<span class="tick-y" aria-hidden="true" style="top:${posY(v)}%">${fmtB(v)}</span>`).join("");
     $("matriz").innerHTML = `
       <div class="fila"><h2>¿Qué trascendió esta semana?${tip("Cada punto es una narrativa. A la derecha, cruza más nichos; arriba, se busca más en Google. El tamaño es la cantidad de fuentes y la línea punteada muestra dónde estaba la semana anterior. Los ejes tienen números: abajo, nichos alcanzados; a la izquierda, búsquedas en veces lo que se busca «horóscopo» un día normal.")}</h2><span class="small muted">Elige una narrativa para ver su detalle</span></div>
-      ${rev("trascendio") ? '<p class="xs muted" style="margin:0">En revisión: la altura (búsquedas en Google) todavía tiene errores conocidos. El cruce entre nichos sí se puede leer; no uses todavía el cuadrante «Trascendió» para sacar conclusiones.</p>' : ""}
+      ${rev("busquedas") || rev("trascendio") ? '<p class="xs muted" style="margin:0">La altura (búsquedas en Google) es solo contexto: depende del término que eligió la IA y puede incluir búsquedas de otra cosa. Lo que se puede leer es el cruce entre nichos (izquierda a derecha).</p>' : ""}
       ${narr.length ? `<div class="m-desk" style="display:flex;flex-direction:column;gap:8px"><div class="matriz"><div class="eje-y">Se busca en Google →</div><div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:8px">
         <div class="plano" style="grid-template-columns:${corteX}% minmax(0,1fr);grid-template-rows:minmax(0,1fr) ${100 - corteY}%"><div class="cuad">${CUAD.busca}</div><div class="cuad tr">${CUAD.trascendio}</div><div class="cuad bl">${CUAD.burbuja}</div><div class="cuad br">${CUAD.conversa}</div>
         <svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none">${lineas}</svg>${ticksY}${fantasmas}${burbujas}</div>
@@ -309,12 +310,12 @@
       if (Math.abs(d) < 0.3) return ' <span class="xs muted">=</span>';
       return ` <span class="xs" style="color:${d > 0 ? "var(--blue2)" : "var(--warn)"}">${d > 0 ? "▲" : "▼"} ${Math.abs(d).toFixed(1)}</span>`;
     };
-    const barra = (v, fragil) => (rev("inclinacion") ? REV : v == null ? '<span class="xs muted">poco dato</span>' :
+    const barra = (v, fragil, motivo) => (rev("inclinacion") ? REV : v == null ? `<span class="xs muted">${esc(motivo ? "sin dato: " + motivo : "poco dato")}</span>` :
       `<span class="incl" role="img" aria-label="Inclinación ${v}"><i style="left:${(v + 1) * 50}%"></i></span>${fragil ? '<br><span class="xs muted">depende de un medio</span>' : ""}`);
     const tabla = filas.map((t) => `<tr class="fila-tema${t.id === S.tema ? " sel" : ""}" data-t="${esc(t.id)}" tabindex="0">
         <td style="font-weight:600">${esc(t.nombre)}</td><td>${pct(t.peso_total)}${delta(t)}</td>
         <td>${pct(t.peso.derecha)}</td><td>${pct(t.peso.izquierda)}</td><td>${pct(t.peso.ambientalismo)}</td>
-        <td>${barra(t.inclinacion, t.inclinacion_fragil)}</td><td>${t.n_nichos}</td></tr>`).join("");
+        <td>${barra(t.inclinacion, t.inclinacion_fragil, t.inclinacion_motivo)}</td><td>${t.n_nichos}</td></tr>`).join("");
     const t = filas.find((x) => x.id === S.tema);
     const lista = (xs) => (xs && xs.length ? `<ul>${xs.map((a) => `<li><a class="ext" href="${url(a.enlace)}" target="_blank" rel="noopener noreferrer">${esc(a.titulo)}${EXT}</a> <span class="muted">· ${esc(a.fuente)}</span></li>`).join("")}</ul>` : '<span class="xs muted">Sin publicaciones de este tema esta semana.</span>');
     const nichosOrden = t ? Object.entries(t.peso).sort((a, b) => b[1] - a[1]) : [];

@@ -31,7 +31,12 @@ proporcion_por_nicho:
 #   inclinacion: depende demasiado de pocas fuentes (Radio Agricultura pesa 56 % de la derecha)
 #   trascendio: la medida de búsquedas todavía tiene errores conocidos
 #   serie: las semanas antiguas tienen muy pocos datos
-en_revision: [inclinacion, trascendio, serie]
+#   (28-dic-2026) inclinacion vuelve con el criterio de Cata: se muestra por tema solo con 20+ publicaciones entre los
+#   dos lados, 3+ fuentes en cada lado y ninguna fuente sobre el 25 % de su lado (agenda._inclinacion_no_valida).
+#   busquedas: «trascendió» se separó en dos; el cruce de nichos se muestra y las búsquedas quedan como contexto.
+en_revision: [busquedas, serie]
+inclinacion_min_fuentes_lado: 3
+inclinacion_max_parte_fuente: 0.25
 # Medidas en revisión hasta una fecha (después se muestran solas, si pasan sus controles).
 #   comparacion: la comparación con la semana anterior se rehízo el 22-dic-2026 sobre un panel estable de fuentes;
 #   se oculta una semana para que el cambio de fuentes de ese día y las tandas nuevas de Instagram queden en ambas.
@@ -90,7 +95,7 @@ narrativas_tope: 3
 union_contenido: {previa: 0.25, unir: 0.5, dudar: 0.15}
 # Los temas de arriba (temas_arriba) tienen más cupos: una noticia grande como Los Bronces se parte en varios grupos
 # y dejaba sin cupo a otras de medio ambiente (El Niño quedó fuera el 22-dic-2026).
-narrativas_tope_tema: {otros: 2, deporte_espectaculos: 1, tecnologia: 1, animales: 1, medio_ambiente: 6, energia_mineria: 5}
+narrativas_tope_tema: {otros: 2, deporte_espectaculos: 1, estilo_vida: 1, tecnologia: 1, animales: 1, medio_ambiente: 6, energia_mineria: 5}
 # Si la IA dice «mezcla» pero al menos esta parte de la muestra es la misma noticia, la narrativa queda (sin los
 # titulares ajenos). Con 0,7 se perdía el IFE para cesantes (68 %); las mezclas reales quedan bajo 0,6.
 ia_mayoria_coherente: 0.6

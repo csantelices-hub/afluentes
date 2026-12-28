@@ -14,11 +14,30 @@ def art(f, n, tema):
 
 def test_inclinacion(monkeypatch):
     original = agenda.ajustes
-    monkeypatch.setattr(agenda, "ajustes", lambda: dict(original(), inclinacion_min_publicaciones=0))
+    # Solo la cuenta: sin los mínimos de publicaciones y fuentes (esos se prueban abajo)
+    monkeypatch.setattr(agenda, "ajustes", lambda: dict(original(), inclinacion_min_publicaciones=0,
+                                                          inclinacion_min_fuentes_lado=0, inclinacion_max_parte_fuente=1))
     arts = [art("A", "derecha", "seguridad"), art("B", "derecha", "seguridad"), art("C", "derecha", "economia"),
             art("D", "izquierda", "medio_ambiente"), art("E", "izquierda", "seguridad"), art("F", "izquierda", "medio_ambiente")]
     r = {t["id"]: t for t in agenda.calcular(arts, [])["temas"]}
     assert r["seguridad"]["inclinacion"] > 0 and r["medio_ambiente"]["inclinacion"] == -1
+
+
+def test_inclinacion_no_se_muestra_si_depende_de_una_fuente():
+    from collections import Counter
+    def muchos(fuente, lado, n):
+        return [dict(art(fuente, lado, "seguridad"), enlace=f"{fuente}{i}") for i in range(n)]
+    parejo = muchos("A", "derecha", 5) + muchos("B", "derecha", 5) + muchos("C", "derecha", 5) + muchos("D", "derecha", 5) \
+        + muchos("E", "izquierda", 4) + muchos("F", "izquierda", 4) + muchos("G", "izquierda", 4) + muchos("H", "izquierda", 4)
+    bruto = Counter((a["nicho"], a["tema"]) for a in parejo)
+    assert agenda._inclinacion_no_valida(parejo, "seguridad", bruto) == ""
+    radio = parejo + muchos("Radio Agricultura", "derecha", 40)
+    bruto = Counter((a["nicho"], a["tema"]) for a in radio)
+    assert agenda._inclinacion_no_valida(radio, "seguridad", bruto).startswith("Radio Agricultura es el 67 %")
+    dos = muchos("A", "derecha", 10) + muchos("B", "derecha", 10) + muchos("E", "izquierda", 4) * 1 \
+        + muchos("F", "izquierda", 4) + muchos("G", "izquierda", 4)
+    bruto = Counter((a["nicho"], a["tema"]) for a in dos)
+    assert agenda._inclinacion_no_valida(dos, "seguridad", bruto) == "menos de 3 fuentes en derecha"
 
 
 def test_umbral_politico():

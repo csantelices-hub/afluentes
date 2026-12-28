@@ -64,12 +64,13 @@ def _ruta_cache(fecha: str):
 
 # Versión del prompt de temas. Cada clasificación guardada lleva la versión con que se hizo: al cambiar el
 # prompt, las antiguas se vuelven a clasificar de a poco (primero las más recientes) y nunca se mezclan sin saberlo.
-VERSION_TEMAS = 5
+VERSION_TEMAS = 6
 # Qué temas tocó cada cambio del prompt (None: todos). Una clasificación guardada se rehace solo si un cambio
 # posterior a su versión tocó su tema: la versión 4 (bonos y ayudas del Estado van en economía) no obliga a
 # reclasificar las 80 mil publicaciones, solo las de economía y trabajo.
 CAMBIOS_TEMAS = {2: None, 3: None, 4: {"economia", "trabajo_pensiones"},
-                 5: {"seguridad", "vivienda_ciudad"}}  # 5: los accidentes de tránsito van en vivienda_ciudad (Cata, 23-dic-2026)
+                 5: {"seguridad", "vivienda_ciudad"},  # 5: los accidentes de tránsito van en vivienda_ciudad (Cata, 23-dic-2026)
+                 6: {"deporte_espectaculos", "otros", "economia"}}  # 6: tema nuevo estilo_vida (Cata, 28-dic-2026)
 
 
 def _vieja(tema: str, version: int) -> bool:
@@ -279,6 +280,26 @@ def _inclinacion(cuenta, total, tid) -> float | None:
     return round((der - izq) / (der + izq), 2) if der + izq >= 1 else None
 
 
+def _inclinacion_no_valida(arts: list[dict], tid: str, bruto: Counter) -> str:
+    """Motivo por el que la inclinación de un tema no se muestra, o "" si se puede mostrar. Criterio de Cata
+    (28-dic-2026): al menos 20 publicaciones del tema entre los dos lados, al menos 3 fuentes en cada lado y ninguna
+    fuente con más del 25 % de lo que su lado publicó del tema (Radio Agricultura era el 65 % de toda la derecha)."""
+    cfg = ajustes()
+    if bruto[("derecha", tid)] + bruto[("izquierda", tid)] < cfg.get("inclinacion_min_publicaciones", 20):
+        return "pocas publicaciones"
+    for lado in ("derecha", "izquierda"):
+        por_fuente = Counter(a["fuente"] for a in arts if a.get("nicho") == lado and a.get("tema") == tid)
+        if len(por_fuente) < cfg.get("inclinacion_min_fuentes_lado", 3):
+            return f"menos de {cfg.get('inclinacion_min_fuentes_lado', 3)} fuentes en {lado}"
+        if not por_fuente:
+            continue
+        fuente, n = por_fuente.most_common(1)[0]
+        tope = cfg.get("inclinacion_max_parte_fuente", 0.25)
+        if n / sum(por_fuente.values()) > tope:
+            return f"{fuente} es el {round(100 * n / sum(por_fuente.values()))} % de {lado}"
+    return ""
+
+
 def _fragiles(arts: list[dict], inclinaciones: dict) -> set[str]:
     """Temas cuya inclinación cambia de signo al quitar una sola de las 3 fuentes que más publican en
     derecha o izquierda: ese resultado depende de un medio, no del nicho."""
@@ -356,8 +377,8 @@ def calcular(arts: list[dict], previos: list[dict], minimos: dict | None = None,
                 fuentes_por_nicho[a["nicho"]].add(a["fuente"])
         alcanzados = sorted(n for n, fs in fuentes_por_nicho.items() if len(fs) >= minimos.get(n, 2))
         inclinacion = _inclinacion(cuenta, total, tid)
-        # Con muy pocas publicaciones del tema en los dos lados, la inclinación es ruido: no se calcula.
-        if bruto[("derecha", tid)] + bruto[("izquierda", tid)] < ajustes().get("inclinacion_min_publicaciones", 20):
+        motivo_incl = _inclinacion_no_valida(arts, tid, bruto)
+        if motivo_incl:
             inclinacion = None
         total_tema = sum(1 for a in arts if a.get("tema") == tid)
         total_tema_p = sum(1 for a in previos if a.get("tema") == tid)
@@ -369,7 +390,7 @@ def calcular(arts: list[dict], previos: list[dict], minimos: dict | None = None,
             "peso_total_previo": round(peso_total - cambio, 1) if cambio is not None else None,
             "cambio_comparable": cambio,
             "peso": peso, "peso_previo": peso_p, "nichos": alcanzados, "n_nichos": len(alcanzados),
-            "inclinacion": inclinacion,
+            "inclinacion": inclinacion, "inclinacion_motivo": motivo_incl,
             "ejemplos": {"derecha": _ejemplos(arts, "derecha", tid), "izquierda": _ejemplos(arts, "izquierda", tid),
                          "ambientalismo": _ejemplos(arts, "ambientalismo", tid, 2)},
             "actores": actores_tema.get(tid, {}),

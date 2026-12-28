@@ -39,6 +39,14 @@ def medir(nombre: str, filas: list[dict], clave: str, claro=None) -> None:
         print(f"\n{nombre}: sin titulares para medir")
         return
     res = clasificar([f["titulo"] for f in filas])
+    # Tema nuevo estilo_vida (28-dic-2026): lo que la persona codificó como «otros» antes de que existiera no se
+    # cuenta como acuerdo ni como error hasta recodificarlo; se informa aparte.
+    nuevo = [(r, f) for r, f in zip(res, filas) if f[clave] == "otros" and r[0] == "estilo_vida"]
+    if nuevo:
+        print(f"\n{nombre}: {len(nuevo)} que la persona puso en «otros» y la IA en «estilo_vida» (tema nuevo): "
+              "no se cuentan hasta recodificarlos")
+        pares_ok = [(r, f) for r, f in zip(res, filas) if not (f[clave] == "otros" and r[0] == "estilo_vida")]
+        res, filas = [r for r, _ in pares_ok], [f for _, f in pares_ok]
     igual = [r[0] == f[clave] for r, f in zip(res, filas)]
     print(f"\n{nombre}: {sum(igual)} de {len(filas)} iguales ({100 * sum(igual) / len(filas):.0f} %)")
     sin_duda = [(ok, r, f) for ok, r, f in zip(igual, res, filas) if not r[1]]

@@ -1,6 +1,6 @@
 # Libro de códigos de Afluentes
 
-**Versión 1.0 · 28 de diciembre de 2026.** Reúne en un solo lugar cómo Afluentes decide qué es cada cosa. Sirve
+**Versión 1.1 · 28 de diciembre de 2026.** Reúne en un solo lugar cómo Afluentes decide qué es cada cosa. Sirve
 para tres usos: que las personas que codifican a mano apliquen las mismas reglas que la IA, que el equipo revise
 decisiones dudosas con un criterio común y que terceros entiendan el método.
 
@@ -62,11 +62,14 @@ parte de un caso más grande igual va en su propio tema; el caso los agrupa desp
 | vivienda_ciudad | Vivienda, campamentos, urbanismo, transporte, obras viales, accidentes de tránsito, cortes de luz o agua en la ciudad, situación de calle | |
 | trabajo_pensiones | Empleo, sueldos, sindicatos y huelgas, pensiones y AFP | Bonos del Estado (economía) |
 | educacion, migracion, genero_derechos, pueblos_indigenas, internacional, tecnologia, animales, religion | Ver definiciones en config/agenda.yaml | |
-| deporte_espectaculos | Deporte, música, cine, televisión, farándula, cultura y espectáculos | Videojuegos (tecnología) |
+| deporte_espectaculos | Deporte, música, cine, televisión, farándula, cultura y espectáculos | Videojuegos (tecnología); panoramas y vida cotidiana (estilo_vida) |
+| **estilo_vida** (nuevo, 28-dic) | Panoramas y paseos, gastronomía y recetas, moda y belleza, bienestar y autocuidado, compras, ofertas y horarios del comercio, viajes, curiosidades y tendencias | Precios e inflación (economía); sistema de salud (salud); farándula (deporte_espectaculos) |
 | otros | Saludos, avisos, publicidad o lo que no calza en ningún tema | |
 
-**Pendiente de decidir (sección 9):** dónde van estilo de vida, panoramas, consumo y ofertas, recetas y curiosidades.
-Es la principal diferencia entre la persona que codificó y la IA (17 de 57 desacuerdos).
+El tema estilo_vida se creó porque era la principal diferencia entre la persona que codificó y la IA (17 de 57
+desacuerdos: la persona ponía estas cosas en «otros» y la IA en «deporte y espectáculos»). Con su creación, los
+titulares ya clasificados de deporte y espectáculos, otros y economía se vuelven a clasificar de a poco (versión 6 del
+prompt de temas); mientras eso termina, esos tres temas y estilo_vida no son comparables entre semanas.
 
 **Asunto público** (sí / no) [afluentes/agenda.py: DEFINICION_PUBLICO]: hechos o debates sobre decisiones, políticas,
 leyes, autoridades, instituciones o servicios públicos; delitos, justicia y seguridad; economía del país cuando afecta
@@ -124,16 +127,26 @@ tablero, las narrativas de un caso van seguidas dentro de su bloque, bajo «Caso
 | Nichos alcanzados | Nichos donde al menos 2 fuentes distintas (3 en derecha, izquierda y farándula) la publicaron. «Medios generales» no cuenta | En uso |
 | Cruza nichos | 5 nichos o más, de al menos 3 grupos distintos, con voz propia (no un medio) en al menos 2 | En uso |
 | Búsquedas | Día de más búsquedas de la semana en Google Trends, en veces lo que se busca «horóscopo» un día normal | En uso, con advertencias |
-| Trascendió | Cruza nichos y se buscó al menos tanto como la referencia | **En revisión** (sección 9) |
-| Inclinación | Si el tema pesa más en la derecha o en la izquierda digital | **En revisión** (sección 9) |
-| Serie histórica | Peso de cada tema semana a semana | **En revisión** (sección 9) |
+| Cruzó a otras comunidades | Lo mismo que «cruza nichos»: es la medida principal de alcance | En uso (antes era parte de «trascendió») |
+| Se buscó / trascendió | Además de cruzar nichos, se buscó al menos tanto como la referencia | Contexto, **en revisión**: depende del término que elige la IA («Mapocho» trae búsquedas de otras cosas) |
+| Inclinación | Si el tema pesa más en la derecha o en la izquierda digital. Se muestra por tema solo con 20 publicaciones o más entre los dos lados, 3 fuentes o más en cada lado y ninguna fuente con más del 25 % de lo que su lado publicó del tema; si no, el tablero dice por qué | En uso con ese criterio (28-dic). En dic-2026 casi ningún tema lo cumple: Radio Agricultura es entre 41 % y 89 % de la derecha |
+| Serie histórica | Peso de cada tema semana a semana | **Oculta** hasta tener 8 semanas completas de recolección propia (fines de enero de 2027): el histórico de GDELT falló (casi sin datos antes del 4-dic) |
 | Confianza | Fuentes distintas: alta 40 o más, media 15 a 39, baja menos | En uso |
 | Comparación con la semana anterior | Solo con las fuentes que publicaron las dos semanas por el mismo canal, y si pasa el control de volumen | Desde el 29-dic |
 
 ## 9. Validación y decisiones pendientes
 
-**Cómo se mide el acierto** (herramientas/probar_temas.py, acción «Probar temas»; nunca IA contra IA como prueba de
-calidad):
+**Umbral (Cata, 28-dic):** meta 90 % de acierto; mínimo aceptable 80 %. Bajo 80 % se revisa el prompt antes de seguir.
+
+**Cómo se mide el acierto** (nunca IA contra IA como prueba de calidad):
+
+1. **Temas contra personas** (herramientas/probar_temas.py, acción «Probar temas»), después de cada cambio del prompt.
+2. **5 narrativas al azar por semana**, en la revisión de los lunes: Cata marca si el hecho es real, si el nombre es
+   fiel, si la unión está bien, si el caso y el tema son correctos.
+3. **Una vez al mes**: 30 titulares descartados por el filtro de ruido, 10 narrativas descartadas por la IA, y el
+   diagnóstico corrido dos veces con los mismos datos para medir estabilidad.
+
+Cada medición se anota en herramientas/validacion/mediciones.json, con fecha y versión del prompt.
 
 | Medición | Resultado al 28-dic | Umbral |
 |---|---|---|
@@ -142,14 +155,16 @@ calidad):
 | Asunto público: IA contra persona A (150) | 77 % | Por definir |
 | Acuerdo entre dos personas | Sin medir: falta una segunda persona | Es el techo realista para la IA |
 
-**Pendiente de decidir**: el umbral de aprobación de cada medición; dónde va estilo de vida, panoramas y consumo; y
-los criterios para que inclinación, trascendió y serie dejen de estar en revisión.
+**Pendiente**: una segunda persona que codifique los mismos 200 titulares (techo realista); recodificar con el tema
+estilo_vida los titulares que la persona A puso en «otros»; decidir si los grupos gigantes de un caso se separan por
+hecho antes de la IA.
 
 ## 10. Historial de versiones
 
 | Versión | Fecha | Cambios |
 |---|---|---|
 | 1.0 | 28-dic-2026 | Primera versión: reúne los criterios de config/agenda.yaml, config/correcciones_ia.yaml, el filtro de ruido y las decisiones de Cata del 10, 16, 22 y 28 de diciembre |
+| 1.1 | 28-dic-2026 | Tema nuevo estilo_vida; criterio de la inclinación; «trascendió» separado en cruce de nichos (en uso) y búsquedas (contexto); serie oculta hasta fines de enero; umbral 90 % / 80 %; métodos de medición |
 
 **Escalamiento**: lo que no calza en estas reglas va a la revisión semanal de los lunes como decisión dudosa; lo que
 Cata decide se anota en config/correcciones_ia.yaml y, si cambia una regla, en este libro con una versión nueva.
