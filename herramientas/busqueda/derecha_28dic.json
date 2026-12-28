@@ -1,0 +1,10 @@
+[
+ {"id": "d1", "nicho": "derecha", "nombre": "Próceres Prime (PorcelTV)", "buscar_web": false, "buscar_ig": true, "buscar_yt": true, "youtube": "@porceltv"},
+ {"id": "d2", "nicho": "derecha", "nombre": "Acción Republicana", "buscar_web": true, "buscar_ig": true, "buscar_yt": true, "youtube": "@accionrepublicanatv"},
+ {"id": "d3", "nicho": "derecha", "nombre": "Políticas Chile", "buscar_web": false, "buscar_ig": true, "buscar_yt": true},
+ {"id": "d4", "nicho": "derecha", "nombre": "Esfera Pública (Vanessa Kaiser)", "buscar_web": false, "buscar_ig": false, "buscar_yt": true},
+ {"id": "d5", "nicho": "derecha", "nombre": "En la mente de Rodrigo (Rodrigo Pulgar)", "buscar_web": false, "buscar_ig": true, "buscar_yt": true},
+ {"id": "d6", "nicho": "derecha", "nombre": "Individuo (medio libertario)", "buscar_web": true, "buscar_ig": true, "buscar_yt": true},
+ {"id": "d7", "nicho": "derecha", "nombre": "Paralelo 33 LIVE", "buscar_web": false, "buscar_ig": false, "buscar_yt": true, "youtube": "@paralelo33-live"},
+ {"id": "d8", "nicho": "derecha", "nombre": "Chilean Politics", "buscar_web": false, "buscar_ig": true, "buscar_yt": true, "youtube": "@ChileanPolitics"}
+]
