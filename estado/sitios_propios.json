@@ -836,7 +836,8 @@
  },
  "radiopolar.com": {
   "sitemap": "https://radiopolar.com/sitemap.xml",
-  "buscado": "2026-12-17"
+  "buscado": "2026-12-28",
+  "feed": "https://www.radiopolar.com/rss/feed"
  },
  "radiosantamaria.cl": {},
  "radionuble.cl": {},
@@ -846,7 +847,10 @@
   "sitemap": "https://soychile.cl/sitemap.xml",
   "buscado": "2026-12-27"
  },
- "laprensaaustral.cl": {},
+ "laprensaaustral.cl": {
+  "feed": "https://laprensaaustral.cl/feed/",
+  "buscado": "2026-12-28"
+ },
  "soychile.cl/arica": {
   "sitemap": "https://soychile.cl/sitemap.xml",
   "buscado": "2026-12-25"
@@ -867,24 +871,43 @@
   "sitemap": "https://soychile.cl/sitemap.xml",
   "buscado": "2026-12-25"
  },
- "diarioeldia.cl": {},
+ "diarioeldia.cl": {
+  "feed": "https://www.diarioeldia.cl/rss.xml",
+  "buscado": "2026-12-28"
+ },
  "elovallino.cl": {
   "feed": "https://www.elovallino.cl/rss.xml",
   "buscado": "2026-12-26"
  },
- "g5noticias.cl": {},
+ "g5noticias.cl": {
+  "feed": "https://g5noticias.cl/feed/",
+  "buscado": "2026-12-28"
+ },
  "observador.cl": {},
  "elrancaguino.cl": {},
  "eltipografo.cl": {},
  "diarioelcentro.cl": {},
- "diariotalca.cl": {},
- "ladiscusion.cl": {},
- "cronicachillan.cl": {
-  "buscado": "2026-12-14"
+ "diariotalca.cl": {
+  "feed": "https://diariotalca.cl/feed/",
+  "buscado": "2026-12-28"
  },
- "diarioconcepcion.cl": {},
+ "ladiscusion.cl": {
+  "feed": "https://ladiscusion.cl/feed/",
+  "buscado": "2026-12-28"
+ },
+ "cronicachillan.cl": {
+  "feed": "https://www.cronicachillan.cl/?feed=rss2",
+  "buscado": "2026-12-28"
+ },
+ "diarioconcepcion.cl": {
+  "feed": "https://www.diarioconcepcion.cl/rss.xml",
+  "buscado": "2026-12-28"
+ },
  "sabes.cl": {},
- "latribuna.cl": {},
+ "latribuna.cl": {
+  "feed": "https://www.latribuna.cl/rss.xml",
+  "buscado": "2026-12-28"
+ },
  "soychile.cl/valdivia": {},
  "soychile.cl/osorno": {
   "sitemap": "https://soychile.cl/sitemap.xml",
@@ -917,13 +940,22 @@
   "feed": "https://lyd.org/feed/",
   "buscado": "2026-12-19"
  },
- "radioagricultura.cl": {},
+ "radioagricultura.cl": {
+  "feed": "https://www.radioagricultura.cl/rss.xml",
+  "buscado": "2026-12-28"
+ },
  "eldesconcierto.cl": {},
  "elsiglo.cl": {},
  "ppd.cl": {},
  "lemondediplomatique.cl": {},
- "radio.uchile.cl": {},
- "elciudadano.com": {},
+ "radio.uchile.cl": {
+  "feed": "https://radio.uchile.cl/feed/",
+  "buscado": "2026-12-28"
+ },
+ "elciudadano.com": {
+  "feed": "https://www.elciudadano.com/feed/",
+  "buscado": "2026-12-28"
+ },
  "interferencia.cl": {},
  "resumen.cl": {},
  "anef.cl": {},

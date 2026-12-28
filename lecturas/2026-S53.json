@@ -1,16 +1,13 @@
 {
  "puntos": [
-  "El tema con mayor peso esta semana es «Deporte y espectáculos» (25,4 % de lo publicado), seguido de «Medio ambiente y clima» (16,8 %).",
-  "El conflicto de Anglo American en Los Bronces y el río Mapocho aparece como el actor más mencionado de la semana, con 2.111 menciones.",
-  "El ambientalismo dedica 68,9 % de lo que publica a medio ambiente y clima, frente a 34,2 % en la izquierda digital y 17,3 % en la derecha digital.",
-  "Las narrativas con más nichos son el derrame en el Mapocho (seis nichos) y la renuncia de Cristián Muga en ENAP (cinco nichos).",
-  "Los datos de esta semana no permiten comparar con la anterior, por lo que solo describen la semana actual."
+  "Deporte y espectáculos fue el tema con más peso: 25,0 % de lo publicado.",
+  "Anglo American fue el actor más nombrado (2179 publicaciones)."
  ],
  "temas": [
   {
    "id": "deporte_espectaculos",
    "tema": "Deporte y espectáculos",
-   "peso": 25.4,
+   "peso": 25.0,
    "cambio": null,
    "inclinacion": null,
    "lado": "",
@@ -19,7 +16,7 @@
   {
    "id": "medio_ambiente",
    "tema": "Medio ambiente y clima",
-   "peso": 16.8,
+   "peso": 16.6,
    "cambio": null,
    "inclinacion": null,
    "lado": "",
@@ -35,51 +32,48 @@
    "actor": "Gobierno / La Moneda"
   },
   {
-   "id": "religion",
-   "tema": "Religión y fe",
+   "id": "seguridad",
+   "tema": "Seguridad y delincuencia",
    "peso": 4.7,
    "cambio": null,
    "inclinacion": null,
    "lado": "",
-   "actor": "Papa León XIV"
+   "actor": "Carabineros"
   },
   {
-   "id": "seguridad",
-   "tema": "Seguridad y delincuencia",
-   "peso": 4.5,
+   "id": "religion",
+   "tema": "Religión y fe",
+   "peso": 4.6,
    "cambio": null,
    "inclinacion": null,
    "lado": "",
-   "actor": "Carabineros"
+   "actor": "Papa León XIV"
   }
  ],
  "analisis": [
   {
    "titulo": "Los temas de la semana",
-   "texto": "«Deporte y espectáculos» concentra 25,4 % de todo lo publicado, con titulares de farándula, música y eventos deportivos en los tres nichos. «Medio ambiente y clima» ocupa 16,8 % y es el segundo tema, con el derrame minero en el Mapocho y la crisis hídrica como ejes. «Economía y costo de vida» llega a 7,1 %, con temas como el balance económico del primer año de gobierno y el bono por hijo. Religión, seguridad, gobierno, vivienda y energía y minería aparecen con pesos menores, entre 3,7 % y 4,7 %."
+   "texto": "Los cinco temas con más peso: Deporte y espectáculos (25,0 %); Medio ambiente y clima (16,6 %); Economía y costo de vida (7,1 %); Seguridad y delincuencia (4,7 %); Religión y fe (4,6 %)."
   },
   {
    "titulo": "Quién los empuja",
-   "texto": "Anglo American es el actor más nombrado (2.111 menciones), con mayor presencia en la izquierda digital (251) que en la derecha digital (126) y el ambientalismo (43). El Gobierno / La Moneda aparece con 803 menciones y José Antonio Kast con 453, ambos con más presencia en la izquierda digital. Carabineros, la Cámara de Diputados y Enap aparecen con cifras intermedias, repartidas entre los nichos."
+   "texto": "Los más nombrados en todos los nichos: Anglo American (2179), Gobierno / La Moneda (866), José Antonio Kast (495), Carabineros (258), Cámara de Diputados (229). Por tema: en deporte y espectáculos, Municipalidades; en medio ambiente y clima, Anglo American; en economía y costo de vida, Gobierno / La Moneda."
   },
   {
    "titulo": "Cómo lo cuenta cada lado",
-   "texto": "En los titulares de la derecha digital sobre Los Bronces predominan los mensajes del Gobierno sobre el abastecimiento de agua y la reapertura de bocatomas de riego. En la izquierda digital los titulares ponen el acento en los costos sociales y en la responsabilidad de Anglo American, con llamados a querella y compensaciones. Estas son muestras pequeñas y solo permiten describir el énfasis de los titulares revisados."
+   "texto": "Medio ambiente y clima: 16,6 % de lo que publicó la derecha digital y 33,8 % de la izquierda (más nombrado: derecha, Anglo American; izquierda, Anglo American). Ejemplos: «Presidente Kast entrega nuevo balance por crisis en Los Bronces: “Nos permiten seguir garantizando plenamente el consumo de agua potable”» (Radio Agricultura) / «Anglo American y el Mapocho: utilidades aguas arriba, costos sociales aguas abajo» (El Desconcierto). Economía y costo de vida: 9,2 % de lo que publicó la derecha digital y 6,7 % de la izquierda (más nombrado: derecha, Gobierno / La Moneda; izquierda, Gobierno / La Moneda). Ejemplos: «Refuerzan fiscalizaciones por comercio ambulante ilegal en playas de Valparaíso y Viña del Mar» (Radio Agricultura) / «El primer año de José Antonio Kast en La Moneda cierra con un balance económico complejo. El Banco Central proyecta que Chile terminará 2026 en recesión, y tres temas marcaron la pauta del gobierno: el bencinazo, la caíd» (El Desconcierto). Seguridad y delincuencia: 5,9 % de lo que publicó la derecha digital y 2,3 % de la izquierda (más nombrado: derecha, Carabineros; izquierda, Carabineros). Ejemplos: «El desconocido rol de la suegra de Camila Vallejo en una causa del estallido que terminó con un carabinero preso» (El Líbero) / «Judicial 🌱 | Una mujer recibió un mensaje de texto que advertía sobre un supuesto intento de ingreso a su cuenta del Banco Santander. Entró al enlace, entregó sus claves y, al día siguiente, terceros hicieron seis compra» (El Desconcierto)."
   },
   {
    "titulo": "El ángulo ambiental",
-   "texto": "El ambientalismo dedica 68,9 % de lo que publica a medio ambiente y clima, y en sus titulares aparecen recursos de protección contra la reapertura de bocatomas del Mapocho, peticiones para cerrar Los Bronces y el costo económico de no adaptarse al cambio climático. La izquierda digital también trata el tema (34,2 %), con foco en Anglo American y el Gobierno. La derecha digital lo trata en 17,3 % de su publicación, con mensajes del Gobierno sobre el suministro de agua y el balance de la emergencia."
-  },
-  {
-   "titulo": "Qué mirar la próxima semana",
-   "texto": "Conviene observar si el conflicto de Los Bronces y el Mapocho mantiene su presencia en los cinco o seis nichos donde aparece esta semana, y si las narrativas sobre la renuncia en Enap y el bono por hijo siguen circulando. También será útil revisar si la cobertura de la izquierda digital sobre Anglo American se mantiene como el actor más nombrado."
+   "texto": "Medio ambiente y clima pesa 67,7 % en el ambientalismo y 16,6 % en el total; fuera del ambientalismo, donde más pesa es Izquierda digital (33,8 %), Mascotas y animales (30,8 %), Medios generales (24,9 %); actor más nombrado: Anglo American. Energía y minería pesa 9,2 % en el ambientalismo y 3,7 % en el total; fuera del ambientalismo, donde más pesa es Finanzas y emprendimiento (14,7 %), Pueblos originarios (6,2 %), Derecha digital (5,4 %); actor más nombrado: Anglo American. Narrativas grandes afuera que el ambientalismo no tocó: Ataque de Estados Unidos a Cuba; Encuestas de aprobación del presidente Kast."
   },
   {
    "titulo": "Con cautela",
-   "texto": "Los datos de esta semana no permiten comparar con la anterior, por lo que no hay tendencias. Hay 35 de 576 fuentes que no trajeron datos o cuya lectura falló, entre ellas medios regionales, por lo que los resultados por región pueden estar subestimados. Además, 27 fuentes trajeron mucho menos que su promedio y un medio (Diario Concepción) llegó a 0 % de su feed, por lo que parte de la cobertura podría no estar registrada."
+   "texto": "16 de 576 fuentes que suelen traer datos no trajeron nada en algún canal en la última recolección, o su lectura falló (detalle en «Estado de las fuentes»). Las que publican poco y no aparecieron ese día no cuentan: es lo normal para ellas. Entre ellas, medios regionales (El Austral de Temuco): los resultados por región pueden estar subestimados. Medios donde llega menos del 60 % de lo que publican (prueba semanal contra su propio feed): G5noticias (50 %), PrensaFútbol (50 %), El Ciudadano (43 %). 22 fuentes trajeron mucho menos que su promedio (bajaron más de 70 %): Asociación de Industriales de Antofagasta, Caritas Chile, Corproa Atacama, El Austral de Temuco, El Dínamo…. Puede que algo se haya roto en su lectura. No se compara con la semana anterior (la comparación con la semana anterior está en revisión hasta el 2026-12-29): las alzas y bajas que se mostrarían reflejarían cambios en la recolección, no en lo publicado."
   }
  ],
- "por": "ia",
+ "por": "plantilla",
+ "motivo": "cifras sin respaldo o mal atribuidas en la versión de la IA",
  "semana": "2026-S53",
  "fecha": "2026-12-28",
  "titulares": [

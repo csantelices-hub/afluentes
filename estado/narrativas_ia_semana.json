@@ -1582,194 +1582,295 @@
  },
  "2026-12-28": {
   "fecha": "2026-12-28",
-  "candidatas": 25,
+  "candidatas": 24,
   "detalle": [
    {
     "id": "medi-8d173fcb52a0",
     "tema": "medio_ambiente",
-    "nombre": "",
+    "nombre": "Crisis ambiental del río Mapocho",
     "fuentes": [
-     177,
-     0
-    ],
-    "queda": false,
-    "motivo": "la IA no le pudo poner nombre"
-   },
-   {
-    "id": "medi-e0f2d588572d",
-    "tema": "medio_ambiente",
-    "nombre": "Renuncia de Cristián Muga en ENAP",
-    "fuentes": [
-     60,
-     35
+     178,
+     45
     ],
     "queda": true,
-    "motivo": "coherente"
-   },
-   {
-    "id": "depo-aebe0409a1c1",
-    "tema": "deporte_espectaculos",
-    "nombre": "Muerte del actor Clint Eastwood",
-    "fuentes": [
-     57,
-     50
-    ],
-    "queda": false,
-    "motivo": "criterio del equipo: deporte o farándula sin debate público"
+    "motivo": "la IA dijo mezcla, pero 92 % de la muestra es la misma noticia",
+    "ejemplos": [
+     "Minería Al Día | Crisis ambiental en el río Mapocho por derrames en Los Bronces",
+     "Chile se moviliza contra la destrucción ambiental por Anglo American y Kast tras la crisis del río Mapocho",
+     "Todo sobre contaminación del rio"
+    ]
    },
    {
     "id": "otro-5bfc1e99c93a",
     "tema": "otros",
-    "nombre": "Saludos navideños de medios y organizaciones",
+    "nombre": "Saludos navideños de medios y marcas",
+    "fuentes": [
+     57,
+     56
+    ],
+    "queda": false,
+    "motivo": "grupo grande con varios hechos distintos (57 fuentes; por ejemplo, todo un caso): sus titulares se vuelven a agrupar si faltan narrativas",
+    "ejemplos": [
+     "Feliz navidad a todos!! 🎄❤️",
+     "✨ ¡UNA MUY FELIZ NAVIDAD LES DESEA REDGOL! 🎄",
+     "¡FELIZ NAVIDAD PARA TODOS! 🎄🎅"
+    ]
+   },
+   {
+    "id": "depo-25d77480e64c",
+    "tema": "deporte_espectaculos",
+    "nombre": "Titulares navideños sin noticia común",
     "fuentes": [
      56,
-     0
+     40
     ],
     "queda": false,
-    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+    "motivo": "grupo grande con varios hechos distintos (56 fuentes; por ejemplo, todo un caso): sus titulares se vuelven a agrupar si faltan narrativas",
+    "ejemplos": [
+     "La especial Navidad de Fernando Solabarrieta e Ivette Vergara tras complejo proceso del animador",
+     "❤️🎄 ¡Una Navidad muy especial para pauli_isabella y matiastorresgh ✨!",
+     "🎅🏼✨ Esta Navidad recibimos una visita muy especial en Megamedia 👀🫣"
+    ]
    },
    {
-    "id": "medi-3d95a91c8e11",
+    "id": "medi-147c593c9907",
     "tema": "medio_ambiente",
-    "nombre": "Crisis hídrica del río Mapocho",
+    "nombre": "Contaminación del río Mapocho y agua potable",
     "fuentes": [
-     43,
-     26
+     55,
+     40
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": [
+     "Alcalde de Peñaflor por calidad del agua tras contaminación del Mapocho: “No podemos tener ninguna seguridad",
+     "🚰 #Atacama | ¿Qué agua están consumiendo los vecinos de Vallenar?",
+     "Todo sobre contaminación agua"
+    ]
    },
    {
-    "id": "medi-72238c0ef08e",
+    "id": "medi-789450063db6",
     "tema": "medio_ambiente",
-    "nombre": "Derrame minero en el río Mapocho",
+    "nombre": "Avisos de altas temperaturas en regiones",
     "fuentes": [
-     38,
-     35
+     52,
+     32
     ],
     "queda": true,
-    "motivo": "la IA dijo mezcla, pero 92 % de la muestra es la misma noticia"
+    "motivo": "coherente",
+    "ejemplos": [
+     "Emergencia en América Latina: el episodio más intenso de El Niño desde 1950 deja muertos, evacuados y calor extremo",
+     "Pronóstico del tiempo para Año Nuevo 2027 en Chile: calor extremo en el norte y lluvias en el sur",
+     "Entre lluvias y altas temperaturas: mantienen Alerta Roja por calor extremo en la Región de Antofagasta con máximas de hasta 30°C"
+    ]
    },
    {
-    "id": "medi-125be268545f",
+    "id": "medi-27b9264000ae",
     "tema": "medio_ambiente",
-    "nombre": "Muerte de aves y peces en Los Leones",
+    "nombre": "Crisis del río Mapocho y lechugas",
     "fuentes": [
-     36,
-     30
+     44,
+     40
     ],
     "queda": true,
-    "motivo": "la IA dijo mezcla, pero 85 % de la muestra es la misma noticia"
+    "motivo": "coherente",
+    "ejemplos": [
+     "\"Las comunicaciones puede que no hayan sido las mejores\": el \"mea culpa\" de la ministra May Chomali tras los derrames en el río Mapocho",
+     "🔴La ministra de Salud, May Chomali, levantó la prohibición de venta de lechugas afectadas por la emergencia en el río Mapocho y autorizó rea",
+     "🔴La ministra de Salud, May Chomali, anunció el levantamiento de la restricción de venta de lechugas regadas con aguas del río Mapocho, tras "
+    ]
    },
    {
-    "id": "medi-b9c06f02d425",
+    "id": "medi-39bb020747ec",
     "tema": "medio_ambiente",
-    "nombre": "Pronóstico de lluvias y tormentas para Navidad",
+    "nombre": "Derrame minero de Anglo American en el Mapocho",
     "fuentes": [
-     35,
-     17
+     39,
+     39
     ],
-    "queda": false,
-    "motivo": "mezcla (52 % de la muestra en la noticia principal)"
+    "queda": true,
+    "motivo": "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas",
+    "ejemplos": [
+     "Derrame minero en el río Mapocho, Chile: expertos advierten efectos \"irreparables\" y a largo plazo",
+     "«El derrame en el Mapocho nos ha liquidado un poco la esperanza»: el dramático balance de Óscar Contardo",
+     "'El agua es vida': Más de 4.000 personas participaron de manifestación por derrame minero en el río Mapocho"
+    ]
+   },
+   {
+    "id": "medi-4b759421e533",
+    "tema": "medio_ambiente",
+    "nombre": "Crisis del río Mapocho y Aguas Andinas",
+    "fuentes": [
+     37,
+     37
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Anglo American y el Mapocho: utilidades aguas arriba, costos sociales aguas abajo",
+     "Sancionan con 8 UTA a Aguas Magallanes por descargas con coliformes sobre la norma en el canal Señoret",
+     "Valdivia se moviliza en defensa del río Mapocho y de todas las aguas de nuestros territorios"
+    ]
    },
    {
     "id": "otro-85e6d36acec5",
     "tema": "otros",
-    "nombre": "Sin noticia común identificable",
+    "nombre": "Viejito Pascuero recorre Chile",
     "fuentes": [
-     30,
-     0
+     29,
+     29
     ],
-    "queda": false,
-    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+    "queda": true,
+    "motivo": "efeméride, pero con 29 fuentes: queda",
+    "ejemplos": [
+     "Pasó el Viejito Pascuero y nos ponemos en modo Año Nuevo",
+     "“Fiscalizando” al Viejito Pascuero",
+     "Anoche pillé al Viejito Pascuero revisando mi refrigerador… 👀🎄"
+    ]
    },
    {
-    "id": "econ-65d0ac5bf7af",
+    "id": "econ-cf98929c6c46",
     "tema": "economia",
-    "nombre": "Bono de hasta $100 mil por hijo",
+    "nombre": "Bono de apoyo a la niñez por hijo",
     "fuentes": [
      28,
      28
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": [
+     "Bono de $100.000 sorprende a los chilenos antes de Año Nuevo: ¿cómo cobrar el beneficio?",
+     "Bono por hijo de hasta CLP$100.000 en Chile: quiénes recibirían el Bono de Apoyo a la Niñez y cómo se pagará",
+     "Bono de Apoyo a la Niñez: quiénes recibirán hasta $100 mil por hijo y cómo se paga"
+    ]
    },
    {
-    "id": "gobi-1d5da7949f16",
-    "tema": "gobierno_politica",
-    "nombre": "Cámara pide renuncia de ministra Toledo",
-    "fuentes": [
-     24,
-     24
-    ],
-    "queda": true,
-    "motivo": "coherente"
-   },
-   {
-    "id": "ener-a39bc01ff9b8",
+    "id": "ener-11810e38239b",
     "tema": "energia_mineria",
-    "nombre": "Subsidio Eléctrico 2027: postulaciones y montos",
+    "nombre": "Titulares sin hecho común",
     "fuentes": [
-     23,
-     8
+     25,
+     25
     ],
     "queda": false,
-    "motivo": "mezcla (20 % de la muestra en la noticia principal)"
+    "motivo": "criterio del equipo: notas de servicio sin un hecho (anuncio, votación o polémica)",
+    "ejemplos": [
+     "SEREMI DE ENERGÍA ABORDÓ DESAFÍOS DEL GNC, SUBSIDIO ELÉCTRICO Y PROYECTOS DE GENERACIÓN PARA 2027",
+     "Invierno altiplánico 2026-2027: ¿Qué regiones del norte de Chile están en riesgo de aluviones?",
+     "Electrificación impulsa demanda de cobre hacia 2027"
+    ]
    },
    {
     "id": "ener-304d041ccdbb",
     "tema": "energia_mineria",
-    "nombre": "Derrame de solución industrial en el Mapocho",
+    "nombre": "Derrame de Anglo American en Mapocho",
     "fuentes": [
-     22,
-     16
+     24,
+     11
     ],
     "queda": false,
-    "motivo": "mezcla (43 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (28 % de la muestra en la noticia principal)",
+    "ejemplos": [
+     "Hasta 10 años de cárcel y multas de US$15 millones: las sanciones que arriesgarían Anglo American y sus ejecutivos por derrames en Los Bronc",
+     "Minera habría arrojado 447 millones de litros contaminantes al Mapocho",
+     "Los Bronces perdería unos US$ 180 millones de ingresos por cada mes paralizado"
+    ]
+   },
+   {
+    "id": "inte-f9e0cc1b7b86",
+    "tema": "internacional",
+    "nombre": "Ataque de Estados Unidos a Cuba",
+    "fuentes": [
+     23,
+     23
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "FOTOS | Así son los drones cubanos destruidos por Estados Unidos",
+     "¿Liberación o agresión? Qué piensan los cubanos del ataque de Estados Unidos y la tensión mundial",
+     "Irán condena el ataque de Estados Unidos contra una instalación militar en Cuba"
+    ]
+   },
+   {
+    "id": "econ-3eab124d54ce",
+    "tema": "economia",
+    "nombre": "Horarios de supermercados por Navidad y Año Nuevo",
+    "fuentes": [
+     21,
+     21
+    ],
+    "queda": false,
+    "motivo": "criterio del equipo: notas de servicio sin un hecho (anuncio, votación o polémica)",
+    "ejemplos": [
+     "Año Nuevo 2027: ¿A qué hora cerrarán los supermercados en Chile?",
+     "¿Hasta qué hora abre Unimarc este 24 de diciembre? Supermercados cerrarán antes por Nochebuena",
+     "¿Hasta qué hora abre Santa Isabel este 24 de diciembre? Supermercados cerrarán antes por Nochebuena"
+    ]
    },
    {
     "id": "econ-1b294e8f839d",
     "tema": "economia",
-    "nombre": "Reforma al mercado de capitales MK4",
+    "nombre": "Reforma al mercado de capitales (MK4) despachada a ley",
     "fuentes": [
      20,
      20
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": [
+     "Nuevas reglas para el mercado de capitales",
+     "Un peligro de la reforma al mercado de capitales ‼️",
+     "Congreso despacha reforma al Mercado de Capitales y Financiamiento de la Casa Propia"
+    ]
    },
    {
     "id": "tecn-e03335f0a4da",
     "tema": "tecnologia",
-    "nombre": "Inteligencia artificial en Chile y el mundo",
+    "nombre": "Debate sobre inteligencia artificial en Chile",
     "fuentes": [
      20,
-     2
+     3
     ],
     "queda": false,
-    "motivo": "mezcla (12 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (16 % de la muestra en la noticia principal)",
+    "ejemplos": [
+     "¿Podría la inteligencia artificial convertirse en una amenaza para la humanidad?",
+     "El negocio de la inteligencia artificial a costa del periodismo local",
+     "Opinión | 🤖 ¿Quién gana y quién asume los costos del impulso a la inteligencia artificial en Chile?"
+    ]
    },
    {
     "id": "gobi-35d28e7697c2",
     "tema": "gobierno_politica",
-    "nombre": "Caída en aprobación de Kast",
+    "nombre": "Encuestas de aprobación del presidente Kast",
     "fuentes": [
      20,
-     20
-    ],
-    "queda": true,
-    "motivo": "coherente"
-   },
-   {
-    "id": "econ-08b4f6a7fdac",
-    "tema": "economia",
-    "nombre": "Nombramiento de Fontaine en el Banco Central",
-    "fuentes": [
-     19,
      19
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": [
+     "Kast se desploma al 17,1% de aprobación, ¿Cuáles son las razones?",
+     "Aprobación del Presidente Kast se desploma: el dato que complica su apuesta con el gabinete",
+     "Ni el cambio de gabinete frenó la caída: aprobación de José Antonio Kast se desploma 11 puntos en un mes según Criteria"
+    ]
+   },
+   {
+    "id": "ener-736d567b3a1b",
+    "tema": "energia_mineria",
+    "nombre": "Electrificación de General Lagos y Visviri",
+    "fuentes": [
+     19,
+     8
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Anuncian interrupción eléctrica en Doñihue mañana martes",
+     "Más de 18.000 hogares se encuentran afectados por corte de energía eléctrica",
+     "El Faro Fairway cumplió 106 años desde que encendió por primera vez su luz el 6 de diciembre de 1920. Ubicado en los islotes Fairway, en la "
+    ]
    },
    {
     "id": "trab-c6f2674af01b",
@@ -1777,10 +1878,15 @@
     "nombre": "Reajuste del sector público aprobado por el Congreso",
     "fuentes": [
      19,
-     19
+     15
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": [
+     "Reajuste al sector público: cuánto recibirán los trabajadores estatales en aguinaldos y bonos",
+     "Sueldos, aguinaldos y bonos: Todos los montos que contempla el reajuste del sector público",
+     "Más de $135 mil en bonos y aguinaldos para pensionados en 2027: revisa los montos aprobados por el Congreso"
+    ]
    },
    {
     "id": "prob-c06bb6506de8",
@@ -1791,94 +1897,219 @@
      19
     ],
     "queda": true,
-    "motivo": "coherente"
-   },
-   {
-    "id": "prob-53844a6f86eb",
-    "tema": "probidad_justicia",
-    "nombre": "Renuncia de Muga a directorio de ENAP",
-    "fuentes": [
-     18,
-     18
-    ],
-    "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": [
+     "🔴 La Fiscalía investiga la crisis ambiental en Los Bronces y tomó declaración como imputado al CEO global de Anglo American, Duncan Wanblad.",
+     "Una mujer increpó en inglés al CEO global de Anglo American, Duncan Wanblad, tras su declaración como imputado ante la Fiscalía por el desas",
+     "⭕ El fiscal de Las Condes, Manuel Zará, quien investiga el caso del contaminación del río Mapocho desde la minera Los Bronces, se refirió a "
+    ]
    },
    {
     "id": "medi-047ef2efa954",
     "tema": "medio_ambiente",
-    "nombre": "Equipo contra delitos ambientales por Los Bronces",
+    "nombre": "Equipo especializado contra delitos ambientales",
     "fuentes": [
-     33,
-     16
+     34,
+     15
     ],
     "queda": false,
-    "motivo": "mezcla (45 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (40 % de la muestra en la noticia principal)",
+    "ejemplos": [
+     "Presentan querella por delitos ambientales contra Anglo American",
+     "Ministerio Público presenta equipo especializado contra delitos ambientales para investigar derrames de Los Bronces",
+     "PDI conforma equipo especializado en delitos medioambientales que asumirá tareas en derrame de Los Bronces"
+    ]
    },
    {
-    "id": "medi-4b759421e533",
+    "id": "medi-7ade30de39c7",
     "tema": "medio_ambiente",
-    "nombre": "Contaminación del río Mapocho por Los Bronces",
-    "fuentes": [
-     33,
-     20
-    ],
-    "queda": false,
-    "motivo": "mezcla (57 % de la muestra en la noticia principal)"
-   },
-   {
-    "id": "medi-774049844825",
-    "tema": "medio_ambiente",
-    "nombre": "Ola de calor y altas temperaturas en Chile",
-    "fuentes": [
-     32,
-     19
-    ],
-    "queda": true,
-    "motivo": "coherente"
-   },
-   {
-    "id": "medi-b6605d031c29",
-    "tema": "medio_ambiente",
-    "nombre": "Crisis ambiental del río Mapocho por Los Bronces",
-    "fuentes": [
-     31,
-     31
-    ],
-    "queda": true,
-    "motivo": "coherente"
-   },
-   {
-    "id": "ener-ad4fa4a64432",
-    "tema": "energia_mineria",
-    "nombre": "Clausura de mina Los Bronces por Sernageomin",
+    "nombre": "Efectos de El Niño en la región",
     "fuentes": [
      30,
-     30
+     25
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": [
+     "Latinoamérica enfrenta una compleja emergencia climática durante las fiestas de fin de año debido a los efectos del fenómeno de El Niño, que",
+     "🔴Al menos 17 personas murieron el pasado viernes en Ecuador por deslizamientos de tierra en la provincia costera de Esmeraldas, en medio de ",
+     "El Niño amenaza la disponibilidad de pescados y mariscos: especies podrían cambiar su distribución"
+    ]
+   },
+   {
+    "id": "medi-125be268545f",
+    "tema": "medio_ambiente",
+    "nombre": "Muerte de aves y peces por contaminación del Mapocho",
+    "fuentes": [
+     30,
+     28
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "El SAG analiza el agua de una laguna del Club de Golf Los Leones tras la muerte de aves",
+     "SAG realiza fiscalización y toma de muestras para investigar mortalidad de aves en Club de Golf Los Leones",
+     "Crisis del Mapocho: Club de Golf Los Leones reporta muerte de aves y peces en su laguna"
+    ]
+   },
+   {
+    "id": "econ-54a4d715dcba",
+    "tema": "economia",
+    "nombre": "Horarios de supermercados por Navidad 2026",
+    "fuentes": [
+     26,
+     26
+    ],
+    "queda": false,
+    "motivo": "criterio del equipo: notas de servicio sin un hecho (anuncio, votación o polémica)",
+    "ejemplos": [
+     "Un compresor puede explicar lo que ocurrió la madrugada del 25 de noviembre, pero no doce años sin una piscina de emergencia ni cinco años d",
+     "¿Abre Jumbo el 25 de diciembre? Esto es lo que debes saber sobre los supermercados en Navidad",
+     "¿Abre Unimarc el 25 de diciembre? Esto es lo que debes saber sobre los supermercados en Navidad"
+    ]
    }
   ],
   "uniones": [
    {
-    "a": "Bono de hasta $100 mil por hijo",
-    "b": "Reajuste del sector público aprobado por el Congreso",
-    "similitud": 0.26,
-    "por": "contenido"
+    "a": "Crisis ambiental del río Mapocho",
+    "b": "Contaminación del río Mapocho y agua potable",
+    "similitud": 0.17,
+    "por": "la IA las separó",
+    "relacion": "decision"
    },
    {
-    "a": "Reforma al mercado de capitales MK4",
+    "a": "Crisis ambiental del río Mapocho",
+    "b": "Imputación del CEO de Anglo American",
+    "similitud": 0.44,
+    "por": "la IA las separó",
+    "relacion": "decision"
+   },
+   {
+    "a": "Bono de apoyo a la niñez por hijo",
+    "b": "Reajuste del sector público aprobado por el Congreso",
+    "similitud": 0.28,
+    "por": "la IA las separó",
+    "relacion": "distinto"
+   },
+   {
+    "a": "Reforma al mercado de capitales (MK4) despachada a ley",
     "b": "Reajuste del sector público aprobado por el Congreso",
     "similitud": 0.17,
-    "por": "la IA las separó"
+    "por": "la IA las separó",
+    "relacion": "distinto"
    },
    {
-    "a": "Imputación del CEO de Anglo American",
-    "b": "Renuncia de Muga a directorio de ENAP",
+    "a": "Contaminación del río Mapocho y agua potable",
+    "b": "Crisis del río Mapocho y Aguas Andinas",
+    "similitud": 0.23,
+    "por": "ia",
+    "relacion": "efecto"
+   },
+   {
+    "a": "Contaminación del río Mapocho y agua potable",
+    "b": "Crisis del río Mapocho y lechugas",
     "similitud": 0.22,
-    "por": "ia"
+    "por": "ia",
+    "relacion": "efecto"
+   },
+   {
+    "a": "Contaminación del río Mapocho y agua potable",
+    "b": "Derrame minero de Anglo American en el Mapocho",
+    "similitud": 0.16,
+    "por": "ia",
+    "relacion": "efecto"
+   },
+   {
+    "a": "Crisis ambiental del río Mapocho",
+    "b": "Imputación del CEO de Anglo American",
+    "similitud": 0.46,
+    "por": "la IA las separó",
+    "relacion": "decision"
+   },
+   {
+    "a": "Bono de apoyo a la niñez por hijo",
+    "b": "Reajuste del sector público aprobado por el Congreso",
+    "similitud": 0.28,
+    "por": "la IA las separó",
+    "relacion": "distinto"
+   },
+   {
+    "a": "Reforma al mercado de capitales (MK4) despachada a ley",
+    "b": "Reajuste del sector público aprobado por el Congreso",
+    "similitud": 0.17,
+    "por": "la IA las separó",
+    "relacion": "distinto"
+   },
+   {
+    "a": "Crisis ambiental del río Mapocho",
+    "b": "Muerte de aves y peces por contaminación del Mapocho",
+    "similitud": 0.16,
+    "por": "ia",
+    "relacion": "efecto"
    }
-  ]
+  ],
+  "uniones_previas": [
+   {
+    "a": "Cronología de la emergencia: los 26 días de la crisis ambiental en el Mapocho",
+    "b": "Todo sobre Contaminación río Mapocho en video, fotos y más",
+    "similitud": 0.3,
+    "por": "antes de la IA"
+   },
+   {
+    "a": "Cronología de la emergencia: los 26 días de la crisis ambiental en el Mapocho",
+    "b": "Todo sobre Anglo American en video, fotos y más",
+    "similitud": 0.29,
+    "por": "antes de la IA"
+   },
+   {
+    "a": "Cronología de la emergencia: los 26 días de la crisis ambiental en el Mapocho",
+    "b": "Sernageomin ordena clausura de la mina Los Bronces de Anglo American por crisis ambiental",
+    "similitud": 0.26,
+    "por": "antes de la IA"
+   },
+   {
+    "a": "Cronología de la emergencia: los 26 días de la crisis ambiental en el Mapocho",
+    "b": "Anglo American y el Gobierno coordinarán compensaciones para los afectados por la crisis del Mapocho",
+    "similitud": 0.28,
+    "por": "antes de la IA"
+   },
+   {
+    "a": "Cronología de la emergencia: los 26 días de la crisis ambiental en el Mapocho",
+    "b": "Presidente Kast pide renuncia al presidente de ENAP, Cristián Muga, por defender al CEO de Anglo Ame",
+    "similitud": 0.26,
+    "por": "antes de la IA"
+   },
+   {
+    "a": "Cronología de la emergencia: los 26 días de la crisis ambiental en el Mapocho",
+    "b": "“Hoy no es tiempo de excusas”: Ministro de Minería endurece el tono por emergencia en Los Bronces",
+    "similitud": 0.32,
+    "por": "antes de la IA"
+   },
+   {
+    "a": "Cronología de la emergencia: los 26 días de la crisis ambiental en el Mapocho",
+    "b": "Comisión Regional del Medio Ambiente de la Región Metropolitana",
+    "similitud": 0.27,
+    "por": "antes de la IA"
+   },
+   {
+    "a": "Presidente Kast pide renuncia al presidente de ENAP, Cristián Muga, por defender al CEO de Anglo Ame",
+    "b": "Kast pide la renuncia al presidente de ENAP por participar en la defensa del CEO de Anglo American",
+    "similitud": 0.4,
+    "por": "antes de la IA"
+   },
+   {
+    "a": "Hasta 34° este fin de semana: Aviso por altas temperaturas en la RM y otras regiones",
+    "b": "Las zonas que recibirán lluvia y tormentas eléctricas durante Nochebuena y Navidad",
+    "similitud": 0.32,
+    "por": "antes de la IA"
+   }
+  ],
+  "casos": {
+   "Crisis ambiental del río Mapocho": [
+    "Contaminación del río Mapocho y agua potable",
+    "Crisis ambiental del río Mapocho",
+    "Imputación del CEO de Anglo American"
+   ]
+  }
  }
 }

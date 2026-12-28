@@ -876,9 +876,9 @@
  },
  "econ-cf98929c6c46": {
   "nombre": "Bono de apoyo a la niñez por hijo",
-  "busqueda": "bono niñez",
+  "busqueda": "bono hijo",
   "marco": "economia",
-  "resumen": "El Gobierno de Kast impulsa un bono por hijo de $50 mil, con posibilidad de duplicarse a $100 mil en hogares que cumplan requisitos como cesantía, y el Congreso lo aprobó, según los titulares.",
+  "resumen": "El Congreso aprobó un bono por hijo de $50 mil, duplicable a $100 mil en casos de cesantía, que beneficiará a cerca de 2,9 millones de niños y adolescentes.",
   "por": "ia"
  },
  "gobi-2675fc5ca81f": {
@@ -1120,10 +1120,10 @@
   "por": "ia"
  },
  "econ-1b294e8f839d": {
-  "nombre": "Reforma al mercado de capitales MK4",
+  "nombre": "Reforma al mercado de capitales (MK4) despachada a ley",
   "busqueda": "MK4",
-  "marco": "responsabilidad",
-  "resumen": "El Congreso despachó a ley la reforma al mercado de capitales y financiamiento de la casa propia (MK4), que incluye un aporte estatal de 3% para el pie de una primera vivienda. Los medios de derecha y de gobierno la presentan como una victoria del ministro Quiroz; medios de izquierda destacan el rechazo del Senado a la exención tributaria más alta propuesta.",
+  "marco": "soluciones",
+  "resumen": "El Congreso despachó a ley la reforma al mercado de capitales y financiamiento de la casa propia (MK4), que incluye un aporte estatal del 3% para el pie de una primera vivienda.",
   "por": "ia"
  },
  "prob-2aaa9e309907": {
@@ -1435,10 +1435,10 @@
   "por": "ia"
  },
  "medi-125be268545f": {
-  "nombre": "Muerte de aves y peces en Los Leones",
+  "nombre": "Muerte de aves y peces por contaminación del Mapocho",
   "busqueda": "Mapocho",
   "marco": "seguridad",
-  "resumen": "El Club de Golf Los Leones, en Las Condes, confirmó la muerte de cisnes, patos silvestres y peces en su laguna, que se abastecía del río Mapocho, en medio de la contaminación del río.",
+  "resumen": "El Club de Golf Los Leones, en Las Condes, confirmó la muerte de cisnes, patos silvestres y peces en su laguna, que se abastecía del río Mapocho, en medio de la contaminación del río y con intervención del SAG y la PDI.",
   "por": "ia"
  },
  "medi-56a4835e0dbb": {
@@ -1484,24 +1484,24 @@
   "por": "ia"
  },
  "gobi-35d28e7697c2": {
-  "nombre": "Caída en aprobación de Kast",
+  "nombre": "Encuestas de aprobación del presidente Kast",
   "busqueda": "Pulso Ciudadano",
-  "marco": "conflicto",
-  "resumen": "Encuestas recientes, principalmente Pulso Ciudadano y Criteria, registran una caída en la aprobación del presidente José Antonio Kast, con cifras que varían entre 15% y 17,1% según la medición, y una desaprobación que se ubica entre 66,6% y 75%. Los medios de derecha y los de izquierda enfatizan de forma distinta el hecho: los primeros lo presentan como un dato que obliga al Gobierno a ajustar su gestión, mientras que los segundos lo presentan como un desplome histórico del respaldo presidencial.",
+  "marco": "responsabilidad",
+  "resumen": "Varias encuestas de diciembre registran una caída de la aprobación del presidente José Antonio Kast, con cifras que van del 15% al 17,1% y desaprobación de hasta 75%.",
   "por": "ia"
  },
  "trab-c6f2674af01b": {
   "nombre": "Reajuste del sector público aprobado por el Congreso",
   "busqueda": "reajuste sector público",
   "marco": "economia",
-  "resumen": "El Congreso despachó la Ley de Reajuste del Sector Público, que contempla aumentos salariales, aguinaldos y bonos para trabajadores estatales y pensionados, y queda lista para su promulgación. Los medios de derecha lo presentan como un beneficio a pensionados y trabajadores, mientras que las fuentes de izquierda lo enmarcan en la defensa de la estabilidad laboral.",
+  "resumen": "El Congreso despachó a ley el reajuste del sector público, que incluye aumentos salariales, aguinaldos y bonos para trabajadores estatales y pensionados, junto con un acuerdo que incorpora un aporte a TVN y un bono de hasta $100 mil por hijo.",
   "por": "ia"
  },
  "prob-c06bb6506de8": {
   "nombre": "Imputación del CEO de Anglo American",
   "busqueda": "Anglo American",
   "marco": "responsabilidad",
-  "resumen": "El CEO global de Anglo American, Duncan Wanblad, declaró como imputado ante la Fiscalía Metropolitana Oriente por la contaminación del río Mapocho desde la minera Los Bronces.",
+  "resumen": "El CEO global de Anglo American, Duncan Wanblad, declaró como imputado en la Fiscalía Metropolitana Oriente por la contaminación del río Mapocho desde la minera Los Bronces.",
   "por": "ia"
  },
  "prob-53844a6f86eb": {
@@ -1530,6 +1530,76 @@
   "busqueda": "Los Bronces",
   "marco": "responsabilidad",
   "resumen": "El Sernageomin ordenó la clausura temporal de la faena Los Bronces, de Anglo American, por incumplimiento de medidas de seguridad exigidas, hasta que cumpla las exigencias.",
+  "por": "ia"
+ },
+ "medi-8d173fcb52a0": {
+  "nombre": "Crisis ambiental del río Mapocho",
+  "busqueda": "Mapocho",
+  "marco": "conflicto",
+  "resumen": "Tras derrames desde la mina Los Bronces de Anglo American, el río Mapocho quedó contaminado, lo que derivó en querellas, clausura de la mina, imputación de su CEO y protestas.",
+  "por": "ia"
+ },
+ "medi-147c593c9907": {
+  "nombre": "Contaminación del río Mapocho y agua potable",
+  "busqueda": "Mapocho",
+  "marco": "seguridad",
+  "resumen": "Un derrame minero de Anglo American contaminó el río Mapocho, generando dudas sobre la calidad del agua potable y el riesgo de racionamiento en Santiago. Las autoridades sostienen que el agua potable es segura, mientras algunos actores cuestionan la respuesta del Gobierno y la empresa.",
+  "por": "ia"
+ },
+ "medi-789450063db6": {
+  "nombre": "Avisos de altas temperaturas en regiones",
+  "busqueda": "altas temperaturas",
+  "marco": "seguridad",
+  "resumen": "La Dirección Meteorológica de Chile emitió avisos por altas temperaturas en varias regiones del país, con máximas de hasta 36 °C y vigencia hasta fines de diciembre.",
+  "por": "ia"
+ },
+ "medi-27b9264000ae": {
+  "nombre": "Crisis del río Mapocho y lechugas",
+  "busqueda": "Mapocho",
+  "marco": "seguridad",
+  "resumen": "Tras la emergencia por contaminación con cobre en el río Mapocho, el Gobierno reabrió las bocatomas de riego pero mantuvo la restricción a la venta de lechugas regadas con sus aguas, salvo en un predio excluido.",
+  "por": "ia"
+ },
+ "medi-39bb020747ec": {
+  "nombre": "Derrame minero de Anglo American en el Mapocho",
+  "busqueda": "Mapocho",
+  "marco": "conflicto",
+  "resumen": "Un derrame desde la faena Los Bronces de Anglo American contamina el río Mapocho con manganeso y metales, generando emergencia agrícola, alertas sanitarias y exigencias de responsabilidades. Los medios de derecha y el Gobierno presentan la seguridad de las hortalizas y la responsabilidad de la empresa, mientras los medios de izquierda y ambientalistas enfatizan la crisis socioambiental y el modelo extractivo.",
+  "por": "ia"
+ },
+ "medi-4b759421e533": {
+  "nombre": "Crisis del río Mapocho y Aguas Andinas",
+  "busqueda": "Mapocho",
+  "marco": "seguridad",
+  "resumen": "Tras la contaminación del río Mapocho por descargas de Los Bronces, Aguas Andinas descarta por ahora alzas en las cuentas y cortes, aunque no puede asegurar que no haya racionamiento, y apunta a Anglo American para que asuma los sobrecostos. Algunos titulares de medios de derecha y de izquierda enfatizan respectivamente la omisión del Estado o la responsabilidad de la minera.",
+  "por": "ia"
+ },
+ "otro-85e6d36acec5": {
+  "nombre": "Viejito Pascuero recorre Chile",
+  "busqueda": "Viejito Pascuero",
+  "marco": "humano",
+  "resumen": "Medios y cuentas publican sobre la llegada y el recorrido del Viejito Pascuero por Chile en Navidad, incluyendo su paso por Valparaíso y Caleta Portales.",
+  "por": "ia"
+ },
+ "inte-f9e0cc1b7b86": {
+  "nombre": "Ataque de Estados Unidos a Cuba",
+  "busqueda": "ataque Cuba",
+  "marco": "conflicto",
+  "resumen": "Estados Unidos realizó un ataque militar contra Cuba, con reacciones de gobiernos y organismos internacionales que lo condenan. Los titulares de la izquierda lo presentan como un acto criminal que exige rechazo y una movilización internacional; los de la derecha digital recogen la condena rusa y la defensa del ataque por parte de republicanos, y los de medios generales priorizan el seguimiento en vivo, las imágenes y las reacciones.",
+  "por": "ia"
+ },
+ "ener-736d567b3a1b": {
+  "nombre": "Electrificación de General Lagos y Visviri",
+  "busqueda": "General Lagos",
+  "marco": "identidad",
+  "resumen": "La localidad de Visviri, en la comuna de General Lagos (Región de Arica y Parinacota), comenzó a recibir energía eléctrica tras años de espera, con el inicio de la energización de su red.",
+  "por": "ia"
+ },
+ "medi-7ade30de39c7": {
+  "nombre": "Efectos de El Niño en la región",
+  "busqueda": "El Niño",
+  "marco": "seguridad",
+  "resumen": "El fenómeno de El Niño provoca lluvias, inundaciones, deslizamientos y decretos de emergencia en Ecuador, Perú, Paraguay y otros países de Sudamérica, con decenas de fallecidos y miles de afectados. Algunos titulares también advierten sobre efectos en la pesca, la agricultura y las temperaturas en Chile.",
   "por": "ia"
  }
 }

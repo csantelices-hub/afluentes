@@ -1,46 +1,10 @@
 {
  "fecha": "2026-12-28",
- "titulares": 1894,
+ "titulares": 1462,
  "fuentes_sin_datos": [
-  {
-   "fuente": "Fundación Terram",
-   "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
   {
    "fuente": "TNT Sports Chile",
    "nicho": "futbol",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Radio Carolina",
-   "nicho": "farandula",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Radio Romántica",
-   "nicho": "farandula",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "TVenserio",
-   "nicho": "farandula",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Publimetro",
-   "nicho": "medios",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Radio Infinita",
-   "nicho": "medios",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -57,25 +21,7 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Cámara Nacional de Comercio",
-   "nicho": "finanzas",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Clapes UC",
-   "nicho": "finanzas",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Cámara de Comercio de Santiago",
-   "nicho": "finanzas",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Sociedad Nacional de Agricultura",
    "nicho": "finanzas",
    "canal": "web",
    "motivo": "sin titulares"
@@ -87,49 +33,13 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Criar sin morir en el intento (Emilia Aguilera)",
-   "nicho": "hogar",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Escuela de Salud Pública UChile",
    "nicho": "salud",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Antofagasta TV",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "El Austral de Temuco",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Redagrícola",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "La Estrella de Iquique",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "La Estrella de Chiloé",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Soy Puerto Montt",
    "nicho": "regiones",
    "canal": "web",
    "motivo": "sin titulares"
@@ -143,12 +53,6 @@
   {
    "fuente": "FayerWayer",
    "nicho": "tecnologia",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Arzobispado de Santiago",
-   "nicho": "fe",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -183,26 +87,8 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Revista Mensaje (jesuitas)",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Opus Dei Chile",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Portaluz",
    "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Fundación para el Progreso",
-   "nicho": "derecha",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -214,10 +100,8 @@
   }
  ],
  "caidas_bruscas": [
-  "Antofagasta TV",
   "Asociación de Industriales de Antofagasta",
   "Caritas Chile",
-  "Colegio Médico",
   "Corproa Atacama",
   "El Austral de Temuco",
   "El Dínamo",
@@ -227,33 +111,147 @@
   "Hermann Heim",
   "La Cuarta",
   "La Estrella de Chiloé",
-  "La Estrella de Iquique",
+  "Mestizos Magazine",
+  "ONG Te Protejo",
   "Picado TV Chile",
-  "Publimetro",
   "Página 7",
   "Radio Disney Chile",
   "Radio Infinita",
-  "Radio Ñuble",
-  "Rankia Chile",
   "Reporte Minero",
   "Rockaxis",
-  "Soy Puerto Montt",
   "TV+",
   "TVenserio",
   "Turno"
  ],
  "google": {
-  "consultadas": 317,
+  "consultadas": 316,
   "fallidas": 0,
   "caido": false
  },
+ "descartes_ruido": {
+  "corto": 343,
+  "publicidad": 43,
+  "programa": 112,
+  "aviso legal": 24,
+  "no es noticia": 112,
+  "vacío": 188,
+  "producto": 2
+ },
+ "ejemplos_descarte": {
+  "corto": [
+   "Bolavip Chile: ¿Estelarbet es confiable?",
+   "Expertas en Nada: INTENSA NAVIDAD",
+   "Expertas en Nada: BUENOS DESEOS",
+   "Revista Paula: ¿Anticonceptivos para todo?",
+   "Schoenstatt Chile: Casa Alma",
+   "El Líbero: Bye, bye, Blondie",
+   "El Líbero: ¿Un nuevo octubrismo?",
+   "El Líbero: ¡2026 CTM!",
+   "El Líbero: Ticket de cambio",
+   "El Líbero: Inteligencia sin brújula",
+   "El Líbero: Cuentos de Navidad",
+   "El Líbero: Un cambio telúrico",
+   "El Líbero: Ver para creer",
+   "El Líbero: Payasadas Populistas",
+   "El Líbero: ¿Se puede comer?"
+  ],
+  "publicidad": [
+   "Bolavip Chile: Código promocional Siete “BOLATOP” Diciembre 2026",
+   "Bolavip Chile: Código promocional Deuces Chile para Diciembre 2026",
+   "Bolavip Chile: Código promocional Stake VIPBOLA: 200% hasta $2.000 USD en Diciembre 2026",
+   "Bolavip Chile: Código promocional Jugabet Chile: BOLABONO válido en Diciembre 2026",
+   "Bolavip Chile: Código promocional Betfury: válido Diciembre 2026",
+   "Bolavip Chile: Código promocional Appuesta Chile (válido Diciembre 2026)",
+   "Bolavip Chile: BC Game bono de bienvenida: cómo aprovechar la casa de apuestas en Chile",
+   "Bolavip Chile: Código promocional 1win MAXBOLA: 480.000 CLP en Diciembre 2026",
+   "Bolavip Chile: Código promocional BC.Game ‘bolatop’: válido Diciembre 2026",
+   "Bolavip Chile: Código promocional Novibet BOLAVIP: válido en Diciembre 2026",
+   "Bolavip Chile: Código promocional Estelarbet “BOLAVIP”: Hasta $200.000 CLP con tu primer depósito",
+   "Bolavip Chile: Novibet bono de bienvenida: obtén hasta $100.000 CLP en Diciembre 2026",
+   "Bolavip Chile: Código promocional Melbet MAXBOLA: válido en Diciembre 2026",
+   "Bolavip Chile: Código promocional Betsala Chile: BETTERS*** válido en Diciembre 2026",
+   "Bolavip Chile: Mejores códigos promocionales de Chile Diciembre 2026"
+  ],
+  "programa": [
+   "Bolavip Chile: San Marino vs. Bielorrusia en vivo: dónde ver por TV y streaming online, por la fecha 5 de la Liga de Naciones",
+   "Bolavip Chile: Betis vs. Osasuna: horario y dónde ver en vivo y online en Chile, por la jornada 8 de la LaLiga",
+   "Bolavip Chile: Dónde ver EN VIVO Crystal Palace vs. Arsenal por la jornada 17 de la Premier League: TV y streaming online",
+   "Bolavip Chile: Manchester United vs. Nottingham Forest: horario y dónde ver en vivo y online en Chile, por la jornada 17 de la Premier ",
+   "Bolavip Chile: Coventry vs. Chelsea en vivo: dónde ver por TV y streaming online, por la jornada 17 de la Premier League",
+   "Bolavip Chile: Newcastle vs. Man City: horario y dónde ver en vivo y online en Chile, por la jornada 17 de la Premier League",
+   "Redgol: Resultados Loto hoy domingo 27 de diciembre: números ganadores sorteo 5522",
+   "En Cancha: Coventry City vs. Chelsea: a qué hora juegan y dónde ver en vivo por Premier League",
+   "En Cancha: Darío Osorio contra el líder: hora y dónde ver Crystal Palace vs. Arsenal",
+   "En Cancha: Resultados del Kino sorteo 3324: revisa si eres uno de los ganadores de los $5 mil millones",
+   "En Cancha: El Manchester United se juega la vida ante el Nottingham Forest: dónde ver hoy EN VIVO por TV y online",
+   "En Cancha: Hull City vs. Liverpool: a qué hora juegan y dónde ver en vivo por Premier League",
+   "En Cancha: Newcastle United vs. Manchester City: a qué hora juegan y dónde ver en vivo por Premier League",
+   "En Cancha: Resultados del Kino sorteo 3323 de este viernes: revisa con tu cartón los números ganadores",
+   "Al Aire Libre: ¿Quién transmite Los Leones vs Valdivia? Horario, canal y dónde ver EN VIVO por la final de la Liga Nacional de Básquetb"
+  ],
+  "aviso legal": [
+   "El Líbero: SITES CHILES.A. «INSERTO»",
+   "El Líbero: Orden de no pago: Banco BICE 22/12/2026",
+   "El Líbero: ADMINISTRADORA DE FONDOS DE PENSIONES PROVIDA S.A. «DIVIDENDO PROVISORIO»",
+   "El Líbero: Orden de no pago: Banco BICE 23/12/2026",
+   "El Líbero: ADMINISTRADORA DE FONDOS DE PENSIONES PLANVITAL S.A. «AVISO DE PAGO DE DIVIDENDOS»",
+   "El Líbero: Orden de no pago: Banco BICE 23/12/2026",
+   "El Líbero: FI LAB OPORTUNIDAD Y DESARROLLO INMOBILIARIO USA «CITACIÓN A ASAMBLEA EXTRAORDINARIA DE APORTANTES»",
+   "El Líbero: Orden de no pago: Banco BCI 21/12/2026",
+   "El Líbero: AVISO QUE DA INICIO AL PERIODO DE OPCIÓN PREFERENTE HELP SEGUROS DE VIDA S.A. «EMISION DE ACCIONES DE PAGO»",
+   "El Líbero: FI LAB OPORTUNIDAD Y DESARROLLO INMOBILIARIO USA «CITACIÓN A ASAMBLEA EXTRAORDINARIA DE APORTANTES»",
+   "El Líbero: Orden de no pago: Banco BICE 22/12/2026",
+   "El Líbero: BANVIDA S.A. «PAGO DIVIDENDO Nº36»",
+   "El Líbero: EMPRESA DE AGUA POTABLE IZARRA DE LO AGUIRRE S.A. «FE DE ERRATAS»",
+   "El Líbero: Orden de no pago: Banco BCI 21/12/2026",
+   "El Líbero: EXTRACTO DE NOTIFICACIÓN 4to JUZGADO DE FAMILIA DE SANTIAGO, causa C-1825-2026, caratulada “BONJARDIN/GONZÁLEZ”"
+  ],
+  "no es noticia": [
+   "El Líbero: Orden de no pago: Banco BICE 23/12/2026",
+   "Redgol: La Magia Azul - Noticias del Club Universidad de Chile. | Página 961",
+   "Redgol: Mercado de fichajes 2026 | Noticias de Hoy | Página 64",
+   "Redgol: Ceatolei - Noticias del Club Deportivo Universidad Católica | Página 526",
+   "Redgol: Copa Libertadores | Noticias de Hoy | Página 106",
+   "Redgol: Redsport - Página 577",
+   "ESPN Chile: Resumen | Dallas Cowboys 24-30 Jacksonville Jaguars | NFL",
+   "Mega: Noticias - Volverías con tu Ex? 2",
+   "Mega: Avances - Reunión de Superados",
+   "Mega: Momentos - Carmen Gloria Fuerte & Claro",
+   "Mega: Capítulos - Detrás del Muro",
+   "Mega: Capítulos - Carmen Gloria Fuerte & Claro",
+   "Mega: Capítulos - Carmen Gloria Fuerte & Claro",
+   "Radio Corazón: Noticias de Chile",
+   "Radio Romántica: Noticias"
+  ],
+  "vacío": [
+   "OLCA: OLCA",
+   "OLCA: OLCA",
+   "OLCA: OLCA",
+   "Dale Albo: - Dale Albo",
+   "PrensaFútbol: - PrensaFútbol",
+   "PrensaFútbol: - PrensaFútbol",
+   "PrensaFútbol: - PrensaFútbol",
+   "PrensaFútbol: - PrensaFútbol",
+   "PrensaFútbol: - PrensaFútbol",
+   "PrensaFútbol: - PrensaFútbol",
+   "PrensaFútbol: - PrensaFútbol",
+   "PrensaFútbol: - PrensaFútbol",
+   "PrensaFútbol: - PrensaFútbol",
+   "PrensaFútbol: - PrensaFútbol",
+   "PrensaFútbol: - PrensaFútbol"
+  ],
+  "producto": [
+   "Bloomberg Línea: Por qué el nuevo 4x1.000 sí podría funcionar donde fracasó la reforma de 2022",
+   "Radio Universidad de Chile: KC-135 Stratotanker - Radio Universidad de Chile"
+  ]
+ },
  "instagram": {
-  "publicaciones": 13,
+  "publicaciones": 216,
   "cuentas_con_error": 0,
-  "consultas": 17,
-  "pendientes": 432,
+  "consultas": 80,
+  "pendientes": 369,
   "en_pausa": 2,
-  "parada": "Meta informa 85% del tope usado",
+  "parada": "presupuesto de 80 consultas",
   "al_dia": 53
  }
 }
