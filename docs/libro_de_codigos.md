@@ -1,0 +1,155 @@
+# Libro de códigos de Afluentes
+
+**Versión 1.0 · 28 de diciembre de 2026.** Reúne en un solo lugar cómo Afluentes decide qué es cada cosa. Sirve
+para tres usos: que las personas que codifican a mano apliquen las mismas reglas que la IA, que el equipo revise
+decisiones dudosas con un criterio común y que terceros entiendan el método.
+
+Las reglas que la IA aplica en cada corrida viven en el código y la configuración; este documento las explica. Si
+algo de aquí cambia, hay que cambiar también el archivo indicado entre corchetes, y subir la versión (sección 10).
+
+---
+
+## 1. Unidades
+
+| Unidad | Qué es | Ejemplo |
+|---|---|---|
+| **Publicación** | Un titular de medio (Google Noticias, RSS, sitio propio), un video de YouTube o un post de Instagram de una fuente de la canasta. | «Sernageomin ordena la clausura de Los Bronces» (TVN) |
+| **Narrativa** | Un hecho o debate concreto del que hablan al menos 3 fuentes distintas en la semana. | «Renuncia de Cristián Muga en ENAP» |
+| **Caso** | Varios hechos distintos que vienen del mismo origen. Agrupa narrativas, no las une. | «Crisis del Mapocho»: el derrame, la querella, la imputación del CEO, la renuncia de Muga, el pedido de renuncia de la ministra Toledo |
+| **Nicho** | Comunidad de fuentes (16): ambientalismo, derecha digital, farándula, regiones, etc. Cada fuente tiene un nicho principal. | |
+
+Ventana: los últimos 7 días, contados hacia atrás desde el día de la corrida.
+
+## 2. Fuentes, nichos y postura [config/nichos.yaml y planilla «Fuentes de Afluentes»]
+
+- Una fuente entra si **publica seguido y opina o informa para su comunidad**. Quedan fuera los organismos del
+  Estado, las universidades e institutos que no opinan, las empresas que solo hacen publicidad y las fundaciones de
+  servicio (decisiones del 10-dic).
+- **Nicho principal**: la comunidad a la que le habla. Un medio generalista va en «Medios generales» aunque publique
+  farándula; un canal o radio regional va en «Regiones» (decisiones del 16-dic).
+- **Postura** (derecha / izquierda): solo para fuentes cuya línea política es explícita (partidos, centros de
+  estudio, medios y cuentas de opinión política). Se usa para la inclinación y para las etiquetas de los titulares
+  en el prompt de narrativas.
+- «Medios generales» no cuenta para decir que una narrativa **cruzó** a otra comunidad (sí cuenta para todo lo demás).
+
+## 3. Filtro de ruido: lo que no es noticia [afluentes/comun.py: es_ruido]
+
+Se descarta antes de guardar, y queda contado por motivo en `estado/fuentes.json`.
+
+| Motivo | Se descarta | No se descarta (contraejemplo) |
+|---|---|---|
+| programa | Episodios y noticieros del día («Meganoticias Prime - Lunes 28 de diciembre»); guías de transmisión («¿Dónde ver Colo Colo vs U? Horario y canal»); tramos de radio; horóscopo; resultados de Kino o Loto; «EN VIVO» de deporte o programas | Una noticia que además trae la fecha («Aguas Andinas informa cortes de agua… HOY sábado 5 de diciembre»); «EN VIVO \| Incendio forestal en Viña»; «Cómo ver el eclipse solar» |
+| publicidad | Códigos promocionales, casas de apuestas, casinos online | «Senado aprueba ley que regula las casas de apuestas» |
+| no es noticia / vacío / corto / producto / aviso legal | Portadas de sección, páginas de archivo, fichas de producto, titulares de menos de 4 palabras | |
+
+Regla de la fecha: un titular con fecha al final es programa solo si, sacando la fecha, quedan 5 palabras o menos,
+o si dice que es un programa, noticiero, edición, episodio, matinal, podcast o transmisión en vivo.
+
+## 4. Tema de agenda de cada publicación [config/agenda.yaml y criterios_tema en config/correcciones_ia.yaml]
+
+**Regla general: el tema es el asunto principal del titular**, no quién habla ni dónde ocurre. Un titular que es
+parte de un caso más grande igual va en su propio tema; el caso los agrupa después (Cata, 28-dic).
+
+| Tema | Incluye | Va en otro tema |
+|---|---|---|
+| medio_ambiente | Contaminación, agua como recurso, sequía, incendios forestales, residuos, áreas protegidas, fauna silvestre, pesca y mar, evaluación ambiental, clima y alertas de calor o lluvias | Faena minera (energía); verduras contaminadas como riesgo para la salud (salud) |
+| energia_mineria | Proyectos mineros y energéticos, litio, cobre, tarifas eléctricas, empresas del sector; **la operación de una faena** (clausura, permisos, paralización, gremio minero), aunque sea por un daño ambiental | Cortes de luz en un barrio (vivienda_ciudad); el daño ambiental mismo (medio_ambiente) |
+| economia | Precios, inflación, impuestos, presupuesto, Banco Central, empresas y mercados; **bonos, IFE, subsidios y ayudas del Estado en plata**; reajuste del sector público | |
+| seguridad | Delitos, crimen organizado, operativos, cárceles, estafas, ciberdelitos; protestas con detenidos | Corrupción (probidad); accidentes de tránsito (vivienda_ciudad) |
+| probidad_justicia | Corrupción, fraudes con recursos públicos, Fiscalía, Contraloría, tribunales, imputaciones, comisiones investigadoras; renuncias por conflicto de interés (Muga en ENAP) | |
+| gobierno_politica | Gobierno, Congreso, partidos, elecciones, encuestas, nombramientos, disputas políticas (la Cámara pide la renuncia de una ministra) | |
+| salud | Sistema de salud, hospitales, enfermedades, Isapres y Fonasa; alertas sanitarias (Minsal restringe venta de lechugas) | |
+| vivienda_ciudad | Vivienda, campamentos, urbanismo, transporte, obras viales, accidentes de tránsito, cortes de luz o agua en la ciudad, situación de calle | |
+| trabajo_pensiones | Empleo, sueldos, sindicatos y huelgas, pensiones y AFP | Bonos del Estado (economía) |
+| educacion, migracion, genero_derechos, pueblos_indigenas, internacional, tecnologia, animales, religion | Ver definiciones en config/agenda.yaml | |
+| deporte_espectaculos | Deporte, música, cine, televisión, farándula, cultura y espectáculos | Videojuegos (tecnología) |
+| otros | Saludos, avisos, publicidad o lo que no calza en ningún tema | |
+
+**Pendiente de decidir (sección 9):** dónde van estilo de vida, panoramas, consumo y ofertas, recetas y curiosidades.
+Es la principal diferencia entre la persona que codificó y la IA (17 de 57 desacuerdos).
+
+**Asunto público** (sí / no) [afluentes/agenda.py: DEFINICION_PUBLICO]: hechos o debates sobre decisiones, políticas,
+leyes, autoridades, instituciones o servicios públicos; delitos, justicia y seguridad; economía del país cuando afecta
+a la gente; conflictos sociales o ambientales; derechos de grupos; prevención de desastres. No: deporte, espectáculos,
+estilo de vida, consejos de salud, recetas, consumo, pronóstico del tiempo sin emergencia, curiosidades, efemérides,
+religión devocional, programación de radio o TV.
+
+## 5. Narrativas: qué queda y qué no [afluentes/marcos.py y criterios en config/correcciones_ia.yaml]
+
+Las narrativas candidatas salen de agrupar titulares parecidos dentro de cada tema (sin IA). Luego la IA revisa cada
+grupo y decide:
+
+**Queda** si la mayoría de la muestra trata de una misma noticia o debate concreto: 60 % o más (50 % en medio
+ambiente), y al menos 3 fuentes después de sacar lo ajeno.
+
+**Queda fuera** si es:
+
+| Motivo | Regla | Ejemplos decididos |
+|---|---|---|
+| Mezcla | Menos del 60 % (50 % en medio ambiente) trata de lo mismo | «Titulares sobre temas distintos» |
+| Deporte o farándula sin debate público | Salvo que cruce a debate público. Los famosos y humoristas que comentan un caso de debate público sí cuentan: son parte del caso | Fuera: muerte de Clint Eastwood, matrimonio de Boric. Queda: detención de Angélica Sepúlveda (cruza a seguridad y migración) |
+| Efeméride | Fiesta, aniversario o día internacional sin anuncio, polémica ni decisión. **Queda si la cubren 20 fuentes o más** | Queda: Viejito Pascuero en Valparaíso (25 fuentes); Virgen del Carmen (trae misas y una ruta nueva) |
+| Saludo | Saludos y mensajes de fiestas: fuera siempre, aunque sean muchos | Saludos navideños (51 fuentes) |
+| Nota de servicio | Cómo postular, cuándo se paga, horarios, cierres, qué comprar: no es narrativa sola. Va con la narrativa de su hecho; sin anuncio, votación o polémica, fuera | Subsidio Eléctrico 2027: fuera |
+
+Los casos que decidió el equipo (`ejemplos` con queda / fuera) mandan sobre el juicio de la IA cuando el nombre calza
+casi igual. Si la IA se contradice (nombra una noticia concreta pero dice mezcla y marca todo o nada como ajeno), se le
+pregunta de nuevo, en positivo, qué titulares tratan de esa noticia.
+
+## 6. Uniones: cuándo dos narrativas son una [afluentes/marcos.py: unir_repetidas]
+
+| Relación entre A y B | ¿Se unen? | Ejemplo |
+|---|---|---|
+| Mismo hecho (contado distinto, o en general y por un detalle) | Sí | «Contaminación del río Mapocho» y «Derrame minero de Los Bronces» |
+| Efecto directo (sobre personas o territorio) | Sí | El derrame y la muerte de aves y peces; el derrame y la crisis hídrica |
+| Relato general del caso que cuenta el hecho principal | Sí | «Crisis ambiental del río Mapocho» con el derrame |
+| Nota de servicio de un hecho | Sí, con ese hecho | «Cuándo se paga el bono» con el bono |
+| **Decisión de autoridad** (clausura, imputación, querella, renuncia, pedido de renuncia, medida cautelar) | **No**: es su propia narrativa, aunque hable del mismo caso. La decisión manda sobre el relato | Querella, imputación del CEO y renuncia de Muga: separadas entre sí y del derrame |
+| Hechos distintos (dos leyes o bonos, dos decisiones del mismo ministro) | No | Bono por hijo y reajuste del sector público |
+
+Se unen solas, sin IA, solo las de titulares casi idénticos (similitud ≥ 0,5). Lo demás lo decide la IA clasificando la
+relación, y el código une según esta tabla. Los pares `no_unir` del equipo no se unen nunca; los `unir`, si el nombre
+calza casi igual. Todo queda anotado en `estado/narrativas_ia.json` con quién decidió y por qué.
+
+## 7. Casos [afluentes/marcos.py: asignar_casos]
+
+Un caso agrupa narrativas que vienen del mismo origen, incluidas las de otros temas (las verduras contaminadas, las
+protestas, el impacto económico, los famosos que lo comentan). No basta compartir área, gobierno o protagonista. En el
+tablero, las narrativas de un caso van seguidas dentro de su bloque, bajo «Caso: …».
+
+## 8. Medidas del tablero
+
+| Medida | Definición | Estado |
+|---|---|---|
+| Nichos alcanzados | Nichos donde al menos 2 fuentes distintas (3 en derecha, izquierda y farándula) la publicaron. «Medios generales» no cuenta | En uso |
+| Cruza nichos | 5 nichos o más, de al menos 3 grupos distintos, con voz propia (no un medio) en al menos 2 | En uso |
+| Búsquedas | Día de más búsquedas de la semana en Google Trends, en veces lo que se busca «horóscopo» un día normal | En uso, con advertencias |
+| Trascendió | Cruza nichos y se buscó al menos tanto como la referencia | **En revisión** (sección 9) |
+| Inclinación | Si el tema pesa más en la derecha o en la izquierda digital | **En revisión** (sección 9) |
+| Serie histórica | Peso de cada tema semana a semana | **En revisión** (sección 9) |
+| Confianza | Fuentes distintas: alta 40 o más, media 15 a 39, baja menos | En uso |
+| Comparación con la semana anterior | Solo con las fuentes que publicaron las dos semanas por el mismo canal, y si pasa el control de volumen | Desde el 29-dic |
+
+## 9. Validación y decisiones pendientes
+
+**Cómo se mide el acierto** (herramientas/probar_temas.py, acción «Probar temas»; nunca IA contra IA como prueba de
+calidad):
+
+| Medición | Resultado al 28-dic | Umbral |
+|---|---|---|
+| Tema: IA contra persona A (159 titulares) | 64 % (102 de 159); sin la confusión «otros / espectáculos», 75 % | Por definir |
+| Tema en medio ambiente y energía (desde la caché, 11 casos) | Medio ambiente: la IA encontró los 8 de la persona y agregó 2 más; energía: 3 de 3 | Por definir; la muestra es muy chica |
+| Asunto público: IA contra persona A (150) | 77 % | Por definir |
+| Acuerdo entre dos personas | Sin medir: falta una segunda persona | Es el techo realista para la IA |
+
+**Pendiente de decidir**: el umbral de aprobación de cada medición; dónde va estilo de vida, panoramas y consumo; y
+los criterios para que inclinación, trascendió y serie dejen de estar en revisión.
+
+## 10. Historial de versiones
+
+| Versión | Fecha | Cambios |
+|---|---|---|
+| 1.0 | 28-dic-2026 | Primera versión: reúne los criterios de config/agenda.yaml, config/correcciones_ia.yaml, el filtro de ruido y las decisiones de Cata del 10, 16, 22 y 28 de diciembre |
+
+**Escalamiento**: lo que no calza en estas reglas va a la revisión semanal de los lunes como decisión dudosa; lo que
+Cata decide se anota en config/correcciones_ia.yaml y, si cambia una regla, en este libro con una versión nueva.

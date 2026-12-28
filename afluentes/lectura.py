@@ -325,7 +325,8 @@ def porcentajes_invertidos(lectura: dict) -> list[str]:
 
 _NUMEROS = {"un": 1, "uno": 1, "una": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6, "siete": 7, "ocho": 8,
             "nueve": 9, "diez": 10, "once": 11, "doce": 12, "trece": 13, "catorce": 14, "quince": 15, "dieciseis": 16}
-_N_NICHOS = re.compile(r"\b(\d+|" + "|".join(_NUMEROS) + r")\s+nichos?\b")
+# «8 de 16 nichos»: el primer número es el de la narrativa; el segundo, el total (no se lee como «16 nichos»).
+_N_NICHOS = re.compile(r"(?<!\bde )\b(\d+|" + "|".join(_NUMEROS) + r")\s+(?:de\s+(?:los\s+)?\d+\s+)?nichos?\b")
 _VACIAS_N = {"de", "del", "la", "las", "el", "los", "en", "con", "por", "para", "y", "a", "al", "un", "una", "sobre", "tras"}
 
 
@@ -343,9 +344,13 @@ def nichos_mal_contados(lectura: dict, datos_ia: dict) -> list[str]:
     raices = [(r, _raices_n(r["nombre"])) for r in narr]
 
     def cual(fragmento):
+        # Solo si una narrativa calza claramente mejor que las demás: con nombres parecidos («Crisis ambiental del río
+        # Mapocho» y «Contaminación del río Mapocho…») no se adivina a cuál se refiere (falso aviso del 28-dic-2026).
         f = _raices_n(fragmento)
-        mejor = max(raices, key=lambda x: len(x[1] & f))
-        return mejor[0] if len(mejor[1] & f) >= 2 else None
+        orden = sorted(raices, key=lambda x: -len(x[1] & f))
+        mejor = len(orden[0][1] & f)
+        segundo = len(orden[1][1] & f) if len(orden) > 1 else 0
+        return orden[0][0] if mejor >= 2 and mejor > segundo else None
     texto = " ".join(lectura.get("puntos", []) + [x["texto"] for x in lectura.get("analisis", [])])
     malas = []
     for frase in re.split(r"(?<=[.;])\s+", texto):

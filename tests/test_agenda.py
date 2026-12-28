@@ -436,3 +436,14 @@ def test_segunda_mirada_si_la_ia_se_contradice(monkeypatch):
     monkeypatch.setattr(marcos, "preguntar_claude", respuestas(json.dumps(base | {"coherente": False, "fuera": []}),
                                                                 json.dumps({"dentro": [0, 1, 2, 3, 4]})))
     assert marcos._con_claude(None, "m", _grupo(30))["coherente"] is False
+
+
+
+def test_minuta_no_confunde_total_de_nichos_ni_nombres_parecidos():
+    from afluentes import lectura
+    narr = [{"nombre": "Contaminación del río Mapocho y agua potable", "n_nichos": 8},
+            {"nombre": "Crisis ambiental del río Mapocho", "n_nichos": 5}]
+    ia = {"narrativas": narr, "narrativas_con_mas_nichos": lectura._mas_nichos(narr)}
+    texto = {"puntos": ["La contaminación del río Mapocho y el agua potable llega a 8 de 16 nichos.",
+                        "Lo del río Mapocho se repite en 8 nichos."], "analisis": []}
+    assert lectura.nichos_mal_contados(texto, ia) == []
