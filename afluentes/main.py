@@ -41,6 +41,8 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
 
     previas = []  # grupos juntados antes de la IA (titulares casi iguales): se anotan para la revisión semanal
     todas = marcos.fusionar(narrativas.detectar(fecha, arts, previos), registro=previas)
+    divisiones = []  # grupos gigantes separados por hecho antes de la IA (Cata, 28-dic-2026)
+    todas = narrativas.dividir_grandes(todas, previos, registro=divisiones)
     # Se revisan algunas de más: la IA descarta las que son mezclas sin una noticia común.
     candidatas = narrativas.candidatas(todas, cfg["max_narrativas"] + cfg.get("narrativas_extra", 8),
                                        cfg.get("narrativas_tope_tema"), cfg.get("narrativas_tope", 3))
@@ -93,7 +95,7 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     casos = marcos.asignar_casos(top, marcos._cliente())
     uso["uniones_sin_ia"] = sum(1 for u in uniones if "sin IA" in u.get("por", ""))
     registro_ia = {"fecha": fecha.isoformat(), "candidatas": len(candidatas), "detalle": uso.pop("detalle", []),
-                   "uniones": uniones, "uniones_previas": previas, "casos": casos}
+                   "uniones": uniones, "uniones_previas": previas, "divisiones": divisiones, "casos": casos}
     escribir_json(DATOS / "estado" / "narrativas_ia.json", registro_ia)
     # Los últimos 8 días, para que la revisión semanal le muestre a Cata las decisiones dudosas de la semana.
     semana_ia = leer_json(DATOS / "estado" / "narrativas_ia_semana.json", {})

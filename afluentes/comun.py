@@ -253,7 +253,8 @@ _BASURA = re.compile(r"\.pdf\b|^b[uú]squeda:|results? with digital objects|\bpa
 _PAGINA = re.compile(r"\barchivos?(\s*[-–|]\s*p[aá]gina \d+( de \d+)?)?\s*$|\bp[aá]gina \d+( de \d+)?\s*$|"
                      r"^noticias (de|sobre)\b\s*:?\s*[^:]{0,50}$|"
                      r":\s*(las )?([uú]ltimas )?noticias( y reportajes)?( publicad[oa]s)?\s*$|^hemeroteca\b|"
-                     r"^(todas las |[uú]ltimas )?noticias$", re.I)
+                     r"^(todas las |[uú]ltimas )?noticias$|"
+                     r"^todo sobre\b.{0,60}?(en videos?,? fotos y m[aá]s)?\s*$", re.I)  # páginas de etiqueta («Todo sobre Anglo American en video, fotos y más»)
 _RUTA_AVISOS = re.compile(r"/avisos?[-_]legal(es)?/", re.I)
 _CANALES_WEB = ("google", "rss", "gdelt", "sitio")
 # Episodios de programas y guías de transmisión: se repiten con la fecha y no son narrativas

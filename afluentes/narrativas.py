@@ -193,6 +193,41 @@ def detectar(hasta: dt.date | None = None, arts: list[dict] | None = None, previ
     return narrativas
 
 
+def dividir_grandes(narrativas: list[dict], previos: list[dict], registro: list | None = None) -> list[dict]:
+    """Separa por hecho los grupos gigantes, antes de que los revise la IA (decisión de Cata, 28-dic-2026).
+
+    Cuando un caso domina la semana, las palabras del caso («Anglo American», «Mapocho») pesan tanto que el
+    agrupamiento junta todos sus hechos en un solo grupo (178 fuentes el 28-dic). La IA lo aceptaba como una sola
+    narrativa y la querella, la imputación y las renuncias quedaban escondidas adentro. Agrupado de nuevo con su
+    propio vocabulario, esas palabras pasan a ser comunes y los hechos se separan (verificado el 28-dic: querella 22
+    fuentes, disculpas del CEO 12, medidas cautelares 11). Los subgrupos de 3 fuentes o más reemplazan al grupo; el
+    caso los vuelve a agrupar en el tablero."""
+    cfg = ajustes()
+    desde = cfg.get("dividir_grupos_desde", 40)
+    salida = []
+    for n in narrativas:
+        fuentes = len({a["fuente"] for a in n["articulos"]})
+        if fuentes < desde:
+            salida.append(n)
+            continue
+        sub, _ = agrupar(n["articulos"], umbral=cfg.get("umbral_agrupacion", 0.7), fusion=cfg.get("umbral_fusion", 0.75),
+                         max_df=cfg.get("max_df_tema", 0.35))
+        if len(sub) < 2:
+            salida.append(n)
+            continue
+        for x in sub:
+            x["tema"] = Counter(a.get("tema", "otros") for a in x["articulos"]).most_common(1)[0][0]
+            x["id"] = f"{x['tema'][:4]}-{x['id']}"
+            x["de_grupo_grande"] = n["id"]
+        semana_anterior(sub, previos)
+        salida += sub
+        if registro is not None:
+            registro.append({"grupo": n.get("central", "")[:100], "fuentes": fuentes, "subgrupos": len(sub),
+                             "mayores": [x.get("central", "")[:90] for x in sub[:5]]})
+    salida.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
+    return salida
+
+
 def reagrupar(sobrantes: list[dict], previos: list[dict]) -> list[dict]:
     """Agrupa entre sí los titulares que la IA sacó de los grupos revisados: si forman un grupo de 3 fuentes o más,
     es una narrativa candidata más (una noticia chica que había quedado dentro de una grande)."""

@@ -466,3 +466,20 @@ def test_minuta_no_confunde_total_de_nichos_ni_nombres_parecidos():
     texto = {"puntos": ["La contaminación del río Mapocho y el agua potable llega a 8 de 16 nichos.",
                         "Lo del río Mapocho se repite en 8 nichos."], "analisis": []}
     assert lectura.nichos_mal_contados(texto, ia) == []
+
+
+
+def test_grupos_gigantes_se_separan_por_hecho(monkeypatch):
+    from afluentes import narrativas
+    monkeypatch.setattr(narrativas, "ajustes", lambda: {"dividir_grupos_desde": 6, "umbral_agrupacion": 0.7,
+                                                         "umbral_fusion": 0.75, "max_df_tema": 0.6})
+    a = lambda i, t: {"fuente": f"F{i}", "titulo": t, "enlace": f"{i}{t}", "tema": "medio_ambiente", "fecha": "2026-12-28",
+                      "canal": "google", "nicho": "medios"}
+    querella = [a(i, f"Gobierno presenta querella contra Anglo American por Ley de Seguridad del Estado {i}") for i in range(5)]
+    imputado = [a(i + 10, f"CEO de Anglo American declara como imputado ante la Fiscalía Oriente {i}") for i in range(5)]
+    grande = {"id": "g", "central": "Anglo American", "tema": "medio_ambiente", "articulos": querella + imputado}
+    chica = {"id": "c", "central": "otra", "tema": "economia", "articulos": [a(i + 30, "Bono por hijo") for i in range(3)]}
+    reg = []
+    salida = narrativas.dividir_grandes([grande, chica], [], registro=reg)
+    assert len(salida) == 3 and reg[0]["subgrupos"] == 2
+    assert all(x.get("de_grupo_grande") == "g" for x in salida if x["id"] != "c")

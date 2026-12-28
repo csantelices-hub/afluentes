@@ -106,6 +106,9 @@ efemeride_min_fuentes: 20
 # Qué tan parecidos deben ser dos titulares para ir a la misma narrativa
 # (distancia coseno: más alto = grupos más grandes y más mezclados).
 umbral_agrupacion: 0.7
+# Grupos con al menos estas fuentes se vuelven a agrupar por hecho antes de la IA (Cata, 28-dic-2026): un caso que
+# domina la semana llegaba como un solo grupo y escondía sus decisiones (querella, imputación, renuncias).
+dividir_grupos_desde: 40
 
 # Modelo de IA para clasificar marcos y escribir la lectura semanal.
 # Se usa solo si existe el secreto ANTHROPIC_API_KEY.

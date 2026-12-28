@@ -120,3 +120,13 @@ def test_descartes_quedan_contados():
     items = [{"titulo": "Meganoticias Prime - Lunes 28 de diciembre"}, {"titulo": "Gobierno anuncia bono de hasta $100 mil por hijo"}]
     assert len(rm.utiles(items, {"nombre": "Mega", "dominio": "mega.cl"}, "google")) == 1
     assert rm.DESCARTES == {"programa": 1} and rm.EJEMPLOS_DESCARTE["programa"][0].startswith("Mega: Meganoticias")
+
+
+
+def test_paginas_de_etiqueta_son_ruido():
+    from afluentes.comun import es_ruido
+    base = {"fuente": "Mega", "canal": "google", "dominio": "mega.cl"}
+    for t in ["Todo sobre Anglo American en video, fotos y más", "Todo sobre Contaminación río Mapocho en video, fotos y más",
+              "Todo sobre anglo america"]:
+        assert es_ruido(base | {"titulo": t}) == "no es noticia", t
+    assert es_ruido(base | {"titulo": "Todo sobre el bono por hijo: quiénes lo reciben, cuándo se paga y cómo postular en enero"}) is None

@@ -28,6 +28,8 @@ def main() -> None:
     agenda.clasificar(arts + previos)
     previas = []
     todas = marcos.fusionar(narrativas.detectar(fecha, arts, previos), registro=previas)
+    divisiones = []
+    todas = narrativas.dividir_grandes(todas, previos, registro=divisiones)
     cand = narrativas.candidatas(todas, cfg["max_narrativas"] + cfg.get("narrativas_extra", 8),
                                  cfg.get("narrativas_tope_tema"), cfg.get("narrativas_tope", 3))
     cliente = marcos._cliente()
@@ -70,7 +72,7 @@ def main() -> None:
     casos = marcos.asignar_casos(top, cliente)
     print(json.dumps({"fecha": fecha.isoformat(), "modelo": cfg["modelo_ia"], "candidatas": len(cand),
                       "quedan": sum(1 for f in filas if f.get("queda")), "detalle": filas,
-                      "uniones_previas": previas, "uniones": uniones, "casos": casos,
+                      "uniones_previas": previas, "divisiones": divisiones, "uniones": uniones, "casos": casos,
                       "narrativas": [{"nombre": n.get("nombre"), "caso": n.get("caso"), "tema": n.get("tema"),
                                       "fuentes": len({a["fuente"] for a in n["articulos"]})} for n in top]},
                      ensure_ascii=False, indent=1))
