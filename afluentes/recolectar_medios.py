@@ -460,6 +460,21 @@ def recolectar(dias: int = 2) -> dict:
     #     PrensaFútbol llegaba al 20 % teniendo feed). Lo repetido no se guarda dos veces.
     bajas = {m["fuente"] for m in (leer_json(DATOS / "estado" / "cobertura.json", {}).get("medios") or [])
              if (m.get("pct") or 100) < 60}
+    # Si la prueba encontró el feed pero no quedó guardado (pasó con Diario Concepción: 0 % el 28-dic-2026, con feed),
+    # se busca acá y se recuerda. Los que siguen sin feed quedan en el aviso de cobertura del tablero.
+    for nid, f in fuentes:
+        if (f["nombre"] in bajas and f.get("dominio") and not f.get("rss")
+                and not (memoria.get(f["dominio"]) or {}).get("feed")):
+            try:
+                hallado = sitio_propio.descubrir(f["dominio"]).get("feed")
+            except Exception as exc:
+                log.warning("Feed de %s (cobertura baja) no se pudo buscar: %s", f["nombre"], exc)
+                hallado = None
+            if hallado:
+                memoria[f["dominio"]] = (memoria.get(f["dominio"]) or {}) | {"feed": hallado, "buscado": hoy().isoformat()}
+                log.info("Feed de %s (cobertura baja) encontrado y guardado: %s", f["nombre"], hallado)
+            else:
+                log.warning("%s tiene cobertura baja y no se le encontró feed", f["nombre"])
     refuerzo = [(nid, f) for nid, f in fuentes if f["nombre"] in bajas and f.get("dominio") and not f.get("rss")
                 and (memoria.get(f["dominio"]) or {}).get("feed")
                 and (resultados.get(f["nombre"]) or ([], "", None))[1] != "sitio"]
@@ -538,7 +553,11 @@ def cobertura(n: int = 15) -> dict:
         if not f or len(medios) >= n:
             continue
         try:
-            feed = f.get("rss") or (memoria.get(f["dominio"]) or {}).get("feed") or sitio_propio.descubrir(f["dominio"]).get("feed")
+            feed = f.get("rss") or (memoria.get(f["dominio"]) or {}).get("feed")
+            if not feed:
+                feed = sitio_propio.descubrir(f["dominio"]).get("feed")
+                if feed:  # antes no se guardaba y la lectura diaria nunca usaba este feed
+                    memoria[f["dominio"]] = (memoria.get(f["dominio"]) or {}) | {"feed": feed, "buscado": hoy().isoformat()}
             if not feed:
                 continue
             leidos = wordpress(feed, limite) if "/wp-json/" in feed else sitio_propio._leer_feed(feed, limite)
@@ -553,6 +572,7 @@ def cobertura(n: int = 15) -> dict:
                        "pct": round(100 * hallados / len(en_feed))})
     salida = {"fecha": hoy().isoformat(), "medios": medios}
     escribir_json(DATOS / "estado" / "cobertura.json", salida)
+    escribir_json(DATOS / "estado" / "sitios_propios.json", memoria)
     log.info("Cobertura: %s", ", ".join(f"{m['fuente']} {m['pct']} %" for m in medios))
     return salida
 

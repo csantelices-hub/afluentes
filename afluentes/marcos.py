@@ -150,7 +150,8 @@ def decidir(dice_coherente: bool, fuera: set, n_muestra: int, nombre: str) -> tu
     con 31 de 38 titulares sobre las 40 horas). Devuelve (coherente, ajenos que se sacan, motivo)."""
     dentro = 1 - len(fuera) / n_muestra if n_muestra else 0
     if not nombre.strip():
-        return False, fuera, "la IA no le pudo poner nombre"
+        # Llega acá cuando la IA dice que es una mezcla y no la nombra (si dice «coherente» sin nombre, se reintenta).
+        return False, fuera, "mezcla sin noticia común (la IA no la nombró)"
     if dice_coherente and dentro < 0.2:
         return True, set(), "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas"
     mayoria = ajustes().get("ia_mayoria_coherente", 0.6)
@@ -572,6 +573,12 @@ def clasificar(narrativas: list[dict], min_fuentes: int = 3) -> dict:
             f_despues = len({a["fuente"] for a in n["articulos"]})
             if res["coherente"] and f_despues < min_fuentes:
                 motivo = f"quedó con {f_despues} fuentes tras sacar lo ajeno"
+            elif not res["coherente"] and f_antes >= 40:
+                # Verificado el 28-dic-2026: el grupo gigante (78 fuentes, 519 publicaciones) era todo el caso Los
+                # Bronces (querellas, disculpas del CEO, medidas cautelares, lechugas…): muchos hechos que comparten
+                # «Anglo American» y «Mapocho». Sus titulares vuelven a agruparse por hecho si faltan narrativas.
+                motivo = (f"grupo grande con varios hechos distintos ({f_antes} fuentes; por ejemplo, todo un caso): "
+                          "sus titulares se vuelven a agrupar si faltan narrativas")
             queda = res.pop("coherente") and f_despues >= min_fuentes
             if not queda:
                 n["descartar"] = True

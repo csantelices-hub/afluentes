@@ -318,3 +318,17 @@ def test_si_la_ia_no_responde_la_lista_no_separa_todo(monkeypatch):
     reg = []
     assert len(marcos.unir_repetidas(ns, reg)) == 1 and len(pedidos) == 2  # reintenta y vuelve a la regla anterior
     assert reg[-1]["por"] == "misma búsqueda (sin IA)"
+
+
+def test_minuta_cuenta_bien_los_nichos():
+    from afluentes import lectura
+    narr = [{"nombre": "Derrame minero en el río Mapocho", "n_nichos": 6}, {"nombre": "Bono de hasta $100 mil por hijo", "n_nichos": 6},
+            {"nombre": "Renuncia de Cristián Muga en ENAP", "n_nichos": 5}]
+    ia = {"narrativas": narr, "narrativas_con_mas_nichos": lectura._mas_nichos(narr)}
+    mal = {"puntos": ["Las narrativas con más nichos son el derrame en el Mapocho (seis nichos) y la renuncia de Cristián "
+                      "Muga en ENAP (cinco nichos)."], "analisis": []}
+    assert lectura.nichos_mal_contados(mal, ia) == ["dice cuáles llegan a más nichos pero omite «Bono de hasta $100 mil por hijo»"]
+    ok = {"puntos": ["Llegan a más nichos el derrame minero en el Mapocho y el bono de hasta $100 mil por hijo (6 nichos)."],
+          "analisis": [{"texto": "La renuncia de Muga en ENAP llega a cinco nichos."}]}
+    assert lectura.nichos_mal_contados(ok, ia) == []
+    assert lectura.nichos_mal_contados({"puntos": ["La renuncia de Muga en ENAP llegó a seis nichos."], "analisis": []}, ia)

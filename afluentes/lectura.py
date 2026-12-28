@@ -206,6 +206,14 @@ def _sin_medidas_en_revision(datos: dict) -> dict:
 
 # ---------------- con IA ----------------
 
+def _mas_nichos(narrativas: list[dict]) -> dict:
+    top = (narrativas or [])[:10]
+    if not top:
+        return {}
+    maximo = max(r.get("n_nichos") or 0 for r in top)
+    return {"n_nichos": maximo, "nombres": [r.get("nombre") for r in top if (r.get("n_nichos") or 0) == maximo]}
+
+
 def _datos_para_ia(datos: dict) -> dict:
     temas = _temas(datos)[:8]
     return {
@@ -221,8 +229,11 @@ def _datos_para_ia(datos: dict) -> dict:
         } for t in temas],
         "actores_semana": [{k: a.get(k) for k in ("nombre", "menciones", "cambio_pct", "nuevo", "lados")} for a in (datos.get("actores") or [])[:12]],
         # busquedas = día de más búsquedas de la semana en veces la referencia «horóscopo» (None: pocas búsquedas)
-        "narrativas": [{k: r.get(k) for k in ("nombre", "resumen", "nichos", "busquedas", "marco", "cuadrante", "tendencia", "nueva")}
+        "narrativas": [{k: r.get(k) for k in ("nombre", "resumen", "caso", "nichos", "n_nichos", "busquedas", "marco",
+                                              "cuadrante", "tendencia", "nueva")}
                        for r in (datos.get("narrativas") or [])[:10]],
+        # Ya calculado: la IA contaba mal los nichos (28-dic-2026: omitió el bono por hijo, también en 6 nichos).
+        "narrativas_con_mas_nichos": _mas_nichos(datos.get("narrativas") or []),
         "brechas": datos.get("brechas"), "avisos": [a["texto"] for a in datos.get("avisos") or []],
         "nombres_nichos": {k: v["nombre"] for k, v in nichos().items()},
         "nombres_marcos": {m["id"]: m["nombre"] for m in marcos()},
@@ -312,9 +323,53 @@ def porcentajes_invertidos(lectura: dict) -> list[str]:
             f"tema, no la parte del tema que está en el nicho)" for m in _INVERTIDA.finditer(texto)]
 
 
+_NUMEROS = {"un": 1, "uno": 1, "una": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6, "siete": 7, "ocho": 8,
+            "nueve": 9, "diez": 10, "once": 11, "doce": 12, "trece": 13, "catorce": 14, "quince": 15, "dieciseis": 16}
+_N_NICHOS = re.compile(r"\b(\d+|" + "|".join(_NUMEROS) + r")\s+nichos?\b")
+_VACIAS_N = {"de", "del", "la", "las", "el", "los", "en", "con", "por", "para", "y", "a", "al", "un", "una", "sobre", "tras"}
+
+
+def _raices_n(texto: str) -> set[str]:
+    return {w[:5] for w in normalizar(texto).split() if w not in _VACIAS_N and len(w) > 2}
+
+
+def nichos_mal_contados(lectura: dict, datos_ia: dict) -> list[str]:
+    """Lo que la minuta dice de los nichos de cada narrativa, contra los datos: «X (seis nichos)» debe ser el número
+    real, y «las que llegan a más nichos» debe nombrar todas las que tienen el máximo. Atrapa errores que no son
+    porcentajes (el 28-dic-2026 la minuta dejó fuera el bono por hijo, en 6 nichos como el derrame)."""
+    narr = [r for r in datos_ia.get("narrativas") or [] if r.get("nombre")]
+    if not narr:
+        return []
+    raices = [(r, _raices_n(r["nombre"])) for r in narr]
+
+    def cual(fragmento):
+        f = _raices_n(fragmento)
+        mejor = max(raices, key=lambda x: len(x[1] & f))
+        return mejor[0] if len(mejor[1] & f) >= 2 else None
+    texto = " ".join(lectura.get("puntos", []) + [x["texto"] for x in lectura.get("analisis", [])])
+    malas = []
+    for frase in re.split(r"(?<=[.;])\s+", texto):
+        f = normalizar(frase)
+        # «el derrame en el Mapocho (seis nichos)»: el número va con la narrativa nombrada justo antes
+        for parte in re.split(r",|\by\b|\)", f):
+            m = _N_NICHOS.search(parte)
+            r = cual(parte) if m else None
+            if r and r.get("n_nichos") is not None:
+                n = int(m.group(1)) if m.group(1).isdigit() else _NUMEROS[m.group(1)]
+                if n != r["n_nichos"]:
+                    malas.append(f"«{r['nombre']}» llega a {r['n_nichos']} nichos, no {n}")
+        if "mas nichos" in f:
+            maximo = (datos_ia.get("narrativas_con_mas_nichos") or {}).get("nombres") or []
+            nombradas = {r["nombre"] for r, rz in raices if len(rz & _raices_n(frase)) >= 2}
+            faltan = [x for x in maximo if x not in nombradas]
+            if faltan:
+                malas.append("dice cuáles llegan a más nichos pero omite " + ", ".join(f"«{x}»" for x in faltan))
+    return malas
+
+
 def problemas_minuta(lectura: dict, datos_ia: dict) -> list[str]:
     return (cifras_sin_respaldo(lectura, datos_ia) + atribuciones_erradas(lectura, datos_ia)
-            + porcentajes_invertidos(lectura))
+            + porcentajes_invertidos(lectura) + nichos_mal_contados(lectura, datos_ia))
 
 
 def con_claude(datos: dict) -> dict:
