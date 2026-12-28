@@ -452,7 +452,9 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
                   "institución sobre el caso (una clausura, una imputación, una querella, una renuncia, un pedido de renuncia, "
                   "una medida cautelar), distinta del otro: es su propia narrativa aunque hable del mismo caso, empresa o "
                   "lugar («Querella contra Anglo American», «Imputación del CEO de Anglo American» y «Renuncia de Cristián "
-                  "Muga en ENAP» son decision entre sí y respecto del derrame);\n"
+                  "Muga en ENAP» son decision entre sí y respecto del derrame). La decisión manda: si uno de los dos es una "
+                  "decisión de autoridad, responde decision aunque el otro sea un relato general de la crisis o el hecho "
+                  "que la originó;\n"
                   "- \"distinto\": hechos distintos (dos leyes, bonos o nombramientos distintos aunque se aprueben el "
                   "mismo día, dos decisiones distintas del mismo ministro, o temas que solo comparten área o protagonista)."
                   + _casos_union() + "\n\nPares:\n" + lista +
