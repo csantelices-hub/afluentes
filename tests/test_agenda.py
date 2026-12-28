@@ -380,3 +380,16 @@ def test_mayoria_mas_baja_en_medio_ambiente():
     from afluentes.marcos import decidir
     assert decidir(False, set(range(19)), 40, "Pronóstico de lluvias", "medio_ambiente")[0] is True   # 52 %
     assert decidir(False, set(range(19)), 40, "Bono por hijo", "economia")[0] is False               # 52 % < 60 %
+
+
+def test_ruido_con_todo_marcado_como_ajeno_se_decide_por_el_ruido(monkeypatch):
+    from afluentes import marcos
+    monkeypatch.setattr(marcos, "correcciones", _equipo())
+    todos = list(range(40))
+    _responde(monkeypatch, marcos, coherente=False, fuera=todos, nombre="Viejito Pascuero llega a Valparaíso", ruido="efemeride")
+    assert marcos._con_claude(None, "m", _grupo(25))["coherente"] is True       # 20+ fuentes: queda
+    _responde(monkeypatch, marcos, coherente=False, fuera=todos, nombre="Saludos navideños de medios", ruido="saludo")
+    r = marcos._con_claude(None, "m", _grupo(51))
+    assert r["coherente"] is False and r["_motivo"].startswith("criterio del equipo: saludos")
+    _responde(monkeypatch, marcos, coherente=False, fuera=todos, nombre="Titulares distintos", ruido="no")
+    assert marcos._con_claude(None, "m", _grupo(30))["_motivo"].startswith("mezcla")  # sin ruido sigue siendo mezcla

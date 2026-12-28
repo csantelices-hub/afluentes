@@ -123,7 +123,8 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
         'anuncio, polémica ni decisión; "saludo" si son saludos o mensajes por una fiesta; "servicio" si son solo notas '
         'de servicio (cómo postular, cuándo se paga, horarios, cierres, qué comprar) sin un anuncio, una votación o una '
         'polémica. Cualquier otro caso, incluidas las mezclas y los titulares ajenos (eso va en "coherente" y "fuera"), '
-        'es "no".\n\n'
+        'es "no". El ruido se decide aparte: si marcas un ruido, igual responde "coherente" y "fuera" según si los '
+        'titulares tratan de lo mismo (no marques todos como ajenos por ser ruido).\n\n'
         "Reglas para nombre y resumen: usa solo hechos que aparezcan en al menos 2 de estos titulares; no agregues "
         "años, cifras, causas ni lugares que no estén en ellos; nombra la institución exacta (la Cámara o el Senado, no "
         "«el Congreso» si solo actuó una); no uses calificativos de gravedad («irregularidades», «alto riesgo», «escándalo») "
@@ -141,9 +142,14 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
         # A veces la IA no nombra un grupo que dice coherente: se pide de nuevo una vez (clasificar reintenta). Si ella
         # misma dijo que es una mezcla, no se reintenta: queda fuera (el 25-dic se reintentaban 7 mezclas evidentes).
         raise ValueError("la IA no le puso nombre al grupo")
-    coherente, fuera, motivo = decidir(bool(datos.get("coherente", True)), fuera, len(muestra), res["nombre"],
-                                       n.get("tema"))
     clave_ruido = str(datos.get("ruido") or "").strip().lower()
+    dice_coherente = bool(datos.get("coherente", True))
+    if clave_ruido in RUIDO and res["nombre"].strip() and len(fuera) >= 0.8 * max(len(muestra), 1):
+        # Diagnóstico del 28-dic-2026: cuando la IA quiere descartar por ruido, además marca todo como ajeno y dice
+        # «mezcla». Así el descarte quedaba como «mezcla 0 %» y no se aplicaban las reglas del equipo (efeméride con
+        # 20+ fuentes, casos queda). Si nombró el grupo y le puso ruido, es un solo tema: decide el ruido.
+        dice_coherente, fuera = True, set()
+    coherente, fuera, motivo = decidir(dice_coherente, fuera, len(muestra), res["nombre"], n.get("tema"))
     fuentes = len({a["fuente"] for a in n["articulos"] if a.get("enlace") not in fuera})
     minimo = ajustes().get("efemeride_min_fuentes", 20)
     if clave_ruido == "efemeride" and fuentes >= minimo:
