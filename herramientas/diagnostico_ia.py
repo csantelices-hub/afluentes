@@ -33,6 +33,16 @@ def main() -> None:
     cliente = marcos._cliente()
     if not cliente:
         sys.exit("Falta ANTHROPIC_API_KEY.")
+    # Guarda la respuesta exacta de la IA para cada candidata (para revisar decisiones raras, como «mezcla 0 %»).
+    respuestas = []
+    original = marcos.preguntar_claude
+
+    def con_registro(tarea, prompt, *a, **k):
+        texto = original(tarea, prompt, *a, **k)
+        if tarea == "narrativas":
+            respuestas.append(texto)
+        return texto
+    marcos.preguntar_claude = con_registro
     filas = []
     for n in cand:
         antes = len({a["fuente"] for a in n["articulos"]})
@@ -48,7 +58,8 @@ def main() -> None:
         queda = res["coherente"] and despues >= 3
         n.update({k: res.get(k, "") for k in ("nombre", "busqueda", "marco", "resumen")})
         n["descartar"] = not queda
-        filas.append({"tema": n.get("tema"), "nombre": res["nombre"], "coherente": res["coherente"], "motivo": motivo,
+        filas.append({"respuesta_ia": (respuestas[-1] if respuestas else "")[:1500],
+                      "tema": n.get("tema"), "nombre": res["nombre"], "coherente": res["coherente"], "motivo": motivo,
                       "muestra": len(muestra), "ajenos": len(fuera), "fuentes_antes": antes, "fuentes_despues": despues,
                       "queda": queda, "ejemplos": [a["titulo"][:90] for a in n["articulos"][:3]]})
     # Uniones y casos con el criterio vigente (sin el relleno de la corrida diaria).
