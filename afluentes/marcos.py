@@ -15,6 +15,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import os
+import re
 from collections import Counter
 
 import numpy as np
@@ -207,6 +208,10 @@ def _segunda_mirada(cliente, lista: str, nombre: str, resumen: str, n: int) -> s
         return None
 
 
+_NOMBRE_DE_MEZCLA = re.compile(r"\b(mezcla|temas? (diversos|distintos|variados)|varios temas|sin (noticia|tema|hecho|narrativa) "
+                               r"com[uú]n|titulares (diversos|dispersos|sobre temas)|m[uú]ltiples temas)\b", re.I)
+
+
 def decidir(dice_coherente: bool, fuera: set, n_muestra: int, nombre: str, tema: str | None = None) -> tuple[bool, set, str]:
     """Si el grupo es una narrativa, según lo que la IA marcó titular por titular y no solo su sí/no global, que a
     veces contradice sus propias marcas (22-dic-2026: «coherente» con los 40 titulares marcados como ajenos; «mezcla»
@@ -215,6 +220,9 @@ def decidir(dice_coherente: bool, fuera: set, n_muestra: int, nombre: str, tema:
     if not nombre.strip():
         # Llega acá cuando la IA dice que es una mezcla y no la nombra (si dice «coherente» sin nombre, se reintenta).
         return False, fuera, "mezcla sin noticia común (la IA no la nombró)"
+    if _NOMBRE_DE_MEZCLA.search(nombre):
+        # Diagnóstico del 28-dic-2026: «Mezcla de noticias económicas, mineras y ambientales» quedó como «coherente».
+        return False, fuera, "mezcla (la IA la nombró como mezcla)"
     if dice_coherente and dentro < 0.2:
         return True, set(), "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas"
     # Por tema (Cata, 28-dic-2026: en medio ambiente basta la mitad; se perdían alertas de calor y lluvias con 50-52 %).

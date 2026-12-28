@@ -212,3 +212,10 @@ def test_instrucciones_aparte_con_respaldo():
     assert comun.preguntar_claude("agenda", "lista", 50, c, sistema="definiciones") == "ok"
     assert c.vistos[-1]["messages"][0]["content"].startswith("definiciones")
     comun._SIN_SISTEMA = False
+
+
+def test_nombre_de_mezcla_no_queda():
+    from afluentes.marcos import decidir
+    assert decidir(True, set(), 30, "Mezcla de noticias económicas, mineras y ambientales")[0] is False
+    assert decidir(True, set(), 30, "Titulares sobre temas diversos de 2027")[0] is False
+    assert decidir(True, set(), 30, "Reajuste de sueldos del sector público")[0] is True
