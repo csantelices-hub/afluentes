@@ -414,3 +414,25 @@ def test_la_ia_clasifica_la_relacion_y_el_codigo_decide(monkeypatch):
            salida == ["Muerte de aves en Los Leones + Derrame minero en el río Mapocho", "Querella contra Anglo American"]
     rel = {(u["a"], u["b"]): (u["por"], u.get("relacion")) for u in reg}
     assert rel[("Derrame minero en el río Mapocho", "Querella contra Anglo American")] == ("la IA las separó", "decision")
+
+
+def test_segunda_mirada_si_la_ia_se_contradice(monkeypatch):
+    import json
+    from afluentes import marcos
+    monkeypatch.setattr(marcos, "correcciones", _equipo())
+    monkeypatch.setattr(marcos, "_muestra", lambda n: n["articulos"][:40])
+    monkeypatch.setattr(marcos, "_etiquetas", lambda: ({}, {}))
+    monkeypatch.setattr(marcos, "marcos", lambda: [{"id": "conflicto", "definicion": "x"}])
+    base = {"marco": "conflicto", "nombre": "Renuncia de Muga en ENAP", "resumen": "Kast pide la renuncia", "ruido": "no"}
+
+    def respuestas(*seq):
+        it = iter(seq)
+        return lambda *x, **k: next(it)
+    # todo marcado como ajeno: la segunda mirada dice que 30 de 30 tratan de lo mismo → queda
+    monkeypatch.setattr(marcos, "preguntar_claude", respuestas(json.dumps(base | {"coherente": False, "fuera": list(range(30))}),
+                                                                json.dumps({"dentro": list(range(30))})))
+    assert marcos._con_claude(None, "m", _grupo(30))["coherente"] is True
+    # nada marcado: la segunda mirada dice que solo 5 de 30 → mezcla
+    monkeypatch.setattr(marcos, "preguntar_claude", respuestas(json.dumps(base | {"coherente": False, "fuera": []}),
+                                                                json.dumps({"dentro": [0, 1, 2, 3, 4]})))
+    assert marcos._con_claude(None, "m", _grupo(30))["coherente"] is False

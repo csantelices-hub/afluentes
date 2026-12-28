@@ -144,6 +144,16 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
         raise ValueError("la IA no le puso nombre al grupo")
     clave_ruido = str(datos.get("ruido") or "").strip().lower()
     dice_coherente = bool(datos.get("coherente", True))
+    if (clave_ruido not in RUIDO and not dice_coherente and res["nombre"].strip() and muestra
+            and (not fuera or len(fuera) >= 0.9 * len(muestra))):
+        # Respuesta contradictoria (diagnósticos del 28-dic-2026): «mezcla» con un nombre y resumen concretos y ningún
+        # titular marcado como ajeno (pasó «Múltiples temas sobre inteligencia artificial») o todos marcados (se
+        # perdieron Muga, el bono y el reajuste). Se pregunta de nuevo, en positivo: cuáles sí tratan de esa noticia.
+        dentro = _segunda_mirada(cliente, lista, res["nombre"], res["resumen"], len(muestra))
+        if dentro is not None:
+            fuera = {muestra[i]["enlace"] for i in range(len(muestra)) if i not in dentro}
+            mayoria = (ajustes().get("ia_mayoria_coherente_tema") or {}).get(n.get("tema"), ajustes().get("ia_mayoria_coherente", 0.6))
+            dice_coherente = len(dentro) / len(muestra) >= mayoria
     if clave_ruido in RUIDO and res["nombre"].strip() and len(fuera) >= 0.8 * max(len(muestra), 1):
         # Diagnóstico del 28-dic-2026: cuando la IA quiere descartar por ruido, además marca todo como ajeno y dice
         # «mezcla». Así el descarte quedaba como «mezcla 0 %» y no se aplicaban las reglas del equipo (efeméride con
@@ -171,6 +181,19 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
     res.update({"por": "ia", "coherente": coherente, "_fuera": fuera, "_motivo": motivo,
                 "_muestra": {a["enlace"] for a in muestra}})
     return res
+
+
+def _segunda_mirada(cliente, lista: str, nombre: str, resumen: str, n: int) -> set[int] | None:
+    """Cuáles de los titulares numerados tratan de la noticia que la IA nombró. None si no responde bien."""
+    prompt = (f"Estos titulares quedaron agrupados como un mismo tema:\n{lista}\n\n¿Cuáles tratan de esta noticia o "
+              f"debate concreto: «{nombre}» ({resumen})? Responde solo con un objeto JSON {{\"dentro\": [números]}} con los "
+              "números de los titulares que SÍ tratan de ella (lista vacía si ninguno), sin texto antes ni después.")
+    try:
+        datos = extraer_json(preguntar_claude("narrativas", prompt, 400, cliente)) or {}
+        return {int(i) for i in datos.get("dentro") or [] if str(i).strip().isdigit() and 0 <= int(i) < n}
+    except Exception as exc:
+        log.warning("Segunda mirada de la IA sobre «%s» falló: %s", nombre, exc)
+        return None
 
 
 def decidir(dice_coherente: bool, fuera: set, n_muestra: int, nombre: str, tema: str | None = None) -> tuple[bool, set, str]:
