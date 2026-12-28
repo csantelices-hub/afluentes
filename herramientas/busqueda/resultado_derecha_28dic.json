@@ -1,0 +1,195 @@
+{
+ "fecha": "2026-12-28",
+ "dias": 30,
+ "estado": {
+  "ig_limite": false,
+  "ig_llamadas": 3,
+  "motores": {
+   "yahoo": {
+    "ok": 5,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "mojeek": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "brave": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": true
+   },
+   "bing": {
+    "ok": 1,
+    "vacio": 0,
+    "bloqueado": false
+   },
+   "ddg": {
+    "ok": 0,
+    "vacio": 0,
+    "bloqueado": false
+   }
+  }
+ },
+ "completo": true,
+ "resultados": [
+  {
+   "id": "d4",
+   "nicho": "derecha",
+   "nombre": "Esfera Pública (Vanessa Kaiser)",
+   "accion": null,
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "d7",
+   "nicho": "derecha",
+   "nombre": "Paralelo 33 LIVE",
+   "accion": null,
+   "notas": [],
+   "youtube": {
+    "ref": "@paralelo33-live",
+    "cid": "UCeTH8xPI3nYTsFIF9NKpfmw",
+    "titulo": "Paralelo 33",
+    "ultima": "2026-12-28",
+    "ultimos_30": 15
+   },
+   "ultima": "2026-12-28",
+   "activa": true
+  },
+  {
+   "id": "d3",
+   "nicho": "derecha",
+   "nombre": "Políticas Chile",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "d1",
+   "nicho": "derecha",
+   "nombre": "Próceres Prime (PorcelTV)",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "youtube": {
+    "ref": "@porceltv",
+    "cid": "UCMuirEHovhLHe0Z8d92xTWQ",
+    "titulo": "PorCel TV",
+    "ultima": "2026-12-26",
+    "ultimos_30": 15
+   },
+   "ultima": "2026-12-26",
+   "activa": true
+  },
+  {
+   "id": "d6",
+   "nicho": "derecha",
+   "nombre": "Individuo (medio libertario)",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "ultima": null,
+   "activa": false
+  },
+  {
+   "id": "d2",
+   "nicho": "derecha",
+   "nombre": "Acción Republicana",
+   "accion": null,
+   "wikidata": [
+    {
+     "qid": "Q5656231",
+     "label": "Acción Republicana",
+     "desc": "partido político de Chile"
+    },
+    {
+     "qid": "Q55949583",
+     "label": "Acción Republicana",
+     "desc": "organización política chilena de extrema derecha"
+    }
+   ],
+   "web": {
+    "dominio": "accionrepublicana.cl",
+    "responde": true,
+    "final": "https://accionrepublicana.cl/",
+    "titulo": "Acción Republicana — Conectamos personas, ideas y acción",
+    "site_name": "",
+    "ig_enlazados": [
+     "arepublicana"
+    ],
+    "yt_enlazados": [
+     "@accionrepublicanaTV"
+    ],
+    "ultima": "2026-12-12",
+    "origen": "wikidata",
+    "parecido": 1.0,
+    "fecha_por": "google_noticias"
+   },
+   "notas": [],
+   "instagram": {
+    "handle": "arepublicana",
+    "nombre": "Acción Republicana",
+    "seguidores": 40192,
+    "publicaciones": 1696,
+    "ultima": "2026-12-21",
+    "ultimos_30": 3,
+    "origen": "wikidata",
+    "parecido": 1.0
+   },
+   "ultima": "2026-12-21",
+   "activa": true
+  },
+  {
+   "id": "d5",
+   "nicho": "derecha",
+   "nombre": "En la mente de Rodrigo (Rodrigo Pulgar)",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "enlamentederodrigo",
+    "nombre": "Rodrigo Pulgar",
+    "seguidores": 5512,
+    "publicaciones": 3804,
+    "ultima": "2026-12-27",
+    "ultimos_30": 3,
+    "origen": "buscador",
+    "parecido": 0.67
+   },
+   "ultima": "2026-12-27",
+   "activa": true
+  },
+  {
+   "id": "d8",
+   "nicho": "derecha",
+   "nombre": "Chilean Politics",
+   "accion": null,
+   "wikidata": [],
+   "notas": [],
+   "instagram": {
+    "handle": "chileanpolitics",
+    "nombre": "CHILEAN POLITICS",
+    "seguidores": 6341,
+    "publicaciones": 1074,
+    "ultima": "2026-01-08",
+    "ultimos_30": 0,
+    "origen": "buscador",
+    "parecido": 1.0
+   },
+   "youtube": {
+    "ref": "@ChileanPolitics",
+    "cid": "UCWpSOZ78gVYnqZpOIq2Blag",
+    "titulo": "Chilean Politics",
+    "ultima": "2026-10-16",
+    "ultimos_30": 0
+   },
+   "ultima": "2026-10-16",
+   "activa": false
+  }
+ ]
+}
