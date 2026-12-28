@@ -7045,19 +7045,19 @@
     "promedio": 0.7
    },
    "instagram": {
-    "revisado": "2026-12-27",
+    "revisado": "2026-12-28",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-26",
     "caida": false,
-    "promedio": 1.1,
+    "promedio": 0.9,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-25",
+     "limite": "2026-12-26",
      "mas_reciente": "2026-12-24",
      "mas_antigua": "2026-11-05"
     },
@@ -7115,21 +7115,21 @@
     "promedio": 0.2
    },
    "instagram": {
-    "revisado": "2026-12-27",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-28",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-27",
+    "ultimo_dato": "2026-12-28",
     "caida": false,
-    "promedio": 2.8,
+    "promedio": 3.0,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 22,
+     "viejas": 21,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-25",
-     "mas_reciente": "2026-12-26",
-     "mas_antigua": "2026-11-24"
+     "limite": "2026-12-26",
+     "mas_reciente": "2026-12-27",
+     "mas_antigua": "2026-11-26"
     },
     "cuenta": "animallibre"
    }
@@ -12775,19 +12775,19 @@
     "promedio": 0.2
    },
    "instagram": {
-    "revisado": "2026-12-27",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-28",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-27",
     "caida": false,
-    "promedio": 0.8,
+    "promedio": 0.6,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 24,
+     "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-25",
+     "limite": "2026-12-26",
      "mas_reciente": "2026-12-25",
      "mas_antigua": "2026-04-17"
     },
@@ -12807,7 +12807,7 @@
     "promedio": 0.6
    },
    "instagram": {
-    "revisado": "2026-12-27",
+    "revisado": "2026-12-28",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-22",
@@ -12819,7 +12819,7 @@
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-25",
+     "limite": "2026-12-26",
      "mas_reciente": "2026-12-14",
      "mas_antigua": "2025-10-04"
     },
@@ -12869,19 +12869,19 @@
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-27",
+    "revisado": "2026-12-28",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-26",
     "caida": false,
-    "promedio": 0.6,
+    "promedio": 0.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-25",
+     "limite": "2026-12-26",
      "mas_reciente": "2026-12-24",
      "mas_antigua": "2026-10-27"
     },
@@ -14035,21 +14035,21 @@
   "nicho": "mascotas",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-27",
-    "ultimo_conteo": 20,
+    "revisado": "2026-12-28",
+    "ultimo_conteo": 22,
     "error": null,
-    "ultimo_dato": "2026-12-27",
+    "ultimo_dato": "2026-12-28",
     "caida": false,
-    "promedio": 22.4,
+    "promedio": 22.3,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 5,
+     "viejas": 3,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-25",
-     "mas_reciente": "2026-12-26",
-     "mas_antigua": "2026-12-24"
+     "limite": "2026-12-26",
+     "mas_reciente": "2026-12-28",
+     "mas_antigua": "2026-12-25"
     },
     "cuenta": "ayudacallejeros"
    }
@@ -14069,19 +14069,19 @@
   "nicho": "mascotas",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-27",
+    "revisado": "2026-12-28",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-26",
     "caida": false,
-    "promedio": 1.9,
+    "promedio": 1.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-25",
+     "limite": "2026-12-26",
      "mas_reciente": "2026-12-24",
      "mas_antigua": "2026-11-11"
     },
@@ -14137,7 +14137,7 @@
   "nicho": "jovenes",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-27",
+    "revisado": "2026-12-28",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -14148,7 +14148,7 @@
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-25",
+     "limite": "2026-12-26",
      "mas_reciente": "2026-12-24",
      "mas_antigua": "2026-02-16"
     },
@@ -16066,19 +16066,19 @@
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-27",
+    "revisado": "2026-12-28",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-25",
     "caida": false,
-    "promedio": 1.1,
+    "promedio": 0.9,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-25",
+     "limite": "2026-12-26",
      "mas_reciente": "2026-12-23",
      "mas_antigua": "2026-11-04"
     },
@@ -16098,19 +16098,19 @@
     "promedio": 18.8
    },
    "instagram": {
-    "revisado": "2026-12-27",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-28",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-27",
     "caida": true,
-    "promedio": 7.2,
+    "promedio": 5.8,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 24,
+     "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-25",
+     "limite": "2026-12-26",
      "mas_reciente": "2026-12-25",
      "mas_antigua": "2026-12-17"
     },
@@ -16156,21 +16156,21 @@
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-27",
-    "ultimo_conteo": 3,
+    "revisado": "2026-12-28",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-27",
+    "ultimo_dato": "2026-12-28",
     "caida": false,
-    "promedio": 6.4,
+    "promedio": 5.9,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 22,
+     "viejas": 21,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-25",
-     "mas_reciente": "2026-12-26",
-     "mas_antigua": "2026-12-17"
+     "limite": "2026-12-26",
+     "mas_reciente": "2026-12-27",
+     "mas_antigua": "2026-12-18"
     },
     "cuenta": "ratacl"
    }
@@ -17659,19 +17659,19 @@
   "nicho": "mascotas",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-27",
+    "revisado": "2026-12-28",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-26",
     "caida": false,
-    "promedio": 1.4,
+    "promedio": 1.1,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-25",
+     "limite": "2026-12-26",
      "mas_reciente": "2026-12-24",
      "mas_antigua": "2026-11-09"
     },
@@ -17683,7 +17683,7 @@
   "nicho": "jovenes",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-27",
+    "revisado": "2026-12-28",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-16",
@@ -17695,7 +17695,7 @@
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-25",
+     "limite": "2026-12-26",
      "mas_reciente": "2026-12-14",
      "mas_antigua": "2026-02-24"
     },
@@ -19865,19 +19865,19 @@
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-27",
+    "revisado": "2026-12-28",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-25",
     "caida": false,
-    "promedio": 1.5,
+    "promedio": 1.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-25",
+     "limite": "2026-12-26",
      "mas_reciente": "2026-12-23",
      "mas_antigua": "2026-10-19"
     },
@@ -19896,19 +19896,19 @@
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-27",
+    "revisado": "2026-12-28",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-26",
     "caida": false,
-    "promedio": 3.0,
+    "promedio": 2.4,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-25",
+     "limite": "2026-12-26",
      "mas_reciente": "2026-12-24",
      "mas_antigua": "2026-11-19"
     },
@@ -19928,19 +19928,19 @@
     "ultimo_dato": "2026-12-24"
    },
    "instagram": {
-    "revisado": "2026-12-27",
-    "ultimo_conteo": 1,
+    "revisado": "2026-12-28",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-27",
     "caida": true,
-    "promedio": 6.3,
+    "promedio": 5.0,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 24,
+     "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-25",
+     "limite": "2026-12-26",
      "mas_reciente": "2026-12-25",
      "mas_antigua": "2026-12-05"
     },
@@ -20430,19 +20430,19 @@
   "nicho": "salud",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-27",
+    "revisado": "2026-12-28",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-26",
     "caida": false,
-    "promedio": 3.1,
+    "promedio": 2.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-25",
+     "limite": "2026-12-26",
      "mas_reciente": "2026-12-24",
      "mas_antigua": "2026-11-27"
     },
