@@ -297,7 +297,7 @@ def test_unir_del_equipo_no_fuerza_nombres_a_medias(monkeypatch):
     monkeypatch.setattr(marcos, "_juntar", lambda g: {"nombre": " + ".join(x["nombre"] for x in g)})
     monkeypatch.setattr(marcos, "_muestra", lambda x: [])
     monkeypatch.setattr(marcos, "_cliente", lambda: object())
-    monkeypatch.setattr(marcos, "correcciones", _equipo(unir=[("Derrame minero en el río Mapocho", "Crisis hídrica del río Mapocho")]))
+    monkeypatch.setattr(marcos, "correcciones", _equipo(unir=[("Derrame minero en el río Mapocho", "Muerte de peces por derrame en el río Mapocho")]))
     pedidos = []
     monkeypatch.setattr(marcos, "preguntar_claude", lambda t, prompt, *x: pedidos.append(prompt) or "[]")
     assert len(marcos.unir_repetidas(ns)) == 2 and len(pedidos) == 1  # no se unen a la fuerza: decide la IA
