@@ -1,0 +1,301 @@
+{
+ "fecha": "2026-12-28",
+ "candidatas": 25,
+ "detalle": [
+  {
+   "id": "medi-8d173fcb52a0",
+   "tema": "medio_ambiente",
+   "nombre": "",
+   "fuentes": [
+    177,
+    0
+   ],
+   "queda": false,
+   "motivo": "la IA no le pudo poner nombre"
+  },
+  {
+   "id": "medi-e0f2d588572d",
+   "tema": "medio_ambiente",
+   "nombre": "Renuncia de Cristián Muga en ENAP",
+   "fuentes": [
+    60,
+    35
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "depo-aebe0409a1c1",
+   "tema": "deporte_espectaculos",
+   "nombre": "Muerte del actor Clint Eastwood",
+   "fuentes": [
+    57,
+    50
+   ],
+   "queda": false,
+   "motivo": "criterio del equipo: deporte o farándula sin debate público"
+  },
+  {
+   "id": "otro-5bfc1e99c93a",
+   "tema": "otros",
+   "nombre": "Saludos navideños de medios y organizaciones",
+   "fuentes": [
+    56,
+    0
+   ],
+   "queda": false,
+   "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "medi-3d95a91c8e11",
+   "tema": "medio_ambiente",
+   "nombre": "Crisis hídrica del río Mapocho",
+   "fuentes": [
+    43,
+    26
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "medi-72238c0ef08e",
+   "tema": "medio_ambiente",
+   "nombre": "Derrame minero en el río Mapocho",
+   "fuentes": [
+    38,
+    35
+   ],
+   "queda": true,
+   "motivo": "la IA dijo mezcla, pero 92 % de la muestra es la misma noticia"
+  },
+  {
+   "id": "medi-125be268545f",
+   "tema": "medio_ambiente",
+   "nombre": "Muerte de aves y peces en Los Leones",
+   "fuentes": [
+    36,
+    30
+   ],
+   "queda": true,
+   "motivo": "la IA dijo mezcla, pero 85 % de la muestra es la misma noticia"
+  },
+  {
+   "id": "medi-b9c06f02d425",
+   "tema": "medio_ambiente",
+   "nombre": "Pronóstico de lluvias y tormentas para Navidad",
+   "fuentes": [
+    35,
+    17
+   ],
+   "queda": false,
+   "motivo": "mezcla (52 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "otro-85e6d36acec5",
+   "tema": "otros",
+   "nombre": "Sin noticia común identificable",
+   "fuentes": [
+    30,
+    0
+   ],
+   "queda": false,
+   "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "econ-65d0ac5bf7af",
+   "tema": "economia",
+   "nombre": "Bono de hasta $100 mil por hijo",
+   "fuentes": [
+    28,
+    28
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "gobi-1d5da7949f16",
+   "tema": "gobierno_politica",
+   "nombre": "Cámara pide renuncia de ministra Toledo",
+   "fuentes": [
+    24,
+    24
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "ener-a39bc01ff9b8",
+   "tema": "energia_mineria",
+   "nombre": "Subsidio Eléctrico 2027: postulaciones y montos",
+   "fuentes": [
+    23,
+    8
+   ],
+   "queda": false,
+   "motivo": "mezcla (20 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "ener-304d041ccdbb",
+   "tema": "energia_mineria",
+   "nombre": "Derrame de solución industrial en el Mapocho",
+   "fuentes": [
+    22,
+    16
+   ],
+   "queda": false,
+   "motivo": "mezcla (43 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "econ-1b294e8f839d",
+   "tema": "economia",
+   "nombre": "Reforma al mercado de capitales MK4",
+   "fuentes": [
+    20,
+    20
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "tecn-e03335f0a4da",
+   "tema": "tecnologia",
+   "nombre": "Inteligencia artificial en Chile y el mundo",
+   "fuentes": [
+    20,
+    2
+   ],
+   "queda": false,
+   "motivo": "mezcla (12 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "gobi-35d28e7697c2",
+   "tema": "gobierno_politica",
+   "nombre": "Caída en aprobación de Kast",
+   "fuentes": [
+    20,
+    20
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "econ-08b4f6a7fdac",
+   "tema": "economia",
+   "nombre": "Nombramiento de Fontaine en el Banco Central",
+   "fuentes": [
+    19,
+    19
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "trab-c6f2674af01b",
+   "tema": "trabajo_pensiones",
+   "nombre": "Reajuste del sector público aprobado por el Congreso",
+   "fuentes": [
+    19,
+    19
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "prob-c06bb6506de8",
+   "tema": "probidad_justicia",
+   "nombre": "Imputación del CEO de Anglo American",
+   "fuentes": [
+    19,
+    19
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "prob-53844a6f86eb",
+   "tema": "probidad_justicia",
+   "nombre": "Renuncia de Muga a directorio de ENAP",
+   "fuentes": [
+    18,
+    18
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "medi-047ef2efa954",
+   "tema": "medio_ambiente",
+   "nombre": "Equipo contra delitos ambientales por Los Bronces",
+   "fuentes": [
+    33,
+    16
+   ],
+   "queda": false,
+   "motivo": "mezcla (45 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "medi-4b759421e533",
+   "tema": "medio_ambiente",
+   "nombre": "Contaminación del río Mapocho por Los Bronces",
+   "fuentes": [
+    33,
+    20
+   ],
+   "queda": false,
+   "motivo": "mezcla (57 % de la muestra en la noticia principal)"
+  },
+  {
+   "id": "medi-774049844825",
+   "tema": "medio_ambiente",
+   "nombre": "Ola de calor y altas temperaturas en Chile",
+   "fuentes": [
+    32,
+    19
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "medi-b6605d031c29",
+   "tema": "medio_ambiente",
+   "nombre": "Crisis ambiental del río Mapocho por Los Bronces",
+   "fuentes": [
+    31,
+    31
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  },
+  {
+   "id": "ener-ad4fa4a64432",
+   "tema": "energia_mineria",
+   "nombre": "Clausura de mina Los Bronces por Sernageomin",
+   "fuentes": [
+    30,
+    30
+   ],
+   "queda": true,
+   "motivo": "coherente"
+  }
+ ],
+ "uniones": [
+  {
+   "a": "Bono de hasta $100 mil por hijo",
+   "b": "Reajuste del sector público aprobado por el Congreso",
+   "similitud": 0.26,
+   "por": "contenido"
+  },
+  {
+   "a": "Reforma al mercado de capitales MK4",
+   "b": "Reajuste del sector público aprobado por el Congreso",
+   "similitud": 0.17,
+   "por": "la IA las separó"
+  },
+  {
+   "a": "Imputación del CEO de Anglo American",
+   "b": "Renuncia de Muga a directorio de ENAP",
+   "similitud": 0.22,
+   "por": "ia"
+  }
+ ]
+}

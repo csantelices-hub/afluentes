@@ -1,0 +1,662 @@
+{
+ "fecha": "2026-12-23",
+ "dias": 30,
+ "fuentes": [
+  {
+   "fuente": "Chile Sustentable",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-30",
+   "detalle": "web: activa (Google Noticias) · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Modatima",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Basura",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: activa (feed propio) · instagram: activa",
+   "rss_encontrado": "https://fundacionbasura.org/feed/"
+  },
+  {
+   "fuente": "Escazú Ahora",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-18",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ecoceanos",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-21",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Relaves",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-01",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Cultiva",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-16",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "WCS Chile",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: activa (Google Noticias) · instagram: activa · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Escenarios Hídricos 2030",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-15",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Glaciares Chilenos",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Uno Punto Cinco",
+   "nicho": "ambientalismo",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-15",
+   "detalle": "web: activa (Google Noticias) · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "ANJUF (Sindicato de Jugadoras de Fútbol Profesional, ex ANJUFF)",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fernando González (tenis)",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-21",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Séptimo Game",
+   "nicho": "futbol",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Glamorama",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Disney Chile",
+   "nicho": "farandula",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: el sitio no responde (SSLError) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Edo Caroe",
+   "nicho": "humor",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (Google Noticias) · instagram: activa · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Revista Capital",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: el sitio no responde (SSLError) · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Sofofa",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: activa (Google Noticias) · instagram: activa · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Asech Asociación de Emprendedores",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-21",
+   "detalle": "web: activa (Google Noticias) · instagram: activa · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Coordinadora No+AFP",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-30",
+   "detalle": "web: activa (Google Noticias) · instagram: activa · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Generadoras de Chile",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "ACERA Energías Renovables",
+   "nicho": "finanzas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-18",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "ASOF ferias libres",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-21",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación para la Confianza",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Techo Chile",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: activa (feed propio) · instagram: activa",
+   "rss_encontrado": "https://techo.org/chile/feed/"
+  },
+  {
+   "fuente": "Movimiento Solidario Vida Digna",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: activa (feed propio) · instagram: activa · youtube: sin videos recientes",
+   "rss_encontrado": "https://msvidadigna.org/feed/"
+  },
+  {
+   "fuente": "Fundación Crianza Compartida",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: sin publicaciones recientes (feed propio) · instagram: activa · youtube: no se encontró el canal (HTTPError)",
+   "rss_encontrado": "https://fundacioncrianzacompartidachile.cl/feed/"
+  },
+  {
+   "fuente": "El Pincoyazo",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-21",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Red Chilena de Crianza Respetuosa",
+   "nicho": "hogar",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-09",
+   "detalle": "web: el RSS falló (ConnectionError) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Isapres de Chile",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-18",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Colegio de Enfermeras",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Colegio de Psicólogos",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-18",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Colegio de Nutricionistas",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Colegio de Químicos Farmacéuticos",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Todo Mejora",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-21",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación José Ignacio",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-05",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Me Muevo",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-14",
+   "detalle": "web: sin publicaciones recientes (feed propio) · instagram: activa",
+   "rss_encontrado": "https://memuevo.cl/feed/"
+  },
+  {
+   "fuente": "Corporación Miles",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: sin publicaciones recientes (feed propio) · instagram: activa",
+   "rss_encontrado": "https://mileschile.cl/feed/"
+  },
+  {
+   "fuente": "Corfapes (familiares de personas con esquizofrenia)",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: activa (Google Noticias) · instagram: activa · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Colegio de Kinesiólogos",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-18",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Colegio de Cirujanos Dentistas",
+   "nicho": "salud",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-19",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Derecho y Defensa Animal",
+   "nicho": "mascotas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ladera Sur Fauna",
+   "nicho": "mascotas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-18",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "ONG Te Protejo",
+   "nicho": "mascotas",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Los Bunkers",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "FECH",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-21",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Solidaridad UC",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Polimá Westcoast",
+   "nicho": "jovenes",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-17",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Contivisión Maule",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "ANAMURI (mujeres rurales e indígenas)",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "SOCABIO Biobío",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-19",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Ventisqueros",
+   "nicho": "regiones",
+   "estado": "Activa",
+   "ultima_publicacion": "2024-07-25",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Centro de Estudios Interculturales e Indígenas CIIR",
+   "nicho": "pueblos",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-11-26",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio AYNI",
+   "nicho": "pueblos",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-09",
+   "detalle": "web: sin publicaciones recientes (feed propio) · instagram: activa · youtube: sin videos recientes",
+   "rss_encontrado": "https://radioayni.cl/feed/"
+  },
+  {
+   "fuente": "Consejo de Pueblos Atacameños",
+   "nicho": "pueblos",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Pueblo Kawésqar",
+   "nicho": "pueblos",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-14",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fütawillimapu",
+   "nicho": "pueblos",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-18",
+   "detalle": "web: activa (Google Noticias)",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Teresa Paneque",
+   "nicho": "tecnologia",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-17",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Obispado de Temuco",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Obispado de Iquique",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Ejército de Salvación Chile",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-03",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Iglesia Adventista de Chile",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-23",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Iglesia de Jesucristo de los Santos de los Últimos Días Chile",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Radio Armonía (evangélica)",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Templo Bahá'í de Sudamérica",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-16",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Salesianos Chile",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-20",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Diócesis de Los Ángeles",
+   "nicho": "fe",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "UDI",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Renovación Nacional",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Evópoli",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Partido Nacional Libertario",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: sin publicaciones recientes (feed propio) · instagram: activa",
+   "rss_encontrado": "https://partidolibertario.cl/feed/"
+  },
+  {
+   "fuente": "Ideas Republicanas",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Multigremial de La Araucanía",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-18",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Partido de la Gente",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-21",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Diputados Republicanos",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: el RSS falló (HTTPError) · instagram: activa · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Javier Macaya",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-23",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Revista Átomo (FPP)",
+   "nicho": "derecha",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-20",
+   "detalle": "web: activa (Google Noticias) · instagram: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Chile 21",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-21",
+   "detalle": "web: activa (RSS) · instagram: activa · youtube: activa",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Instituto Igualdad",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: sin publicaciones recientes (RSS) · instagram: activa · youtube: sin videos recientes",
+   "rss_encontrado": ""
+  },
+  {
+   "fuente": "Fundación Rumbo Colectivo",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-22",
+   "detalle": "web: sin publicaciones recientes (feed propio) · instagram: activa",
+   "rss_encontrado": "https://rumbocolectivo.cl/feed/"
+  },
+  {
+   "fuente": "Resumen Concepción",
+   "nicho": "izquierda",
+   "estado": "Activa",
+   "ultima_publicacion": "2026-12-23",
+   "detalle": "web: el sitio responde, pero Google Noticias no lo encuentra y no tiene feed · youtube: activa",
+   "rss_encontrado": ""
+  }
+ ]
+}

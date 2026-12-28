@@ -1,0 +1,124 @@
+{
+ "puntos": [
+  "La agenda de la semana está dominada por deporte y espectáculos (24,7 % de lo publicado), seguido de medio ambiente y clima (17,9 %).",
+  "La crisis por derrames en el Mapocho y Los Bronces de Anglo American es la narrativa con más presencia, apareciendo en ocho nichos.",
+  "Anglo American es el actor más mencionado de la semana, con 2.463 menciones, y se nombra en todos los temas de medio ambiente, energía y economía.",
+  "El ambientalismo dedica 71,9 % de lo que publica a medio ambiente y clima, mientras que la izquierda digital y la derecha digital lo hacen en menor proporción (38,9 % y 16,7 %).",
+  "Esta semana no se comparan cifras con la semana anterior porque la recolección cambió, así que los resultados describen solo lo publicado en el período actual."
+ ],
+ "temas": [
+  {
+   "id": "deporte_espectaculos",
+   "tema": "Deporte y espectáculos",
+   "peso": 24.7,
+   "cambio": null,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Municipalidades"
+  },
+  {
+   "id": "medio_ambiente",
+   "tema": "Medio ambiente y clima",
+   "peso": 17.9,
+   "cambio": null,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Anglo American"
+  },
+  {
+   "id": "economia",
+   "tema": "Economía y costo de vida",
+   "peso": 7.5,
+   "cambio": null,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Gobierno / La Moneda"
+  },
+  {
+   "id": "religion",
+   "tema": "Religión y fe",
+   "peso": 4.5,
+   "cambio": null,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Papa León XIV"
+  },
+  {
+   "id": "seguridad",
+   "tema": "Seguridad y delincuencia",
+   "peso": 4.3,
+   "cambio": null,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Carabineros"
+  }
+ ],
+ "analisis": [
+  {
+   "titulo": "Los temas de la semana",
+   "texto": "Deporte y espectáculos concentra 24,7 % de lo publicado, seguido de medio ambiente y clima con 17,9 %, economía y costo de vida con 7,5 % y religión y fe con 4,5 %. Seguridad y delincuencia y gobierno y política quedan cada uno en 4,3 %, energía y minería en 3,8 % y salud en 3,7 %."
+  },
+  {
+   "titulo": "Quién los empuja",
+   "texto": "Anglo American es el actor más nombrado de la semana con 2.463 menciones, seguido por el Gobierno / La Moneda con 884 y José Antonio Kast con 538. Entre los actores que aparecen esta semana sin tener un punto de comparación previo se cuentan la Superintendencia del Medio Ambiente y la Cámara de Diputados, aunque su presencia se mide solo en esta semana."
+  },
+  {
+   "titulo": "Cómo lo cuenta cada lado",
+   "texto": "En medio ambiente, los titulares de derecha hablan de compensaciones y de respuestas con «hechos concretos» por parte de Anglo American, mientras que los de izquierda citan un informe que indica que el incendio de una subestación «se pudo evitar». En economía, la derecha digital comenta sobre la figura de Jorge Quiroz y la izquierda digital discute el efecto de la rebaja tributaria empresarial. Son muestras de titulares y no permiten generalizar."
+  },
+  {
+   "titulo": "El ángulo ambiental",
+   "texto": "El ambientalismo dedica 71,9 % de lo que publica a medio ambiente y clima y 1,6 % a deporte. Sus titulares se centran en el derrame en el Mapocho, con llamados a clausurar Los Bronces, y en la expansión de la cooperación hídrica israelí. La narrativa de derrames del Mapocho aparece en ocho nichos, incluido el ambientalismo, la derecha y la izquierda digital."
+  },
+  {
+   "titulo": "Qué mirar la próxima semana",
+   "texto": "Conviene observar si la crisis del Mapocho sigue apareciendo en los nichos donde esta semana tuvo presencia y si la presencia de Anglo American se mantiene en los temas de energía y economía. También será relevante revisar cómo cubren los medios el proyecto de resolución sobre la ministra de Medio Ambiente, Francisca Toledo, y el debate sobre la Ley de 40 Horas."
+  },
+  {
+   "titulo": "Con cautela",
+   "texto": "Varias fuentes no aportaron datos en la última recolección y algunos medios trajeron mucho menos de lo habitual, por lo que los resultados regionales pueden estar subestimados. Los porcentajes miden agenda y no posturas, y los titulares citados son solo muestras. Las comparaciones con la semana anterior no son confiables esta semana."
+  }
+ ],
+ "por": "ia",
+ "semana": "2026-S52",
+ "fecha": "2026-12-27",
+ "titulares": [
+  {
+   "titulo": "“Debemos responder con hechos concretos”: Anglo American anuncia avances en compensaciones por derrames",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSUFiS051bW5PWFNadHNxLWNWX3lCaXpLMEdVRkFLelpkSzkwVmVwRkNQR01YQnVlNV9ZdTRyc1N2dWpSUUtWZHc4cFhrc1plVi1Sa2FxTjNpcUc2R2xVNmhRVllSTFlaMDV3ZEhiR0FpOGpRVGNHaTQ1VjRIUzZTeWpEenhlNTdiNE9KYk9CMlg4QjludDdGYXNRRFlfNkFqR21KaXl6RDY5S2Y4c0hTd1ppaw?oc=5",
+   "fuente": "Radio Agricultura",
+   "fecha": "2026-12-27",
+   "lado": "derecha",
+   "tema": "Medio ambiente y clima"
+  },
+  {
+   "titulo": "Flamencos, garzas y siete colores: el mundo alado que vive en los humedales de Pichilemu",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUFM0VWg2aFZlM3B0U1BPeU0tdGNMam83ZlpjUjJTQUo4cVNqcEo0VmJaMml6Y19BN2Fxa1FhNW9QOUlJNVdvUkhzX2hFZEdEa193UWVWOGJGZnhaTE1VQm1KVWlPWTBQMS0xSVZCRTJfb1l2MDdIcVJlRXpfV3FydWNuV0phcUNCVUJzcFRicnNhWVdIMFBwdU8wT0pjZXN0ZWFOQlZJSWRNZE1kMGhSTlFLNk9MZnFHWmtOM0RuNjNqWVVzd19fNmtB?oc=5",
+   "fuente": "El Desconcierto",
+   "fecha": "2026-12-27",
+   "lado": "izquierda",
+   "tema": "Medio ambiente y clima"
+  },
+  {
+   "titulo": "¿Hasta cuándo puedes cambiar tus regalos de Navidad? Revisa tus derechos y los plazos que establece la ley",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWVJ0Q2FXMWVCZXJ6NzEtT09nUk9IMk5qUDMwVmk5X3VaeVhyRkFtRENfVVRNa24zeTVsUUYwd1NXUkV0b3FZWWU3RVB1b0ZsTVhDOTZrci1obVc0X2t0bThNSlJmcGJoak9nMUw4aFlxQVRNS2lIXzB5eUtWWGlqdXczNTRlcGJKbVE1cnZmeXlDbkstcGwyRkxIUkJxZUJaVUlJa2RjenIyd0kxMTZwQi1ueHhLNWs?oc=5",
+   "fuente": "Radio Agricultura",
+   "fecha": "2026-12-27",
+   "lado": "derecha",
+   "tema": "Economía y costo de vida"
+  },
+  {
+   "titulo": "Rebaja tributaria empresarial: ¿cuánto estímulo económico puede realmente generar? Por Nicolás Ignacio Bravo Maturana",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUnhFWElSVWotbjQ3YU5WOEJUQ0tDVGl0Ym9DTnJvMTRuamlpQzFVNmlmbjg1NU9NQkZVYVpCcEJpR2czbkdIeFU2bmN6a2tmdUtpTUFNRTBraXA5cDJOYTVtSFNUU2hmWVEyYVBOOWxEVnFFWDVfclhUa0JJRUVsRHplTVdQamxRSTdmRndJMmlUOXU0cHd1czB3MVYzbXgtZWNjcTJLLUx2dVBHOXBfMWxqaEE5dTh0aU5v?oc=5",
+   "fuente": "Le Monde Diplomatique Chile",
+   "fecha": "2026-12-26",
+   "lado": "izquierda",
+   "tema": "Economía y costo de vida"
+  }
+ ],
+ "en_revision": [
+  "inclinacion",
+  "serie",
+  "trascendio"
+ ]
+}

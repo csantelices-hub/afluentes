@@ -1,0 +1,758 @@
+{
+ "corridas": [
+  {
+   "fecha": "2026-12-15",
+   "por_tarea": {
+    "fusion": {
+     "llamadas": 1,
+     "entrada": 3865,
+     "salida": 398
+    },
+    "narrativas": {
+     "llamadas": 12,
+     "entrada": 15131,
+     "salida": 1794
+    },
+    "agenda": {
+     "llamadas": 55,
+     "entrada": 209914,
+     "salida": 53287
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 8898,
+     "salida": 1355
+    }
+   },
+   "entrada": 237808,
+   "salida": 56834,
+   "llamadas": 69
+  },
+  {
+   "fecha": "2026-12-15",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 152,
+     "entrada": 589143,
+     "salida": 146045
+    },
+    "fusion": {
+     "llamadas": 1,
+     "entrada": 3776,
+     "salida": 400
+    },
+    "narrativas": {
+     "llamadas": 20,
+     "entrada": 45292,
+     "salida": 3637
+    }
+   },
+   "entrada": 638211,
+   "salida": 150082,
+   "llamadas": 173
+  },
+  {
+   "fecha": "2026-12-16",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 150,
+     "entrada": 618795,
+     "salida": 139489
+    },
+    "fusion": {
+     "llamadas": 1,
+     "entrada": 3789,
+     "salida": 79
+    },
+    "narrativas": {
+     "llamadas": 20,
+     "entrada": 40173,
+     "salida": 3809
+    }
+   },
+   "entrada": 662757,
+   "salida": 143377,
+   "llamadas": 171
+  },
+  {
+   "fecha": "2026-12-16",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 107,
+     "entrada": 420473,
+     "salida": 99884
+    },
+    "fusion": {
+     "llamadas": 1,
+     "entrada": 3942,
+     "salida": 714
+    },
+    "narrativas": {
+     "llamadas": 20,
+     "entrada": 42242,
+     "salida": 3581
+    }
+   },
+   "entrada": 466657,
+   "salida": 104179,
+   "llamadas": 128
+  },
+  {
+   "fecha": "2026-12-16",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 15,
+     "entrada": 73525,
+     "salida": 13327
+    },
+    "fusion": {
+     "llamadas": 1,
+     "entrada": 3920,
+     "salida": 34
+    },
+    "narrativas": {
+     "llamadas": 20,
+     "entrada": 42669,
+     "salida": 3780
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 9073,
+     "salida": 1559
+    }
+   },
+   "entrada": 129187,
+   "salida": 18700,
+   "llamadas": 37
+  },
+  {
+   "fecha": "2026-12-17",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 150,
+     "entrada": 749425,
+     "salida": 138218
+    },
+    "fusion": {
+     "llamadas": 1,
+     "entrada": 3982,
+     "salida": 82
+    },
+    "narrativas": {
+     "llamadas": 20,
+     "entrada": 44646,
+     "salida": 3315
+    }
+   },
+   "entrada": 798053,
+   "salida": 141615,
+   "llamadas": 171
+  },
+  {
+   "fecha": "2026-12-17",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 150,
+     "entrada": 776251,
+     "salida": 138876
+    },
+    "fusion": {
+     "llamadas": 1,
+     "entrada": 3818,
+     "salida": 418
+    },
+    "narrativas": {
+     "llamadas": 20,
+     "entrada": 44495,
+     "salida": 3464
+    },
+    "lectura": {
+     "llamadas": 2,
+     "entrada": 18392,
+     "salida": 2986
+    }
+   },
+   "entrada": 842956,
+   "salida": 145744,
+   "llamadas": 173
+  },
+  {
+   "fecha": "2026-12-18",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 150,
+     "entrada": 769833,
+     "salida": 137026
+    },
+    "fusion": {
+     "llamadas": 1,
+     "entrada": 3724,
+     "salida": 46
+    },
+    "narrativas": {
+     "llamadas": 20,
+     "entrada": 47477,
+     "salida": 3629
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 9004,
+     "salida": 1249
+    }
+   },
+   "entrada": 830038,
+   "salida": 141950,
+   "llamadas": 172
+  },
+  {
+   "fecha": "2026-12-18",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 150,
+     "entrada": 778848,
+     "salida": 134908
+    },
+    "fusion": {
+     "llamadas": 2,
+     "entrada": 9033,
+     "salida": 131
+    },
+    "narrativas": {
+     "llamadas": 20,
+     "entrada": 48343,
+     "salida": 3623
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 8965,
+     "salida": 1513
+    }
+   },
+   "entrada": 845189,
+   "salida": 140175,
+   "llamadas": 173
+  },
+  {
+   "fecha": "2026-12-18",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 93,
+     "entrada": 472527,
+     "salida": 84041
+    },
+    "fusion": {
+     "llamadas": 2,
+     "entrada": 8713,
+     "salida": 1050
+    },
+    "narrativas": {
+     "llamadas": 20,
+     "entrada": 48491,
+     "salida": 3366
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 8614,
+     "salida": 1305
+    }
+   },
+   "entrada": 538345,
+   "salida": 89762,
+   "llamadas": 116
+  },
+  {
+   "fecha": "2026-12-19",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 38,
+     "entrada": 190931,
+     "salida": 33465
+    },
+    "fusion": {
+     "llamadas": 2,
+     "entrada": 9137,
+     "salida": 314
+    },
+    "narrativas": {
+     "llamadas": 20,
+     "entrada": 48899,
+     "salida": 3173
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 8464,
+     "salida": 1454
+    }
+   },
+   "entrada": 257431,
+   "salida": 38406,
+   "llamadas": 61
+  },
+  {
+   "fecha": "2026-12-20",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 33,
+     "entrada": 163694,
+     "salida": 31218
+    },
+    "fusion": {
+     "llamadas": 2,
+     "entrada": 9066,
+     "salida": 273
+    },
+    "narrativas": {
+     "llamadas": 20,
+     "entrada": 50228,
+     "salida": 2921
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 8903,
+     "salida": 1546
+    }
+   },
+   "entrada": 231891,
+   "salida": 35958,
+   "llamadas": 56
+  },
+  {
+   "fecha": "2026-12-21",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 55,
+     "entrada": 283247,
+     "salida": 50395
+    },
+    "fusion": {
+     "llamadas": 2,
+     "entrada": 9530,
+     "salida": 276
+    },
+    "narrativas": {
+     "llamadas": 20,
+     "entrada": 52268,
+     "salida": 3045
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 8530,
+     "salida": 1382
+    }
+   },
+   "entrada": 353575,
+   "salida": 55098,
+   "llamadas": 78
+  },
+  {
+   "fecha": "2026-12-22",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 25,
+     "entrada": 132969,
+     "salida": 22419
+    },
+    "fusion": {
+     "llamadas": 2,
+     "entrada": 9093,
+     "salida": 203
+    },
+    "narrativas": {
+     "llamadas": 20,
+     "entrada": 53672,
+     "salida": 3497
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 8443,
+     "salida": 1248
+    }
+   },
+   "entrada": 204177,
+   "salida": 27367,
+   "llamadas": 48
+  },
+  {
+   "fecha": "2026-12-22",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 40,
+     "entrada": 212669,
+     "salida": 37282
+    },
+    "fusion": {
+     "llamadas": 2,
+     "entrada": 11645,
+     "salida": 173
+    },
+    "narrativas": {
+     "llamadas": 20,
+     "entrada": 53968,
+     "salida": 3184
+    }
+   },
+   "entrada": 278282,
+   "salida": 40639,
+   "llamadas": 62
+  },
+  {
+   "fecha": "2026-12-22",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 12,
+     "entrada": 67052,
+     "salida": 10528
+    },
+    "fusion": {
+     "llamadas": 2,
+     "entrada": 9481,
+     "salida": 796
+    },
+    "narrativas": {
+     "llamadas": 22,
+     "entrada": 58474,
+     "salida": 3671
+    }
+   },
+   "entrada": 135007,
+   "salida": 14995,
+   "llamadas": 36
+  },
+  {
+   "fecha": "2026-12-22",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 3,
+     "entrada": 12896,
+     "salida": 1908
+    },
+    "fusion": {
+     "llamadas": 1,
+     "entrada": 8548,
+     "salida": 627
+    },
+    "narrativas": {
+     "llamadas": 20,
+     "entrada": 53193,
+     "salida": 3336
+    }
+   },
+   "entrada": 74637,
+   "salida": 5871,
+   "llamadas": 24
+  },
+  {
+   "fecha": "2026-12-22",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 75,
+     "entrada": 411463,
+     "salida": 54470
+    },
+    "fusion": {
+     "llamadas": 1,
+     "entrada": 8750,
+     "salida": 49
+    },
+    "narrativas": {
+     "llamadas": 21,
+     "entrada": 76718,
+     "salida": 5544
+    }
+   },
+   "entrada": 496931,
+   "salida": 60063,
+   "llamadas": 97
+  },
+  {
+   "fecha": "2026-12-22",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 4,
+     "entrada": 18518,
+     "salida": 2734
+    },
+    "fusion": {
+     "llamadas": 1,
+     "entrada": 8624,
+     "salida": 142
+    },
+    "narrativas": {
+     "llamadas": 21,
+     "entrada": 80583,
+     "salida": 5205
+    }
+   },
+   "entrada": 107725,
+   "salida": 8081,
+   "llamadas": 26
+  },
+  {
+   "fecha": "2026-12-22",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 2,
+     "entrada": 7891,
+     "salida": 1265
+    },
+    "narrativas": {
+     "llamadas": 21,
+     "entrada": 82749,
+     "salida": 3993
+    }
+   },
+   "entrada": 90640,
+   "salida": 5258,
+   "llamadas": 23
+  },
+  {
+   "fecha": "2026-12-23",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 22,
+     "entrada": 121173,
+     "salida": 19782
+    },
+    "narrativas": {
+     "llamadas": 22,
+     "entrada": 81693,
+     "salida": 4167
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 9036,
+     "salida": 1401
+    }
+   },
+   "entrada": 211902,
+   "salida": 25350,
+   "llamadas": 45
+  },
+  {
+   "fecha": "2026-12-24",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 127,
+     "entrada": 489032,
+     "salida": 104036,
+     "cache": 222264
+    },
+    "narrativas": {
+     "llamadas": 21,
+     "entrada": 81928,
+     "salida": 4937
+    },
+    "fusion": {
+     "llamadas": 1,
+     "entrada": 663,
+     "salida": 4
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 9823,
+     "salida": 1642
+    }
+   },
+   "entrada": 581446,
+   "salida": 110619,
+   "llamadas": 150
+  },
+  {
+   "fecha": "2026-12-25",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 58,
+     "entrada": 231849,
+     "salida": 48105,
+     "cache": 100548
+    },
+    "narrativas": {
+     "llamadas": 26,
+     "entrada": 100527,
+     "salida": 6128
+    },
+    "fusion": {
+     "llamadas": 1,
+     "entrada": 965,
+     "salida": 5
+    },
+    "lectura": {
+     "llamadas": 2,
+     "entrada": 20071,
+     "salida": 2675
+    }
+   },
+   "entrada": 353412,
+   "salida": 56913,
+   "llamadas": 87
+  },
+  {
+   "fecha": "2026-12-25",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 18,
+     "entrada": 67464,
+     "salida": 14564,
+     "cache": 29988
+    },
+    "narrativas": {
+     "llamadas": 27,
+     "entrada": 105500,
+     "salida": 7205
+    },
+    "fusion": {
+     "llamadas": 2,
+     "entrada": 2236,
+     "salida": 9
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 9547,
+     "salida": 1230
+    }
+   },
+   "entrada": 184747,
+   "salida": 23008,
+   "llamadas": 48
+  },
+  {
+   "fecha": "2026-12-25",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 1,
+     "entrada": 3850,
+     "salida": 703
+    },
+    "narrativas": {
+     "llamadas": 23,
+     "entrada": 89888,
+     "salida": 6572
+    },
+    "fusion": {
+     "llamadas": 2,
+     "entrada": 2516,
+     "salida": 15
+    }
+   },
+   "entrada": 96254,
+   "salida": 7290,
+   "llamadas": 26
+  },
+  {
+   "fecha": "2026-12-26",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 17,
+     "entrada": 69298,
+     "salida": 14802,
+     "cache": 28224
+    },
+    "narrativas": {
+     "llamadas": 26,
+     "entrada": 102644,
+     "salida": 5750
+    },
+    "fusion": {
+     "llamadas": 2,
+     "entrada": 1231,
+     "salida": 10
+    },
+    "lectura": {
+     "llamadas": 2,
+     "entrada": 19551,
+     "salida": 3047
+    }
+   },
+   "entrada": 192724,
+   "salida": 23609,
+   "llamadas": 47
+  },
+  {
+   "fecha": "2026-12-26",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 4,
+     "entrada": 15211,
+     "salida": 2657,
+     "cache": 5292
+    },
+    "narrativas": {
+     "llamadas": 23,
+     "entrada": 88826,
+     "salida": 4894
+    },
+    "fusion": {
+     "llamadas": 2,
+     "entrada": 2146,
+     "salida": 13
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 9632,
+     "salida": 1592
+    }
+   },
+   "entrada": 115815,
+   "salida": 9156,
+   "llamadas": 30
+  },
+  {
+   "fecha": "2026-12-27",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 28,
+     "entrada": 106511,
+     "salida": 25066,
+     "cache": 47628
+    },
+    "narrativas": {
+     "llamadas": 24,
+     "entrada": 91824,
+     "salida": 5687
+    },
+    "fusion": {
+     "llamadas": 2,
+     "entrada": 2812,
+     "salida": 173
+    },
+    "lectura": {
+     "llamadas": 2,
+     "entrada": 19080,
+     "salida": 2848
+    }
+   },
+   "entrada": 220227,
+   "salida": 33774,
+   "llamadas": 56
+  },
+  {
+   "fecha": "2026-12-28",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 33,
+     "entrada": 126702,
+     "salida": 28706,
+     "cache": 56448
+    },
+    "narrativas": {
+     "llamadas": 25,
+     "entrada": 95665,
+     "salida": 5933
+    },
+    "fusion": {
+     "llamadas": 1,
+     "entrada": 1539,
+     "salida": 14
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 9861,
+     "salida": 1416
+    }
+   },
+   "entrada": 233767,
+   "salida": 36069,
+   "llamadas": 60
+  }
+ ]
+}

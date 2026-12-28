@@ -1,0 +1,124 @@
+{
+ "puntos": [
+  "El tema con mayor peso esta semana es «Deporte y espectáculos» (25,4 % de lo publicado), seguido de «Medio ambiente y clima» (16,8 %).",
+  "El conflicto de Anglo American en Los Bronces y el río Mapocho aparece como el actor más mencionado de la semana, con 2.111 menciones.",
+  "El ambientalismo dedica 68,9 % de lo que publica a medio ambiente y clima, frente a 34,2 % en la izquierda digital y 17,3 % en la derecha digital.",
+  "Las narrativas con más nichos son el derrame en el Mapocho (seis nichos) y la renuncia de Cristián Muga en ENAP (cinco nichos).",
+  "Los datos de esta semana no permiten comparar con la anterior, por lo que solo describen la semana actual."
+ ],
+ "temas": [
+  {
+   "id": "deporte_espectaculos",
+   "tema": "Deporte y espectáculos",
+   "peso": 25.4,
+   "cambio": null,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Municipalidades"
+  },
+  {
+   "id": "medio_ambiente",
+   "tema": "Medio ambiente y clima",
+   "peso": 16.8,
+   "cambio": null,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Anglo American"
+  },
+  {
+   "id": "economia",
+   "tema": "Economía y costo de vida",
+   "peso": 7.1,
+   "cambio": null,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Gobierno / La Moneda"
+  },
+  {
+   "id": "religion",
+   "tema": "Religión y fe",
+   "peso": 4.7,
+   "cambio": null,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Papa León XIV"
+  },
+  {
+   "id": "seguridad",
+   "tema": "Seguridad y delincuencia",
+   "peso": 4.5,
+   "cambio": null,
+   "inclinacion": null,
+   "lado": "",
+   "actor": "Carabineros"
+  }
+ ],
+ "analisis": [
+  {
+   "titulo": "Los temas de la semana",
+   "texto": "«Deporte y espectáculos» concentra 25,4 % de todo lo publicado, con titulares de farándula, música y eventos deportivos en los tres nichos. «Medio ambiente y clima» ocupa 16,8 % y es el segundo tema, con el derrame minero en el Mapocho y la crisis hídrica como ejes. «Economía y costo de vida» llega a 7,1 %, con temas como el balance económico del primer año de gobierno y el bono por hijo. Religión, seguridad, gobierno, vivienda y energía y minería aparecen con pesos menores, entre 3,7 % y 4,7 %."
+  },
+  {
+   "titulo": "Quién los empuja",
+   "texto": "Anglo American es el actor más nombrado (2.111 menciones), con mayor presencia en la izquierda digital (251) que en la derecha digital (126) y el ambientalismo (43). El Gobierno / La Moneda aparece con 803 menciones y José Antonio Kast con 453, ambos con más presencia en la izquierda digital. Carabineros, la Cámara de Diputados y Enap aparecen con cifras intermedias, repartidas entre los nichos."
+  },
+  {
+   "titulo": "Cómo lo cuenta cada lado",
+   "texto": "En los titulares de la derecha digital sobre Los Bronces predominan los mensajes del Gobierno sobre el abastecimiento de agua y la reapertura de bocatomas de riego. En la izquierda digital los titulares ponen el acento en los costos sociales y en la responsabilidad de Anglo American, con llamados a querella y compensaciones. Estas son muestras pequeñas y solo permiten describir el énfasis de los titulares revisados."
+  },
+  {
+   "titulo": "El ángulo ambiental",
+   "texto": "El ambientalismo dedica 68,9 % de lo que publica a medio ambiente y clima, y en sus titulares aparecen recursos de protección contra la reapertura de bocatomas del Mapocho, peticiones para cerrar Los Bronces y el costo económico de no adaptarse al cambio climático. La izquierda digital también trata el tema (34,2 %), con foco en Anglo American y el Gobierno. La derecha digital lo trata en 17,3 % de su publicación, con mensajes del Gobierno sobre el suministro de agua y el balance de la emergencia."
+  },
+  {
+   "titulo": "Qué mirar la próxima semana",
+   "texto": "Conviene observar si el conflicto de Los Bronces y el Mapocho mantiene su presencia en los cinco o seis nichos donde aparece esta semana, y si las narrativas sobre la renuncia en Enap y el bono por hijo siguen circulando. También será útil revisar si la cobertura de la izquierda digital sobre Anglo American se mantiene como el actor más nombrado."
+  },
+  {
+   "titulo": "Con cautela",
+   "texto": "Los datos de esta semana no permiten comparar con la anterior, por lo que no hay tendencias. Hay 35 de 576 fuentes que no trajeron datos o cuya lectura falló, entre ellas medios regionales, por lo que los resultados por región pueden estar subestimados. Además, 27 fuentes trajeron mucho menos que su promedio y un medio (Diario Concepción) llegó a 0 % de su feed, por lo que parte de la cobertura podría no estar registrada."
+  }
+ ],
+ "por": "ia",
+ "semana": "2026-S53",
+ "fecha": "2026-12-28",
+ "titulares": [
+  {
+   "titulo": "Presidente Kast entrega nuevo balance por crisis en Los Bronces: “Nos permiten seguir garantizando plenamente el consumo de agua potable”",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNHFtZG1KN0h5amdHRmF4dklXTXRxczF1UzB0OG4ya19TTkRWejMyQTI1bVZGSDBoM3c2M3ZBcG1tR19CN2FtdjZ1RnA2OExVWjYzNXdnZmlHdk1BMFBwMF9LNHJOQnRkLTFKM0lTOFFfVTRNdkFfNS1WN1B0OWs1UlRFYkZrV2lFckJpaXdJLXV4YUJaX1h4NnlvdS1BRnY4ajF3a2lXdG1YUjc0cWc?oc=5",
+   "fuente": "Radio Agricultura",
+   "fecha": "2026-12-28",
+   "lado": "derecha",
+   "tema": "Medio ambiente y clima"
+  },
+  {
+   "titulo": "Anglo American y el Mapocho: utilidades aguas arriba, costos sociales aguas abajo",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQy1LaFk4Y2RVR3VnZVNSalJPeC1PWjd1QjByTGhaQlVQS1BFMkxWbUthWXJuVEQ3MDlxY28zRnVfRkFWOXhsUnZaT1pEOFp5UGVlNFRGdndCcFdNWmluNGhHNUY0RTVIQk14STExRkFyeGpTQUVBZTdJSHZZc0E3MGVXb011RXFrLUZ6U2hGeFlxcExPbkQ2X1V2UlhLdWtjQ2RlV3FMY2d4aE1TcXZaYjJ1VGZyaVltOXE0bmd4cw?oc=5",
+   "fuente": "El Desconcierto",
+   "fecha": "2026-12-28",
+   "lado": "izquierda",
+   "tema": "Medio ambiente y clima"
+  },
+  {
+   "titulo": "Refuerzan fiscalizaciones por comercio ambulante ilegal en playas de Valparaíso y Viña del Mar",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbmZZT3JiNW44cVN2WVZLTE1iNFNaalhaUzNoQ2NEa0tJMG9zV1NtemlZODRFZDdWelJXZVFCbkxQYlVqVVR6aWs1N2tfZWQ2UVc3d0U2MWFib0NwS1lkUzFhUGlnTTdKZ0dDQlF3czdUY3NCTS14ZlNyUlN6dEJOQjVoOVJMdzFRN3piQ2Q1QjhnMWlFeGE4U1VJTVk1ckpfOUJfNy01R0llYnFMY3BlbWhxUkotaU5q?oc=5",
+   "fuente": "Radio Agricultura",
+   "fecha": "2026-12-28",
+   "lado": "derecha",
+   "tema": "Economía y costo de vida"
+  },
+  {
+   "titulo": "El primer año de José Antonio Kast en La Moneda cierra con un balance económico complejo. El Banco Central proyecta que Chile terminará 2026 en recesión, y tres temas marcaron la pauta del gobierno: el bencinazo, la caíd",
+   "enlace": "https://www.instagram.com/p/Dhc02l5D_qa/",
+   "fuente": "El Desconcierto",
+   "fecha": "2026-12-27",
+   "lado": "izquierda",
+   "tema": "Economía y costo de vida"
+  }
+ ],
+ "en_revision": [
+  "inclinacion",
+  "serie",
+  "trascendio"
+ ]
+}
