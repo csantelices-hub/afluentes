@@ -397,13 +397,21 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
                   "separadas entre sí y del derrame. Tampoco se unen dos leyes, bonos o nombramientos distintos aunque se "
                   "aprueben el mismo día, ni dos decisiones distintas del mismo ministro.\n"
                   "Si ninguno va junto, responde []."
-                  + _casos_union() + "\n\nPares:\n" + lista)
-        try:
-            texto = preguntar_claude("fusion", prompt, 300, cliente)
-            si = {k for k in extraer_json(texto, "[") or [] if isinstance(k, int) and 0 <= k < len(dudosos)}
-        except Exception as exc:
-            log.warning("Claude no pudo revisar narrativas dudosas: %s", exc)
-            si = set()
+                  + _casos_union() + "\n\nPares:\n" + lista +
+                  "\n\nResponde solo con la lista JSON de los números de los pares que van juntos (por ejemplo [0, 3], "
+                  "o [] si ninguno), sin texto antes ni después.")
+        # Con el prompt largo, a veces la IA explicaba en vez de responder la lista y se perdían todas las uniones
+        # (diagnóstico del 28-dic: «la respuesta no trae JSON»): se reintenta una vez y, si igual falla, no se toma
+        # como que la IA separó todo.
+        si = None
+        for intento in range(2):
+            try:
+                texto = preguntar_claude("fusion", prompt, 400, cliente)
+                si = {k for k in extraer_json(texto, "[") or [] if isinstance(k, int) and 0 <= k < len(dudosos)}
+                break
+            except Exception as exc:
+                log.warning("Claude no pudo revisar narrativas dudosas (intento %s): %s", intento + 1, exc)
+    if cliente and si is not None:
         for k in range(len(dudosos)):
             if k not in si:
                 separados.append(dudosos[k])
@@ -422,7 +430,7 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
                          narrativas[j].get("nombre"))
                 anotar(i, j, "ia")
     else:
-        # Sin IA (falta la clave): se mantiene lo de antes, el mismo término de búsqueda las une.
+        # Sin IA (falta la clave o no respondió): se mantiene lo de antes, el mismo término de búsqueda las une.
         for i, j in dudosos:
             if (i, j) in misma_busqueda and unir(i, j):
                 anotar(i, j, "misma búsqueda (sin IA)")
@@ -457,9 +465,10 @@ def asignar_casos(narrativas: list[dict], cliente=None) -> dict:
               "con al menos otra de la lista; las demás no van. Nombre del caso: de 2 a 5 palabras, neutro, el mismo "
               "para todas las del caso (por ejemplo, «Crisis del Mapocho»)."
               + ("\nCasos de los días anteriores: usa el mismo nombre si es el mismo caso: " +
-                 ", ".join(f"«{c}»" for c in previos) if previos else "") + "\n\n" + lista)
+                 ", ".join(f"«{c}»" for c in previos) if previos else "") + "\n\n" + lista +
+              "\n\nResponde solo con el objeto JSON (o {} si ninguna comparte caso), sin texto antes ni después.")
     try:
-        datos = extraer_json(preguntar_claude("casos", prompt, 300, cliente)) or {}
+        datos = extraer_json(preguntar_claude("casos", prompt, 500, cliente)) or {}
     except Exception as exc:
         log.warning("Claude no pudo agrupar las narrativas en casos: %s", exc)
         return {}

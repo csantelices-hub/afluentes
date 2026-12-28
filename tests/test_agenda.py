@@ -301,3 +301,20 @@ def test_unir_del_equipo_no_fuerza_nombres_a_medias(monkeypatch):
     pedidos = []
     monkeypatch.setattr(marcos, "preguntar_claude", lambda t, prompt, *x: pedidos.append(prompt) or "[]")
     assert len(marcos.unir_repetidas(ns)) == 2 and len(pedidos) == 1  # no se unen a la fuerza: decide la IA
+
+
+def test_si_la_ia_no_responde_la_lista_no_separa_todo(monkeypatch):
+    import numpy as np
+    from afluentes import marcos
+    ns = [{"nombre": "Derrames de Los Bronces en el Mapocho", "busqueda": "Mapocho"},
+          {"nombre": "Derrame minero de Los Bronces en el Mapocho", "busqueda": "Mapocho"}]
+    monkeypatch.setattr(marcos, "similitud_contenido", lambda x: np.array([[1, 0.05], [0.05, 1]]))
+    monkeypatch.setattr(marcos, "_juntar", lambda g: {"nombre": " + ".join(x["nombre"] for x in g)})
+    monkeypatch.setattr(marcos, "_muestra", lambda x: [])
+    monkeypatch.setattr(marcos, "_cliente", lambda: object())
+    monkeypatch.setattr(marcos, "correcciones", _equipo())
+    pedidos = []
+    monkeypatch.setattr(marcos, "preguntar_claude", lambda t, prompt, *x: pedidos.append(prompt) or "Analicemos cada par…")
+    reg = []
+    assert len(marcos.unir_repetidas(ns, reg)) == 1 and len(pedidos) == 2  # reintenta y vuelve a la regla anterior
+    assert reg[-1]["por"] == "misma búsqueda (sin IA)"
