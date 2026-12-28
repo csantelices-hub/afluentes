@@ -44,6 +44,13 @@ criterios_tema:
   - "La operación de una faena minera (clausura, permisos, paralización, gremio minero) va en energia_mineria, aunque
     sea por un daño ambiental; el daño ambiental mismo va en medio_ambiente (Cata, 28 dic)."
 
+# Criterios para agrupar narrativas en casos (se dan a la IA que asigna el caso de cada narrativa).
+criterios_caso:
+  - "Una encuesta de aprobación (o su caída) va en un caso solo si sus titulares atribuyen el cambio principalmente a
+    ese caso (Criteria, dic-2026: 70 % responsabiliza al Gobierno por la crisis del Mapocho). Si los titulares ponen
+    otros factores como principales (desempleo, cambio de gabinete, otra polémica), no va en el caso (Cata, 28 dic: por
+    ahora la caída de Kast va en el caso Mapocho, atentos a los factores)."
+
 ejemplos:
   - {fecha: 2026-12-22, narrativa: "Rechazo al IFE para cesantes en el Senado", decision: "tema:economia",
      motivo: "las ayudas del Estado en plata van en economía, como el bono por hijo"}

@@ -631,6 +631,7 @@ def asignar_casos(narrativas: list[dict], cliente=None) -> dict:
     ruta = DATOS / "estado" / "casos.json"
     previos = leer_json(ruta, {})
     lista = "\n".join(f"{k}: «{x.get('nombre', '')}» — {x.get('resumen', '')[:220]}" for k, x in enumerate(narrativas))
+    criterios_caso = correcciones().get("criterios_caso") or []
     prompt = ("Estas son las narrativas de la semana en medios y redes chilenas (número: nombre — resumen). Algunas "
               "pueden ser hechos distintos de un mismo caso más amplio: por ejemplo, el derrame de un río, la clausura de "
               "la mina responsable, la imputación de su gerente y la renuncia de un funcionario ligado a la empresa son "
@@ -641,6 +642,7 @@ def asignar_casos(narrativas: list[dict], cliente=None) -> dict:
               "Responde solo con un objeto JSON {\"número\": \"nombre del caso\"} con las narrativas que comparten caso "
               "con al menos otra de la lista; las demás no van. Nombre del caso: de 2 a 5 palabras, neutro, el mismo "
               "para todas las del caso (por ejemplo, «Crisis del Mapocho»)."
+              + ("\nCriterios del equipo:\n" + "\n".join(f"- {x}" for x in criterios_caso) if criterios_caso else "")
               + ("\nCasos de los días anteriores: usa el mismo nombre si es el mismo caso: " +
                  ", ".join(f"«{c}»" for c in previos) if previos else "") + "\n\n" + lista +
               "\n\nResponde solo con el objeto JSON (o {} si ninguna comparte caso), sin texto antes ni después.")

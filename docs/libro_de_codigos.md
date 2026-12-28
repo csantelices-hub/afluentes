@@ -138,7 +138,11 @@ calza casi igual. Todo queda anotado en `estado/narrativas_ia.json` con quién d
 ## 7. Casos [afluentes/marcos.py: asignar_casos]
 
 Un caso agrupa narrativas que vienen del mismo origen, incluidas las de otros temas (las verduras contaminadas, las
-protestas, el impacto económico, los famosos que lo comentan). No basta compartir área, gobierno o protagonista. En el
+protestas, el impacto económico, los famosos que lo comentan). No basta compartir área, gobierno o protagonista. Una
+encuesta de aprobación va en un caso solo si sus titulares atribuyen el cambio principalmente a ese caso; si ponen
+otros factores como principales (desempleo, cambio de gabinete), no va [config/correcciones_ia.yaml: criterios_caso].
+Por ahora la caída de la aprobación de Kast va en el caso Mapocho (Cata, 28-dic), y la revisión de los lunes vigila
+qué factores citan las encuestas. En el
 tablero, las narrativas de un caso van seguidas dentro de su bloque, bajo «Caso: …».
 
 ## 8. Medidas del tablero
@@ -190,7 +194,7 @@ hecho antes de la IA.
 |---|---|---|
 | 1.0 | 28-dic-2026 | Primera versión: reúne los criterios de config/agenda.yaml, config/correcciones_ia.yaml, el filtro de ruido y las decisiones de Cata del 10, 16, 22 y 28 de diciembre |
 | 1.1 | 28-dic-2026 | Tema nuevo estilo_vida; criterio de la inclinación; «trascendió» separado en cruce de nichos (en uso) y búsquedas (contexto); serie oculta hasta fines de enero; umbral 90 % / 80 %; métodos de medición |
-| 1.2 | 28-dic-2026 | Revisión de 10 narrativas de Cata: una narrativa incluye reacciones, seguimientos, análisis y prevención; leyes económicas similares van juntas (reemplaza separar bono y reajuste); un relato que menciona decisiones de pasada no es decisión; cupos propios para medio ambiente y energía (12) y otros temas (8); complemento con grupos chicos |
+| 1.2 | 28-dic-2026 | Revisión de 10 narrativas de Cata: una narrativa incluye reacciones, seguimientos, análisis y prevención; leyes económicas similares van juntas (reemplaza separar bono y reajuste); un relato que menciona decisiones de pasada no es decisión; cupos propios para medio ambiente y energía (12) y otros temas (8); complemento con grupos chicos; criterio de encuestas en un caso |
 
 **Escalamiento**: lo que no calza en estas reglas va a la revisión semanal de los lunes como decisión dudosa; lo que
 Cata decide se anota en config/correcciones_ia.yaml y, si cambia una regla, en este libro con una versión nueva.

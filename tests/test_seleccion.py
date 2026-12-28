@@ -131,3 +131,12 @@ def test_candidatas_por_bloque():
     pool = [n("economia", 50)] * 5 + [n("medio_ambiente", 4)] * 5
     c = seleccion._candidatas(pool, {"arriba": 4, "otros": 2}, cfg, {"medio_ambiente"})
     assert sum(x["tema"] == "medio_ambiente" for x in c) == 4 and sum(x["tema"] == "economia" for x in c) == 2
+
+
+def test_casos_reciben_los_criterios_del_equipo(monkeypatch, tmp_path):
+    monkeypatch.setattr(marcos, "DATOS", tmp_path)
+    monkeypatch.setattr(marcos, "correcciones", lambda: {"criterios_caso": ["La caída de aprobación va en el caso."]})
+    pedidos = []
+    monkeypatch.setattr(marcos, "preguntar_claude", lambda t, prompt, *a: pedidos.append(prompt) or "{}")
+    marcos.asignar_casos([{"nombre": "Crisis del Mapocho"}, {"nombre": "Caída de la aprobación de Kast"}], object())
+    assert pedidos and "La caída de aprobación va en el caso." in pedidos[0]

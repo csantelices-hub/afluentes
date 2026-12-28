@@ -69,6 +69,8 @@ def correcciones() -> dict:
     return {"criterios": [str(x) for x in c.get("criterios") or []], "ejemplos": list(c.get("ejemplos") or []),
             # Criterios para el tema de agenda de cada titular (agenda.py), aparte de los de narrativas.
             "criterios_tema": [str(x) for x in c.get("criterios_tema") or []],
+            # Criterios para agrupar narrativas en casos (marcos.asignar_casos).
+            "criterios_caso": [str(x) for x in c.get("criterios_caso") or []],
             # Pares de narrativas que el equipo decidió separar o juntar (marcos.unir_repetidas los respeta siempre).
             "no_unir": [p for p in c.get("no_unir") or [] if p.get("a") and p.get("b")],
             "unir": [p for p in c.get("unir") or [] if p.get("a") and p.get("b")]}
