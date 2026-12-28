@@ -75,7 +75,8 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
         log.info("Sin comparación con la semana anterior: %s", motivo_comp)
     narr = metricas.calcular_narrativas(top, trends, cfg, min_narr, panel=comp["claves"] if comparable else None)
     for r in narr:
-        r["tema"] = agenda.tema_de(r["_arts"])
+        # El tema que fijó el equipo para esa narrativa manda sobre el de la mayoría de sus titulares.
+        r["tema"] = marcos.tema_del_equipo(r.get("nombre") or "") or agenda.tema_de(r["_arts"])
         r["actores"] = actores.resumen(r["_arts"], 5)["total"]
     metricas.ordenar(narr, cfg)  # con el tema ya puesto: medio ambiente y energía arriba, luego por publicaciones
     total_fuentes = sum(1 for _ in recolectar_medios.todas_las_fuentes())

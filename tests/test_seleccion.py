@@ -140,3 +140,21 @@ def test_casos_reciben_los_criterios_del_equipo(monkeypatch, tmp_path):
     monkeypatch.setattr(marcos, "preguntar_claude", lambda t, prompt, *a: pedidos.append(prompt) or "{}")
     marcos.asignar_casos([{"nombre": "Crisis del Mapocho"}, {"nombre": "Caída de la aprobación de Kast"}], object())
     assert pedidos and "La caída de aprobación va en el caso." in pedidos[0]
+
+
+def test_tema_del_equipo_manda_sobre_la_narrativa(monkeypatch):
+    monkeypatch.setattr(marcos, "correcciones", lambda: {"ejemplos": [
+        {"narrativa": "Renuncia de Cristián Muga en ENAP", "decision": "tema:probidad_justicia"}]})
+    assert marcos.tema_del_equipo("Renuncia de Muga a directorio de ENAP") == "probidad_justicia"
+    assert marcos.tema_del_equipo("Imputación del CEO de Anglo American") is None
+
+
+def test_uniones_reciben_reglas_y_fuentes(monkeypatch):
+    a = lambda f: {"fuente": f, "titulo": f, "enlace": f}
+    ns = [{"nombre": "Avisos de altas temperaturas", "articulos": [a("x"), a("y")]},
+          {"nombre": "Incendio de pastizales en Rancagua", "articulos": [a("z")]}]
+    pedidos = _base(monkeypatch, [[1, .2], [.2, 1]], [json.dumps({"0": "distinto"})])
+    monkeypatch.setattr(marcos, "correcciones", lambda: {"criterios": [], "ejemplos": [], "no_unir": [], "unir": [],
+                                                         "criterios_union": ["Calor e incendios son distintos."]})
+    marcos.unir_repetidas(ns, [])
+    assert "Calor e incendios son distintos." in pedidos[0][1] and "(2 fuentes)" in pedidos[0][1]

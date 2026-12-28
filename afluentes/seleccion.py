@@ -116,6 +116,11 @@ def elegir(todas: list[dict], previos: list[dict], cfg: dict) -> dict:
             log.info("Faltaban %s narrativas: se revisaron %s candidatas más; quedan %s", falta, len(extra_cand), len(top))
 
     top = completar(top, [n for n in todas if id(n) not in revisadas], cfg, uniones)
+    # El tema que fijó el equipo manda sobre el de la mayoría de los titulares (y decide el bloque).
+    for n in top:
+        t = marcos.tema_del_equipo(n.get("nombre") or "")
+        if t:
+            n["tema"] = t
     # La comparación con la semana anterior se hace con los grupos ya limpios (antes se hacía con los grupos crudos).
     narrativas.semana_anterior(top, previos)
     top.sort(key=_fuentes, reverse=True)

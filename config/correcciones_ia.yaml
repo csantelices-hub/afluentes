@@ -23,7 +23,8 @@ criterios:
   - "Dos narrativas se unen si son el mismo hecho, sus efectos directos (el derrame del Mapocho junta la muerte de aves
     y peces, la crisis hídrica y los agricultores afectados) o lo que rodea al hecho (ver el criterio siguiente). Las
     decisiones de autoridades sobre un caso (clausuras, imputaciones, querellas, renuncias, pedidos de renuncia) son
-    narrativas aparte, distintas entre sí, y se agrupan bajo el caso (Cata, 28 dic)."
+    narrativas aparte, distintas entre sí, y se agrupan bajo el caso. Excepción: las medidas de distintas autoridades
+    que detienen la misma faena (paralización y clausura de Los Bronces) son una sola (Cata, 28 dic)."
   - "Una narrativa es el hecho con todo lo que lo rodea: las reacciones y declaraciones de políticos, gremios y
     autoridades que opinan o piden algo; los seguimientos y actualizaciones de los días siguientes; los análisis del
     mismo ámbito (en una encuesta de aprobación, las notas sobre la caída y sus causas); y las notas de prevención o de
@@ -50,6 +51,19 @@ criterios_caso:
     ese caso (Criteria, dic-2026: 70 % responsabiliza al Gobierno por la crisis del Mapocho). Si los titulares ponen
     otros factores como principales (desempleo, cambio de gabinete, otra polémica), no va en el caso (Cata, 28 dic: por
     ahora la caída de Kast va en el caso Mapocho, atentos a los factores)."
+  - "El debate sobre las responsabilidades de la empresa y los estándares de la minería que abre un caso (exministros,
+    gremios, columnas) es una narrativa propia dentro de ese caso (Cata, 28 dic: el debate sobre Anglo American y la
+    minería va en el caso Mapocho)."
+  - "Los deshielos de esta temporada van en el caso Mapocho: el riesgo de rebalse en Los Bronces y el embalse Puclaro
+    (Cata, 28 dic)."
+
+# Reglas para unir narrativas (se dan a la IA que decide qué narrativas van juntas).
+criterios_union:
+  - "Calor e incendios forestales son narrativas distintas. Se unen solo cuando hay alto nivel de conversación sobre
+    los dos (20 fuentes o más cada uno) y sus titulares los relacionan (incendios atribuidos a la ola de calor). Un
+    incendio suelto no se suma al calor (Cata, 28 dic)."
+  - "Las medidas de distintas autoridades que detienen la misma faena (la paralización de la SMA o del Tribunal
+    Ambiental y la clausura de Sernageomin en Los Bronces) son una sola narrativa (Cata, 28 dic)."
 
 ejemplos:
   - {fecha: 2026-12-22, narrativa: "Rechazo al IFE para cesantes en el Senado", decision: "tema:economia",
@@ -91,6 +105,8 @@ ejemplos:
      motivo: "pertenece a la crisis del Mapocho, pero es un tema distinto de la renuncia de Muga en ENAP: no se unen"}
   - {fecha: 2026-12-28, narrativa: "Renuncia de Cristián Muga en ENAP", decision: queda,
      motivo: "pertenece a la crisis del Mapocho, pero es un tema distinto de la imputación del CEO de Anglo American: no se unen"}
+  - {fecha: 2026-12-28, narrativa: "Renuncia de Cristián Muga en ENAP", decision: "tema:probidad_justicia",
+     motivo: "es probidad porque renunció por conflicto de interés (defendía al CEO de Anglo American)"}
   - {fecha: 2026-12-28, narrativa: "Cámara pide renuncia de ministra Toledo", decision: "tema:gobierno_politica",
      motivo: "gobierno"}
   - {fecha: 2026-12-28, narrativa: "Reajuste del sector público aprobado por el Congreso",
@@ -109,6 +125,9 @@ no_unir:
      motivo: "pertenecen a la crisis del Mapocho, pero entre ellas son temas distintos"}
 
 unir:
+  - {fecha: 2026-12-28, a: "Paralización de Los Bronces por contaminación del Mapocho",
+     b: "Clausura temporal de Los Bronces por Sernageomin", motivo: "juntas, son parte de la crisis del Mapocho",
+     renombrar: true}
   - {fecha: 2026-12-28, a: "Derrame minero en el río Mapocho", b: "Muerte de aves y peces en Los Leones",
      motivo: "efecto directo del derrame"}
   - {fecha: 2026-12-28, a: "Derrame minero en el río Mapocho", b: "Crisis hídrica del río Mapocho",

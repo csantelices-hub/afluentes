@@ -360,6 +360,24 @@ def pares_del_equipo(narrativas: list[dict], clave: str, estricto: bool = False)
 JUNTAS = {"mismo_hecho", "efecto", "relato", "reaccion", "seguimiento", "analisis", "prevencion", "ley_similar"}
 
 
+def _criterios_union() -> str:
+    """Reglas del equipo para unir narrativas (correcciones_ia.yaml: criterios_union), para el prompt de uniones."""
+    reglas = correcciones().get("criterios_union") or []
+    return "\n\nReglas del equipo:\n" + "\n".join(f"- {x}" for x in reglas) if reglas else ""
+
+
+def tema_del_equipo(nombre: str) -> str | None:
+    """Tema que el equipo fijó para una narrativa (ejemplos con decision tema:<id>), si el nombre calza casi igual.
+    El tema de una narrativa sale de la mayoría de sus titulares; esto lo corrige cuando el equipo decidió otro (Cata,
+    28-dic-2026: la renuncia de Muga va en probidad porque renunció por conflicto de interés, aunque sus titulares
+    hablen de ENAP)."""
+    for e in correcciones()["ejemplos"]:
+        d = str(e.get("decision", ""))
+        if d.startswith("tema:") and nombre and coincide(nombre, str(e.get("narrativa", "")), estricto=True):
+            return d[5:].strip()
+    return None
+
+
 def _casos_union() -> str:
     """Los pares que el equipo ya decidió, para el prompt de la IA que une narrativas."""
     c = correcciones()
@@ -480,9 +498,10 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
         def linea(i):
             x = narrativas[i]
             tits = " / ".join(a["titulo"][:110] for a in _muestra(x)[:4]) if x.get("articulos") else ""
+            fuentes = f" ({len({a['fuente'] for a in x['articulos']})} fuentes)" if x.get("articulos") else ""
             if not x.get("nombre"):  # grupo chico sin revisar (al completar): solo sus titulares
-                return f"(grupo sin nombre) [titulares: {tits}]"
-            return f"«{x.get('nombre', '')}» — {x.get('resumen', '')}" + (f" [titulares: {tits}]" if tits else "")
+                return f"(grupo sin nombre){fuentes} [titulares: {tits}]"
+            return f"«{x.get('nombre', '')}»{fuentes} — {x.get('resumen', '')}" + (f" [titulares: {tits}]" if tits else "")
         lista = "\n".join(f"{k}: A) {linea(i)}\n   B) {linea(j)}" for k, (i, j) in enumerate(dudosos))
         prompt = ("Cada número es un par de narrativas de la semana en medios y redes chilenas (A y B: nombre — resumen y "
                   "titulares). Una narrativa es un hecho con todo lo que lo rodea. Para cada par, di cuál es la relación "
@@ -491,7 +510,8 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
                   "otro por un detalle («Contaminación del río Mapocho por Anglo American» y «Derrame minero de Los Bronces "
                   "en el Mapocho»; el tranque de relaves de Los Bronces y el derrame; dos partes de la misma renuncia, "
                   "votación o cambio de gabinete; las notas de servicio de un hecho, como cuándo se paga o cómo postular, "
-                  "con ese hecho);\n"
+                  "con ese hecho; las medidas de distintas autoridades que detienen la misma faena, como la paralización "
+                  "de la SMA o del Tribunal Ambiental y la clausura de Sernageomin);\n"
                   "- \"seguimiento\": uno es una actualización del otro (nuevos datos, cifras, balances o noticias de los "
                   "días siguientes sobre el mismo hecho: los «updates» de un ataque o de una emergencia);\n"
                   "- \"efecto\": uno es un efecto directo del otro sobre las personas, la economía o el territorio (la "
@@ -517,7 +537,7 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
                   "un relato general que solo menciona decisiones entre otras cosas no es decision;\n"
                   "- \"distinto\": hechos distintos (dos nombramientos, dos decisiones distintas del mismo ministro, "
                   "leyes de ámbitos distintos, o temas que solo comparten área o protagonista)."
-                  + _casos_union() + "\n\nPares:\n" + lista +
+                  + _criterios_union() + _casos_union() + "\n\nPares:\n" + lista +
                   "\n\nResponde solo con un objeto JSON {\"número del par\": \"relación\"} con todos los pares (por ejemplo "
                   "{\"0\": \"decision\", \"1\": \"mismo_hecho\"}), sin texto antes ni después.")
         # Antes la IA respondía solo la lista de pares a unir, y su juicio cambiaba de una corrida a otra (diagnósticos
@@ -594,13 +614,14 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
 
 
 def _nombrar_union(junta: dict, partes: list[dict], cliente, registro: list) -> None:
-    """Pone un nombre y un resumen a una narrativa que junta leyes distintas (Cata, 28-dic-2026: el reajuste, la MK4
-    y el bono por hijo van juntos). Con el nombre de la más grande, el reajuste quedaba escondido bajo «Bono…».
+    """Pone un nombre y un resumen a una narrativa que junta hechos distintos que van juntos (Cata, 28-dic-2026: el
+    reajuste, la MK4 y el bono por hijo; la paralización y la clausura de Los Bronces). Con el nombre de la más grande, el reajuste quedaba escondido bajo «Bono…».
     Si la IA no responde, queda el nombre de la más grande y se anota en el registro (no pasa en silencio)."""
     lista = "\n".join(f"- «{p.get('nombre', '')}»: {p.get('resumen', '')}" for p in partes)
-    prompt = ("Estas narrativas de la semana en Chile se unieron en una sola porque son leyes o reformas económicas "
-              "similares:\n" + lista + "\n\nEscribe un nombre de 14 palabras o menos que diga qué cambia concretamente "
-              "en cada una (por ejemplo «Reajuste de sueldos públicos, bono por hijo y reforma MK4 despachados»), y un "
+    prompt = ("Estas narrativas de la semana en Chile se unieron en una sola porque son hechos que van juntos (leyes "
+              "o reformas similares, o medidas de distintas autoridades sobre lo mismo):\n" + lista + "\n\nEscribe un "
+              "nombre de 14 palabras o menos que diga qué cambia concretamente en cada una (por ejemplo «Reajuste de "
+              "sueldos públicos, bono por hijo y reforma MK4 despachados» o «Paralización y clausura de Los Bronces»), y un "
               "resumen de una o dos oraciones fiel a los resúmenes, sin agregar datos. Responde solo con JSON "
               "{\"nombre\": \"…\", \"resumen\": \"…\"}.")
     try:
