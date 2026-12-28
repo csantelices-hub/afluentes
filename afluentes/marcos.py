@@ -306,6 +306,10 @@ def pares_del_equipo(narrativas: list[dict], clave: str, estricto: bool = False)
     return salida
 
 
+# Relaciones entre dos narrativas que van juntas (criterio de Cata, 28-dic-2026); "decision" y "distinto" no se unen.
+JUNTAS = {"mismo_hecho", "efecto", "relato"}
+
+
 def _casos_union() -> str:
     """Los pares que el equipo ya decidió, para el prompt de la IA que une narrativas."""
     c = correcciones()
@@ -412,34 +416,42 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
             return f"«{x.get('nombre', '')}» — {x.get('resumen', '')}" + (f" [titulares: {tits}]" if tits else "")
         lista = "\n".join(f"{k}: A) {linea(i)}\n   B) {linea(j)}" for k, (i, j) in enumerate(dudosos))
         prompt = ("Cada número es un par de narrativas de la semana en medios y redes chilenas (A y B: nombre — resumen y "
-                  "dos titulares). Responde solo con JSON: la lista de los números de los pares que van juntos.\n"
-                  "Van juntos si A y B cuentan el mismo hecho, aunque lo nombren distinto, aunque uno lo cuente en general "
-                  "y el otro por un detalle, o si uno es un efecto directo del otro. Por ejemplo, «Contaminación del río "
-                  "Mapocho por Anglo American», «Crisis ambiental por derrames de Los Bronces», «Crisis hídrica del río "
-                  "Mapocho» y «Muerte de aves y peces en Los Leones» son todas el mismo derrame y sus efectos: van juntas. "
-                  "También van juntas dos partes de la misma renuncia, la misma votación o el mismo cambio de gabinete, "
-                  "y las notas de servicio de un hecho (cuándo se paga, cómo postular, qué hacer) con ese hecho. "
-                  "Un relato general de la crisis o del caso (balances, cronologías, «crisis ambiental por…») va junto "
-                  "con el hecho principal que relata (el derrame), aunque mencione de paso alguna decisión.\n"
-                  "Van separados si uno de los dos es una decisión o acción concreta de una autoridad, un tribunal, el "
-                  "Congreso o una institución sobre el caso (una clausura, una imputación, una querella, una renuncia, un "
-                  "pedido de renuncia): esa decisión es su propia narrativa, distinta del hecho que la originó y de las "
-                  "otras decisiones, aunque hable del mismo caso, empresa o lugar. Por ejemplo, «Clausura de Los Bronces "
-                  "por Sernageomin», «Imputación del CEO de Anglo American» y «Renuncia de Cristián Muga en ENAP» van "
-                  "separadas entre sí y del derrame. Tampoco se unen dos leyes, bonos o nombramientos distintos aunque se "
-                  "aprueben el mismo día, ni dos decisiones distintas del mismo ministro.\n"
-                  "Si ninguno va junto, responde []."
+                  "titulares). Para cada par, di cuál es la relación entre A y B, con una de estas palabras:\n"
+                  "- \"mismo_hecho\": cuentan el mismo hecho, aunque lo nombren distinto o uno lo cuente en general y el "
+                  "otro por un detalle («Contaminación del río Mapocho por Anglo American» y «Derrame minero de Los Bronces "
+                  "en el Mapocho»; dos partes de la misma renuncia, votación o cambio de gabinete; las notas de servicio de un "
+                  "hecho, como cuándo se paga o cómo postular, con ese hecho);\n"
+                  "- \"efecto\": uno es un efecto directo del otro sobre las personas o el territorio (la muerte de aves y "
+                  "peces, la crisis hídrica o las verduras contaminadas por un derrame);\n"
+                  "- \"relato\": uno es un relato general de la crisis o del caso (balances, cronologías, «crisis "
+                  "ambiental por…») que cuenta el hecho principal del otro;\n"
+                  "- \"decision\": uno es una decisión o acción concreta de una autoridad, un tribunal, el Congreso o una "
+                  "institución sobre el caso (una clausura, una imputación, una querella, una renuncia, un pedido de renuncia, "
+                  "una medida cautelar), distinta del otro: es su propia narrativa aunque hable del mismo caso, empresa o "
+                  "lugar («Querella contra Anglo American», «Imputación del CEO de Anglo American» y «Renuncia de Cristián "
+                  "Muga en ENAP» son decision entre sí y respecto del derrame);\n"
+                  "- \"distinto\": hechos distintos (dos leyes, bonos o nombramientos distintos aunque se aprueben el "
+                  "mismo día, dos decisiones distintas del mismo ministro, o temas que solo comparten área o protagonista)."
                   + _casos_union() + "\n\nPares:\n" + lista +
-                  "\n\nResponde solo con la lista JSON de los números de los pares que van juntos (por ejemplo [0, 3], "
-                  "o [] si ninguno), sin texto antes ni después.")
-        # Con el prompt largo, a veces la IA explicaba en vez de responder la lista y se perdían todas las uniones
-        # (diagnóstico del 28-dic: «la respuesta no trae JSON»): se reintenta una vez y, si igual falla, no se toma
-        # como que la IA separó todo.
-        si = None
+                  "\n\nResponde solo con un objeto JSON {\"número del par\": \"relación\"} con todos los pares (por ejemplo "
+                  "{\"0\": \"decision\", \"1\": \"mismo_hecho\"}), sin texto antes ni después.")
+        # Antes la IA respondía solo la lista de pares a unir, y su juicio cambiaba de una corrida a otra (diagnósticos
+        # del 28-dic: la querella unida al derrame en una corrida, separada en otra). Ahora clasifica la relación y el
+        # código une según el criterio de Cata: mismo hecho, efecto directo o relato general, sí; decisión o distinto, no.
+        # Con el prompt largo, a veces la IA explicaba en vez de responder y se perdían todas las uniones: se reintenta
+        # una vez y, si igual falla, no se toma como que la IA separó todo.
+        si, relacion = None, {}
         for intento in range(2):
             try:
-                texto = preguntar_claude("fusion", prompt, 400, cliente)
-                si = {k for k in extraer_json(texto, "[") or [] if isinstance(k, int) and 0 <= k < len(dudosos)}
+                texto = preguntar_claude("fusion", prompt, 600, cliente)
+                abre = min((p for p in (texto.find("{"), texto.find("[")) if p >= 0), default=-1)
+                if abre >= 0 and texto[abre] == "[":  # formato antiguo: lista de pares que van juntos
+                    si = {k for k in extraer_json(texto, "[") or [] if isinstance(k, int) and 0 <= k < len(dudosos)}
+                else:
+                    for k, v in (extraer_json(texto) or {}).items():
+                        if str(k).strip().isdigit() and 0 <= int(k) < len(dudosos):
+                            relacion[int(k)] = str(v).strip().lower()
+                    si = {k for k, v in relacion.items() if v in JUNTAS}
                 break
             except Exception as exc:
                 log.warning("Claude no pudo revisar narrativas dudosas (intento %s): %s", intento + 1, exc)
@@ -448,6 +460,8 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
             if k not in si:
                 separados.append(dudosos[k])
                 anotar(*dudosos[k], "la IA las separó")
+                if k in relacion:
+                    registro[-1]["relacion"] = relacion[k]
         # Se aplican primero los pares más parecidos.
         for k in sorted(si, key=lambda k: -S[dudosos[k]]):
             i, j = dudosos[k]
@@ -461,6 +475,8 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
                 log.info("Narrativas unidas por la IA (%.2f): «%s» + «%s»", S[i, j], narrativas[i].get("nombre"),
                          narrativas[j].get("nombre"))
                 anotar(i, j, "ia")
+                if k in relacion:
+                    registro[-1]["relacion"] = relacion[k]
     else:
         # Sin IA (falta la clave o no respondió): se mantiene lo de antes, el mismo término de búsqueda las une. Queda
         # anotado («sin IA») y main lo muestra como aviso en el tablero.

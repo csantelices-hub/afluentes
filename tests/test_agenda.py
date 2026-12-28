@@ -393,3 +393,24 @@ def test_ruido_con_todo_marcado_como_ajeno_se_decide_por_el_ruido(monkeypatch):
     assert r["coherente"] is False and r["_motivo"].startswith("criterio del equipo: saludos")
     _responde(monkeypatch, marcos, coherente=False, fuera=todos, nombre="Titulares distintos", ruido="no")
     assert marcos._con_claude(None, "m", _grupo(30))["_motivo"].startswith("mezcla")  # sin ruido sigue siendo mezcla
+
+
+def test_la_ia_clasifica_la_relacion_y_el_codigo_decide(monkeypatch):
+    import numpy as np
+    from afluentes import marcos
+    ns = [{"nombre": "Derrame minero en el río Mapocho"}, {"nombre": "Muerte de aves en Los Leones"},
+          {"nombre": "Querella contra Anglo American"}]
+    S = np.array([[1, 0.2, 0.2], [0.2, 1, 0.05], [0.2, 0.05, 1]])
+    monkeypatch.setattr(marcos, "similitud_contenido", lambda x: S)
+    monkeypatch.setattr(marcos, "_juntar", lambda g: {"nombre": " + ".join(x["nombre"] for x in g)})
+    monkeypatch.setattr(marcos, "_muestra", lambda x: [])
+    monkeypatch.setattr(marcos, "_cliente", lambda: object())
+    monkeypatch.setattr(marcos, "correcciones", _equipo())
+    # pares: 0 = derrame/aves, 1 = derrame/querella
+    monkeypatch.setattr(marcos, "preguntar_claude", lambda *x: '{"0": "efecto", "1": "decision"}')
+    reg = []
+    salida = sorted(x["nombre"] for x in marcos.unir_repetidas(ns, reg))
+    assert salida == ["Derrame minero en el río Mapocho + Muerte de aves en Los Leones", "Querella contra Anglo American"] or \
+           salida == ["Muerte de aves en Los Leones + Derrame minero en el río Mapocho", "Querella contra Anglo American"]
+    rel = {(u["a"], u["b"]): (u["por"], u.get("relacion")) for u in reg}
+    assert rel[("Derrame minero en el río Mapocho", "Querella contra Anglo American")] == ("la IA las separó", "decision")
