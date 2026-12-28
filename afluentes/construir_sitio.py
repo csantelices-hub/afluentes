@@ -40,6 +40,12 @@ def avisos(estado_fuentes: dict, estado_trends: dict, uso_marcos: dict, n_titula
     if estado_trends and estado_trends.get("frescos", 0) < estado_trends.get("consultados", 0):
         faltan = estado_trends["consultados"] - estado_trends["frescos"]
         salida.append({"tipo": "trends", "texto": f"Google Trends no respondió para {faltan} términos: se muestran sus últimos valores conocidos."})
+    if uso_marcos.get("fallidas"):
+        salida.append({"tipo": "marcos", "texto": f"La IA falló dos veces al revisar {uso_marcos['fallidas']} narrativas "
+                       "candidatas: no se publicaron. Puede faltar alguna noticia de la semana."})
+    if uso_marcos.get("uniones_sin_ia"):
+        salida.append({"tipo": "marcos", "texto": "La IA no respondió al decidir qué narrativas unir: se usó la regla "
+                       "anterior (mismo término de búsqueda). Algunas narrativas pueden estar unidas o separadas de más."})
     if uso_marcos.get("palabras"):
         salida.append({"tipo": "marcos", "texto": f"{uso_marcos['palabras']} narrativas se nombraron y clasificaron por palabras clave, sin IA; pueden ser menos precisas."})
     if estado_ig and estado_ig.get("token_vence"):

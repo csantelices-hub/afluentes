@@ -91,6 +91,7 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     top = top[: cfg["max_narrativas"]]
     # Hechos distintos de un mismo caso quedan separados, agrupados bajo el caso (Cata, 28-dic-2026).
     casos = marcos.asignar_casos(top, marcos._cliente())
+    uso["uniones_sin_ia"] = sum(1 for u in uniones if "sin IA" in u.get("por", ""))
     registro_ia = {"fecha": fecha.isoformat(), "candidatas": len(candidatas), "detalle": uso.pop("detalle", []),
                    "uniones": uniones, "uniones_previas": previas, "casos": casos}
     escribir_json(DATOS / "estado" / "narrativas_ia.json", registro_ia)

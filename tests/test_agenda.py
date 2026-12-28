@@ -332,3 +332,10 @@ def test_minuta_cuenta_bien_los_nichos():
           "analisis": [{"texto": "La renuncia de Muga en ENAP llega a cinco nichos."}]}
     assert lectura.nichos_mal_contados(ok, ia) == []
     assert lectura.nichos_mal_contados({"puntos": ["La renuncia de Muga en ENAP llegó a seis nichos."], "analisis": []}, ia)
+
+
+def test_fallas_de_la_ia_se_avisan_en_el_tablero():
+    from afluentes import construir_sitio
+    av = construir_sitio.avisos({}, {}, {"fallidas": 2, "uniones_sin_ia": 1}, 1000, 500, None)
+    textos = " ".join(a["texto"] for a in av)
+    assert "falló dos veces al revisar 2 narrativas" in textos and "no respondió al decidir qué narrativas unir" in textos

@@ -431,7 +431,10 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
                          narrativas[j].get("nombre"))
                 anotar(i, j, "ia")
     else:
-        # Sin IA (falta la clave o no respondió): se mantiene lo de antes, el mismo término de búsqueda las une.
+        # Sin IA (falta la clave o no respondió): se mantiene lo de antes, el mismo término de búsqueda las une. Queda
+        # anotado («sin IA») y main lo muestra como aviso en el tablero.
+        if dudosos and cliente:
+            registro.append({"a": "", "b": "", "similitud": 0, "por": f"la IA no respondió sobre {len(dudosos)} pares (sin IA)"})
         for i, j in dudosos:
             if (i, j) in misma_busqueda and unir(i, j):
                 anotar(i, j, "misma búsqueda (sin IA)")
@@ -551,6 +554,10 @@ def clasificar(narrativas: list[dict], min_fuentes: int = 3) -> dict:
                 n["descartar"] = True
                 uso["descartadas"] += 1
                 uso["fallidas"] = uso.get("fallidas", 0) + 1
+                # Antes solo quedaba en el log: ahora sale en la revisión semanal y como aviso en el tablero.
+                uso.setdefault("detalle", []).append({"id": n["id"], "tema": n.get("tema"), "nombre": "",
+                                                      "fuentes": [len({a["fuente"] for a in n["articulos"]})] * 2,
+                                                      "queda": False, "motivo": "la IA falló dos veces: no se revisó"})
                 continue
         if res is None and n["id"] in cache:  # sin IA hoy: se usa el nombre que tuvo antes
             n.update(cache[n["id"]])
