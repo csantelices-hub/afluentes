@@ -259,12 +259,57 @@ _CANALES_WEB = ("google", "rss", "gdelt", "sitio")
 # Episodios de programas y guías de transmisión: se repiten con la fecha y no son narrativas
 _DIA = r"(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo|monday|tuesday|wednesday|thursday|friday|saturday|sunday)"
 _MES = r"(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)"
-_PROGRAMA = re.compile(rf"\b{_DIA},?\s+\d{{1,2}}\s+(de\s+)?{_MES}(\s+(de\s+)?\d{{4}})?\.?\s*$|"
-                       rf"[-–|]\s*{_DIA}?\s*\d{{1,2}}\s+de\s+{_MES}(\s+(de\s+)?\d{{4}})?\.?\s*$|"
-                       r"\b\d{2}-\d{2}-\d{4}\b|^(d[oó]nde|c[oó]mo) ver\b|\bhor[oó]scopo\b|resultados? (del )?(kino|loto)\b|"
-                       r"\btramo de \d{1,2}:\d{2}\b|"  # tramos de programas de radio («ADN Hoy (15/12 - Tramo de 08:00…)»)
-                       rf"\ba la hora,?\s+\d{{1,2}}\s+de\s+{_MES}\b|"  # noticieros con fecha («Meganoticias A La Hora 10 de Diciembre del 2026»)
-                       r"\bresultados? en vivo\b|^\W*en vivo\b|\bsigue (aqu[ií] )?en vivo\b", re.I)  # transmisiones
+# Antes una sola regla botaba todo titular que terminara en «lunes 28 de diciembre» o empezara con «cómo ver», y se
+# perdían noticias reales («Anuncian corte de agua… este lunes 28 de diciembre», «Alerta roja por calor extremo… este
+# martes 29 de diciembre», «Cómo ver el eclipse solar»), sin dejar rastro (verificado el 28-dic-2026). Ahora la fecha
+# solo lo hace programa si casi no queda nada más en el titular o si dice que es un programa, episodio o edición.
+_SIEMPRE_PROGRAMA = re.compile(r"\bhor[oó]scopo\b|resultados? (del )?(kino|loto)\b|"
+                               r"\btramo de \d{1,2}:\d{2}\b|"  # tramos de radio («ADN Hoy (15/12 - Tramo de 08:00…)»)
+                               rf"\ba la hora,?\s+\d{{1,2}}\s+de\s+{_MES}\b|"  # «Meganoticias A La Hora 10 de Diciembre»
+                               r"\bresultados? en vivo\b|\bsigue aqu[ií] en vivo\b", re.I)  # enlaces a transmisiones
+# La fecha al final del titular, aunque después venga el nombre del medio («Tu Día | Martes 15 de Diciembre | Canal 13»).
+_TRAS_FECHA = r"(\s*[|•]\s*[^|•\n]{1,40})?\.?\s*$"
+_FECHA_FINAL = re.compile(rf"\b{_DIA},?\s+\d{{1,2}}\s+(de\s+)?{_MES}(\s+(de\s+|del\s+)?\d{{4}})?{_TRAS_FECHA}|"
+                          rf"[-–|]\s*{_DIA}?\s*\d{{1,2}}\s+de\s+{_MES}(\s+(de\s+|del\s+)?\d{{4}})?{_TRAS_FECHA}", re.I)
+_FECHA = re.compile(rf"\b\d{{1,2}}\s+de\s+{_MES}\b", re.I)
+_FECHA_NUMERICA = re.compile(r"\b\d{1,2}[-/]\d{1,2}[-/]\d{4}\b")
+# Listados generados con fecha numérica y en inglés («UBB 1 04-12-2026 Friday 04 de December de 2026 • RESULTADOS…»)
+_LISTADO = re.compile(r"\b\d{1,2}-\d{1,2}-\d{4}\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b", re.I)
+_ES_PROGRAMA = re.compile(r"\b(programa( completo)?|cap[ií]tulo|episodio|edici[oó]n|noticiero|bolet[ií]n|matinal|"
+                          r"podcast|en vivo|noticias (central|prime|tarde|mediod[ií]a|al d[ií]a))\b", re.I)
+_TRANSMISION = re.compile(r"\b(en vivo|online|en directo|tv|televisi[oó]n|canal(es)?|streaming|transmisi[oó]n|gratis|"
+                          r"horario|partido|vs\.?|final|cl[aá]sico|pel[ií]cula|serie|programaci[oó]n|se[nñ]al)\b", re.I)
+_EN_VIVO = re.compile(r"^\W*en vivo\b|\bsigue (aqu[ií] )?en vivo\b", re.I)
+_DEPORTE_VIVO = re.compile(r"\b(vs\.?|partido|gol(es)?|minuto a minuto del partido|marcador|transmisi[oó]n|se[nñ]al)\b", re.I)
+
+
+def _n_palabras(texto: str) -> int:
+    return len([w for w in re.split(r"\s+", texto) if any(c.isalnum() for c in w)])
+
+
+def es_programa(titulo: str) -> bool:
+    """Episodios de programas, noticieros del día y guías de transmisión: se repiten con la fecha y no son noticias.
+    Un titular que trae una noticia y además una fecha («Corte de agua en Maipú este lunes 28 de diciembre») no lo es."""
+    t = titulo.strip()
+    if _SIEMPRE_PROGRAMA.search(t) or _LISTADO.search(t):
+        return True
+    for patron in (_FECHA_FINAL, _FECHA_NUMERICA):
+        m = patron.search(t)
+        if m:
+            resto = re.sub(r"[-–|()\[\]:]+", " ", t[:m.start()] + " " + t[m.end():])
+            if _n_palabras(resto) <= 5 or _ES_PROGRAMA.search(resto):
+                return True
+    if re.search(r"\b(d[oó]nde|c[oó]mo) ver\b", t, re.I) and _TRANSMISION.search(t):
+        return True
+    m = _EN_VIVO.search(t)
+    if m:  # «EN VIVO | Incendio forestal en Viña: minuto a minuto» es noticia; «EN VIVO: Colo Colo vs U» no
+        resto = t[:m.start()] + " " + t[m.end():]
+        if (_n_palabras(resto) <= 5 or _DEPORTE_VIVO.search(resto) or _ES_PROGRAMA.search(resto)
+                or _FECHA.search(resto)):
+            return True
+    return False
+
+
 # Publicidad de apuestas y casinos (unos 950 «titulares» en dos semanas de dic-2026, casi todos de medios deportivos):
 # no son noticias. Una noticia sobre la ley de apuestas en línea no calza con estas frases.
 _PUBLICIDAD = re.compile(r"\bc[oó]digos? (promocional(es)?|de (bono|promoci[oó]n|referido))\b|\bbonos? de bienvenida\b|"
@@ -299,7 +344,7 @@ _SECCIONES_TITULAR = {"video", "videos", "fotos", "galeria", "exclusivo", "urgen
 def es_ruido(a: dict) -> str | None:
     """Motivo si el «titular» no es una noticia (ficha de producto, menú, portada de sección, PDF), o None."""
     titulo = (a.get("titulo") or "").strip()
-    if _PROGRAMA.search(titulo):
+    if es_programa(titulo):
         return "programa"
     if _PUBLICIDAD.search(titulo):
         return "publicidad"

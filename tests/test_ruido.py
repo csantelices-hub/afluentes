@@ -86,3 +86,37 @@ def test_paginas_de_seccion_y_tramos_son_ruido():
               "Senado aprueba en general el proyecto de ley de archivos públicos y transparencia",
               "Gobierno anuncia bono de hasta $100 mil por hijo sin postulación"]:
         assert es_ruido(base | {"titulo": t}) is None, t
+
+
+
+def test_fecha_al_final_no_bota_noticias_reales():
+    from afluentes.comun import es_ruido
+    base = {"fuente": "Medio", "canal": "google", "dominio": "medio.cl"}
+    # Verificado el 28-dic-2026: la regla anterior botaba todos estos como «programa»
+    for t in ["Anuncian corte de agua en Maipú para este lunes 28 de diciembre",
+              "Alerta roja por calor extremo en Santiago: máximas de 37° este martes 29 de diciembre",
+              "Aguas Andinas informa cortes de agua por hasta seis horas en esta comuna de Santiago HOY sábado 5 de diciembre",
+              "Kast se reúne con alcaldes afectados por el Mapocho - lunes 28 de diciembre de 2026",
+              "Senado vota reforma de pensiones el 06-01-2027",
+              "Cómo ver el eclipse solar desde Chile y qué precauciones tomar",
+              "EN VIVO | Incendio forestal en Viña del Mar: evacuan sectores altos",
+              "EN VIVO | Presidente Kast realiza su tercer cambio de gabinete tras salida de Iván Poduje"]:
+        assert es_ruido(base | {"titulo": t}) is None, t
+    for t in ["Meganoticias Prime - Lunes 28 de diciembre", "T13 Central | Domingo 27 de diciembre de 2026",
+              "Mucho Gusto - Programa completo lunes 28 de diciembre", "Ahora Noticias Central 27-12-2026",
+              "¿Dónde ver Colo Colo vs U de Chile? Horario y canal", "EN VIVO: Colo Colo vs Universidad Católica",
+              "🔴  EN VIVO:  Tu Día  |  Martes 15 de Diciembre  |  Canal 13",
+              "EN VIVO | +NOTICIAS CENTRAL | 7 DE DICIEMBRE 2026 | ANTOFAGASTA TV",
+              "NOTICIAS EN VIVO | 24 Horas Central - Miércoles 9 de diciembre 2026", "Diario 05/12/2026",
+              "Horóscopo de hoy domingo 28 de diciembre", "Meganoticias A La Hora 10 de Diciembre del 2026",
+              "Universidad del Bío-Bío 1 04-12-2026 Friday 04 de December de 2026 • RESULTADOS PROYECTO: X"]:
+        assert es_ruido(base | {"titulo": t}) == "programa", t
+
+
+def test_descartes_quedan_contados():
+    from afluentes import recolectar_medios as rm
+    rm.DESCARTES.clear()
+    rm.EJEMPLOS_DESCARTE.clear()
+    items = [{"titulo": "Meganoticias Prime - Lunes 28 de diciembre"}, {"titulo": "Gobierno anuncia bono de hasta $100 mil por hijo"}]
+    assert len(rm.utiles(items, {"nombre": "Mega", "dominio": "mega.cl"}, "google")) == 1
+    assert rm.DESCARTES == {"programa": 1} and rm.EJEMPLOS_DESCARTE["programa"][0].startswith("Mega: Meganoticias")

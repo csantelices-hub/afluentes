@@ -301,9 +301,28 @@ def guardar(items: list[dict]) -> int:
     return nuevos
 
 
+# Lo que el filtro de ruido descarta en cada recolección, por motivo, con algunos ejemplos de medios (no de Instagram,
+# que es contenido de cuentas que se guarda cifrado). Antes no quedaba rastro: así se perdían noticias reales con fecha
+# al final del titular sin que nadie lo notara (28-dic-2026).
+DESCARTES: dict[str, int] = {}
+EJEMPLOS_DESCARTE: dict[str, list[str]] = {}
+_candado_descartes = threading.Lock()
+
+
 def utiles(items: list[dict], f: dict, canal: str) -> list[dict]:
     """Solo lo que pasa el filtro de ruido: una fuente que trae puras páginas sin noticia cuenta como vacía."""
-    return [it for it in items if not es_ruido(it | {"canal": canal, "fuente": f["nombre"], "dominio": f.get("dominio")})]
+    salida = []
+    for it in items:
+        motivo = es_ruido(it | {"canal": canal, "fuente": f["nombre"], "dominio": f.get("dominio")})
+        if not motivo:
+            salida.append(it)
+            continue
+        with _candado_descartes:
+            DESCARTES[motivo] = DESCARTES.get(motivo, 0) + 1
+            ej = EJEMPLOS_DESCARTE.setdefault(motivo, [])
+            if canal != "instagram" and len(ej) < 15:
+                ej.append(f"{f['nombre']}: {(it.get('titulo') or '')[:120]}")
+    return salida
 
 
 def con_fuente(items: list[dict], nid: str, f: dict, canal: str) -> list[dict]:
@@ -527,7 +546,9 @@ def recolectar(dias: int = 2) -> dict:
     bruscas = sorted({n for n, x in salud.items() for c, v in x.get("canales", {}).items()
                       if v.get("caida") and v.get("revisado") == hoy().isoformat()})
     estado = {"fecha": hoy().isoformat(), "titulares": nuevos, "fuentes_sin_datos": caidas, "caidas_bruscas": bruscas,
-              "google": {"consultadas": total_google, "fallidas": fallidas, "caido": google_caido}}
+              "google": {"consultadas": total_google, "fallidas": fallidas, "caido": google_caido},
+              "descartes_ruido": dict(DESCARTES), "ejemplos_descarte": {k: v for k, v in EJEMPLOS_DESCARTE.items()}}
+    log.info("Descartados por el filtro de ruido: %s", ", ".join(f"{k} {v}" for k, v in sorted(DESCARTES.items())) or "ninguno")
     escribir_json(DATOS / "estado" / "fuentes.json", estado)
     log.info("Publicaciones nuevas: %s · canales sin datos: %s · medios en %.0f s", nuevos, len(caidas), time.time() - t0)
     return estado
