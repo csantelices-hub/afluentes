@@ -23,7 +23,7 @@
   no importa).
   GitHub usa hora universal: las horas en Chile cambian una hora con el horario de invierno.
 - «Diagnóstico IA» muestra por qué la IA deja o descarta cada narrativa candidata, sin publicar nada.
-- Uniones de narrativas (Cata, 28-dic-2026): se unen solo el mismo hecho o sus efectos directos; las decisiones de
+- Uniones de narrativas (Cata, 28-dic-2026): se unen el mismo hecho, sus efectos directos y lo que lo rodea; las decisiones de
   autoridades sobre un caso (clausura, imputación, renuncias) son narrativas aparte, agrupadas bajo el caso («caso» en
   cada narrativa). Solo se unen solas las casi idénticas (`union_contenido.unir` 0,5; con 0,35 se unió sola la
   imputación del CEO de Anglo con el Mapocho); lo demás lo decide la IA con los pares `no_unir` / `unir` de

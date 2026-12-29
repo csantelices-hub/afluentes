@@ -12,7 +12,7 @@ import os
 import json
 import statistics
 
-from . import actores, agenda, comparacion, construir_sitio, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, seleccion, tendencias
+from . import actores, agenda, comparacion, construir_sitio, embudo, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, seleccion, tendencias
 from .comun import DATOS, ajustes, articulos_recientes, cifrar_guardados, escribir_json, guardar_uso, hoy, leer_json, log, temas_fijos
 
 
@@ -42,6 +42,7 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     todas = marcos.fusionar(narrativas.detectar(fecha, arts, previos), registro=previas)
     divisiones = []  # grupos gigantes separados por hecho antes de la IA (Cata, 28-dic-2026)
     todas = narrativas.dividir_grandes(todas, previos, registro=divisiones)
+    n_grupos = len(todas)
     # Candidatas por bloque, revisión de la IA, uniones, relleno y complemento (seleccion.py, compartido con el
     # diagnóstico). Medio ambiente y energía tienen sus propios cupos (Cata, 28-dic-2026).
     eleccion = seleccion.elegir(todas, previos, cfg)
@@ -130,6 +131,22 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     if limite and datos["uso_ia"]["mes_entrada"] + datos["uso_ia"]["mes_salida"] > limite:
         datos["avisos"].append({"tipo": "gasto", "texto": f"El uso de IA de este mes superó el límite de aviso "
                                 f"({limite:,} tokens). Revisar el gasto en la Consola de Claude.".replace(",", ".")})
+    if con_red:
+        # Embudo de la corrida (estado/embudo.json): avisa si una etapa se aleja mucho de lo habitual.
+        vigentes = {f["nombre"] for _, f in recolectar_medios.todas_las_fuentes()}
+        etapas = {
+            "guardadas_ayer": base_volumen(fecha, vigentes or None)[0],
+            "descartadas_filtro": sum((estado_fuentes.get("descartes_ruido") or {}).values()),
+            "semana": len(arts),
+            "fuentes_activas": datos["kpis"]["fuentes_activas"],
+            "por_ia_pct": round(datos["agenda"]["por_ia"]),
+            "grupos": n_grupos,
+            "candidatas": len(candidatas),
+            "quedaron_ia": sum(1 for d in registro_ia["detalle"] if d.get("queda")),
+            "publicadas": len(narr),
+            "trends_frescos": estado_trends.get("frescos"),
+        }
+        datos["avisos"] += embudo.registrar(fecha.isoformat(), etapas, datos["lectura"])
     problemas = controles(datos, uso, len(candidatas), fecha) if con_red else []
     if problemas and not publicar_igual:
         # No se publica: el tablero sigue mostrando la última corrida sana. Los datos recolectados sí se guardan.
