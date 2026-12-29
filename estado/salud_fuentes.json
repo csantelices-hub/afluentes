@@ -56,7 +56,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 3.7,
+    "promedio": 3.8,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -87,7 +87,7 @@
     "ultimo_conteo": 1,
     "error": null,
     "caida": false,
-    "promedio": 0.4,
+    "promedio": 0.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -139,7 +139,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 3.8,
+    "promedio": 4.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -171,7 +171,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 8.4,
+    "promedio": 8.9,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -203,7 +203,7 @@
     "error": null,
     "ultimo_dato": "2026-12-26",
     "caida": false,
-    "promedio": 1.1,
+    "promedio": 0.9,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -235,7 +235,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 4.4,
+    "promedio": 4.9,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -275,7 +275,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 0.5,
+    "promedio": 0.6,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -338,7 +338,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 3.8,
+    "promedio": 4.0,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -369,7 +369,7 @@
     "error": null,
     "ultimo_dato": "2026-12-27",
     "caida": false,
-    "promedio": 0.9,
+    "promedio": 0.7,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -408,7 +408,7 @@
     "error": null,
     "ultimo_dato": "2026-12-26",
     "caida": false,
-    "promedio": 0.4,
+    "promedio": 0.3,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -583,7 +583,7 @@
     "error": null,
     "ultimo_dato": "2026-12-26",
     "caida": false,
-    "promedio": 0.4,
+    "promedio": 0.3,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -714,7 +714,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 1.0,
+    "promedio": 1.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -899,7 +899,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 0.4,
+    "promedio": 0.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -1221,7 +1221,7 @@
     "error": null,
     "ultimo_dato": "2026-12-28",
     "caida": false,
-    "promedio": 0.5,
+    "promedio": 0.4,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -1253,7 +1253,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 40.0,
+    "promedio": 42.0,
     "diagnostico": {
      "entregadas": 50,
      "pedidas": 50,
@@ -1262,7 +1262,7 @@
      "sin_media": false,
      "limite": "2026-12-27",
      "mas_reciente": "2026-12-29",
-     "mas_antigua": "2026-12-27"
+     "mas_antigua": "2026-12-28"
     },
     "cuenta": "redgol"
    }
@@ -1293,7 +1293,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 41.9,
+    "promedio": 43.5,
     "diagnostico": {
      "entregadas": 50,
      "pedidas": 50,
@@ -1338,15 +1338,15 @@
    },
    "instagram": {
     "revisado": "2026-12-29",
-    "ultimo_conteo": 21,
+    "ultimo_conteo": 23,
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 17.2,
+    "promedio": 18.4,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 4,
+     "viejas": 2,
      "sin_texto": 0,
      "sin_media": false,
      "limite": "2026-12-27",
@@ -1374,7 +1374,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 20.0,
+    "promedio": 20.8,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -1402,15 +1402,15 @@
    },
    "instagram": {
     "revisado": "2026-12-29",
-    "ultimo_conteo": 13,
+    "ultimo_conteo": 14,
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 8.5,
+    "promedio": 9.6,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 12,
+     "viejas": 11,
      "sin_texto": 0,
      "sin_media": false,
      "limite": "2026-12-27",
@@ -1446,7 +1446,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 46.4,
+    "promedio": 47.1,
     "diagnostico": {
      "entregadas": 50,
      "pedidas": 50,
@@ -1895,7 +1895,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 10.0,
+    "promedio": 10.8,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -2027,7 +2027,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 21.1,
+    "promedio": 21.9,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -2130,7 +2130,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 44.2,
+    "promedio": 45.4,
     "diagnostico": {
      "entregadas": 50,
      "pedidas": 50,
@@ -2206,20 +2206,20 @@
    },
    "instagram": {
     "revisado": "2026-12-29",
-    "ultimo_conteo": 25,
+    "ultimo_conteo": 48,
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 29.0,
+    "promedio": 32.8,
     "diagnostico": {
-     "entregadas": 25,
-     "pedidas": 25,
-     "viejas": 0,
+     "entregadas": 50,
+     "pedidas": 50,
+     "viejas": 2,
      "sin_texto": 0,
      "sin_media": false,
      "limite": "2026-12-27",
      "mas_reciente": "2026-12-29",
-     "mas_antigua": "2026-12-28"
+     "mas_antigua": "2026-12-26"
     },
     "cuenta": "canal13cl"
    }
@@ -2281,7 +2281,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 4.2,
+    "promedio": 4.6,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -2309,19 +2309,19 @@
    },
    "instagram": {
     "revisado": "2026-12-29",
-    "ultimo_conteo": 0,
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-28",
+    "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 2.7,
+    "promedio": 2.4,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 25,
+     "viejas": 24,
      "sin_texto": 0,
      "sin_media": false,
      "limite": "2026-12-27",
-     "mas_reciente": "2026-12-26",
+     "mas_reciente": "2026-12-29",
      "mas_antigua": "2026-12-15"
     },
     "cuenta": "tvmas.tv"
@@ -2415,7 +2415,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 4.1,
+    "promedio": 3.9,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -2475,15 +2475,15 @@
    },
    "instagram": {
     "revisado": "2026-12-29",
-    "ultimo_conteo": 12,
+    "ultimo_conteo": 13,
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 12.6,
+    "promedio": 12.7,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 13,
+     "viejas": 12,
      "sin_texto": 0,
      "sin_media": false,
      "limite": "2026-12-27",
@@ -2507,15 +2507,15 @@
    },
    "instagram": {
     "revisado": "2026-12-29",
-    "ultimo_conteo": 20,
+    "ultimo_conteo": 22,
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 16.6,
+    "promedio": 17.7,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 5,
+     "viejas": 3,
      "sin_texto": 0,
      "sin_media": false,
      "limite": "2026-12-27",
@@ -2543,7 +2543,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 10.6,
+    "promedio": 11.1,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -2575,7 +2575,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 19.2,
+    "promedio": 20.0,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -2603,15 +2603,15 @@
    },
    "instagram": {
     "revisado": "2026-12-29",
-    "ultimo_conteo": 15,
+    "ultimo_conteo": 16,
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 14.7,
+    "promedio": 15.0,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 10,
+     "viejas": 9,
      "sin_texto": 0,
      "sin_media": false,
      "limite": "2026-12-27",
@@ -2635,20 +2635,20 @@
    },
    "instagram": {
     "revisado": "2026-12-29",
-    "ultimo_conteo": 23,
+    "ultimo_conteo": 25,
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 18.6,
+    "promedio": 19.9,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 2,
+     "viejas": 0,
      "sin_texto": 0,
      "sin_media": false,
      "limite": "2026-12-27",
      "mas_reciente": "2026-12-29",
-     "mas_antigua": "2026-12-26"
+     "mas_antigua": "2026-12-27"
     },
     "cuenta": "conciertoradio"
    }
@@ -2667,15 +2667,15 @@
    },
    "instagram": {
     "revisado": "2026-12-29",
-    "ultimo_conteo": 20,
+    "ultimo_conteo": 21,
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 15.4,
+    "promedio": 16.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 5,
+     "viejas": 4,
      "sin_texto": 0,
      "sin_media": false,
      "limite": "2026-12-27",
@@ -2703,7 +2703,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 13.6,
+    "promedio": 13.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -2735,7 +2735,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 20.3,
+    "promedio": 21.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -2767,7 +2767,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 20.6,
+    "promedio": 21.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -2798,7 +2798,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 6.5,
+    "promedio": 6.6,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -13141,7 +13141,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 1.4,
+    "promedio": 1.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -13233,7 +13233,7 @@
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
-    "promedio": 0.3,
+    "promedio": 0.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -14769,7 +14769,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 3.1,
+    "promedio": 3.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -14848,7 +14848,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 24.0,
+    "promedio": 24.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -14880,7 +14880,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 2.0,
+    "promedio": 2.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -14912,7 +14912,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 1.5,
+    "promedio": 1.4,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -14979,20 +14979,20 @@
    },
    "instagram": {
     "revisado": "2026-12-29",
-    "ultimo_conteo": 5,
+    "ultimo_conteo": 7,
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 4.3,
+    "promedio": 4.8,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 20,
+     "viejas": 18,
      "sin_texto": 0,
      "sin_media": false,
      "limite": "2026-12-27",
      "mas_reciente": "2026-12-29",
-     "mas_antigua": "2026-12-17"
+     "mas_antigua": "2026-12-18"
     },
     "cuenta": "tdrconce"
    }
@@ -15078,7 +15078,7 @@
    },
    "instagram": {
     "revisado": "2026-12-29",
-    "ultimo_conteo": 2,
+    "ultimo_conteo": 3,
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
@@ -15086,11 +15086,11 @@
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 23,
+     "viejas": 22,
      "sin_texto": 0,
      "sin_media": false,
      "limite": "2026-12-27",
-     "mas_reciente": "2026-12-28",
+     "mas_reciente": "2026-12-29",
      "mas_antigua": "2026-12-15"
     },
     "cuenta": "septimo_game"
@@ -15255,7 +15255,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 15.4,
+    "promedio": 15.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -16391,7 +16391,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 1.3,
+    "promedio": 1.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -16423,7 +16423,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 5.2,
+    "promedio": 4.8,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -16543,7 +16543,7 @@
     "error": null,
     "ultimo_dato": "2026-12-26",
     "caida": false,
-    "promedio": 0.4,
+    "promedio": 0.3,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -16566,7 +16566,7 @@
     "ultimo_conteo": 2,
     "error": null,
     "caida": false,
-    "promedio": 1.2,
+    "promedio": 1.4,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -16704,20 +16704,20 @@
   "canales": {
    "instagram": {
     "revisado": "2026-12-29",
-    "ultimo_conteo": 1,
+    "ultimo_conteo": 2,
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 0.5,
+    "promedio": 0.8,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 24,
+     "viejas": 23,
      "sin_texto": 0,
      "sin_media": false,
      "limite": "2026-12-27",
      "mas_reciente": "2026-12-29",
-     "mas_antigua": "2026-03-07"
+     "mas_antigua": "2026-03-08"
     },
     "cuenta": "manuurroz"
    }
@@ -16732,7 +16732,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 0.4,
+    "promedio": 0.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -16801,7 +16801,7 @@
     "error": null,
     "ultimo_dato": "2026-12-26",
     "caida": false,
-    "promedio": 0.6,
+    "promedio": 0.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -17167,7 +17167,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 1.6,
+    "promedio": 1.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -18078,7 +18078,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 2.7,
+    "promedio": 2.4,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -18122,20 +18122,20 @@
   "canales": {
    "instagram": {
     "revisado": "2026-12-29",
-    "ultimo_conteo": 1,
+    "ultimo_conteo": 2,
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 1.6,
+    "promedio": 1.7,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 24,
+     "viejas": 23,
      "sin_texto": 0,
      "sin_media": false,
      "limite": "2026-12-27",
-     "mas_reciente": "2026-12-28",
-     "mas_antigua": "2026-11-06"
+     "mas_reciente": "2026-12-29",
+     "mas_antigua": "2026-11-09"
     },
     "cuenta": "hervee_dominique"
    }
@@ -20246,7 +20246,7 @@
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 22.4,
+    "promedio": 22.9,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
