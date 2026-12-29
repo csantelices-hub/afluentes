@@ -3,6 +3,7 @@
 #
 # criterios: reglas generales que la IA aplica al revisar cada narrativa candidata.
 # ejemplos:  casos reales corregidos o confirmados. `decision` es queda / fuera / tema:<id> / nombre:<nombre correcto>.
+#            tema:<principal>+<secundario> fija también un tema secundario (Cata, 29-dic-2026).
 
 criterios:
   - "Afluentes muestra todo lo que circula en Chile, también lo internacional, ordenado: medio ambiente y energía y
@@ -88,8 +89,9 @@ ejemplos:
   - {fecha: 2026-12-28, narrativa: "Subsidio Eléctrico 2027: postulaciones y montos", decision: fuera,
      motivo: "nota de servicio: sin un anuncio, una votación o una polémica no es narrativa (Cata cambió su primera
      respuesta, «queda», al decidir la regla de notas de servicio)"}
-  - {fecha: 2026-12-28, narrativa: "Subsidio Eléctrico 2027: postulaciones y montos", decision: "tema:energia_mineria",
-     motivo: "se queda en energía"}
+  - {fecha: 2026-12-29, narrativa: "Subsidio Eléctrico 2027: postulaciones y montos", decision: "tema:economia+energia_mineria",
+     motivo: "economía, como los demás subsidios (Cata cambió «se queda en energía» el 29-dic); energía queda como tema
+     secundario"}
   - {fecha: 2026-12-28, narrativa: "Matrimonio civil de Gabriel Boric", decision: fuera, motivo: "farándula"}
   - {fecha: 2026-12-28, narrativa: "Viejito Pascuero llega a Valparaíso", decision: queda,
      motivo: "efeméride con 25 fuentes sobre lo mismo: ocupa la conversación"}

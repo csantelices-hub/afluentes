@@ -366,16 +366,24 @@ def _criterios_union() -> str:
     return "\n\nReglas del equipo:\n" + "\n".join(f"- {x}" for x in reglas) if reglas else ""
 
 
+def temas_del_equipo(nombre: str) -> tuple[str | None, str | None]:
+    """(tema principal, tema secundario) que el equipo fijó para una narrativa: «tema:economia» o
+    «tema:economia+energia_mineria» (Cata, 29-dic-2026: el Subsidio Eléctrico va en economía y, de forma subsidiaria,
+    en energía). (None, None) si ningún ejemplo calza con el nombre."""
+    for e in correcciones()["ejemplos"]:
+        d = str(e.get("decision", ""))
+        if d.startswith("tema:") and nombre and coincide(nombre, str(e.get("narrativa", "")), estricto=True):
+            partes = [x.strip() for x in d[5:].split("+")]
+            return partes[0], (partes[1] if len(partes) > 1 else None)
+    return None, None
+
+
 def tema_del_equipo(nombre: str) -> str | None:
     """Tema que el equipo fijó para una narrativa (ejemplos con decision tema:<id>), si el nombre calza casi igual.
     El tema de una narrativa sale de la mayoría de sus titulares; esto lo corrige cuando el equipo decidió otro (Cata,
     28-dic-2026: la renuncia de Muga va en probidad porque renunció por conflicto de interés, aunque sus titulares
     hablen de ENAP)."""
-    for e in correcciones()["ejemplos"]:
-        d = str(e.get("decision", ""))
-        if d.startswith("tema:") and nombre and coincide(nombre, str(e.get("narrativa", "")), estricto=True):
-            return d[5:].strip()
-    return None
+    return temas_del_equipo(nombre)[0]
 
 
 def _casos_union() -> str:

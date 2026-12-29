@@ -1,6 +1,6 @@
 # Libro de códigos de Afluentes
 
-**Versión 1.4 · 29 de diciembre de 2026.** Reúne en un solo lugar cómo Afluentes decide qué es cada cosa. Sirve
+**Versión 1.5 · 29 de diciembre de 2026.** Reúne en un solo lugar cómo Afluentes decide qué es cada cosa. Sirve
 para tres usos: que las personas que codifican a mano apliquen las mismas reglas que la IA, que el equipo revise
 decisiones dudosas con un criterio común y que terceros entiendan el método.
 
@@ -54,17 +54,25 @@ parte de un caso más grande igual va en su propio tema; el caso los agrupa desp
 |---|---|---|
 | medio_ambiente | Contaminación, agua como recurso, sequía, incendios forestales, residuos, áreas protegidas, fauna silvestre, pesca y mar, evaluación ambiental, clima y alertas de calor o lluvias | Faena minera (energía); verduras contaminadas como riesgo para la salud (salud) |
 | energia_mineria | Proyectos mineros y energéticos, litio, cobre, tarifas eléctricas, empresas del sector; **la operación de una faena** (clausura, permisos, paralización, gremio minero), aunque sea por un daño ambiental | Cortes de luz en un barrio (vivienda_ciudad); el daño ambiental mismo (medio_ambiente) |
-| economia | Precios, inflación, impuestos, presupuesto, Banco Central, empresas y mercados; **bonos, IFE, subsidios y ayudas del Estado en plata**; reajuste del sector público | |
+| economia (**Economía, trabajo y pensiones**) | Precios, inflación, impuestos, presupuesto, Banco Central, empresas y mercados; **bonos, IFE, subsidios (también el Subsidio Eléctrico) y ayudas del Estado en plata**; empleo y desempleo, sueldos y reajustes, sindicatos y huelgas, pensiones y AFP. Desde el 29-dic incluye el antiguo tema trabajo_pensiones | Ofertas y horarios del comercio (estilo_vida) |
 | seguridad | Delitos, crimen organizado, operativos, cárceles, estafas, ciberdelitos; protestas con detenidos | Corrupción (probidad); accidentes de tránsito (vivienda_ciudad) |
 | probidad_justicia | Corrupción, fraudes con recursos públicos, Fiscalía, Contraloría, tribunales, imputaciones, comisiones investigadoras; renuncias por conflicto de interés (Muga en ENAP) | |
 | gobierno_politica | Gobierno, Congreso, partidos, elecciones, encuestas, nombramientos, disputas políticas (la Cámara pide la renuncia de una ministra) | |
 | salud | Sistema de salud, hospitales, enfermedades, Isapres y Fonasa; alertas sanitarias (Minsal restringe venta de lechugas) | |
 | vivienda_ciudad | Vivienda, campamentos, urbanismo, transporte, obras viales, accidentes de tránsito, cortes de luz o agua en la ciudad, situación de calle | |
-| trabajo_pensiones | Empleo, sueldos, sindicatos y huelgas, pensiones y AFP | Bonos del Estado (economía) |
 | educacion, migracion, genero_derechos, pueblos_indigenas, internacional, tecnologia, animales, religion | Ver definiciones en config/agenda.yaml | |
 | deporte_espectaculos | Deporte, música, cine, televisión, farándula, cultura y espectáculos | Videojuegos (tecnología); panoramas y vida cotidiana (estilo_vida) |
 | **estilo_vida** (nuevo, 28-dic) | Panoramas y paseos, gastronomía y recetas, moda y belleza, bienestar y autocuidado, compras, ofertas y horarios del comercio, viajes, curiosidades y tendencias | Precios e inflación (economía); sistema de salud (salud); farándula (deporte_espectaculos) |
 | otros | Saludos, avisos, publicidad o lo que no calza en ningún tema | |
+
+**Tema secundario** (Cata, 29-dic): una narrativa tiene un tema principal (el de la mayoría de sus titulares, o el que
+fijó el equipo) y puede tener uno secundario: el que fijó el equipo (`tema:economia+energia_mineria`) o el que tiene al
+menos el 25 % de sus publicaciones. El secundario se muestra en el detalle («también …»); el bloque y el orden del
+tablero los decide el principal. Cada titular sigue teniendo un solo tema.
+
+**Trabajo y pensiones se unió a economía** (Cata, 29-dic): bonos, reajustes y sueldos se confundían entre los dos. Lo
+ya clasificado como trabajo_pensiones se lee como economía sin volver a clasificar; la serie por tema junta los dos
+hacia atrás.
 
 El tema estilo_vida se creó porque era la principal diferencia entre la persona que codificó y la IA (17 de 57
 desacuerdos: la persona ponía estas cosas en «otros» y la IA en «deporte y espectáculos»). Con su creación, los
@@ -211,6 +219,7 @@ hecho antes de la IA.
 | 1.2 | 28-dic-2026 | Revisión de 10 narrativas de Cata: una narrativa incluye reacciones, seguimientos, análisis y prevención; leyes económicas similares van juntas (reemplaza separar bono y reajuste); un relato que menciona decisiones de pasada no es decisión; cupos propios para medio ambiente y energía (12) y otros temas (8); complemento con grupos chicos; criterio de encuestas en un caso |
 | 1.3 | 28-dic-2026 | El tema fijado por el equipo manda sobre la narrativa; paralización y clausura de una faena juntas; calor e incendios solo juntos con mucha conversación de los dos; debate minero y deshielos en el caso Mapocho; 10 narrativas por semana en la medición; guía para la Persona B |
 | 1.4 | 29-dic-2026 | Título fijo entre días (3 días sin aparecer = se cierra); propuestas sobre una crisis = reacciones; deshielos solo de Los Bronces en el caso Mapocho; pruebas de las decisiones del equipo (acción «Probar decisiones») y embudo de cada corrida |
+| 1.5 | 29-dic-2026 | Trabajo y pensiones se une a economía; tema secundario de cada narrativa; Subsidio Eléctrico en economía (energía como secundario) |
 
 **Escalamiento**: lo que no calza en estas reglas va a la revisión semanal de los lunes como decisión dudosa; lo que
 Cata decide se anota en config/correcciones_ia.yaml y, si cambia una regla, en este libro con una versión nueva.

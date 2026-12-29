@@ -38,6 +38,8 @@ def medir(nombre: str, filas: list[dict], clave: str, claro=None) -> None:
     if not filas:
         print(f"\n{nombre}: sin titulares para medir")
         return
+    # Temas unidos (trabajo y pensiones en economía, 29-dic-2026): lo codificado con el id viejo cuenta con el nuevo.
+    filas = [dict(f, **{clave: agenda.unido(f[clave])}) for f in filas]
     res = clasificar([f["titulo"] for f in filas])
     # Tema nuevo estilo_vida (28-dic-2026): lo que la persona codificó como «otros» antes de que existiera no se
     # cuenta como acuerdo ni como error hasta recodificarlo; se informa aparte.

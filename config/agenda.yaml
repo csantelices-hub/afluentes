@@ -15,10 +15,12 @@ temas:
                narcotrafico, narco, portonazo, encerrona, robo, robos, asalto, secuestro, extorsion, carabineros, carabinero,
                pdi, carcel, carceles, gendarmeria, tren de aragua, seguridad publica, estado de excepcion, detenido, detenidos]
   - id: economia
-    nombre: Economía y costo de vida
-    definicion: "Economía de Chile: precios, inflación, impuestos, presupuesto, Banco Central, empresas y mercados, consumo de los hogares y deudas. También bonos, IFE, subsidios y ayudas del Estado en plata, aunque sean para cesantes. Economía de otro país también va aquí. No: ofertas, compras ni horarios del comercio (estilo_vida)."
+    nombre: Economía, trabajo y pensiones
+    definicion: "Economía de Chile: precios, inflación, impuestos, presupuesto, Banco Central, empresas y mercados, consumo de los hogares y deudas. También bonos, IFE, subsidios (incluido el Subsidio Eléctrico) y ayudas del Estado en plata, aunque sean para cesantes; empleo y desempleo (cifras, despidos), sueldos y reajustes, condiciones laborales, sindicatos y huelgas, pensiones y AFP, licencias y beneficios laborales. Economía de otro país también va aquí. No: ofertas, compras ni horarios del comercio (estilo_vida). (Trabajo y pensiones se unió a este tema el 29-dic-2026, decisión de Cata.)"
     palabras: [inflacion, ipc, costo de la vida, precios, alza de precios, bono, bonos, ife, subsidio, subsidios, impuestos, tributaria, reforma tributaria, crecimiento economico, pib, imacec, banco central, tasa de interes,
-               dolar, bencina, combustibles, endeudamiento, deudores, presupuesto, gasto fiscal, recaudacion, inversion]
+               dolar, bencina, combustibles, endeudamiento, deudores, presupuesto, gasto fiscal, recaudacion, inversion,
+               pensiones, pension, afp, pgu, desempleo, empleo, cesantia, sueldo minimo, salario minimo, reforma previsional, jubilacion, jubilados, sindicato, sindicatos, huelga, paro,
+               40 horas, trabajadores, trabajadoras, despidos, despido, codigo del trabajo, teletrabajo, cut, reajuste]
   - id: medio_ambiente
     nombre: Medio ambiente y clima
     definicion: "Naturaleza y clima: contaminación, agua como recurso, sequía, incendios forestales, residuos y reciclaje, áreas protegidas, fauna silvestre y biodiversidad, pesca y recursos del mar, evaluación ambiental de proyectos."
@@ -42,11 +44,6 @@ temas:
     definicion: "Colegios, universidades, estudiantes y profesores, cursos y formación, aunque sean de otra área."
     palabras: [educacion, colegio, colegios, liceo, liceos, escuela, escuelas, profesores, docentes, universidad, universidades,
                paes, cae, gratuidad, mineduc, slep, matricula, estudiantes, apoderados, clases, jardin infantil, junji]
-  - id: trabajo_pensiones
-    nombre: Trabajo y pensiones
-    definicion: "Empleo y desempleo (cifras, despidos), sueldos, condiciones laborales, sindicatos y huelgas, pensiones y AFP, licencias y beneficios laborales. No: bonos, IFE y ayudas del Estado en plata (economia)."
-    palabras: [pensiones, pension, afp, pgu, desempleo, empleo, cesantia, sueldo minimo, salario minimo, reforma previsional, jubilacion, jubilados, sindicato, sindicatos, huelga, paro,
-               40 horas, trabajadores, trabajadoras, despidos, despido, codigo del trabajo, teletrabajo, cut]
   - id: vivienda_ciudad
     nombre: Vivienda, ciudad y transporte
     definicion: "Vivienda, tomas y campamentos, barrios, urbanismo, transporte público, obras viales, accidentes de tránsito (choques, atropellos, volcamientos), servicios básicos en la ciudad (cortes de luz o agua), personas en situación de calle."

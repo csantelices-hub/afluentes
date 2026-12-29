@@ -83,7 +83,7 @@ def _instrucciones_temas() -> str:
     c = correcciones()
     ej = [e for e in c["ejemplos"] if str(e.get("decision", "")).startswith("tema:")]
     casos = ("\n\nCasos ya corregidos por el equipo (aplica el mismo criterio a titulares parecidos):\n" +
-             "\n".join(f"- «{e['narrativa']}» → {e['decision'][5:]}" + (f" ({e['motivo']})" if e.get("motivo") else "")
+             "\n".join(f"- «{e['narrativa']}» → {e['decision'][5:].split('+')[0].strip()}" + (f" ({e['motivo']})" if e.get("motivo") else "")
                        for e in ej)) if ej else ""
     if c.get("criterios_tema"):
         casos = "\n\nCriterios del equipo:\n" + "\n".join(f"- {x}" for x in c["criterios_tema"]) + casos
@@ -115,13 +115,22 @@ def _con_claude(lote: list[dict]) -> list[tuple[str, bool]]:
     return salida
 
 
+# Temas que se unieron a otro: lo guardado con el id viejo se lee con el nuevo, sin volver a clasificar (Cata,
+# 29-dic-2026: trabajo y pensiones se une a economía; bonos, reajustes y sueldos se confundían entre los dos).
+TEMAS_UNIDOS = {"trabajo_pensiones": "economia"}
+
+
+def unido(tema: str | None) -> str | None:
+    return TEMAS_UNIDOS.get(tema, tema)
+
+
 def _leer_guardado(g) -> tuple[str, bool, int] | None:
     """Lo guardado en la caché: un id (versión 1) o {"t": id, "d": duda, "v": versión}."""
     if not g:
         return None
     if isinstance(g, str):
-        return g, False, 1
-    return g.get("t"), bool(g.get("d")), int(g.get("v", 1))
+        return unido(g), False, 1
+    return unido(g.get("t")), bool(g.get("d")), int(g.get("v", 1))
 
 
 DEFINICION_PUBLICO = (
@@ -404,6 +413,16 @@ def calcular(arts: list[dict], previos: list[dict], minimos: dict | None = None,
             "dudosas": dudosas, "version_prompt": VERSION_TEMAS,
             "version_vieja": sum(1 for a in arts if a.get("tema_por") == "ia" and _vieja(a.get("tema"), a.get("tema_version", 1))),
             "publicaciones": len(arts), "otros_pct": next((f["peso_total"] for f in filas if f["id"] == OTROS), 0)}
+
+
+def tema_secundario(arts: list[dict], principal: str, minimo: float = 0.25) -> str:
+    """Un segundo tema para la narrativa, si al menos `minimo` de sus publicaciones lo tienen (sin contar «otros»):
+    el Subsidio Eléctrico es economía y, de forma subsidiaria, energía (Cata, 29-dic-2026). Vacío si no hay."""
+    c = Counter(a.get("tema", OTROS) for a in arts if a.get("tema", OTROS) not in (principal, OTROS))
+    if not c or not arts:
+        return ""
+    tema, n = c.most_common(1)[0]
+    return tema if n / len(arts) >= minimo else ""
 
 
 def tema_de(arts: list[dict]) -> str:

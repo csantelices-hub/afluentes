@@ -158,3 +158,21 @@ def test_uniones_reciben_reglas_y_fuentes(monkeypatch):
                                                          "criterios_union": ["Calor e incendios son distintos."]})
     marcos.unir_repetidas(ns, [])
     assert "Calor e incendios son distintos." in pedidos[0][1] and "(2 fuentes)" in pedidos[0][1]
+
+
+def test_tema_secundario_y_del_equipo(monkeypatch):
+    from afluentes import agenda
+    arts = [{"tema": "economia"}] * 6 + [{"tema": "energia_mineria"}] * 3 + [{"tema": "otros"}]
+    assert agenda.tema_secundario(arts, "economia") == "energia_mineria"
+    assert agenda.tema_secundario(arts[:9] + [{"tema": "salud"}], "economia") == "energia_mineria"
+    assert agenda.tema_secundario([{"tema": "economia"}] * 9 + [{"tema": "salud"}], "economia") == ""
+    monkeypatch.setattr(marcos, "correcciones", lambda: {"ejemplos": [
+        {"narrativa": "Subsidio Eléctrico 2027: postulaciones y montos", "decision": "tema:economia+energia_mineria"}]})
+    assert marcos.temas_del_equipo("Subsidio Eléctrico 2027: postulaciones y montos") == ("economia", "energia_mineria")
+    assert marcos.tema_del_equipo("Subsidio Eléctrico 2027: postulaciones y montos") == "economia"
+
+
+def test_trabajo_se_lee_como_economia():
+    from afluentes import agenda
+    assert agenda._leer_guardado({"t": "trabajo_pensiones", "d": False, "v": 6})[0] == "economia"
+    assert agenda._leer_guardado("trabajo_pensiones")[0] == "economia"

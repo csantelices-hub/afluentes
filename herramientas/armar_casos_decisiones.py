@@ -88,7 +88,7 @@ def main() -> None:
     for e in c["ejemplos"]:
         d = str(e.get("decision", ""))
         tipo = "nombre" if d.startswith("nombre:") else "tema" if d.startswith("tema:") else d
-        esperado = d.split(":", 1)[1].strip() if ":" in d else d
+        esperado = d.split(":", 1)[1].split("+")[0].strip() if ":" in d else d  # el tema principal
         if (tipo, e["narrativa"], esperado) in hechos:
             continue
         filas = titulares(e["narrativa"], str(e["fecha"]), publicadas, cache, indice)

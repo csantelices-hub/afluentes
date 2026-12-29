@@ -80,7 +80,10 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     narr = metricas.calcular_narrativas(top, trends, cfg, min_narr, panel=comp["claves"] if comparable else None)
     for r in narr:
         # El tema que fijó el equipo para esa narrativa manda sobre el de la mayoría de sus titulares.
-        r["tema"] = marcos.tema_del_equipo(r.get("hoy") or r.get("nombre") or "") or agenda.tema_de(r["_arts"])
+        principal, secundario = marcos.temas_del_equipo(r.get("hoy") or r.get("nombre") or "")
+        r["tema"] = principal or agenda.tema_de(r["_arts"])
+        # Tema secundario (Cata, 29-dic-2026): el que fijó el equipo, o el que tiene al menos 25 % de las publicaciones.
+        r["tema_secundario"] = secundario or agenda.tema_secundario(r["_arts"], r["tema"])
         r["actores"] = actores.resumen(r["_arts"], 5)["total"]
     metricas.ordenar(narr, cfg)  # con el tema ya puesto: medio ambiente y energía arriba, luego por publicaciones
     total_fuentes = sum(1 for _ in recolectar_medios.todas_las_fuentes())
