@@ -1,81 +1,85 @@
 {
  "puntos": [
-  "Deporte y espectáculos fue el tema con más peso: 25,0 % de lo publicado.",
-  "Anglo American fue el actor más nombrado (2179 publicaciones)."
+  "Deporte y espectáculos fue el tema con más peso: 23,5 % de lo publicado (-3,0 puntos).",
+  "Anglo American fue el actor más nombrado (1716 publicaciones)."
  ],
  "temas": [
   {
    "id": "deporte_espectaculos",
    "tema": "Deporte y espectáculos",
-   "peso": 25.0,
-   "cambio": null,
+   "peso": 23.5,
+   "cambio": -3.0,
    "inclinacion": null,
-   "lado": "",
-   "actor": "Municipalidades"
+   "lado": "poco presente en ambos lados",
+   "actor": "Gobierno / La Moneda"
   },
   {
    "id": "medio_ambiente",
    "tema": "Medio ambiente y clima",
-   "peso": 16.6,
-   "cambio": null,
+   "peso": 14.8,
+   "cambio": 1.6,
    "inclinacion": null,
-   "lado": "",
+   "lado": "poco presente en ambos lados",
    "actor": "Anglo American"
   },
   {
    "id": "economia",
-   "tema": "Economía y costo de vida",
-   "peso": 7.1,
-   "cambio": null,
+   "tema": "Economía, trabajo y pensiones",
+   "peso": 7.2,
+   "cambio": -4.4,
    "inclinacion": null,
-   "lado": "",
+   "lado": "poco presente en ambos lados",
    "actor": "Gobierno / La Moneda"
   },
   {
-   "id": "seguridad",
-   "tema": "Seguridad y delincuencia",
-   "peso": 4.7,
-   "cambio": null,
+   "id": "internacional",
+   "tema": "Internacional",
+   "peso": 6.2,
+   "cambio": 3.8,
    "inclinacion": null,
-   "lado": "",
-   "actor": "Carabineros"
+   "lado": "poco presente en ambos lados",
+   "actor": "Gobierno / La Moneda"
   },
   {
    "id": "religion",
    "tema": "Religión y fe",
-   "peso": 4.6,
-   "cambio": null,
+   "peso": 5.0,
+   "cambio": 1.0,
    "inclinacion": null,
-   "lado": "",
+   "lado": "poco presente en ambos lados",
    "actor": "Papa León XIV"
   }
  ],
  "analisis": [
   {
    "titulo": "Los temas de la semana",
-   "texto": "Los cinco temas con más peso: Deporte y espectáculos (25,0 %); Medio ambiente y clima (16,6 %); Economía y costo de vida (7,1 %); Seguridad y delincuencia (4,7 %); Religión y fe (4,6 %)."
+   "texto": "Los cinco temas con más peso: Deporte y espectáculos (23,5 %, baja 3,0 pts; poco presente en ambos lados); Medio ambiente y clima (14,8 %, sube 1,6 pts; poco presente en ambos lados); Economía, trabajo y pensiones (7,2 %, baja 4,4 pts; poco presente en ambos lados); Internacional (6,2 %, sube 3,8 pts; poco presente en ambos lados); Religión y fe (5,0 %, sube 1,0 pts; poco presente en ambos lados)."
   },
   {
    "titulo": "Quién los empuja",
-   "texto": "Los más nombrados en todos los nichos: Anglo American (2179), Gobierno / La Moneda (866), José Antonio Kast (495), Carabineros (258), Cámara de Diputados (229). Por tema: en deporte y espectáculos, Municipalidades; en medio ambiente y clima, Anglo American; en economía y costo de vida, Gobierno / La Moneda."
+   "texto": "Los más nombrados en todos los nichos: Anglo American (1716), Gobierno / La Moneda (803), José Antonio Kast (490), Carabineros (252), Cámara de Diputados (202). Suben con fuerza respecto de la semana anterior: Carabineros (+88 %), Fiscalía (+88 %), Gabriel Boric (+51 %). Por tema: en deporte y espectáculos, Gobierno / La Moneda; en medio ambiente y clima, Anglo American; en economía, trabajo y pensiones, Gobierno / La Moneda."
   },
   {
    "titulo": "Cómo lo cuenta cada lado",
-   "texto": "Medio ambiente y clima: 16,6 % de lo que publicó la derecha digital y 33,8 % de la izquierda (más nombrado: derecha, Anglo American; izquierda, Anglo American). Ejemplos: «Presidente Kast entrega nuevo balance por crisis en Los Bronces: “Nos permiten seguir garantizando plenamente el consumo de agua potable”» (Radio Agricultura) / «Anglo American y el Mapocho: utilidades aguas arriba, costos sociales aguas abajo» (El Desconcierto). Economía y costo de vida: 9,2 % de lo que publicó la derecha digital y 6,7 % de la izquierda (más nombrado: derecha, Gobierno / La Moneda; izquierda, Gobierno / La Moneda). Ejemplos: «Refuerzan fiscalizaciones por comercio ambulante ilegal en playas de Valparaíso y Viña del Mar» (Radio Agricultura) / «El primer año de José Antonio Kast en La Moneda cierra con un balance económico complejo. El Banco Central proyecta que Chile terminará 2026 en recesión, y tres temas marcaron la pauta del gobierno: el bencinazo, la caíd» (El Desconcierto). Seguridad y delincuencia: 5,9 % de lo que publicó la derecha digital y 2,3 % de la izquierda (más nombrado: derecha, Carabineros; izquierda, Carabineros). Ejemplos: «El desconocido rol de la suegra de Camila Vallejo en una causa del estallido que terminó con un carabinero preso» (El Líbero) / «Judicial 🌱 | Una mujer recibió un mensaje de texto que advertía sobre un supuesto intento de ingreso a su cuenta del Banco Santander. Entró al enlace, entregó sus claves y, al día siguiente, terceros hicieron seis compra» (El Desconcierto)."
+   "texto": "Medio ambiente y clima: 12,1 % de lo que publicó la derecha digital y 29,1 % de la izquierda (más nombrado: derecha, Anglo American; izquierda, Anglo American). Ejemplos: «Presidente Kast entrega nuevo balance por crisis en Los Bronces: “Nos permiten seguir garantizando plenamente el consumo de agua potable”» (Radio Agricultura) / «Calor extremo en Santiago: especialista de Corporación Ciudades plantea que plazas pequeñas pueden disminuir temperaturas» (El Desconcierto). Economía, trabajo y pensiones: 8,8 % de lo que publicó la derecha digital y 7,5 % de la izquierda (más nombrado: derecha, Gobierno / La Moneda; izquierda, Gobierno / La Moneda). Ejemplos: «Refuerzan fiscalizaciones por comercio ambulante ilegal en playas de Valparaíso y Viña del Mar» (Radio Agricultura) / «ASOF: “La autoridad está matando a la pequeña agricultura campesina”» (El Siglo). Internacional: 11,5 % de lo que publicó la derecha digital y 20,0 % de la izquierda (más nombrado: derecha, Gabriel Boric; izquierda, Gobierno / La Moneda). Ejemplos: «Senador Arturo Squella: “En Cuba no aplica la autodeterminación de los pueblos\"» (Partido Republicano) / «Cuba no es la amenaza» (El Siglo)."
   },
   {
    "titulo": "El ángulo ambiental",
-   "texto": "Medio ambiente y clima pesa 67,7 % en el ambientalismo y 16,6 % en el total; fuera del ambientalismo, donde más pesa es Izquierda digital (33,8 %), Mascotas y animales (30,8 %), Medios generales (24,9 %); actor más nombrado: Anglo American. Energía y minería pesa 9,2 % en el ambientalismo y 3,7 % en el total; fuera del ambientalismo, donde más pesa es Finanzas y emprendimiento (14,7 %), Pueblos originarios (6,2 %), Derecha digital (5,4 %); actor más nombrado: Anglo American. Narrativas grandes afuera que el ambientalismo no tocó: Ataque de Estados Unidos a Cuba; Encuestas de aprobación del presidente Kast."
+   "texto": "Medio ambiente y clima pesa 64,3 % en el ambientalismo y 14,8 % en el total; poco presente en ambos lados; fuera del ambientalismo, donde más pesa es Izquierda digital (29,1 %), Mascotas y animales (25,7 %), Pueblos originarios (22,9 %); actor más nombrado: Anglo American. Energía y minería pesa 7,8 % en el ambientalismo y 3,7 % en el total; poco presente en ambos lados; fuera del ambientalismo, donde más pesa es Finanzas y emprendimiento (15,1 %), Derecha digital (5,8 %), Izquierda digital (5,3 %); actor más nombrado: Anglo American. Narrativas grandes afuera que el ambientalismo no tocó: Paralización de la faena Los Bronces; Descargas mineras en Los Bronces; Renuncia de Cristián Muga en ENAP."
+  },
+  {
+   "titulo": "Qué mirar la próxima semana",
+   "texto": "Temas que suben: estilo de vida y consumo (+4,9 pts), internacional (+3,8 pts), medio ambiente y clima (+1,6 pts). Narrativas nuevas que ya cruzan nichos: Ataque de Estados Unidos a Cuba."
   },
   {
    "titulo": "Con cautela",
-   "texto": "16 de 576 fuentes que suelen traer datos no trajeron nada en algún canal en la última recolección, o su lectura falló (detalle en «Estado de las fuentes»). Las que publican poco y no aparecieron ese día no cuentan: es lo normal para ellas. Entre ellas, medios regionales (El Austral de Temuco): los resultados por región pueden estar subestimados. Medios donde llega menos del 60 % de lo que publican (prueba semanal contra su propio feed): G5noticias (50 %), PrensaFútbol (50 %), El Ciudadano (43 %). 22 fuentes trajeron mucho menos que su promedio (bajaron más de 70 %): Asociación de Industriales de Antofagasta, Caritas Chile, Corproa Atacama, El Austral de Temuco, El Dínamo…. Puede que algo se haya roto en su lectura. No se compara con la semana anterior (la comparación con la semana anterior está en revisión hasta el 2026-12-29): las alzas y bajas que se mostrarían reflejarían cambios en la recolección, no en lo publicado."
+   "texto": "6 de 578 fuentes que suelen traer datos no trajeron nada en algún canal en la última recolección, o su lectura falló (detalle en «Estado de las fuentes»). Las que publican poco y no aparecieron ese día no cuentan: es lo normal para ellas. Medios donde llega menos del 60 % de lo que publican (prueba semanal contra su propio feed): G5noticias (50 %), PrensaFútbol (50 %), El Ciudadano (43 %). 7 fuentes trajeron mucho menos que su promedio (bajaron más de 70 %): Asociación de Industriales de Antofagasta, Glamorama, Marcos Barraza, ONG Te Protejo, Picado TV Chile…. Puede que algo se haya roto en su lectura."
   }
  ],
  "por": "plantilla",
  "motivo": "cifras sin respaldo o mal atribuidas en la versión de la IA",
  "semana": "2026-S53",
- "fecha": "2026-12-28",
+ "fecha": "2026-12-29",
  "titulares": [
   {
    "titulo": "Presidente Kast entrega nuevo balance por crisis en Los Bronces: “Nos permiten seguir garantizando plenamente el consumo de agua potable”",
@@ -86,10 +90,10 @@
    "tema": "Medio ambiente y clima"
   },
   {
-   "titulo": "Anglo American y el Mapocho: utilidades aguas arriba, costos sociales aguas abajo",
-   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQy1LaFk4Y2RVR3VnZVNSalJPeC1PWjd1QjByTGhaQlVQS1BFMkxWbUthWXJuVEQ3MDlxY28zRnVfRkFWOXhsUnZaT1pEOFp5UGVlNFRGdndCcFdNWmluNGhHNUY0RTVIQk14STExRkFyeGpTQUVBZTdJSHZZc0E3MGVXb011RXFrLUZ6U2hGeFlxcExPbkQ2X1V2UlhLdWtjQ2RlV3FMY2d4aE1TcXZaYjJ1VGZyaVltOXE0bmd4cw?oc=5",
+   "titulo": "Calor extremo en Santiago: especialista de Corporación Ciudades plantea que plazas pequeñas pueden disminuir temperaturas",
+   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU1J1aVplakVuT0E4TGh5QkpKLXpLSXhMMk1JUzVXNTVrbllWUUVxZnFvcVlmLWY0eEhZVlphaEZtQnNwTlI3RE1qZlVoS0JiQ0ZnbzNRajhqUXRDYXk3ZHJWVVgyVEFOSnBoODJnWUs1RG1NRE9kWnhSOWpSeWJHTEd5d1h1MHpOdWlHV3ROX2hoTElTYTBGSWp0SFRldFQ0aXBMNkM1TXVYQmNxMHVhR1FXQkgwWkd6SHAtVGMwcTNhMzkxSF9WMUZqQkFmVUdmLTBkbWxzYTR0enF1d1FiV1RlcHFPLXBjSlRmeGFFenE?oc=5",
    "fuente": "El Desconcierto",
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "lado": "izquierda",
    "tema": "Medio ambiente y clima"
   },
@@ -99,20 +103,19 @@
    "fuente": "Radio Agricultura",
    "fecha": "2026-12-28",
    "lado": "derecha",
-   "tema": "Economía y costo de vida"
+   "tema": "Economía, trabajo y pensiones"
   },
   {
-   "titulo": "El primer año de José Antonio Kast en La Moneda cierra con un balance económico complejo. El Banco Central proyecta que Chile terminará 2026 en recesión, y tres temas marcaron la pauta del gobierno: el bencinazo, la caíd",
-   "enlace": "https://www.instagram.com/p/Dhc02l5D_qa/",
-   "fuente": "El Desconcierto",
-   "fecha": "2026-12-27",
+   "titulo": "ASOF: “La autoridad está matando a la pequeña agricultura campesina”",
+   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObjFIUElDLXRFWGt5d2JtWnJsV0F1UDBZOE10cWI3bVk3aDI2bXEtZ3hxNkRZVlpJbkt6WTFrR0NNOXhUSWxFdkVnWGlESHZ3c1lJeG5HV1lJQVlGa29BeWs2OHROYTBnMmJvUmtXUHRTSmh1cGEyREctb0dpOVdIbzdPQS1CanhJUnBUXy13?oc=5",
+   "fuente": "El Siglo",
+   "fecha": "2026-12-29",
    "lado": "izquierda",
-   "tema": "Economía y costo de vida"
+   "tema": "Economía, trabajo y pensiones"
   }
  ],
  "en_revision": [
-  "inclinacion",
-  "serie",
-  "trascendio"
+  "busquedas",
+  "serie"
  ]
 }

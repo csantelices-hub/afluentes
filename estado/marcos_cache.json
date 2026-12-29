@@ -1414,10 +1414,10 @@
   "por": "ia"
  },
  "gobi-2aaa9e309907": {
-  "nombre": "Renuncia del presidente de ENAP Cristián Muga",
+  "nombre": "Renuncia de Cristián Muga en ENAP",
   "busqueda": "Cristián Muga",
-  "marco": "conflicto",
-  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga, presidente del directorio de ENAP, tras conocerse que integraba la defensa del CEO de Anglo American en la crisis ambiental del río Mapocho; Muga confirmó su salida.",
+  "marco": "responsabilidad",
+  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga como presidente del directorio de ENAP tras conocerse que integra la defensa del CEO de Anglo American en la crisis del río Mapocho.",
   "por": "ia"
  },
  "trab-c3cb31705973": {
@@ -1435,10 +1435,10 @@
   "por": "ia"
  },
  "medi-125be268545f": {
-  "nombre": "Muerte de aves y peces por contaminación del Mapocho",
-  "busqueda": "Mapocho",
-  "marco": "seguridad",
-  "resumen": "El Club de Golf Los Leones, en Las Condes, confirmó la muerte de cisnes, patos silvestres y peces en su laguna, que se abastecía del río Mapocho, en medio de la contaminación del río y con intervención del SAG y la PDI.",
+  "nombre": "Muerte de aves y peces en Club de Golf Los Leones",
+  "busqueda": "Los Leones",
+  "marco": "responsabilidad",
+  "resumen": "Investigan la muerte de cisnes, patos y peces en la laguna del Club de Golf Los Leones, en Las Condes, con la PDI y el SAG tomando muestras para determinar si se relaciona con la contaminación del río Mapocho tras los derrames de Los Bronces.",
   "por": "ia"
  },
  "medi-56a4835e0dbb": {
@@ -1484,10 +1484,10 @@
   "por": "ia"
  },
  "gobi-35d28e7697c2": {
-  "nombre": "Encuestas de aprobación del presidente Kast",
+  "nombre": "Caída de la aprobación del presidente Kast",
   "busqueda": "Pulso Ciudadano",
-  "marco": "responsabilidad",
-  "resumen": "Varias encuestas de diciembre registran una caída de la aprobación del presidente José Antonio Kast, con cifras que van del 15% al 17,1% y desaprobación de hasta 75%.",
+  "marco": "conflicto",
+  "resumen": "Las encuestas Pulso Ciudadano y Criteria registran una fuerte caída en la aprobación del presidente José Antonio Kast, con niveles de desaprobación cercanos al 75%, y atribuyen parte de la responsabilidad a su gobierno por la crisis del Mapocho.",
   "por": "ia"
  },
  "trab-c6f2674af01b": {
@@ -1554,10 +1554,10 @@
   "por": "ia"
  },
  "medi-27b9264000ae": {
-  "nombre": "Crisis del río Mapocho y lechugas",
+  "nombre": "Reapertura de bocatomas y venta de lechugas del Mapocho",
   "busqueda": "Mapocho",
   "marco": "seguridad",
-  "resumen": "Tras la emergencia por contaminación con cobre en el río Mapocho, el Gobierno reabrió las bocatomas de riego pero mantuvo la restricción a la venta de lechugas regadas con sus aguas, salvo en un predio excluido.",
+  "resumen": "El Gobierno reabrió las bocatomas del río Mapocho tras la emergencia por contaminación con cobre y levantó la restricción de venta de lechugas regadas con sus aguas, salvo un predio excluido. Los medios de izquierda y de derecha lo presentan con énfasis distintos: la izquierda cuestiona que la emergencia no haya terminado y que las lechugas se pongan a la venta, mientras la derecha valora la reapertura como una buena noticia para los agricultores.",
   "por": "ia"
  },
  "medi-39bb020747ec": {
@@ -1600,6 +1600,146 @@
   "busqueda": "El Niño",
   "marco": "seguridad",
   "resumen": "El fenómeno de El Niño provoca lluvias, inundaciones, deslizamientos y decretos de emergencia en Ecuador, Perú, Paraguay y otros países de Sudamérica, con decenas de fallecidos y miles de afectados. Algunos titulares también advierten sobre efectos en la pesca, la agricultura y las temperaturas en Chile.",
+  "por": "ia"
+ },
+ "medi-21d66104c716": {
+  "nombre": "Manganeso en el río Maipo tras derrames de Los Bronces",
+  "busqueda": "manganeso Maipo",
+  "marco": "seguridad",
+  "resumen": "Estudios detectaron concentraciones de manganeso sobre la norma de agua para riego en el río Maipo, y el gobernador Mundaca pidió una alerta sanitaria mientras el gobierno dice que los niveles están dentro de los rangos históricos.",
+  "por": "ia"
+ },
+ "ener-a3d61f91d42c": {
+  "nombre": "Crisis de descargas mineras en Los Bronces",
+  "busqueda": "Los Bronces",
+  "marco": "responsabilidad",
+  "resumen": "Tras las descargas desde la faena Los Bronces de Anglo American que contaminaron el río Mapocho, autoridades, expertos y medios debaten sobre responsabilidades, el riesgo de nuevas descargas y los efectos ambientales y económicos.",
+  "por": "ia"
+ },
+ "medi-22ab271eeff5": {
+  "nombre": "Paralización de la faena Los Bronces",
+  "busqueda": "Los Bronces",
+  "marco": "responsabilidad",
+  "resumen": "El Segundo Tribunal Ambiental autorizó a la SMA a extender la paralización de la faena de Anglo American Los Bronces hasta el 15 de enero, tras la contaminación del río Mapocho. Los titulares no cuentan con claridad un contraste entre posturas.",
+  "por": "ia"
+ },
+ "medi-248a9ce21989": {
+  "nombre": "Derrame de Los Bronces en el Mapocho",
+  "busqueda": "Mapocho",
+  "marco": "responsabilidad",
+  "resumen": "Un derrame de solución ácida y metales desde la mina Los Bronces de Anglo American contaminó el río Mapocho, con efectos en la agricultura, la fauna y la salud, y con investigaciones y reacciones de autoridades.",
+  "por": "ia"
+ },
+ "medi-1473c2c8bbec": {
+  "nombre": "Filtraciones ácidas de Los Bronces al estero San Francisco",
+  "busqueda": "Los Bronces",
+  "marco": "responsabilidad",
+  "resumen": "Anglo American reconoce que continúan las filtraciones de solución ácida y metales desde la faena Los Bronces hacia el estero San Francisco, afluente del río Mapocho, y que no mide directamente el volumen descargado; el ministro de Minería, Daniel Mas, admite vertidos pero los minimiza como \"un poquito de material\", y la faena fue clausurada.",
+  "por": "ia"
+ },
+ "medi-c531c31c4732": {
+  "nombre": "Pedido de estado de catástrofe por derrame en el Mapocho",
+  "busqueda": "Mapocho",
+  "marco": "conflicto",
+  "resumen": "Tras el derrame de la mina Los Bronces en el río Mapocho, Claudio Orrego, Jaime Mañalich y la oposición piden declarar estado de catástrofe, mientras el Gobierno lo rechaza por no aportar a la solución.",
+  "por": "ia"
+ },
+ "medi-52c8c4dc180d": {
+  "nombre": "Alertas tempranas preventivas por riesgo de incendios forestales",
+  "busqueda": "alerta temprana",
+  "marco": "seguridad",
+  "resumen": "Senapred y otras autoridades declaran alertas tempranas preventivas en distintas regiones de Chile por altas temperaturas y riesgo de incendios forestales, mientras se reportan focos activos y despliegues de brigadas, aeronaves y el Ejército.",
+  "por": "ia"
+ },
+ "medi-c953c71ba82b": {
+  "nombre": "Contaminación del río Mapocho y sus responsables",
+  "busqueda": "Mapocho",
+  "marco": "responsabilidad",
+  "resumen": "La contaminación del río Mapocho provocó cierres de parques, alertas sobre hortalizas y daños a la fauna, y ha derivado en querellas y acusaciones contra Anglo American.",
+  "por": "ia"
+ },
+ "medi-471ec6e0334b": {
+  "nombre": "Efectos de El Niño en Sudamérica y Chile",
+  "busqueda": "El Niño",
+  "marco": "seguridad",
+  "resumen": "Medios chilenos y sudamericanos informan sobre lluvias, inundaciones, deslizamientos y pérdidas humanas en Ecuador, Perú, Paraguay, Bolivia y Argentina asociados al fenómeno de El Niño, con efectos también sobre la pesca, la agricultura y las temperaturas en Chile.",
+  "por": "ia"
+ },
+ "medi-b28607f7bf87": {
+  "nombre": "Prohibición de baño por fragata portuguesa en playas",
+  "busqueda": "fragata portuguesa",
+  "marco": "seguridad",
+  "resumen": "Autoridades sanitarias de varias regiones de Chile, principalmente Biobío, prohibieron o restringieron el baño en decenas de playas por la presencia de fragata portuguesa, y algunas levantaron luego la medida en comunas donde el animal ya no se detecta.",
+  "por": "ia"
+ },
+ "medi-22beaded7586": {
+  "nombre": "Crisis hídrica del derrame de Los Bronces en el Mapocho",
+  "busqueda": "Mapocho",
+  "marco": "responsabilidad",
+  "resumen": "El derrame de la minera Los Bronces en el río Mapocho genera consultas sobre cuentas de agua, cultivos regados con sus aguas y responsabilidades de Aguas Andinas y Anglo American.",
+  "por": "ia"
+ },
+ "ener-a69b03111086": {
+  "nombre": "Clausura temporal de la mina Los Bronces",
+  "busqueda": "Los Bronces",
+  "marco": "responsabilidad",
+  "resumen": "El ministro de Minería, Daniel Mas, confirmó la clausura temporal de la mina Los Bronces por orden de Sernageomin, tras el incumplimiento de medidas de seguridad impuestas a Anglo American.",
+  "por": "ia"
+ },
+ "depo-5ac17aa2bb09": {
+  "nombre": "Fichaje de Maximiliano Falcón a Everton",
+  "busqueda": "Maximiliano Falcón",
+  "marco": "conflicto",
+  "resumen": "Everton oficializó la llegada de Maximiliano Falcón, cedido por un año desde el Inter Miami, mientras varios titulares y medios comentan que el jugador no volvió a Colo Colo y rodean de mercado de fichajes del club cacique.",
+  "por": "ia"
+ },
+ "prob-28a65092c3ac": {
+  "nombre": "Renuncia de Cristián Muga en ENAP",
+  "busqueda": "Cristián Muga",
+  "marco": "responsabilidad",
+  "resumen": "El Presidente José Antonio Kast pidió la renuncia de Cristián Muga como presidente del directorio de ENAP tras su participación en la defensa del CEO de Anglo American, y Consuelo Raby asumió como presidenta interina.",
+  "por": "ia"
+ },
+ "econ-780baa73155b": {
+  "nombre": "Bono Extraordinario de Apoyo a la Niñez",
+  "busqueda": "bono por hijo",
+  "marco": "economia",
+  "resumen": "El Congreso aprobó el Bono Extraordinario de Apoyo a la Niñez, de hasta $100 mil por hijo, que beneficiará a cerca de 2,9 millones de niños y adolescentes, con pago a partir de enero.",
+  "por": "ia"
+ },
+ "prob-462f7ba168c0": {
+  "nombre": "Destitución de jueces por viajar con licencia médica",
+  "busqueda": "licencias médicas",
+  "marco": "responsabilidad",
+  "resumen": "La Corte Suprema removió a 18 jueces que viajaron al extranjero mientras estaban con licencia médica.",
+  "por": "ia"
+ },
+ "salu-923c8f3e553e": {
+  "nombre": "Salud de la diputada Gloria Naveillán",
+  "busqueda": "Gloria Naveillán",
+  "marco": "salud",
+  "resumen": "La diputada Gloria Naveillán (Partido Nacional Libertario) permanece hospitalizada en estado grave en el Instituto Nacional del Tórax, en coma inducido y conectada a ventilación mecánica, según actualizaciones de su partido, familiares y el senador Johannes Kaiser, quien pidió oraciones por ella.",
+  "por": "ia"
+ },
+ "inte-43979bb1fc2b": {
+  "nombre": "Ataque de Estados Unidos y ruptura diplomática con Cuba",
+  "busqueda": "Cuba Estados Unidos",
+  "marco": "conflicto",
+  "resumen": "Cuba rompió relaciones diplomáticas con Estados Unidos tras un ataque militar en La Habana ordenado por el gobierno de Donald Trump, y convocó manifestaciones y pidió una sesión urgente de la ONU. Los medios de izquierda y de derecha lo presentan con encuadres distintos: los primeros enfatizan la agresión estadounidense, y los segundos, el ataque militar como respuesta a un supuesto programa de drones.",
+  "por": "ia"
+ },
+ "medi-082075bfd170": {
+  "nombre": "Cierre de parques y piscina por contaminación del Mapocho",
+  "busqueda": "Mapocho",
+  "marco": "seguridad",
+  "resumen": "Parquemet y la Municipalidad de Santiago anunciaron el cierre preventivo de la piscina Tupahue, el Parque de la Familia y el Parque Los Reyes por la contaminación del río Mapocho.",
+  "por": "ia"
+ },
+ "medi-ba293bcfecce": {
+  "nombre": "Avisos de altas temperaturas en regiones",
+  "busqueda": "altas temperaturas",
+  "marco": "seguridad",
+  "resumen": "La Dirección Meteorológica emite y actualiza avisos por altas temperaturas de hasta 36 °C en varias regiones del país, con calor hasta Año Nuevo, en medio de preocupación por deshielos en la zona de Los Bronces.",
   "por": "ia"
  }
 }

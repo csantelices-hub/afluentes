@@ -1,113 +1,81 @@
 {
- "fecha": "2026-12-28",
- "candidatas": 24,
+ "fecha": "2026-12-29",
+ "candidatas": 34,
  "detalle": [
-  {
-   "id": "medi-8d173fcb52a0",
-   "tema": "medio_ambiente",
-   "nombre": "Crisis ambiental del río Mapocho",
-   "fuentes": [
-    178,
-    45
-   ],
-   "queda": true,
-   "motivo": "la IA dijo mezcla, pero 92 % de la muestra es la misma noticia",
-   "ejemplos": [
-    "Minería Al Día | Crisis ambiental en el río Mapocho por derrames en Los Bronces",
-    "Chile se moviliza contra la destrucción ambiental por Anglo American y Kast tras la crisis del río Mapocho",
-    "Todo sobre contaminación del rio"
-   ]
-  },
-  {
-   "id": "otro-5bfc1e99c93a",
-   "tema": "otros",
-   "nombre": "Saludos navideños de medios y marcas",
-   "fuentes": [
-    57,
-    56
-   ],
-   "queda": false,
-   "motivo": "grupo grande con varios hechos distintos (57 fuentes; por ejemplo, todo un caso): sus titulares se vuelven a agrupar si faltan narrativas",
-   "ejemplos": [
-    "Feliz navidad a todos!! 🎄❤️",
-    "✨ ¡UNA MUY FELIZ NAVIDAD LES DESEA REDGOL! 🎄",
-    "¡FELIZ NAVIDAD PARA TODOS! 🎄🎅"
-   ]
-  },
-  {
-   "id": "depo-25d77480e64c",
-   "tema": "deporte_espectaculos",
-   "nombre": "Titulares navideños sin noticia común",
-   "fuentes": [
-    56,
-    40
-   ],
-   "queda": false,
-   "motivo": "grupo grande con varios hechos distintos (56 fuentes; por ejemplo, todo un caso): sus titulares se vuelven a agrupar si faltan narrativas",
-   "ejemplos": [
-    "La especial Navidad de Fernando Solabarrieta e Ivette Vergara tras complejo proceso del animador",
-    "❤️🎄 ¡Una Navidad muy especial para pauli_isabella y matiastorresgh ✨!",
-    "🎅🏼✨ Esta Navidad recibimos una visita muy especial en Megamedia 👀🫣"
-   ]
-  },
-  {
-   "id": "medi-147c593c9907",
-   "tema": "medio_ambiente",
-   "nombre": "Contaminación del río Mapocho y agua potable",
-   "fuentes": [
-    55,
-    40
-   ],
-   "queda": true,
-   "motivo": "coherente",
-   "ejemplos": [
-    "Alcalde de Peñaflor por calidad del agua tras contaminación del Mapocho: “No podemos tener ninguna seguridad",
-    "🚰 #Atacama | ¿Qué agua están consumiendo los vecinos de Vallenar?",
-    "Todo sobre contaminación agua"
-   ]
-  },
-  {
-   "id": "medi-789450063db6",
-   "tema": "medio_ambiente",
-   "nombre": "Avisos de altas temperaturas en regiones",
-   "fuentes": [
-    52,
-    32
-   ],
-   "queda": true,
-   "motivo": "coherente",
-   "ejemplos": [
-    "Emergencia en América Latina: el episodio más intenso de El Niño desde 1950 deja muertos, evacuados y calor extremo",
-    "Pronóstico del tiempo para Año Nuevo 2027 en Chile: calor extremo en el norte y lluvias en el sur",
-    "Entre lluvias y altas temperaturas: mantienen Alerta Roja por calor extremo en la Región de Antofagasta con máximas de hasta 30°C"
-   ]
-  },
   {
    "id": "medi-27b9264000ae",
    "tema": "medio_ambiente",
-   "nombre": "Crisis del río Mapocho y lechugas",
-   "fuentes": [
-    44,
-    40
-   ],
-   "queda": true,
-   "motivo": "coherente",
-   "ejemplos": [
-    "\"Las comunicaciones puede que no hayan sido las mejores\": el \"mea culpa\" de la ministra May Chomali tras los derrames en el río Mapocho",
-    "🔴La ministra de Salud, May Chomali, levantó la prohibición de venta de lechugas afectadas por la emergencia en el río Mapocho y autorizó rea",
-    "🔴La ministra de Salud, May Chomali, anunció el levantamiento de la restricción de venta de lechugas regadas con aguas del río Mapocho, tras "
-   ]
-  },
-  {
-   "id": "medi-39bb020747ec",
-   "tema": "medio_ambiente",
-   "nombre": "Derrame minero de Anglo American en el Mapocho",
+   "nombre": "Reapertura de bocatomas y venta de lechugas del Mapocho",
    "fuentes": [
     39,
     39
    ],
    "queda": true,
-   "motivo": "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas",
+   "motivo": "coherente",
+   "ejemplos": [
+    "Ministra Chomali por venta de lechugas: “El agua no tiene más cobre ni manganeso que lo que ha tenido históricamente”",
+    "Este 26 de diciembre, el Gobierno anunció el levantamiento de la restricción para comercializar lechugas regadas con aguas del río Mapocho. ",
+    "🔴La ministra de Salud, May Chomali, anunció el levantamiento de la restricción de venta de lechugas regadas con aguas del río Mapocho, tras "
+   ]
+  },
+  {
+   "id": "medi-21d66104c716",
+   "tema": "medio_ambiente",
+   "nombre": "Manganeso en el río Maipo tras derrames de Los Bronces",
+   "fuentes": [
+    36,
+    36
+   ],
+   "queda": true,
+   "motivo": "coherente",
+   "ejemplos": [
+    "Río Maipo: envían a CDE estudios que mostraron concentraciones de manganeso por sobre norma para riego",
+    "DGA cuestiona estudios sobre contaminación del río Maipo",
+    "Mundaca rebate a ministro Mas por contaminación del río Maipo y acusa \"impericia\" del Gobierno"
+   ]
+  },
+  {
+   "id": "ener-a3d61f91d42c",
+   "tema": "energia_mineria",
+   "nombre": "Crisis de descargas mineras en Los Bronces",
+   "fuentes": [
+    35,
+    35
+   ],
+   "queda": true,
+   "motivo": "coherente",
+   "ejemplos": [
+    "Ministro Mas descarta nuevas 'descargas operacionales' desde Los Bronces, pero reconoce 'escurrimientos remanentes'",
+    "Ministro Mas aclara que “no existen nuevas descargas” en Los Bronces",
+    "Sancionan con 8 UTA a Aguas Magallanes por descargas con coliformes sobre la norma en el canal Señoret"
+   ]
+  },
+  {
+   "id": "medi-22ab271eeff5",
+   "tema": "medio_ambiente",
+   "nombre": "Paralización de la faena Los Bronces",
+   "fuentes": [
+    33,
+    33
+   ],
+   "queda": true,
+   "motivo": "coherente",
+   "ejemplos": [
+    "Anglo American asegura que no retomará operaciones en Los Bronces hasta completar reparaciones",
+    "15 días hábiles más de paralización",
+    "Derrames en el río Mapocho: Anglo American confirma paralización de Los Bronces por otros 15 días hábiles"
+   ]
+  },
+  {
+   "id": "medi-248a9ce21989",
+   "tema": "medio_ambiente",
+   "nombre": "Derrame de Los Bronces en el Mapocho",
+   "fuentes": [
+    33,
+    33
+   ],
+   "queda": true,
+   "motivo": "coherente",
    "ejemplos": [
     "Derrame minero en el río Mapocho, Chile: expertos advierten efectos \"irreparables\" y a largo plazo",
     "«El derrame en el Mapocho nos ha liquidado un poco la esperanza»: el dramático balance de Óscar Contardo",
@@ -115,121 +83,153 @@
    ]
   },
   {
-   "id": "medi-4b759421e533",
+   "id": "medi-1473c2c8bbec",
    "tema": "medio_ambiente",
-   "nombre": "Crisis del río Mapocho y Aguas Andinas",
+   "nombre": "Filtraciones ácidas de Los Bronces al estero San Francisco",
    "fuentes": [
-    37,
-    37
+    31,
+    31
    ],
    "queda": true,
    "motivo": "coherente",
    "ejemplos": [
-    "Anglo American y el Mapocho: utilidades aguas arriba, costos sociales aguas abajo",
-    "Sancionan con 8 UTA a Aguas Magallanes por descargas con coliformes sobre la norma en el canal Señoret",
-    "Valdivia se moviliza en defensa del río Mapocho y de todas las aguas de nuestros territorios"
+    "Confirman más filtraciones de Los Bronces hacia el río Mapocho: 172.800 litros de solución industrial en 48 horas",
+    "El desastre no paró ni en Navidad: Anglo American admite que se le han escapado otros miles de litros de contaminantes",
+    "Anglo American reconoce nuevos vertimientos de soluciones ácidas al río Mapocho en Navidad"
    ]
   },
   {
-   "id": "otro-85e6d36acec5",
-   "tema": "otros",
-   "nombre": "Viejito Pascuero recorre Chile",
+   "id": "medi-c531c31c4732",
+   "tema": "medio_ambiente",
+   "nombre": "Pedido de estado de catástrofe por derrame en el Mapocho",
    "fuentes": [
-    29,
+    31,
     29
    ],
    "queda": true,
-   "motivo": "efeméride, pero con 29 fuentes: queda",
-   "ejemplos": [
-    "Pasó el Viejito Pascuero y nos ponemos en modo Año Nuevo",
-    "“Fiscalizando” al Viejito Pascuero",
-    "Anoche pillé al Viejito Pascuero revisando mi refrigerador… 👀🎄"
-   ]
-  },
-  {
-   "id": "econ-cf98929c6c46",
-   "tema": "economia",
-   "nombre": "Bono de apoyo a la niñez por hijo",
-   "fuentes": [
-    28,
-    28
-   ],
-   "queda": true,
    "motivo": "coherente",
    "ejemplos": [
-    "Bono de $100.000 sorprende a los chilenos antes de Año Nuevo: ¿cómo cobrar el beneficio?",
-    "Bono por hijo de hasta CLP$100.000 en Chile: quiénes recibirían el Bono de Apoyo a la Niñez y cómo se pagará",
-    "Bono de Apoyo a la Niñez: quiénes recibirán hasta $100 mil por hijo y cómo se paga"
+    "Claudio Orrego pide Estado de Catástrofe tras nuevos derrames: “No se puede depender de la buena voluntad de la empresa”",
+    "Gobierno descarta declarar estado de catástrofe por contaminación en el río Mapocho: “No aporta la solución”",
+    "Gobierno rechaza declarar estado de catástrofe por contaminación al Mapocho: “No aporta la solución”"
    ]
   },
   {
-   "id": "ener-11810e38239b",
-   "tema": "energia_mineria",
-   "nombre": "Titulares sin hecho común",
+   "id": "medi-52c8c4dc180d",
+   "tema": "medio_ambiente",
+   "nombre": "Alertas tempranas preventivas por riesgo de incendios forestales",
    "fuentes": [
-    25,
-    25
-   ],
-   "queda": false,
-   "motivo": "criterio del equipo: notas de servicio sin un hecho (anuncio, votación o polémica)",
-   "ejemplos": [
-    "SEREMI DE ENERGÍA ABORDÓ DESAFÍOS DEL GNC, SUBSIDIO ELÉCTRICO Y PROYECTOS DE GENERACIÓN PARA 2027",
-    "Invierno altiplánico 2026-2027: ¿Qué regiones del norte de Chile están en riesgo de aluviones?",
-    "Electrificación impulsa demanda de cobre hacia 2027"
-   ]
-  },
-  {
-   "id": "ener-304d041ccdbb",
-   "tema": "energia_mineria",
-   "nombre": "Derrame de Anglo American en Mapocho",
-   "fuentes": [
-    24,
-    11
-   ],
-   "queda": false,
-   "motivo": "mezcla (28 % de la muestra en la noticia principal)",
-   "ejemplos": [
-    "Hasta 10 años de cárcel y multas de US$15 millones: las sanciones que arriesgarían Anglo American y sus ejecutivos por derrames en Los Bronc",
-    "Minera habría arrojado 447 millones de litros contaminantes al Mapocho",
-    "Los Bronces perdería unos US$ 180 millones de ingresos por cada mes paralizado"
-   ]
-  },
-  {
-   "id": "inte-f9e0cc1b7b86",
-   "tema": "internacional",
-   "nombre": "Ataque de Estados Unidos a Cuba",
-   "fuentes": [
-    23,
+    31,
     23
    ],
    "queda": true,
    "motivo": "coherente",
    "ejemplos": [
-    "FOTOS | Así son los drones cubanos destruidos por Estados Unidos",
-    "¿Liberación o agresión? Qué piensan los cubanos del ataque de Estados Unidos y la tensión mundial",
-    "Irán condena el ataque de Estados Unidos contra una instalación militar en Cuba"
+    "«Anticípate al Fuego»: Crustasur impulsa campaña de prevención de incendios en Tomé junto a trabajadores, vecinos e instituciones",
+    "El fuego ya está entre nosotros",
+    "CONAF advierte condiciones propicias para la propagación de incendios en cinco comunas de La Araucanía"
    ]
   },
   {
-   "id": "econ-3eab124d54ce",
-   "tema": "economia",
-   "nombre": "Horarios de supermercados por Navidad y Año Nuevo",
+   "id": "medi-c953c71ba82b",
+   "tema": "medio_ambiente",
+   "nombre": "Contaminación del río Mapocho y sus responsables",
+   "fuentes": [
+    30,
+    29
+   ],
+   "queda": true,
+   "motivo": "coherente",
+   "ejemplos": [
+    "EXPERTOS DE LA UNIVERSIDAD DE CHILE ADVIERTEN RIESGOS PARA LA FAUNA POR CONTAMINACIÓN DEL RÍO MAPOCHO",
+    "Contaminación del río Mapocho: Veterinarios advierten que daños en la fauna podrían durar décadas",
+    "Ciclistas y familias marcharon en Santiago contra la contaminación del río Mapocho"
+   ]
+  },
+  {
+   "id": "medi-471ec6e0334b",
+   "tema": "medio_ambiente",
+   "nombre": "Efectos de El Niño en Sudamérica y Chile",
+   "fuentes": [
+    30,
+    30
+   ],
+   "queda": true,
+   "motivo": "coherente",
+   "ejemplos": [
+    "EL NIÑO PODRÍA ALTERAR LA DISPONIBILIDAD DE PESCADOS Y MARISCOS EN MAGALLANES",
+    "Fenómeno El Niño rompe récords históricos en 2026 y plantea desafíos para la agricultura chilena",
+    "¿Qué pescados podrían escasear en Chile? Los efectos de El Niño que preocupan a especialistas"
+   ]
+  },
+  {
+   "id": "medi-b28607f7bf87",
+   "tema": "medio_ambiente",
+   "nombre": "Prohibición de baño por fragata portuguesa en playas",
+   "fuentes": [
+    30,
+    30
+   ],
+   "queda": true,
+   "motivo": "coherente",
+   "ejemplos": [
+    "⚠️ ¡Atención si tienes pensado ir a la playa! Revisa cuáles son los sectores que mantienen prohibición de baño por presencia de fragata port",
+    "Fragata portuguesa obliga a prohibir el baño en 92 playas de Chile",
+    "Fragata portuguesa: mapa muestra en tiempo real las playas con prohibición de baño"
+   ]
+  },
+  {
+   "id": "medi-125be268545f",
+   "tema": "medio_ambiente",
+   "nombre": "Muerte de aves y peces en Club de Golf Los Leones",
+   "fuentes": [
+    28,
+    23
+   ],
+   "queda": true,
+   "motivo": "la IA dijo mezcla, pero 78 % de la muestra es la misma noticia",
+   "ejemplos": [
+    "La muerte de cisnes y peces en el Club de Golf Los Leones ha generado preocupación. Si bien aún no se confirma que esté relacionada con la c",
+    "Contaminación en el río Mapocho: Investigan muerte de fauna en Club de Golf Los Leones",
+    "SAG concreta toma de muestras para investigar muerte de aves y peces en Club de Golf Los Leones"
+   ]
+  },
+  {
+   "id": "medi-22beaded7586",
+   "tema": "medio_ambiente",
+   "nombre": "Crisis hídrica del derrame de Los Bronces en el Mapocho",
+   "fuentes": [
+    27,
+    22
+   ],
+   "queda": true,
+   "motivo": "coherente",
+   "ejemplos": [
+    "Anglo American y el Mapocho: utilidades aguas arriba, costos sociales aguas abajo",
+    "Valdivia se moviliza en defensa del río Mapocho y de todas las aguas de nuestros territorios",
+    "Una ola de calor en enero podría poner a prueba a Aguas Andinas, que opera sin seis plantas tras el derrame de Los Bronces."
+   ]
+  },
+  {
+   "id": "ener-405cd2154e2c",
+   "tema": "energia_mineria",
+   "nombre": "Mezcla de noticias sin tema común",
    "fuentes": [
     21,
-    21
+    0
    ],
    "queda": false,
-   "motivo": "criterio del equipo: notas de servicio sin un hecho (anuncio, votación o polémica)",
+   "motivo": "mezcla (la IA la nombró como mezcla)",
    "ejemplos": [
-    "Año Nuevo 2027: ¿A qué hora cerrarán los supermercados en Chile?",
-    "¿Hasta qué hora abre Unimarc este 24 de diciembre? Supermercados cerrarán antes por Nochebuena",
-    "¿Hasta qué hora abre Santa Isabel este 24 de diciembre? Supermercados cerrarán antes por Nochebuena"
+    "Descubren nueva especie de mamífero en el norte de Chile: vivió hace más de 10 millones de años",
+    "Nuevas tipologías para el SEIA",
+    "ZiJin La Arena anticipa permisos para proyecto de sulfuros de US$ 1,600 millones"
    ]
   },
   {
-   "id": "econ-1b294e8f839d",
-   "tema": "economia",
-   "nombre": "Reforma al mercado de capitales (MK4) despachada a ley",
+   "id": "ener-a69b03111086",
+   "tema": "energia_mineria",
+   "nombre": "Clausura temporal de la mina Los Bronces",
    "fuentes": [
     20,
     20
@@ -237,79 +237,303 @@
    "queda": true,
    "motivo": "coherente",
    "ejemplos": [
-    "Nuevas reglas para el mercado de capitales",
-    "Un peligro de la reforma al mercado de capitales ‼️",
-    "Congreso despacha reforma al Mercado de Capitales y Financiamiento de la Casa Propia"
+    "Ministro Mas confirma incumplimientos de Anglo American y anuncia cierre de Los Bronces por orden de Sernageomin",
+    "Los Bronces se cierra hasta nuevo aviso: ministro Mas confirma la medida tras incumplimientos de Anglo American",
+    "Ministro de Minería anuncia clausura de mina Los Bronces tras incumplimientos de Anglo American"
    ]
   },
   {
-   "id": "tecn-e03335f0a4da",
-   "tema": "tecnologia",
-   "nombre": "Debate sobre inteligencia artificial en Chile",
+   "id": "ener-48e487e0c12c",
+   "tema": "energia_mineria",
+   "nombre": "Electrificación de General Lagos",
    "fuentes": [
-    20,
-    3
+    16,
+    5
    ],
    "queda": false,
-   "motivo": "mezcla (16 % de la muestra en la noticia principal)",
+   "motivo": "mezcla (28 % de la muestra en la noticia principal)",
    "ejemplos": [
-    "¿Podría la inteligencia artificial convertirse en una amenaza para la humanidad?",
-    "El negocio de la inteligencia artificial a costa del periodismo local",
-    "Opinión | 🤖 ¿Quién gana y quién asume los costos del impulso a la inteligencia artificial en Chile?"
+    "Presidente Kast y CGE inauguran histórico proyecto de electrificación rural en General Lagos",
+    "Presidente Kast y CGE inauguran proyecto de electrificación rural que entrega por primera vez energía continua a la comuna de General Lagos",
+    "CGE electrifica General Lagos: primera red de distribución en última comuna sin servicio eléctrico"
+   ]
+  },
+  {
+   "id": "ener-97e6bfcd796d",
+   "tema": "energia_mineria",
+   "nombre": "Mezcla de noticias distintas",
+   "fuentes": [
+    14,
+    0
+   ],
+   "queda": false,
+   "motivo": "mezcla (la IA la nombró como mezcla)",
+   "ejemplos": [
+    "“El responsable es Anglo American”: Presidente Kast endurece sus críticas por crisis en Los Bronces",
+    "Pdte. Kast por derrames de Los Bronces: “La responsable de esta crisis es la empresa Anglo American”",
+    "“El responsable de esta crisis es Anglo American”: Presidente Kast se refiere a la emergencia ambiental por derrames de Los Bronces"
+   ]
+  },
+  {
+   "id": "depo-5ac17aa2bb09",
+   "tema": "deporte_espectaculos",
+   "nombre": "Fichaje de Maximiliano Falcón a Everton",
+   "fuentes": [
+    39,
+    32
+   ],
+   "queda": true,
+   "motivo": "coherente",
+   "ejemplos": [
+    "La exigencia de Maximiliano Romero que tomó por sorpresa a Colo Colo: \"Así se sentenció la historia\"",
+    "Maxi Romero deja Colo Colo y ficha por el Club León en una sorpresiva incorporación",
+    "Maximiliano Romero deja Colo-Colo y pavimenta el camino a la llegada de Bruno Barticciotto"
+   ]
+  },
+  {
+   "id": "prob-28a65092c3ac",
+   "tema": "probidad_justicia",
+   "nombre": "Renuncia de Cristián Muga en ENAP",
+   "fuentes": [
+    37,
+    30
+   ],
+   "queda": true,
+   "motivo": "coherente",
+   "ejemplos": [
+    "Consuelo Raby asume como presidenta interina del directorio de ENAP tras polémica salida de Cristián Muga",
+    "Quién es Consuelo Raby, la abogada que reemplaza a Cristián Muga en la presidencia de Enap",
+    "Enap: ¿quién da la cara por Concón? Cristián Muga dejó la presidencia del directorio de Enap el miércoles, a petición del Presidente Kast, t"
+   ]
+  },
+  {
+   "id": "econ-780baa73155b",
+   "tema": "economia",
+   "nombre": "Bono Extraordinario de Apoyo a la Niñez",
+   "fuentes": [
+    35,
+    31
+   ],
+   "queda": true,
+   "motivo": "coherente",
+   "ejemplos": [
+    "Bono por hijo de hasta $100.000: sube a los 16 años y se pagará en la primera quincena de enero",
+    "Bono de Apoyo a la Niñez: quiénes recibirán hasta $100 mil por hijo y cómo se paga",
+    "Bono a la Niñez se paga en enero de 2027: quiénes pueden obtener hasta $100 mil por hijo sin postular"
+   ]
+  },
+  {
+   "id": "tecn-315b1e89504a",
+   "tema": "tecnologia",
+   "nombre": "",
+   "fuentes": [
+    24,
+    0
+   ],
+   "queda": false,
+   "motivo": "mezcla sin noticia común (la IA no la nombró)",
+   "ejemplos": [
+    "Una conversación típica con inteligencia artificial consume una fracción de una cucharadita de agua, según un estudio de Sustainable AI Grou",
+    "Antes de la inteligencia artificial, la inteligencia natural",
+    "¿Podría la inteligencia artificial convertirse en una amenaza para la humanidad?"
+   ]
+  },
+  {
+   "id": "gobi-2aaa9e309907",
+   "tema": "gobierno_politica",
+   "nombre": "Renuncia de Cristián Muga en ENAP",
+   "fuentes": [
+    23,
+    22
+   ],
+   "queda": true,
+   "motivo": "coherente",
+   "ejemplos": [
+    "⭕ El ministro vocero de Gobierno, Gonzalo Arenas, sostuvo que el Ejecutivo solicitó la renuncia de Cristián Muga a la presidencia de ENAP en",
+    "Ministro Mas evita responder cuándo se enteró Kast de representación de Muga a Anglo American",
+    "Ministro Mas elude precisar cuándo Kast supo que Muga representaba a Anglo American"
+   ]
+  },
+  {
+   "id": "esti-bd2cffa46732",
+   "tema": "estilo_vida",
+   "nombre": "",
+   "fuentes": [
+    22,
+    0
+   ],
+   "queda": false,
+   "motivo": "mezcla sin noticia común (la IA no la nombró)",
+   "ejemplos": [
+    "Pasó el Viejito Pascuero y nos ponemos en modo Año Nuevo",
+    "Punta Arenas celebra la Navidad: niños y familias disfrutaron de la llegada del Viejito Pascuero",
+    "🎄 ¿Cómo las trató el Viejito Pascuero? ¡Te leemos! 🎁😋"
+   ]
+  },
+  {
+   "id": "gobi-af39339932d7",
+   "tema": "gobierno_politica",
+   "nombre": "",
+   "fuentes": [
+    21,
+    21
+   ],
+   "queda": false,
+   "motivo": "mezcla sin noticia común (la IA no la nombró)",
+   "ejemplos": [
+    "⭕ La Cámara de Diputadas y Diputados aprobó un proyecto de resolución que solicita la renuncia de la ministra de Medio Ambiente, Francisca T",
+    "#Actualidad | La Cámara de Diputados aprobó un proyecto de resolución que solicita la renuncia de la ministra de Medio Ambiente, Francisca T",
+    "🟠En medio de la emergencia ambiental en el río Mapocho, la Cámara de Diputadas y Diputados aprobó solicitar la renuncia de la ministra de Me"
+   ]
+  },
+  {
+   "id": "prob-462f7ba168c0",
+   "tema": "probidad_justicia",
+   "nombre": "Destitución de jueces por viajar con licencia médica",
+   "fuentes": [
+    21,
+    21
+   ],
+   "queda": true,
+   "motivo": "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas",
+   "ejemplos": [
+    "El hoy exjuez de familia Diego Illanes viajó a España por estudios, período en que presentó licencias y arbitró combates de boxeo. El magist",
+    "La Suprema divulgará este lunes la lista de jueces apartados por viajar mientras tenían licencia médica",
+    "Golpe en Poder Judicial: Suprema destituye a 18 jueces por viajar mientras estaban con licencia médica"
+   ]
+  },
+  {
+   "id": "salu-923c8f3e553e",
+   "tema": "salud",
+   "nombre": "Salud de la diputada Gloria Naveillán",
+   "fuentes": [
+    21,
+    21
+   ],
+   "queda": true,
+   "motivo": "coherente",
+   "ejemplos": [
+    "Actualizan estado de salud de la diputada Gloria Naveillan: intubada y en coma inducido",
+    "La diputada del Partido Nacional Libertario, Gloria Naveillán, continúa internada en estado grave en el Instituto Nacional del Tórax. La par",
+    "A cinco días de su hospitalización, la diputada Gloria Naveillan permanece en estado grave en el Instituto Nacional del Tórax, en Santiago. "
+   ]
+  },
+  {
+   "id": "inte-8ed159d787e4",
+   "tema": "internacional",
+   "nombre": "",
+   "fuentes": [
+    20,
+    20
+   ],
+   "queda": false,
+   "motivo": "mezcla sin noticia común (la IA no la nombró)",
+   "ejemplos": [
+    "Canadá, Brasil y México ponen a prueba su alianza regional tras el ataque de EE.UU. a Cuba",
+    "Ataque de EE.UU. a Cuba: \"Es un nuevo capítulo en una historia que Cuba conoce muy bien\"",
+    "Sigue EN VIVO la conferencia de prensa de Trump tras el ataque de EE.UU. a Cuba"
+   ]
+  },
+  {
+   "id": "inte-43979bb1fc2b",
+   "tema": "internacional",
+   "nombre": "Ataque de Estados Unidos y ruptura diplomática con Cuba",
+   "fuentes": [
+    20,
+    19
+   ],
+   "queda": true,
+   "motivo": "coherente",
+   "ejemplos": [
+    "Cuba rompe relaciones diplomáticas con Estados Unidos y pide \"urgente convocatoria\" de la ONU",
+    "Cuba rompe relaciones diplomáticas con Estados Unidos",
+    "Cuba rompe relaciones diplomáticas con Estados Unidos y convoca marcha en La Habana"
+   ]
+  },
+  {
+   "id": "medi-e925ed242b01",
+   "tema": "medio_ambiente",
+   "nombre": "Pronóstico de calor y El Niño para 2027",
+   "fuentes": [
+    26,
+    10
+   ],
+   "queda": false,
+   "motivo": "mezcla (30 % de la muestra en la noticia principal)",
+   "ejemplos": [
+    "Invierno altiplánico 2026-2027: ¿Qué regiones del norte de Chile están en riesgo de aluviones?",
+    "Especialista advierte sobre altas temperaturas que traerá el verano 2027",
+    "Patagonia podría enfrentar un escenario de sequía crítico durante 2027"
+   ]
+  },
+  {
+   "id": "medi-831ea1c616bd",
+   "tema": "medio_ambiente",
+   "nombre": "",
+   "fuentes": [
+    24,
+    5
+   ],
+   "queda": false,
+   "motivo": "mezcla sin noticia común (la IA no la nombró)",
+   "ejemplos": [
+    "[El Desconcierto] Minería cierra 2026 marcada por derrames, contaminación del agua y flexibilización de exigencias ambientales – Fundación T",
+    "Ale Valle respalda a Mundaca:Tiene razón en molestarse, Kast hizo campaña contra medidas ambientales",
+    "Desde #Valdiviacl en la Región de Los Ríos, territorio que lamentablemente conoce de cerca el costo de las catástrofes ambientales, nuestra "
+   ]
+  },
+  {
+   "id": "medi-082075bfd170",
+   "tema": "medio_ambiente",
+   "nombre": "Cierre de parques y piscina por contaminación del Mapocho",
+   "fuentes": [
+    23,
+    23
+   ],
+   "queda": true,
+   "motivo": "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas",
+   "ejemplos": [
+    "Parque Natural Las Canteras de Saltos del Laja reabrirá este 1 de enero tras problemas de seguridad",
+    "“Mi lugar favorito es el Parque Nacional Conguillío”: Mauricio Oyarce, cofundador de la Fundación Cucharón Solidario",
+    "Energía admite que vecinos de Purranque no recibieron información oportuna por parque eólico"
+   ]
+  },
+  {
+   "id": "medi-ba293bcfecce",
+   "tema": "medio_ambiente",
+   "nombre": "Avisos de altas temperaturas en regiones",
+   "fuentes": [
+    20,
+    20
+   ],
+   "queda": true,
+   "motivo": "coherente",
+   "ejemplos": [
+    "Caluroso año nuevo: Emiten aviso por altas temperaturas en el Biobío y otras seis regiones",
+    "Emiten aviso por altas temperaturas en cuatro regiones",
+    "Hasta 33 grados: emiten aviso por altas temperaturas en la Región de Valparaíso"
+   ]
+  },
+  {
+   "id": "medi-ddfb548e79d0",
+   "tema": "medio_ambiente",
+   "nombre": "Cambio de gabinete y renuncia de Muga",
+   "fuentes": [
+    18,
+    2
+   ],
+   "queda": false,
+   "motivo": "mezcla (15 % de la muestra en la noticia principal)",
+   "ejemplos": [
+    "Lluvias en Chile: las imágenes de inundaciones, rescates y daños que dejó el temporal [PARTE 1]",
+    "📍 ANTOFAGASTA: ¡A expropiar la minera criminal! Las calles del centro de la capital minera gritaron contra Anglo American, el saqueo imperia",
+    "\"Que paguen los patrones de la miseria. No más Chile país de sacrificio\"."
    ]
   },
   {
    "id": "gobi-35d28e7697c2",
    "tema": "gobierno_politica",
-   "nombre": "Encuestas de aprobación del presidente Kast",
-   "fuentes": [
-    20,
-    19
-   ],
-   "queda": true,
-   "motivo": "coherente",
-   "ejemplos": [
-    "Kast se desploma al 17,1% de aprobación, ¿Cuáles son las razones?",
-    "Aprobación del Presidente Kast se desploma: el dato que complica su apuesta con el gabinete",
-    "Ni el cambio de gabinete frenó la caída: aprobación de José Antonio Kast se desploma 11 puntos en un mes según Criteria"
-   ]
-  },
-  {
-   "id": "ener-736d567b3a1b",
-   "tema": "energia_mineria",
-   "nombre": "Electrificación de General Lagos y Visviri",
-   "fuentes": [
-    19,
-    8
-   ],
-   "queda": true,
-   "motivo": "coherente",
-   "ejemplos": [
-    "Anuncian interrupción eléctrica en Doñihue mañana martes",
-    "Más de 18.000 hogares se encuentran afectados por corte de energía eléctrica",
-    "El Faro Fairway cumplió 106 años desde que encendió por primera vez su luz el 6 de diciembre de 1920. Ubicado en los islotes Fairway, en la "
-   ]
-  },
-  {
-   "id": "trab-c6f2674af01b",
-   "tema": "trabajo_pensiones",
-   "nombre": "Reajuste del sector público aprobado por el Congreso",
-   "fuentes": [
-    19,
-    15
-   ],
-   "queda": true,
-   "motivo": "coherente",
-   "ejemplos": [
-    "Reajuste al sector público: cuánto recibirán los trabajadores estatales en aguinaldos y bonos",
-    "Sueldos, aguinaldos y bonos: Todos los montos que contempla el reajuste del sector público",
-    "Más de $135 mil en bonos y aguinaldos para pensionados en 2027: revisa los montos aprobados por el Congreso"
-   ]
-  },
-  {
-   "id": "prob-c06bb6506de8",
-   "tema": "probidad_justicia",
-   "nombre": "Imputación del CEO de Anglo American",
+   "nombre": "Caída de la aprobación del presidente Kast",
    "fuentes": [
     19,
     19
@@ -317,216 +541,502 @@
    "queda": true,
    "motivo": "coherente",
    "ejemplos": [
-    "🔴 La Fiscalía investiga la crisis ambiental en Los Bronces y tomó declaración como imputado al CEO global de Anglo American, Duncan Wanblad.",
-    "Una mujer increpó en inglés al CEO global de Anglo American, Duncan Wanblad, tras su declaración como imputado ante la Fiscalía por el desas",
-    "⭕ El fiscal de Las Condes, Manuel Zará, quien investiga el caso del contaminación del río Mapocho desde la minera Los Bronces, se refirió a "
-   ]
-  },
-  {
-   "id": "medi-047ef2efa954",
-   "tema": "medio_ambiente",
-   "nombre": "Equipo especializado contra delitos ambientales",
-   "fuentes": [
-    34,
-    15
-   ],
-   "queda": false,
-   "motivo": "mezcla (40 % de la muestra en la noticia principal)",
-   "ejemplos": [
-    "Presentan querella por delitos ambientales contra Anglo American",
-    "Ministerio Público presenta equipo especializado contra delitos ambientales para investigar derrames de Los Bronces",
-    "PDI conforma equipo especializado en delitos medioambientales que asumirá tareas en derrame de Los Bronces"
-   ]
-  },
-  {
-   "id": "medi-7ade30de39c7",
-   "tema": "medio_ambiente",
-   "nombre": "Efectos de El Niño en la región",
-   "fuentes": [
-    30,
-    25
-   ],
-   "queda": true,
-   "motivo": "coherente",
-   "ejemplos": [
-    "Latinoamérica enfrenta una compleja emergencia climática durante las fiestas de fin de año debido a los efectos del fenómeno de El Niño, que",
-    "🔴Al menos 17 personas murieron el pasado viernes en Ecuador por deslizamientos de tierra en la provincia costera de Esmeraldas, en medio de ",
-    "El Niño amenaza la disponibilidad de pescados y mariscos: especies podrían cambiar su distribución"
-   ]
-  },
-  {
-   "id": "medi-125be268545f",
-   "tema": "medio_ambiente",
-   "nombre": "Muerte de aves y peces por contaminación del Mapocho",
-   "fuentes": [
-    30,
-    28
-   ],
-   "queda": true,
-   "motivo": "coherente",
-   "ejemplos": [
-    "El SAG analiza el agua de una laguna del Club de Golf Los Leones tras la muerte de aves",
-    "SAG realiza fiscalización y toma de muestras para investigar mortalidad de aves en Club de Golf Los Leones",
-    "Crisis del Mapocho: Club de Golf Los Leones reporta muerte de aves y peces en su laguna"
-   ]
-  },
-  {
-   "id": "econ-54a4d715dcba",
-   "tema": "economia",
-   "nombre": "Horarios de supermercados por Navidad 2026",
-   "fuentes": [
-    26,
-    26
-   ],
-   "queda": false,
-   "motivo": "criterio del equipo: notas de servicio sin un hecho (anuncio, votación o polémica)",
-   "ejemplos": [
-    "Un compresor puede explicar lo que ocurrió la madrugada del 25 de noviembre, pero no doce años sin una piscina de emergencia ni cinco años d",
-    "¿Abre Jumbo el 25 de diciembre? Esto es lo que debes saber sobre los supermercados en Navidad",
-    "¿Abre Unimarc el 25 de diciembre? Esto es lo que debes saber sobre los supermercados en Navidad"
+    "Kast cierra el año en crisis: por tercera semana consecutiva supera el 70% de desaprobación",
+    "Encuesta Criteria: 70% atribuye responsabilidad al gobierno de Kast por crisis del Mapocho y 57% a la administración anterior",
+    "Kast se desploma al 17,1% de aprobación, ¿Cuáles son las razones?"
    ]
   }
  ],
  "uniones": [
   {
-   "a": "Crisis ambiental del río Mapocho",
-   "b": "Contaminación del río Mapocho y agua potable",
+   "a": "Renuncia de Cristián Muga en ENAP",
+   "b": "Renuncia de Cristián Muga en ENAP",
+   "similitud": 0.61,
+   "por": "mismo nombre"
+  },
+  {
+   "a": "Reapertura de bocatomas y venta de lechugas del Mapocho",
+   "b": "Manganeso en el río Maipo tras derrames de Los Bronces",
    "similitud": 0.17,
    "por": "la IA las separó",
-   "relacion": "decision"
+   "relacion": "distinto"
   },
   {
-   "a": "Crisis ambiental del río Mapocho",
-   "b": "Imputación del CEO de Anglo American",
-   "similitud": 0.44,
+   "a": "Crisis de descargas mineras en Los Bronces",
+   "b": "Paralización de la faena Los Bronces",
+   "similitud": 0.09,
    "por": "la IA las separó",
    "relacion": "decision"
   },
   {
-   "a": "Bono de apoyo a la niñez por hijo",
-   "b": "Reajuste del sector público aprobado por el Congreso",
+   "a": "Crisis de descargas mineras en Los Bronces",
+   "b": "Filtraciones ácidas de Los Bronces al estero San Francisco",
+   "similitud": 0.08,
+   "por": "la IA las separó",
+   "relacion": "decision"
+  },
+  {
+   "a": "Crisis de descargas mineras en Los Bronces",
+   "b": "Clausura temporal de la mina Los Bronces",
+   "similitud": 0.05,
+   "por": "la IA las separó",
+   "relacion": "decision"
+  },
+  {
+   "a": "Paralización de la faena Los Bronces",
+   "b": "Filtraciones ácidas de Los Bronces al estero San Francisco",
+   "similitud": 0.12,
+   "por": "la IA las separó",
+   "relacion": "decision"
+  },
+  {
+   "a": "Derrame de Los Bronces en el Mapocho",
+   "b": "Clausura temporal de la mina Los Bronces",
+   "similitud": 0.02,
+   "por": "la IA las separó",
+   "relacion": "decision"
+  },
+  {
+   "a": "Filtraciones ácidas de Los Bronces al estero San Francisco",
+   "b": "Clausura temporal de la mina Los Bronces",
+   "similitud": 0.09,
+   "por": "la IA las separó",
+   "relacion": "decision"
+  },
+  {
+   "a": "Reapertura de bocatomas y venta de lechugas del Mapocho",
+   "b": "Crisis hídrica del derrame de Los Bronces en el Mapocho",
+   "similitud": 0.12,
+   "por": "ia",
+   "relacion": "efecto"
+  },
+  {
+   "a": "Derrame de Los Bronces en el Mapocho",
+   "b": "Contaminación del río Mapocho y sus responsables",
+   "similitud": 0.11,
+   "por": "ia",
+   "relacion": "relato"
+  },
+  {
+   "a": "Reapertura de bocatomas y venta de lechugas del Mapocho",
+   "b": "Derrame de Los Bronces en el Mapocho",
+   "similitud": 0.1,
+   "por": "ia",
+   "relacion": "mismo_hecho"
+  },
+  {
+   "a": "Paralización de la faena Los Bronces",
+   "b": "Clausura temporal de la mina Los Bronces",
+   "similitud": 0.09,
+   "por": "ia",
+   "relacion": "mismo_hecho"
+  },
+  {
+   "a": "Derrame de Los Bronces en el Mapocho",
+   "b": "Pedido de estado de catástrofe por derrame en el Mapocho",
+   "similitud": 0.07,
+   "por": "ia",
+   "relacion": "reaccion"
+  },
+  {
+   "a": "Derrame de Los Bronces en el Mapocho",
+   "b": "Muerte de aves y peces en Club de Golf Los Leones",
+   "similitud": 0.06,
+   "por": "ia",
+   "relacion": "efecto"
+  },
+  {
+   "a": "Reapertura de bocatomas y venta de lechugas del Mapocho",
+   "b": "Cierre de parques y piscina por contaminación del Mapocho",
+   "similitud": 0.13,
+   "por": "ia",
+   "relacion": "efecto"
+  },
+  {
+   "a": "Prohibición de baño por fragata portuguesa en playas",
+   "b": "(grupo) Minsal mantiene alerta: listado de playas con prohibición de baño por fragata portuguesa",
+   "similitud": 0.51,
+   "por": "completó (contenido)"
+  },
+  {
+   "a": "Salud de la diputada Gloria Naveillán",
+   "b": "(grupo) 'Nuestras oraciones están con ustedes': Siguen las muestras de apoyo para la diputada Gloria Naveill",
+   "similitud": 0.59,
+   "por": "completó (contenido)"
+  },
+  {
+   "a": "Reapertura de bocatomas y venta de lechugas del Mapocho",
+   "b": "(grupo) 🟠El ministro de Minería, Daniel Mas, se reunió con la CEO en Chile y ejecutivos de Anglo American pa",
+   "similitud": 0.24,
+   "por": "la IA las separó",
+   "relacion": "distinto"
+  },
+  {
+   "a": "Manganeso en el río Maipo tras derrames de Los Bronces",
+   "b": "(grupo) “Lamento haber tenido que tomar esta decisión”: ministra de Salud por restricción a la venta de lech",
+   "similitud": 0.18,
+   "por": "la IA las separó",
+   "relacion": "distinto"
+  },
+  {
+   "a": "Manganeso en el río Maipo tras derrames de Los Bronces",
+   "b": "(grupo) 🟠El ministro de Minería, Daniel Mas, se reunió con la CEO en Chile y ejecutivos de Anglo American pa",
+   "similitud": 0.16,
+   "por": "la IA las separó",
+   "relacion": "distinto"
+  },
+  {
+   "a": "Crisis de descargas mineras en Los Bronces",
+   "b": "(grupo) 🟠El ministro de Minería, Daniel Mas, se reunió con la CEO en Chile y ejecutivos de Anglo American pa",
+   "similitud": 0.16,
+   "por": "la IA las separó",
+   "relacion": "distinto"
+  },
+  {
+   "a": "Paralización de la faena Los Bronces",
+   "b": "(grupo) 🟠El ministro de Minería, Daniel Mas, se reunió con la CEO en Chile y ejecutivos de Anglo American pa",
+   "similitud": 0.26,
+   "por": "la IA las separó",
+   "relacion": "distinto"
+  },
+  {
+   "a": "Filtraciones ácidas de Los Bronces al estero San Francisco",
+   "b": "(grupo) 🟠El ministro de Minería, Daniel Mas, se reunió con la CEO en Chile y ejecutivos de Anglo American pa",
    "similitud": 0.28,
    "por": "la IA las separó",
    "relacion": "distinto"
   },
   {
-   "a": "Reforma al mercado de capitales (MK4) despachada a ley",
-   "b": "Reajuste del sector público aprobado por el Congreso",
-   "similitud": 0.17,
+   "a": "Alertas tempranas preventivas por riesgo de incendios forestales",
+   "b": "(grupo) La Dirección Meteorológica de Chile (DMC) emitió un nuevo aviso por altas temperaturas para los próx",
+   "similitud": 0.15,
    "por": "la IA las separó",
    "relacion": "distinto"
   },
   {
-   "a": "Contaminación del río Mapocho y agua potable",
-   "b": "Crisis del río Mapocho y Aguas Andinas",
-   "similitud": 0.23,
-   "por": "ia",
-   "relacion": "efecto"
+   "a": "Alertas tempranas preventivas por riesgo de incendios forestales",
+   "b": "(grupo) La Región Metropolitana enfrentará dos jornadas de altas temperaturas que podrían llevar los termóme",
+   "similitud": 0.19,
+   "por": "la IA las separó",
+   "relacion": "distinto"
   },
   {
-   "a": "Contaminación del río Mapocho y agua potable",
-   "b": "Crisis del río Mapocho y lechugas",
-   "similitud": 0.22,
-   "por": "ia",
-   "relacion": "efecto"
+   "a": "Fichaje de Maximiliano Falcón a Everton",
+   "b": "(grupo) 🎪 ¡La Mamita Grande volverá a las pantallas! Tras realizar las nuevas versiones de “El Señor de la Q",
+   "similitud": 0.3,
+   "por": "la IA las separó",
+   "relacion": "distinto"
   },
   {
-   "a": "Contaminación del río Mapocho y agua potable",
-   "b": "Derrame minero de Anglo American en el Mapocho",
-   "similitud": 0.16,
-   "por": "ia",
-   "relacion": "efecto"
+   "a": "Fichaje de Maximiliano Falcón a Everton",
+   "b": "(grupo) Universidad Católica va en serio por Ignacio Lago en difícil negociación con Colón",
+   "similitud": 0.3,
+   "por": "la IA las separó",
+   "relacion": "distinto"
   },
   {
-   "a": "Crisis ambiental del río Mapocho",
-   "b": "Imputación del CEO de Anglo American",
-   "similitud": 0.46,
+   "a": "Renuncia de Cristián Muga en ENAP",
+   "b": "(grupo) Daniela Villalobos, la mujer que tapó en garabatos en perfecto inglés al CEO global de Anglo America",
+   "similitud": 0.32,
    "por": "la IA las separó",
    "relacion": "decision"
   },
   {
-   "a": "Bono de apoyo a la niñez por hijo",
-   "b": "Reajuste del sector público aprobado por el Congreso",
-   "similitud": 0.28,
-   "por": "la IA las separó",
-   "relacion": "distinto"
-  },
-  {
-   "a": "Reforma al mercado de capitales (MK4) despachada a ley",
-   "b": "Reajuste del sector público aprobado por el Congreso",
-   "similitud": 0.17,
-   "por": "la IA las separó",
-   "relacion": "distinto"
-  },
-  {
-   "a": "Crisis ambiental del río Mapocho",
-   "b": "Muerte de aves y peces por contaminación del Mapocho",
+   "a": "Renuncia de Cristián Muga en ENAP",
+   "b": "(grupo) 🟠El ministro de Minería, Daniel Mas, se reunió con la CEO en Chile y ejecutivos de Anglo American pa",
    "similitud": 0.16,
-   "por": "ia",
-   "relacion": "efecto"
+   "por": "la IA las separó",
+   "relacion": "distinto"
+  },
+  {
+   "a": "Destitución de jueces por viajar con licencia médica",
+   "b": "(grupo) Suprema dará a conocer este lunes la nómina de jueces removidos por viajes con licencias médicas",
+   "similitud": 0.39,
+   "por": "la IA las separó",
+   "relacion": "distinto"
+  },
+  {
+   "a": "Ataque de Estados Unidos y ruptura diplomática con Cuba",
+   "b": "(grupo) Trinidad y Tobago rebaja el nivel de sus relaciones con Cuba y retira personal diplomático",
+   "similitud": 0.29,
+   "por": "la IA las separó",
+   "relacion": "distinto"
+  },
+  {
+   "a": "Avisos de altas temperaturas en regiones",
+   "b": "(grupo) El verano se toma una pausa: DMC advierte por probables tormentas eléctricas en cuatro regiones",
+   "similitud": 0.39,
+   "por": "completó (ia)",
+   "relacion": "prevencion"
+  },
+  {
+   "a": "Reapertura de bocatomas y venta de lechugas del Mapocho",
+   "b": "(grupo) “Lamento haber tenido que tomar esta decisión”: ministra de Salud por restricción a la venta de lech",
+   "similitud": 0.38,
+   "por": "completó (ia)",
+   "relacion": "relato"
+  },
+  {
+   "a": "Ataque de Estados Unidos y ruptura diplomática con Cuba",
+   "b": "(grupo) El Ejército de Estados Unidos ejecutó un ataque aéreo sobre instalaciones militares y navales en el ",
+   "similitud": 0.36,
+   "por": "completó (ia)",
+   "relacion": "mismo_hecho"
+  },
+  {
+   "a": "Ataque de Estados Unidos y ruptura diplomática con Cuba",
+   "b": "(grupo) La reacción en Cuba tras ataque de Estados Unidos: \"Patria o muerte, venceremos\"",
+   "similitud": 0.35,
+   "por": "completó (ia)",
+   "relacion": "mismo_hecho"
+  },
+  {
+   "a": "Ataque de Estados Unidos y ruptura diplomática con Cuba",
+   "b": "(grupo) Trump afirma que EEUU lanzó un \"ataque de precisión\" contra objetivos militares en Cuba",
+   "similitud": 0.35,
+   "por": "completó (ia)",
+   "relacion": "mismo_hecho"
+  },
+  {
+   "a": "Avisos de altas temperaturas en regiones",
+   "b": "(grupo) La Dirección Meteorológica de Chile (DMC) emitió un nuevo aviso por altas temperaturas para los próx",
+   "similitud": 0.35,
+   "por": "completó (ia)",
+   "relacion": "prevencion"
+  },
+  {
+   "a": "Ataque de Estados Unidos y ruptura diplomática con Cuba",
+   "b": "(grupo) #Internacional | El Presidente de Estados Unidos, Donald Trump, defendió el ataque militar contra Cu",
+   "similitud": 0.33,
+   "por": "completó (ia)",
+   "relacion": "reaccion"
+  },
+  {
+   "a": "Ataque de Estados Unidos y ruptura diplomática con Cuba",
+   "b": "(grupo) Qué se sabe del bombardeo de Estados Unidos contra Cuba liderado por Trump",
+   "similitud": 0.33,
+   "por": "completó (ia)",
+   "relacion": "mismo_hecho"
+  },
+  {
+   "a": "Paralización de la faena Los Bronces",
+   "b": "(grupo) 👉 Mauricio Lorca, director del Servicio Nacional de Geología y Minería (Sernageomin), conversó con E",
+   "similitud": 0.3,
+   "por": "completó (ia)",
+   "relacion": "mismo_hecho"
+  },
+  {
+   "a": "Filtraciones ácidas de Los Bronces al estero San Francisco",
+   "b": "(grupo) #Actualidad | La emergencia ambiental vinculada a Los Bronces continúa sin estar contenida, pese a l",
+   "similitud": 0.29,
+   "por": "completó (ia)",
+   "relacion": "relato"
+  },
+  {
+   "a": "Ataque de Estados Unidos y ruptura diplomática con Cuba",
+   "b": "(grupo) #Internacional | El viceministro de Relaciones Exteriores de Cuba, Carlos Fernández de Cossío, se pr",
+   "similitud": 0.29,
+   "por": "completó (ia)",
+   "relacion": "reaccion"
+  },
+  {
+   "a": "Avisos de altas temperaturas en regiones",
+   "b": "(grupo) La Región Metropolitana enfrentará dos jornadas de altas temperaturas que podrían llevar los termóme",
+   "similitud": 0.27,
+   "por": "completó (ia)",
+   "relacion": "prevencion"
   }
  ],
  "uniones_previas": [
   {
-   "a": "Cronología de la emergencia: los 26 días de la crisis ambiental en el Mapocho",
-   "b": "Todo sobre Contaminación río Mapocho en video, fotos y más",
-   "similitud": 0.3,
-   "por": "antes de la IA"
-  },
-  {
-   "a": "Cronología de la emergencia: los 26 días de la crisis ambiental en el Mapocho",
-   "b": "Todo sobre Anglo American en video, fotos y más",
-   "similitud": 0.29,
-   "por": "antes de la IA"
-  },
-  {
-   "a": "Cronología de la emergencia: los 26 días de la crisis ambiental en el Mapocho",
-   "b": "Sernageomin ordena clausura de la mina Los Bronces de Anglo American por crisis ambiental",
-   "similitud": 0.26,
-   "por": "antes de la IA"
-  },
-  {
-   "a": "Cronología de la emergencia: los 26 días de la crisis ambiental en el Mapocho",
-   "b": "Anglo American y el Gobierno coordinarán compensaciones para los afectados por la crisis del Mapocho",
+   "a": "La semana en que la contaminación del Río Mapocho nos sobrepasó",
+   "b": "Gobierno invocará Ley de Seguridad del Estado para querellarse contra Anglo American",
    "similitud": 0.28,
    "por": "antes de la IA"
   },
   {
-   "a": "Cronología de la emergencia: los 26 días de la crisis ambiental en el Mapocho",
+   "a": "La semana en que la contaminación del Río Mapocho nos sobrepasó",
+   "b": "Anglo American y la peor crisis ambiental en la historia del Mapocho y la región",
+   "similitud": 0.29,
+   "por": "antes de la IA"
+  },
+  {
+   "a": "Anglo American y la peor crisis ambiental en la historia del Mapocho y la región",
    "b": "Presidente Kast pide renuncia al presidente de ENAP, Cristián Muga, por defender al CEO de Anglo Ame",
-   "similitud": 0.26,
+   "similitud": 0.28,
    "por": "antes de la IA"
   },
   {
-   "a": "Cronología de la emergencia: los 26 días de la crisis ambiental en el Mapocho",
-   "b": "“Hoy no es tiempo de excusas”: Ministro de Minería endurece el tono por emergencia en Los Bronces",
-   "similitud": 0.32,
-   "por": "antes de la IA"
-  },
-  {
-   "a": "Cronología de la emergencia: los 26 días de la crisis ambiental en el Mapocho",
-   "b": "Comisión Regional del Medio Ambiente de la Región Metropolitana",
-   "similitud": 0.27,
+   "a": "Anglo American y la peor crisis ambiental en la historia del Mapocho y la región",
+   "b": "Ministro de Minería anuncia clausura de mina Los Bronces tras incumplimientos de Anglo American",
+   "similitud": 0.28,
    "por": "antes de la IA"
   },
   {
    "a": "Presidente Kast pide renuncia al presidente de ENAP, Cristián Muga, por defender al CEO de Anglo Ame",
-   "b": "Kast pide la renuncia al presidente de ENAP por participar en la defensa del CEO de Anglo American",
-   "similitud": 0.4,
+   "b": "La trama detrás de la caída de Muga: del directorio de ENAP a la defensa del CEO de Anglo American",
+   "similitud": 0.39,
+   "por": "antes de la IA"
+  },
+  {
+   "a": "Comisión Regional del Medio Ambiente de la Región Metropolitana",
+   "b": "Con votos oficialistas: Cámara aprueba pedir a Kast la renuncia de ministra de Medio Ambiente Franci",
+   "similitud": 0.37,
+   "por": "antes de la IA"
+  },
+  {
+   "a": "Ministro de Minería anuncia clausura de mina Los Bronces tras incumplimientos de Anglo American",
+   "b": "Sernageomin ordena clausura de la mina Los Bronces de Anglo American por crisis ambiental",
+   "similitud": 0.3,
+   "por": "antes de la IA"
+  },
+  {
+   "a": "Las zonas que recibirán lluvia y tormentas eléctricas durante Nochebuena y Navidad",
+   "b": "Hasta 34° este fin de semana: Aviso por altas temperaturas en la RM y otras regiones",
+   "similitud": 0.31,
    "por": "antes de la IA"
   },
   {
    "a": "Hasta 34° este fin de semana: Aviso por altas temperaturas en la RM y otras regiones",
-   "b": "Las zonas que recibirán lluvia y tormentas eléctricas durante Nochebuena y Navidad",
-   "similitud": 0.32,
+   "b": "Hasta 37° en algunas comunas: Advierten calor extremo para esta semana en la Región Metropolitana",
+   "similitud": 0.27,
    "por": "antes de la IA"
+  }
+ ],
+ "divisiones": [
+  {
+   "grupo": "La semana en que la contaminación del Río Mapocho nos sobrepasó",
+   "fuentes": 150,
+   "subgrupos": 95,
+   "mayores": [
+    "Presidente Kast pide la renuncia de Cristián Muga a la presidencia del directorio de Enap",
+    "La semana en que la contaminación del Río Mapocho nos sobrepasó",
+    "Gobierno se querella contra Anglo American por Ley de Seguridad del Estado",
+    "Sernageomin ordena clausura temporal de Los Bronces tras incumplimientos de Anglo American",
+    "Propuestas de Gabriel Boric a José Antonio Kast por crisis en el Río Mapocho abren choque "
+   ]
+  },
+  {
+   "grupo": "Las zonas que recibirán lluvia y tormentas eléctricas durante Nochebuena y Navidad",
+   "fuentes": 59,
+   "subgrupos": 11,
+   "mayores": [
+    "Hasta 34°C por 3 días seguidos: Meteorología emite aviso por altas temperaturas en 4 regio",
+    "Hasta 30 mm de lluvia y posibles tormentas eléctricas: Meteorología emite alerta para el N",
+    "Hasta 37° en algunas comunas: Advierten calor extremo para esta semana en la Región Metrop",
+    "Altas temperaturas marcarán el cierre del año en la zona central",
+    "Indignación por basural y botellas quebradas en playa Cavancha tras celebración de Navidad"
+   ]
+  },
+  {
+   "grupo": "Navidad frente a la Gobernación de Magallanes (1941)",
+   "fuentes": 56,
+   "subgrupos": 3,
+   "mayores": [
+    "¡Les deseamos una muy feliz Navidad y un próspero Año Nuevo! 🎄❤️",
+    "CON EL CARIÑO DE SIEMPRE, POLAR COMUNICACIONES LES DESEA UNA FELIZ NAVIDAD 2026",
+    "✨ ¡Feliz Navidad a toda la Familia Salesiana de Chile! 🎄🌟"
+   ]
+  },
+  {
+   "grupo": "Ñublense asegura sus primeros jugadores para la temporada 2027",
+   "fuentes": 56,
+   "subgrupos": 10,
+   "mayores": [
+    "Desgarro LCA frena gran temporada de LB Jeremiah Trotter Jr., de Eagles: fuentes",
+    "Revelan \"crisis total\" de humoristas en el Festival de Viña 2027",
+    "Panoramas de verano en Santiago: Teatro UC anuncia su cartelera para enero de 2027",
+    "Teatro a Mil 2027: Shakespeare, Mon Laferte y seis espectáculos que conectan a Chile con e",
+    "Perreolandia 2027 anuncia su line up completo con Tito el Bambino, Zion, Alexis & Fido y m"
+   ]
+  },
+  {
+   "grupo": "Clint Eastwood: Un cowboy con y sin sombrero",
+   "fuentes": 55,
+   "subgrupos": 18,
+   "mayores": [
+    "Muere el legendario actor y director estadounidense Clint Eastwood a los 96 años",
+    "Muere a los 96 años Clint Eastwood, leyenda del cine de Hollywood",
+    "El mundo del cine está de luto: Desde Fernanda Urrejola a Arnold Scharzenegger despiden a ",
+    "\"Me decía todo el rato cosas hermosas\": Fernanda Urrejola, la chilena que trabajó con Clin",
+    "Las mejores películas de Clint Eastwood en plataformas de streaming"
+   ]
+  },
+  {
+   "grupo": "¿Recuerdas el tuyo? Famosos revelaron cuál fue el regalo más especial que recibieron en Navidad",
+   "fuentes": 50,
+   "subgrupos": 13,
+   "mayores": [
+    "Pingüino Radio transmitirá especial de Navidad en vivo este 25 de diciembre",
+    "Emilia Dides emocionó con gesto solidario en Navidad: “Terminé recibiendo mucho más de lo ",
+    "El equipo brasileño que amenaza con quitarle a Colo Colo su gran regalo de Navidad para 20",
+    "“El mejor regalo de Navidad”: Hilary Swank se convirtió en madre por tercera vez a los 52 ",
+    "¡Qué temazo y qué manera de recibir la Navidad! 🎄🔥"
+   ]
+  },
+  {
+   "grupo": "Mejores apps de apuestas en Chile en 2026",
+   "fuentes": 49,
+   "subgrupos": 8,
+   "mayores": [
+    "Los mejores libros del año. Por Héctor Soto",
+    "Alma Flamenca 2026 reunió a artistas y estudiantes en el Centro Cultural de Punta Arenas",
+    "De Sabastian Sawe a Kimi Antonelli: Los 10 mejores deportistas que dejó el año",
+    "Easykid conquista a Billboard: “Y si peleamos” figura entre las mejores canciones latinas ",
+    "Top 5 mejores películas de Navidad según Benjamín Barrios, estudiante UC"
+   ]
+  },
+  {
+   "grupo": "Comisión Regional del Medio Ambiente de la Región Metropolitana",
+   "fuentes": 47,
+   "subgrupos": 13,
+   "mayores": [
+    "Con votos oficialistas: Cámara aprueba pedir a Kast la renuncia de ministra de Medio Ambie",
+    "Con apoyo oficialista: Cámara pide a Kast la renuncia de la ministra Toledo por crisis amb",
+    "Seremi de Medio Ambiente califica como \"desastre ecológico\" la contaminación del río Mapoc",
+    "Horas después del derrame: revelan que ministra Toledo activó trámite de Anglo American pa",
+    "Crisis del Mapocho: 73% evalúa negativamente la gestión de Kast y 74% cuestiona a la minis"
+   ]
+  },
+  {
+   "grupo": "Dónde y a qué hora ver la séptima y última final de la Liga Nacional de Básquetbol de CD Valdivia vs",
+   "fuentes": 43,
+   "subgrupos": 10,
+   "mayores": [
+    "¡Hay séptimo partido! CD Valdivia vence a Colegio Los Leones en Quilpué y lleva las Finale",
+    "[VIDEO] Final de baloncesto femenino en Turquía fue suspendida por bengalas",
+    "Esteban Abarzúa ganó el Premio Nacional de Periodismo Deportivo 2026",
+    "Selección femenina de básquetbol UACh se coronó campeona de la Liga Nacional Femenina 2",
+    "En Valdivia llegan desde las 7 de la mañana para conseguir entradas a la final de la LNB"
+   ]
+  },
+  {
+   "grupo": "Chile no puede decidir a ciegas sobre su agua",
+   "fuentes": 41,
+   "subgrupos": 8,
+   "mayores": [
+    "Alcalde de Peñaflor por calidad del agua tras contaminación del Mapocho: “No podemos tener",
+    "¿Cálculos al ojo? Revelan cómo estima Anglo American cuánta agua contaminada vierte al Map",
+    "Contaminación del río Mapocho: por qué las plantas de agua potable no están preparadas par",
+    "Advierten que consumo de agua potable aumenta cerca de un 30% durante las fiestas de fin d",
+    "Primero medir para implementar la contabilidad del agua, claves para una gestión sustentab"
+   ]
   }
  ],
  "casos": {
   "Crisis ambiental del río Mapocho": [
-   "Contaminación del río Mapocho y agua potable",
-   "Crisis ambiental del río Mapocho",
-   "Imputación del CEO de Anglo American"
+   "Reapertura de bocatomas y venta de lechugas del Mapocho",
+   "Paralización de la faena Los Bronces",
+   "Manganeso en el río Maipo tras derrames de Los Bronces",
+   "Crisis de descargas mineras en Los Bronces",
+   "Filtraciones ácidas de Los Bronces al estero San Francisco",
+   "Avisos de altas temperaturas en regiones",
+   "Caída de la aprobación del presidente Kast"
   ]
+ },
+ "continuidad": {
+  "siguen": 0,
+  "nuevas": 16,
+  "sin_titulo_ia": 0
  }
 }

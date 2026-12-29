@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-28",
- "titulares": 1462,
+ "fecha": "2026-12-29",
+ "titulares": 2026,
  "fuentes_sin_datos": [
   {
    "fuente": "TNT Sports Chile",
@@ -15,32 +15,8 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Cámara Chilena de la Construcción",
-   "nicho": "finanzas",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Cámara de Comercio de Santiago",
    "nicho": "finanzas",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Colegio de Profesores",
-   "nicho": "hogar",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Escuela de Salud Pública UChile",
-   "nicho": "salud",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "El Austral de Temuco",
-   "nicho": "regiones",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -51,49 +27,13 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "FayerWayer",
-   "nicho": "tecnologia",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Arzobispado de Concepción",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "Obispado de Valparaíso",
    "nicho": "fe",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Obispado de Rancagua",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Obispado de Talca",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Radio María Chile",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Portaluz",
-   "nicho": "fe",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "IdeaPaís",
+   "fuente": "Libertad y Desarrollo",
    "nicho": "derecha",
    "canal": "web",
    "motivo": "sin titulares"
@@ -101,93 +41,78 @@
  ],
  "caidas_bruscas": [
   "Asociación de Industriales de Antofagasta",
-  "Caritas Chile",
-  "Corproa Atacama",
-  "El Austral de Temuco",
-  "El Dínamo",
-  "El Mercurio Inversiones",
-  "FayerWayer",
-  "Fundación Sol",
-  "Hermann Heim",
-  "La Cuarta",
-  "La Estrella de Chiloé",
-  "Mestizos Magazine",
+  "Glamorama",
+  "Marcos Barraza",
   "ONG Te Protejo",
   "Picado TV Chile",
-  "Página 7",
-  "Radio Disney Chile",
-  "Radio Infinita",
-  "Reporte Minero",
-  "Rockaxis",
-  "TV+",
-  "TVenserio",
-  "Turno"
+  "Rankia Chile",
+  "Tu Deporte Radio (TDR Conce)"
  ],
  "google": {
-  "consultadas": 316,
+  "consultadas": 319,
   "fallidas": 0,
   "caido": false
  },
  "descartes_ruido": {
-  "corto": 343,
-  "publicidad": 43,
-  "programa": 112,
-  "aviso legal": 24,
-  "no es noticia": 112,
-  "vacío": 188,
-  "producto": 2
+  "programa": 175,
+  "publicidad": 38,
+  "corto": 409,
+  "aviso legal": 20,
+  "no es noticia": 203,
+  "vacío": 231,
+  "producto": 5
  },
  "ejemplos_descarte": {
+  "programa": [
+   "Bolavip Chile: Lech Poznan vs. Sunderland en vivo: dónde ver por TV y streaming online, por la jornada 3 de la Europa League",
+   "Bolavip Chile: San Marino vs. Bielorrusia en vivo: dónde ver por TV y streaming online, por la fecha 5 de la Liga de Naciones",
+   "Bolavip Chile: Betis vs. Osasuna: horario y dónde ver en vivo y online en Chile, por la jornada 8 de la LaLiga",
+   "Bolavip Chile: Dónde ver EN VIVO Crystal Palace vs. Arsenal por la jornada 17 de la Premier League: TV y streaming online",
+   "Bolavip Chile: Manchester United vs. Nottingham Forest: horario y dónde ver en vivo y online en Chile, por la jornada 17 de la Premier ",
+   "Bolavip Chile: Coventry vs. Chelsea en vivo: dónde ver por TV y streaming online, por la jornada 17 de la Premier League",
+   "Redgol: Resultados Loto hoy martes 29 de diciembre: sorteo 5523 reparte $5.300 millones de pozo acumulado",
+   "Redgol: Resultados Loto hoy domingo 27 de diciembre: números ganadores sorteo 5522",
+   "Redgol: Resultados Loto hoy jueves 24 de diciembre: números ganadores sorteo 5521",
+   "En Cancha: Con Zverev, Djokovic y Alcaraz: dónde ver EN VIVO el Six Kings Slam",
+   "En Cancha: Horóscopo 2027: las impactantes predicciones de Paula González",
+   "En Cancha: Coventry City vs. Chelsea: a qué hora juegan y dónde ver en vivo por Premier League",
+   "En Cancha: Darío Osorio contra el líder: hora y dónde ver Crystal Palace vs. Arsenal",
+   "Al Aire Libre: ¿Quién transmite Derby County vs Sheffield United? Horario, canal y dónde ver EN VIVO por la Championship 2026",
+   "Al Aire Libre: ¿Quién transmite Valdivia vs Los Leones? Horario, canal y dónde ver EN VIVO por la final de la Liga Nacional de Básquetb"
+  ],
+  "publicidad": [
+   "Bolavip Chile: Código de bono Coolbet “Cool…” válido en Diciembre 2026",
+   "Bolavip Chile: Código promocional Tonybet “BOLAVIP” $200.000 CLP en Diciembre 2026",
+   "Bolavip Chile: Código promocional Stake VIPBOLA: 200% hasta $2.000 USD en Diciembre 2026",
+   "Bolavip Chile: Código promocional Jugabet Chile: BOLABONO válido en Diciembre 2026",
+   "Bolavip Chile: Código de bono bet365: BONUSVIP válido Diciembre 2026 en Chile",
+   "Bolavip Chile: Código promocional Betano BOLAVIP: 100% hasta $200.000 CLP en Diciembre 2026",
+   "Bolavip Chile: Código promocional 1win MAXBOLA: 480.000 CLP en Diciembre 2026",
+   "Bolavip Chile: Código promocional BC.Game ‘bolatop’: válido Diciembre 2026",
+   "Bolavip Chile: Código promocional Novibet BOLAVIP: válido en Diciembre 2026",
+   "Bolavip Chile: Código promocional Estelarbet “BOLAVIP”: Hasta $200.000 CLP con tu primer depósito",
+   "Bolavip Chile: Código promocional Betsala Chile: BETTERS*** válido en Diciembre 2026",
+   "Bolavip Chile: Tonybet bono de bienvenida: 100% del depósito hasta $200.000 CLP en Diciembre 2026",
+   "Bolavip Chile: Código promocional Siete “BOLATOP” Diciembre 2026",
+   "Bolavip Chile: Código promocional Deuces Chile para Diciembre 2026",
+   "Bolavip Chile: Código promocional Betfury: válido Diciembre 2026"
+  ],
   "corto": [
    "Bolavip Chile: ¿Estelarbet es confiable?",
    "Expertas en Nada: INTENSA NAVIDAD",
    "Expertas en Nada: BUENOS DESEOS",
    "Revista Paula: ¿Anticonceptivos para todo?",
    "Schoenstatt Chile: Casa Alma",
-   "El Líbero: Bye, bye, Blondie",
-   "El Líbero: ¿Un nuevo octubrismo?",
-   "El Líbero: ¡2026 CTM!",
-   "El Líbero: Ticket de cambio",
    "El Líbero: Inteligencia sin brújula",
    "El Líbero: Cuentos de Navidad",
    "El Líbero: Un cambio telúrico",
    "El Líbero: Ver para creer",
    "El Líbero: Payasadas Populistas",
-   "El Líbero: ¿Se puede comer?"
-  ],
-  "publicidad": [
-   "Bolavip Chile: Código promocional Siete “BOLATOP” Diciembre 2026",
-   "Bolavip Chile: Código promocional Deuces Chile para Diciembre 2026",
-   "Bolavip Chile: Código promocional Stake VIPBOLA: 200% hasta $2.000 USD en Diciembre 2026",
-   "Bolavip Chile: Código promocional Jugabet Chile: BOLABONO válido en Diciembre 2026",
-   "Bolavip Chile: Código promocional Betfury: válido Diciembre 2026",
-   "Bolavip Chile: Código promocional Appuesta Chile (válido Diciembre 2026)",
-   "Bolavip Chile: BC Game bono de bienvenida: cómo aprovechar la casa de apuestas en Chile",
-   "Bolavip Chile: Código promocional 1win MAXBOLA: 480.000 CLP en Diciembre 2026",
-   "Bolavip Chile: Código promocional BC.Game ‘bolatop’: válido Diciembre 2026",
-   "Bolavip Chile: Código promocional Novibet BOLAVIP: válido en Diciembre 2026",
-   "Bolavip Chile: Código promocional Estelarbet “BOLAVIP”: Hasta $200.000 CLP con tu primer depósito",
-   "Bolavip Chile: Novibet bono de bienvenida: obtén hasta $100.000 CLP en Diciembre 2026",
-   "Bolavip Chile: Código promocional Melbet MAXBOLA: válido en Diciembre 2026",
-   "Bolavip Chile: Código promocional Betsala Chile: BETTERS*** válido en Diciembre 2026",
-   "Bolavip Chile: Mejores códigos promocionales de Chile Diciembre 2026"
-  ],
-  "programa": [
-   "Bolavip Chile: San Marino vs. Bielorrusia en vivo: dónde ver por TV y streaming online, por la fecha 5 de la Liga de Naciones",
-   "Bolavip Chile: Betis vs. Osasuna: horario y dónde ver en vivo y online en Chile, por la jornada 8 de la LaLiga",
-   "Bolavip Chile: Dónde ver EN VIVO Crystal Palace vs. Arsenal por la jornada 17 de la Premier League: TV y streaming online",
-   "Bolavip Chile: Manchester United vs. Nottingham Forest: horario y dónde ver en vivo y online en Chile, por la jornada 17 de la Premier ",
-   "Bolavip Chile: Coventry vs. Chelsea en vivo: dónde ver por TV y streaming online, por la jornada 17 de la Premier League",
-   "Bolavip Chile: Newcastle vs. Man City: horario y dónde ver en vivo y online en Chile, por la jornada 17 de la Premier League",
-   "Redgol: Resultados Loto hoy domingo 27 de diciembre: números ganadores sorteo 5522",
-   "En Cancha: Coventry City vs. Chelsea: a qué hora juegan y dónde ver en vivo por Premier League",
-   "En Cancha: Darío Osorio contra el líder: hora y dónde ver Crystal Palace vs. Arsenal",
-   "En Cancha: Resultados del Kino sorteo 3324: revisa si eres uno de los ganadores de los $5 mil millones",
-   "En Cancha: El Manchester United se juega la vida ante el Nottingham Forest: dónde ver hoy EN VIVO por TV y online",
-   "En Cancha: Hull City vs. Liverpool: a qué hora juegan y dónde ver en vivo por Premier League",
-   "En Cancha: Newcastle United vs. Manchester City: a qué hora juegan y dónde ver en vivo por Premier League",
-   "En Cancha: Resultados del Kino sorteo 3323 de este viernes: revisa con tu cartón los números ganadores",
-   "Al Aire Libre: ¿Quién transmite Los Leones vs Valdivia? Horario, canal y dónde ver EN VIVO por la final de la Liga Nacional de Básquetb"
+   "El Líbero: ¿Se puede comer?",
+   "El Líbero: Gobernar exige saber",
+   "El Líbero: Malvinizar la elección",
+   "Redgol: Nelson Martinez",
+   "Redgol: Hernán Torres"
   ],
   "aviso legal": [
    "El Líbero: SITES CHILES.A. «INSERTO»",
@@ -208,27 +133,27 @@
   ],
   "no es noticia": [
    "El Líbero: Orden de no pago: Banco BICE 23/12/2026",
-   "Redgol: La Magia Azul - Noticias del Club Universidad de Chile. | Página 961",
+   "País Circular: Palmar de Ocoa archivos",
+   "Mongabay Latam: Gabriela Molina/Associated Press archivos",
+   "Redgol: Redsport - Página 661",
+   "Redgol: Colo Colo | Noticias de Hoy | Página 2312",
    "Redgol: Mercado de fichajes 2026 | Noticias de Hoy | Página 64",
+   "Redgol: Chile | Noticias de Hoy | Página 9",
+   "Redgol: Vozinha | Noticias de Hoy | Página 34",
+   "Redgol: Pronósticos de fútbol para hoy | Página 134",
    "Redgol: Ceatolei - Noticias del Club Deportivo Universidad Católica | Página 526",
    "Redgol: Copa Libertadores | Noticias de Hoy | Página 106",
-   "Redgol: Redsport - Página 577",
-   "ESPN Chile: Resumen | Dallas Cowboys 24-30 Jacksonville Jaguars | NFL",
-   "Mega: Noticias - Volverías con tu Ex? 2",
-   "Mega: Avances - Reunión de Superados",
-   "Mega: Momentos - Carmen Gloria Fuerte & Claro",
-   "Mega: Capítulos - Detrás del Muro",
-   "Mega: Capítulos - Carmen Gloria Fuerte & Claro",
-   "Mega: Capítulos - Carmen Gloria Fuerte & Claro",
-   "Radio Corazón: Noticias de Chile",
-   "Radio Romántica: Noticias"
+   "Redgol: Colo Colo | Noticias de Hoy | Página 1631",
+   "En Cancha: UEFA - Europa League: posiciones, goleadores y resultados",
+   "Mega: Todo sobre Mega 2 en video, fotos y más",
+   "Mega: Todo sobre Carlos Díaz en video, fotos y más"
   ],
   "vacío": [
    "OLCA: OLCA",
    "OLCA: OLCA",
    "OLCA: OLCA",
+   "País Circular: País Circular",
    "Dale Albo: - Dale Albo",
-   "PrensaFútbol: - PrensaFútbol",
    "PrensaFútbol: - PrensaFútbol",
    "PrensaFútbol: - PrensaFútbol",
    "PrensaFútbol: - PrensaFútbol",
@@ -242,11 +167,14 @@
   ],
   "producto": [
    "Bloomberg Línea: Por qué el nuevo 4x1.000 sí podría funcionar donde fracasó la reforma de 2022",
+   "Colegio Médico: DSC08154",
+   "Colegio Médico: DSC07417",
+   "Colegio Médico: DSC07608",
    "Radio Universidad de Chile: KC-135 Stratotanker - Radio Universidad de Chile"
   ]
  },
  "instagram": {
-  "publicaciones": 115,
+  "publicaciones": 108,
   "cuentas_con_error": 0,
   "consultas": 80,
   "pendientes": 364,

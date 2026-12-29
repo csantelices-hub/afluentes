@@ -787,6 +787,45 @@
    "entrada": 232537,
    "salida": 25137,
    "llamadas": 51
+  },
+  {
+   "fecha": "2026-12-29",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 150,
+     "entrada": 579611,
+     "salida": 132369,
+     "cache": 394254
+    },
+    "narrativas": {
+     "llamadas": 38,
+     "entrada": 214055,
+     "salida": 10469
+    },
+    "fusion": {
+     "llamadas": 3,
+     "entrada": 33347,
+     "salida": 425
+    },
+    "casos": {
+     "llamadas": 1,
+     "entrada": 2574,
+     "salida": 167
+    },
+    "titulos": {
+     "llamadas": 1,
+     "entrada": 2010,
+     "salida": 340
+    },
+    "lectura": {
+     "llamadas": 2,
+     "entrada": 20084,
+     "salida": 3739
+    }
+   },
+   "entrada": 851681,
+   "salida": 147509,
+   "llamadas": 195
   }
  ]
 }
