@@ -1,0 +1,2285 @@
+{
+ "nota": "Casos de prueba de las decisiones del equipo (config/correcciones_ia.yaml). Los titulares van como fuente, fecha y clave (sha256 de las 4 primeras palabras normalizadas) y se buscan en data/. Los arma herramientas/armar_casos_decisiones.py; los prueba herramientas/probar_decisiones.py.",
+ "casos": [
+  {
+   "tipo": "tema",
+   "nombre": "Rechazo al IFE para cesantes en el Senado",
+   "esperado": "economia",
+   "fecha": "2026-12-22",
+   "motivo": "las ayudas del Estado en plata van en economía, como el bono por hijo",
+   "filas": [
+    {
+     "fuente": "Fotech",
+     "fecha": "2026-12-16",
+     "clave": "99e4639044e0400c"
+    },
+    {
+     "fuente": "Pulso (La Tercera)",
+     "fecha": "2026-12-16",
+     "clave": "79d30f4f2483e196"
+    },
+    {
+     "fuente": "El Dínamo",
+     "fecha": "2026-12-16",
+     "clave": "e71b761b1d3cc774"
+    },
+    {
+     "fuente": "Radio Cooperativa Regiones",
+     "fecha": "2026-12-16",
+     "clave": "92acdf9ebff294bd"
+    },
+    {
+     "fuente": "Radio Universidad de Chile",
+     "fecha": "2026-12-15",
+     "clave": "92acdf9ebff294bd"
+    },
+    {
+     "fuente": "Página 7",
+     "fecha": "2026-12-17",
+     "clave": "fcaa50de5c42b099"
+    },
+    {
+     "fuente": "La Prensa Austral",
+     "fecha": "2026-12-17",
+     "clave": "2d3214a111745081"
+    },
+    {
+     "fuente": "Pauta",
+     "fecha": "2026-12-17",
+     "clave": "a407771e039acaa6"
+    },
+    {
+     "fuente": "Mega",
+     "fecha": "2026-12-15",
+     "clave": "26637e3f8e9c7479"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-17",
+     "clave": "059b4110fe59a184"
+    },
+    {
+     "fuente": "El Desconcierto",
+     "fecha": "2026-12-17",
+     "clave": "653ed1bb5afc7b99"
+    },
+    {
+     "fuente": "Revista Paula",
+     "fecha": "2026-12-15",
+     "clave": "5860d9751942e323"
+    }
+   ]
+  },
+  {
+   "tipo": "tema",
+   "nombre": "Bono extraordinario por hijo anunciado por Kast",
+   "esperado": "economia",
+   "fecha": "2026-12-22",
+   "motivo": "",
+   "filas": [
+    {
+     "fuente": "Canal 13",
+     "fecha": "2026-12-18",
+     "clave": "ecce6f5f967ecadd"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-18",
+     "clave": "ecce6f5f967ecadd"
+    },
+    {
+     "fuente": "Sabes.cl",
+     "fecha": "2026-12-18",
+     "clave": "ecce6f5f967ecadd"
+    },
+    {
+     "fuente": "El Desconcierto",
+     "fecha": "2026-12-18",
+     "clave": "8283f67df5dc6160"
+    },
+    {
+     "fuente": "24 Horas",
+     "fecha": "2026-12-18",
+     "clave": "ec0bf559aac0d973"
+    },
+    {
+     "fuente": "El Pingüino",
+     "fecha": "2026-12-21",
+     "clave": "939467db9e0df558"
+    },
+    {
+     "fuente": "Página 7",
+     "fecha": "2026-12-18",
+     "clave": "f0bda946c2adcb06"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-18",
+     "clave": "ecce6f5f967ecadd"
+    },
+    {
+     "fuente": "Radio Rock & Pop",
+     "fecha": "2026-12-21",
+     "clave": "8283f67df5dc6160"
+    },
+    {
+     "fuente": "Radio Universidad de Chile",
+     "fecha": "2026-12-21",
+     "clave": "974da4b8e451388e"
+    },
+    {
+     "fuente": "The Clinic",
+     "fecha": "2026-12-18",
+     "clave": "934ea601bb3066e1"
+    },
+    {
+     "fuente": "Pauta",
+     "fecha": "2026-12-19",
+     "clave": "a90cef1614774a80"
+    }
+   ]
+  },
+  {
+   "tipo": "queda",
+   "nombre": "Detención de Angélica Sepúlveda en calabozo",
+   "esperado": "queda",
+   "fecha": "2026-12-22",
+   "motivo": "es una figura de reality, pero el caso cruza a seguridad y migración (riña con una mujer venezolana)",
+   "filas": [
+    {
+     "fuente": "La Cuarta",
+     "fecha": "2026-12-17",
+     "clave": "facc02d77d1be311"
+    },
+    {
+     "fuente": "Canal 13",
+     "fecha": "2026-12-18",
+     "clave": "661852a67be8eef1"
+    },
+    {
+     "fuente": "El Morrocotudo",
+     "fecha": "2026-12-17",
+     "clave": "cd21a8ba2aefeb48"
+    },
+    {
+     "fuente": "Soy Valparaíso",
+     "fecha": "2026-12-17",
+     "clave": "facc02d77d1be311"
+    },
+    {
+     "fuente": "Radio Bío-Bío",
+     "fecha": "2026-12-17",
+     "clave": "e5bbce491c1b1e45"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-19",
+     "clave": "0060554174d0c112"
+    },
+    {
+     "fuente": "En Cancha",
+     "fecha": "2026-12-18",
+     "clave": "fa6d5439e1a19891"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-18",
+     "clave": "ff96e6fc82e24e75"
+    },
+    {
+     "fuente": "Sabes.cl",
+     "fecha": "2026-12-18",
+     "clave": "8d25ceab8e2a3c21"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-17",
+     "clave": "facc02d77d1be311"
+    },
+    {
+     "fuente": "Radio Pudahuel",
+     "fecha": "2026-12-17",
+     "clave": "4bd80f64468e41de"
+    },
+    {
+     "fuente": "Radio FM Dos",
+     "fecha": "2026-12-17",
+     "clave": "0bbe62c40d77f078"
+    }
+   ]
+  },
+  {
+   "tipo": "queda",
+   "nombre": "Centenario de la coronación de la Virgen del Carmen",
+   "esperado": "queda",
+   "fecha": "2026-12-22",
+   "motivo": "no es solo una efeméride: trae misas, jubileos y una Ruta Patrimonial nueva",
+   "filas": [
+    {
+     "fuente": "Canal 9 Biobío Televisión",
+     "fecha": "2026-12-18",
+     "clave": "eaae5b18f630d657"
+    },
+    {
+     "fuente": "Conferencia Episcopal de Chile",
+     "fecha": "2026-12-18",
+     "clave": "611da0bc197b532a"
+    },
+    {
+     "fuente": "Chiara Barchiesi",
+     "fecha": "2026-12-18",
+     "clave": "4fa3d82a7632dfcf"
+    },
+    {
+     "fuente": "Radio María Chile",
+     "fecha": "2026-12-17",
+     "clave": "8ba0e4808998abb4"
+    },
+    {
+     "fuente": "Obispado de Valparaíso",
+     "fecha": "2026-12-16",
+     "clave": "a372fd57616a99b3"
+    },
+    {
+     "fuente": "Diócesis de Ancud",
+     "fecha": "2026-12-20",
+     "clave": "aebf9b9a3be61e1c"
+    },
+    {
+     "fuente": "El Longino",
+     "fecha": "2026-12-20",
+     "clave": "2a7ac6cf0c342487"
+    },
+    {
+     "fuente": "Tomás Vodanovic",
+     "fecha": "2026-12-18",
+     "clave": "73a4db2dd6df51e3"
+    },
+    {
+     "fuente": "Conferencia Episcopal de Chile",
+     "fecha": "2026-12-21",
+     "clave": "949754dc73aad478"
+    },
+    {
+     "fuente": "Chiara Barchiesi",
+     "fecha": "2026-12-19",
+     "clave": "7eab00d7da9f1e24"
+    },
+    {
+     "fuente": "Obispado de Valparaíso",
+     "fecha": "2026-12-21",
+     "clave": "949754dc73aad478"
+    },
+    {
+     "fuente": "Caritas Chile",
+     "fecha": "2026-12-21",
+     "clave": "949754dc73aad478"
+    }
+   ]
+  },
+  {
+   "tipo": "queda",
+   "nombre": "Debate sobre revisar la Ley de 40 Horas",
+   "esperado": "queda",
+   "fecha": "2026-12-22",
+   "motivo": "es otro hecho que la renuncia de Rau y el cambio de gabinete: no se unen",
+   "filas": [
+    {
+     "fuente": "24 Horas",
+     "fecha": "2026-12-20",
+     "clave": "c2e9b70022e1d740"
+    },
+    {
+     "fuente": "Radio Pudahuel",
+     "fecha": "2026-12-15",
+     "clave": "bce2a56be8e0f229"
+    },
+    {
+     "fuente": "Pulso (La Tercera)",
+     "fecha": "2026-12-15",
+     "clave": "325a793fcdf27999"
+    },
+    {
+     "fuente": "Radio Cooperativa Regiones",
+     "fecha": "2026-12-20",
+     "clave": "d279b2ed9cb603fb"
+    },
+    {
+     "fuente": "Karol Cariola",
+     "fecha": "2026-12-15",
+     "clave": "740812925d77e4aa"
+    },
+    {
+     "fuente": "Diario Financiero",
+     "fecha": "2026-12-21",
+     "clave": "cd8ed84fedcb505a"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-20",
+     "clave": "6ebf3c0c58cb9969"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-22",
+     "clave": "51bfe65c8d432fd3"
+    },
+    {
+     "fuente": "Diario Concepción",
+     "fecha": "2026-12-22",
+     "clave": "8363ed3e1b9d29e1"
+    },
+    {
+     "fuente": "Radio Universidad de Chile",
+     "fecha": "2026-12-21",
+     "clave": "3ec23d1f4bb2e5be"
+    },
+    {
+     "fuente": "G5noticias",
+     "fecha": "2026-12-21",
+     "clave": "4aa61104db5f6a7e"
+    },
+    {
+     "fuente": "Diario Financiero",
+     "fecha": "2026-12-21",
+     "clave": "39b2ea4df5230811"
+    }
+   ]
+  },
+  {
+   "tipo": "queda",
+   "nombre": "Trombas marinas en Tomé y Dichato",
+   "esperado": "queda",
+   "fecha": "2026-12-28",
+   "motivo": "sí, clima",
+   "filas": [
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-26",
+     "clave": "94c6d15cacfcbf3a"
+    },
+    {
+     "fuente": "Canal 9 Biobío Televisión",
+     "fecha": "2026-12-26",
+     "clave": "577cc76f0e9f6444"
+    },
+    {
+     "fuente": "Página 7",
+     "fecha": "2026-12-25",
+     "clave": "875200af0d4f6768"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-25",
+     "clave": "0aa6df5479a7d8d7"
+    },
+    {
+     "fuente": "Diario Financiero",
+     "fecha": "2026-12-25",
+     "clave": "e2296e17bfb2ad92"
+    },
+    {
+     "fuente": "Pauta",
+     "fecha": "2026-12-25",
+     "clave": "e2296e17bfb2ad92"
+    },
+    {
+     "fuente": "Canal 9 Biobío Televisión",
+     "fecha": "2026-12-25",
+     "clave": "51f0e7606a4cab6b"
+    },
+    {
+     "fuente": "El Sur",
+     "fecha": "2026-12-25",
+     "clave": "c8df70e768269c2c"
+    },
+    {
+     "fuente": "Diario Concepción",
+     "fecha": "2026-12-25",
+     "clave": "a5d9d582c65fd2a8"
+    },
+    {
+     "fuente": "Sabes.cl",
+     "fecha": "2026-12-25",
+     "clave": "da0505d67f56ebea"
+    },
+    {
+     "fuente": "La Tribuna Los Ángeles",
+     "fecha": "2026-12-25",
+     "clave": "ec40eb06e01a730b"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-25",
+     "clave": "bfcd1ccd024a559f"
+    }
+   ]
+  },
+  {
+   "tipo": "fuera",
+   "nombre": "Subsidio Eléctrico 2027: postulaciones y montos",
+   "esperado": "fuera",
+   "fecha": "2026-12-28",
+   "motivo": "nota de servicio: sin un anuncio, una votación o una polémica no es narrativa (Cata cambió su primera respuesta, «queda», al decidir la regla de notas de servicio)",
+   "filas": [
+    {
+     "fuente": "Revista Electricidad",
+     "fecha": "2026-12-28",
+     "clave": "766e44280d0c79d2"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-27",
+     "clave": "7751785c77b6834a"
+    },
+    {
+     "fuente": "Radio Polar Punta Arenas",
+     "fecha": "2026-12-27",
+     "clave": "b583862e8d7591c1"
+    },
+    {
+     "fuente": "El Desconcierto",
+     "fecha": "2026-12-24",
+     "clave": "54cfdb7fe81f6507"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-24",
+     "clave": "9fdcbafac0edbdbc"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-23",
+     "clave": "7bb00443f0f472fd"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-23",
+     "clave": "f41f8f634773e9ec"
+    },
+    {
+     "fuente": "Chilevisión",
+     "fecha": "2026-12-23",
+     "clave": "727fedc9108acf26"
+    },
+    {
+     "fuente": "Canal 9 Biobío Televisión",
+     "fecha": "2026-12-23",
+     "clave": "a9985e37e688e1cc"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-23",
+     "clave": "9c040134bbefcf7e"
+    },
+    {
+     "fuente": "G5noticias",
+     "fecha": "2026-12-22",
+     "clave": "029d13a2804097d3"
+    },
+    {
+     "fuente": "Sabes.cl",
+     "fecha": "2026-12-22",
+     "clave": "6c3591838466e8eb"
+    }
+   ]
+  },
+  {
+   "tipo": "tema",
+   "nombre": "Subsidio Eléctrico 2027: postulaciones y montos",
+   "esperado": "energia_mineria",
+   "fecha": "2026-12-28",
+   "motivo": "se queda en energía",
+   "filas": [
+    {
+     "fuente": "Revista Electricidad",
+     "fecha": "2026-12-28",
+     "clave": "766e44280d0c79d2"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-27",
+     "clave": "7751785c77b6834a"
+    },
+    {
+     "fuente": "Radio Polar Punta Arenas",
+     "fecha": "2026-12-27",
+     "clave": "b583862e8d7591c1"
+    },
+    {
+     "fuente": "El Desconcierto",
+     "fecha": "2026-12-24",
+     "clave": "54cfdb7fe81f6507"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-24",
+     "clave": "9fdcbafac0edbdbc"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-23",
+     "clave": "7bb00443f0f472fd"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-23",
+     "clave": "f41f8f634773e9ec"
+    },
+    {
+     "fuente": "Chilevisión",
+     "fecha": "2026-12-23",
+     "clave": "727fedc9108acf26"
+    },
+    {
+     "fuente": "Canal 9 Biobío Televisión",
+     "fecha": "2026-12-23",
+     "clave": "a9985e37e688e1cc"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-23",
+     "clave": "9c040134bbefcf7e"
+    },
+    {
+     "fuente": "G5noticias",
+     "fecha": "2026-12-22",
+     "clave": "029d13a2804097d3"
+    },
+    {
+     "fuente": "Sabes.cl",
+     "fecha": "2026-12-22",
+     "clave": "6c3591838466e8eb"
+    }
+   ]
+  },
+  {
+   "tipo": "queda",
+   "nombre": "Viejito Pascuero llega a Valparaíso",
+   "esperado": "queda",
+   "fecha": "2026-12-28",
+   "motivo": "efeméride con 25 fuentes sobre lo mismo: ocupa la conversación",
+   "filas": [
+    {
+     "fuente": "Soy Valparaíso",
+     "fecha": "2026-12-25",
+     "clave": "a71cd60c52d60b18"
+    },
+    {
+     "fuente": "El Pingüino",
+     "fecha": "2026-12-25",
+     "clave": "ffbf644cc9c0e8be"
+    },
+    {
+     "fuente": "Mega",
+     "fecha": "2026-12-24",
+     "clave": "40e86f5fb810a7a9"
+    },
+    {
+     "fuente": "Radio Pudahuel",
+     "fecha": "2026-12-24",
+     "clave": "957d12c1e759c28e"
+    },
+    {
+     "fuente": "Radio Rock & Pop",
+     "fecha": "2026-12-24",
+     "clave": "776be40f360991b0"
+    },
+    {
+     "fuente": "El Morrocotudo",
+     "fecha": "2026-12-24",
+     "clave": "36c4d286d66b7b76"
+    },
+    {
+     "fuente": "Sabes.cl",
+     "fecha": "2026-12-24",
+     "clave": "957d12c1e759c28e"
+    },
+    {
+     "fuente": "Canal 13",
+     "fecha": "2026-12-22",
+     "clave": "c9b8624995eb4858"
+    },
+    {
+     "fuente": "Canal 13",
+     "fecha": "2026-12-21",
+     "clave": "bac1554b2b078264"
+    },
+    {
+     "fuente": "24 Horas",
+     "fecha": "2026-12-19",
+     "clave": "e8912129e91a39ef"
+    }
+   ]
+  },
+  {
+   "tipo": "fuera",
+   "nombre": "Muerte del actor Clint Eastwood",
+   "esperado": "fuera",
+   "fecha": "2026-12-28",
+   "motivo": "farándula",
+   "filas": [
+    {
+     "fuente": "Radio Concierto",
+     "fecha": "2026-12-26",
+     "clave": "74fcffd985180907"
+    },
+    {
+     "fuente": "Radio Cooperativa Regiones",
+     "fecha": "2026-12-26",
+     "clave": "97b5f7df56e13475"
+    },
+    {
+     "fuente": "Radio Rock & Pop",
+     "fecha": "2026-12-25",
+     "clave": "ca19a4451a130410"
+    },
+    {
+     "fuente": "ADN Radio",
+     "fecha": "2026-12-24",
+     "clave": "b684943a9ffe0cfb"
+    },
+    {
+     "fuente": "24 Horas",
+     "fecha": "2026-12-24",
+     "clave": "9f581fa2511564b7"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-24",
+     "clave": "e8ce275bae7144ea"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-24",
+     "clave": "7e52e9b9b25e4764"
+    },
+    {
+     "fuente": "Sabes.cl",
+     "fecha": "2026-12-24",
+     "clave": "b684943a9ffe0cfb"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-24",
+     "clave": "e8ce275bae7144ea"
+    },
+    {
+     "fuente": "Radio Futuro",
+     "fecha": "2026-12-23",
+     "clave": "5128a2c93b844c4f"
+    },
+    {
+     "fuente": "La Cuarta",
+     "fecha": "2026-12-23",
+     "clave": "92454350f36a3358"
+    },
+    {
+     "fuente": "Publimetro",
+     "fecha": "2026-12-23",
+     "clave": "957ecfe9173be196"
+    }
+   ]
+  },
+  {
+   "tipo": "tema",
+   "nombre": "Reajuste del sector público aprobado por el Congreso",
+   "esperado": "economia",
+   "fecha": "2026-12-28",
+   "motivo": "ambas son economía, como el bono por hijo",
+   "filas": [
+    {
+     "fuente": "The Clinic",
+     "fecha": "2026-12-23",
+     "clave": "e0af7e2797e99853"
+    },
+    {
+     "fuente": "Confederación Fenats Nacional",
+     "fecha": "2026-12-23",
+     "clave": "7c7892a2dbaada73"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-23",
+     "clave": "19b73df899d555c1"
+    },
+    {
+     "fuente": "ANEF",
+     "fecha": "2026-12-26",
+     "clave": "8d3890c8a0461259"
+    },
+    {
+     "fuente": "El Morrocotudo",
+     "fecha": "2026-12-24",
+     "clave": "cfd77a0def8ffb16"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-23",
+     "clave": "89ec08039a1a347d"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-23",
+     "clave": "5cad7823b7ec2bff"
+    },
+    {
+     "fuente": "Radio Ñuble",
+     "fecha": "2026-12-28",
+     "clave": "19b73df899d555c1"
+    }
+   ]
+  },
+  {
+   "tipo": "queda",
+   "nombre": "Reajuste del sector público aprobado por el Congreso",
+   "esperado": "queda",
+   "fecha": "2026-12-28",
+   "motivo": "va junto con la reforma MK4 y el bono por hijo: leyes económicas similares de la misma semana (Cata cambió su primera respuesta, «separar», en la revisión de 10 narrativas)",
+   "filas": [
+    {
+     "fuente": "The Clinic",
+     "fecha": "2026-12-23",
+     "clave": "e0af7e2797e99853"
+    },
+    {
+     "fuente": "Confederación Fenats Nacional",
+     "fecha": "2026-12-23",
+     "clave": "7c7892a2dbaada73"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-23",
+     "clave": "19b73df899d555c1"
+    },
+    {
+     "fuente": "ANEF",
+     "fecha": "2026-12-26",
+     "clave": "8d3890c8a0461259"
+    },
+    {
+     "fuente": "El Morrocotudo",
+     "fecha": "2026-12-24",
+     "clave": "cfd77a0def8ffb16"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-23",
+     "clave": "89ec08039a1a347d"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-23",
+     "clave": "5cad7823b7ec2bff"
+    },
+    {
+     "fuente": "Radio Ñuble",
+     "fecha": "2026-12-28",
+     "clave": "19b73df899d555c1"
+    }
+   ]
+  },
+  {
+   "tipo": "queda",
+   "nombre": "Avisos de altas temperaturas en regiones",
+   "esperado": "queda",
+   "fecha": "2026-12-28",
+   "motivo": "falta incluir las noticias de prevención de salud (golpe de calor, cómo protegerse)",
+   "filas": [
+    {
+     "fuente": "Diario El Centro Talca",
+     "fecha": "2026-12-28",
+     "clave": "1656d66aacb975f4"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-28",
+     "clave": "b7111ad2beba9304"
+    },
+    {
+     "fuente": "Chilevisión",
+     "fecha": "2026-12-27",
+     "clave": "a170cda782687953"
+    },
+    {
+     "fuente": "Pauta",
+     "fecha": "2026-12-26",
+     "clave": "03a6691835290ac4"
+    },
+    {
+     "fuente": "Radio Concierto",
+     "fecha": "2026-12-27",
+     "clave": "92ab65e48124e918"
+    },
+    {
+     "fuente": "Radio Universidad de Chile",
+     "fecha": "2026-12-27",
+     "clave": "aad73f1b3221cff0"
+    },
+    {
+     "fuente": "El Morrocotudo",
+     "fecha": "2026-12-26",
+     "clave": "da86c10deafd02f9"
+    },
+    {
+     "fuente": "Soy Antofagasta",
+     "fecha": "2026-12-25",
+     "clave": "0f9d8bd00ba7f0b6"
+    }
+   ]
+  },
+  {
+   "tipo": "queda",
+   "nombre": "Ataque de Estados Unidos a Cuba",
+   "esperado": "queda",
+   "fecha": "2026-12-28",
+   "motivo": "incluye las noticias de actualización (updates) del ataque",
+   "filas": [
+    {
+     "fuente": "La Tribuna Los Ángeles",
+     "fecha": "2026-12-28",
+     "clave": "c191bd64d396d5a6"
+    },
+    {
+     "fuente": "24 Horas",
+     "fecha": "2026-12-28",
+     "clave": "ef4ec89846df8c5c"
+    },
+    {
+     "fuente": "La Izquierda Diario Chile",
+     "fecha": "2026-12-28",
+     "clave": "0fea3a8d0ab3b4cd"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-28",
+     "clave": "1d5aedbe980ed16a"
+    },
+    {
+     "fuente": "Canal 13",
+     "fecha": "2026-12-28",
+     "clave": "18ee20bc089d40e4"
+    },
+    {
+     "fuente": "24 Horas",
+     "fecha": "2026-12-28",
+     "clave": "434be37a2ebafa87"
+    },
+    {
+     "fuente": "El Morrocotudo",
+     "fecha": "2026-12-28",
+     "clave": "2dd0d1c1512d439f"
+    }
+   ]
+  },
+  {
+   "tipo": "queda",
+   "nombre": "Encuestas de aprobación del presidente Kast",
+   "esperado": "queda",
+   "fecha": "2026-12-28",
+   "motivo": "incluye las noticias de los ámbitos de la caída, el decrecimiento, etc.",
+   "filas": [
+    {
+     "fuente": "ADN Radio",
+     "fecha": "2026-12-14",
+     "clave": "ddaea40dc59516ff"
+    },
+    {
+     "fuente": "Radio Cooperativa Regiones",
+     "fecha": "2026-12-14",
+     "clave": "1c2370d2f1c7a4a8"
+    },
+    {
+     "fuente": "El Dínamo",
+     "fecha": "2026-12-14",
+     "clave": "7dd1f8e6f408d996"
+    },
+    {
+     "fuente": "Ex-Ante",
+     "fecha": "2026-12-13",
+     "clave": "1c2370d2f1c7a4a8"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-13",
+     "clave": "e458ab6512b36521"
+    },
+    {
+     "fuente": "Canal 9 Biobío Televisión",
+     "fecha": "2026-12-14",
+     "clave": "9f37c77ead5c2491"
+    },
+    {
+     "fuente": "Radio Concierto",
+     "fecha": "2026-12-14",
+     "clave": "74b270ab1d7a9095"
+    },
+    {
+     "fuente": "Radio Universidad de Chile",
+     "fecha": "2026-12-13",
+     "clave": "e458ab6512b36521"
+    },
+    {
+     "fuente": "Ex-Ante",
+     "fecha": "2026-12-13",
+     "clave": "3215cd3b2202b981"
+    },
+    {
+     "fuente": "Radio Sago Osorno",
+     "fecha": "2026-12-13",
+     "clave": "e458ab6512b36521"
+    },
+    {
+     "fuente": "Radio El Conquistador",
+     "fecha": "2026-12-13",
+     "clave": "e458ab6512b36521"
+    },
+    {
+     "fuente": "Radio Polar Punta Arenas",
+     "fecha": "2026-12-26",
+     "clave": "42948a682fbcbf1c"
+    }
+   ]
+  },
+  {
+   "tipo": "queda",
+   "nombre": "Reforma al mercado de capitales (MK4) despachada a ley",
+   "esperado": "queda",
+   "fecha": "2026-12-28",
+   "motivo": "incluye las declaraciones de políticos; va junto con el reajuste",
+   "filas": [
+    {
+     "fuente": "Radio Cooperativa Regiones",
+     "fecha": "2026-12-22",
+     "clave": "64997413db991148"
+    },
+    {
+     "fuente": "The Clinic",
+     "fecha": "2026-12-22",
+     "clave": "73da925ead6bada5"
+    },
+    {
+     "fuente": "Pulso (La Tercera)",
+     "fecha": "2026-12-21",
+     "clave": "945050c8e58b9650"
+    },
+    {
+     "fuente": "Fundación Rumbo Colectivo",
+     "fecha": "2026-12-22",
+     "clave": "b45896d197819bd8"
+    },
+    {
+     "fuente": "Instituto Libertad",
+     "fecha": "2026-12-22",
+     "clave": "e0f5a7bbd5613cc8"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-22",
+     "clave": "486a9887edf3d79b"
+    },
+    {
+     "fuente": "Diario Financiero",
+     "fecha": "2026-12-23",
+     "clave": "8a3f9bc9670a94c6"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-24",
+     "clave": "e2e68b2646039d84"
+    },
+    {
+     "fuente": "Diario Concepción",
+     "fecha": "2026-12-23",
+     "clave": "9c8831f56f6aca76"
+    },
+    {
+     "fuente": "ADN Radio",
+     "fecha": "2026-12-22",
+     "clave": "456dee35dced81c2"
+    },
+    {
+     "fuente": "Radio El Conquistador",
+     "fecha": "2026-12-28",
+     "clave": "b3f12fc179be762f"
+    }
+   ]
+  },
+  {
+   "tipo": "queda",
+   "nombre": "Imputación del CEO de Anglo American",
+   "esperado": "queda",
+   "fecha": "2026-12-28",
+   "motivo": "pertenece a la crisis del Mapocho, pero es un tema distinto de la renuncia de Muga en ENAP: no se unen",
+   "filas": [
+    {
+     "fuente": "La Cuarta",
+     "fecha": "2026-12-23",
+     "clave": "b42492bcb8466662"
+    },
+    {
+     "fuente": "Diario Financiero",
+     "fecha": "2026-12-23",
+     "clave": "3cf43b5c3f5c4a8a"
+    },
+    {
+     "fuente": "El Pingüino",
+     "fecha": "2026-12-23",
+     "clave": "7d8987f0bea4410a"
+    },
+    {
+     "fuente": "Mega",
+     "fecha": "2026-12-23",
+     "clave": "58b3bbc0211bb4c6"
+    },
+    {
+     "fuente": "Mujer (La Tercera)",
+     "fecha": "2026-12-23",
+     "clave": "16eb28037dc2fb0d"
+    },
+    {
+     "fuente": "La Cuarta",
+     "fecha": "2026-12-28",
+     "clave": "afa3c056cc6933f1"
+    },
+    {
+     "fuente": "Página 7",
+     "fecha": "2026-12-28",
+     "clave": "47a812042c3c3811"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-28",
+     "clave": "559bf3ef5d438a00"
+    },
+    {
+     "fuente": "Chilevisión",
+     "fecha": "2026-12-28",
+     "clave": "f3cd0c74753bcdb0"
+    },
+    {
+     "fuente": "Canal 9 Biobío Televisión",
+     "fecha": "2026-12-28",
+     "clave": "66b229e0be7d92c3"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-27",
+     "clave": "49716a0b8571f9e0"
+    },
+    {
+     "fuente": "Chilevisión",
+     "fecha": "2026-12-27",
+     "clave": "b1144b88771b26d1"
+    }
+   ]
+  },
+  {
+   "tipo": "queda",
+   "nombre": "Renuncia de Cristián Muga en ENAP",
+   "esperado": "queda",
+   "fecha": "2026-12-28",
+   "motivo": "pertenece a la crisis del Mapocho, pero es un tema distinto de la imputación del CEO de Anglo American: no se unen",
+   "filas": [
+    {
+     "fuente": "Pauta",
+     "fecha": "2026-12-23",
+     "clave": "04c159edc95a917d"
+    },
+    {
+     "fuente": "Radio El Conquistador",
+     "fecha": "2026-12-23",
+     "clave": "934ea601bb3066e1"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-23",
+     "clave": "d6d5e1281d3e6dd5"
+    },
+    {
+     "fuente": "El Ciudadano",
+     "fecha": "2026-12-23",
+     "clave": "7364018fbc916c40"
+    },
+    {
+     "fuente": "Sabes.cl",
+     "fecha": "2026-12-23",
+     "clave": "e61f29a2a83470f2"
+    },
+    {
+     "fuente": "Página 7",
+     "fecha": "2026-12-23",
+     "clave": "934ea601bb3066e1"
+    },
+    {
+     "fuente": "El Desconcierto",
+     "fecha": "2026-12-23",
+     "clave": "5aa999acbe756cab"
+    },
+    {
+     "fuente": "Diario El Centro Talca",
+     "fecha": "2026-12-23",
+     "clave": "5919e46ceb55e786"
+    }
+   ]
+  },
+  {
+   "tipo": "tema",
+   "nombre": "Renuncia de Cristián Muga en ENAP",
+   "esperado": "probidad_justicia",
+   "fecha": "2026-12-28",
+   "motivo": "es probidad porque renunció por conflicto de interés (defendía al CEO de Anglo American)",
+   "filas": [
+    {
+     "fuente": "Pauta",
+     "fecha": "2026-12-23",
+     "clave": "04c159edc95a917d"
+    },
+    {
+     "fuente": "Radio El Conquistador",
+     "fecha": "2026-12-23",
+     "clave": "934ea601bb3066e1"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-23",
+     "clave": "d6d5e1281d3e6dd5"
+    },
+    {
+     "fuente": "El Ciudadano",
+     "fecha": "2026-12-23",
+     "clave": "7364018fbc916c40"
+    },
+    {
+     "fuente": "Sabes.cl",
+     "fecha": "2026-12-23",
+     "clave": "e61f29a2a83470f2"
+    },
+    {
+     "fuente": "Página 7",
+     "fecha": "2026-12-23",
+     "clave": "934ea601bb3066e1"
+    },
+    {
+     "fuente": "El Desconcierto",
+     "fecha": "2026-12-23",
+     "clave": "5aa999acbe756cab"
+    },
+    {
+     "fuente": "Diario El Centro Talca",
+     "fecha": "2026-12-23",
+     "clave": "5919e46ceb55e786"
+    }
+   ]
+  },
+  {
+   "tipo": "tema",
+   "nombre": "Cámara pide renuncia de ministra Toledo",
+   "esperado": "gobierno_politica",
+   "fecha": "2026-12-28",
+   "motivo": "gobierno",
+   "filas": [
+    {
+     "fuente": "Turno",
+     "fecha": "2026-12-23",
+     "clave": "d802481bad16b205"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-23",
+     "clave": "541f8fd86da4c4aa"
+    },
+    {
+     "fuente": "Radio Cooperativa Regiones",
+     "fecha": "2026-12-23",
+     "clave": "7ec1500a86e84bcb"
+    },
+    {
+     "fuente": "Mujer (La Tercera)",
+     "fecha": "2026-12-23",
+     "clave": "a4ff233e4eb05d47"
+    },
+    {
+     "fuente": "El Desconcierto",
+     "fecha": "2026-12-23",
+     "clave": "b773e895528875dc"
+    },
+    {
+     "fuente": "Antofagasta TV",
+     "fecha": "2026-12-25",
+     "clave": "0f61d822e7da6894"
+    },
+    {
+     "fuente": "ADN Radio",
+     "fecha": "2026-12-24",
+     "clave": "f858a215b2bb9870"
+    },
+    {
+     "fuente": "Radio El Conquistador",
+     "fecha": "2026-12-24",
+     "clave": "4c99b4b6467b61b6"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-23",
+     "clave": "a791284f7fd1695b"
+    },
+    {
+     "fuente": "Radio Bío-Bío",
+     "fecha": "2026-12-23",
+     "clave": "f3b83ed8e9b4f8f4"
+    },
+    {
+     "fuente": "Radio Rock & Pop",
+     "fecha": "2026-12-23",
+     "clave": "8de6d66bbd057eab"
+    },
+    {
+     "fuente": "ADN Radio",
+     "fecha": "2026-12-23",
+     "clave": "6e6518fa1acf0124"
+    }
+   ]
+  },
+  {
+   "tipo": "nombre",
+   "nombre": "Reajuste del sector público aprobado por el Congreso",
+   "esperado": "Reajuste de sueldos y aguinaldos del sector público",
+   "fecha": "2026-12-28",
+   "motivo": "sector público es muy amplio: qué es lo que se reajusta",
+   "filas": [
+    {
+     "fuente": "The Clinic",
+     "fecha": "2026-12-23",
+     "clave": "e0af7e2797e99853"
+    },
+    {
+     "fuente": "Confederación Fenats Nacional",
+     "fecha": "2026-12-23",
+     "clave": "7c7892a2dbaada73"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-23",
+     "clave": "19b73df899d555c1"
+    },
+    {
+     "fuente": "ANEF",
+     "fecha": "2026-12-26",
+     "clave": "8d3890c8a0461259"
+    },
+    {
+     "fuente": "El Morrocotudo",
+     "fecha": "2026-12-24",
+     "clave": "cfd77a0def8ffb16"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-23",
+     "clave": "89ec08039a1a347d"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-23",
+     "clave": "5cad7823b7ec2bff"
+    },
+    {
+     "fuente": "Radio Ñuble",
+     "fecha": "2026-12-28",
+     "clave": "19b73df899d555c1"
+    }
+   ]
+  },
+  {
+   "tipo": "unir",
+   "nombre": "Paralización de Los Bronces por contaminación del Mapocho | Clausura temporal de Los Bronces por Sernageomin",
+   "a": "Paralización de Los Bronces por contaminación del Mapocho",
+   "b": "Clausura temporal de Los Bronces por Sernageomin",
+   "fecha": "2026-12-28",
+   "motivo": "juntas, son parte de la crisis del Mapocho",
+   "filas_a": [
+    {
+     "fuente": "ADN Radio",
+     "fecha": "2026-12-16",
+     "clave": "e18fa2b0e7eeae45"
+    },
+    {
+     "fuente": "Diputados Republicanos",
+     "fecha": "2026-12-19",
+     "clave": "f2a1f1467e614c15"
+    },
+    {
+     "fuente": "Ladera Sur",
+     "fecha": "2026-12-18",
+     "clave": "295b18a337517f85"
+    },
+    {
+     "fuente": "El Desconcierto",
+     "fecha": "2026-12-19",
+     "clave": "4204d2ea9f76009a"
+    },
+    {
+     "fuente": "Ex-Ante",
+     "fecha": "2026-12-19",
+     "clave": "ba16b49d17c79082"
+    },
+    {
+     "fuente": "Chilevisión",
+     "fecha": "2026-12-28",
+     "clave": "bfc07901d0c708c7"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-28",
+     "clave": "ed193cbf74fc32ab"
+    },
+    {
+     "fuente": "Radio Cooperativa Regiones",
+     "fecha": "2026-12-28",
+     "clave": "c34d9165d7aca30a"
+    },
+    {
+     "fuente": "Radio El Conquistador",
+     "fecha": "2026-12-27",
+     "clave": "e6b09314476768e7"
+    },
+    {
+     "fuente": "Pulso (La Tercera)",
+     "fecha": "2026-12-27",
+     "clave": "e6b09314476768e7"
+    },
+    {
+     "fuente": "El Ciudadano",
+     "fecha": "2026-12-27",
+     "clave": "c8a7e3cce974970b"
+    },
+    {
+     "fuente": "24 Horas",
+     "fecha": "2026-12-26",
+     "clave": "419f96985041bce3"
+    }
+   ],
+   "filas_b": [
+    {
+     "fuente": "Diario Financiero",
+     "fecha": "2026-12-24",
+     "clave": "b27500b0a567d2d4"
+    },
+    {
+     "fuente": "El Día La Serena",
+     "fecha": "2026-12-24",
+     "clave": "2aaf3cb2e4121da7"
+    },
+    {
+     "fuente": "Sabes.cl",
+     "fecha": "2026-12-24",
+     "clave": "ea4e9a63b7c9f215"
+    },
+    {
+     "fuente": "Pauta",
+     "fecha": "2026-12-24",
+     "clave": "edde33e91b2904ca"
+    },
+    {
+     "fuente": "Página 7",
+     "fecha": "2026-12-23",
+     "clave": "ef55933de25f79d2"
+    },
+    {
+     "fuente": "El Dínamo",
+     "fecha": "2026-12-23",
+     "clave": "1c87e0b7dd41fa07"
+    },
+    {
+     "fuente": "Radio Bío-Bío",
+     "fecha": "2026-12-23",
+     "clave": "79ac77fe3034ae54"
+    },
+    {
+     "fuente": "Chilevisión",
+     "fecha": "2026-12-23",
+     "clave": "dd2493a31814b126"
+    },
+    {
+     "fuente": "TVN",
+     "fecha": "2026-12-23",
+     "clave": "dd2493a31814b126"
+    },
+    {
+     "fuente": "Radio El Conquistador",
+     "fecha": "2026-12-23",
+     "clave": "ea4e9a63b7c9f215"
+    },
+    {
+     "fuente": "Diario Financiero",
+     "fecha": "2026-12-23",
+     "clave": "0c5caace9aac9d52"
+    },
+    {
+     "fuente": "Pulso (La Tercera)",
+     "fecha": "2026-12-23",
+     "clave": "ea4e9a63b7c9f215"
+    }
+   ]
+  },
+  {
+   "tipo": "unir",
+   "nombre": "Derrame minero en el río Mapocho | Muerte de aves y peces en Los Leones",
+   "a": "Derrame minero en el río Mapocho",
+   "b": "Muerte de aves y peces en Los Leones",
+   "fecha": "2026-12-28",
+   "motivo": "efecto directo del derrame",
+   "filas_a": [
+    {
+     "fuente": "Mongabay Latam",
+     "fecha": "2026-12-27",
+     "clave": "1a5b6ef983638dbe"
+    },
+    {
+     "fuente": "Radio Futuro",
+     "fecha": "2026-12-27",
+     "clave": "f068324fb80ab6e9"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-27",
+     "clave": "6628e4a51c9c72f8"
+    },
+    {
+     "fuente": "Diario Concepción",
+     "fecha": "2026-12-27",
+     "clave": "00f7b348d34dc7c7"
+    },
+    {
+     "fuente": "Radio Concierto",
+     "fecha": "2026-12-27",
+     "clave": "b802baa0d4379018"
+    },
+    {
+     "fuente": "Ladera Sur",
+     "fecha": "2026-12-26",
+     "clave": "8eba22aea7fc400d"
+    },
+    {
+     "fuente": "Chilevisión",
+     "fecha": "2026-12-26",
+     "clave": "0c0c7cc753172a4f"
+    },
+    {
+     "fuente": "TVN",
+     "fecha": "2026-12-26",
+     "clave": "389d2f4ed5b4ddc9"
+    },
+    {
+     "fuente": "La Discusión Chillán",
+     "fecha": "2026-12-26",
+     "clave": "8eba22aea7fc400d"
+    },
+    {
+     "fuente": "El Desconcierto",
+     "fecha": "2026-12-26",
+     "clave": "2d59a58d0c534707"
+    },
+    {
+     "fuente": "Radio Universidad de Chile",
+     "fecha": "2026-12-26",
+     "clave": "3715d730c5bf1ce5"
+    },
+    {
+     "fuente": "Chilevisión",
+     "fecha": "2026-12-25",
+     "clave": "70bf602fda611f8a"
+    }
+   ],
+   "filas_b": [
+    {
+     "fuente": "Canal 9 Biobío Televisión",
+     "fecha": "2026-12-24",
+     "clave": "b61e6f76beec45be"
+    },
+    {
+     "fuente": "G5noticias",
+     "fecha": "2026-12-24",
+     "clave": "dcb4cf4576820901"
+    },
+    {
+     "fuente": "Pauta",
+     "fecha": "2026-12-23",
+     "clave": "3530199567716131"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-25",
+     "clave": "e658184fb7e2d157"
+    },
+    {
+     "fuente": "El Dínamo",
+     "fecha": "2026-12-24",
+     "clave": "abd82776f1e70340"
+    },
+    {
+     "fuente": "Pauta",
+     "fecha": "2026-12-24",
+     "clave": "eee89217fa066010"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-24",
+     "clave": "5217217ba6cb6c4b"
+    },
+    {
+     "fuente": "Sabes.cl",
+     "fecha": "2026-12-23",
+     "clave": "d8e8bdd693d236bb"
+    },
+    {
+     "fuente": "OLCA",
+     "fecha": "2026-12-23",
+     "clave": "8b23a159ed1dec29"
+    },
+    {
+     "fuente": "La Cuarta",
+     "fecha": "2026-12-23",
+     "clave": "6c615047c3b75a08"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-23",
+     "clave": "ceaf9df701ecf6b6"
+    },
+    {
+     "fuente": "TVN",
+     "fecha": "2026-12-23",
+     "clave": "768f8a4381243f68"
+    }
+   ]
+  },
+  {
+   "tipo": "unir",
+   "nombre": "Derrame minero en el río Mapocho | Crisis hídrica del río Mapocho",
+   "a": "Derrame minero en el río Mapocho",
+   "b": "Crisis hídrica del río Mapocho",
+   "fecha": "2026-12-28",
+   "motivo": "efecto directo del derrame",
+   "filas_a": [
+    {
+     "fuente": "Mongabay Latam",
+     "fecha": "2026-12-27",
+     "clave": "1a5b6ef983638dbe"
+    },
+    {
+     "fuente": "Radio Futuro",
+     "fecha": "2026-12-27",
+     "clave": "f068324fb80ab6e9"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-27",
+     "clave": "6628e4a51c9c72f8"
+    },
+    {
+     "fuente": "Diario Concepción",
+     "fecha": "2026-12-27",
+     "clave": "00f7b348d34dc7c7"
+    },
+    {
+     "fuente": "Radio Concierto",
+     "fecha": "2026-12-27",
+     "clave": "b802baa0d4379018"
+    },
+    {
+     "fuente": "Ladera Sur",
+     "fecha": "2026-12-26",
+     "clave": "8eba22aea7fc400d"
+    },
+    {
+     "fuente": "Chilevisión",
+     "fecha": "2026-12-26",
+     "clave": "0c0c7cc753172a4f"
+    },
+    {
+     "fuente": "TVN",
+     "fecha": "2026-12-26",
+     "clave": "389d2f4ed5b4ddc9"
+    },
+    {
+     "fuente": "La Discusión Chillán",
+     "fecha": "2026-12-26",
+     "clave": "8eba22aea7fc400d"
+    },
+    {
+     "fuente": "El Desconcierto",
+     "fecha": "2026-12-26",
+     "clave": "2d59a58d0c534707"
+    },
+    {
+     "fuente": "Radio Universidad de Chile",
+     "fecha": "2026-12-26",
+     "clave": "3715d730c5bf1ce5"
+    },
+    {
+     "fuente": "Chilevisión",
+     "fecha": "2026-12-25",
+     "clave": "70bf602fda611f8a"
+    }
+   ],
+   "filas_b": [
+    {
+     "fuente": "ADN Radio",
+     "fecha": "2026-12-23",
+     "clave": "16253fdbc8e449b5"
+    },
+    {
+     "fuente": "Radio Universidad de Chile",
+     "fecha": "2026-12-21",
+     "clave": "6310660d6c51328f"
+    },
+    {
+     "fuente": "OLCA",
+     "fecha": "2026-12-23",
+     "clave": "ce4fd59a616fb69c"
+    },
+    {
+     "fuente": "Reporte Minero",
+     "fecha": "2026-12-23",
+     "clave": "ce4fd59a616fb69c"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-21",
+     "clave": "4611c0956530ac8e"
+    },
+    {
+     "fuente": "24 Horas",
+     "fecha": "2026-12-24",
+     "clave": "043ec20edcd4e99c"
+    },
+    {
+     "fuente": "Sabes.cl",
+     "fecha": "2026-12-24",
+     "clave": "ea4e9a63b7c9f215"
+    },
+    {
+     "fuente": "Ex-Ante",
+     "fecha": "2026-12-23",
+     "clave": "ac8c62ca5318e7c6"
+    },
+    {
+     "fuente": "El Ciudadano",
+     "fecha": "2026-12-28",
+     "clave": "10f392e98f5cf5dc"
+    },
+    {
+     "fuente": "Mujer (La Tercera)",
+     "fecha": "2026-12-24",
+     "clave": "6aa68b0c09c94bd3"
+    },
+    {
+     "fuente": "Antofagasta TV",
+     "fecha": "2026-12-22",
+     "clave": "9d4690d48b732cf1"
+    },
+    {
+     "fuente": "Radio Concierto",
+     "fecha": "2026-12-27",
+     "clave": "b802baa0d4379018"
+    }
+   ]
+  },
+  {
+   "tipo": "unir",
+   "nombre": "Contaminación del río Mapocho y agua potable | Crisis ambiental del río Mapocho",
+   "a": "Contaminación del río Mapocho y agua potable",
+   "b": "Crisis ambiental del río Mapocho",
+   "fecha": "2026-12-28",
+   "motivo": "r1 y r2 tienen que juntarse (la IA las separó como «decision» porque el relato menciona la querella del CDE)",
+   "filas_a": [
+    {
+     "fuente": "El Divisadero",
+     "fecha": "2026-12-10",
+     "clave": "60a3404c50c5cea9"
+    },
+    {
+     "fuente": "Reporte Minero",
+     "fecha": "2026-12-10",
+     "clave": "073a1a2547353a18"
+    },
+    {
+     "fuente": "Diario Financiero",
+     "fecha": "2026-12-10",
+     "clave": "81c52c51d47e125e"
+    },
+    {
+     "fuente": "Fundación Terram",
+     "fecha": "2026-12-10",
+     "clave": "45668ef22a1494a4"
+    },
+    {
+     "fuente": "En Cancha",
+     "fecha": "2026-12-10",
+     "clave": "eee0e00a8bf80016"
+    },
+    {
+     "fuente": "ESPN Chile",
+     "fecha": "2026-12-12",
+     "clave": "993ca424b3335773"
+    },
+    {
+     "fuente": "ADN Radio",
+     "fecha": "2026-12-12",
+     "clave": "4204d2ea9f76009a"
+    },
+    {
+     "fuente": "Emol Economía",
+     "fecha": "2026-12-12",
+     "clave": "16278148242289ee"
+    },
+    {
+     "fuente": "La Discusión Chillán",
+     "fecha": "2026-12-11",
+     "clave": "e7a3ecb4c611ba02"
+    },
+    {
+     "fuente": "Fundación Terram",
+     "fecha": "2026-12-11",
+     "clave": "8b9830c1ed5b5b64"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-15",
+     "clave": "bd1b910a561f4c99"
+    },
+    {
+     "fuente": "Pauta",
+     "fecha": "2026-12-15",
+     "clave": "43d30a2a4981cdac"
+    }
+   ],
+   "filas_b": [
+    {
+     "fuente": "ADN Radio",
+     "fecha": "2026-12-23",
+     "clave": "16253fdbc8e449b5"
+    },
+    {
+     "fuente": "Radio Universidad de Chile",
+     "fecha": "2026-12-21",
+     "clave": "6310660d6c51328f"
+    },
+    {
+     "fuente": "OLCA",
+     "fecha": "2026-12-23",
+     "clave": "ce4fd59a616fb69c"
+    },
+    {
+     "fuente": "Reporte Minero",
+     "fecha": "2026-12-23",
+     "clave": "ce4fd59a616fb69c"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-21",
+     "clave": "4611c0956530ac8e"
+    },
+    {
+     "fuente": "Mujer (La Tercera)",
+     "fecha": "2026-12-24",
+     "clave": "51a914b788716400"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-24",
+     "clave": "ea0ce5c6bdf5cc4b"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-22",
+     "clave": "76821915097871bc"
+    },
+    {
+     "fuente": "Sabes.cl",
+     "fecha": "2026-12-21",
+     "clave": "013c934b45c6601f"
+    },
+    {
+     "fuente": "Radio Universidad de Chile",
+     "fecha": "2026-12-23",
+     "clave": "680572093879a29b"
+    },
+    {
+     "fuente": "24 Horas",
+     "fecha": "2026-12-24",
+     "clave": "043ec20edcd4e99c"
+    },
+    {
+     "fuente": "Sabes.cl",
+     "fecha": "2026-12-24",
+     "clave": "ea4e9a63b7c9f215"
+    }
+   ]
+  },
+  {
+   "tipo": "unir",
+   "nombre": "Reforma al mercado de capitales (MK4) despachada a ley | Reajuste del sector público aprobado por el Congreso",
+   "a": "Reforma al mercado de capitales (MK4) despachada a ley",
+   "b": "Reajuste del sector público aprobado por el Congreso",
+   "fecha": "2026-12-28",
+   "motivo": "dos reformas económicas similares: unir",
+   "filas_a": [
+    {
+     "fuente": "Radio Cooperativa Regiones",
+     "fecha": "2026-12-22",
+     "clave": "64997413db991148"
+    },
+    {
+     "fuente": "The Clinic",
+     "fecha": "2026-12-22",
+     "clave": "73da925ead6bada5"
+    },
+    {
+     "fuente": "Pulso (La Tercera)",
+     "fecha": "2026-12-21",
+     "clave": "945050c8e58b9650"
+    },
+    {
+     "fuente": "Fundación Rumbo Colectivo",
+     "fecha": "2026-12-22",
+     "clave": "b45896d197819bd8"
+    },
+    {
+     "fuente": "Instituto Libertad",
+     "fecha": "2026-12-22",
+     "clave": "e0f5a7bbd5613cc8"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-22",
+     "clave": "486a9887edf3d79b"
+    },
+    {
+     "fuente": "Diario Financiero",
+     "fecha": "2026-12-23",
+     "clave": "8a3f9bc9670a94c6"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-24",
+     "clave": "e2e68b2646039d84"
+    },
+    {
+     "fuente": "Diario Concepción",
+     "fecha": "2026-12-23",
+     "clave": "9c8831f56f6aca76"
+    },
+    {
+     "fuente": "ADN Radio",
+     "fecha": "2026-12-22",
+     "clave": "456dee35dced81c2"
+    },
+    {
+     "fuente": "Radio El Conquistador",
+     "fecha": "2026-12-28",
+     "clave": "b3f12fc179be762f"
+    }
+   ],
+   "filas_b": [
+    {
+     "fuente": "The Clinic",
+     "fecha": "2026-12-23",
+     "clave": "e0af7e2797e99853"
+    },
+    {
+     "fuente": "Confederación Fenats Nacional",
+     "fecha": "2026-12-23",
+     "clave": "7c7892a2dbaada73"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-23",
+     "clave": "19b73df899d555c1"
+    },
+    {
+     "fuente": "ANEF",
+     "fecha": "2026-12-26",
+     "clave": "8d3890c8a0461259"
+    },
+    {
+     "fuente": "El Morrocotudo",
+     "fecha": "2026-12-24",
+     "clave": "cfd77a0def8ffb16"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-23",
+     "clave": "89ec08039a1a347d"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-23",
+     "clave": "5cad7823b7ec2bff"
+    },
+    {
+     "fuente": "Radio Ñuble",
+     "fecha": "2026-12-28",
+     "clave": "19b73df899d555c1"
+    }
+   ]
+  },
+  {
+   "tipo": "unir",
+   "nombre": "Bono de apoyo a la niñez por hijo | Reajuste del sector público aprobado por el Congreso",
+   "a": "Bono de apoyo a la niñez por hijo",
+   "b": "Reajuste del sector público aprobado por el Congreso",
+   "fecha": "2026-12-28",
+   "motivo": "leyes económicas similares de la misma semana (reemplaza el «separar» anterior)",
+   "filas_a": [
+    {
+     "fuente": "Renovación Nacional",
+     "fecha": "2026-12-23",
+     "clave": "17112c7bf40dd478"
+    },
+    {
+     "fuente": "El Pingüino",
+     "fecha": "2026-12-23",
+     "clave": "3c4402ead4a7bb87"
+    },
+    {
+     "fuente": "Radio Bío-Bío",
+     "fecha": "2026-12-21",
+     "clave": "fd4c75e01e4e3d88"
+    },
+    {
+     "fuente": "Bloomberg Línea",
+     "fecha": "2026-12-23",
+     "clave": "9218295484604e6b"
+    },
+    {
+     "fuente": "El Desconcierto",
+     "fecha": "2026-12-23",
+     "clave": "eac55d3dd9eb09e3"
+    },
+    {
+     "fuente": "Chocale",
+     "fecha": "2026-12-22",
+     "clave": "a8ceaa3cbcfa1c9b"
+    },
+    {
+     "fuente": "El Morrocotudo",
+     "fecha": "2026-12-24",
+     "clave": "2fbe757e15844987"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-21",
+     "clave": "ba9597de7c373f62"
+    },
+    {
+     "fuente": "Radio Rock & Pop",
+     "fecha": "2026-12-21",
+     "clave": "8283f67df5dc6160"
+    },
+    {
+     "fuente": "Radio Polar Punta Arenas",
+     "fecha": "2026-12-26",
+     "clave": "2fbe757e15844987"
+    },
+    {
+     "fuente": "Rankia Chile",
+     "fecha": "2026-12-23",
+     "clave": "1cb2ecf598d23f87"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-28",
+     "clave": "397469d95c52ccd5"
+    }
+   ],
+   "filas_b": [
+    {
+     "fuente": "The Clinic",
+     "fecha": "2026-12-23",
+     "clave": "e0af7e2797e99853"
+    },
+    {
+     "fuente": "Confederación Fenats Nacional",
+     "fecha": "2026-12-23",
+     "clave": "7c7892a2dbaada73"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-23",
+     "clave": "19b73df899d555c1"
+    },
+    {
+     "fuente": "ANEF",
+     "fecha": "2026-12-26",
+     "clave": "8d3890c8a0461259"
+    },
+    {
+     "fuente": "El Morrocotudo",
+     "fecha": "2026-12-24",
+     "clave": "cfd77a0def8ffb16"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-23",
+     "clave": "89ec08039a1a347d"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-23",
+     "clave": "5cad7823b7ec2bff"
+    },
+    {
+     "fuente": "Radio Ñuble",
+     "fecha": "2026-12-28",
+     "clave": "19b73df899d555c1"
+    }
+   ]
+  },
+  {
+   "tipo": "no_unir",
+   "nombre": "Debate sobre revisar la Ley de 40 Horas | Renuncia de Tomás Rau al Ministerio del Trabajo",
+   "a": "Debate sobre revisar la Ley de 40 Horas",
+   "b": "Renuncia de Tomás Rau al Ministerio del Trabajo",
+   "fecha": "2026-12-22",
+   "motivo": "es otro hecho que la renuncia de Rau y el cambio de gabinete",
+   "filas_a": [
+    {
+     "fuente": "24 Horas",
+     "fecha": "2026-12-20",
+     "clave": "c2e9b70022e1d740"
+    },
+    {
+     "fuente": "Radio Pudahuel",
+     "fecha": "2026-12-15",
+     "clave": "bce2a56be8e0f229"
+    },
+    {
+     "fuente": "Pulso (La Tercera)",
+     "fecha": "2026-12-15",
+     "clave": "325a793fcdf27999"
+    },
+    {
+     "fuente": "Radio Cooperativa Regiones",
+     "fecha": "2026-12-20",
+     "clave": "d279b2ed9cb603fb"
+    },
+    {
+     "fuente": "Karol Cariola",
+     "fecha": "2026-12-15",
+     "clave": "740812925d77e4aa"
+    },
+    {
+     "fuente": "Diario Financiero",
+     "fecha": "2026-12-21",
+     "clave": "cd8ed84fedcb505a"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-20",
+     "clave": "6ebf3c0c58cb9969"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-22",
+     "clave": "51bfe65c8d432fd3"
+    },
+    {
+     "fuente": "Diario Concepción",
+     "fecha": "2026-12-22",
+     "clave": "8363ed3e1b9d29e1"
+    },
+    {
+     "fuente": "Radio Universidad de Chile",
+     "fecha": "2026-12-21",
+     "clave": "3ec23d1f4bb2e5be"
+    },
+    {
+     "fuente": "G5noticias",
+     "fecha": "2026-12-21",
+     "clave": "4aa61104db5f6a7e"
+    },
+    {
+     "fuente": "Diario Financiero",
+     "fecha": "2026-12-21",
+     "clave": "39b2ea4df5230811"
+    }
+   ],
+   "filas_b": [
+    {
+     "fuente": "El Pingüino",
+     "fecha": "2026-12-17",
+     "clave": "a1e2e1e7ee664575"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-17",
+     "clave": "a1e2e1e7ee664575"
+    },
+    {
+     "fuente": "TVN",
+     "fecha": "2026-12-17",
+     "clave": "29334a50db9649e0"
+    },
+    {
+     "fuente": "Pulso (La Tercera)",
+     "fecha": "2026-12-17",
+     "clave": "d5e892e85516ae1b"
+    },
+    {
+     "fuente": "El Desconcierto",
+     "fecha": "2026-12-17",
+     "clave": "aa34dd8a61391322"
+    },
+    {
+     "fuente": "Pauta",
+     "fecha": "2026-12-17",
+     "clave": "2bd919684e8a2655"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-17",
+     "clave": "6ebf3c0c58cb9969"
+    },
+    {
+     "fuente": "Canal 2 San Antonio",
+     "fecha": "2026-12-17",
+     "clave": "934ea601bb3066e1"
+    },
+    {
+     "fuente": "Radio Pudahuel",
+     "fecha": "2026-12-17",
+     "clave": "6ebf3c0c58cb9969"
+    },
+    {
+     "fuente": "Mujer (La Tercera)",
+     "fecha": "2026-12-17",
+     "clave": "b6bb00d7a1be06c1"
+    },
+    {
+     "fuente": "Radio Infinita",
+     "fecha": "2026-12-18",
+     "clave": "cd5d26515e45bdd9"
+    },
+    {
+     "fuente": "El Tipógrafo",
+     "fecha": "2026-12-17",
+     "clave": "fe9dd23990dca7ce"
+    }
+   ]
+  },
+  {
+   "tipo": "no_unir",
+   "nombre": "Imputación del CEO de Anglo American | Renuncia de Cristián Muga en ENAP",
+   "a": "Imputación del CEO de Anglo American",
+   "b": "Renuncia de Cristián Muga en ENAP",
+   "fecha": "2026-12-28",
+   "motivo": "pertenecen a la crisis del Mapocho, pero entre ellas son temas distintos",
+   "filas_a": [
+    {
+     "fuente": "La Cuarta",
+     "fecha": "2026-12-23",
+     "clave": "b42492bcb8466662"
+    },
+    {
+     "fuente": "Diario Financiero",
+     "fecha": "2026-12-23",
+     "clave": "3cf43b5c3f5c4a8a"
+    },
+    {
+     "fuente": "El Pingüino",
+     "fecha": "2026-12-23",
+     "clave": "7d8987f0bea4410a"
+    },
+    {
+     "fuente": "Mega",
+     "fecha": "2026-12-23",
+     "clave": "58b3bbc0211bb4c6"
+    },
+    {
+     "fuente": "Mujer (La Tercera)",
+     "fecha": "2026-12-23",
+     "clave": "16eb28037dc2fb0d"
+    },
+    {
+     "fuente": "La Cuarta",
+     "fecha": "2026-12-28",
+     "clave": "afa3c056cc6933f1"
+    },
+    {
+     "fuente": "Página 7",
+     "fecha": "2026-12-28",
+     "clave": "47a812042c3c3811"
+    },
+    {
+     "fuente": "Meganoticias",
+     "fecha": "2026-12-28",
+     "clave": "559bf3ef5d438a00"
+    },
+    {
+     "fuente": "Chilevisión",
+     "fecha": "2026-12-28",
+     "clave": "f3cd0c74753bcdb0"
+    },
+    {
+     "fuente": "Canal 9 Biobío Televisión",
+     "fecha": "2026-12-28",
+     "clave": "66b229e0be7d92c3"
+    },
+    {
+     "fuente": "T13",
+     "fecha": "2026-12-27",
+     "clave": "49716a0b8571f9e0"
+    },
+    {
+     "fuente": "Chilevisión",
+     "fecha": "2026-12-27",
+     "clave": "b1144b88771b26d1"
+    }
+   ],
+   "filas_b": [
+    {
+     "fuente": "Pauta",
+     "fecha": "2026-12-23",
+     "clave": "04c159edc95a917d"
+    },
+    {
+     "fuente": "Radio El Conquistador",
+     "fecha": "2026-12-23",
+     "clave": "934ea601bb3066e1"
+    },
+    {
+     "fuente": "Radio Agricultura",
+     "fecha": "2026-12-23",
+     "clave": "d6d5e1281d3e6dd5"
+    },
+    {
+     "fuente": "El Ciudadano",
+     "fecha": "2026-12-23",
+     "clave": "7364018fbc916c40"
+    },
+    {
+     "fuente": "Sabes.cl",
+     "fecha": "2026-12-23",
+     "clave": "e61f29a2a83470f2"
+    },
+    {
+     "fuente": "Página 7",
+     "fecha": "2026-12-23",
+     "clave": "934ea601bb3066e1"
+    },
+    {
+     "fuente": "El Desconcierto",
+     "fecha": "2026-12-23",
+     "clave": "5aa999acbe756cab"
+    },
+    {
+     "fuente": "Diario El Centro Talca",
+     "fecha": "2026-12-23",
+     "clave": "5919e46ceb55e786"
+    }
+   ]
+  }
+ ]
+}
