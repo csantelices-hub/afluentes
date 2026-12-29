@@ -120,9 +120,9 @@ umbral_agrupacion: 0.7
 # domina la semana llegaba como un solo grupo y escondía sus decisiones (querella, imputación, renuncias).
 dividir_grupos_desde: 40
 # Continuidad entre días (afluentes/continuidad.py; Cata, 29-dic-2026): una narrativa de hoy es la misma que una de los
-# últimos continuidad_dias días si comparte al menos continuidad_solape de sus publicaciones (de la más chica de las
+# últimos continuidad_dias días (3, Cata 29-dic) si comparte al menos continuidad_solape de sus publicaciones (de la más chica de las
 # dos); entonces conserva su título fijo. Más de continuidad_dias días sin aparecer: se cierra.
-continuidad_dias: 7
+continuidad_dias: 3
 continuidad_solape: 0.3
 
 # Modelo de IA para clasificar marcos y escribir la lectura semanal.

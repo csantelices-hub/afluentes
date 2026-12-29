@@ -1,6 +1,6 @@
 # Libro de códigos de Afluentes
 
-**Versión 1.3 · 28 de diciembre de 2026.** Reúne en un solo lugar cómo Afluentes decide qué es cada cosa. Sirve
+**Versión 1.4 · 29 de diciembre de 2026.** Reúne en un solo lugar cómo Afluentes decide qué es cada cosa. Sirve
 para tres usos: que las personas que codifican a mano apliquen las mismas reglas que la IA, que el equipo revise
 decisiones dudosas con un criterio común y que terceros entiendan el método.
 
@@ -126,7 +126,7 @@ pregunta de nuevo, en positivo, qué titulares tratan de esa noticia.
 | Mismo hecho (contado distinto, o en general y por un detalle) | Sí | «Contaminación del río Mapocho» y «Derrame minero de Los Bronces»; el tranque de relaves de Los Bronces y el derrame |
 | Seguimiento (actualizaciones, nuevos datos de los días siguientes) | Sí | El ataque de Estados Unidos a Cuba y las noticias que lo actualizan |
 | Efecto directo (sobre personas, economía o territorio) | Sí | El derrame y la muerte de aves y peces, la crisis hídrica, los agricultores afectados |
-| Reacción o declaración (opinan, critican o piden algo, sin decidir) | Sí | La reforma MK4 y las declaraciones de parlamentarios |
+| Reacción o declaración (opinan, critican, piden o proponen algo, sin decidir) | Sí | La reforma MK4 y las declaraciones de parlamentarios; las propuestas de Boric a Kast y el debate sobre el estado de catástrofe, con la crisis del Mapocho |
 | Análisis del mismo ámbito | Sí | La encuesta de aprobación y las notas sobre la caída y sus causas |
 | Prevención o salud que provoca el hecho | Sí, aunque venga de otro tema | El aviso de altas temperaturas y cómo reconocer un golpe de calor |
 | Relato general del caso que cuenta el hecho principal, aunque mencione decisiones de pasada | Sí | «Crisis ambiental del río Mapocho» con «Contaminación del río Mapocho y agua potable» |
@@ -141,6 +141,11 @@ Se unen solas, sin IA, solo las de titulares casi idénticos (similitud ≥ 0,5)
 relación, y el código une según esta tabla. Los pares `no_unir` del equipo no se unen nunca; los `unir`, si el nombre
 calza casi igual. Todo queda anotado en `estado/narrativas_ia.json` con quién decidió y por qué.
 
+**Título fijo** [afluentes/continuidad.py]: cada narrativa conserva un título genérico mientras siga apareciendo; se
+reconoce de un día a otro por las publicaciones que comparte (30 % o más). Debajo va «Hoy: …», con lo concreto del día
+(ahí se aplica la regla de que el nombre dice qué cambia). Si pasa más de 3 días sin aparecer, se cierra; si vuelve, es
+nueva, con una nota de que ya había aparecido.
+
 ## 7. Casos [afluentes/marcos.py: asignar_casos]
 
 Un caso agrupa narrativas que vienen del mismo origen, incluidas las de otros temas (las verduras contaminadas, las
@@ -149,8 +154,9 @@ encuesta de aprobación va en un caso solo si sus titulares atribuyen el cambio 
 otros factores como principales (desempleo, cambio de gabinete), no va [config/correcciones_ia.yaml: criterios_caso].
 Por ahora la caída de la aprobación de Kast va en el caso Mapocho (Cata, 28-dic), y la revisión de los lunes vigila
 qué factores citan las encuestas. También van en el caso Mapocho el debate sobre las responsabilidades de Anglo
-American y los estándares de la minería (como narrativa propia) y los deshielos de la temporada (riesgo de rebalse en
-Los Bronces, embalse Puclaro). En el
+American y los estándares de la minería (como narrativa propia) y el riesgo de deshielos en Los Bronces (no otros
+embalses, como el Puclaro). Las propuestas y debates sobre cómo enfrentar la crisis son reacciones dentro de su
+narrativa general. En el
 tablero, las narrativas de un caso van seguidas dentro de su bloque, bajo «Caso: …».
 
 ## 8. Medidas del tablero
@@ -204,6 +210,7 @@ hecho antes de la IA.
 | 1.1 | 28-dic-2026 | Tema nuevo estilo_vida; criterio de la inclinación; «trascendió» separado en cruce de nichos (en uso) y búsquedas (contexto); serie oculta hasta fines de enero; umbral 90 % / 80 %; métodos de medición |
 | 1.2 | 28-dic-2026 | Revisión de 10 narrativas de Cata: una narrativa incluye reacciones, seguimientos, análisis y prevención; leyes económicas similares van juntas (reemplaza separar bono y reajuste); un relato que menciona decisiones de pasada no es decisión; cupos propios para medio ambiente y energía (12) y otros temas (8); complemento con grupos chicos; criterio de encuestas en un caso |
 | 1.3 | 28-dic-2026 | El tema fijado por el equipo manda sobre la narrativa; paralización y clausura de una faena juntas; calor e incendios solo juntos con mucha conversación de los dos; debate minero y deshielos en el caso Mapocho; 10 narrativas por semana en la medición; guía para la Persona B |
+| 1.4 | 29-dic-2026 | Título fijo entre días (3 días sin aparecer = se cierra); propuestas sobre una crisis = reacciones; deshielos solo de Los Bronces en el caso Mapocho; pruebas de las decisiones del equipo (acción «Probar decisiones») y embudo de cada corrida |
 
 **Escalamiento**: lo que no calza en estas reglas va a la revisión semanal de los lunes como decisión dudosa; lo que
 Cata decide se anota en config/correcciones_ia.yaml y, si cambia una regla, en este libro con una versión nueva.

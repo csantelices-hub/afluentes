@@ -59,14 +59,17 @@ criterios_caso:
   - "El debate sobre las responsabilidades de la empresa y los estándares de la minería que abre un caso (exministros,
     gremios, columnas) es una narrativa propia dentro de ese caso (Cata, 28 dic: el debate sobre Anglo American y la
     minería va en el caso Mapocho)."
-  - "Los deshielos de esta temporada van en el caso Mapocho: el riesgo de rebalse en Los Bronces y el embalse Puclaro
-    (Cata, 28 dic)."
+  - "El riesgo de deshielos en Los Bronces va en el caso Mapocho. Otros deshielos o embalses (como el Puclaro, en el
+    Elqui) no: no vienen del mismo origen (Cata, 29 dic)."
 
 # Reglas para unir narrativas (se dan a la IA que decide qué narrativas van juntas).
 criterios_union:
   - "Calor e incendios forestales son narrativas distintas. Se unen solo cuando hay alto nivel de conversación sobre
     los dos (20 fuentes o más cada uno) y sus titulares los relacionan (incendios atribuidos a la ola de calor). Un
-    incendio suelto no se suma al calor (Cata, 28 dic)."
+    incendio suelto no se suma al calor (Cata, 28 y 29 dic)."
+  - "Las propuestas y los debates sobre cómo enfrentar una crisis (un expresidente que propone estado de catástrofe y
+    compensaciones, el debate sobre declararlo) son reacciones: van en la narrativa general de la crisis, no aparte.
+    Los pedidos de renuncia sí son decisiones aparte (Cata, 29 dic)."
   - "Las medidas de distintas autoridades que detienen la misma faena (la paralización de la SMA o del Tribunal
     Ambiental y la clausura de Sernageomin en Los Bronces) son una sola narrativa (Cata, 28 dic)."
 
