@@ -119,6 +119,11 @@ umbral_agrupacion: 0.7
 # Grupos con al menos estas fuentes se vuelven a agrupar por hecho antes de la IA (Cata, 28-dic-2026): un caso que
 # domina la semana llegaba como un solo grupo y escondía sus decisiones (querella, imputación, renuncias).
 dividir_grupos_desde: 40
+# Continuidad entre días (afluentes/continuidad.py; Cata, 29-dic-2026): una narrativa de hoy es la misma que una de los
+# últimos continuidad_dias días si comparte al menos continuidad_solape de sus publicaciones (de la más chica de las
+# dos); entonces conserva su título fijo. Más de continuidad_dias días sin aparecer: se cierra.
+continuidad_dias: 7
+continuidad_solape: 0.3
 
 # Modelo de IA para clasificar marcos y escribir la lectura semanal.
 # Se usa solo si existe el secreto ANTHROPIC_API_KEY.

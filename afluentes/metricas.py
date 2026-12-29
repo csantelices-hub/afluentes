@@ -202,7 +202,11 @@ def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=
             prev_p = en_panel(prev)
             alc_a, alc_p = alcanzados(en_panel(arts), minimo), alcanzados(prev_p, minimo)
         salida.append({
-            "id": n["id"], "nombre": n.get("nombre") or n["id"], "resumen": n.get("resumen", ""), "caso": n.get("caso", ""),
+            # «nombre» es el título fijo entre días (continuidad.py); «hoy», el nombre concreto que le puso la IA hoy.
+            "id": n["id"], "nombre": n.get("titulo") or n.get("nombre") or n["id"], "hoy": n.get("nombre") or "",
+            "id_estable": n.get("id_estable", ""), "desde": n.get("desde", ""), "dias_activa": n.get("dias_activa"),
+            "volvio_de": n.get("volvio_de", ""),
+            "resumen": n.get("resumen", ""), "caso": n.get("caso", ""),
             "busqueda": n.get("busqueda", ""), "marco": n.get("marco", ""), "clasificado_por": n.get("por", ""),
             "palabras": n["palabras"][:6],
             "nichos": reached, "n_nichos": len(reached),

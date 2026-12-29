@@ -20,6 +20,9 @@
   const rev = (k) => ((S.datos && S.datos.ajustes && S.datos.ajustes.en_revision) || []).includes(k);
   const REV = '<span class="xs muted" title="Esta medida se está corrigiendo">en revisión</span>';
   const tip = (t) => `<button type="button" class="tip" aria-expanded="false" aria-label="Ayuda">?<span class="tipbox" role="tooltip">${esc(t)}</span></button>`;
+  // «Hoy: …» bajo el título fijo de la narrativa (continuidad entre días, 29-dic-2026).
+  const fechaCorta = (iso) => { const [a, m, d] = String(iso).split("-"); return `${+d} de ${["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"][+m - 1]}${a !== String(new Date().getFullYear()) ? " de " + a : ""}`; };
+  const hoyDe = (n) => (n.hoy && n.hoy !== n.nombre ? `<br><span class="xs muted">Hoy: ${esc(n.hoy)}</span>` : "");
   const nNicho = (id) => (S.datos.nichos_info[id] || { nombre: id }).nombre;
   const color = (id) => (S.datos.nichos_info[id] || { color: "#5B6672" }).color;
   const nMarco = (id) => S.datos.marcos_info[id] || "—";
@@ -186,7 +189,7 @@
       const cab = n.caso && (nuevoBloque || i === 0 || narr[i - 1].caso !== n.caso)
         ? `<tr class="caso"><td colspan="7" class="small" style="font-weight:600;padding-left:14px;border-left:4px solid var(--blue2)">Caso: ${esc(n.caso)} <span class="muted" style="font-weight:400">· ${delCaso.length} narrativas${delCaso.length > casoAca ? `, ${delCaso.length - casoAca} en el otro bloque` : ""}</span></td></tr>` : "";
       return `${sep}${cab}<tr class="${n.id === S.sel ? "sel" : ""}">
-        <td${n.caso ? ' style="padding-left:14px;border-left:4px solid var(--blue2)"' : ""}><button type="button" class="linknar" data-id="${esc(n.id)}" aria-pressed="${n.id === S.sel}">${esc(n.nombre)}</button></td>
+        <td${n.caso ? ' style="padding-left:14px;border-left:4px solid var(--blue2)"' : ""}><button type="button" class="linknar" data-id="${esc(n.id)}" aria-pressed="${n.id === S.sel}">${esc(n.nombre)}</button>${hoyDe(n)}</td>
         <td><details><summary>${n.n_nichos} de ${tot}</summary><ul>${n.nichos.length ? n.nichos.map((x) => `<li>${esc(nNicho(x))}</li>`).join("") : "<li>Ninguno con 2 fuentes o más</li>"}</ul></details></td>
         <td>${b == null ? `<span class="muted">${!reg && n.sin_volumen ? "pocas búsquedas" : "sin dato"}</span>` : reg ? b : fmtB(b) + (b >= (S.datos.ajustes.trasciende.max_busquedas || 1e9) ? " o más" : "") + (n.busquedas_nuevo ? ' <span class="xs muted">(nuevo)</span>' : "")}${!reg && n.busquedas_viejas ? ' <span class="xs muted">(dato anterior)</span>' : ""}</td>
         <td>${num(n.intensidad)}${n.interacciones ? `<br><span class="xs muted">${num(n.interacciones)} interacciones IG</span>` : ""}${n.vistas ? `<br><span class="xs muted">${num(n.vistas)} vistas YouTube</span>` : ""}</td>
@@ -225,7 +228,7 @@
     const pasos = (n.recorrido || []).map((p, i, a) => `<span style="display:inline-flex;align-items:center;gap:8px"><span class="chip${i === a.length - 1 ? " ult" : ""}" style="border-left:6px solid ${color(p.nicho)}"><strong>${esc(fechaLarga(p.fecha))}</strong> ${esc(nNicho(p.nicho))}</span>${i < a.length - 1 ? '<span aria-hidden="true" style="color:#8A96A3">→</span>' : ""}</span>`).join("");
     const tits = (n.titulares || []).map((t) => `<li><a class="ext" href="${url(t.enlace)}" target="_blank" rel="noopener noreferrer">${esc(t.titulo)}${EXT}</a> <span class="muted">· ${esc(t.fuente)} (${esc(nNicho(t.nicho))})</span></li>`).join("");
     $("detalle").innerHTML = `
-      <div class="det-cab"><div style="display:flex;flex-direction:column;gap:4px"><div class="sobre">Detalle de la narrativa</div><h2 style="font-size:26px">${esc(n.nombre)}</h2>
+      <div class="det-cab"><div style="display:flex;flex-direction:column;gap:4px"><div class="sobre">Detalle de la narrativa</div><h2 style="font-size:26px">${esc(n.nombre)}</h2>${n.hoy && n.hoy !== n.nombre ? `<p style="margin:0;font-size:15px"><strong>Hoy:</strong> ${esc(n.hoy)}</p>` : ""}${n.desde ? `<p class="xs muted" style="margin:0">En el tablero desde el ${esc(fechaCorta(n.desde))}${n.dias_activa > 1 ? ` · ${n.dias_activa} días` : ""}${n.volvio_de ? " · ya había aparecido antes" : ""}</p>` : ""}
         <p class="small muted" style="margin:0">${n.caso ? "Caso: " + esc(n.caso) + " (" + S.datos.narrativas.filter((x) => x.caso === n.caso).length + " narrativas) · " : ""}${n.resumen ? esc(n.resumen) + " · " : ""}${n.tema && n.tema !== "otros" ? "Tema: " + esc(((S.datos.agenda || {}).temas || []).find((t) => t.id === n.tema)?.nombre || n.tema) + " · " : ""}Marco: ${esc(nMarco(n.marco))} · ${CUAD[n.cuadrante]} · búsqueda en Google: «${esc(n.busqueda || "—")}»${n.grupos ? ` · grupos de nichos: ${n.grupos.length} de 5 · nichos con voces propias: ${(n.nichos_con_voces || []).length}` : ""}</p></div>
         <label class="campo">Narrativa <select id="selnar">${S.datos.narrativas.map((x) => `<option value="${esc(x.id)}"${x.id === n.id ? " selected" : ""}>${esc(corto(x.nombre))}</option>`).join("")}</select></label></div>
       <div class="det-cuerpo">
@@ -449,7 +452,7 @@
 
   function descargarCSV() {
     if (!S.datos) return;
-    const cols = ["nombre", "caso", "cuadrante", "n_nichos", "nichos", "busquedas", "intensidad", "interacciones", "vistas", "fuentes", "confianza", "marco", "tendencia", "entrada", "busqueda"];
+    const cols = ["nombre", "hoy", "desde", "caso", "cuadrante", "n_nichos", "nichos", "busquedas", "intensidad", "interacciones", "vistas", "fuentes", "confianza", "marco", "tendencia", "entrada", "busqueda"];
     const celda = (v) => `"${String(Array.isArray(v) ? v.map(nNicho).join("; ") : v == null ? "" : v).replace(/"/g, '""')}"`;
     const filas = S.datos.narrativas.map((n) => cols.map((c) => celda(c === "marco" ? nMarco(n.marco) : c === "entrada" ? nNicho(n.entrada) : c === "cuadrante" ? CUAD[n.cuadrante] : n[c])).join(","));
     const blob = new Blob(["﻿" + [cols.join(","), ...filas].join("\n")], { type: "text/csv;charset=utf-8" });

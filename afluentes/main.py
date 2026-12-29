@@ -12,7 +12,7 @@ import os
 import json
 import statistics
 
-from . import actores, agenda, comparacion, construir_sitio, embudo, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, seleccion, tendencias
+from . import actores, agenda, comparacion, construir_sitio, continuidad, embudo, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, seleccion, tendencias
 from .comun import DATOS, ajustes, articulos_recientes, cifrar_guardados, escribir_json, guardar_uso, hoy, leer_json, log, temas_fijos
 
 
@@ -50,9 +50,12 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     confirmadas = eleccion["confirmadas"]
     # Hechos distintos de un mismo caso quedan separados, agrupados bajo el caso (Cata, 28-dic-2026).
     casos = marcos.asignar_casos(top, marcos._cliente())
+    # Título fijo de cada narrativa entre días (Cata, 29-dic-2026); el nombre del día queda como «Hoy: …».
+    continuidad_dia = continuidad.asignar(top, fecha, marcos._cliente())
     uso["uniones_sin_ia"] = sum(1 for u in uniones if "sin IA" in u.get("por", ""))
     registro_ia = {"fecha": fecha.isoformat(), "candidatas": len(candidatas), "detalle": uso.pop("detalle", []),
-                   "uniones": uniones, "uniones_previas": previas, "divisiones": divisiones, "casos": casos}
+                   "uniones": uniones, "uniones_previas": previas, "divisiones": divisiones, "casos": casos,
+                   "continuidad": continuidad_dia}
     escribir_json(DATOS / "estado" / "narrativas_ia.json", registro_ia)
     # Los últimos 8 días, para que la revisión semanal le muestre a Cata las decisiones dudosas de la semana.
     semana_ia = leer_json(DATOS / "estado" / "narrativas_ia_semana.json", {})
@@ -77,7 +80,7 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     narr = metricas.calcular_narrativas(top, trends, cfg, min_narr, panel=comp["claves"] if comparable else None)
     for r in narr:
         # El tema que fijó el equipo para esa narrativa manda sobre el de la mayoría de sus titulares.
-        r["tema"] = marcos.tema_del_equipo(r.get("nombre") or "") or agenda.tema_de(r["_arts"])
+        r["tema"] = marcos.tema_del_equipo(r.get("hoy") or r.get("nombre") or "") or agenda.tema_de(r["_arts"])
         r["actores"] = actores.resumen(r["_arts"], 5)["total"]
     metricas.ordenar(narr, cfg)  # con el tema ya puesto: medio ambiente y energía arriba, luego por publicaciones
     total_fuentes = sum(1 for _ in recolectar_medios.todas_las_fuentes())
