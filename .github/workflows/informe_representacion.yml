@@ -1,0 +1,37 @@
+name: Informe de representación
+
+# A quién representa la muestra en un período (herramientas/informe_representacion.py). Necesita la clave para
+# contar Instagram (guardado cifrado). Imprime solo conteos por nicho y fuente, nunca titulares.
+on:
+  workflow_dispatch:
+    inputs:
+      desde:
+        description: "Desde (AAAA-MM-DD)"
+        required: true
+      hasta:
+        description: "Hasta (AAAA-MM-DD), incluido"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  informe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: datos
+          path: data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python herramientas/informe_representacion.py "$DESDE" "$HASTA" informe.json && cat informe.json
+        env:
+          AFLUENTES_CLAVE: ${{ secrets.AFLUENTES_CLAVE }}
+          DESDE: ${{ inputs.desde }}
+          HASTA: ${{ inputs.hasta }}
