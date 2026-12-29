@@ -115,6 +115,11 @@ def main() -> None:
     modelo = ajustes()["modelo_ia"]
     filas = []
     for caso in casos:
+        if caso.get("omitir"):
+            r = {"resultado": f"sin probar: {caso['omitir']}"}
+            filas.append(caso | r)
+            print(f"-     {caso['tipo']:7} {caso['nombre'][:70]:70}  {r['resultado']}")
+            continue
         try:
             r = probar(caso, idx, cliente, modelo)
         except Exception as exc:  # una falla de la IA no es un acierto ni un error de la regla: se informa aparte
