@@ -1582,10 +1582,10 @@
   "por": "ia"
  },
  "inte-f9e0cc1b7b86": {
-  "nombre": "Ataque de Estados Unidos a Cuba",
+  "nombre": "Ataque militar de Estados Unidos a Cuba",
   "busqueda": "ataque Cuba",
   "marco": "conflicto",
-  "resumen": "Estados Unidos realizó un ataque militar contra Cuba, con reacciones de gobiernos y organismos internacionales que lo condenan. Los titulares de la izquierda lo presentan como un acto criminal que exige rechazo y una movilización internacional; los de la derecha digital recogen la condena rusa y la defensa del ataque por parte de republicanos, y los de medios generales priorizan el seguimiento en vivo, las imágenes y las reacciones.",
+  "resumen": "Estados Unidos lanzó un ataque militar contra Cuba, con bombardeos en la bahía de La Habana, y Trump lo confirmó mientras Díaz-Canel reportó un herido. Gobiernos, figuras políticas y organizaciones de todo el mundo reaccionaron con condenas, respaldos o llamados a movilización.",
   "por": "ia"
  },
  "ener-736d567b3a1b": {
@@ -1666,10 +1666,10 @@
   "por": "ia"
  },
  "medi-b28607f7bf87": {
-  "nombre": "Prohibición de baño por fragata portuguesa en playas",
+  "nombre": "Presencia de fragata portuguesa y prohibiciones de baño",
   "busqueda": "fragata portuguesa",
   "marco": "seguridad",
-  "resumen": "Autoridades sanitarias de varias regiones de Chile, principalmente Biobío, prohibieron o restringieron el baño en decenas de playas por la presencia de fragata portuguesa, y algunas levantaron luego la medida en comunas donde el animal ya no se detecta.",
+  "resumen": "Las seremis de Salud y autoridades sanitarias han prohibido el baño en playas de varias regiones de Chile por la presencia de fragata portuguesa, con cifras de playas afectadas que varían entre reportes.",
   "por": "ia"
  },
  "medi-22beaded7586": {
@@ -1702,30 +1702,30 @@
  },
  "econ-780baa73155b": {
   "nombre": "Bono Extraordinario de Apoyo a la Niñez",
-  "busqueda": "bono por hijo",
+  "busqueda": "bono niñez",
   "marco": "economia",
-  "resumen": "El Congreso aprobó el Bono Extraordinario de Apoyo a la Niñez, de hasta $100 mil por hijo, que beneficiará a cerca de 2,9 millones de niños y adolescentes, con pago a partir de enero.",
+  "resumen": "El Congreso despachó a ley el Bono Extraordinario de Apoyo a la Niñez, de hasta $100 mil por hijo, con pagos previstos para enero y cobertura para millones de niños y adolescentes en todo el país.",
   "por": "ia"
  },
  "prob-462f7ba168c0": {
-  "nombre": "Destitución de jueces por viajar con licencia médica",
-  "busqueda": "licencias médicas",
+  "nombre": "Corte Suprema remueve a 18 jueces por licencias médicas",
+  "busqueda": "jueces removidos",
   "marco": "responsabilidad",
-  "resumen": "La Corte Suprema removió a 18 jueces que viajaron al extranjero mientras estaban con licencia médica.",
+  "resumen": "La Corte Suprema acordó remover a 18 jueces que viajaron al extranjero mientras estaban con licencia médica, y notificó la medida tras constatar los viajes.",
   "por": "ia"
  },
  "salu-923c8f3e553e": {
-  "nombre": "Salud de la diputada Gloria Naveillán",
+  "nombre": "Estado de salud de la diputada Gloria Naveillán",
   "busqueda": "Gloria Naveillán",
   "marco": "salud",
-  "resumen": "La diputada Gloria Naveillán (Partido Nacional Libertario) permanece hospitalizada en estado grave en el Instituto Nacional del Tórax, en coma inducido y conectada a ventilación mecánica, según actualizaciones de su partido, familiares y el senador Johannes Kaiser, quien pidió oraciones por ella.",
+  "resumen": "La diputada Gloria Naveillán (PNL) permanece hospitalizada en estado grave, en coma inducido y conectada a ventilación mecánica, mientras los médicos evalúan su evolución; el Partido Nacional Libertario y Johannes Kaiser han informado sobre su condición y pedido oraciones.",
   "por": "ia"
  },
  "inte-43979bb1fc2b": {
-  "nombre": "Ataque de Estados Unidos y ruptura diplomática con Cuba",
-  "busqueda": "Cuba Estados Unidos",
+  "nombre": "Ataque de EE.UU. a Cuba y ruptura de relaciones",
+  "busqueda": "Cuba EEUU",
   "marco": "conflicto",
-  "resumen": "Cuba rompió relaciones diplomáticas con Estados Unidos tras un ataque militar en La Habana ordenado por el gobierno de Donald Trump, y convocó manifestaciones y pidió una sesión urgente de la ONU. Los medios de izquierda y de derecha lo presentan con encuadres distintos: los primeros enfatizan la agresión estadounidense, y los segundos, el ataque militar como respuesta a un supuesto programa de drones.",
+  "resumen": "Tras un ataque militar estadounidense en La Habana ordenado por Donald Trump, Cuba rompió relaciones diplomáticas con Estados Unidos y pidió convocar a la ONU.",
   "por": "ia"
  },
  "medi-082075bfd170": {
@@ -1740,6 +1740,146 @@
   "busqueda": "altas temperaturas",
   "marco": "seguridad",
   "resumen": "La Dirección Meteorológica emite y actualiza avisos por altas temperaturas de hasta 36 °C en varias regiones del país, con calor hasta Año Nuevo, en medio de preocupación por deshielos en la zona de Los Bronces.",
+  "por": "ia"
+ },
+ "medi-0d65cbd3475e": {
+  "nombre": "Contaminación del río Mapocho por Los Bronces",
+  "busqueda": "Mapocho",
+  "marco": "seguridad",
+  "resumen": "Tras descargas contaminantes de la minera Los Bronces (Anglo American) en el río Mapocho, el Minsal habilita una plataforma para monitorear la calidad del agua, mientras la Armada y la Seremi de Salud descartan por ahora alteraciones en el agua potable de la región de Valparaíso.",
+  "por": "ia"
+ },
+ "medi-bbadef88685c": {
+  "nombre": "Emergencia ambiental del río Mapocho por Los Bronces",
+  "busqueda": "Mapocho",
+  "marco": "seguridad",
+  "resumen": "El derrame de la mina Los Bronces, de Anglo American, provocó una emergencia ambiental en el río Mapocho que llevó al Gobierno a clausurar la faena, habilitar un reporte en tiempo real y levantar medidas como la prohibición de venta de lechugas y la captación de agua por sanitarias. Los medios de izquierda cuestionan la respuesta y los vínculos con el gran empresariado, mientras que la derecha y el Gobierno destacan la coordinación y la transparencia.",
+  "por": "ia"
+ },
+ "medi-7cd4869ddceb": {
+  "nombre": "Crisis ambiental por contaminación del Mapocho",
+  "busqueda": "Mapocho",
+  "marco": "responsabilidad",
+  "resumen": "Tras la contaminación del río Mapocho por el derrame en la mina Los Bronces, autoridades y oposición piden declarar estado de catástrofe, mientras el Gobierno lo descarta y sostiene que los índices de contaminación están bajando.",
+  "por": "ia"
+ },
+ "medi-fd995acfdfed": {
+  "nombre": "Efectos de El Niño en Chile y Sudamérica",
+  "busqueda": "El Niño",
+  "marco": "seguridad",
+  "resumen": "Medios y fuentes informan sobre los efectos del fenómeno de El Niño en Sudamérica: lluvias, inundaciones, muertes y afectados en Ecuador, Perú, Paraguay y Bolivia, además de impactos en la pesca, la fauna marina y la agricultura en Chile.",
+  "por": "ia"
+ },
+ "medi-6dccad2b562d": {
+  "nombre": "Contaminación del río Mapocho y sus efectos",
+  "busqueda": "Mapocho",
+  "marco": "responsabilidad",
+  "resumen": "Un derrame contaminó el río Mapocho, lo que llevó a cierres preventivos de parques, monitoreo de la calidad del agua y reclamos de pymes, agricultores y alcaldes, mientras autoridades responden por la gestión de la crisis.",
+  "por": "ia"
+ },
+ "ener-f5c849aad470": {
+  "nombre": "Renuncia de Cristián Muga en ENAP",
+  "busqueda": "Cristián Muga",
+  "marco": "responsabilidad",
+  "resumen": "El presidente Kast pidió la renuncia de Cristián Muga como presidente del directorio de ENAP tras su rol en la defensa de Anglo American en la crisis del Mapocho, y designó a Andrés Roccatagliata como su reemplazo mientras Consuelo Raby asumió interinamente.",
+  "por": "ia"
+ },
+ "medi-497fb0014bd5": {
+  "nombre": "Derrame de Los Bronces en el Mapocho",
+  "busqueda": "Mapocho",
+  "marco": "seguridad",
+  "resumen": "Un derrame asociado a la faena de Los Bronces de Anglo American contaminó el río Mapocho, afectando a agricultores, la fauna y la salud de la población.",
+  "por": "ia"
+ },
+ "ener-f6afe5c1e3d6": {
+  "nombre": "Derrame de la minera Los Bronces en el Mapocho",
+  "busqueda": "Mapocho",
+  "marco": "responsabilidad",
+  "resumen": "El derrame de la minera Los Bronces, de Anglo American, contaminó el río Mapocho y sus efectos llegan a la producción, la salud y el empleo local. Los medios de izquierda y ambientalistas lo presentan como un ecocidio y piden cerrar la faena; los medios de derecha y los gremios lo presentan como un hecho que debe investigarse sin cuestionar la operación minera en general.",
+  "por": "ia"
+ },
+ "medi-90e45d3fa516": {
+  "nombre": "Querella del Gobierno contra Anglo American",
+  "busqueda": "Anglo American",
+  "marco": "responsabilidad",
+  "resumen": "El Gobierno anunció una querella contra Anglo American por la contaminación del río Mapocho, invocando la Ley de Seguridad del Estado. Los medios de izquierda y las organizaciones ambientales, como Greenpeace, la presentan como parte de acciones legales contra la empresa; los medios de derecha la enmarcan como una ofensiva judicial del Gobierno.",
+  "por": "ia"
+ },
+ "medi-5cfc0b1c95ad": {
+  "nombre": "Venta de lechugas regadas con aguas del Mapocho",
+  "busqueda": "lechugas Mapocho",
+  "marco": "salud",
+  "resumen": "El Gobierno pidió no comercializar lechugas regadas con aguas del río Mapocho tras detectar cobre sobre lo esperado, y luego levantó la restricción, excepto en un predio que mantiene la prohibición.",
+  "por": "ia"
+ },
+ "medi-c18b2542cc55": {
+  "nombre": "Paralización de la mina Los Bronces",
+  "busqueda": "Los Bronces",
+  "marco": "responsabilidad",
+  "resumen": "La Superintendencia del Medio Ambiente y el Segundo Tribunal Ambiental extendieron la paralización de la mina Los Bronces, de Anglo American, hasta el 15 de enero, tras la contaminación del río Mapocho.",
+  "por": "ia"
+ },
+ "medi-95f341fbabc6": {
+  "nombre": "Crisis ambiental del derrame en Los Bronces",
+  "busqueda": "Los Bronces",
+  "marco": "responsabilidad",
+  "resumen": "Tras el derrame que contaminó el Mapocho por la minera Los Bronces de Anglo American, el Presidente Kast atribuye la responsabilidad a la empresa, mientras Boric ofrece colaboración y exige nuevas medidas.",
+  "por": "ia"
+ },
+ "ener-b70e8569d78d": {
+  "nombre": "Revisión del acuerdo Anglo American y Codelco",
+  "busqueda": "Anglo Codelco",
+  "marco": "responsabilidad",
+  "resumen": "El Gobierno revisará el acuerdo de US$5.000 millones entre Anglo American y Codelco para explotar conjuntamente Los Bronces y Andina, tras los derrames contaminantes y la posible sanción a la minera Los Bronces.",
+  "por": "ia"
+ },
+ "segu-afff8601258b": {
+  "nombre": "Evacuación de la Torre Titanium por sobres",
+  "busqueda": "Torre Titanium",
+  "marco": "seguridad",
+  "resumen": "Evacuaron la Torre Titanium, en Las Condes, tras el hallazgo de sobres sospechosos dirigidos a ejecutivos de Anglo American, y el GOPE acudió al lugar; posteriormente se descartó peligro y se reveló el contenido de los sobres.",
+  "por": "ia"
+ },
+ "esti-bd2cffa46732": {
+  "nombre": "Recorrido del Viejito Pascuero por Chile",
+  "busqueda": "Viejito Pascuero",
+  "marco": "humor",
+  "resumen": "Medios y cuentas siguen el recorrido del Viejito Pascuero en Chile y el mundo, con caravanas, eventos locales y seguimiento en vivo.",
+  "por": "ia"
+ },
+ "econ-dc09805ec414": {
+  "nombre": "Exención de contribuciones para adultos mayores",
+  "busqueda": "exención contribuciones",
+  "marco": "soluciones",
+  "resumen": "La Tesorería General de la República recuerda que los adultos mayores tienen hasta el 31 de diciembre de 2026 para solicitar la exención del 100% de las contribuciones de su vivienda principal, requisito que incluye estar al día en el pago.",
+  "por": "ia"
+ },
+ "segu-fb9257917e75": {
+  "nombre": "Mujer herida por perdigón en protesta contra Anglo American",
+  "busqueda": "María Fernanda León",
+  "marco": "responsabilidad",
+  "resumen": "Una mujer de 31 años permanece grave tras recibir un proyectil en el cuello durante la marcha contra Anglo American en Santiago, y Carabineros se autodenunció por el caso mientras la Fiscalía indaga si un carabinero disparó.",
+  "por": "ia"
+ },
+ "medi-0bd648939c94": {
+  "nombre": "Alerta por riesgo de incendios forestales en Chile",
+  "busqueda": "alerta incendios",
+  "marco": "seguridad",
+  "resumen": "Senapred y autoridades regionales declaran alertas tempranas preventivas por riesgo de incendios forestales ante las altas temperaturas, y llaman a extremar la prevención. Conaf despliega brigadistas y el Ejército prepara efectivos para la temporada de verano.",
+  "por": "ia"
+ },
+ "medi-5c12ece3d577": {
+  "nombre": "Aviso por altas temperaturas en regiones de Chile",
+  "busqueda": "altas temperaturas",
+  "marco": "seguridad",
+  "resumen": "La Dirección Meteorológica emitió avisos por altas temperaturas, de hasta 33 a 36 °C, en distintas regiones del país, con vigencia durante las fiestas de fin de año.",
+  "por": "ia"
+ },
+ "medi-3895c863f800": {
+  "nombre": "Alertas por lluvias y tormentas eléctricas",
+  "busqueda": "alerta lluvia",
+  "marco": "seguridad",
+  "resumen": "Meteorología y Senapred emiten alertas por lluvias, tormentas eléctricas y trombas marinas en varias regiones del país durante la semana de Navidad.",
   "por": "ia"
  }
 }

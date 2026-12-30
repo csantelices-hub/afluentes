@@ -1,23 +1,26 @@
 {
  "puntos": [
-  "Deporte y espectáculos fue el tema con más peso: 23,5 % de lo publicado (-3,0 puntos).",
-  "Anglo American fue el actor más nombrado (1716 publicaciones)."
+  "El tema más publicado de la semana es «Deporte y espectáculos» (24,4 % del total), seguido de «Medio ambiente y clima» (12,8 %), que es el que más subió en tono de crisis según la cobertura de Mapocho.",
+  "La crisis del río Mapocho por el derrame de Los Bronces (Anglo American) es la narrativa que cruza más nichos: aparece en siete de ellos.",
+  "El ambientalismo dedica 65,9 % de lo que publica a medio ambiente y la izquierda digital 24,5 %; la derecha digital, 10,8 %.",
+  "Anglo American es el actor más nombrado (1.408 menciones), con más presencia en la izquierda digital (158) que en la derecha digital (103), aunque en la semana bajó 16 %.",
+  "Las narrativas de seguridad y salud (alertas meteorológicas, fragata portuguesa) aparecen en pocos nichos y no cruzan con las de la crisis ambiental."
  ],
  "temas": [
   {
    "id": "deporte_espectaculos",
    "tema": "Deporte y espectáculos",
-   "peso": 23.5,
-   "cambio": -3.0,
+   "peso": 24.4,
+   "cambio": -1.6,
    "inclinacion": null,
    "lado": "poco presente en ambos lados",
-   "actor": "Gobierno / La Moneda"
+   "actor": "Municipalidades"
   },
   {
    "id": "medio_ambiente",
    "tema": "Medio ambiente y clima",
-   "peso": 14.8,
-   "cambio": 1.6,
+   "peso": 12.8,
+   "cambio": -1.9,
    "inclinacion": null,
    "lado": "poco presente en ambos lados",
    "actor": "Anglo American"
@@ -25,8 +28,8 @@
   {
    "id": "economia",
    "tema": "Economía, trabajo y pensiones",
-   "peso": 7.2,
-   "cambio": -4.4,
+   "peso": 7.5,
+   "cambio": -2.1,
    "inclinacion": null,
    "lado": "poco presente en ambos lados",
    "actor": "Gobierno / La Moneda"
@@ -34,82 +37,81 @@
   {
    "id": "internacional",
    "tema": "Internacional",
-   "peso": 6.2,
-   "cambio": 3.8,
+   "peso": 7.3,
+   "cambio": 5.0,
    "inclinacion": null,
    "lado": "poco presente en ambos lados",
    "actor": "Gobierno / La Moneda"
   },
   {
-   "id": "religion",
-   "tema": "Religión y fe",
-   "peso": 5.0,
-   "cambio": 1.0,
+   "id": "seguridad",
+   "tema": "Seguridad y delincuencia",
+   "peso": 5.1,
+   "cambio": 0.4,
    "inclinacion": null,
    "lado": "poco presente en ambos lados",
-   "actor": "Papa León XIV"
+   "actor": "Carabineros"
   }
  ],
  "analisis": [
   {
    "titulo": "Los temas de la semana",
-   "texto": "Los cinco temas con más peso: Deporte y espectáculos (23,5 %, baja 3,0 pts; poco presente en ambos lados); Medio ambiente y clima (14,8 %, sube 1,6 pts; poco presente en ambos lados); Economía, trabajo y pensiones (7,2 %, baja 4,4 pts; poco presente en ambos lados); Internacional (6,2 %, sube 3,8 pts; poco presente en ambos lados); Religión y fe (5,0 %, sube 1,0 pts; poco presente en ambos lados)."
+   "texto": "La agenda estuvo dominada por deporte y espectáculos (24,4 %), seguido de medio ambiente y clima (12,8 %), economía, trabajo y pensiones (7,5 %) e internacional (7,3 %), este último con un alza de 5 puntos respecto de la semana anterior. Dentro de medio ambiente, el foco fue la crisis del río Mapocho tras el derrame de la mina Los Bronces, con medidas como la paralización de la faena, la prohibición de venta de lechugas regadas con esa agua y una querella contra Anglo American. En internacional destacaron la situación en Cuba y el debate sobre Trump, además de temas de Israel y Palestina."
   },
   {
    "titulo": "Quién los empuja",
-   "texto": "Los más nombrados en todos los nichos: Anglo American (1716), Gobierno / La Moneda (803), José Antonio Kast (490), Carabineros (252), Cámara de Diputados (202). Suben con fuerza respecto de la semana anterior: Carabineros (+88 %), Fiscalía (+88 %), Gabriel Boric (+51 %). Por tema: en deporte y espectáculos, Gobierno / La Moneda; en medio ambiente y clima, Anglo American; en economía, trabajo y pensiones, Gobierno / La Moneda."
+   "texto": "Anglo American es la entidad más mencionada, con 1.408 menciones, y aparece en todos los lados del espectro, con mayor peso en la izquierda digital. El Gobierno/La Moneda (793 menciones) y José Antonio Kast (421) son los siguientes; Kast aparece más en la izquierda (59) que en la derecha (42), y Gabriel Boric sube 56 % en la semana, con 18 menciones desde la derecha. En la derecha digital también aparecen Carabineros, con un alza de 89 %, asociado sobre todo a seguridad. La Superintendencia del Medio Ambiente, con 83 menciones, aparece principalmente en la izquierda (13)."
   },
   {
    "titulo": "Cómo lo cuenta cada lado",
-   "texto": "Medio ambiente y clima: 12,1 % de lo que publicó la derecha digital y 29,1 % de la izquierda (más nombrado: derecha, Anglo American; izquierda, Anglo American). Ejemplos: «Presidente Kast entrega nuevo balance por crisis en Los Bronces: “Nos permiten seguir garantizando plenamente el consumo de agua potable”» (Radio Agricultura) / «Calor extremo en Santiago: especialista de Corporación Ciudades plantea que plazas pequeñas pueden disminuir temperaturas» (El Desconcierto). Economía, trabajo y pensiones: 8,8 % de lo que publicó la derecha digital y 7,5 % de la izquierda (más nombrado: derecha, Gobierno / La Moneda; izquierda, Gobierno / La Moneda). Ejemplos: «Refuerzan fiscalizaciones por comercio ambulante ilegal en playas de Valparaíso y Viña del Mar» (Radio Agricultura) / «ASOF: “La autoridad está matando a la pequeña agricultura campesina”» (El Siglo). Internacional: 11,5 % de lo que publicó la derecha digital y 20,0 % de la izquierda (más nombrado: derecha, Gabriel Boric; izquierda, Gobierno / La Moneda). Ejemplos: «Senador Arturo Squella: “En Cuba no aplica la autodeterminación de los pueblos\"» (Partido Republicano) / «Cuba no es la amenaza» (El Siglo)."
+   "texto": "Según los titulares de muestra, la derecha digital presenta la crisis del Mapocho con énfasis en la responsabilidad de la empresa y la acción del Estado, con titulares como «Los vertimientos de Anglo American son inaceptables y el Estado va a buscar responsabilidades». La izquierda digital pone el foco en el agua, la salud y los vínculos de la empresa con el gran empresariado, y en la represión a manifestaciones por el agua. El ambientalismo cubre el tema con foco en la defensa del territorio y en el greenwashing. Son solo muestras de titulares y actores, así que estas diferencias deben leerse como tendencias preliminares."
   },
   {
    "titulo": "El ángulo ambiental",
-   "texto": "Medio ambiente y clima pesa 64,3 % en el ambientalismo y 14,8 % en el total; poco presente en ambos lados; fuera del ambientalismo, donde más pesa es Izquierda digital (29,1 %), Mascotas y animales (25,7 %), Pueblos originarios (22,9 %); actor más nombrado: Anglo American. Energía y minería pesa 7,8 % en el ambientalismo y 3,7 % en el total; poco presente en ambos lados; fuera del ambientalismo, donde más pesa es Finanzas y emprendimiento (15,1 %), Derecha digital (5,8 %), Izquierda digital (5,3 %); actor más nombrado: Anglo American. Narrativas grandes afuera que el ambientalismo no tocó: Paralización de la faena Los Bronces; Descargas mineras en Los Bronces; Renuncia de Cristián Muga en ENAP."
+   "texto": "El ambientalismo es el nicho que más centra su publicación en medio ambiente (65,9 %), y en su muestra aparecen temas como la directiva europea contra el greenwashing, rutas de conservación en Cochamó y la defensa del agua. La izquierda digital también tiene una parte importante de su agenda en medio ambiente (24,5 %), y la derecha digital la sigue con 10,8 %. La narrativa del Mapocho es la que más cruza nichos, mientras que temas como El Niño en Sudamérica o las alertas por lluvias quedan casi en un solo nicho."
   },
   {
    "titulo": "Qué mirar la próxima semana",
-   "texto": "Temas que suben: estilo de vida y consumo (+4,9 pts), internacional (+3,8 pts), medio ambiente y clima (+1,6 pts). Narrativas nuevas que ya cruzan nichos: Ataque de Estados Unidos a Cuba."
+   "texto": "Conviene seguir si la narrativa de la querella contra Anglo American y la revisión del acuerdo con Codelco (que aparece como nueva) siguen creciendo o se mantienen acotadas a finanzas y regiones. También será útil observar si la crisis del Mapocho sale del nicho ambiental y de finanzas hacia otros nichos, y si la presencia de Carabineros en la derecha digital se mantiene tras su alza."
   },
   {
    "titulo": "Con cautela",
-   "texto": "6 de 578 fuentes que suelen traer datos no trajeron nada en algún canal en la última recolección, o su lectura falló (detalle en «Estado de las fuentes»). Las que publican poco y no aparecieron ese día no cuentan: es lo normal para ellas. Medios donde llega menos del 60 % de lo que publican (prueba semanal contra su propio feed): G5noticias (50 %), PrensaFútbol (50 %), El Ciudadano (43 %). 7 fuentes trajeron mucho menos que su promedio (bajaron más de 70 %): Asociación de Industriales de Antofagasta, Glamorama, Marcos Barraza, ONG Te Protejo, Picado TV Chile…. Puede que algo se haya roto en su lectura."
+   "texto": "Los porcentajes miden la agenda de cada nicho, no posturas. Los titulares y actores citados son muestras y no representan la totalidad de lo publicado. Tres fuentes trajeron mucho menos que su promedio y algunos medios publicaron menos de lo habitual, por lo que sus cifras pueden estar subestimadas. Las búsquedas en Google no se usan en esta lectura porque esa medida está en revisión."
   }
  ],
- "por": "plantilla",
- "motivo": "cifras sin respaldo o mal atribuidas en la versión de la IA",
+ "por": "ia",
  "semana": "2026-S53",
- "fecha": "2026-12-29",
+ "fecha": "2026-12-30",
  "titulares": [
   {
-   "titulo": "Presidente Kast entrega nuevo balance por crisis en Los Bronces: “Nos permiten seguir garantizando plenamente el consumo de agua potable”",
-   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNHFtZG1KN0h5amdHRmF4dklXTXRxczF1UzB0OG4ya19TTkRWejMyQTI1bVZGSDBoM3c2M3ZBcG1tR19CN2FtdjZ1RnA2OExVWjYzNXdnZmlHdk1BMFBwMF9LNHJOQnRkLTFKM0lTOFFfVTRNdkFfNS1WN1B0OWs1UlRFYkZrV2lFckJpaXdJLXV4YUJaX1h4NnlvdS1BRnY4ajF3a2lXdG1YUjc0cWc?oc=5",
+   "titulo": "Crisis de Los Bronces: Orrego apunta a transformar el río Mapocho en un “ecosistema protegido”",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNnllZm1fRHpsNmt5X2VQY2JSRzdkRENTVkNpU2xkYTU5WC1VSVVYR1Q3TjJtTDFMem5sbnlYN2R1Ym9jZnhKYjRKclNxcjdwbEVIRzhtUWtUWTNxSzQ3TEhmZmp6MDZNOWFFUnV6dXVlaHJKa2FESDZCNDRkS3JaMGxHblBuNlNsNld3T3E3M0FMN0FWZmVCNF85WnRlQ04ySEl2U3hkN1lFY3BLVVNDR2NXQU9KTGNuMHNadWpwa1lXbjBFT3dCU1VEdi1yWFkzM0Y2Qi1lblBLRzduMnE3RzBFMDJ2UQ?oc=5",
    "fuente": "Radio Agricultura",
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-30",
    "lado": "derecha",
    "tema": "Medio ambiente y clima"
   },
   {
-   "titulo": "Calor extremo en Santiago: especialista de Corporación Ciudades plantea que plazas pequeñas pueden disminuir temperaturas",
-   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU1J1aVplakVuT0E4TGh5QkpKLXpLSXhMMk1JUzVXNTVrbllWUUVxZnFvcVlmLWY0eEhZVlphaEZtQnNwTlI3RE1qZlVoS0JiQ0ZnbzNRajhqUXRDYXk3ZHJWVVgyVEFOSnBoODJnWUs1RG1NRE9kWnhSOWpSeWJHTEd5d1h1MHpOdWlHV3ROX2hoTElTYTBGSWp0SFRldFQ0aXBMNkM1TXVYQmNxMHVhR1FXQkgwWkd6SHAtVGMwcTNhMzkxSF9WMUZqQkFmVUdmLTBkbWxzYTR0enF1d1FiV1RlcHFPLXBjSlRmeGFFenE?oc=5",
+   "titulo": "El mapa de la biodiversidad del planeta que reúne 1.642 especies de animales",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOXRBMWdidWktdnJ6Y2VwaVFHRG5ybE52aXNyTkFuaHJnRDUwOXJuNk1iaTZ2SGktV2NTRzFFZ1RpUXZfdHExamJRSnU5UjFhcTZubGlValVqejBGeGo3MWpCbXd2VDdyODItNlZJa0RfN2s1bnFUVm9XeDdOR0ZwcHlXY2hod3Jad3lMNWRRMXJzS0MtT1dqV3Q0MmNUUWpETi1LNHBhejRISkV0MFU2TEdQVDhrWjdmX3dV?oc=5",
    "fuente": "El Desconcierto",
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "lado": "izquierda",
    "tema": "Medio ambiente y clima"
   },
   {
-   "titulo": "Refuerzan fiscalizaciones por comercio ambulante ilegal en playas de Valparaíso y Viña del Mar",
-   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbmZZT3JiNW44cVN2WVZLTE1iNFNaalhaUzNoQ2NEa0tJMG9zV1NtemlZODRFZDdWelJXZVFCbkxQYlVqVVR6aWs1N2tfZWQ2UVc3d0U2MWFib0NwS1lkUzFhUGlnTTdKZ0dDQlF3czdUY3NCTS14ZlNyUlN6dEJOQjVoOVJMdzFRN3piQ2Q1QjhnMWlFeGE4U1VJTVk1ckpfOUJfNy01R0llYnFMY3BlbWhxUkotaU5q?oc=5",
-   "fuente": "Radio Agricultura",
-   "fecha": "2026-12-28",
+   "titulo": "Alerta por fondos de pensión: “corren más riesgo que nunca”",
+   "enlace": "https://www.youtube.com/shorts/LCbzMM4xciE",
+   "fuente": "PorCel TV",
+   "fecha": "2026-12-30",
    "lado": "derecha",
    "tema": "Economía, trabajo y pensiones"
   },
   {
-   "titulo": "ASOF: “La autoridad está matando a la pequeña agricultura campesina”",
-   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObjFIUElDLXRFWGt5d2JtWnJsV0F1UDBZOE10cWI3bVk3aDI2bXEtZ3hxNkRZVlpJbkt6WTFrR0NNOXhUSWxFdkVnWGlESHZ3c1lJeG5HV1lJQVlGa29BeWs2OHROYTBnMmJvUmtXUHRTSmh1cGEyREctb0dpOVdIbzdPQS1CanhJUnBUXy13?oc=5",
-   "fuente": "El Siglo",
-   "fecha": "2026-12-29",
+   "titulo": "Reforma al mercado de capitales: quién podrá comprar vivienda",
+   "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14bHV6YndwNmdRX0wzOFBkQUhmX3F1b24teUlRRjlnVDVjcDdGUzhzUGd0ZU15UHdtMy01ekRsQzJBaEVKUkhyYXRvdkttMW9GczZnaDRmcml1WEo3YTR3cFR3RzN2aHRqcklLRFZCUFFHSldrenZyUlBpTS11QQ?oc=5",
+   "fuente": "Fundación Nodo XXI",
+   "fecha": "2026-12-30",
    "lado": "izquierda",
    "tema": "Economía, trabajo y pensiones"
   }
