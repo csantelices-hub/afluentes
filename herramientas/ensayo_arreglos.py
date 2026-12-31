@@ -189,6 +189,51 @@ def ensayo_estrategias() -> None:
                 print(f"  de las {len(notas)} notas del sitio, {k:32} {si} ({100 * si / max(1, len(notas)):.0f} %)")
 
 
+def ensayo_final() -> None:
+    """La recolección completa del código nuevo, sobre una copia de los datos, y después una tanda de medios grandes."""
+    def foto():
+        c, n = Counter(), Counter()
+        for i in range(3):
+            d = (hoy() - dt.timedelta(days=i)).isoformat()
+            for a in leer_jsonl(DATOS / "articulos" / f"{d}.jsonl"):
+                if a.get("canal") != "instagram":
+                    c[d, a["fuente"]] += 1
+                    n[d] += 1
+        return c, n
+
+    def bio_bio(notas, cuando):
+        tit = [_palabras(a["titulo"]) for i in range(4) for a in leer_jsonl(DATOS / "articulos" / f"{(hoy() - dt.timedelta(days=i)).isoformat()}.jsonl")
+               if a.get("fuente") == "Radio Bío-Bío" and a.get("titulo")]
+        si = [s for s in notas if any(len(_palabras(s.replace("-", " ")) & t) >= 0.7 * max(1, len(_palabras(s.replace("-", " ")))) for t in tit)]
+        print(f"Bío-Bío, {cuando}: {len(si)} de las {len(notas)} notas del sitio ({100 * len(si) / max(1, len(notas)):.0f} %)")
+        return [s for s in notas if s not in si]
+    notas = _portada_bio_bio()
+    antes, n0 = foto()
+    bio_bio(notas, "como quedó guardado esta mañana")
+    original, pedidos = rm._google_consulta, []
+    rm._google_consulta = lambda q: pedidos.append(q) or original(q)
+    t0 = time.time()
+    estado = rm.recolectar()
+    print(f"Recolección completa: {time.time() - t0:.0f} s, {len(pedidos)} consultas de un solo medio, {estado['titulares']} publicaciones nuevas,"
+          f" Google {estado['google']}")
+    print("Medios grandes anotados:", len(rm.GRANDES), sorted(rm.GRANDES))
+    despues, n1 = foto()
+    print("Publicaciones guardadas por día (sin Instagram), antes y después:", {d: (n0[d], n1[d]) for d in sorted(n1)})
+    ayer = (hoy() - dt.timedelta(days=1)).isoformat()
+    print("Lo que más creció ayer:", [(f, antes[d, f], k) for (d, f), k in sorted(despues.items(), key=lambda x: antes[x[0]] - x[1]) if d == ayer][:26])
+    print("  faltan:", bio_bio(notas, "después de la recolección nueva")[:12])
+    for h in (3, 9):
+        for g in rm.GRANDES.values():
+            g["leido"] = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=h)).isoformat()
+        rm.escribir_json(rm.RUTA_GRANDES, rm.GRANDES)
+        pedidos.clear()
+        t0 = time.time()
+        rm.EN_TOPE.clear()
+        k = rm.leer_grandes()
+        print(f"Tanda con {h} h desde la última lectura: {len(pedidos)} consultas, {time.time() - t0:.0f} s, {k} nuevas, incompletos {sorted(rm.EN_TOPE)}")
+        bio_bio(notas, f"con la tanda de {h} h")
+
+
 def ensayo_ia(fechas: list[str]) -> None:
     cfg = ajustes()
     if not marcos._cliente():
@@ -222,4 +267,4 @@ def ensayo_ia(fechas: list[str]) -> None:
 
 
 if __name__ == "__main__":
-    {"google": ensayo_google, "estrategias": ensayo_estrategias, "ia": lambda: ensayo_ia(sys.argv[2:])}[sys.argv[1]]()
+    {"google": ensayo_google, "estrategias": ensayo_estrategias, "final": ensayo_final, "ia": lambda: ensayo_ia(sys.argv[2:])}[sys.argv[1]]()
