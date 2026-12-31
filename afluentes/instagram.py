@@ -192,7 +192,9 @@ def referentes(dias: int = 2, g: Graph | None = None) -> dict:
                     diag["sin_texto"] += 1
                     continue
                 items.append({"titulo": texto, "enlace": m.get("permalink", ""), "fecha": fecha,
-                              "interacciones": (m.get("like_count") or 0) + (m.get("comments_count") or 0),
+                              # Si la cuenta oculta los «me gusta», Meta no manda el campo: es «sin dato», no cero.
+                              "interacciones": (None if m.get("like_count") is None
+                                                else m["like_count"] + (m.get("comments_count") or 0)),
                               "seguidores_fuente": bd.get("followers_count")})
             anotar_salud(salud, f, nid, "instagram", len(items))
             salud[f["nombre"]]["canales"]["instagram"]["diagnostico"] = diag  # por qué trajo lo que trajo

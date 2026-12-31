@@ -25,6 +25,8 @@
   const hoyDe = (n) => (n.hoy && n.hoy !== n.nombre ? `<br><span class="xs muted">Hoy: ${esc(n.hoy)}</span>` : "");
   const nNicho = (id) => (S.datos.nichos_info[id] || { nombre: id }).nombre;
   const color = (id) => (S.datos.nichos_info[id] || { color: "#5B6672" }).color;
+  const BLOQUE = { arriba: "Medio ambiente, energía y minería", otros: "Otros temas" };
+  const colorBloque = (n) => (n.bloque === "arriba" ? "#2E7D5B" : "#5B6672");
   const nMarco = (id) => S.datos.marcos_info[id] || "—";
   const fechaLarga = (iso) => { const d = new Date(iso + "T12:00:00"); return `${d.getDate()} de ${MESES[d.getMonth()]}`; };
   // Con año cuando no es el año en curso (una cuenta que no publica desde 2017 no debe leerse como «desde junio»).
@@ -135,7 +137,7 @@
     let lineas = "", fantasmas = "", burbujas = "", banda = "";
     narr.forEach((n) => {
       const sinDato = n.busquedas == null;
-      const x = posX(n.n_nichos), y = sinDato ? 50 : posY(n.busquedas), d = Math.round(14 + 34 * Math.sqrt((n.fuentes || 0) / maxF)), c = color(n.entrada);
+      const x = posX(n.n_nichos), y = sinDato ? 50 : posY(n.busquedas), d = Math.round(14 + 34 * Math.sqrt((n.fuentes || 0) / maxF)), c = colorBloque(n);
       if (!n.nueva && n.cuadrante_previo && !sinDato && n.busquedas_previas != null) {
         const px = posX(n.nichos_previos), py = posY(n.busquedas_previas);
         if (Math.abs(px - x) + Math.abs(py - y) > 2) {
@@ -147,11 +149,11 @@
       const boton = `<button type="button" class="burbuja${on ? " on" : ""}" data-id="${esc(n.id)}" aria-pressed="${on}" aria-label="Ver detalle: ${esc(n.nombre)}" style="left:${x}%;top:${y}%"><span class="c" style="width:${d}px;height:${d}px;background:${c}4D;border-color:${c};border-style:${n.nueva ? "dashed" : "solid"}"></span><span class="t">${esc(corto(n.nombre))}</span></button>`;
       if (sinDato) banda += boton; else burbujas += boton;
     });
-    const entradas = [...new Set(narr.map((n) => n.entrada))];
-    const leyenda = `<div class="leyenda"><span class="muted" style="font-weight:600">Nicho de entrada:</span>${entradas.map((e) => `<span class="p"><i style="background:${color(e)}"></i>${esc(nNicho(e))}</span>`).join("")}<span class="muted">Borde punteado = tema nuevo</span><span class="muted">Línea punteada = recorrido desde la semana anterior</span><span class="muted">Tamaño = cantidad de fuentes</span></div>`;
+    const bloques = Object.keys(BLOQUE).filter((b) => narr.some((n) => n.bloque === b));
+    const leyenda = `<div class="leyenda">${bloques.map((b) => `<span class="p"><i style="background:${colorBloque({ bloque: b })}"></i>${esc(BLOQUE[b])}</span>`).join("")}<span class="muted">Borde punteado = tema nuevo</span><span class="muted">Línea punteada = recorrido desde la semana anterior</span><span class="muted">Tamaño = cantidad de fuentes</span></div>`;
     const grupos = ["busca", "trascendio", "burbuja", "conversa"].map((q) => {
       const items = narr.filter((n) => n.cuadrante === q);
-      return `<div class="cuadlista${q === "trascendio" ? " tr" : ""}"><div class="small" style="font-weight:600;color:${q === "trascendio" ? "var(--blue2)" : "var(--muted)"}">${CUAD[q]}</div><div class="pills" style="margin-top:8px">${items.length ? items.map((n) => `<button type="button" class="pildora" data-id="${esc(n.id)}" style="border-color:${color(n.entrada)};${n.id === S.sel ? `background:${color(n.entrada)};color:#fff` : ""}">${esc(corto(n.nombre))}</button>`).join("") : '<span class="xs muted">Ninguna esta semana</span>'}</div></div>`;
+      return `<div class="cuadlista${q === "trascendio" ? " tr" : ""}"><div class="small" style="font-weight:600;color:${q === "trascendio" ? "var(--blue2)" : "var(--muted)"}">${CUAD[q]}</div><div class="pills" style="margin-top:8px">${items.length ? items.map((n) => `<button type="button" class="pildora" data-id="${esc(n.id)}" style="border-color:${colorBloque(n)};${n.id === S.sel ? `background:${colorBloque(n)};color:#fff` : ""}">${esc(corto(n.nombre))}</button>`).join("") : '<span class="xs muted">Ninguna esta semana</span>'}</div></div>`;
     }).join("");
     const tot = totNichos(), mN = S.datos.ajustes.trasciende.min_nichos, mB = S.datos.ajustes.trasciende.min_busquedas;
     const corteX = Math.round((100 * mN) / tot), corteY = Math.round(100 - 100 * fracY(mB));
@@ -172,27 +174,52 @@
     $("matriz").querySelectorAll("[data-id]").forEach((b) => (b.onclick = () => elegir(b.dataset.id, true)));
   }
 
+  const LECTURA = { mas: "más de lo habitual", habitual: "dentro de lo habitual", menos: "menos de lo habitual" };
+  const pct = (x) => `${Math.round(100 * x)} %`;
+
+  // De dónde se puede decir que apareció: nunca un origen que los datos no muestran (metricas.aparicion).
+  function textoAparicion(n) {
+    const a = n.aparicion;
+    if (!a || !a.fecha) return "";
+    const donde = a.nichos.map(nNicho).join(", "), dia = fechaLarga(a.fecha);
+    if (a.estado === "ya_circulaba") return `Ya circulaba al empezar la semana (${dia}): no se puede saber dónde apareció primero.`;
+    if (a.estado === "mismo_dia") return `Apareció el mismo día (${dia}) en varios nichos: ${donde}.`;
+    if (a.estado === "un_nicho") return `Apareció solo en ${donde}, desde el ${dia}.`;
+    return `En nuestra muestra apareció primero en ${donde} (${dia}). No prueba que haya nacido ahí.`;
+  }
+
+  // Eco: reacciones frente a lo que cada cuenta recibe normalmente (eco.de_narrativa).
+  function celdaEco(n) {
+    const e = n.eco;
+    if (!e) return '<span class="muted">sin dato</span>';
+    if (e.estado === "sin_instagram") return '<span class="muted">sin publicaciones en Instagram</span>';
+    const cab = e.estado === "medido"
+      ? `<span${e.lectura === "habitual" ? "" : ' style="font-weight:600"'}>${fmtB(e.valor)} · ${LECTURA[e.lectura]}</span>`
+      : '<span class="muted">pocas cuentas para medir</span>';
+    return `${cab}<br><span class="xs muted">${e.cuentas} ${e.cuentas === 1 ? "cuenta" : "cuentas"} · ${num(n.interacciones)} reacciones${e.mayor && e.cuentas > 1 ? `, ${pct(e.mayor.parte)} de ${esc(e.mayor.fuente)}` : e.mayor ? ` de ${esc(e.mayor.fuente)}` : ""}</span>`;
+  }
+
   function corto(t) { return t.length > 34 ? t.slice(0, 32).replace(/\s+\S*$/, "") + "…" : t; }
 
   function pintarTabla() {
     const narr = S.datos.narrativas, reg = S.territorio, tot = Object.keys(S.datos.nichos_info).length;
-    const BLOQUE = { arriba: "Medio ambiente, energía y minería", otros: "Otros temas" };
     const filas = narr.map((n, i) => {
       const b = reg ? (n.regiones || {})[reg] : n.busquedas;
       const flecha = n.nueva ? "Nueva" : n.tendencia;
       const nuevoBloque = n.bloque && (i === 0 || narr[i - 1].bloque !== n.bloque);
       const sep = nuevoBloque
-        ? `<tr class="bloque"><td colspan="7" class="small" style="font-weight:600;background:#F1F3F5">${esc(BLOQUE[n.bloque] || "")}</td></tr>` : "";
+        ? `<tr class="bloque"><td colspan="8" class="small" style="font-weight:600;background:#F1F3F5">${esc(BLOQUE[n.bloque] || "")}</td></tr>` : "";
       // Hechos distintos de un mismo caso van seguidos, bajo el nombre del caso (decisión de Cata, 28-dic-2026).
       const delCaso = n.caso ? narr.filter((x) => x.caso === n.caso) : [];
       const casoAca = delCaso.filter((x) => x.bloque === n.bloque).length;
       const cab = n.caso && (nuevoBloque || i === 0 || narr[i - 1].caso !== n.caso)
-        ? `<tr class="caso"><td colspan="7" class="small" style="font-weight:600;padding-left:14px;border-left:4px solid var(--blue2)">Caso: ${esc(n.caso)} <span class="muted" style="font-weight:400">· ${delCaso.length} narrativas${delCaso.length > casoAca ? `, ${delCaso.length - casoAca} en el otro bloque` : ""}</span></td></tr>` : "";
+        ? `<tr class="caso"><td colspan="8" class="small" style="font-weight:600;padding-left:14px;border-left:4px solid var(--blue2)">Caso: ${esc(n.caso)} <span class="muted" style="font-weight:400">· ${delCaso.length} narrativas${delCaso.length > casoAca ? `, ${delCaso.length - casoAca} en el otro bloque` : ""}</span></td></tr>` : "";
       return `${sep}${cab}<tr class="${n.id === S.sel ? "sel" : ""}">
         <td${n.caso ? ' style="padding-left:14px;border-left:4px solid var(--blue2)"' : ""}><button type="button" class="linknar" data-id="${esc(n.id)}" aria-pressed="${n.id === S.sel}">${esc(n.nombre)}</button>${hoyDe(n)}</td>
         <td><details><summary>${n.n_nichos} de ${tot}</summary><ul>${n.nichos.length ? n.nichos.map((x) => `<li>${esc(nNicho(x))}</li>`).join("") : "<li>Ninguno con 2 fuentes o más</li>"}</ul></details></td>
         <td>${b == null ? `<span class="muted">${!reg && n.sin_volumen ? "pocas búsquedas" : "sin dato"}</span>` : reg ? b : fmtB(b) + (b >= (S.datos.ajustes.trasciende.max_busquedas || 1e9) ? " o más" : "") + (n.busquedas_nuevo ? ' <span class="xs muted">(nuevo)</span>' : "")}${!reg && n.busquedas_viejas ? ' <span class="xs muted">(dato anterior)</span>' : ""}</td>
-        <td>${num(n.intensidad)}${n.interacciones ? `<br><span class="xs muted">${num(n.interacciones)} interacciones IG</span>` : ""}${n.vistas ? `<br><span class="xs muted">${num(n.vistas)} vistas YouTube</span>` : ""}</td>
+        <td>${num(n.intensidad)}${n.vistas ? `<br><span class="xs muted">${num(n.vistas)} vistas YouTube</span>` : ""}</td>
+        <td>${celdaEco(n)}</td>
         <td>${esc(nMarco(n.marco))}</td>
         <td><span class="conf-${esc(n.confianza)}">${esc(n.confianza)}</span> <span class="muted">· ${n.fuentes} fuentes</span></td>
         <td><span class="t-${esc(flecha)}">${esc(flecha)}</span></td></tr>`;
@@ -203,10 +230,11 @@
         <th>Narrativa</th>
         <th>Nichos${tip("En cuántos nichos apareció la narrativa, contando solo los nichos donde la mencionan al menos 2 fuentes distintas de su canasta.")}</th>
         <th>${reg ? "Búsquedas en " + esc(reg) + tip("Índice de Google Trends por región, de 0 a 100: 100 es la región donde el tema pesó más dentro de lo que se busca allí.") + '<br><span class="sub">peso en la región</span>' : "Búsquedas" + tip("El día de más búsquedas en Google Chile de la última semana, en veces lo que se busca «horóscopo» un día normal: ×1 es lo mismo, ×5 es cinco veces más. «Nuevo»: antes casi no se buscaba. «Pocas búsquedas»: menos de un décimo de la referencia.") + '<br><span class="sub">veces «horóscopo»</span>'}</th>
-        <th>Intensidad${tip("Cuántas publicaciones (titulares, videos y posts) hablaron de la narrativa en la semana, y la suma de \"me gusta\" y comentarios en los posts de Instagram de las canastas. Desde la Fase 2 se suma X.")}<br><span class="sub">publicaciones</span></th>
+        <th>Intensidad${tip("Cuántas publicaciones (titulares, videos y posts) hablaron de la narrativa en la semana.")}<br><span class="sub">publicaciones</span></th>
+        <th>Eco en Instagram${tip("Cuánto reaccionó la gente («me gusta» y comentarios) frente a lo que cada cuenta recibe normalmente esos mismos días. ×1 es lo normal; ×2, el doble. Cada cuenta vale lo mismo, sea grande o chica. Dice «más» o «menos» solo si la diferencia no sale por azar. No mide cuánta gente lo vio ni si está de acuerdo.")}<br><span class="sub">veces lo normal de cada cuenta</span></th>
         <th>Marco principal${tip("La forma en que más se contó la narrativa: economía, salud, identidad local, seguridad, interés humano, humor o soluciones.")}</th>
         <th>Confianza${tip("Cuántas fuentes distintas mencionaron la narrativa. Alta: " + S.datos.ajustes.confianza.alta + " o más. Media: " + S.datos.ajustes.confianza.media + " a " + (S.datos.ajustes.confianza.alta - 1) + ". Baja: menos, mirar con cautela.")}</th>
-        <th>Vs. semana anterior</th></tr></thead><tbody>${filas || '<tr><td colspan="7" class="vacio">Sin narrativas esta semana.</td></tr>'}</tbody></table></div>`;
+        <th>Vs. semana anterior</th></tr></thead><tbody>${filas || '<tr><td colspan="8" class="vacio">Sin narrativas esta semana.</td></tr>'}</tbody></table></div>`;
     $("narrativas").querySelectorAll("[data-id]").forEach((b) => (b.onclick = () => elegir(b.dataset.id, true)));
   }
 
@@ -225,7 +253,9 @@
     const nota = conDato.length
       ? `El término «${esc(n.busqueda)}» pesó más en ${esc(orden.slice(0, 2).map((x) => x[0]).join(" y "))}.` + (medios.length ? ` En medios regionales apareció en ${medios.map(([r, c]) => `${esc(r)} (${c})`).join(", ")}.` : " No apareció en los medios regionales de las canastas.")
       : "Google Trends no tiene datos por región para este término (puede tener pocas búsquedas).";
-    const pasos = (n.recorrido || []).map((p, i, a) => `<span style="display:inline-flex;align-items:center;gap:8px"><span class="chip${i === a.length - 1 ? " ult" : ""}" style="border-left:6px solid ${color(p.nicho)}"><strong>${esc(fechaLarga(p.fecha))}</strong> ${esc(nNicho(p.nicho))}</span>${i < a.length - 1 ? '<span aria-hidden="true" style="color:#8A96A3">→</span>' : ""}</span>`).join("");
+    const porDia = {};
+    (n.recorrido || []).forEach((p) => (porDia[p.fecha] = porDia[p.fecha] || []).push(p.nicho));
+    const pasos = Object.keys(porDia).sort().map((f) => `<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px"><strong class="small" style="min-width:64px">${esc(fechaCorta(f))}</strong>${porDia[f].map((x) => `<span class="chip" style="border-left:6px solid ${color(x)}">${esc(nNicho(x))}</span>`).join("")}</div>`).join("");
     const tits = (n.titulares || []).map((t) => `<li><a class="ext" href="${url(t.enlace)}" target="_blank" rel="noopener noreferrer">${esc(t.titulo)}${EXT}</a> <span class="muted">· ${esc(t.fuente)} (${esc(nNicho(t.nicho))})</span></li>`).join("");
     $("detalle").innerHTML = `
       <div class="det-cab"><div style="display:flex;flex-direction:column;gap:4px"><div class="sobre">Detalle de la narrativa</div><h2 style="font-size:26px">${esc(n.nombre)}</h2>${n.hoy && n.hoy !== n.nombre ? `<p style="margin:0;font-size:15px"><strong>Hoy:</strong> ${esc(n.hoy)}</p>` : ""}${n.desde ? `<p class="xs muted" style="margin:0">En el tablero desde el ${esc(fechaCorta(n.desde))}${n.dias_activa > 1 ? ` · ${n.dias_activa} días` : ""}${n.volvio_de ? " · ya había aparecido antes" : ""}</p>` : ""}
@@ -239,12 +269,13 @@
           <div class="grid2"><div><div class="small" style="font-weight:600;color:var(--blue2)">Donde más se buscó</div><div>${conDato.length ? esc(orden.slice(0, 3).map((x) => x[0]).join(" · ")) : "—"}</div></div>
             <div><div class="small muted" style="font-weight:600">Donde menos se buscó</div><div>${conDato.length ? esc(orden.slice(-3).reverse().map((x) => x[0]).join(" · ")) : "—"}</div></div></div>
           <div class="caja" style="font-size:14px"><strong>Lectura:</strong> ${nota}</div>
-          <div style="display:flex;flex-direction:column;gap:10px"><div style="font-weight:600">Recorrido entre nichos${tip("Día en que la narrativa apareció por primera vez en cada nicho alcanzado. El primero es el nicho de entrada.")}</div>
-            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px">${pasos || '<span class="vacio">Todavía no alcanza ningún nicho con 2 fuentes.</span>'}</div>
+          <div style="display:flex;flex-direction:column;gap:10px"><div style="font-weight:600">Cuándo apareció en cada nicho${tip("Primer día en que la publicó alguna fuente de cada nicho alcanzado, dentro de la semana. Que un nicho aparezca después de otro no prueba que el tema haya pasado de uno a otro.")}</div>
+            <div style="display:flex;flex-direction:column;gap:8px">${pasos || '<span class="vacio">Todavía no alcanza ningún nicho con 2 fuentes.</span>'}</div>
             ${(n.actores || []).length ? `<p class="small" style="margin:0"><strong>De quién se habla:</strong> ${n.actores.map((a) => `${esc(a.nombre)} (${a.menciones})`).join(" · ")}</p>` : ""}
-            <p class="small muted" style="margin:0">Entró por ${esc(nNicho(n.entrada))}. ${n.fuentes} fuentes distintas, ${n.intensidad} titulares esta semana (${n.intensidad_previa} la anterior).</p></div>
+            <p class="small muted" style="margin:0">${esc(textoAparicion(n))} ${n.fuentes} fuentes distintas, ${n.intensidad} titulares esta semana (${n.intensidad_previa} la anterior).</p></div>
           <div style="display:flex;flex-direction:column;gap:8px"><div style="font-weight:600">Titulares</div><ul style="margin:0;padding-left:18px;font-size:14px;display:flex;flex-direction:column;gap:4px">${tits}</ul></div>
           <div class="grid2"><div style="display:flex;flex-direction:column;gap:8px"><div style="font-weight:600">Cuentas principales en Instagram${tip("Cuentas públicas de las canastas que más interacción tuvieron con esta narrativa. Nunca personas comunes.")}</div>
+            ${n.eco && n.eco.estado !== "sin_instagram" ? `<p class="small" style="margin:0"><strong>Eco:</strong> ${celdaEco(n)}</p>` : ""}
             ${(n.cuentas || []).length ? n.cuentas.map((c) => `<div style="display:flex;flex-direction:column;gap:2px;border-bottom:1px solid var(--line2);padding-bottom:8px"><a class="ext" href="${url(c.enlace)}" target="_blank" rel="noopener noreferrer" style="font-weight:600;font-size:14px">${esc(c.fuente)}${EXT}</a><span class="small muted">${esc(nNicho(c.nicho))} · ${num(c.interacciones)} interacciones en ${c.posts} ${c.posts === 1 ? "post" : "posts"}</span></div>`).join("") : '<span class="small muted">Ninguna cuenta de Instagram de las canastas habló de esto esta semana.</span>'}</div>
             <div class="pronto"><strong>Edad del público</strong><br>La edad de quienes siguen @siguealchungungo está en «Nuestra cuenta». La edad del público general de un tema (TikTok) llega en una fase posterior. Las cuentas de X llegan en la Fase 2.</div></div></div>`;
     $("selnar").onchange = (e) => elegir(e.target.value, false);
@@ -452,9 +483,14 @@
 
   function descargarCSV() {
     if (!S.datos) return;
-    const cols = ["nombre", "hoy", "desde", "caso", "cuadrante", "n_nichos", "nichos", "busquedas", "intensidad", "interacciones", "vistas", "fuentes", "confianza", "marco", "tendencia", "entrada", "busqueda"];
+    const cols = ["nombre", "hoy", "desde", "caso", "cuadrante", "n_nichos", "nichos", "busquedas", "intensidad", "interacciones", "eco", "eco_lectura", "cuenta_mayor", "parte_cuenta_mayor", "vistas", "fuentes", "confianza", "marco", "tendencia", "aparicion", "busqueda"];
     const celda = (v) => `"${String(Array.isArray(v) ? v.map(nNicho).join("; ") : v == null ? "" : v).replace(/"/g, '""')}"`;
-    const filas = S.datos.narrativas.map((n) => cols.map((c) => celda(c === "marco" ? nMarco(n.marco) : c === "entrada" ? nNicho(n.entrada) : c === "cuadrante" ? CUAD[n.cuadrante] : n[c])).join(","));
+    const de = {
+      marco: (n) => nMarco(n.marco), cuadrante: (n) => CUAD[n.cuadrante], aparicion: textoAparicion,
+      eco: (n) => (n.eco || {}).valor, eco_lectura: (n) => LECTURA[(n.eco || {}).lectura],
+      cuenta_mayor: (n) => ((n.eco || {}).mayor || {}).fuente, parte_cuenta_mayor: (n) => ((n.eco || {}).mayor || {}).parte,
+    };
+    const filas = S.datos.narrativas.map((n) => cols.map((c) => celda(de[c] ? de[c](n) : n[c])).join(","));
     const blob = new Blob(["﻿" + [cols.join(","), ...filas].join("\n")], { type: "text/csv;charset=utf-8" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob); a.download = `afluentes-${S.datos.generado}.csv`; a.click();

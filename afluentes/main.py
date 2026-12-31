@@ -12,7 +12,7 @@ import os
 import json
 import statistics
 
-from . import actores, agenda, comparacion, construir_sitio, continuidad, embudo, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, seleccion, tendencias
+from . import actores, agenda, comparacion, construir_sitio, continuidad, eco, embudo, instagram, lectura, marcos, metricas, narrativas, recolectar_medios, seleccion, tendencias
 from .comun import DATOS, ajustes, articulos_recientes, cifrar_guardados, escribir_json, guardar_uso, hoy, leer_json, log, temas_fijos
 
 
@@ -81,7 +81,8 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     comparable, motivo_comp = comparacion.confiable(comp["info"], fecha)
     if not comparable:
         log.info("Sin comparación con la semana anterior: %s", motivo_comp)
-    narr = metricas.calcular_narrativas(top, trends, cfg, min_narr, panel=comp["claves"] if comparable else None)
+    narr = metricas.calcular_narrativas(top, trends, cfg, min_narr, panel=comp["claves"] if comparable else None,
+                                        fecha=fecha, base_eco=eco.preparar(fecha))
     for r in narr:
         # El tema que fijó el equipo para esa narrativa manda sobre el de la mayoría de sus titulares.
         principal, secundario = marcos.temas_del_equipo(r.get("hoy") or r.get("nombre") or "")
