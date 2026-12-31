@@ -45,7 +45,7 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
     n_grupos = len(todas)
     # Candidatas por bloque, revisión de la IA, uniones, relleno y complemento (seleccion.py, compartido con el
     # diagnóstico). Medio ambiente y energía tienen sus propios cupos (Cata, 28-dic-2026).
-    eleccion = seleccion.elegir(todas, previos, cfg)
+    eleccion = seleccion.elegir(todas, previos, cfg, arts, fecha)
     top, candidatas, uso, uniones = eleccion["top"], eleccion["candidatas"], eleccion["uso"], eleccion["uniones"]
     confirmadas = eleccion["confirmadas"]
     # Hechos distintos de un mismo caso quedan separados, agrupados bajo el caso (Cata, 28-dic-2026).
@@ -57,6 +57,10 @@ def correr(con_red: bool = True, forzar_lectura: bool = False, fecha=None, publi
                    "uniones": uniones, "uniones_previas": previas, "divisiones": divisiones, "casos": casos,
                    "continuidad": continuidad_dia}
     escribir_json(DATOS / "estado" / "narrativas_ia.json", registro_ia)
+    # Lo muy hablado que no estaba en ninguna narrativa: qué se rescató y qué quedó fuera (últimos 14 días).
+    vigia_dias = leer_json(DATOS / "estado" / "vigia.json", {})
+    vigia_dias[fecha.isoformat()] = eleccion["vigia"]
+    escribir_json(DATOS / "estado" / "vigia.json", dict(sorted(vigia_dias.items())[-14:]))
     # Los últimos 8 días, para que la revisión semanal le muestre a Cata las decisiones dudosas de la semana.
     semana_ia = leer_json(DATOS / "estado" / "narrativas_ia_semana.json", {})
     semana_ia[fecha.isoformat()] = registro_ia

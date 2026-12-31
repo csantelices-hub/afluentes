@@ -196,3 +196,10 @@ peso_fuente: raiz
 # Ninguna fuente pesa más que esta parte de su nicho en la agenda y la inclinación (con pocas fuentes, el tope
 # sube a 1 / fuentes del nicho).
 tope_fuente: 0.15
+
+# Vigía (afluentes/vigia.py): busca lo muy hablado que no quedó en ninguna narrativa, sin agrupar titulares.
+# Mira los últimos `dias` contra las `ventanas_base` anteriores; un hecho cuenta si lo nombran al menos `min_medios` medios
+# (o tantos como la narrativa más chica de su bloque) y `alza` veces más que antes. Lo que se habló poco se omite a propósito.
+# Medido con los tableros del 14 al 31-dic-2026: 42 avisos en 17 días, 39 de hechos reales; encontró el fallo del Desierto
+# Florido (16-dic) y el alza de las bencinas (23 al 25-dic). rescate_max: cuántos se revisan con IA por corrida (0 = apagado).
+vigia: {dias: 3, ventanas_base: 3, alza: 3.0, coherencia: 0.7, cubierto: 0.25, min_medios: 15, rescate_max: 4}

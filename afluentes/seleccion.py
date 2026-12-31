@@ -11,7 +11,7 @@ from __future__ import annotations
 
 from collections import Counter
 
-from . import marcos, narrativas
+from . import marcos, narrativas, vigia
 from .comun import log
 
 
@@ -57,8 +57,8 @@ def _cortar(top: list[dict], cupos: dict, arriba: set) -> list[dict]:
     return salida
 
 
-def elegir(todas: list[dict], previos: list[dict], cfg: dict) -> dict:
-    """Devuelve {"top", "candidatas", "uso", "uniones", "confirmadas"}. `top` ya viene ordenada por fuentes y cortada
+def elegir(todas: list[dict], previos: list[dict], cfg: dict, arts: list[dict] | None = None, fecha=None) -> dict:
+    """Devuelve {"top", "candidatas", "uso", "uniones", "confirmadas", "vigia"}. `top` ya viene ordenada por fuentes y cortada
     a los cupos de cada bloque; `confirmadas` es cuántas quedaron antes del corte."""
     arriba, cupos = bloques(cfg)
     extra = cfg.get("narrativas_extra_bloque") or {"arriba": cfg.get("narrativas_extra", 8), "otros": 0}
@@ -125,8 +125,54 @@ def elegir(todas: list[dict], previos: list[dict], cfg: dict) -> dict:
     narrativas.semana_anterior(top, previos)
     top.sort(key=_fuentes, reverse=True)
     confirmadas = len(top)
-    top = _cortar(top, cupos, arriba)
-    return {"top": top, "candidatas": candidatas, "uso": uso, "uniones": uniones, "confirmadas": confirmadas}
+    todas_ok, top = top, _cortar(top, cupos, arriba)
+    top, confirmadas, informe = _con_vigia(top, todas_ok, confirmadas, arts, previos, fecha, cfg, cupos, arriba, uso, uniones)
+    return {"top": top, "candidatas": candidatas, "uso": uso, "uniones": uniones, "confirmadas": confirmadas, "vigia": informe}
+
+
+def _con_vigia(top, todas_ok, confirmadas, arts, previos, fecha, cfg, cupos, arriba, uso, uniones):
+    """Última revisión (vigia.py): lo muy hablado que no quedó en ninguna narrativa entra como candidata y compite por
+    los mismos cupos. Devuelve también el informe de lo que se rescató y de lo que quedó fuera, con su motivo."""
+    conf = vigia.BASE | (cfg.get("vigia") or {})
+    if not arts or not fecha or not top or not conf["rescate_max"]:
+        return top, confirmadas, []
+
+    def cortes(lista):  # si a un bloque le sobran cupos, su piso es solo el mínimo del vigía
+        por = {b: [_fuentes(n) for n in lista if bloque(n, arriba) == b] for b in ("arriba", "otros")}
+        return {b: (min(v) if len(v) >= cupos.get(b, 0) and v else 0) for b, v in por.items()}
+
+    todo = arts + previos
+    hechos = vigia.omitidos(todo, todas_ok, fecha, cortes(top), lambda h: bloque(h, arriba), conf)
+    if not hechos:
+        return top, confirmadas, []
+    nuevas = {id(n): (n, h) for h in hechos[: conf["rescate_max"]] for n in [vigia.como_candidata(h)]}
+    lista = [n for n, _ in nuevas.values()]
+    uso_v = marcos.clasificar(lista)
+    uso_v.pop("sobrantes", None)
+    uso.setdefault("detalle", []).extend(uso_v.pop("detalle", []))
+    for k, v in uso_v.items():
+        if isinstance(v, int):
+            uso[k] = uso.get(k, 0) + v
+    buenas = [n for n in lista if not n.get("descartar")]
+    juntas = marcos.unir_repetidas(todas_ok + buenas, uniones, distintas=len(todas_ok)) if buenas else list(todas_ok)
+    narrativas.semana_anterior([n for n in juntas if n.get("del_vigia")], previos)
+    juntas.sort(key=_fuentes, reverse=True)
+    final = _cortar(juntas, cupos, arriba)
+    informe = []
+    for h in hechos:
+        n = next((n for n, x in nuevas.values() if x is h), None)
+        if n is None:
+            motivo = "no se revisó (tope de rescates)"
+        elif n.get("descartar"):
+            motivo = "la IA la consideró una mezcla o quedó con pocos medios"
+        elif vigia.parte_cubierta(h, final) >= conf["cubierto"]:
+            motivo = "rescatada"
+        else:
+            motivo = "sin cupo: hay otras más habladas"
+        informe.append(vigia.resumen(h, motivo))
+    log.info("Vigía: %s hechos muy hablados fuera de las narrativas, %s rescatados", len(hechos),
+             sum(1 for i in informe if i["motivo"] == "rescatada"))
+    return final, len(juntas), informe
 
 
 def completar(top: list[dict], pool: list[dict], cfg: dict, uniones: list) -> list[dict]:
