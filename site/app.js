@@ -174,7 +174,7 @@
     $("matriz").querySelectorAll("[data-id]").forEach((b) => (b.onclick = () => elegir(b.dataset.id, true)));
   }
 
-  const LECTURA = { mas: "más de lo habitual", habitual: "dentro de lo habitual", menos: "menos de lo habitual" };
+  const LECTURA = { mas: "más de lo habitual", sin_diferencia: "sin diferencia clara", menos: "menos de lo habitual" };
   const pct = (x) => `${Math.round(100 * x)} %`;
 
   // De dónde se puede decir que apareció: nunca un origen que los datos no muestran (metricas.aparicion).
@@ -183,18 +183,21 @@
     if (!a || !a.fecha) return "";
     const donde = a.nichos.map(nNicho).join(", "), dia = fechaLarga(a.fecha);
     if (a.estado === "ya_circulaba") return `Ya circulaba al empezar la semana (${dia}): no se puede saber dónde apareció primero.`;
-    if (a.estado === "mismo_dia") return `Apareció el mismo día (${dia}) en varios nichos: ${donde}.`;
+    if (a.estado === "varios") return `El ${dia}, cuando recién empezaba, ya estaba en varios nichos (${donde}): no se puede saber dónde apareció primero.`;
     if (a.estado === "un_nicho") return `Apareció solo en ${donde}, desde el ${dia}.`;
     return `En nuestra muestra apareció primero en ${donde} (${dia}). No prueba que haya nacido ahí.`;
   }
 
   // Eco: reacciones frente a lo que cada cuenta recibe normalmente (eco.de_narrativa).
-  function celdaEco(n) {
+  function celdaEco(n, detalle) {
     const e = n.eco;
     if (!e) return '<span class="muted">sin dato</span>';
     if (e.estado === "sin_instagram") return '<span class="muted">sin publicaciones en Instagram</span>';
     const cab = e.estado === "medido"
-      ? `<span${e.lectura === "habitual" ? "" : ' style="font-weight:600"'}>${fmtB(e.valor)} · ${LECTURA[e.lectura]}</span>`
+      ? (e.lectura === "sin_diferencia"
+        // La cifra suelta engaña si puede ser casualidad: en la tabla no va; en el detalle, con su explicación.
+        ? `<span${detalle ? "" : ' class="muted"'}>${LECTURA[e.lectura]}${detalle ? ` con lo habitual (salió ${fmtB(e.valor)}, pero con ${e.medidas} cuentas eso puede ser casualidad)` : ""}</span>`
+        : `<span style="font-weight:600">${fmtB(e.valor)} · ${LECTURA[e.lectura]}</span>`)
       : '<span class="muted">pocas cuentas para medir</span>';
     return `${cab}<br><span class="xs muted">${e.cuentas} ${e.cuentas === 1 ? "cuenta" : "cuentas"} · ${num(n.interacciones)} reacciones${e.mayor && e.cuentas > 1 ? `, ${pct(e.mayor.parte)} de ${esc(e.mayor.fuente)}` : e.mayor ? ` de ${esc(e.mayor.fuente)}` : ""}</span>`;
   }
@@ -231,7 +234,7 @@
         <th>Nichos${tip("En cuántos nichos apareció la narrativa, contando solo los nichos donde la mencionan al menos 2 fuentes distintas de su canasta.")}</th>
         <th>${reg ? "Búsquedas en " + esc(reg) + tip("Índice de Google Trends por región, de 0 a 100: 100 es la región donde el tema pesó más dentro de lo que se busca allí.") + '<br><span class="sub">peso en la región</span>' : "Búsquedas" + tip("El día de más búsquedas en Google Chile de la última semana, en veces lo que se busca «horóscopo» un día normal: ×1 es lo mismo, ×5 es cinco veces más. «Nuevo»: antes casi no se buscaba. «Pocas búsquedas»: menos de un décimo de la referencia.") + '<br><span class="sub">veces «horóscopo»</span>'}</th>
         <th>Intensidad${tip("Cuántas publicaciones (titulares, videos y posts) hablaron de la narrativa en la semana.")}<br><span class="sub">publicaciones</span></th>
-        <th>Eco en Instagram${tip("Cuánto reaccionó la gente («me gusta» y comentarios) frente a lo que cada cuenta recibe normalmente esos mismos días. ×1 es lo normal; ×2, el doble. Cada cuenta vale lo mismo, sea grande o chica. Dice «más» o «menos» solo si la diferencia no sale por azar. No mide cuánta gente lo vio ni si está de acuerdo.")}<br><span class="sub">veces lo normal de cada cuenta</span></th>
+        <th>Eco en Instagram${tip("Cuánto reaccionó la gente («me gusta» y comentarios) frente a lo que cada cuenta recibe normalmente esos mismos días. ×1 es lo normal; ×2, el doble. Cada cuenta vale lo mismo, sea grande o chica. Dice «más» o «menos» solo si es muy difícil que sea casualidad; con pocas cuentas, una diferencia real puede no notarse. No mide cuánta gente lo vio ni si está de acuerdo.")}<br><span class="sub">veces lo normal de cada cuenta</span></th>
         <th>Marco principal${tip("La forma en que más se contó la narrativa: economía, salud, identidad local, seguridad, interés humano, humor o soluciones.")}</th>
         <th>Confianza${tip("Cuántas fuentes distintas mencionaron la narrativa. Alta: " + S.datos.ajustes.confianza.alta + " o más. Media: " + S.datos.ajustes.confianza.media + " a " + (S.datos.ajustes.confianza.alta - 1) + ". Baja: menos, mirar con cautela.")}</th>
         <th>Vs. semana anterior</th></tr></thead><tbody>${filas || '<tr><td colspan="8" class="vacio">Sin narrativas esta semana.</td></tr>'}</tbody></table></div>`;
@@ -275,7 +278,7 @@
             <p class="small muted" style="margin:0">${esc(textoAparicion(n))} ${n.fuentes} fuentes distintas, ${n.intensidad} titulares esta semana (${n.intensidad_previa} la anterior).</p></div>
           <div style="display:flex;flex-direction:column;gap:8px"><div style="font-weight:600">Titulares</div><ul style="margin:0;padding-left:18px;font-size:14px;display:flex;flex-direction:column;gap:4px">${tits}</ul></div>
           <div class="grid2"><div style="display:flex;flex-direction:column;gap:8px"><div style="font-weight:600">Cuentas principales en Instagram${tip("Cuentas públicas de las canastas que más interacción tuvieron con esta narrativa. Nunca personas comunes.")}</div>
-            ${n.eco && n.eco.estado !== "sin_instagram" ? `<p class="small" style="margin:0"><strong>Eco:</strong> ${celdaEco(n)}</p>` : ""}
+            ${n.eco && n.eco.estado !== "sin_instagram" ? `<p class="small" style="margin:0"><strong>Eco:</strong> ${celdaEco(n, true)}</p>` : ""}
             ${(n.cuentas || []).length ? n.cuentas.map((c) => `<div style="display:flex;flex-direction:column;gap:2px;border-bottom:1px solid var(--line2);padding-bottom:8px"><a class="ext" href="${url(c.enlace)}" target="_blank" rel="noopener noreferrer" style="font-weight:600;font-size:14px">${esc(c.fuente)}${EXT}</a><span class="small muted">${esc(nNicho(c.nicho))} · ${num(c.interacciones)} interacciones en ${c.posts} ${c.posts === 1 ? "post" : "posts"}</span></div>`).join("") : '<span class="small muted">Ninguna cuenta de Instagram de las canastas habló de esto esta semana.</span>'}</div>
             <div class="pronto"><strong>Edad del público</strong><br>La edad de quienes siguen @siguealchungungo está en «Nuestra cuenta». La edad del público general de un tema (TikTok) llega en una fase posterior. Las cuentas de X llegan en la Fase 2.</div></div></div>`;
     $("selnar").onchange = (e) => elegir(e.target.value, false);

@@ -106,19 +106,22 @@ def cuadrante(n_nichos: int, busq: int | None, cfg: dict, cr: dict | None = None
 def aparicion(arts: list[dict], inicio: str) -> dict:
     """Qué se puede decir de dónde apareció primero, sin inventar un origen. `inicio`: primer día de la ventana.
 
-    Antes el tablero mostraba siempre un «nicho de entrada»: el de la primera publicación encontrada. El 31-dic-2026 lo
-    ponía en las 18 narrativas y solo en 2 los datos mostraban un orden. Cuentan todos los nichos, también «medios
-    generales»: si un medio lo publicó antes, no apareció primero en otra parte. Las fechas no tienen hora."""
-    primero: dict[str, str] = {}
-    for a in arts:
-        primero[a["nicho"]] = min(a["fecha"], primero.get(a["nicho"], a["fecha"]))
-    if not primero:
+    Antes el tablero mostraba siempre un «nicho de entrada»: el de la primera publicación encontrada. Pero esa primera
+    suele ser de otro hecho parecido (el 31-dic-2026, el desempleo de noviembre «entraba» por una publicación del 26,
+    cuatro días antes de que saliera la cifra). Por eso una publicación suelta no basta: se cuenta desde el día en que
+    ya la habían publicado 2 fuentes distintas. Cuentan todos los nichos, también «medios generales»: si un medio lo
+    publicó antes, no apareció primero en otra parte. Las fechas no tienen hora."""
+    fuentes, nichos_vistos = set(), set()
+    for dia in sorted({a["fecha"] for a in arts}):
+        fuentes |= {a["fuente"] for a in arts if a["fecha"] == dia}
+        nichos_vistos |= {a["nicho"] for a in arts if a["fecha"] == dia}
+        if len(fuentes) >= 2:
+            break
+    else:
         return {"estado": "sin_dato", "fecha": None, "nichos": []}
-    fecha = min(primero.values())
-    primeros = sorted(n for n, f in primero.items() if f == fecha)
-    estado = ("ya_circulaba" if fecha <= inicio else "un_nicho" if len(primero) == 1
-              else "mismo_dia" if len(primeros) > 1 else "primero")
-    return {"estado": estado, "fecha": fecha, "nichos": primeros}
+    estado = ("ya_circulaba" if dia <= inicio else "varios" if len(nichos_vistos) > 1
+              else "un_nicho" if len({a["nicho"] for a in arts}) == 1 else "primero")
+    return {"estado": estado, "fecha": dia, "nichos": sorted(nichos_vistos)}
 
 
 def recorrido(arts: list[dict], reached: list[str]) -> list[dict]:

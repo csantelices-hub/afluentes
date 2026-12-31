@@ -11,8 +11,11 @@ misma cuenta):
    cuentas ese mismo día. Lo segundo corrige dos cosas: que las recientes llevan menos horas juntando reacciones, y que
    hay semanas en que todo recibe más o menos (en Navidad de 2026, cerca de 1,5 veces lo habitual).
 3. Cada cuenta vale uno: el eco de la narrativa es la mediana entre sus cuentas, no la suma.
-4. Se dice «más» o «menos» de lo habitual solo si no sale por azar: se sortean otras publicaciones de las mismas
-   cuentas en la misma semana y se mira entre qué valores cae el 95 % de los sorteos.
+4. Se dice «más» o «menos» de lo habitual solo si es muy difícil que salga por casualidad (menos de 1 vez en 100): se mira
+   en qué puesto queda cada publicación entre las de su propia cuenta esa semana y se compara con sortear otras
+   publicaciones de las mismas cuentas. Si no, «sin diferencia clara», que no es lo mismo que «no hubo diferencia».
+   Probado con temas inventados el 31-dic-2026: donde no había diferencia se equivocó cerca de 1 vez en 100; cuando el
+   tema recibía el doble, lo notó 4 de cada 10 veces con 8 cuentas, 6 de cada 10 con 12 y 8 de cada 10 con 20.
 
 No dice cuánta gente lo vio, si está de acuerdo ni si las reacciones son auténticas. Las publicaciones de hoy no se miden:
 llevan muy pocas horas.
@@ -21,12 +24,14 @@ from __future__ import annotations
 
 import datetime as dt
 import random
+from bisect import bisect_left, bisect_right
 from collections import defaultdict
-from statistics import median
+from statistics import mean, median
 
 from .comun import ajustes, articulos_recientes
 
-SORTEOS = 1000
+SORTEOS = 2000
+CASUALIDAD = 0.01  # con unas 15 narrativas al día, a lo más una falsa alarma por semana
 CUENTAS_POR_DIA = 20  # con menos cuentas no se sabe cuánto se reaccionó en general ese día: no se mide
 
 
@@ -67,6 +72,8 @@ def preparar(fecha: dt.date, historia: list[dict] | None = None) -> dict:
     for a in semana:
         if (v := _publicacion(a, base)) is not None:
             base["semana"][a["fuente"]].append(v)
+    for v in base["semana"].values():
+        v.sort()
     return base
 
 
@@ -77,12 +84,23 @@ def _publicacion(a: dict, base: dict) -> float | None:
     return a["interacciones"] / base["normal"][a["fuente"]] / base["nivel"][a["fecha"]]
 
 
-def _azar(cuantas: dict[str, int], base: dict) -> tuple[float, float]:
-    """Entre qué valores cae el 95 % de los sorteos: las mismas cuentas, con otras publicaciones suyas de la semana."""
+def _puesto(fuente: str, valor: float, base: dict) -> float:
+    """Puesto entre las publicaciones de la semana de su cuenta: 1 la de más eco, 0 la de menos."""
+    v = base["semana"][fuente]
+    return (bisect_left(v, valor) + bisect_right(v, valor)) / 2 / len(v)
+
+
+def _lectura(ecos: dict[str, list[float]], base: dict) -> str:
+    """«mas», «menos» o «sin_diferencia», según si el puesto promedio saldría por casualidad."""
+    puestos = {f: [_puesto(f, x, base) for x in base["semana"][f]] for f in ecos}
+    tema = mean(mean(_puesto(f, x, base) for x in v) for f, v in ecos.items())
     rng = random.Random(20261231)  # siempre el mismo sorteo: con los mismos datos, el mismo resultado
-    salen = sorted(median(median(rng.sample(base["semana"][f], min(k, len(base["semana"][f])))) for f, k in cuantas.items())
-                   for _ in range(SORTEOS))
-    return salen[int(0.025 * SORTEOS)], salen[int(0.975 * SORTEOS) - 1]
+    arriba = abajo = 0
+    for _ in range(SORTEOS):
+        azar = mean(mean(rng.sample(puestos[f], min(len(v), len(puestos[f])))) for f, v in ecos.items())
+        arriba += azar >= tema - 1e-9
+        abajo += azar <= tema + 1e-9
+    return "mas" if arriba < CASUALIDAD * SORTEOS / 2 else "menos" if abajo < CASUALIDAD * SORTEOS / 2 else "sin_diferencia"
 
 
 def de_narrativa(arts: list[dict], base: dict) -> dict:
@@ -104,7 +122,7 @@ def de_narrativa(arts: list[dict], base: dict) -> dict:
     if len(ecos) < ajustes()["eco"]["min_cuentas"]:
         return salida | {"estado": "pocas_cuentas"}
     valor = median(median(v) for v in ecos.values())
-    bajo, alto = _azar({f: len(v) for f, v in ecos.items()}, base)
-    lectura = "mas" if valor > max(1, alto) else "menos" if valor < min(1, bajo) else "habitual"
-    return salida | {"estado": "medido", "valor": round(valor, 1 if valor >= 1 else 2), "lectura": lectura,
-                     "azar": [round(bajo, 2), round(alto, 2)]}
+    lectura = _lectura(ecos, base)
+    if (lectura == "mas" and valor <= 1) or (lectura == "menos" and valor >= 1):
+        lectura = "sin_diferencia"  # los puestos y la cifra no dicen lo mismo: no se afirma nada
+    return salida | {"estado": "medido", "valor": round(valor, 1 if valor >= 1 else 2), "lectura": lectura}

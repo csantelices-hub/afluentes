@@ -31,7 +31,7 @@ def test_lo_normal_es_uno_sea_grande_o_chica(base):
     grandes = [ig(f"C{c}", 3, 102 * c) for c in range(25, 31)]
     a, b = eco.de_narrativa(chicas, base), eco.de_narrativa(grandes, base)
     assert a["valor"] == b["valor"] == 1.0
-    assert a["lectura"] == b["lectura"] == "habitual"
+    assert a["lectura"] == b["lectura"] == "sin_diferencia"
 
 
 def test_el_triple_se_nota_aunque_las_cuentas_sean_chicas(base):
@@ -44,7 +44,7 @@ def test_el_triple_se_nota_aunque_las_cuentas_sean_chicas(base):
 def test_una_cuenta_enorme_no_decide_el_eco_pero_se_nombra(base):
     arts = [ig(f"C{c}", 3, 102 * c) for c in range(1, 7)] + [ig("C30", 3, 900_000)]
     r = eco.de_narrativa(arts, base)
-    assert r["valor"] == 1.0 and r["lectura"] == "habitual"
+    assert r["valor"] == 1.0 and r["lectura"] == "sin_diferencia"
     assert r["mayor"] == {"fuente": "C30", "parte": 1.0}
 
 
@@ -67,7 +67,7 @@ def test_una_semana_en_que_todo_recibe_mas_no_infla_el_eco():
     """El 25-dic-2026 todas las cuentas recibieron cerca de 1,5 veces lo habitual."""
     h = [a | {"interacciones": a["interacciones"] * 3} if a["fecha"] >= "2026-12-25" else a for a in historia()]
     r = eco.de_narrativa([ig(f"C{c}", 3, 306 * c) for c in range(1, 7)], eco.preparar(HOY, h))
-    assert r["valor"] == 1.0 and r["lectura"] == "habitual"
+    assert r["valor"] == 1.0 and r["lectura"] == "sin_diferencia"
 
 
 def test_lo_de_hoy_no_se_mide(base):
@@ -100,35 +100,63 @@ def test_instagram_guarda_sin_dato_si_la_cuenta_oculta_los_me_gusta(tmp_path, mo
     assert [a["interacciones"] for a in guardado] == [None, 17, 7]
 
 
+def test_no_inventa_diferencias_en_temas_al_azar(monkeypatch):
+    import random
+    monkeypatch.setattr(eco, "SORTEOS", 400)
+    rng = random.Random(7)
+    h = [a | {"interacciones": int(a["interacciones"] * rng.lognormvariate(0, 1.2))} for a in historia(cuentas=40, semana=12)]
+    b = eco.preparar(HOY, h)
+    semana = {}
+    for a in h:
+        if "2026-12-25" <= a["fecha"] < "2026-12-31":
+            semana.setdefault(a["fuente"], []).append(a)
+    con = lambda x: [a | {"interacciones": a["interacciones"] * x} for f in rng.sample(sorted(semana), 20) for a in rng.sample(semana[f], 1)]
+    nada = [eco.de_narrativa(con(1), b)["lectura"] for _ in range(60)]
+    triple = [eco.de_narrativa(con(3), b)["lectura"] for _ in range(20)]
+    assert nada.count("sin_diferencia") >= 57
+    assert triple.count("mas") >= 16 and "menos" not in triple
+
+
 # ---------- dónde apareció primero ----------
-def web(nicho, fecha):
-    return {"nicho": nicho, "fecha": fecha, "fuente": nicho}
+def web(nicho, fecha, fuente=None):
+    return {"nicho": nicho, "fecha": fecha, "fuente": fuente or nicho}
 
 
 INICIO = "2026-12-25"
 
 
 def test_ya_circulaba_no_tiene_origen():
-    r = metricas.aparicion([web("derecha", "2026-12-25"), web("hogar", "2026-12-28")], INICIO)
+    r = metricas.aparicion([web("derecha", "2026-12-25"), web("hogar", "2026-12-25"), web("fe", "2026-12-28")], INICIO)
     assert r["estado"] == "ya_circulaba"
 
 
-def test_mismo_dia_en_varios_nichos():
+def test_varios_nichos_a_la_vez():
     r = metricas.aparicion([web("derecha", "2026-12-28"), web("hogar", "2026-12-28"), web("fe", "2026-12-30")], INICIO)
-    assert r == {"estado": "mismo_dia", "fecha": "2026-12-28", "nichos": ["derecha", "hogar"]}
+    assert r == {"estado": "varios", "fecha": "2026-12-28", "nichos": ["derecha", "hogar"]}
 
 
-def test_primero_solo_si_hay_al_menos_un_dia_de_diferencia():
-    r = metricas.aparicion([web("derecha", "2026-12-27"), web("hogar", "2026-12-28")], INICIO)
+def test_primero_pide_dos_fuentes_del_mismo_nicho_antes_que_el_resto():
+    dos = [web("derecha", "2026-12-27", "A"), web("derecha", "2026-12-27", "B"), web("hogar", "2026-12-28")]
+    r = metricas.aparicion(dos, INICIO)
     assert r["estado"] == "primero" and r["nichos"] == ["derecha"]
+
+
+def test_una_publicacion_suelta_no_fija_el_origen():
+    """Desempleo, 31-dic-2026: una publicación del 26 hacía «entrar» por izquierda una cifra que salió el 30."""
+    arts = [web("izquierda", "2026-12-26")] + [web(n, "2026-12-30") for n in ("finanzas", "regiones", "medios")]
+    r = metricas.aparicion(arts, INICIO)
+    assert r["estado"] == "varios" and r["fecha"] == "2026-12-30"
+    # Ni hace que «ya circulara» algo que partió después.
+    r = metricas.aparicion([web("regiones", "2026-12-25")] + arts[1:], INICIO)
+    assert r["estado"] == "varios" and r["fecha"] == "2026-12-30"
 
 
 def test_los_medios_generales_cuentan_como_lugar_donde_aparecio():
     """No es un nicho alcanzado, pero si un medio lo publicó el mismo día no se puede decir que partió en otro nicho."""
     r = metricas.aparicion([web("medios", "2026-12-27"), web("hogar", "2026-12-27"), web("fe", "2026-12-29")], INICIO)
-    assert r["estado"] == "mismo_dia"
+    assert r["estado"] == "varios"
 
 
 def test_un_solo_nicho_y_sin_publicaciones():
-    assert metricas.aparicion([web("fe", "2026-12-29")], INICIO)["estado"] == "un_nicho"
+    assert metricas.aparicion([web("fe", "2026-12-29", "A"), web("fe", "2026-12-30", "B")], INICIO)["estado"] == "un_nicho"
     assert metricas.aparicion([], INICIO)["estado"] == "sin_dato"
