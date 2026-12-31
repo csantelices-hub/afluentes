@@ -132,6 +132,29 @@ def parte_cubierta(hecho: dict, elegidas: list[dict]) -> float:
     return si / len(hecho["articulos"])
 
 
+def misma_noticia(hecho: dict, elegidas: list[dict]) -> dict | None:
+    """La narrativa elegida que ya trata de este hecho aunque le falten publicaciones: al menos el 40 % de las suyas usa dos
+    o más de las palabras del hecho. Sin esto, el desempleo del 31-dic-2026 salió dos veces (ensayo con la IA real)."""
+    claves = set(hecho["terminos"][0].split()) | set(hecho["propias"])
+    mejor, parte = None, 0.0
+    for n in elegidas:
+        arts = n.get("articulos") or []
+        p = sum(1 for a in arts if len(terminos(a["titulo"]) & claves) >= 2) / len(arts) if arts else 0
+        if p > parte:
+            mejor, parte = n, p
+    return mejor if parte >= 0.4 else None
+
+
+def sumar(hecho: dict, n: dict) -> int:
+    """Agrega a la narrativa las publicaciones del hecho que le faltaban. Devuelve cuántas."""
+    ya = {_clave(a) for a in n["articulos"]}
+    nuevas = [a for a in hecho["articulos"] if _clave(a) not in ya]
+    n["articulos"] = n["articulos"] + nuevas
+    if nuevas:
+        narrativas.revectorizar(n)
+    return len(nuevas)
+
+
 def omitidos(arts: list[dict], elegidas: list[dict], fecha: dt.date, cortes: dict, bloque_de, cfg: dict | None = None) -> list[dict]:
     """Hechos muy hablados que no están en `elegidas`. `cortes`: tamaño de la narrativa más chica de cada bloque."""
     cfg = BASE | (cfg if cfg is not None else ajustes().get("vigia") or {})

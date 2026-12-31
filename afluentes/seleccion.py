@@ -145,9 +145,19 @@ def _con_vigia(top, todas_ok, confirmadas, arts, previos, fecha, cfg, cupos, arr
     hechos = vigia.omitidos(todo, todas_ok, fecha, cortes(top), lambda h: bloque(h, arriba), conf)
     if not hechos:
         return top, confirmadas, []
+    # Si ya hay una narrativa de la misma noticia a la que le faltaban publicaciones, se le suman: no va dos veces.
+    informe, pendientes = [], []
+    for h in hechos:
+        n = vigia.misma_noticia(h, todas_ok)
+        if n is None:
+            pendientes.append(h)
+        else:
+            sumadas = vigia.sumar(h, n)
+            informe.append(vigia.resumen(h, f"sumada a «{n.get('nombre') or ''}» ({sumadas} publicaciones más)"))
+    hechos = pendientes
     nuevas = {id(n): (n, h) for h in hechos[: conf["rescate_max"]] for n in [vigia.como_candidata(h)]}
     lista = [n for n, _ in nuevas.values()]
-    uso_v = marcos.clasificar(lista)
+    uso_v = marcos.clasificar(lista) if lista else {}
     uso_v.pop("sobrantes", None)
     uso.setdefault("detalle", []).extend(uso_v.pop("detalle", []))
     for k, v in uso_v.items():
@@ -158,7 +168,6 @@ def _con_vigia(top, todas_ok, confirmadas, arts, previos, fecha, cfg, cupos, arr
     narrativas.semana_anterior([n for n in juntas if n.get("del_vigia")], previos)
     juntas.sort(key=_fuentes, reverse=True)
     final = _cortar(juntas, cupos, arriba)
-    informe = []
     for h in hechos:
         n = next((n for n, x in nuevas.values() if x is h), None)
         if n is None:
@@ -170,8 +179,8 @@ def _con_vigia(top, todas_ok, confirmadas, arts, previos, fecha, cfg, cupos, arr
         else:
             motivo = "sin cupo: hay otras más habladas"
         informe.append(vigia.resumen(h, motivo))
-    log.info("Vigía: %s hechos muy hablados fuera de las narrativas, %s rescatados", len(hechos),
-             sum(1 for i in informe if i["motivo"] == "rescatada"))
+    log.info("Vigía: %s hechos muy hablados incompletos o fuera de las narrativas: %s sumados a una, %s rescatados", len(informe),
+             sum(1 for i in informe if i["motivo"].startswith("sumada")), sum(1 for i in informe if i["motivo"] == "rescatada"))
     return final, len(juntas), informe
 
 
