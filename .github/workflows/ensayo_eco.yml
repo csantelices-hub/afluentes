@@ -1,0 +1,33 @@
+name: Ensayo de eco
+
+# Solo en la rama de prueba: calcula con una copia de los datos del 31-dic-2026. No guarda ni publica nada.
+on:
+  push:
+    branches: ["prueba-eco-y-orden"]
+
+permissions:
+  contents: read
+
+jobs:
+  eco:
+    if: contains(github.event.head_commit.message, '[ensayo]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 3b0114e7e149e977f2e1e26cb140bbb45993b1d0
+          path: data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: mkdir -p /tmp/datos /tmp/sitio && cp -r data/. /tmp/datos/ && cp -r site/. /tmp/sitio/
+      - run: python herramientas/ensayo_eco.py 2026-12-31
+        env:
+          AFLUENTES_DATOS: /tmp/datos
+          AFLUENTES_SITIO: /tmp/sitio
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AFLUENTES_CLAVE: ${{ secrets.AFLUENTES_CLAVE }}
