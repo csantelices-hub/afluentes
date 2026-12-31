@@ -35,9 +35,10 @@
   ninguna narrativa. Lo que encuentra entra como candidata y pasa por la misma revisión de la IA; lo que queda fuera se
   anota con su motivo en `estado/vigia.json` (últimos 14 días). Lo que se habló poco se omite a propósito (Cata). Ajustes en
   `vigia` de `config/ajustes.yaml`; `rescate_max: 0` lo apaga.
-- Medios grandes: Google Noticias corta en ~100 resultados. Si un día de un medio viene lleno, la consulta se parte en dos
-  hasta que cabe; los que ni así caben quedan en `google.en_tope` de `estado/fuentes.json`. La prueba de los lunes anota en
-  `sin_medir` los medios que no puede medir y por qué.
+- Medios grandes: Google Noticias corta en ~100 resultados. Los que llenan la consulta quedan en
+  `estado/medios_grandes.json` y se leen además en cada tanda de la acción «Instagram» (`recolectar_medios --grandes`),
+  desde la última lectura. Los que ni así caben quedan en `google.en_tope` de `estado/fuentes.json`. La prueba de los lunes
+  anota en `sin_medir` los medios que no puede medir y por qué.
 - Criterios de la IA: `config/correcciones_ia.yaml` (criterios y casos que Cata decidió). La IA los lee en cada
   corrida; la revisión de los lunes le muestra a Cata las decisiones dudosas de la semana y anota ahí sus respuestas.
   El tablero muestra todo, ordenado: medio ambiente y energía y minería arriba (`temas_arriba` en ajustes), luego

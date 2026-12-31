@@ -77,62 +77,135 @@ def _feed(url: str, esperas_429: int = 0, rapido: bool = False) -> feedparser.Fe
 TOPE_GOOGLE = 95  # Google Noticias entrega como máximo ~100 resultados por consulta
 
 
-MAX_PARTIDAS = 2     # veces que se parte una consulta llena (cada una la divide en dos)
-EN_TOPE: dict[str, int] = {}  # dominios cuya lectura siguió llena después de partirla: llegan incompletos
+EN_TOPE: dict[str, int] = {}  # dominios que siguieron trayendo notas nuevas hasta el final: pueden venir incompletos
+# Medios que llenan la consulta de Google ({dominio: {"llena": fecha, "leido": hora}}). Se anotan solos en la corrida
+# diaria y se leen además en cada tanda del día (leer_grandes): la consulta de las últimas 6 horas trajo el 96 % de lo
+# publicado en ese lapso; la de 2 días, un tercio (Radio Bío-Bío: 76 de 233 notas; ensayo con Google real, 31-dic-2026).
+GRANDES: dict[str, dict] = {}
+RUTA_GRANDES = DATOS / "estado" / "medios_grandes.json"
+# Palabras que no separan nada: Google busca en toda la página, y estas están en casi todas.
+_COMUNES = set("para tras chile como esta este estos estas desde sobre entre hasta anos dias region gobierno presidente kast "
+               "tiene mas pero sera cuando donde quien todo todos ante bajo cada segun tambien luego mientras noticias".split())
 
 
-def _palabra_que_parte(titulos: list[str]) -> str | None:
-    """La palabra que está más cerca de la mitad de los titulares: separa una consulta llena en dos parecidas."""
-    cuenta: dict[str, int] = {}
-    for t in titulos:
-        for p in set(re.findall(r"[a-záéíóúñ]{4,}", t.lower())):
-            cuenta[p] = cuenta.get(p, 0) + 1
-    if not cuenta:
-        return None
-    mitad = len(titulos) / 2
-    p, k = min(cuenta.items(), key=lambda x: (abs(x[1] - mitad), x[0]))
-    return p if k >= 3 else None
+def _cfg_grandes() -> dict:
+    return {"palabras_max": 16, "nichos_fuera": ["futbol", "farandula"]} | (ajustes().get("medios_grandes") or {})
 
 
-def _google_completa(consulta: str, partidas: int = MAX_PARTIDAS) -> tuple[list[dict], bool]:
-    """Google entrega como máximo ~100 resultados. Si la consulta viene llena, se pide en dos partes que no se pisan (las
-    notas con una palabra y las notas sin ella). Devuelve (publicaciones, si aún quedó alguna parte llena)."""
-    items = _google_consulta(consulta)
-    if len(items) < TOPE_GOOGLE:
-        return items, False
-    palabra = _palabra_que_parte([i["titulo"] for i in items]) if partidas > 0 else None
-    if not palabra:
-        return items, True
-    llena = False
-    for parte in (f'{consulta} "{palabra}"', f'{consulta} -"{palabra}"'):
+def _google_por_palabras(consulta: str, items: list[dict]) -> tuple[list[dict], bool]:
+    """Completa una consulta llena repitiéndola con las palabras más frecuentes de los titulares ya hallados. Para cuando
+    tres seguidas casi no traen nada nuevo. Devuelve (publicaciones, si paró por el máximo y no por agotarse)."""
+    vistos = {i["titulo"] for i in items}
+    items, usadas, flojas = list(items), set(), 0
+    maximo = _cfg_grandes()["palabras_max"]
+    for _ in range(maximo):
+        cuenta: dict[str, int] = {}
+        for t in vistos:
+            for p in set(re.findall(r"[a-záéíóúñ]{4,}", t.lower())):
+                if normalizar(p) not in _COMUNES and p not in usadas:
+                    cuenta[p] = cuenta.get(p, 0) + 1
+        if not cuenta:
+            return items, False
+        palabra = min(cuenta, key=lambda p: (-cuenta[p], p))
+        usadas.add(palabra)
         time.sleep(1)
-        otros, tope = _google_completa(parte, partidas - 1)
-        items, llena = items + otros, llena or tope
-    return items, llena
+        nuevas = [i for i in _google_consulta(f'{consulta} "{palabra}"') if i["titulo"] not in vistos]
+        items += nuevas
+        vistos |= {i["titulo"] for i in nuevas}
+        flojas = flojas + 1 if len(nuevas) < 3 else 0
+        if flojas >= 3:
+            return items, False
+    return items, maximo > 0
+
+
+def _horas_desde(dominio: str) -> float | None:
+    leido = (GRANDES.get(dominio) or {}).get("leido")
+    if not leido:
+        return None
+    return (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(leido)).total_seconds() / 3600
+
+
+def _leer_ventana(dominio: str, horas: float) -> list[dict]:
+    """Lo publicado desde la última lectura, con dos horas de traslape (Google tarda en mostrar algunas notas)."""
+    consulta = f"site:{dominio} when:{max(4, int(horas) + 3)}h"
+    items = _google_consulta(consulta)
+    if len(items) >= TOPE_GOOGLE:
+        items, falta = _google_por_palabras(consulta, items)
+        if falta:
+            EN_TOPE[dominio] = len(items)
+    return items
+
+
+def _anotar_leido(dominio: str) -> None:
+    GRANDES.setdefault(dominio, {})["leido"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
 
 
 def google_noticias(dominio: str, dias: int = 2) -> list[dict]:
-    """Lo publicado por un dominio. Si la consulta llega al tope de Google, se repite día por día, y cada día que siga
-    lleno se parte (31-dic-2026: Radio Bío-Bío llegaba entera los feriados y a un tercio los días cargados, porque un
-    solo día suyo ya llena la consulta). Nunca devuelve menos que la primera consulta."""
-    salida = _google_consulta(f"site:{dominio} when:{dias}d")
+    """Lo publicado por un dominio. Si la consulta llega al tope de Google, el medio queda anotado como grande y se
+    completa: con lo publicado desde la última tanda si fue hace menos de 12 horas, y si no, palabra por palabra.
+    Nunca devuelve menos que la primera consulta."""
+    consulta = f"site:{dominio} when:{dias}d"
+    salida = _google_consulta(consulta)
     if len(salida) < TOPE_GOOGLE:
         return salida
-    llena = False
-    for i in range(dias):
-        dia = hoy() - dt.timedelta(days=i)
-        time.sleep(1)
-        otros, tope = _google_completa(f"site:{dominio} after:{(dia - dt.timedelta(days=1)).isoformat()} "
-                                       f"before:{(dia + dt.timedelta(days=1)).isoformat()}")
-        salida, llena = salida + otros, llena or tope
-    if llena:
-        EN_TOPE[dominio] = len(salida)
+    time.sleep(1)
+    if _nicho_de(dominio) in _cfg_grandes()["nichos_fuera"]:  # el fútbol y la farándula no entran al tablero: como antes
+        for i in range(dias):
+            dia = hoy() - dt.timedelta(days=i)
+            salida = salida + _google_consulta(f"site:{dominio} after:{(dia - dt.timedelta(days=1)).isoformat()} "
+                                               f"before:{(dia + dt.timedelta(days=1)).isoformat()}")
+            time.sleep(1)
+    else:
+        horas = _horas_desde(dominio)
+        if horas is not None and horas <= 12:
+            salida = salida + _leer_ventana(dominio, horas)
+        else:
+            salida, falta = _google_por_palabras(consulta, salida)
+            if falta:
+                EN_TOPE[dominio] = len(salida)
+        GRANDES.setdefault(dominio, {})["llena"] = hoy().isoformat()
+        _anotar_leido(dominio)
     vistos, juntos = set(), []
     for it in salida:
         if it["titulo"] not in vistos:
             vistos.add(it["titulo"])
             juntos.append(it)
     return juntos
+
+
+def _nicho_de(dominio: str) -> str | None:
+    return next((nid for nid, f in fuentes_web() if f.get("dominio") == dominio), None)
+
+
+def leer_grandes() -> int:
+    """Tanda entre corridas diarias (acción «Instagram»): lo que los medios grandes publicaron desde la última lectura.
+    Devuelve cuántas publicaciones eran nuevas."""
+    GRANDES.clear()
+    GRANDES.update(leer_json(RUTA_GRANDES, {}))
+    limite = (hoy() - dt.timedelta(days=14)).isoformat()
+    todo, fallas, leidos = [], 0, 0
+    fuera = _cfg_grandes()["nichos_fuera"]
+    for nid, f in fuentes_web():
+        g = GRANDES.get(f.get("dominio") or "")
+        if not g or g.get("llena", "") < limite or nid in fuera:
+            continue
+        try:
+            horas = _horas_desde(f["dominio"])
+            items = _leer_ventana(f["dominio"], min(24, horas if horas is not None else 24))
+            todo += con_fuente(utiles(items, f, "google"), nid, f, "google")
+            _anotar_leido(f["dominio"])
+            leidos, fallas = leidos + 1, 0
+        except Exception as exc:
+            log.warning("Medios grandes, %s: %s", f["nombre"], exc)
+            fallas += 1
+            if fallas >= 3:  # Google está bloqueando: lo que falte lo trae la próxima tanda, que mira desde la última lectura
+                break
+        time.sleep(1.5)
+    nuevas = guardar(todo)
+    guardar_descartados()
+    escribir_json(RUTA_GRANDES, GRANDES)
+    log.info("Medios grandes: %s leídos, %s publicaciones nuevas%s", leidos, nuevas, f" · incompletos: {sorted(EN_TOPE)}" if EN_TOPE else "")
+    return nuevas
 
 
 def _google_consulta(consulta: str) -> list[dict]:
@@ -468,6 +541,8 @@ def recolectar(dias: int = 2) -> dict:
              time.time() - t0, len(con_rss) - len(probar))
 
     EN_TOPE.clear()
+    GRANDES.clear()
+    GRANDES.update(leer_json(RUTA_GRANDES, {}))
     # 2. Google Noticias en lotes, de a uno (un solo servidor: en paralelo nos bloquea).
     #    Si responde 429, _feed espera y reintenta; además se alarga la pausa entre consultas.
     t1 = time.time()
@@ -518,6 +593,7 @@ def recolectar(dias: int = 2) -> dict:
     for nombre in sin_google:  # como si Google no hubiera traído nada (lo de siempre para ellas): su sitio, paso 3
         resultados.setdefault(nombre, ([], "google", None))
     escribir_json(INTENTOS, intentos)
+    escribir_json(RUTA_GRANDES, GRANDES)
     fallidas = sum(1 for v in resultados.values() if v[1] == "google" and v[2])
     total_google = sum(1 for v in resultados.values() if v[1] == "google")
 
@@ -708,4 +784,5 @@ def silenciosas(dias: int = 7) -> list[dict]:
 
 
 if __name__ == "__main__":
-    recolectar()
+    import sys
+    leer_grandes() if "--grandes" in sys.argv else recolectar()

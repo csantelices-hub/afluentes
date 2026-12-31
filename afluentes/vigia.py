@@ -21,7 +21,7 @@ from collections import Counter, defaultdict
 from . import narrativas
 from .comun import ajustes, normalizar
 
-BASE = {"dias": 3, "ventanas_base": 3, "alza": 3.0, "coherencia": 0.7, "cubierto": 0.25, "min_medios": 15,
+BASE = {"tramos": [[3, 3], [7, 1]], "alza": 3.0, "coherencia": 0.7, "cubierto": 0.25, "min_medios": 15,
         "rescate_max": 4, "temas_fuera": ["deporte_espectaculos", "estilo_vida", "religion", "animales", "otros"]}
 # Palabras que suben con cualquier noticia y no distinguen un hecho.
 VACIAS = narrativas.PARADAS | set(
@@ -65,13 +65,24 @@ def _medios(arts: list[dict]) -> dict[str, set]:
 
 
 def en_alza(arts: list[dict], fecha: dt.date, corte: int, cfg: dict) -> list[dict]:
-    """Hechos que muchos medios nombran ahora y casi no nombraban antes."""
-    d = cfg["dias"]
-    def tramo(k):  # k = 0: los últimos `dias`; 1, 2…: los tramos anteriores del mismo largo
+    """Hechos que muchos medios nombran ahora y casi no nombraban antes. Se mira en tramos de distinto largo: los últimos
+    3 días contra los 9 anteriores (lo que estalla) y los últimos 7 contra los 7 anteriores (lo que se habla toda la semana
+    sin un día fuerte: así faltó la exención de contribuciones, con 30 medios, en el ensayo del 31-dic-2026)."""
+    salida: list[dict] = []
+    for dias, bases in cfg["tramos"]:
+        for h in _en_alza(arts, fecha, corte, cfg, dias, bases):
+            ids = {id(a) for a in h["articulos"]}
+            if not any(len(ids & {id(a) for a in x["articulos"]}) >= 0.3 * min(len(ids), len(x["articulos"])) for x in salida):
+                salida.append(h)
+    return salida
+
+
+def _en_alza(arts: list[dict], fecha: dt.date, corte: int, cfg: dict, d: int, bases: int) -> list[dict]:
+    def tramo(k):  # k = 0: los últimos `d` días; 1, 2…: los tramos anteriores del mismo largo
         hasta, desde = fecha - dt.timedelta(days=d * k), fecha - dt.timedelta(days=d * (k + 1) - 1)
         return [a for a in arts if desde.isoformat() <= a["fecha"] <= hasta.isoformat()]
     ahora = tramo(0)
-    antes = [_medios(t) for t in (tramo(k) for k in range(1, cfg["ventanas_base"] + 1)) if len(t) >= len(ahora) / 4]
+    antes = [_medios(t) for t in (tramo(k) for k in range(1, bases + 1)) if len(t) >= len(ahora) / 4]
     if not ahora or not antes:
         return []
     donde = defaultdict(set)
