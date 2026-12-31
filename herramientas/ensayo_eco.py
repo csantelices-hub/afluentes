@@ -27,10 +27,13 @@ def con_detalle(narrativas, *a, **k):
         vieja = min(r["_arts"], key=lambda x: x["fecha"])["nicho"]  # lo que mostraba el tablero
         solo = metricas.aparicion([x for x in r["_arts"] if x["nicho"] in r["nichos"]], inicio)
         ig = [x for x in r["_arts"] if x.get("canal") == "instagram"]
-        extra[r["id"]] = {"entrada": vieja, "solo_alcanzados": solo, "dias": sorted({x["fecha"] for x in r["_arts"]}),
+        extra[r["id"]] = {"entrada": vieja, "solo_alcanzados": solo, "arts": [[x["fuente"], x["nicho"], x["fecha"], x.get("canal")] for x in r["_arts"]],
                           "ig": [[x["fuente"], x["fecha"], x["interacciones"], base["normal"].get(x["fuente"])] for x in ig]}
     print("segundos del cálculo:", round(time.time() - t, 1), "cuentas con referencia:", len(base["normal"]),
           "nivel por día:", {d: round(v, 2) for d, v in sorted(base["nivel"].items())})
+    # Con esto el cálculo se puede repetir sin la clave ni la IA: solo números por cuenta.
+    print("BASE " + json.dumps({"normal": base["normal"], "nivel": base["nivel"],
+                                "semana": {f: [round(x, 3) for x in v] for f, v in base["semana"].items()}}, ensure_ascii=False))
     return salida
 
 
