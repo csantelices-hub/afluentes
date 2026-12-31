@@ -77,22 +77,62 @@ def _feed(url: str, esperas_429: int = 0, rapido: bool = False) -> feedparser.Fe
 TOPE_GOOGLE = 95  # Google Noticias entrega como máximo ~100 resultados por consulta
 
 
+MAX_PARTIDAS = 2     # veces que se parte una consulta llena (cada una la divide en dos)
+EN_TOPE: dict[str, int] = {}  # dominios cuya lectura siguió llena después de partirla: llegan incompletos
+
+
+def _palabra_que_parte(titulos: list[str]) -> str | None:
+    """La palabra que está más cerca de la mitad de los titulares: separa una consulta llena en dos parecidas."""
+    cuenta: dict[str, int] = {}
+    for t in titulos:
+        for p in set(re.findall(r"[a-záéíóúñ]{4,}", t.lower())):
+            cuenta[p] = cuenta.get(p, 0) + 1
+    if not cuenta:
+        return None
+    mitad = len(titulos) / 2
+    p, k = min(cuenta.items(), key=lambda x: (abs(x[1] - mitad), x[0]))
+    return p if k >= 3 else None
+
+
+def _google_completa(consulta: str, partidas: int = MAX_PARTIDAS) -> tuple[list[dict], bool]:
+    """Google entrega como máximo ~100 resultados. Si la consulta viene llena, se pide en dos partes que no se pisan (las
+    notas con una palabra y las notas sin ella). Devuelve (publicaciones, si aún quedó alguna parte llena)."""
+    items = _google_consulta(consulta)
+    if len(items) < TOPE_GOOGLE:
+        return items, False
+    palabra = _palabra_que_parte([i["titulo"] for i in items]) if partidas > 0 else None
+    if not palabra:
+        return items, True
+    llena = False
+    for parte in (f'{consulta} "{palabra}"', f'{consulta} -"{palabra}"'):
+        time.sleep(1)
+        otros, tope = _google_completa(parte, partidas - 1)
+        items, llena = items + otros, llena or tope
+    return items, llena
+
+
 def google_noticias(dominio: str, dias: int = 2) -> list[dict]:
-    """Lo publicado por un dominio. Si la consulta llega al tope de Google, se repite día por día."""
+    """Lo publicado por un dominio. Si la consulta llega al tope de Google, se repite día por día, y cada día que siga
+    lleno se parte (31-dic-2026: Radio Bío-Bío llegaba entera los feriados y a un tercio los días cargados, porque un
+    solo día suyo ya llena la consulta). Nunca devuelve menos que la primera consulta."""
     salida = _google_consulta(f"site:{dominio} when:{dias}d")
-    if len(salida) >= TOPE_GOOGLE and dias > 1:
-        vistos, juntos = set(), []
-        for i in range(dias):
-            dia = hoy() - dt.timedelta(days=i)
-            for it in _google_consulta(f"site:{dominio} after:{(dia - dt.timedelta(days=1)).isoformat()} "
-                                       f"before:{(dia + dt.timedelta(days=1)).isoformat()}"):
-                if it["titulo"] not in vistos:
-                    vistos.add(it["titulo"])
-                    juntos.append(it)
-            time.sleep(1)
-        if len(juntos) > len(salida):
-            salida = juntos
-    return salida
+    if len(salida) < TOPE_GOOGLE:
+        return salida
+    llena = False
+    for i in range(dias):
+        dia = hoy() - dt.timedelta(days=i)
+        time.sleep(1)
+        otros, tope = _google_completa(f"site:{dominio} after:{(dia - dt.timedelta(days=1)).isoformat()} "
+                                       f"before:{(dia + dt.timedelta(days=1)).isoformat()}")
+        salida, llena = salida + otros, llena or tope
+    if llena:
+        EN_TOPE[dominio] = len(salida)
+    vistos, juntos = set(), []
+    for it in salida:
+        if it["titulo"] not in vistos:
+            vistos.add(it["titulo"])
+            juntos.append(it)
+    return juntos
 
 
 def _google_consulta(consulta: str) -> list[dict]:
@@ -427,6 +467,7 @@ def recolectar(dias: int = 2) -> dict:
     log.info("RSS: %s feeds en %.0f s (%s que no responden hace días, por Google Noticias)", len(probar),
              time.time() - t0, len(con_rss) - len(probar))
 
+    EN_TOPE.clear()
     # 2. Google Noticias en lotes, de a uno (un solo servidor: en paralelo nos bloquea).
     #    Si responde 429, _feed espera y reintenta; además se alarga la pausa entre consultas.
     t1 = time.time()
@@ -568,7 +609,8 @@ def recolectar(dias: int = 2) -> dict:
     bruscas = sorted({n for n, x in salud.items() for c, v in x.get("canales", {}).items()
                       if v.get("caida") and v.get("revisado") == hoy().isoformat()})
     estado = {"fecha": hoy().isoformat(), "titulares": nuevos, "fuentes_sin_datos": caidas, "caidas_bruscas": bruscas,
-              "google": {"consultadas": total_google, "fallidas": fallidas, "caido": google_caido},
+              "google": {"consultadas": total_google, "fallidas": fallidas, "caido": google_caido,
+                         "en_tope": sorted(EN_TOPE)},
               "descartes_ruido": dict(DESCARTES), "ejemplos_descarte": {k: v for k, v in EJEMPLOS_DESCARTE.items()}}
     log.info("Descartados por el filtro de ruido: %s", ", ".join(f"{k} {v}" for k, v in sorted(DESCARTES.items())) or "ninguno")
     guardar_descartados()
@@ -592,6 +634,12 @@ def cobertura(n: int = 15) -> dict:
     por_nombre = {f["nombre"]: f for _, f in fuentes_web()}
     memoria = leer_json(DATOS / "estado" / "sitios_propios.json", {})
     medios = []
+    # Los que no se pueden medir también se anotan: antes se saltaban en silencio, y Radio Bío-Bío, el medio de noticias
+    # con más publicaciones, nunca aparecía en la prueba (su feed guardado estaba detenido). 31-dic-2026.
+    sin_medir: list[dict] = []
+    def anotar(nombre, motivo):
+        if len(sin_medir) < n:
+            sin_medir.append({"fuente": nombre, "motivo": motivo, "publicaciones": conteo[nombre]})
     for nombre in sorted(conteo, key=lambda x: -conteo[x]):
         f = por_nombre.get(nombre)
         if not f or len(medios) >= n:
@@ -603,19 +651,24 @@ def cobertura(n: int = 15) -> dict:
                 if feed:  # antes no se guardaba y la lectura diaria nunca usaba este feed
                     memoria[f["dominio"]] = (memoria.get(f["dominio"]) or {}) | {"feed": feed, "buscado": hoy().isoformat()}
             if not feed:
+                anotar(nombre, "no tiene feed conocido")
                 continue
             leidos = wordpress(feed, limite) if "/wp-json/" in feed else sitio_propio._leer_feed(feed, limite)
             en_feed = [x for x in leidos if not es_ruido(x | {"canal": "rss", "fuente": nombre})]
         except Exception as exc:
             log.info("Cobertura de %s: %s", nombre, exc)
+            anotar(nombre, "su feed no responde")
             continue
         if len(en_feed) < 5:
+            anotar(nombre, "su feed está detenido" if not en_feed else "su feed trae muy pocas notas")
             continue
         hallados = sum(1 for x in en_feed if normalizar(x["titulo"])[:60] in guardados.get(nombre, set()))
         medios.append({"fuente": nombre, "en_feed": len(en_feed), "guardados": hallados,
                        "pct": round(100 * hallados / len(en_feed))})
-    salida = {"fecha": hoy().isoformat(), "medios": medios}
+    salida = {"fecha": hoy().isoformat(), "medios": medios, "sin_medir": sin_medir}
     escribir_json(DATOS / "estado" / "cobertura.json", salida)
+    if sin_medir:
+        log.warning("Cobertura sin medir: %s", ", ".join(f"{m['fuente']} ({m['motivo']})" for m in sin_medir))
     escribir_json(DATOS / "estado" / "sitios_propios.json", memoria)
     log.info("Cobertura: %s", ", ".join(f"{m['fuente']} {m['pct']} %" for m in medios))
     return salida

@@ -44,7 +44,7 @@ def main() -> None:
         return texto
     marcos.preguntar_claude = con_registro
     # La misma selección que la corrida diaria (afluentes/seleccion.py): bloques, relleno y complemento incluidos.
-    eleccion = seleccion.elegir(todas, previos, cfg)
+    eleccion = seleccion.elegir(todas, previos, cfg, arts, fecha)
     top = eleccion["top"]
     casos = marcos.asignar_casos(top, cliente)
     detalle = eleccion["uso"].pop("detalle", [])
