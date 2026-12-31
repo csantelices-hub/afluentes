@@ -118,46 +118,88 @@ def test_no_desplaza_a_noticias_mas_habladas(monkeypatch):
 
 # --- Medios grandes: Google corta en ~100 resultados por consulta ---
 
+AHORA = dt.datetime(2026, 12, 25, 18, tzinfo=dt.timezone.utc)
+PAL = ("incendio juicio alcalde ruta hospital fútbol dólar lluvia escuela robo puerto senado festival huelga vacuna "
+       "minería vivienda cobre elección turismo").split()
+
+
 def _google_falso(por_dia, tope=100):
     r = random.Random(3)
-    pal = "incendio juicio alcalde ruta hospital fútbol dólar lluvia escuela robo puerto senado festival huelga vacuna".split()
-    notas = [(HOY - dt.timedelta(days=d), f"{' '.join(r.sample(pal, 5))} nota {d}-{i}") for d in range(4) for i in range(por_dia)]
+    notas = [(k * 24 / por_dia, f"{' '.join(r.sample(PAL, 3))} nota {k}") for k in range(4 * por_dia)]  # (horas atrás, titular)
+    orden = notas[:]
+    r.shuffle(orden)  # Google no ordena por fecha
 
     def consulta(q):
-        s = notas
-        if (m := re.search(r"when:(\d+)d", q)):
-            s = [n for n in s if (HOY - n[0]).days < int(m[1])]
-        if (m := re.search(r"after:(\S+) before:(\S+)", q)):
-            s = [n for n in s if m[1] < n[0].isoformat() < m[2]]
-        for signo, p in re.findall(r'(-?)"([^"]+)"', q):
-            s = [n for n in s if (p in n[1]) != bool(signo)]
-        consulta.n += 1
-        return [{"titulo": t, "enlace": t, "fecha": f.isoformat()} for f, t in s[:tope]]
-    consulta.n = 0
+        s = orden
+        if (m := re.search(r"when:(\d+)([dh])", q)):
+            s = [n for n in s if n[0] < int(m[1]) * (24 if m[2] == "d" else 1)]
+        for p in re.findall(r'"([^"]+)"', q):
+            s = [n for n in s if p in n[1]]
+        consulta.pedidas.append(q)
+        return [{"titulo": t, "enlace": t, "fecha": (AHORA - dt.timedelta(hours=h)).date().isoformat()} for h, t in s[:tope]]
+    consulta.pedidas = []
+    consulta.notas = notas
     return consulta
 
 
-def _leer(monkeypatch, por_dia):
+def _preparar(monkeypatch, por_dia, nicho="medios"):
     g = _google_falso(por_dia)
     monkeypatch.setattr(rm, "_google_consulta", g)
     monkeypatch.setattr(rm, "hoy", lambda: HOY)
     monkeypatch.setattr(rm.time, "sleep", lambda s: None)
+    monkeypatch.setattr(rm, "fuentes_web", lambda: [(nicho, {"nombre": "Medio", "dominio": "medio.cl"})])
     rm.EN_TOPE.clear()
-    return {i["titulo"] for i in rm.google_noticias("medio.cl")}, g.n
+    rm.GRANDES.clear()
+    return g
+
+
+def _hace(horas):
+    return (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=horas)).isoformat()
 
 
 def test_medio_chico_se_lee_con_una_sola_consulta(monkeypatch):
-    t, n = _leer(monkeypatch, 30)
-    assert len(t) == 60 and n == 1
+    g = _preparar(monkeypatch, 30)
+    assert len(rm.google_noticias("medio.cl")) == 60 and len(g.pedidas) == 1 and not rm.GRANDES
 
 
-def test_medio_grande_llega_completo(monkeypatch):
-    t, n = _leer(monkeypatch, 210)
-    assert len(t) == 420 and n <= 15 and not rm.EN_TOPE
+def test_medio_grande_sin_tandas_se_completa_por_palabras(monkeypatch):
+    g = _preparar(monkeypatch, 116)
+    hay = {i["titulo"] for i in rm.google_noticias("medio.cl")}
+    assert len(hay) >= 0.9 * 232 and len(g.pedidas) <= 17
+    assert rm.GRANDES["medio.cl"]["llena"] == HOY.isoformat() and rm.GRANDES["medio.cl"]["leido"]
 
 
-def test_si_ni_partiendo_alcanza_queda_anotado(monkeypatch):
-    _leer(monkeypatch, 900)
+def test_con_tandas_al_dia_basta_una_consulta_mas(monkeypatch):
+    g = _preparar(monkeypatch, 116)
+    rm.GRANDES["medio.cl"] = {"llena": HOY.isoformat(), "leido": _hace(4)}
+    hay = {i["titulo"] for i in rm.google_noticias("medio.cl")}
+    assert len(g.pedidas) == 2 and "when:7h" in g.pedidas[1]
+    assert {t for h, t in g.notas if h < 4} <= hay
+
+
+def test_el_futbol_se_lee_como_antes(monkeypatch):
+    g = _preparar(monkeypatch, 116, nicho="futbol")
+    rm.google_noticias("medio.cl")
+    assert len(g.pedidas) == 3 and not rm.GRANDES
+
+
+def test_las_tandas_leen_solo_los_grandes_desde_la_ultima_vez(tmp_path, monkeypatch):
+    g = _preparar(monkeypatch, 116)
+    guardado, estado = [], {"medio.cl": {"llena": HOY.isoformat(), "leido": _hace(3)}, "viejo.cl": {"llena": "2026-11-01"}}
+    monkeypatch.setattr(rm, "fuentes_web", lambda: [("medios", {"nombre": n, "dominio": d}) for n, d in
+                                                    (("Medio", "medio.cl"), ("Viejo", "viejo.cl"), ("Chico", "chico.cl"))])
+    monkeypatch.setattr(rm, "leer_json", lambda r, d=None: estado)
+    monkeypatch.setattr(rm, "escribir_json", lambda r, d: None)
+    monkeypatch.setattr(rm, "guardar_descartados", lambda: None)
+    monkeypatch.setattr(rm, "es_ruido", lambda a: False)
+    monkeypatch.setattr(rm, "guardar", lambda x: guardado.extend(x) or len(x))
+    assert rm.leer_grandes() == len(guardado) > 0
+    assert [q for q in g.pedidas] == ["site:medio.cl when:6h"] and {a["fuente"] for a in guardado} == {"Medio"}
+
+
+def test_un_medio_enorme_queda_anotado_como_incompleto(monkeypatch):
+    _preparar(monkeypatch, 3000)
+    rm.google_noticias("medio.cl")
     assert "medio.cl" in rm.EN_TOPE
 
 

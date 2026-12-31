@@ -49,6 +49,12 @@ jobs:
           AFLUENTES_CLAVE: ${{ secrets.AFLUENTES_CLAVE }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python -m afluentes.instagram
+      # Los medios que publican más de lo que Google entrega por consulta se leen también aquí, varias veces al día. Si
+      # falla, igual se guarda lo de Instagram.
+      - name: Leer medios grandes
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: python -m afluentes.recolectar_medios --grandes
       - name: Guardar datos
         env:
           GH_TOKEN: ${{ github.token }}

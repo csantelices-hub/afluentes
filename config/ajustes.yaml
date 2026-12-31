@@ -197,9 +197,15 @@ peso_fuente: raiz
 # sube a 1 / fuentes del nicho).
 tope_fuente: 0.15
 
+# Medios grandes: los que llenan la consulta de Google (~100 resultados) se anotan solos en estado/medios_grandes.json y se
+# leen además en cada tanda del día. palabras_max: cuántas consultas extra se hacen a un medio cuando ni así cabe.
+# nichos_fuera: no se completan (no entran al tablero y suman mucho costo).
+medios_grandes: {palabras_max: 16, nichos_fuera: [futbol, farandula]}
+
 # Vigía (afluentes/vigia.py): busca lo muy hablado que no quedó en ninguna narrativa, sin agrupar titulares.
-# Mira los últimos `dias` contra las `ventanas_base` anteriores; un hecho cuenta si lo nombran al menos `min_medios` medios
+# Mira cada tramo [días, cuántos tramos anteriores]: 3 días contra los 9 previos y 7 contra los 7 previos; un hecho cuenta si lo nombran al menos `min_medios` medios
 # (o tantos como la narrativa más chica de su bloque) y `alza` veces más que antes. Lo que se habló poco se omite a propósito.
-# Medido con los tableros del 14 al 31-dic-2026: 42 avisos en 17 días, 39 de hechos reales; encontró el fallo del Desierto
-# Florido (16-dic) y el alza de las bencinas (23 al 25-dic). rescate_max: cuántos se revisan con IA por corrida (0 = apagado).
-vigia: {dias: 3, ventanas_base: 3, alza: 3.0, coherencia: 0.7, cubierto: 0.25, min_medios: 15, rescate_max: 4}
+# Medido con los tableros del 14 al 31-dic-2026: 3 días solos dan 42 avisos en 17 días, 39 de hechos reales (entre ellos el
+# fallo del Desierto Florido y el alza de las bencinas); con los 7 días se suman los que se hablan toda la semana, y con las
+# reglas del 28-dic quedan 11 avisos en 4 días. rescate_max: cuántos se revisan con IA por corrida (0 = apagado).
+vigia: {tramos: [[3, 3], [7, 1]], alza: 3.0, coherencia: 0.7, cubierto: 0.25, min_medios: 15, rescate_max: 4}
