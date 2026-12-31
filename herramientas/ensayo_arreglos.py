@@ -109,6 +109,86 @@ def ensayo_google() -> None:
     print("Sin medir:", [(m["fuente"], m["motivo"]) for m in s["sin_medir"]])
 
 
+def _crudo(q):
+    """Títulos con su hora de publicación, sin pasar por los filtros."""
+    import urllib.parse
+    cfg = ajustes()
+    f = rm._feed(rm.URL_GN.format(q=urllib.parse.quote(q), hl=cfg["idioma"], gl=cfg["pais"], lang=cfg["idioma"].split("-")[0]), esperas_429=2)
+    time.sleep(1)
+    return {re.sub(r"\s+-\s+[^-]+$", "", e.get("title", "")): e.get("published_parsed") for e in f.entries}
+
+
+def _secciones(dominio, cuantas=14):
+    """Secciones del sitio según los enlaces de su portada: los comienzos de dirección más repetidos."""
+    import urllib.parse
+    t = sitio_propio._get(f"https://www.{dominio}/").text
+    c = Counter()
+    for h in set(re.findall(r'href="([^"#?]+)', t)):
+        u = urllib.parse.urlparse(urllib.parse.urljoin(f"https://www.{dominio}/", h))
+        if not u.netloc.endswith(dominio):
+            continue
+        partes = [x for x in u.path.split("/") if x][:-1]
+        partes = partes[:next((i for i, x in enumerate(partes) if re.fullmatch(r"\d{4}", x)), len(partes))]
+        for k in range(1, min(3, len(partes)) + 1):
+            c["/".join(partes[:k])] += 1
+    return [s for s, k in c.most_common(60) if k >= 2 and not re.search(r"assets|static|css|js|img|wp-|tag|autor|author|lista", s)][:cuantas]
+
+
+COMUNES = set("para tras chile como esta este desde sobre entre hasta anos dias region gobierno presidente kast tiene mas pero "
+              "sera cuando donde quien todo todos ante bajo cada segun tambien luego mientras".split())
+
+
+def ensayo_estrategias() -> None:
+    ahora = time.time()
+    dominios = {"Radio Bío-Bío": "biobiochile.cl", "T13": "t13.cl", "ADN Radio": "adnradio.cl", "24 Horas": "24horas.cl"}
+    for nombre, dom in dominios.items():
+        base = f"site:{dom} when:2d"
+        dias = [f"site:{dom} after:{(hoy() - dt.timedelta(days=i + 1)).isoformat()} before:{(hoy() - dt.timedelta(days=i - 1)).isoformat()}" for i in (0, 1)]
+        res, n = {}, {}
+        def correr(clave, consultas):
+            r, k = {}, []
+            for q in consultas:
+                try:
+                    x = _crudo(q)
+                except Exception as exc:
+                    k.append(type(exc).__name__)
+                    continue
+                r.update(x)
+                k.append(len(x))
+            res[clave], n[clave] = r, k
+        correr("en uso (2 días y cada día)", [base, *dias])
+        correr("por horas (1, 3, 6, 12, 24)", [f"site:{dom} when:{h}h" for h in (1, 3, 6, 12, 24)])
+        cuenta = Counter(p for t in res["en uso (2 días y cada día)"] for p in _palabras(t) if p not in COMUNES)
+        pal = [p for p, _ in cuenta.most_common(16)]
+        correr("por palabras propias (16)", [f'{base} "{p}"' for p in pal])
+        try:
+            sec = _secciones(dom)
+        except Exception as exc:
+            sec, _ = [], print("  sin secciones:", type(exc).__name__)
+        correr("por secciones del sitio", [f"site:{dom}/{x} when:2d" for x in sec])
+        union = {}
+        for r in res.values():
+            union.update(r)
+        print(f"\n===== {nombre}: {len(union)} notas distintas entre todas las formas")
+        print("  secciones:", list(zip(sec, n.get("por secciones del sitio", []))))
+        for k, r in res.items():
+            print(f"  {k:32} {len(r):4} notas ({100 * len(r) / max(1, len(union)):3.0f} %) · {len(n[k])} consultas · {n[k]}")
+        for h in (1, 3, 6, 12, 24):
+            rec = {t for t, f in union.items() if f and ahora - __import__("calendar").timegm(f) <= h * 3600}
+            print(f"  publicadas en las últimas {h:2} h: {len(rec):3} en total")
+        q6 = _crudo(f"site:{dom} when:6h")
+        rec = {t for t, f in union.items() if f and ahora - __import__("calendar").timegm(f) <= 6 * 3600}
+        print(f"  la consulta de 6 h trae {len(q6)} y cubre {len(rec & set(q6))} de las {len(rec)} de las últimas 6 h")
+        if nombre == "Radio Bío-Bío":
+            notas = _portada_bio_bio()
+            combos = {**res, "en uso + secciones": {**res["en uso (2 días y cada día)"], **res["por secciones del sitio"]},
+                      "en uso + secciones + palabras": {**res["en uso (2 días y cada día)"], **res["por secciones del sitio"], **res["por palabras propias (16)"]}, "todo": union}
+            for k, r in combos.items():
+                tit = [_palabras(t) for t in r]
+                si = sum(any(len(_palabras(s.replace("-", " ")) & t) >= 0.7 * max(1, len(_palabras(s.replace("-", " ")))) for t in tit) for s in notas)
+                print(f"  de las {len(notas)} notas del sitio, {k:32} {si} ({100 * si / max(1, len(notas)):.0f} %)")
+
+
 def ensayo_ia(fechas: list[str]) -> None:
     cfg = ajustes()
     if not marcos._cliente():
@@ -142,4 +222,4 @@ def ensayo_ia(fechas: list[str]) -> None:
 
 
 if __name__ == "__main__":
-    ensayo_google() if sys.argv[1] == "google" else ensayo_ia(sys.argv[2:])
+    {"google": ensayo_google, "estrategias": ensayo_estrategias, "ia": lambda: ensayo_ia(sys.argv[2:])}[sys.argv[1]]()
