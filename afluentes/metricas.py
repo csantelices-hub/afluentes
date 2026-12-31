@@ -107,10 +107,11 @@ def aparicion(arts: list[dict], inicio: str) -> dict:
     """Qué se puede decir de dónde apareció primero, sin inventar un origen. `inicio`: primer día de la ventana.
 
     Antes el tablero mostraba siempre un «nicho de entrada»: el de la primera publicación encontrada. Pero esa primera
-    suele ser de otro hecho parecido (el 31-dic-2026, el desempleo de noviembre «entraba» por una publicación del 26,
-    cuatro días antes de que saliera la cifra). Por eso una publicación suelta no basta: se cuenta desde el día en que
+    suele ser de otro hecho parecido (el 31-dic-2026, la cifra de desempleo «entraba» por una columna del 26, cuatro
+    días antes de que se publicara). Por eso una publicación suelta no basta: se cuenta desde el día en que
     ya la habían publicado 2 fuentes distintas. Cuentan todos los nichos, también «medios generales»: si un medio lo
-    publicó antes, no apareció primero en otra parte. Las fechas no tienen hora."""
+    publicó antes, no apareció primero en otra parte. Las fechas no tienen hora. «primero» es solo una pista para abrir
+    las publicaciones: el tablero no afirma un origen."""
     fuentes, nichos_vistos = set(), set()
     for dia in sorted({a["fecha"] for a in arts}):
         fuentes |= {a["fuente"] for a in arts if a["fecha"] == dia}

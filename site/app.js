@@ -175,17 +175,17 @@
   }
 
   const LECTURA = { mas: "más de lo habitual", sin_diferencia: "sin diferencia clara", menos: "menos de lo habitual" };
-  const pct = (x) => `${Math.round(100 * x)} %`;
+  const pct = (x) => `${Math.round(100 * x)}\u00a0%`;
 
   // De dónde se puede decir que apareció: nunca un origen que los datos no muestran (metricas.aparicion).
   function textoAparicion(n) {
     const a = n.aparicion;
     if (!a || !a.fecha) return "";
-    const donde = a.nichos.map(nNicho).join(", "), dia = fechaLarga(a.fecha);
-    if (a.estado === "ya_circulaba") return `Ya circulaba al empezar la semana (${dia}): no se puede saber dónde apareció primero.`;
-    if (a.estado === "varios") return `El ${dia}, cuando recién empezaba, ya estaba en varios nichos (${donde}): no se puede saber dónde apareció primero.`;
-    if (a.estado === "un_nicho") return `Apareció solo en ${donde}, desde el ${dia}.`;
-    return `En nuestra muestra apareció primero en ${donde} (${dia}). No prueba que haya nacido ahí.`;
+    const donde = a.nichos.length > 3 ? `${a.nichos.length} distintos` : a.nichos.map(nNicho).join(", "), dia = fechaLarga(a.fecha);
+    if (a.estado === "ya_circulaba") return `Ya había publicaciones el primer día de la semana que miramos (${dia}): no se puede saber dónde apareció primero.`;
+    if (a.estado === "varios") return `Las primeras publicaciones que tenemos, hasta el ${dia}, son de varios nichos (${donde}): no se puede saber dónde apareció primero.`;
+    // Ni siquiera aquí se afirma un origen: el 31-dic-2026 el único caso eran dos notas de otros hechos parecidos.
+    return `Las primeras publicaciones que tenemos, hasta el ${dia}, son de ${donde}. Para decir que apareció primero ahí hay que abrirlas y ver si hablan del mismo hecho.`;
   }
 
   // Eco: reacciones frente a lo que cada cuenta recibe normalmente (eco.de_narrativa).
