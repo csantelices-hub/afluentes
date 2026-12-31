@@ -94,6 +94,18 @@ def test_el_informe_nunca_guarda_texto_de_instagram():
     assert vigia.resumen(h | {"articulos": ig}, "x")["hecho"] == ""
 
 
+def test_si_la_noticia_ya_esta_se_suma_y_no_sale_dos_veces(monkeypatch):
+    # El desempleo del 31-dic-2026: la narrativa existía con otras publicaciones y el vigía la rescató aparte.
+    propias = [_art(f"z{i}", f"Precio de la gasolina ENAP: hogares reclaman ({i})") for i in range(6)]
+    n = {"id": "x", "nombre": "Reclamos de hogares", "tema": "economia", "articulos": list(propias)}
+    monkeypatch.setattr(marcos, "clasificar", lambda ns: 1 / 0)  # no debe pedirle nada a la IA
+    monkeypatch.setattr(narrativas, "semana_anterior", lambda *a, **k: None)
+    top, _, informe = seleccion._con_vigia([n], [n], 1, _relleno() + _bencinas(), [], HOY, {}, {"arriba": 12, "otros": 8},
+                                           {"medio_ambiente"}, {}, [])
+    assert len(top) == 1 and len({a["fuente"] for a in top[0]["articulos"]}) == 26
+    assert informe[0]["motivo"].startswith("sumada a «Reclamos de hogares»")
+
+
 def test_si_la_ia_lo_descarta_queda_anotado(monkeypatch):
     top, _, informe = _elegir(monkeypatch, descarta=True)
     assert not any(n.get("del_vigia") for n in top) and "mezcla" in informe[0]["motivo"]
