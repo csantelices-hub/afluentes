@@ -1585,7 +1585,7 @@
   "nombre": "Ataque militar de Estados Unidos a Cuba",
   "busqueda": "ataque Cuba",
   "marco": "conflicto",
-  "resumen": "Estados Unidos lanzó un ataque militar contra Cuba, con bombardeos en la bahía de La Habana, y Trump lo confirmó mientras Díaz-Canel reportó un herido. Gobiernos, figuras políticas y organizaciones de todo el mundo reaccionaron con condenas, respaldos o llamados a movilización.",
+  "resumen": "Estados Unidos lanzó un ataque militar contra Cuba, con bombardeos en la bahía de La Habana y un herido reportado, y varios países y actores reaccionaron con condenas.",
   "por": "ia"
  },
  "ener-736d567b3a1b": {
@@ -1645,10 +1645,10 @@
   "por": "ia"
  },
  "medi-52c8c4dc180d": {
-  "nombre": "Alertas tempranas preventivas por riesgo de incendios forestales",
-  "busqueda": "alerta temprana",
+  "nombre": "Alertas y prevención de incendios forestales 2026",
+  "busqueda": "incendios forestales",
   "marco": "seguridad",
-  "resumen": "Senapred y otras autoridades declaran alertas tempranas preventivas en distintas regiones de Chile por altas temperaturas y riesgo de incendios forestales, mientras se reportan focos activos y despliegues de brigadas, aeronaves y el Ejército.",
+  "resumen": "Autoridades y entidades anuncian alertas, despliegues de brigadistas, fiscalizaciones y medidas preventivas frente al riesgo de incendios forestales en distintas regiones de Chile, mientras se reporta una fuerte caída de siniestros en el último semestre.",
   "por": "ia"
  },
  "medi-c953c71ba82b": {
@@ -1718,7 +1718,7 @@
   "nombre": "Estado de salud de la diputada Gloria Naveillán",
   "busqueda": "Gloria Naveillán",
   "marco": "salud",
-  "resumen": "La diputada Gloria Naveillán (PNL) permanece hospitalizada en estado grave, en coma inducido y conectada a ventilación mecánica, mientras los médicos evalúan su evolución; el Partido Nacional Libertario y Johannes Kaiser han informado sobre su condición y pedido oraciones.",
+  "resumen": "La diputada Gloria Naveillán (Partido Nacional Libertario) permanece hospitalizada en estado grave, en coma inducido y conectada a ventilación mecánica, según informó su partido y familiares.",
   "por": "ia"
  },
  "inte-43979bb1fc2b": {
@@ -1834,10 +1834,10 @@
   "por": "ia"
  },
  "segu-afff8601258b": {
-  "nombre": "Evacuación de la Torre Titanium por sobres",
+  "nombre": "Evacuación de Torre Titanium por sobres sospechosos",
   "busqueda": "Torre Titanium",
   "marco": "seguridad",
-  "resumen": "Evacuaron la Torre Titanium, en Las Condes, tras el hallazgo de sobres sospechosos dirigidos a ejecutivos de Anglo American, y el GOPE acudió al lugar; posteriormente se descartó peligro y se reveló el contenido de los sobres.",
+  "resumen": "Carabineros (GOPE) evacuó preventivamente la Torre Titanium, en Las Condes, por sobres sospechosos dirigidos a ejecutivos de Anglo American, y tras revisarlos se descartaron explosivos.",
   "por": "ia"
  },
  "esti-bd2cffa46732": {
@@ -1848,10 +1848,10 @@
   "por": "ia"
  },
  "econ-dc09805ec414": {
-  "nombre": "Exención de contribuciones para adultos mayores",
+  "nombre": "Plazo de exención de contribuciones para adultos mayores",
   "busqueda": "exención contribuciones",
-  "marco": "soluciones",
-  "resumen": "La Tesorería General de la República recuerda que los adultos mayores tienen hasta el 31 de diciembre de 2026 para solicitar la exención del 100% de las contribuciones de su vivienda principal, requisito que incluye estar al día en el pago.",
+  "marco": "economia",
+  "resumen": "El Gobierno amplió hasta el 30 de junio de 2027 el plazo para que personas mayores de 65 años soliciten la exención del 100% de las contribuciones de su vivienda principal, mientras la TGR llama a regularizar deudas para no perder el beneficio.",
   "por": "ia"
  },
  "segu-fb9257917e75": {
@@ -1869,17 +1869,150 @@
   "por": "ia"
  },
  "medi-5c12ece3d577": {
-  "nombre": "Aviso por altas temperaturas en regiones de Chile",
+  "nombre": "Avisos de altas temperaturas en regiones",
   "busqueda": "altas temperaturas",
   "marco": "seguridad",
-  "resumen": "La Dirección Meteorológica emitió avisos por altas temperaturas, de hasta 33 a 36 °C, en distintas regiones del país, con vigencia durante las fiestas de fin de año.",
+  "resumen": "La Dirección Meteorológica de Chile emitió y actualizó avisos por altas temperaturas, de hasta 33 a 36 °C, en distintas regiones del país durante la previa de Año Nuevo.",
   "por": "ia"
  },
  "medi-3895c863f800": {
-  "nombre": "Alertas por lluvias y tormentas eléctricas",
-  "busqueda": "alerta lluvia",
+  "nombre": "Alerta por tormentas eléctricas en el norte",
+  "busqueda": "tormentas eléctricas",
   "marco": "seguridad",
-  "resumen": "Meteorología y Senapred emiten alertas por lluvias, tormentas eléctricas y trombas marinas en varias regiones del país durante la semana de Navidad.",
+  "resumen": "Meteorología emite alertas y avisos por tormentas eléctricas y lluvias en distintas regiones del norte y centro del país durante los próximos días.",
+  "por": "ia"
+ },
+ "medi-ca1dea720fd3": {
+  "nombre": "Crisis del río Mapocho y reapertura de bocatomas",
+  "busqueda": "Mapocho",
+  "marco": "seguridad",
+  "resumen": "El Gobierno reabrió las 19 bocatomas de riego del río Mapocho tras la contaminación por derrames atribuidos a la mina Los Bronces, y levantó la restricción a la venta de lechugas regadas con esa agua, salvo un predio que mantiene la prohibición. Los medios de derecha y los agricultores lo presentan como una buena noticia para el riego; las organizaciones ambientales y medios de izquierda cuestionan que la emergencia no haya terminado y que la medida sea irresponsable por los niveles de metales pesados.",
+  "por": "ia"
+ },
+ "medi-148e272525b4": {
+  "nombre": "Derrames de Los Bronces en el Mapocho",
+  "busqueda": "Mapocho",
+  "marco": "seguridad",
+  "resumen": "Derrames de residuos desde la mina Los Bronces, de Anglo American, contaminaron la cuenca del río Mapocho, y las autoridades han adoptado medidas como clausuras, querellas y monitoreos.",
+  "por": "ia"
+ },
+ "medi-3dc749c1cf25": {
+  "nombre": "Crisis hídrica por derrame de Los Bronces",
+  "busqueda": "Mapocho",
+  "marco": "responsabilidad",
+  "resumen": "Tras los derrames de la minera Los Bronces en el río Mapocho, el Minsal habilitó una plataforma para monitorear la calidad del agua y el INDH solicitó antecedentes a organismos públicos sobre riesgos sanitarios y abastecimiento de agua potable.",
+  "por": "ia"
+ },
+ "medi-d94a43e7bcf3": {
+  "nombre": "Prohibición de baño por fragata portuguesa en playas",
+  "busqueda": "fragata portuguesa",
+  "marco": "seguridad",
+  "resumen": "Autoridades sanitarias han prohibido el baño en numerosas playas de Chile por la presencia de fragata portuguesa, con cifras que varían entre comunas y regiones según los balances de cada día.",
+  "por": "ia"
+ },
+ "medi-bd49f4a279a2": {
+  "nombre": "Paralización de Los Bronces tras derrame en el Mapocho",
+  "busqueda": "Los Bronces",
+  "marco": "responsabilidad",
+  "resumen": "La Superintendencia del Medio Ambiente pidió y obtuvo del Segundo Tribunal Ambiental extender la paralización de la faena de Anglo American en Los Bronces, mientras una comisión investigadora revisa el derrame que contaminó el río Mapocho.",
+  "por": "ia"
+ },
+ "medi-8820c95f0ac0": {
+  "nombre": "Extensión de la paralización de Los Bronces",
+  "busqueda": "Los Bronces",
+  "marco": "responsabilidad",
+  "resumen": "La SMA y el Tribunal Ambiental extendieron la paralización de la faena de Los Bronces hasta el 15 de enero, mientras la empresa no entregue garantías suficientes.",
+  "por": "ia"
+ },
+ "medi-cb1574dfb0f5": {
+  "nombre": "Efectos de El Niño en Sudamérica",
+  "busqueda": "El Niño",
+  "marco": "seguridad",
+  "resumen": "El fenómeno de El Niño provoca lluvias, inundaciones, muertes, evacuaciones y efectos en la pesca, la agricultura y los ecosistemas marinos en Chile y Sudamérica.",
+  "por": "ia"
+ },
+ "medi-8bec75cf8839": {
+  "nombre": "Fondo de US$100 millones de Anglo American por el Mapocho",
+  "busqueda": "Anglo American",
+  "marco": "responsabilidad",
+  "resumen": "Anglo American anunció un fondo de US$100 millones para los afectados por la contaminación del río Mapocho originada en Los Bronces.",
+  "por": "ia"
+ },
+ "medi-8246b59471e1": {
+  "nombre": "Crisis del Mapocho por contaminación minera",
+  "busqueda": "Mapocho",
+  "marco": "responsabilidad",
+  "resumen": "El río Mapocho está contaminado con manganeso y metales tras un derrame de la mina Los Bronces, lo que llevó a Aguas Andinas a paralizar seis plantas de agua potable, a la confirmación de cultivos regados con esa agua y a una querella del Gobierno contra Anglo American. Se discuten alternativas como usar aguas del río Maipo para diluir la contaminación.",
+  "por": "ia"
+ },
+ "ener-77cf53319825": {
+  "nombre": "Crisis del Mapocho y tranque Pérez Caldera",
+  "busqueda": "Pérez Caldera",
+  "marco": "seguridad",
+  "resumen": "Anglo American asegura que el tranque Pérez Caldera de Los Bronces mantiene su estabilidad física mientras se inicia el bombeo de su solución ácida acumulada, en medio de la contaminación del río Mapocho.",
+  "por": "ia"
+ },
+ "ener-31d6b4227d7b": {
+  "nombre": "Contaminación del Mapocho por derrame de Los Bronces",
+  "busqueda": "Mapocho",
+  "marco": "responsabilidad",
+  "resumen": "Un derrame de la minera Los Bronces, operada por Anglo American, contaminó el río Mapocho y sus vertientes, y la Fiscalía investiga lo ocurrido mientras el Gobierno pide remediación a la empresa.",
+  "por": "ia"
+ },
+ "ener-d2c09b31c0c2": {
+  "nombre": "Medidas de contención en Los Bronces",
+  "busqueda": "Los Bronces",
+  "marco": "responsabilidad",
+  "resumen": "El gobierno y la SMA fiscalizan la faena Los Bronces de Anglo American, que permanece sin operar hasta cumplir las medidas de contención exigidas tras los derrames y filtraciones. Algunas medidas ya están implementadas y el plazo para completarlas se discute.",
+  "por": "ia"
+ },
+ "ener-c02533e516cf": {
+  "nombre": "Designación del presidente de ENAP",
+  "busqueda": "ENAP directorio",
+  "marco": "responsabilidad",
+  "resumen": "El presidente José Antonio Kast designó a Andrés Roccatagliata como presidente del directorio de ENAP tras la renuncia de Cristián Muga, y Consuelo Raby asumió de forma interina.",
+  "por": "ia"
+ },
+ "econ-32bc8eaae19f": {
+  "nombre": "Desempleo baja a 9,7% pero sigue sobre el millón",
+  "busqueda": "desempleo Chile",
+  "marco": "economia",
+  "resumen": "La tasa de desocupación nacional bajó a 9,7%, pero más de un millón de personas siguen sin trabajo.",
+  "por": "ia"
+ },
+ "prob-4695b5b29078": {
+  "nombre": "Corte Suprema remueve a 18 jueces por licencias médicas",
+  "busqueda": "licencias médicas",
+  "marco": "responsabilidad",
+  "resumen": "La Corte Suprema acordó remover a 18 jueces que viajaron al extranjero mientras estaban con licencia médica, y notificó la destitución.",
+  "por": "ia"
+ },
+ "vivi-8a75bb278dd9": {
+  "nombre": "Balance de fallecidos en Navidad",
+  "busqueda": "balance Navidad",
+  "marco": "seguridad",
+  "resumen": "Carabineros informa en sucesivos balances las cifras de fallecidos, lesionados, accidentes y detenidos en las carreteras durante el fin de semana de Navidad.",
+  "por": "ia"
+ },
+ "inte-02ef78d30483": {
+  "nombre": "Ataque de Estados Unidos a Cuba y respuesta de Díaz-Canel",
+  "busqueda": "Díaz-Canel",
+  "marco": "conflicto",
+  "resumen": "Estados Unidos atacó la isla de Cuba, y el presidente Miguel Díaz-Canel calificó la acción de \"limitada\" e \"injustificada\", anunció que las Fuerzas Armadas están en disposición combativa y descartó una rendición o negociación.",
+  "por": "ia"
+ },
+ "vivi-80ab25b0e98e": {
+  "nombre": "Corte de agua potable en Puerto Montt",
+  "busqueda": "Puerto Montt agua",
+  "marco": "seguridad",
+  "resumen": "Más de 8.000 personas en Puerto Montt siguen sin suministro de agua potable tras una falla en el sistema de La Vara, con alerta amarilla declarada y sin fecha definida para la reposición.",
+  "por": "ia"
+ },
+ "medi-5b2ea2149751": {
+  "nombre": "Alerta amarilla por calor y lluvias en Chile",
+  "busqueda": "alerta amarilla",
+  "marco": "seguridad",
+  "resumen": "Senapred declara alertas amarillas en distintas regiones de Chile por calor intenso y, en el norte, por lluvias que activaron quebradas, obligaron a evacuar sectores de Tocopilla y cortaron la Ruta 1; en Puerto Montt, la alerta por falla en el agua potable se levantó tras confirmar que el agua era apta para consumo.",
   "por": "ia"
  }
 }

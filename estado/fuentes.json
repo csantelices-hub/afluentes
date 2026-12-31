@@ -1,9 +1,15 @@
 {
- "fecha": "2026-12-30",
- "titulares": 3169,
+ "fecha": "2026-12-31",
+ "titulares": 3297,
  "fuentes_sin_datos": [
   {
    "fuente": "FIMA",
+   "nicho": "ambientalismo",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Greenpeace Chile",
    "nicho": "ambientalismo",
    "canal": "web",
    "motivo": "sin titulares"
@@ -39,20 +45,38 @@
    "motivo": "sin titulares"
   },
   {
+   "fuente": "Sociedad Agrícola y Ganadera de Osorno SAGO",
+   "nicho": "finanzas",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Corporación Humanas",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Odecu (consumidores)",
+   "nicho": "hogar",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Confusam",
+   "nicho": "salud",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
    "fuente": "Sociedad Chilena de Enfermedades Respiratorias",
    "nicho": "salud",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Radio Kurruf",
-   "nicho": "pueblos",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Obispado de Valparaíso",
-   "nicho": "fe",
+   "fuente": "Canal 2 San Antonio",
+   "nicho": "regiones",
    "canal": "web",
    "motivo": "sin titulares"
   },
@@ -64,47 +88,66 @@
   }
  ],
  "caidas_bruscas": [
-  "Asociación de Industriales de Antofagasta",
-  "Matías Walker",
+  "ANEF",
+  "Picado TV Chile",
+  "Radio Santa María Aysén",
   "TVenserio"
  ],
  "google": {
-  "consultadas": 324,
+  "consultadas": 330,
   "fallidas": 0,
   "caido": false
  },
  "descartes_ruido": {
-  "publicidad": 42,
-  "corto": 526,
-  "programa": 203,
-  "aviso legal": 15,
-  "no es noticia": 261,
-  "vacío": 309,
-  "producto": 7
+  "publicidad": 33,
+  "programa": 184,
+  "corto": 579,
+  "aviso legal": 30,
+  "no es noticia": 277,
+  "vacío": 330,
+  "producto": 12
  },
  "ejemplos_descarte": {
   "publicidad": [
-   "Bolavip Chile: Los mejores bonos de bienvenida de Chile en Diciembre 2026",
-   "Bolavip Chile: Mejores códigos promocionales de Chile Diciembre 2026",
-   "Bolavip Chile: Código promocional Jugabet Chile: BOLABONO válido en Diciembre 2026",
-   "Bolavip Chile: Código promocional Melbet MAXBOLA: válido en Diciembre 2026",
-   "Bolavip Chile: Código promocional Betsson: hasta $400.000 en bono deportes en Diciembre 2026",
-   "Bolavip Chile: Bono de bienvenida Stake Chile 2026: hasta $2000 USD con el primer depósito",
-   "Bolavip Chile: bet365 bono de bienvenida: 100% hasta $30 USD",
-   "Bolavip Chile: Appuesta bono de bienvenida: hasta $300.000 CLP en Chile",
-   "Bolavip Chile: Bono de bienvenida Betfury: obtén 300% + $25.000 CLP en Diciembre 2026",
-   "Bolavip Chile: Código promocional Betista: obtén un 100% hasta $250 USD en Diciembre 2026",
+   "Bolavip Chile: Novibet bono de bienvenida: obtén hasta $100.000 CLP en Diciembre 2026",
+   "Bolavip Chile: Rojabet Casino en Chile: Guía completa de juegos y casino online",
+   "Bolavip Chile: Betsson bono de bienvenida: hasta $400.000 CLP para deportes o casino en Diciembre 2026",
    "Bolavip Chile: Código promocional Rojabet ‘BOLAVIP’: válido en Diciembre 2026",
-   "Bolavip Chile: Megapari bono de bienvenida: obtén hasta $300.000 CLP en Diciembre 2026",
-   "Bolavip Chile: Código promocional Siete “BOLATOP” Diciembre 2026",
+   "Bolavip Chile: Jugabet bono de bienvenida: hasta $1.600.000 CLP en Diciembre 2026",
+   "Bolavip Chile: Estelarbet bono de bienvenida: 200% de tu depósito hasta $200.000 en Diciembre 2026",
+   "Bolavip Chile: Bono de bienvenida 1win: 500% hasta 480.000 + 500 giros gratis",
+   "Bolavip Chile: Código promocional Betinia Chile en Diciembre 2026",
+   "Bolavip Chile: 1xbet bono de bienvenida: $850.000 CLP en deportes para nuevos jugadores",
+   "Bolavip Chile: Mejores códigos promocionales de Chile Diciembre 2026",
    "Bolavip Chile: Código promocional Stake VIPBOLA: 200% hasta $2.000 USD en Diciembre 2026",
-   "Bolavip Chile: Código promocional 1win MAXBOLA: 480.000 CLP en Diciembre 2026"
+   "Bolavip Chile: Código promocional Fortunazo: bono de $500.000 CLP + Gran Rueda en casino",
+   "Bolavip Chile: Los mejores bonos de bienvenida de Chile en Diciembre 2026",
+   "Bolavip Chile: Código promocional Vida Vegas: hasta $150.000 CLP en tus dos primeros depósitos",
+   "Bolavip Chile: Código promocional Campeónbet 2026: hasta $150.000 CLP en bono de bienvenida"
+  ],
+  "programa": [
+   "Bolavip Chile: Darío Osorio titular: a qué hora y dónde ver Crystal Palace vs. Bournemouth en Chile",
+   "Bolavip Chile: Dónde ver EN VIVO Aston Villa vs. Liverpool por la jornada 18 de la Premier League: TV y streaming online",
+   "Bolavip Chile: Ipswich Town vs. Chelsea en vivo: dónde ver por TV y streaming online, por la jornada 18 de la Premier League",
+   "Bolavip Chile: Coventry vs. Brentford en vivo: dónde ver por TV y streaming online, por la jornada 18 de la Premier League",
+   "Bolavip Chile: Crystal Palace vs. Bournemouth: horario y dónde ver en vivo y online en Chile, por la jornada 18 de la Premier League",
+   "Bolavip Chile: Dónde ver EN VIVO Fulham vs. Arsenal por la jornada 18 de la Premier League: TV y streaming online",
+   "Bolavip Chile: Manchester United vs. Sunderland en vivo: dónde ver por TV y streaming online, por la jornada 18 de la Premier League",
+   "Bolavip Chile: Newcastle vs. Nottingham Forest: horario y dónde ver en vivo y online en Chile, por la jornada 18 de la Premier League",
+   "Bolavip Chile: Everton vs. Man City en vivo: dónde ver por TV y streaming online, por la jornada 18 de la Premier League",
+   "Redgol: Resultados Loto hoy martes 29 de diciembre: números ganadores sorteo 5523",
+   "En Cancha: Ipswich Town vs. Chelsea: a qué hora juegan y dónde ver en vivo por Premier League",
+   "En Cancha: Coventry City vs. Brentford: a qué hora juegan y dónde ver en vivo por Premier League",
+   "En Cancha: Crystal Palace vs. Bournemouth: a qué hora juegan y dónde ver en vivo por Premier League",
+   "En Cancha: Fulham vs. Arsenal: a qué hora juegan y dónde ver en vivo por Premier League",
+   "En Cancha: Aston Villa vs. Liverpool: a qué hora juegan y dónde ver en vivo por Premier League"
   ],
   "corto": [
    "Bolavip Chile: VIDEO | Así juega Camilo Rey Domenech, el inminente segundo refuerzo de la Universidad de Chile",
-   "Bolavip Chile: ¿bet365 es confiable?",
-   "Bolavip Chile: ¿Estelarbet es confiable?",
    "Expertas en Nada: INTENSA NAVIDAD",
+   "El Líbero: Lepra angloamericana",
+   "El Líbero: Un verdor terrible",
+   "El Líbero: Antes del Mapocho",
    "El Líbero: Bye, bye, Blondie",
    "El Líbero: ¿Un nuevo octubrismo?",
    "El Líbero: ¡2026 CTM!",
@@ -114,62 +157,44 @@
    "El Líbero: Un cambio telúrico",
    "El Líbero: Ver para creer",
    "El Líbero: Payasadas Populistas",
-   "El Líbero: ¿Se puede comer?",
-   "El Líbero: Gobernar exige saber"
-  ],
-  "programa": [
-   "Bolavip Chile: Everton vs. Man City en vivo: dónde ver por TV y streaming online, por la jornada 18 de la Premier League",
-   "Bolavip Chile: Hull vs. Leeds: horario y dónde ver en vivo y online en Chile, por la jornada 18 de la Premier League",
-   "Bolavip Chile: Dónde ver EN VIVO Tottenham vs. Brighton por la jornada 18 de la Premier League: TV y streaming online",
-   "Bolavip Chile: Lech Poznan vs. Sunderland en vivo: dónde ver por TV y streaming online, por la jornada 3 de la Europa League",
-   "Redgol: Resultados Loto hoy martes 29 de diciembre: sorteo 5523 reparte $5.300 millones de pozo acumulado",
-   "En Cancha: Tottenham vs. Brighton and Hove: a qué hora juegan y dónde ver en vivo por Premier League",
-   "En Cancha: Resultados del Loto HOY, martes 29 de diciembre: revisa los números ganadores del sorteo 5523",
-   "En Cancha: Horóscopo Chino 2027: las reveladoras predicciones de Ángeles Lasso para el Año de la Cabra de Fuego",
-   "En Cancha: Con Zverev, Djokovic y Alcaraz: dónde ver EN VIVO el Six Kings Slam",
-   "Al Aire Libre: ¿Quién transmite Ipswich vs Chelsea? Horario, canal y dónde ver EN VIVO por la Premier League 2026",
-   "Al Aire Libre: ¿Quién transmite Crystal Palace vs Bournemouth? Horario, canal y dónde ver EN VIVO por la Premier League 2026",
-   "Al Aire Libre: ¿Quién transmite Valdivia vs Los Leones? Horario, canal y dónde ver EN VIVO por la final de la Liga Nacional de Básquetb",
-   "Al Aire Libre: ¿Quién transmite Derby County vs Sheffield United? Horario, canal y dónde ver EN VIVO por la Championship 2026",
-   "ESPN Chile: Resumen del partido Flames 5-1 Sharks (29 de Dic., 2026)",
-   "ESPN Chile: Resumen del partido Predators 5-4 Lightning (29 de Dic., 2026)"
+   "País Circular: Etiqueta: Parque Tricao"
   ],
   "aviso legal": [
-   "El Líbero: SITES CHILES.A. «INSERTO»",
-   "El Líbero: Orden de no pago: Banco BICE 22/12/2026",
-   "El Líbero: ADMINISTRADORA DE FONDOS DE PENSIONES PROVIDA S.A. «DIVIDENDO PROVISORIO»",
-   "El Líbero: Orden de no pago: Banco BICE 23/12/2026",
-   "El Líbero: ADMINISTRADORA DE FONDOS DE PENSIONES PLANVITAL S.A. «AVISO DE PAGO DE DIVIDENDOS»",
-   "El Líbero: Orden de no pago: Banco BICE 23/12/2026",
-   "El Líbero: FI LAB OPORTUNIDAD Y DESARROLLO INMOBILIARIO USA «CITACIÓN A ASAMBLEA EXTRAORDINARIA DE APORTANTES»",
-   "El Líbero: Orden de no pago: Banco BCI 21/12/2026",
-   "El Líbero: AVISO QUE DA INICIO AL PERIODO DE OPCIÓN PREFERENTE HELP SEGUROS DE VIDA S.A. «EMISION DE ACCIONES DE PAGO»",
-   "El Líbero: FI LAB OPORTUNIDAD Y DESARROLLO INMOBILIARIO USA «CITACIÓN A ASAMBLEA EXTRAORDINARIA DE APORTANTES»",
-   "El Líbero: Orden de no pago: Banco BICE 22/12/2026",
-   "El Líbero: BANVIDA S.A. «PAGO DIVIDENDO Nº36»",
-   "El Líbero: EMPRESA DE AGUA POTABLE IZARRA DE LO AGUIRRE S.A. «FE DE ERRATAS»",
-   "El Líbero: Orden de no pago: Banco BCI 21/12/2026",
-   "El Líbero: EXTRACTO DE NOTIFICACIÓN 4to JUZGADO DE FAMILIA DE SANTIAGO, causa C-1825-2026, caratulada “BONJARDIN/GONZÁLEZ”"
+   "El Líbero: Orden de no pago: Banco BICE 30/12/2026",
+   "El Líbero: Orden de no pago: Banco BCI 29/12/2026",
+   "El Líbero: VIÑA CASA SILVA S.A. «CITACIÓN A JUNTA EXTRAORDINARIA DE ACCIONISTAS»",
+   "El Líbero: COLEGIO SAN JOSÉ DE CHICUREO REQUIERE PARA EL AÑO ESCOLAR 2027",
+   "El Líbero: Orden de no pago: Banco BICE 24/12/2026",
+   "El Líbero: CAMANCHACA CULTIVOS SUR S.A. «DISMINUCIÓN DE CAPITAL»",
+   "El Líbero: Orden de no pago: Banco BICE 29/12/2026",
+   "El Líbero: Orden de no pago: Banco BCI 24/12/2026",
+   "El Líbero: Orden de no pago: Banco BCI 28/12/2026",
+   "El Líbero: EXTRACTO: 5° JUZGADO CIVIL DE SANTIAGO, en autos caratulados MANTEROLA/VALDÉS, causa rol 140-2025",
+   "El Líbero: Orden de no pago: Banco BICE 24/12/2026",
+   "El Líbero: Orden de no pago: Banco BICE 29/12/2026",
+   "El Líbero: Orden de no pago: Banco BCI 24/12/2026",
+   "El Líbero: Orden de no pago: Banco BCI 28/12/2026",
+   "El Líbero: COLEGIO SAN JOSÉ DE CHICUREO REQUIERE PARA EL AÑO ESCOLAR 2027"
   ],
   "no es noticia": [
-   "El Líbero: Orden de no pago: Banco BICE 23/12/2026",
    "Fundación Terram: Resumen de prensa – Página 2",
-   "País Circular: Vertedero de los Jeans archivos",
-   "País Circular: Programa Proveedores Sodimac por el Clima archivos",
-   "País Circular: Palmar de Ocoa archivos",
-   "Mongabay Latam: Gabriela Molina/Associated Press archivos",
+   "Ladera Sur: Especial | 5 Rutas para hacer en bicicleta en Latinoamérica",
    "Mongabay Latam: Especies amenazadas Archives - Página 50 de 52",
-   "Redgol: Darío Osorio | Noticias de Hoy | Página 56",
-   "Redgol: La Magia Azul - Noticias del Club Universidad de Chile. | Página 962",
-   "Redgol: Colo Colo | Noticias de Hoy | Página 2313",
-   "Redgol: Universidad de Chile | Noticias de Hoy | Página 575",
-   "Redgol: Nelson Martinez - Página 395",
    "Redgol: Redsport - Página 661",
-   "En Cancha: Especiales — Página 2",
-   "Dale Albo: Refuerzos | Noticias de Hoy | Página 121"
+   "Redgol: Cristián Fajardo C. - Página 655",
+   "Redgol: César Vásquez - Página 522",
+   "Redgol: Franccesca Arnechino - Página 563",
+   "Redgol: Everton de Viña del Mar | Noticias de Hoy | Página 12",
+   "Redgol: Chile | Noticias de Hoy | Página 10",
+   "Redgol: Championship | Noticias de Hoy | Página 43",
+   "Redgol: La Magia Azul - Noticias del Club Universidad de Chile. | Página 963",
+   "Redgol: Copa Libertadores | Noticias de Hoy | Página 532",
+   "Redgol: Colo Colo | Noticias de Hoy | Página 2314",
+   "Redgol: Marcelo Díaz | Noticias de Hoy | Página 83",
+   "Redgol: Júrgen Klopp (NO USAR) | Noticias de Hoy | Página 4"
   ],
   "vacío": [
-   "OLCA: OLCA",
+   "ESPN Chile: - ESPN Chile",
    "PrensaFútbol: - PrensaFútbol",
    "PrensaFútbol: - PrensaFútbol",
    "PrensaFútbol: - PrensaFútbol",
@@ -183,20 +208,25 @@
    "PrensaFútbol: - PrensaFútbol",
    "PrensaFútbol: - PrensaFútbol",
    "PrensaFútbol: - PrensaFútbol",
-   "Mega: - Mega.cl"
+   "PrensaFútbol: - PrensaFútbol"
   ],
   "producto": [
    "PrensaFútbol: Código bonus bet365 “PRENSA365“: válido en Diciembre 2026 en Chile",
-   "Colegio Médico: DSC08154",
-   "Colegio Médico: DSC07417",
    "Colegio Médico: DSC08335",
-   "Colegio Médico: DSC07608",
+   "Colegio Médico: DSC07576",
+   "Colegio Médico: DSC07848",
+   "Colegio Médico: DSC07587",
+   "Colegio Médico: DSC07594",
+   "Colegio Médico: DSC07419",
    "Colegio Médico: DSC07221",
-   "Colegio Médico: DSC08337"
+   "Colegio Médico: DSC08337",
+   "Colegio Médico: DSC07711",
+   "Le Monde Diplomatique Chile: Valdivia: contra el proyecto Nueva Línea 2x220 kV Gamboa–Chonchi, de la empresa SAESA",
+   "Interferencia: 249801_1_5c5bb58a9668d-740x430-1.jpeg"
   ]
  },
  "instagram": {
-  "publicaciones": 701,
+  "publicaciones": 114,
   "cuentas_con_error": 0,
   "consultas": 80,
   "pendientes": 369,
