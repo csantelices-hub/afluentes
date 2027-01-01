@@ -1,244 +1,4 @@
 {
- "2026-12-24": {
-  "fecha": "2026-12-24",
-  "candidatas": 20,
-  "detalle": [
-   {
-    "id": "medi-fcab2a3f2b3e",
-    "tema": "medio_ambiente",
-    "nombre": "Contaminación del río Mapocho por Anglo American",
-    "fuentes": [
-     191,
-     71
-    ],
-    "queda": false,
-    "motivo": "mezcla (55 % de la muestra en la noticia principal)"
-   },
-   {
-    "id": "depo-fe29e6963a34",
-    "tema": "deporte_espectaculos",
-    "nombre": "Pedro Pascal y la Navidad chilena",
-    "fuentes": [
-     60,
-     0
-    ],
-    "queda": false,
-    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
-   },
-   {
-    "id": "econ-cf98929c6c46",
-    "tema": "economia",
-    "nombre": "Bono por hijo anunciado por Kast",
-    "fuentes": [
-     42,
-     0
-    ],
-    "queda": false,
-    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
-   },
-   {
-    "id": "medi-398fdb3c9752",
-    "tema": "medio_ambiente",
-    "nombre": "Controversia por campaña de incendios de Conaf",
-    "fuentes": [
-     37,
-     26
-    ],
-    "queda": true,
-    "motivo": "la IA dijo mezcla, pero 62 % de la muestra es la misma noticia"
-   },
-   {
-    "id": "gobi-1cdac8cd8a08",
-    "tema": "gobierno_politica",
-    "nombre": "Cuarto cambio de gabinete de Kast",
-    "fuentes": [
-     37,
-     37
-    ],
-    "queda": true,
-    "motivo": "coherente"
-   },
-   {
-    "id": "medi-4995d5ec9d1d",
-    "tema": "medio_ambiente",
-    "nombre": "Declaración de zona de catástrofe por El Niño",
-    "fuentes": [
-     35,
-     26
-    ],
-    "queda": true,
-    "motivo": "la IA dijo mezcla, pero 75 % de la muestra es la misma noticia"
-   },
-   {
-    "id": "medi-f2460893ac3f",
-    "tema": "medio_ambiente",
-    "nombre": "Crisis ambiental del río Mapocho",
-    "fuentes": [
-     34,
-     34
-    ],
-    "queda": true,
-    "motivo": "coherente"
-   },
-   {
-    "id": "medi-125be268545f",
-    "tema": "medio_ambiente",
-    "nombre": "Mortandad de aves en laguna del Mapocho",
-    "fuentes": [
-     33,
-     22
-    ],
-    "queda": false,
-    "motivo": "mezcla (38 % de la muestra en la noticia principal)"
-   },
-   {
-    "id": "medi-16fdfdfec0af",
-    "tema": "medio_ambiente",
-    "nombre": "Pronóstico de lluvias y calor para Navidad",
-    "fuentes": [
-     33,
-     19
-    ],
-    "queda": true,
-    "motivo": "coherente"
-   },
-   {
-    "id": "otro-03d86ed21133",
-    "tema": "otros",
-    "nombre": "Saludos de Navidad y Año Nuevo",
-    "fuentes": [
-     30,
-     0
-    ],
-    "queda": false,
-    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
-   },
-   {
-    "id": "ener-3ec1e630b183",
-    "tema": "energia_mineria",
-    "nombre": "Contaminación del río Mapocho por minera",
-    "fuentes": [
-     28,
-     5
-    ],
-    "queda": false,
-    "motivo": "mezcla (10 % de la muestra en la noticia principal)"
-   },
-   {
-    "id": "trab-da2d31bc5402",
-    "tema": "trabajo_pensiones",
-    "nombre": "Debate sobre revisar la Ley de 40 Horas",
-    "fuentes": [
-     27,
-     26
-    ],
-    "queda": true,
-    "motivo": "coherente"
-   },
-   {
-    "id": "reli-c1ad4f92e210",
-    "tema": "religion",
-    "nombre": "Centenario de la coronación de la Virgen del Carmen",
-    "fuentes": [
-     26,
-     20
-    ],
-    "queda": false,
-    "motivo": "mezcla (57 % de la muestra en la noticia principal)"
-   },
-   {
-    "id": "gobi-db3d40661d72",
-    "tema": "gobierno_politica",
-    "nombre": "Diego Schalper asume como ministro del Trabajo",
-    "fuentes": [
-     25,
-     25
-    ],
-    "queda": true,
-    "motivo": "coherente"
-   },
-   {
-    "id": "gobi-c9733c9d7d93",
-    "tema": "gobierno_politica",
-    "nombre": "Matrimonio civil de Gabriel Boric",
-    "fuentes": [
-     24,
-     11
-    ],
-    "queda": false,
-    "motivo": "criterio del equipo: deporte o farándula sin debate público"
-   },
-   {
-    "id": "ener-ac876a067fe0",
-    "tema": "energia_mineria",
-    "nombre": "Nombramiento de Guillermo Ramírez en Energía",
-    "fuentes": [
-     23,
-     1
-    ],
-    "queda": false,
-    "motivo": "mezcla (3 % de la muestra en la noticia principal)"
-   },
-   {
-    "id": "econ-08b4f6a7fdac",
-    "tema": "economia",
-    "nombre": "Senado ratifica a Fontaine en Banco Central",
-    "fuentes": [
-     22,
-     13
-    ],
-    "queda": true,
-    "motivo": "la IA dijo mezcla, pero 60 % de la muestra es la misma noticia"
-   },
-   {
-    "id": "econ-1b294e8f839d",
-    "tema": "economia",
-    "nombre": "Reforma al mercado de capitales (MK4)",
-    "fuentes": [
-     21,
-     21
-    ],
-    "queda": true,
-    "motivo": "coherente"
-   },
-   {
-    "id": "prob-2aaa9e309907",
-    "tema": "probidad_justicia",
-    "nombre": "Renuncia de Cristián Muga en ENAP",
-    "fuentes": [
-     21,
-     21
-    ],
-    "queda": true,
-    "motivo": "coherente"
-   },
-   {
-    "id": "trab-db3d40661d72",
-    "tema": "trabajo_pensiones",
-    "nombre": "Nombramiento de Diego Schalper como ministro",
-    "fuentes": [
-     21,
-     13
-    ],
-    "queda": false,
-    "motivo": "mezcla (53 % de la muestra en la noticia principal)"
-   }
-  ],
-  "uniones": [
-   {
-    "a": "Cuarto cambio de gabinete de Kast",
-    "b": "Diego Schalper asume como ministro del Trabajo",
-    "similitud": 0.31,
-    "por": "contenido"
-   },
-   {
-    "a": "Debate sobre revisar la Ley de 40 Horas",
-    "b": "Diego Schalper asume como ministro del Trabajo",
-    "similitud": 0.17,
-    "por": "la IA las separó"
-   }
-  ]
- },
  "2026-12-25": {
   "fecha": "2026-12-25",
   "candidatas": 23,
@@ -4672,6 +4432,1028 @@
   "continuidad": {
    "siguen": 10,
    "nuevas": 8,
+   "sin_titulo_ia": 0
+  }
+ },
+ "2027-01-01": {
+  "fecha": "2027-01-01",
+  "candidatas": 35,
+  "detalle": [
+   {
+    "id": "medi-8bec75cf8839",
+    "tema": "medio_ambiente",
+    "nombre": "Fondo de US$100 millones de Anglo American",
+    "fuentes": [
+     32,
+     31
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Anglo American dispone de US$100 millones para afectados",
+     "Anglo American anuncia fondo de US$100 millones para afectados por contaminación del río Mapocho",
+     "Ministro Mas por fondo de US$ 100 millones de Anglo American: “Es el comienzo de lo mínimo”"
+    ]
+   },
+   {
+    "id": "medi-d94a43e7bcf3",
+    "tema": "medio_ambiente",
+    "nombre": "Prohibición de baño por fragata portuguesa en Chile",
+    "fuentes": [
+     31,
+     31
+    ],
+    "queda": true,
+    "motivo": "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas",
+    "ejemplos": [
+     "Levantan prohibición de baño por fragata portuguesa en playas de Valdivia",
+     "Suben a 15 los sectores con prohibición de baño por fragata portuguesa en Chiloé",
+     "Fragata portuguesa: levantan prohibición de baño en tres playas de La Serena"
+    ]
+   },
+   {
+    "id": "medi-fb24f6aecce3",
+    "tema": "medio_ambiente",
+    "nombre": "Paralización de la mina Los Bronces",
+    "fuentes": [
+     28,
+     25
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 82 % de la muestra es la misma noticia",
+    "ejemplos": [
+     "SMA solicita extender por 30 días la paralización de Los Bronces: “La empresa no ha dado las garantías suficientes”",
+     "Extienden hasta enero la paralización de Los Bronces",
+     "SMA extiende paralización de Los Bronces hasta el 15 de enero y ordena nuevas medidas a Anglo American"
+    ]
+   },
+   {
+    "id": "medi-1c0580350c93",
+    "tema": "medio_ambiente",
+    "nombre": "Efectos de El Niño en Sudamérica",
+    "fuentes": [
+     27,
+     27
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "El Niño enciende las alertas por posibles floraciones de algas nocivas en Aysén",
+     "Ecuador reporta 112 fallecidos a causa del fenómeno de El Niño",
+     "Ecuador pierde 40.000 hectáreas de cultivos por el fenómeno El Niño"
+    ]
+   },
+   {
+    "id": "medi-db773b294539",
+    "tema": "medio_ambiente",
+    "nombre": "Emergencia hídrica del Mapocho por Los Bronces",
+    "fuentes": [
+     27,
+     11
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Gobierno confirma que las sanitarias ya pueden captar agua para proveer a consumo humano en medio de emergencia de Los Bronces",
+     "Ahora en DF | Emergencia de Los Bronces: gobierno confirma que las sanitarias ya pueden captar agua para proveer a consumo humano",
+     "Los Bronces: gobierno confirma que sanitarias ya pueden captar agua para proveer a consumo humano"
+    ]
+   },
+   {
+    "id": "medi-276ef2614c49",
+    "tema": "medio_ambiente",
+    "nombre": "Crisis del Mapocho por contaminación minera",
+    "fuentes": [
+     27,
+     22
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 80 % de la muestra es la misma noticia",
+    "ejemplos": [
+     "Anglo American concentra 73 derechos de aprovechamiento de aguas en las regiones Metropolitana y de Valparaíso",
+     "Anglo American concentra 73 derechos de aprovechamiento de aguas en las regiones Metropolitana y de Valparaíso",
+     "Cómo trabaja y se prepara Aguas Andinas, el actor mejor evaluado de la crisis de Los Bronces"
+    ]
+   },
+   {
+    "id": "medi-784f7d7f6c3f",
+    "tema": "medio_ambiente",
+    "nombre": "Crisis ambiental por derrames de Los Bronces en el Mapocho",
+    "fuentes": [
+     27,
+     24
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 90 % de la muestra es la misma noticia",
+    "ejemplos": [
+     "Exministro Paris descarta necesidad de decretar estado de catástrofe",
+     "\"Lisa y llanamente cobardía\": Mañalich critica que no declaren Catástrofe por derrames de Los Bronces",
+     "Exministro Mañalich tilda de cobardía que no se declare Estado de Catástrofe tras los derrames de Los Bronces"
+    ]
+   },
+   {
+    "id": "medi-45a975f95593",
+    "tema": "medio_ambiente",
+    "nombre": "Contaminación del río Maipo",
+    "fuentes": [
+     26,
+     1
+    ],
+    "queda": false,
+    "motivo": "mezcla (18 % de la muestra en la noticia principal)",
+    "ejemplos": [
+     "31 DIC 2026 Agricultura refuerza monitoreos ante posible contaminación del río Maipo",
+     "30 DIC 2026 Gobernador Mundaca anuncia continuidad de monitoreos en el Maipo",
+     "29 DIC 2026 Gobernador cuestiona al Gobierno por debilitamiento de la institucionalidad ambiental"
+    ]
+   },
+   {
+    "id": "ener-18de5d3eafde",
+    "tema": "energia_mineria",
+    "nombre": "Inversiones mineras y energéticas aprobadas en el SEIA",
+    "fuentes": [
+     25,
+     22
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Servicio de Evaluación Ambiental declara admisible proyecto eólico \"Viento Lomas\" en Los Ángeles",
+     "SEA admite a trámite el proyecto eólico Viento Lomas en comuna de Los Ángeles",
+     "ENAP MAGALLANES PROYECTA INVERSIONES POR US$960 MILLONES PARA LOS PRÓXIMOS CINCO AÑOS Y APUESTA POR NUEVOS DESARROLLOS PETROLEROS"
+    ]
+   },
+   {
+    "id": "medi-d80a59e6d2ff",
+    "tema": "medio_ambiente",
+    "nombre": "Contaminación del río Maipo por metales y manganeso",
+    "fuentes": [
+     25,
+     21
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Seremi de Salud e INTA detectan altas concentraciones de manganeso en aguas de riego en Curacaví",
+     "Proyecto de la U. de Chile usa aguas del río Maipo para diluir metales en el Mapocho: “La idea era muy simple”",
+     "Universidad de Playa Ancha realiza muestreos en la desembocadura del río Maipo"
+    ]
+   },
+   {
+    "id": "medi-e04abbc16dab",
+    "tema": "medio_ambiente",
+    "nombre": "Contaminación del río Mapocho atribuida a Anglo American",
+    "fuentes": [
+     23,
+     20
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "MODATIMA lo denunció hace 19 meses: investigación de la SMA atribuye a Anglo American la contaminación del Mapocho en 2025",
+     "[Ciper] Superintendencia establece que contaminación del río Mapocho en 2025 también provino de Anglo American",
+     "Feriantes de Chillán aclaran que sus frutas y verduras provienen principalmente de Ñuble, Maule y O’Higgins ante contaminación del Mapocho"
+    ]
+   },
+   {
+    "id": "medi-52c4a557a2f3",
+    "tema": "medio_ambiente",
+    "nombre": "Descargas de Los Bronces al Mapocho",
+    "fuentes": [
+     23,
+     22
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "“Cumplen con la norma”: Gobierno descarta contaminación en alimentos analizados tras crisis del río Mapocho",
+     "Gobierno descarta contaminación de alimentos tras análisis del Mapocho",
+     "\"Podría ser la posibilidad\": Gobierno no descarta que muerte de cisnes en Club de Golf haya sido por gripe aviar"
+    ]
+   },
+   {
+    "id": "medi-5c9a60480616",
+    "tema": "medio_ambiente",
+    "nombre": "Riesgo de incendios forestales por altas temperaturas",
+    "fuentes": [
+     22,
+     22
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Punilla enfrenta días de alto riesgo de incendios forestales",
+     "Corma advierte que 53 comunas están en alto riesgo de incendios forestales ante altas temperaturas",
+     "Provincia de Palena despliega recursos ante eventuales incendios forestales por altas temperaturas"
+    ]
+   },
+   {
+    "id": "ener-5449e7c231f2",
+    "tema": "energia_mineria",
+    "nombre": "Titulares sin tema común",
+    "fuentes": [
+     18,
+     18
+    ],
+    "queda": false,
+    "motivo": "mezcla (la IA la nombró como mezcla)",
+    "ejemplos": [
+     "Con avistamientos y charlas se realizará el Festival Luciérnagas en el Gran Concepción 2027",
+     "Chile parte 2027 sin saber cuánto daño dejó Los Bronces en el Mapocho",
+     "Precio promedio del litio se duplicó en 2026: experto pronostica valores “anormalmente altos” en 2027"
+    ]
+   },
+   {
+    "id": "ener-6570b4f77576",
+    "tema": "energia_mineria",
+    "nombre": "",
+    "fuentes": [
+     17,
+     0
+    ],
+    "queda": false,
+    "motivo": "mezcla sin noticia común (la IA no la nombró)",
+    "ejemplos": [
+     "PRESIDENTA DEL SINDICATO DE TRABAJADORES DE ENAP MAGALLANES ADVIERTE PREOCUPACIÓN POR DESPIDOS, PÉRDIDA DE EXPERIENCIA TÉCNICA Y FUTURO DE L",
+     "Profesionales de Enap apoyarán al nuevo presidente de la empresa sólo si no privatiza activos estratégicos",
+     "DECLARACIÓN PÚBLICA | SINDICATO DE TRABAJADORES DE ENAP MAGALLANES CUESTIONA DESIGNACIÓN DE ROCCATAGLIATA Y EXIGE ESCLARECER DECISIONES DE S"
+    ]
+   },
+   {
+    "id": "ener-6eb78bd39128",
+    "tema": "energia_mineria",
+    "nombre": "Aranceles de Trump al cobre y producción chilena",
+    "fuentes": [
+     14,
+     14
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Cochilco destaca que producción de cobre suma tercera alza mensual consecutiva",
+     "Producción de cobre repunta en noviembre: cómo se perfila el cierre de 2026",
+     "Gobierno por arancel de 15% al cobre anunciado por Trump: 'Plantearemos nuestras preocupaciones a las autoridades de EEUU'"
+    ]
+   },
+   {
+    "id": "ener-c18fca83455a",
+    "tema": "energia_mineria",
+    "nombre": "",
+    "fuentes": [
+     14,
+     0
+    ],
+    "queda": false,
+    "motivo": "mezcla sin noticia común (la IA no la nombró)",
+    "ejemplos": [
+     "Tarapacá 2027: la energía renovable llega a nuestras calles",
+     "Tour de la Energía 2026 de Colbún cierra con más de 200 visitantes en Central Los Quilos",
+     "UBO recibe reconocimiento de Enel por consumo de energía eléctrica renovable en sus instalaciones"
+    ]
+   },
+   {
+    "id": "depo-bdefc2a26aa2",
+    "tema": "deporte_espectaculos",
+    "nombre": "Fichaje de Diego Valdés por Colo Colo",
+    "fuentes": [
+     39,
+     25
+    ],
+    "queda": false,
+    "motivo": "criterio del equipo: deporte o farándula sin debate público",
+    "ejemplos": [
+     "Ya es oficial: Colo Colo confirma la llegada de Diego Valdés como su tercer refuerzo para 2027",
+     "⚪⚫EN VIVO | \"Somos Chile al Día\": 🔴¡ACUERDO! Diego Valdés sería el 3.er fichaje de Colo Colo",
+     "Diego Valdés firma con Colo Colo y se convierte en su tercer refuerzo para 2027"
+    ]
+   },
+   {
+    "id": "econ-c8ae8f378eb5",
+    "tema": "economia",
+    "nombre": "Exención de contribuciones para adultos mayores",
+    "fuentes": [
+     37,
+     37
+    ],
+    "queda": false,
+    "motivo": "criterio del equipo: notas de servicio sin un hecho (anuncio, votación o polémica)",
+    "ejemplos": [
+     "¿Tienes o cumples 65 años en 2027? Así puedes acceder a la exención del 100% de contribuciones desde enero",
+     "Más de 2 mil personas en Magallanes ya solicitaron la exención del 100% de las contribuciones de su vivienda",
+     "Gobierno amplía plazo para que adultos mayores postulen a la exención de contribuciones"
+    ]
+   },
+   {
+    "id": "econ-575a816bf2fe",
+    "tema": "economia",
+    "nombre": "Arancel del 15% de Trump al cobre refinado",
+    "fuentes": [
+     33,
+     33
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Trump fija arancel del 15% al cobre refinado importado desde enero de 2027 y enciende alertas en Chile",
+     "Trump sacude los mercados de metales con un arancel del 15% al cobre refinado a partir del 1 de enero y el precio del metal se dispara",
+     "Trump aplicará desde enero de 2027 un arancel del 15% al cobre refinado importado, con impacto en Chile"
+    ]
+   },
+   {
+    "id": "prob-462f7ba168c0",
+    "tema": "probidad_justicia",
+    "nombre": "Remoción de 18 jueces por viajes con licencia médica",
+    "fuentes": [
+     28,
+     28
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Tres jueces de La Araucanía fueron removidos por uso fraudulento de licencias médicas",
+     "Tenían familia en el extranjero o salían de vacaciones: 18 jueces fueron removidos tras viajar durante licencias médicas",
+     "Suprema dará a conocer este lunes la nómina de jueces removidos por viajes con licencias médicas"
+    ]
+   },
+   {
+    "id": "esti-0cbb58c7242e",
+    "tema": "estilo_vida",
+    "nombre": "Celebraciones y saludos de Año Nuevo 2027",
+    "fuentes": [
+     25,
+     25
+    ],
+    "queda": false,
+    "motivo": "criterio del equipo: saludos o mensajes de una fiesta",
+    "ejemplos": [
+     "¡Bienvenido 2027!",
+     "Los estrenos más esperados del anime en 2027",
+     "Cábalas fáciles de Año Nuevo: opciones sencillas y con elementos caseros para recibir el 2027"
+    ]
+   },
+   {
+    "id": "vivi-8a75bb278dd9",
+    "tema": "vivienda_ciudad",
+    "nombre": "Balance de tránsito del fin de semana de Navidad",
+    "fuentes": [
+     24,
+     24
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Atacama cerró el fin de semana navideño sin muertes viales",
+     "Punta Arenas cerró el fin de semana de Navidad sin accidentes con víctimas",
+     "Fin de semana de Navidad dejó 17 fallecidos y 222 lesionados en siniestros viales a nivel nacional"
+    ]
+   },
+   {
+    "id": "inte-f9e0cc1b7b86",
+    "tema": "internacional",
+    "nombre": "Ataque militar de Estados Unidos a Cuba",
+    "fuentes": [
+     24,
+     24
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Ataque militar de Estados Unidos a Cuba genera controversia y divide a la comunidad internacional",
+     "Todo lo que debes saber sobre el ataque militar de Estados Unidos a Cuba",
+     "Trump confirma ataque militar de Estados Unidos contra Cuba y Díaz-Canel reporta un herido"
+    ]
+   },
+   {
+    "id": "salu-923c8f3e553e",
+    "tema": "salud",
+    "nombre": "Salud de la diputada Gloria Naveillan hospitalizada",
+    "fuentes": [
+     24,
+     20
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Dos provincias quedan durante 24 horas sin traumatólogo de urgencia",
+     "SAR La Tortuga: cinco años de urgencias 24 horas llegan a su fin",
+     "Actualizan estado de salud de la diputada Gloria Naveillan: intubada y en coma inducido"
+    ]
+   },
+   {
+    "id": "otro-5c811d1bdfa2",
+    "tema": "otros",
+    "nombre": "Saludos de Año Nuevo 2027",
+    "fuentes": [
+     23,
+     23
+    ],
+    "queda": false,
+    "motivo": "criterio del equipo: saludos o mensajes de una fiesta",
+    "ejemplos": [
+     "¡Feliz 2027 les desea TVenserio!"
+    ]
+   },
+   {
+    "id": "inte-02ef78d30483",
+    "tema": "internacional",
+    "nombre": "Ataque de Estados Unidos a Cuba",
+    "fuentes": [
+     23,
+     23
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Díaz-Canel alerta a los cubanos que \"ni las amenazas ni peligros han terminado\" tras ataque de EEUU",
+     "Díaz-Canel despide el año entre tensiones con EE.UU.: “Ni las amenazas ni los peligros han terminado”",
+     "Díaz-Canel: \"Ni las amenazas ni los peligros han terminado\""
+    ]
+   },
+   {
+    "id": "econ-0c07177da5f1",
+    "tema": "economia",
+    "nombre": "Bono Extraordinario de Apoyo a la Niñez",
+    "fuentes": [
+     21,
+     21
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Bono Extraordinario de Apoyo a la Niñez: ya hay fecha para el pago de hasta $100 mil por hijo",
+     "28 DIC 2026 Bono extraordinario de apoyo a la niñez beneficiará a cerca de 2,9 millones de menores",
+     "200 mil familias maulinas recibirán el Bono Extraordinario de Apoyo a la Niñez:"
+    ]
+   },
+   {
+    "id": "econ-c8ae8f378eb5",
+    "tema": "economia",
+    "nombre": "Exención de contribuciones para adultos mayores",
+    "fuentes": [
+     38,
+     36
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Mayores de 65 años pueden declarar vivienda hasta mañana para acceder a exención del 100%",
+     "¿Tienes o cumples 65 años en 2027? Así puedes acceder a la exención del 100% de contribuciones desde enero",
+     "Más de 2 mil personas en Magallanes ya solicitaron la exención del 100% de las contribuciones de su vivienda"
+    ]
+   },
+   {
+    "id": "otro-5c811d1bdfa2",
+    "tema": "otros",
+    "nombre": "Saludos de Año Nuevo 2027",
+    "fuentes": [
+     28,
+     28
+    ],
+    "queda": false,
+    "motivo": "criterio del equipo: saludos o mensajes de una fiesta",
+    "ejemplos": [
+     "🔴🔵🤘🏼🦉FELIZ AÑO 2027. BRINDEMOS CAMARADAS!!! 🥂",
+     "¡El 2027 ya está aquí! 🎆¡#El13 les desea un Feliz Año Nuevo! 🎆🥳",
+     "01 ENE 2027 MUY FELIZ AÑO NUEVO 2027 PARA USTEDES"
+    ]
+   },
+   {
+    "id": "tecn-ec1261169fe2",
+    "tema": "tecnologia",
+    "nombre": "Inteligencia artificial en Chile: debate y usos",
+    "fuentes": [
+     21,
+     21
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "2026: el año en que la inteligencia artificial conquistó al mundp",
+     "2026, Inteligencia Artificial y la maldición de vivir \"tiempos interesantes\"",
+     "2026: El año en que la Inteligencia Artificial conquistó el mundo"
+    ]
+   },
+   {
+    "id": "segu-afff8601258b",
+    "tema": "seguridad",
+    "nombre": "Evacuación de Torre Titanium por sobres sospechosos",
+    "fuentes": [
+     21,
+     21
+    ],
+    "queda": true,
+    "motivo": "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas",
+    "ejemplos": [
+     "Sobres sospechosos dirigidos a ejecutivos de Anglo American obligan evacuación de Torre Titanium",
+     "GOPE acude a oficinas de Anglo American en Las Condes por \"sobres\" dirigidos a ejecutivos",
+     "Descartan peligro tras evacuación en Torre Titanium por sobres azules a ejecutivos de Anglo American"
+    ]
+   },
+   {
+    "id": "anim-0775fbbc4afb",
+    "tema": "animales",
+    "nombre": "Cuidado de mascotas durante Año Nuevo",
+    "fuentes": [
+     20,
+     20
+    ],
+    "queda": false,
+    "motivo": "criterio del equipo: notas de servicio sin un hecho (anuncio, votación o polémica)",
+    "ejemplos": [
+     "Así puedes proteger a tus mascotas de los fuegos artificiales de año nuevo",
+     "¿Cómo proteger a tus mascotas este fin de año? - 24 Horas con tu mascota",
+     "Año Nuevo 2027: ¿Cómo proteger a tus mascotas del miedo que provocan los fuegos artificiales?"
+    ]
+   },
+   {
+    "id": "segu-cb162f16f8b3",
+    "tema": "seguridad",
+    "nombre": "Venta ilegal de fuegos artificiales antes de Año Nuevo",
+    "fuentes": [
+     19,
+     17
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Refuerzan fiscalización contra el uso ilegal de fuegos artificiales en Año Nuevo",
+     "Carabineros incautó cerca de 100 kilos de fuegos artificiales en Barrio Meiggs",
+     "Detienen a dos personas por venta ilegal de fuegos artificiales"
+    ]
+   },
+   {
+    "id": "segu-0f65d080df60",
+    "tema": "seguridad",
+    "nombre": "",
+    "fuentes": [
+     19,
+     0
+    ],
+    "queda": false,
+    "motivo": "mezcla sin noticia común (la IA no la nombró)",
+    "ejemplos": [
+     "Manuel Guerra podría recibir Año Nuevo en libertad tras revocarse su prisión preventiva",
+     "¿Año Nuevo en casa? Tribunal fija fianza de $150 millones para que Manuel Guerra salga de prisión preventiva",
+     "Manuel Guerra deberá pagar una fianza de $ 150 millones para salir de Capitán Yáber"
+    ]
+   },
+   {
+    "id": "econ-v221ebc35f57",
+    "tema": "economia",
+    "nombre": "",
+    "fuentes": [
+     30,
+     30
+    ],
+    "queda": false,
+    "motivo": "la IA falló dos veces: no se revisó",
+    "ejemplos": [
+     "Tarapacá: desempleo se ubicó en 8,6% en trimestre septiembre noviembre",
+     "Tasa de desempleo cae al 9,7% en el trimestre septiembre-noviembre y quiebra la tendencia al alza tras casi un año, en la región bajó del 7,",
+     "Desempleo en Los Lagos baja levemente frente al trimestre anterior, pero escala a 9,3% en mujeres"
+    ]
+   },
+   {
+    "id": "ener-vcc479507826",
+    "tema": "energia_mineria",
+    "nombre": "Nombramiento de Andrés Roccatagliata en ENAP",
+    "fuentes": [
+     23,
+     23
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Federación que agrupa profesionales, técnicos y supervisores de ENAP manifiestan preocupación por regreso de Andrés Roccatagliata",
+     "Andrés Roccatagliata vuelve a ENAP: se convertirá en el nuevo presidente de la estatal tras polémica salida de Cristián Muga",
+     "Presidente Kast nombra a Andrés Roccatagliata como nuevo presidente de ENAP"
+    ]
+   },
+   {
+    "id": "salu-vfd556fd14cc",
+    "tema": "salud",
+    "nombre": "Alertas alimentarias de Minsal por pimienta y queso",
+    "fuentes": [
+     23,
+     13
+    ],
+    "queda": true,
+    "motivo": "la IA dijo mezcla, pero 63 % de la muestra es la misma noticia",
+    "ejemplos": [
+     "Minsal emite alerta por presencia de semilla tóxica en marca de pimienta: Llaman a no consumir el producto",
+     "Ministerio de Salud informa Alerta Alimentaria por presencia de semilla tóxica en marca de pimienta",
+     "Minsal emite Alerta Alimentaria Internacional por posible presencia de semillas tóxicas en pimienta importada"
+    ]
+   },
+   {
+    "id": "econ-v519e904f5d5",
+    "tema": "economia",
+    "nombre": "Alza de TAG y peajes desde enero de 2027",
+    "fuentes": [
+     21,
+     21
+    ],
+    "queda": true,
+    "motivo": "coherente",
+    "ejemplos": [
+     "Cuánto subirán los valores de peajes y TAG en 2027",
+     "Peajes y TAG aumentarán un 4,8% en 2027 ante el nuevo repunte de la inflación",
+     "Confederación de Camioneros Centro Sur advierte que alza anual de peajes y contratos de concesiones profundizarán presión sobre fletes y bie"
+    ]
+   }
+  ],
+  "uniones": [
+   {
+    "a": "Ataque militar de Estados Unidos a Cuba",
+    "b": "Ataque de Estados Unidos a Cuba",
+    "similitud": 0.33,
+    "por": "ia",
+    "relacion": "mismo_hecho"
+   },
+   {
+    "a": "Aranceles de Trump al cobre y producción chilena",
+    "b": "Arancel del 15% de Trump al cobre refinado",
+    "similitud": 0.2,
+    "por": "ia",
+    "relacion": "analisis"
+   },
+   {
+    "a": "Crisis del Mapocho por contaminación minera",
+    "b": "Descargas de Los Bronces al Mapocho",
+    "similitud": 0.18,
+    "por": "ia",
+    "relacion": "mismo_hecho"
+   },
+   {
+    "a": "Fondo de US$100 millones de Anglo American",
+    "b": "Crisis ambiental por derrames de Los Bronces en el Mapocho",
+    "similitud": 0.16,
+    "por": "ia",
+    "relacion": "relato"
+   },
+   {
+    "a": "Emergencia hídrica del Mapocho por Los Bronces",
+    "b": "Crisis del Mapocho por contaminación minera",
+    "similitud": 0.13,
+    "por": "ia",
+    "relacion": "efecto"
+   },
+   {
+    "a": "Emergencia hídrica del Mapocho por Los Bronces",
+    "b": "Contaminación del río Mapocho atribuida a Anglo American",
+    "similitud": 0.12,
+    "por": "ia",
+    "relacion": "analisis"
+   },
+   {
+    "a": "Paralización de la mina Los Bronces",
+    "b": "Descargas de Los Bronces al Mapocho",
+    "similitud": 0.11,
+    "por": "ia",
+    "relacion": "mismo_hecho"
+   },
+   {
+    "a": "Crisis ambiental por derrames de Los Bronces en el Mapocho",
+    "b": "Contaminación del río Mapocho atribuida a Anglo American",
+    "similitud": 0.1,
+    "por": "ia",
+    "relacion": "analisis"
+   },
+   {
+    "a": "Bono Extraordinario de Apoyo a la Niñez",
+    "b": "Exención de contribuciones para adultos mayores",
+    "similitud": 0.15,
+    "por": "la IA las separó",
+    "relacion": "distinto"
+   },
+   {
+    "a": "Prohibición de baño por fragata portuguesa en Chile",
+    "b": "(grupo) Seremi de Salud levanta prohibición de baño en cinco playas de San Juan de la Costa",
+    "similitud": 0.54,
+    "por": "completó (contenido)"
+   },
+   {
+    "a": "Balance de tránsito del fin de semana de Navidad",
+    "b": "(grupo) Carabineros: 10 fallecidos y 114 detenidos en Chile en fin de semana largo de Navidad",
+    "similitud": 0.53,
+    "por": "completó (contenido)"
+   },
+   {
+    "a": "Salud de la diputada Gloria Naveillan hospitalizada",
+    "b": "(grupo) Responde al tratamiento pero sigue grave: Actualizan estado de salud de diputada Gloria Naveillán tr",
+    "similitud": 0.59,
+    "por": "completó (contenido)"
+   },
+   {
+    "a": "Contaminación del río Maipo por metales y manganeso",
+    "b": "(grupo) Minsal autoriza reanudar venta de lechugas tras contaminación del río Mapocho y mantiene restricción",
+    "similitud": 0.2,
+    "por": "la IA las separó",
+    "relacion": "distinto"
+   },
+   {
+    "a": "Riesgo de incendios forestales por altas temperaturas",
+    "b": "(grupo) Senapred declara alerta preventiva en Biobío ante riesgo de incendios forestales y altas temperatura",
+    "similitud": 0.35,
+    "por": "la IA las separó",
+    "relacion": "distinto"
+   },
+   {
+    "a": "Remoción de 18 jueces por viajes con licencia médica",
+    "b": "(grupo) Corte Suprema regula el uso de inteligencia artificial en el Poder Judicial y prohíbe delegar decisi",
+    "similitud": 0.27,
+    "por": "la IA las separó",
+    "relacion": "distinto"
+   },
+   {
+    "a": "Inteligencia artificial en Chile: debate y usos",
+    "b": "(grupo) Corte Suprema regula el uso de inteligencia artificial en el Poder Judicial y prohíbe delegar decisi",
+    "similitud": 0.16,
+    "por": "la IA las separó",
+    "relacion": "distinto"
+   },
+   {
+    "a": "Evacuación de Torre Titanium por sobres sospechosos",
+    "b": "(grupo) ⚖️ ¡ALDO DUQUE ADVIERTE FORMALIZACIONES! FISCALÍA APUNTA A EJECUTIVOS DE ANGLO AMERICAN",
+    "similitud": 0.24,
+    "por": "la IA las separó",
+    "relacion": "decision"
+   },
+   {
+    "a": "Venta ilegal de fuegos artificiales antes de Año Nuevo",
+    "b": "(grupo) Año Nuevo 2027: los puntos de lanzamiento de fuegos artificiales en Valparaíso y Viña del Mar",
+    "similitud": 0.28,
+    "por": "la IA las separó",
+    "relacion": "distinto"
+   },
+   {
+    "a": "Evacuación de Torre Titanium por sobres sospechosos",
+    "b": "(grupo) Nuevas protestas frente a las oficinas de Anglo American",
+    "similitud": 0.44,
+    "por": "completó (ia)",
+    "relacion": "seguimiento"
+   },
+   {
+    "a": "Balance de tránsito del fin de semana de Navidad",
+    "b": "(grupo) Navidad en Tarapacá dejó 95 detenidos y ningún fallecido en accidentes de tránsito",
+    "similitud": 0.41,
+    "por": "completó (ia)",
+    "relacion": "mismo_hecho"
+   },
+   {
+    "a": "Arancel del 15% de Trump al cobre refinado",
+    "b": "(grupo) Trump firma arancel de 15% al cobre refinado, una medida sensible para Chile, y el precio se dispara",
+    "similitud": 0.37,
+    "por": "completó (ia)",
+    "relacion": "mismo_hecho"
+   },
+   {
+    "a": "Ataque militar de Estados Unidos a Cuba",
+    "b": "(grupo) Embajador de Cuba en Chile: \"Lo único que queremos es que no se vulnere la soberanía del país\"",
+    "similitud": 0.31,
+    "por": "completó (ia)",
+    "relacion": "seguimiento"
+   },
+   {
+    "a": "Ataque militar de Estados Unidos a Cuba",
+    "b": "(grupo) Trump defendió ataque a Cuba basado en la mentira",
+    "similitud": 0.29,
+    "por": "completó (ia)",
+    "relacion": "reaccion"
+   },
+   {
+    "a": "Arancel del 15% de Trump al cobre refinado",
+    "b": "(grupo) Qué implicancias tiene para Chile el nuevo arancel de Estados Unidos a las importaciones de cobre",
+    "similitud": 0.28,
+    "por": "completó (ia)",
+    "relacion": "mismo_hecho"
+   },
+   {
+    "a": "Ataque militar de Estados Unidos a Cuba",
+    "b": "(grupo) Trump afirma que EEUU lanzó un \"ataque de precisión\" contra objetivos militares en Cuba",
+    "similitud": 0.28,
+    "por": "completó (ia)",
+    "relacion": "seguimiento"
+   },
+   {
+    "a": "Ataque militar de Estados Unidos a Cuba",
+    "b": "(grupo) Cuba califica de injustificado el ataque de EEUU y advierte que pueden responder con fuerza",
+    "similitud": 0.27,
+    "por": "completó (ia)",
+    "relacion": "reaccion"
+   },
+   {
+    "a": "Fondo de US$100 millones de Anglo American",
+    "b": "(grupo) Anglo American confirma entrega de “fondos de ayuda urgente” a afectados por descargas en el río Map",
+    "similitud": 0.27,
+    "por": "completó (ia)",
+    "relacion": "efecto"
+   },
+   {
+    "a": "Ataque militar de Estados Unidos a Cuba",
+    "b": "(grupo) Trump afirma que EE.UU. lanzó un ataque contra Cuba y destruyó instalaciones en La Habana",
+    "similitud": 0.27,
+    "por": "completó (ia)",
+    "relacion": "seguimiento"
+   },
+   {
+    "a": "Fondo de US$100 millones de Anglo American",
+    "b": "(grupo) Minsal autoriza reanudar venta de lechugas tras contaminación del río Mapocho y mantiene restricción",
+    "similitud": 0.26,
+    "por": "completó (ia)",
+    "relacion": "efecto"
+   },
+   {
+    "a": "Ataque militar de Estados Unidos a Cuba",
+    "b": "(grupo) Cuba y el derecho internacional",
+    "similitud": 0.24,
+    "por": "completó (ia)",
+    "relacion": "reaccion"
+   },
+   {
+    "a": "Bono Extraordinario de Apoyo a la Niñez",
+    "b": "(grupo) Bono Marzo 2027: por qué este 31 de diciembre es clave para recibir el beneficio",
+    "similitud": 0.23,
+    "por": "completó (ia)",
+    "relacion": "ley_similar"
+   },
+   {
+    "a": "Fondo de US$100 millones de Anglo American",
+    "b": "(grupo) ⚖️ ¡ALDO DUQUE ADVIERTE FORMALIZACIONES! FISCALÍA APUNTA A EJECUTIVOS DE ANGLO AMERICAN",
+    "similitud": 0.17,
+    "por": "completó (ia)",
+    "relacion": "efecto"
+   },
+   {
+    "a": "Bono Extraordinario de Apoyo a la Niñez",
+    "b": "Congreso aprueba bono de hasta $100.000 por hijo para 2,9 millones de niños",
+    "similitud": 0,
+    "por": "nombre de la unión de leyes"
+   }
+  ],
+  "uniones_previas": [
+   {
+    "a": "La semana en que la contaminación del Río Mapocho nos sobrepasó",
+    "b": "Anglo American anuncia fondo de US$100 millones para afectados por contaminación del río Mapocho",
+    "similitud": 0.26,
+    "por": "antes de la IA"
+   },
+   {
+    "a": "Anglo American anuncia fondo de US$100 millones para afectados por contaminación del río Mapocho",
+    "b": "Crisis ambiental en Los Bronces: las herramientas que podría utilizar el Presidente Kast para amplia",
+    "similitud": 0.25,
+    "por": "antes de la IA"
+   },
+   {
+    "a": "Anglo American anuncia fondo de US$100 millones para afectados por contaminación del río Mapocho",
+    "b": "La SNA participa en reunión de la CPC con el ministro de Minería por emergencia de Los Bronces",
+    "similitud": 0.27,
+    "por": "antes de la IA"
+   },
+   {
+    "a": "SENAPRED declara Alerta Temprana Preventiva en la Región del Maule por riesgo de incendios forestale",
+    "b": "Senapred declara Alerta Roja para la comuna de Renca por incendio forestal",
+    "similitud": 0.28,
+    "por": "antes de la IA"
+   },
+   {
+    "a": "Calor extremo: anuncian máximas de 36°C entre Coquimbo y el Maule",
+    "b": "Aviso por altas temperaturas de hasta 36°C: revisa el pronóstico por región",
+    "similitud": 0.37,
+    "por": "antes de la IA"
+   },
+   {
+    "a": "La SNA participa en reunión de la CPC con el ministro de Minería por emergencia de Los Bronces",
+    "b": "Anglo American reconoce que siguen las filtraciones de ácido al estero San Francisco",
+    "similitud": 0.27,
+    "por": "antes de la IA"
+   },
+   {
+    "a": "El falso dilema entre medio ambiente e inversión",
+    "b": "Los Bronces: Cuando los fierros chillan...",
+    "similitud": 0.27,
+    "por": "antes de la IA"
+   }
+  ],
+  "divisiones": [
+   {
+    "grupo": "La semana en que la contaminación del Río Mapocho nos sobrepasó",
+    "fuentes": 126,
+    "subgrupos": 64,
+    "mayores": [
+     "Anglo American anuncia fondo de US$100 millones para afectados por contaminación del río M",
+     "La semana en que la contaminación del Río Mapocho nos sobrepasó",
+     "Anglo American reconoce que siguen las filtraciones de ácido al estero San Francisco",
+     "Propuestas de Gabriel Boric a José Antonio Kast por crisis en el Río Mapocho abren choque ",
+     "Anglo American y el Gobierno coordinarán compensaciones para los afectados por la crisis d"
+    ]
+   },
+   {
+    "grupo": "Mejores apps de apuestas en Chile en 2026",
+    "fuentes": 74,
+    "subgrupos": 19,
+    "mayores": [
+     "Con chilenos protagonistas: Seis hazañas que marcaron el deporte extremo en 2026",
+     "Rodrigo Rojas y Katherinne Wollermann conquistan el premio al Mejor de los Mejores 2026",
+     "Hitos de 2026: Los momentos deportivos que marcaron el año",
+     "El brutal desahogo de Yamila Reyna para despedir su 2026: apuntó a infierno que atravesó t",
+     "Los 10 mejores discos chilenos del 2026 según Rock & Pop"
+    ]
+   },
+   {
+    "grupo": "Será en Coquimbo: ANFP programó la Supercopa 2027",
+    "fuentes": 62,
+    "subgrupos": 11,
+    "mayores": [
+     "Erwin Padilla y El Rulo: Los encargados del humor en el Festival de la Serena 2027",
+     "Supercopa 2027 confirma sus horarios: Coquimbo abre con la U, Colo-Colo cierra con la UC",
+     "Ángeles Lasso advierte sobre el color que jamás deberías vestir para recibir el Año Nuevo ",
+     "Viña 2027: Cecilia Gutiérrez revela quién sería la segunda humorista confirmada para el Fe",
+     "Lo que viene en 2027: El calendario deportivo de próximo año"
+    ]
+   },
+   {
+    "grupo": "Calor extremo: anuncian máximas de 36°C entre Coquimbo y el Maule",
+    "fuentes": 57,
+    "subgrupos": 14,
+    "mayores": [
+     "Calor extremo: anuncian máximas de 36°C entre Coquimbo y el Maule",
+     "Ola de calor en el norte de Argentina dejó al menos 37 muertos en la semana de Navidad",
+     "Actualizan alerta de Meteorología por 'evento de altas temperaturas extremas': Revisa los ",
+     "Año Nuevo con calor extremo: DMC actualiza alerta meteorológica para seis regiones del paí",
+     "Hasta 36°C: Meteorología emite aviso por altas temperaturas para cinco regiones del país"
+    ]
+   },
+   {
+    "grupo": "SENAPRED declara Alerta Temprana Preventiva en la Región del Maule por riesgo de incendios forestale",
+    "fuentes": 53,
+    "subgrupos": 13,
+    "mayores": [
+     "Estudio identifica cuáles son las plantas invasoras que pueden agravar incendios forestale",
+     "Crisis climática, ajuste y abandono estatal. Alerta Roja en Salta capital y ningún plan",
+     "Golpe de calor y alerta por \"botón rojo\" en Año Nuevo: advierten riesgo crítico de incendi",
+     "SENAPRED declara Alerta Temprana Preventiva en la Región del Maule por riesgo de incendios",
+     "Alerta Roja en Villa Alemana por incendio forestal: ordenan evacuar sector"
+    ]
+   },
+   {
+    "grupo": "El falso dilema entre medio ambiente e inversión",
+    "fuentes": 53,
+    "subgrupos": 13,
+    "mayores": [
+     "\"No vamos a aceptar que se nos trate que venimos a mentir\": los fuertes cruces que marcaro",
+     "\"No le podemos seguir creyendo a Anglo American\": Alcaldesa de Las Condes pide que el Gobi",
+     "INDH oficia a ocho organismos por derrames de Los Bronces: previo a la crisis ya había adv",
+     "Superintendencia de Medio Ambiente solicitó autorización judicial para renovar la paraliza",
+     "PNL pide la salida del superintendente del Medio Ambiente por lobby a Collahuasi: \"No da g"
+    ]
+   },
+   {
+    "grupo": "Leandro Paredes se consagra como el mejor jugador de América: derrotó a Lionel Messi",
+    "fuentes": 43,
+    "subgrupos": 6,
+    "mayores": [
+     "Leandro Paredes venció a Messi y se alzó como el nuevo Rey de América",
+     "La reflexión de Matías Fernández a 20 años de ser elegido el Mejor de América",
+     "Colapinto hizo un balance del año: lo mejor, lo peor y su relación con Gasly",
+     "Patricia Rivera elige lo mejor de 2026: «La pantalla grande volvió a ser una gran pantalla",
+     "Los uruguayos incluidos en el once ideal de América de 2026"
+    ]
+   },
+   {
+    "grupo": "Alexis Sánchez quedaría a un paso de la U: rescindiría su contrato con CF Montreal",
+    "fuentes": 42,
+    "subgrupos": 18,
+    "mayores": [
+     "Alexis Sánchez celebró Navidad en Tocopilla junto a Alexandra Litvinova y su familia: así ",
+     "The New York Times reporta que Alexis Sánchez dejaría Montreal tras negociar la rescisión ",
+     "Alexis Sánchez rescinde contrato con Montréal y se acerca a la U",
+     "Cuiripa Premieres \"Divisible\": A Danced Fiction Exploring the Origin of Islands on Chile's",
+     "Cada vez más cerca de La U: revelan los plazos que tiene Alexis Sánchez para regresar a Ch"
+    ]
+   },
+   {
+    "grupo": "Tras apertura de bocatomas: Gobierno levanta restricción a la venta de lechugas regadas con aguas de",
+    "fuentes": 41,
+    "subgrupos": 8,
+    "mayores": [
+     "Ministra Chomali y crisis de agua: advirtió que agricultores podrían tener que “cambiar de",
+     "Tras apertura de bocatomas: Gobierno levanta restricción a la venta de lechugas regadas co",
+     "“Crónicamente tomando metales”: la preocupante revelación de la ministra May Chomali sobre",
+     "Anuncian reaperturas de todas las bocatomas del rio Mapocho",
+     "“Tenemos la certeza de que esta agua es segura para el riego”: Gobierno anuncia apertura d"
+    ]
+   }
+  ],
+  "casos": {
+   "Efectos de El Niño en Chile": [
+    "Efectos de El Niño en Sudamérica",
+    "Riesgo de incendios forestales por altas temperaturas"
+   ]
+  },
+  "continuidad": {
+   "siguen": 13,
+   "nuevas": 2,
    "sin_titulo_ia": 0
   }
  }

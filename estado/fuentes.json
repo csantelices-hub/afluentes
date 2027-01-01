@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-31",
- "titulares": 3297,
+ "fecha": "2027-01-01",
+ "titulares": 3412,
  "fuentes_sin_datos": [
   {
    "fuente": "FIMA",
@@ -15,25 +15,13 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "OLCA",
-   "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "ONG Ecosistemas",
-   "nicho": "ambientalismo",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
    "fuente": "TNT Sports Chile",
    "nicho": "futbol",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Emol Economía",
+   "fuente": "Cámara Nacional de Comercio",
    "nicho": "finanzas",
    "canal": "web",
    "motivo": "sin titulares"
@@ -57,73 +45,80 @@
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Odecu (consumidores)",
+   "fuente": "El Pincoyazo",
    "nicho": "hogar",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Confusam",
-   "nicho": "salud",
+   "fuente": "Colegio Médico Veterinario",
+   "nicho": "mascotas",
    "canal": "web",
    "motivo": "sin titulares"
   },
   {
-   "fuente": "Sociedad Chilena de Enfermedades Respiratorias",
-   "nicho": "salud",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Canal 2 San Antonio",
-   "nicho": "regiones",
-   "canal": "web",
-   "motivo": "sin titulares"
-  },
-  {
-   "fuente": "Radio Estrella del Mar",
+   "fuente": "Jesuitas Chile",
    "nicho": "fe",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Partido Republicano",
+   "nicho": "derecha",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "UDI",
+   "nicho": "derecha",
+   "canal": "web",
+   "motivo": "sin titulares"
+  },
+  {
+   "fuente": "Partido Socialista",
+   "nicho": "izquierda",
    "canal": "web",
    "motivo": "sin titulares"
   }
  ],
  "caidas_bruscas": [
-  "ANEF",
   "Picado TV Chile",
-  "Radio Santa María Aysén",
   "TVenserio"
  ],
  "google": {
-  "consultadas": 330,
+  "consultadas": 325,
   "fallidas": 0,
-  "caido": false
+  "caido": false,
+  "en_tope": [
+   "biobiochile.cl"
+  ]
  },
  "descartes_ruido": {
   "publicidad": 33,
-  "programa": 184,
-  "corto": 579,
-  "aviso legal": 30,
-  "no es noticia": 277,
-  "vacío": 330,
-  "producto": 12
+  "programa": 168,
+  "corto": 528,
+  "aviso legal": 1,
+  "vacío": 188,
+  "no es noticia": 222,
+  "producto": 5
  },
  "ejemplos_descarte": {
   "publicidad": [
-   "Bolavip Chile: Novibet bono de bienvenida: obtén hasta $100.000 CLP en Diciembre 2026",
+   "Bolavip Chile: Código de bono Coolbet “Cool…” válido en Enero 2027",
+   "Bolavip Chile: Código promocional Tonybet “BOLAVIP” $200.000 CLP en Enero 2027",
+   "Bolavip Chile: Código promocional BC.Game ‘bolatop’: válido Enero 2027",
+   "Bolavip Chile: Código promocional Novibet BOLAVIP: válido en Enero 2027",
+   "Bolavip Chile: Código promocional Estelarbet “BOLAVIP”: Hasta $200.000 CLP con tu primer depósito",
+   "Bolavip Chile: Código promocional Betsala Chile: BETTERS*** válido en Enero 2027",
+   "Bolavip Chile: Código promocional Betano BOLAVIP: 100% hasta $200.000 CLP en Enero 2027",
+   "Bolavip Chile: Código promocional Betfury: válido Enero 2027",
+   "Bolavip Chile: Código promocional Appuesta Chile (válido Enero 2027)",
+   "Bolavip Chile: BC Game bono de bienvenida: cómo aprovechar la casa de apuestas en Chile",
+   "Bolavip Chile: Novibet bono de bienvenida: obtén hasta $100.000 CLP en Enero 2027",
    "Bolavip Chile: Rojabet Casino en Chile: Guía completa de juegos y casino online",
-   "Bolavip Chile: Betsson bono de bienvenida: hasta $400.000 CLP para deportes o casino en Diciembre 2026",
-   "Bolavip Chile: Código promocional Rojabet ‘BOLAVIP’: válido en Diciembre 2026",
-   "Bolavip Chile: Jugabet bono de bienvenida: hasta $1.600.000 CLP en Diciembre 2026",
-   "Bolavip Chile: Estelarbet bono de bienvenida: 200% de tu depósito hasta $200.000 en Diciembre 2026",
-   "Bolavip Chile: Bono de bienvenida 1win: 500% hasta 480.000 + 500 giros gratis",
-   "Bolavip Chile: Código promocional Betinia Chile en Diciembre 2026",
-   "Bolavip Chile: 1xbet bono de bienvenida: $850.000 CLP en deportes para nuevos jugadores",
-   "Bolavip Chile: Mejores códigos promocionales de Chile Diciembre 2026",
-   "Bolavip Chile: Código promocional Stake VIPBOLA: 200% hasta $2.000 USD en Diciembre 2026",
-   "Bolavip Chile: Código promocional Fortunazo: bono de $500.000 CLP + Gran Rueda en casino",
-   "Bolavip Chile: Los mejores bonos de bienvenida de Chile en Diciembre 2026",
-   "Bolavip Chile: Código promocional Vida Vegas: hasta $150.000 CLP en tus dos primeros depósitos",
-   "Bolavip Chile: Código promocional Campeónbet 2026: hasta $150.000 CLP en bono de bienvenida"
+   "Bolavip Chile: Betsson bono de bienvenida: hasta $400.000 CLP para deportes o casino en Enero 2027",
+   "Bolavip Chile: Código promocional Rojabet ‘BOLAVIP’: válido en Enero 2027",
+   "Bolavip Chile: Jugabet bono de bienvenida: hasta $1.600.000 CLP en Enero 2027"
   ],
   "programa": [
    "Bolavip Chile: Darío Osorio titular: a qué hora y dónde ver Crystal Palace vs. Bournemouth en Chile",
@@ -134,72 +129,41 @@
    "Bolavip Chile: Dónde ver EN VIVO Fulham vs. Arsenal por la jornada 18 de la Premier League: TV y streaming online",
    "Bolavip Chile: Manchester United vs. Sunderland en vivo: dónde ver por TV y streaming online, por la jornada 18 de la Premier League",
    "Bolavip Chile: Newcastle vs. Nottingham Forest: horario y dónde ver en vivo y online en Chile, por la jornada 18 de la Premier League",
-   "Bolavip Chile: Everton vs. Man City en vivo: dónde ver por TV y streaming online, por la jornada 18 de la Premier League",
+   "Redgol: Resultados Loto hoy jueves 31 de diciembre: sorteo 5524 reparte $5.400 millones de pozo acumulado",
    "Redgol: Resultados Loto hoy martes 29 de diciembre: números ganadores sorteo 5523",
    "En Cancha: Ipswich Town vs. Chelsea: a qué hora juegan y dónde ver en vivo por Premier League",
-   "En Cancha: Coventry City vs. Brentford: a qué hora juegan y dónde ver en vivo por Premier League",
-   "En Cancha: Crystal Palace vs. Bournemouth: a qué hora juegan y dónde ver en vivo por Premier League",
-   "En Cancha: Fulham vs. Arsenal: a qué hora juegan y dónde ver en vivo por Premier League",
-   "En Cancha: Aston Villa vs. Liverpool: a qué hora juegan y dónde ver en vivo por Premier League"
+   "Al Aire Libre: ¿Quién transmite Burnley vs Sheffield United? Horario, canal y dónde ver EN VIVO por la Championship 2026",
+   "ESPN Chile: Resumen del partido Thunder 114-109 Heat (31 de Dic., 2026)",
+   "ESPN Chile: Lakers vs. Pelicans (31 de Dic., 2026) Resultados en Vivo",
+   "ESPN Chile: Resumen del partido Nets 129-105 Kings (31 de Dic., 2026)"
   ],
   "corto": [
-   "Bolavip Chile: VIDEO | Así juega Camilo Rey Domenech, el inminente segundo refuerzo de la Universidad de Chile",
-   "Expertas en Nada: INTENSA NAVIDAD",
-   "El Líbero: Lepra angloamericana",
-   "El Líbero: Un verdor terrible",
-   "El Líbero: Antes del Mapocho",
+   "Revista Paula: Oráculo Paula 2027",
    "El Líbero: Bye, bye, Blondie",
    "El Líbero: ¿Un nuevo octubrismo?",
    "El Líbero: ¡2026 CTM!",
    "El Líbero: Ticket de cambio",
    "El Líbero: Inteligencia sin brújula",
    "El Líbero: Cuentos de Navidad",
-   "El Líbero: Un cambio telúrico",
-   "El Líbero: Ver para creer",
-   "El Líbero: Payasadas Populistas",
-   "País Circular: Etiqueta: Parque Tricao"
+   "País Circular: Etiqueta: Patricio Parra",
+   "País Circular: Etiqueta: polietileno",
+   "País Circular: Etiqueta: Reinhard Genzel",
+   "País Circular: Etiqueta: Carolina Sangüesa",
+   "País Circular: Etiqueta: Centro Tecnológico",
+   "País Circular: Etiqueta: Karen Aguilera",
+   "País Circular: Etiqueta: Café circular",
+   "Fundación Glaciares Chilenos: 11"
   ],
   "aviso legal": [
-   "El Líbero: Orden de no pago: Banco BICE 30/12/2026",
-   "El Líbero: Orden de no pago: Banco BCI 29/12/2026",
-   "El Líbero: VIÑA CASA SILVA S.A. «CITACIÓN A JUNTA EXTRAORDINARIA DE ACCIONISTAS»",
-   "El Líbero: COLEGIO SAN JOSÉ DE CHICUREO REQUIERE PARA EL AÑO ESCOLAR 2027",
-   "El Líbero: Orden de no pago: Banco BICE 24/12/2026",
-   "El Líbero: CAMANCHACA CULTIVOS SUR S.A. «DISMINUCIÓN DE CAPITAL»",
-   "El Líbero: Orden de no pago: Banco BICE 29/12/2026",
-   "El Líbero: Orden de no pago: Banco BCI 24/12/2026",
-   "El Líbero: Orden de no pago: Banco BCI 28/12/2026",
-   "El Líbero: EXTRACTO: 5° JUZGADO CIVIL DE SANTIAGO, en autos caratulados MANTEROLA/VALDÉS, causa rol 140-2025",
-   "El Líbero: Orden de no pago: Banco BICE 24/12/2026",
-   "El Líbero: Orden de no pago: Banco BICE 29/12/2026",
-   "El Líbero: Orden de no pago: Banco BCI 24/12/2026",
-   "El Líbero: Orden de no pago: Banco BCI 28/12/2026",
-   "El Líbero: COLEGIO SAN JOSÉ DE CHICUREO REQUIERE PARA EL AÑO ESCOLAR 2027"
-  ],
-  "no es noticia": [
-   "Fundación Terram: Resumen de prensa – Página 2",
-   "Ladera Sur: Especial | 5 Rutas para hacer en bicicleta en Latinoamérica",
-   "Mongabay Latam: Especies amenazadas Archives - Página 50 de 52",
-   "Redgol: Redsport - Página 661",
-   "Redgol: Cristián Fajardo C. - Página 655",
-   "Redgol: César Vásquez - Página 522",
-   "Redgol: Franccesca Arnechino - Página 563",
-   "Redgol: Everton de Viña del Mar | Noticias de Hoy | Página 12",
-   "Redgol: Chile | Noticias de Hoy | Página 10",
-   "Redgol: Championship | Noticias de Hoy | Página 43",
-   "Redgol: La Magia Azul - Noticias del Club Universidad de Chile. | Página 963",
-   "Redgol: Copa Libertadores | Noticias de Hoy | Página 532",
-   "Redgol: Colo Colo | Noticias de Hoy | Página 2314",
-   "Redgol: Marcelo Díaz | Noticias de Hoy | Página 83",
-   "Redgol: Júrgen Klopp (NO USAR) | Noticias de Hoy | Página 4"
+   "El Líbero: SITES CHILES.A. «INSERTO»"
   ],
   "vacío": [
+   "OLCA: OLCA",
+   "OLCA: OLCA",
+   "OLCA: OLCA",
+   "OLCA: OLCA",
+   "OLCA: OLCA",
    "ESPN Chile: - ESPN Chile",
-   "PrensaFútbol: - PrensaFútbol",
-   "PrensaFútbol: - PrensaFútbol",
-   "PrensaFútbol: - PrensaFútbol",
-   "PrensaFútbol: - PrensaFútbol",
-   "PrensaFútbol: - PrensaFútbol",
    "PrensaFútbol: - PrensaFútbol",
    "PrensaFútbol: - PrensaFútbol",
    "PrensaFútbol: - PrensaFútbol",
@@ -210,28 +174,38 @@
    "PrensaFútbol: - PrensaFútbol",
    "PrensaFútbol: - PrensaFútbol"
   ],
+  "no es noticia": [
+   "País Circular: PERHC archivos",
+   "País Circular: ministro Diego Pardow archivos",
+   "Redgol: Felipe Pavez Farías - Página 385",
+   "Redgol: Redsport - Página 661",
+   "Redgol: Carlos Silva Rojas - Página 715",
+   "Redgol: Felipe Pavez Farías - Página 386",
+   "Redgol: Álexis Sánchez (NO USAR) | Noticias de Hoy | Página 135",
+   "Redgol: Matías Fernández Cordero | Noticias de Hoy | Página 6",
+   "Redgol: Brayan Cortés | Noticias de Hoy | Página 87",
+   "Redgol: Copa Sudamericana | Noticias de Hoy | Página 214",
+   "Redgol: La Magia Azul - Noticias del Club Universidad de Chile. | Página 964",
+   "Redgol: Unión Española | Noticias de Hoy | Página 199",
+   "Redgol: Luis Marcoleta | Noticias de Hoy | Página 4",
+   "Redgol: Maximiliano Falcón | Noticias de Hoy | Página 70",
+   "Redgol: Copa Chile | Noticias de Hoy | Página 239"
+  ],
   "producto": [
-   "PrensaFútbol: Código bonus bet365 “PRENSA365“: válido en Diciembre 2026 en Chile",
-   "Colegio Médico: DSC08335",
-   "Colegio Médico: DSC07576",
-   "Colegio Médico: DSC07848",
-   "Colegio Médico: DSC07587",
-   "Colegio Médico: DSC07594",
-   "Colegio Médico: DSC07419",
-   "Colegio Médico: DSC07221",
-   "Colegio Médico: DSC08337",
-   "Colegio Médico: DSC07711",
+   "ADN Radio: Tío Rene sorprende con radical cambio de look para recibir el 2027: “Quedaron buenos los porcelanatos de 60x60”",
+   "Colegio Médico: DSC06989",
    "Le Monde Diplomatique Chile: Valdivia: contra el proyecto Nueva Línea 2x220 kV Gamboa–Chonchi, de la empresa SAESA",
-   "Interferencia: 249801_1_5c5bb58a9668d-740x430-1.jpeg"
+   "Interferencia: movilizacion-ciudadana-del-8-de-abril-en-defensa-de-los-glaciares-argentina-foto-cortesia-santiago-pellegrini-1200x800.j",
+   "La Estrella de Iquique: Zona Franca fortalece el Plan 3x7 junto a gremios turísticos, gastronómicos y hoteleros de Tarapacá"
   ]
  },
  "instagram": {
-  "publicaciones": 528,
+  "publicaciones": 70,
   "cuentas_con_error": 0,
-  "consultas": 80,
-  "pendientes": 370,
+  "consultas": 73,
+  "pendientes": 377,
   "en_pausa": 0,
-  "parada": "presupuesto de 80 consultas",
+  "parada": "Meta informa 85% del tope usado",
   "al_dia": 55
  }
 }

@@ -904,6 +904,45 @@
    "entrada": 596439,
    "salida": 82361,
    "llamadas": 126
+  },
+  {
+   "fecha": "2027-01-01",
+   "por_tarea": {
+    "agenda": {
+     "llamadas": 60,
+     "entrada": 234466,
+     "salida": 48106,
+     "cache": 156114
+    },
+    "narrativas": {
+     "llamadas": 46,
+     "entrada": 264024,
+     "salida": 12912
+    },
+    "fusion": {
+     "llamadas": 4,
+     "entrada": 23814,
+     "salida": 441
+    },
+    "casos": {
+     "llamadas": 1,
+     "entrada": 2480,
+     "salida": 76
+    },
+    "titulos": {
+     "llamadas": 1,
+     "entrada": 488,
+     "salida": 56
+    },
+    "lectura": {
+     "llamadas": 1,
+     "entrada": 9416,
+     "salida": 1404
+    }
+   },
+   "entrada": 534688,
+   "salida": 62995,
+   "llamadas": 113
   }
  ]
 }

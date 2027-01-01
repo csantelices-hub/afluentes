@@ -1583,9 +1583,9 @@
  },
  "inte-f9e0cc1b7b86": {
   "nombre": "Ataque militar de Estados Unidos a Cuba",
-  "busqueda": "ataque Cuba",
+  "busqueda": "Cuba ataque",
   "marco": "conflicto",
-  "resumen": "Estados Unidos lanzó un ataque militar contra Cuba, con bombardeos en la bahía de La Habana y un herido reportado, y varios países y actores reaccionaron con condenas.",
+  "resumen": "Estados Unidos lanzó un ataque militar contra Cuba, con bombardeos en la bahía de La Habana y al menos un herido reportado, lo que generó condenas de gobiernos, organizaciones y figuras públicas y protestas en varias ciudades.",
   "por": "ia"
  },
  "ener-736d567b3a1b": {
@@ -1708,17 +1708,17 @@
   "por": "ia"
  },
  "prob-462f7ba168c0": {
-  "nombre": "Corte Suprema remueve a 18 jueces por licencias médicas",
-  "busqueda": "jueces removidos",
+  "nombre": "Remoción de 18 jueces por viajes con licencia médica",
+  "busqueda": "jueces licencias médicas",
   "marco": "responsabilidad",
-  "resumen": "La Corte Suprema acordó remover a 18 jueces que viajaron al extranjero mientras estaban con licencia médica, y notificó la medida tras constatar los viajes.",
+  "resumen": "La Corte Suprema removió a 18 jueces tras constatar que viajaron al extranjero mientras estaban con licencia médica, y la Asociación de Magistrados cuestionó la medida por vulneración al debido proceso.",
   "por": "ia"
  },
  "salu-923c8f3e553e": {
-  "nombre": "Estado de salud de la diputada Gloria Naveillán",
-  "busqueda": "Gloria Naveillán",
+  "nombre": "Salud de la diputada Gloria Naveillan hospitalizada",
+  "busqueda": "Gloria Naveillan",
   "marco": "salud",
-  "resumen": "La diputada Gloria Naveillán (Partido Nacional Libertario) permanece hospitalizada en estado grave, en coma inducido y conectada a ventilación mecánica, según informó su partido y familiares.",
+  "resumen": "La diputada del Partido Nacional Libertario Gloria Naveillan permanece hospitalizada en grave estado de salud, con reportes de coma inducido y conexión a ventilación mecánica en el Instituto Nacional del Tórax.",
   "por": "ia"
  },
  "inte-43979bb1fc2b": {
@@ -1837,7 +1837,7 @@
   "nombre": "Evacuación de Torre Titanium por sobres sospechosos",
   "busqueda": "Torre Titanium",
   "marco": "seguridad",
-  "resumen": "Carabineros (GOPE) evacuó preventivamente la Torre Titanium, en Las Condes, por sobres sospechosos dirigidos a ejecutivos de Anglo American, y tras revisarlos se descartaron explosivos.",
+  "resumen": "Personal del GOPE de Carabineros llegó a las oficinas de Anglo American en la Torre Titanium, en Las Condes, y se evacuó el edificio tras el hallazgo de sobres sospechosos dirigidos a ejecutivos de la empresa.",
   "por": "ia"
  },
  "esti-bd2cffa46732": {
@@ -1904,10 +1904,10 @@
   "por": "ia"
  },
  "medi-d94a43e7bcf3": {
-  "nombre": "Prohibición de baño por fragata portuguesa en playas",
+  "nombre": "Prohibición de baño por fragata portuguesa en Chile",
   "busqueda": "fragata portuguesa",
   "marco": "seguridad",
-  "resumen": "Autoridades sanitarias han prohibido el baño en numerosas playas de Chile por la presencia de fragata portuguesa, con cifras que varían entre comunas y regiones según los balances de cada día.",
+  "resumen": "Las seremis de Salud han prohibido el baño en decenas de playas de varias regiones de Chile por la presencia de fragata portuguesa, y en algunos sectores han levantado después la restricción.",
   "por": "ia"
  },
  "medi-bd49f4a279a2": {
@@ -1932,10 +1932,10 @@
   "por": "ia"
  },
  "medi-8bec75cf8839": {
-  "nombre": "Fondo de US$100 millones de Anglo American por el Mapocho",
+  "nombre": "Fondo de US$100 millones de Anglo American",
   "busqueda": "Anglo American",
   "marco": "responsabilidad",
-  "resumen": "Anglo American anunció un fondo de US$100 millones para los afectados por la contaminación del río Mapocho originada en Los Bronces.",
+  "resumen": "Anglo American anunció un fondo de US$100 millones para personas, agricultores y empresas afectadas por el derrame de Los Bronces en el río Mapocho, que el Gobierno y gremios como la SNA consideran insuficiente o solo un primer paso.",
   "por": "ia"
  },
  "medi-8246b59471e1": {
@@ -1988,17 +1988,17 @@
   "por": "ia"
  },
  "vivi-8a75bb278dd9": {
-  "nombre": "Balance de fallecidos en Navidad",
+  "nombre": "Balance de tránsito del fin de semana de Navidad",
   "busqueda": "balance Navidad",
   "marco": "seguridad",
-  "resumen": "Carabineros informa en sucesivos balances las cifras de fallecidos, lesionados, accidentes y detenidos en las carreteras durante el fin de semana de Navidad.",
+  "resumen": "Carabineros informa las cifras de fallecidos, lesionados, detenidos y fiscalizaciones en accidentes de tránsito durante el fin de semana largo de Navidad, con balances actualizados a nivel nacional y regional.",
   "por": "ia"
  },
  "inte-02ef78d30483": {
-  "nombre": "Ataque de Estados Unidos a Cuba y respuesta de Díaz-Canel",
-  "busqueda": "Díaz-Canel",
+  "nombre": "Ataque de Estados Unidos a Cuba",
+  "busqueda": "Cuba Díaz-Canel",
   "marco": "conflicto",
-  "resumen": "Estados Unidos atacó la isla de Cuba, y el presidente Miguel Díaz-Canel calificó la acción de \"limitada\" e \"injustificada\", anunció que las Fuerzas Armadas están en disposición combativa y descartó una rendición o negociación.",
+  "resumen": "El presidente cubano Miguel Díaz-Canel condenó el ataque militar de Estados Unidos contra la isla, calificándolo de limitado e injustificado, y advirtió que Cuba responderá a nuevas agresiones.",
   "por": "ia"
  },
  "vivi-80ab25b0e98e": {
@@ -2013,6 +2013,139 @@
   "busqueda": "alerta amarilla",
   "marco": "seguridad",
   "resumen": "Senapred declara alertas amarillas en distintas regiones de Chile por calor intenso y, en el norte, por lluvias que activaron quebradas, obligaron a evacuar sectores de Tocopilla y cortaron la Ruta 1; en Puerto Montt, la alerta por falla en el agua potable se levantó tras confirmar que el agua era apta para consumo.",
+  "por": "ia"
+ },
+ "medi-fb24f6aecce3": {
+  "nombre": "Paralización de la mina Los Bronces",
+  "busqueda": "Los Bronces",
+  "marco": "responsabilidad",
+  "resumen": "La Superintendencia del Medio Ambiente y el Tribunal Ambiental extendieron la paralización de la faena Los Bronces, de Anglo American, hasta el 15 de enero. Los medios de derecha lo presentan como una decisión de las autoridades, y los de izquierda destacan las filtraciones durante Navidad y el pago de remuneraciones a los trabajadores.",
+  "por": "ia"
+ },
+ "medi-1c0580350c93": {
+  "nombre": "Efectos de El Niño en Sudamérica",
+  "busqueda": "El Niño",
+  "marco": "seguridad",
+  "resumen": "Lluvias, inundaciones, calor extremo y alteraciones del océano asociados al fenómeno de El Niño han dejado fallecidos, evacuados y pérdidas agrícolas y pesqueras en Ecuador, Perú, Bolivia, Paraguay, Argentina y Chile.",
+  "por": "ia"
+ },
+ "medi-db773b294539": {
+  "nombre": "Emergencia hídrica del Mapocho por Los Bronces",
+  "busqueda": "Mapocho",
+  "marco": "seguridad",
+  "resumen": "El Gobierno confirmó que las sanitarias pueden captar agua para consumo humano y habilitó una plataforma del Minsal para monitorear la calidad del agua del río Mapocho tras la emergencia asociada a Los Bronces. Anglo American afirma que los volúmenes filtrados no han afectado la calidad del agua del río.",
+  "por": "ia"
+ },
+ "medi-276ef2614c49": {
+  "nombre": "Crisis del Mapocho por contaminación minera",
+  "busqueda": "Mapocho",
+  "marco": "conflicto",
+  "resumen": "Tras la filtración en las barreras de Los Bronces, Anglo American enfrenta responsabilidades por la contaminación con manganeso del río Mapocho, y Aguas Andinas mantiene seis plantas de agua potable paralizadas hasta lograr estabilidad.",
+  "por": "ia"
+ },
+ "medi-784f7d7f6c3f": {
+  "nombre": "Crisis ambiental por derrames de Los Bronces en el Mapocho",
+  "busqueda": "Mapocho",
+  "marco": "conflicto",
+  "resumen": "El Gobierno descarta decretar estado de catástrofe por los derrames de la faena Los Bronces que contaminan el río Mapocho, mientras el gobernador Orrego, diputados y exautoridades lo exigen.",
+  "por": "ia"
+ },
+ "ener-18de5d3eafde": {
+  "nombre": "Inversiones mineras y energéticas aprobadas en el SEIA",
+  "busqueda": "BHP Escondida",
+  "marco": "economia",
+  "resumen": "Las autoridades aprobaron ambientalmente la mayor Declaración de Impacto Ambiental de la historia de Chile, de BHP en Escondida, por US$5.150 millones, en el marco de otras inversiones energéticas y mineras ingresadas al SEIA.",
+  "por": "ia"
+ },
+ "medi-d80a59e6d2ff": {
+  "nombre": "Contaminación del río Maipo por metales y manganeso",
+  "busqueda": "río Maipo",
+  "marco": "conflicto",
+  "resumen": "Seremi de Salud y autoridades de Valparaíso detectaron manganeso y otros metales sobre la norma de riego en el río Maipo, y el gobernador Mundaca presentó una denuncia ante la Fiscalía y pidió alerta sanitaria en San Antonio. Los medios de derecha y el gobierno, en cambio, cuestionan a Mundaca y la DGA responde a los estudios.",
+  "por": "ia"
+ },
+ "medi-e04abbc16dab": {
+  "nombre": "Contaminación del río Mapocho atribuida a Anglo American",
+  "busqueda": "Mapocho",
+  "marco": "responsabilidad",
+  "resumen": "La Superintendencia del Medio Ambiente atribuye a Anglo American la contaminación del río Mapocho de 2025, lo que motiva querellas de municipios, marchas y preocupación por el consumo de hortalizas y el abastecimiento de agua.",
+  "por": "ia"
+ },
+ "medi-52c4a557a2f3": {
+  "nombre": "Descargas de Los Bronces al Mapocho",
+  "busqueda": "Los Bronces",
+  "marco": "responsabilidad",
+  "resumen": "El gobierno y Anglo American descartan nuevas descargas desde Los Bronces al Mapocho, aunque reconocen escurrimientos remanentes, mientras la SMA contabiliza 17 episodios y se mantiene la paralización de la faena.",
+  "por": "ia"
+ },
+ "medi-5c9a60480616": {
+  "nombre": "Riesgo de incendios forestales por altas temperaturas",
+  "busqueda": "incendios forestales",
+  "marco": "seguridad",
+  "resumen": "Regiones de todo el país activan alertas y llamados a prevenir incendios forestales ante las altas temperaturas previstas para las celebraciones de fin de año.",
+  "por": "ia"
+ },
+ "ener-6eb78bd39128": {
+  "nombre": "Aranceles de Trump al cobre y producción chilena",
+  "busqueda": "cobre Chile",
+  "marco": "economia",
+  "resumen": "Chile registra alzas mensuales consecutivas en su producción de cobre, mientras el anuncio de un arancel de 15% a este metal por parte de Estados Unidos genera preocupación en el gobierno y el sector minero.",
+  "por": "ia"
+ },
+ "econ-575a816bf2fe": {
+  "nombre": "Arancel del 15% de Trump al cobre refinado",
+  "busqueda": "arancel cobre",
+  "marco": "economia",
+  "resumen": "Estados Unidos impone un arancel del 15% al cobre refinado importado desde el 1 de enero de 2027, que subirá al 30% en 2028, con impacto para Chile. Gobierno, Cancillería y gremios anuncian gestiones ante Washington.",
+  "por": "ia"
+ },
+ "econ-0c07177da5f1": {
+  "nombre": "Bono Extraordinario de Apoyo a la Niñez",
+  "busqueda": "Bono niñez",
+  "marco": "economia",
+  "resumen": "El Congreso aprobó el Bono Extraordinario de Apoyo a la Niñez, de hasta $100.000 por hijo, que beneficiará a cerca de 2,9 millones de niños y adolescentes, con pago previsto para enero de 2027.",
+  "por": "ia"
+ },
+ "econ-c8ae8f378eb5": {
+  "nombre": "Exención de contribuciones para adultos mayores",
+  "busqueda": "exención contribuciones",
+  "marco": "economia",
+  "resumen": "El Gobierno amplió el plazo para que personas mayores de 65 años soliciten la exención del 100% de las contribuciones de su vivienda principal, con requisitos como regularizar deudas de CAE y contribuciones.",
+  "por": "ia"
+ },
+ "tecn-ec1261169fe2": {
+  "nombre": "Inteligencia artificial en Chile: debate y usos",
+  "busqueda": "inteligencia artificial",
+  "marco": "conflicto",
+  "resumen": "Medios chilenos publicaron durante la última semana notas y columnas sobre la inteligencia artificial: balances de 2026, usos en empresas, salud, minería, educación y literatura, además de debates sobre empleo, riesgos y su regulación. Los titulares no comparten un hecho único, sino un mismo tema amplio.",
+  "por": "ia"
+ },
+ "segu-cb162f16f8b3": {
+  "nombre": "Venta ilegal de fuegos artificiales antes de Año Nuevo",
+  "busqueda": "fuegos artificiales",
+  "marco": "seguridad",
+  "resumen": "Autoridades y policías fiscalizan la venta ilegal de fuegos artificiales en distintas ciudades de Chile antes de Año Nuevo, con decomisos, detenciones y cámaras de vigilancia.",
+  "por": "ia"
+ },
+ "ener-vcc479507826": {
+  "nombre": "Nombramiento de Andrés Roccatagliata en ENAP",
+  "busqueda": "Roccatagliata ENAP",
+  "marco": "responsabilidad",
+  "resumen": "El presidente José Antonio Kast designó a Andrés Roccatagliata como presidente del directorio de ENAP, tras la salida de Cristián Muga, y Consuelo Raby asumió de forma interina mientras tanto.",
+  "por": "ia"
+ },
+ "salu-vfd556fd14cc": {
+  "nombre": "Alertas alimentarias de Minsal por pimienta y queso",
+  "busqueda": "Minsal alerta",
+  "marco": "seguridad",
+  "resumen": "Minsal emitió alertas alimentarias por semilla tóxica en una marca de pimienta importada y por listeria en queso de cabeza distribuido en tres regiones. Los titulares sobre la muerte de la madre de Pato Pimienta no tratan de estas alertas y quedan fuera.",
+  "por": "ia"
+ },
+ "econ-v519e904f5d5": {
+  "nombre": "Alza de TAG y peajes desde enero de 2027",
+  "busqueda": "TAG peajes",
+  "marco": "economia",
+  "resumen": "Desde el 1 de enero de 2027 suben las tarifas de TAG y peajes en autopistas concesionadas, con un reajuste de referencia de 4,8% asociado al IPC, aunque algunas autopistas tendrán rebajas y otras alzas de hasta 8,5% o 12,5%. La Confederación de Dueños de Camiones critica el alza como un \"nuevo golpe\" para el sector, mientras diputados del PDG la describen como un impuesto encubierto.",
   "por": "ia"
  }
 }
