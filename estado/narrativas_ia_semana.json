@@ -12,7 +12,8 @@
      86
     ],
     "queda": true,
-    "motivo": "la IA dijo mezcla, pero 100 % de la muestra es la misma noticia"
+    "motivo": "la IA dijo mezcla, pero 100 % de la muestra es la misma noticia",
+    "ejemplos": []
    },
    {
     "id": "medi-df520cfb6cb0",
@@ -23,7 +24,8 @@
      41
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "depo-33eb673ad2de",
@@ -34,7 +36,8 @@
      0
     ],
     "queda": false,
-    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)",
+    "ejemplos": []
    },
    {
     "id": "medi-babcecf7c1d9",
@@ -45,7 +48,8 @@
      36
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "medi-cb5217cc2323",
@@ -56,7 +60,8 @@
      14
     ],
     "queda": false,
-    "motivo": "mezcla (28 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (28 % de la muestra en la noticia principal)",
+    "ejemplos": []
    },
    {
     "id": "medi-2aed00c3ab14",
@@ -67,7 +72,8 @@
      40
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "medi-7146f31b744c",
@@ -78,7 +84,8 @@
      32
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "otro-079e181e0b32",
@@ -89,7 +96,8 @@
      0
     ],
     "queda": false,
-    "motivo": "la IA no le pudo poner nombre"
+    "motivo": "la IA no le pudo poner nombre",
+    "ejemplos": []
    },
    {
     "id": "econ-cf98929c6c46",
@@ -100,7 +108,8 @@
      29
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "ener-757b77fcd27b",
@@ -111,7 +120,8 @@
      12
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "otro-ef772ec25e95",
@@ -122,7 +132,8 @@
      3
     ],
     "queda": false,
-    "motivo": "mezcla (8 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (8 % de la muestra en la noticia principal)",
+    "ejemplos": []
    },
    {
     "id": "econ-64e05ff5f656",
@@ -133,7 +144,8 @@
      26
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "trab-1dcbed5de72a",
@@ -144,7 +156,8 @@
      26
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "prob-0c8176f00e66",
@@ -155,7 +168,8 @@
      26
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "gobi-ade40d9d5ae6",
@@ -166,7 +180,8 @@
      24
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "gobi-2fadfd4fa381",
@@ -177,7 +192,8 @@
      24
     ],
     "queda": true,
-    "motivo": "la IA dijo mezcla, pero 100 % de la muestra es la misma noticia"
+    "motivo": "la IA dijo mezcla, pero 100 % de la muestra es la misma noticia",
+    "ejemplos": []
    },
    {
     "id": "gobi-7c8223649a06",
@@ -188,7 +204,8 @@
      17
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "prob-2aaa9e309907",
@@ -199,7 +216,8 @@
      23
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "segu-616d4dbb41f1",
@@ -210,7 +228,8 @@
      0
     ],
     "queda": false,
-    "motivo": "la IA no le pudo poner nombre"
+    "motivo": "la IA no le pudo poner nombre",
+    "ejemplos": []
    },
    {
     "id": "econ-1b294e8f839d",
@@ -221,7 +240,8 @@
      22
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "medi-4995d5ec9d1d",
@@ -232,7 +252,8 @@
      24
     ],
     "queda": true,
-    "motivo": "la IA dijo mezcla, pero 68 % de la muestra es la misma noticia"
+    "motivo": "la IA dijo mezcla, pero 68 % de la muestra es la misma noticia",
+    "ejemplos": []
    },
    {
     "id": "ener-819a3473ef89",
@@ -243,7 +264,8 @@
      11
     ],
     "queda": false,
-    "motivo": "mezcla (28 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (28 % de la muestra en la noticia principal)",
+    "ejemplos": []
    },
    {
     "id": "medi-2942c4590e60",
@@ -254,7 +276,8 @@
      23
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    }
   ],
   "uniones": [
@@ -297,7 +320,8 @@
      81
     ],
     "queda": false,
-    "motivo": "la IA no le pudo poner nombre"
+    "motivo": "la IA no le pudo poner nombre",
+    "ejemplos": []
    },
    {
     "id": "depo-8266cf28bffc",
@@ -308,7 +332,8 @@
      48
     ],
     "queda": false,
-    "motivo": "criterio del equipo: deporte o farándula sin debate público"
+    "motivo": "criterio del equipo: deporte o farándula sin debate público",
+    "ejemplos": []
    },
    {
     "id": "otro-c56e2ac0f37e",
@@ -319,7 +344,8 @@
      51
     ],
     "queda": false,
-    "motivo": "criterio del equipo: efeméride sin anuncio ni polémica"
+    "motivo": "criterio del equipo: efeméride sin anuncio ni polémica",
+    "ejemplos": []
    },
    {
     "id": "medi-7146f31b744c",
@@ -330,7 +356,8 @@
      0
     ],
     "queda": false,
-    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)",
+    "ejemplos": []
    },
    {
     "id": "medi-5bd1b136923d",
@@ -341,7 +368,8 @@
      40
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "medi-b87662a5f5c1",
@@ -352,7 +380,8 @@
      0
     ],
     "queda": false,
-    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)",
+    "ejemplos": []
    },
    {
     "id": "medi-4995d5ec9d1d",
@@ -363,7 +392,8 @@
      26
     ],
     "queda": true,
-    "motivo": "la IA dijo mezcla, pero 68 % de la muestra es la misma noticia"
+    "motivo": "la IA dijo mezcla, pero 68 % de la muestra es la misma noticia",
+    "ejemplos": []
    },
    {
     "id": "medi-078b572d3786",
@@ -374,7 +404,8 @@
      38
     ],
     "queda": true,
-    "motivo": "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas"
+    "motivo": "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas",
+    "ejemplos": []
    },
    {
     "id": "ener-fae9cffbdebd",
@@ -385,7 +416,8 @@
      5
     ],
     "queda": false,
-    "motivo": "mezcla (10 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (10 % de la muestra en la noticia principal)",
+    "ejemplos": []
    },
    {
     "id": "econ-cf98929c6c46",
@@ -396,7 +428,8 @@
      30
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "econ-64e05ff5f656",
@@ -407,7 +440,8 @@
      29
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "trab-8e7469b2570a",
@@ -418,7 +452,8 @@
      26
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "otro-ef772ec25e95",
@@ -429,7 +464,8 @@
      25
     ],
     "queda": false,
-    "motivo": "criterio del equipo: efeméride sin anuncio ni polémica"
+    "motivo": "criterio del equipo: efeméride sin anuncio ni polémica",
+    "ejemplos": []
    },
    {
     "id": "prob-2aaa9e309907",
@@ -440,7 +476,8 @@
      24
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "gobi-28c3c1f45242",
@@ -451,7 +488,8 @@
      22
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "gobi-2fadfd4fa381",
@@ -462,7 +500,8 @@
      22
     ],
     "queda": true,
-    "motivo": "la IA dijo mezcla, pero 92 % de la muestra es la misma noticia"
+    "motivo": "la IA dijo mezcla, pero 92 % de la muestra es la misma noticia",
+    "ejemplos": []
    },
    {
     "id": "econ-db7d2806a803",
@@ -473,7 +512,8 @@
      22
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "prob-3af2bb49f616",
@@ -484,7 +524,8 @@
      22
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "tecn-bc6162a75cda",
@@ -495,7 +536,8 @@
      3
     ],
     "queda": false,
-    "motivo": "mezcla (12 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (12 % de la muestra en la noticia principal)",
+    "ejemplos": []
    },
    {
     "id": "ener-cd3a13ec8d58",
@@ -506,7 +548,8 @@
      17
     ],
     "queda": true,
-    "motivo": "la IA dijo mezcla, pero 78 % de la muestra es la misma noticia"
+    "motivo": "la IA dijo mezcla, pero 78 % de la muestra es la misma noticia",
+    "ejemplos": []
    },
    {
     "id": "medi-5ca16a8a9880",
@@ -517,7 +560,8 @@
      41
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "medi-79d043490f78",
@@ -528,7 +572,8 @@
      40
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "medi-27cc0aa10444",
@@ -539,7 +584,8 @@
      2
     ],
     "queda": false,
-    "motivo": "mezcla (5 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (5 % de la muestra en la noticia principal)",
+    "ejemplos": []
    }
   ],
   "uniones": [
@@ -582,7 +628,8 @@
      58
     ],
     "queda": true,
-    "motivo": "la IA dijo mezcla, pero 85 % de la muestra es la misma noticia"
+    "motivo": "la IA dijo mezcla, pero 85 % de la muestra es la misma noticia",
+    "ejemplos": []
    },
    {
     "id": "medi-4c62d9d12212",
@@ -593,7 +640,8 @@
      40
     ],
     "queda": false,
-    "motivo": "la IA no le pudo poner nombre"
+    "motivo": "la IA no le pudo poner nombre",
+    "ejemplos": []
    },
    {
     "id": "otro-c56e2ac0f37e",
@@ -604,7 +652,8 @@
      0
     ],
     "queda": false,
-    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)",
+    "ejemplos": []
    },
    {
     "id": "depo-1b3965fc2694",
@@ -615,7 +664,8 @@
      0
     ],
     "queda": false,
-    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)",
+    "ejemplos": []
    },
    {
     "id": "medi-7146f31b744c",
@@ -626,7 +676,8 @@
      29
     ],
     "queda": true,
-    "motivo": "la IA dijo mezcla, pero 70 % de la muestra es la misma noticia"
+    "motivo": "la IA dijo mezcla, pero 70 % de la muestra es la misma noticia",
+    "ejemplos": []
    },
    {
     "id": "medi-4995d5ec9d1d",
@@ -637,7 +688,8 @@
      25
     ],
     "queda": true,
-    "motivo": "la IA dijo mezcla, pero 60 % de la muestra es la misma noticia"
+    "motivo": "la IA dijo mezcla, pero 60 % de la muestra es la misma noticia",
+    "ejemplos": []
    },
    {
     "id": "medi-f2c32b5b28f4",
@@ -648,7 +700,8 @@
      40
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "medi-3e36834b2b51",
@@ -659,7 +712,8 @@
      0
     ],
     "queda": false,
-    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)",
+    "ejemplos": []
    },
    {
     "id": "econ-cf98929c6c46",
@@ -670,7 +724,8 @@
      31
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "ener-757b77fcd27b",
@@ -681,7 +736,8 @@
      0
     ],
     "queda": false,
-    "motivo": "la IA no le pudo poner nombre"
+    "motivo": "la IA no le pudo poner nombre",
+    "ejemplos": []
    },
    {
     "id": "otro-ef772ec25e95",
@@ -692,7 +748,8 @@
      0
     ],
     "queda": false,
-    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)",
+    "ejemplos": []
    },
    {
     "id": "gobi-64e946d3b523",
@@ -703,7 +760,8 @@
      24
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "econ-f05a6ea9dc66",
@@ -714,7 +772,8 @@
      24
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "gobi-2aaa9e309907",
@@ -725,7 +784,8 @@
      23
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "econ-feba32271285",
@@ -736,7 +796,8 @@
      0
     ],
     "queda": false,
-    "motivo": "mezcla (0 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (0 % de la muestra en la noticia principal)",
+    "ejemplos": []
    },
    {
     "id": "trab-c3cb31705973",
@@ -747,7 +808,8 @@
      21
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "tecn-0b7943f141f1",
@@ -758,7 +820,8 @@
      16
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "prob-3af2bb49f616",
@@ -769,7 +832,8 @@
      12
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "ener-5c312afb1cd5",
@@ -780,7 +844,8 @@
      8
     ],
     "queda": false,
-    "motivo": "mezcla (33 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (33 % de la muestra en la noticia principal)",
+    "ejemplos": []
    },
    {
     "id": "ener-cd3a13ec8d58",
@@ -791,7 +856,8 @@
      19
     ],
     "queda": true,
-    "motivo": "la IA dijo mezcla, pero 84 % de la muestra es la misma noticia"
+    "motivo": "la IA dijo mezcla, pero 84 % de la muestra es la misma noticia",
+    "ejemplos": []
    },
    {
     "id": "medi-ad7adb628b43",
@@ -802,7 +868,8 @@
      0
     ],
     "queda": false,
-    "motivo": "la IA no le pudo poner nombre"
+    "motivo": "la IA no le pudo poner nombre",
+    "ejemplos": []
    },
    {
     "id": "medi-125be268545f",
@@ -813,7 +880,8 @@
      30
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "medi-56a4835e0dbb",
@@ -824,7 +892,8 @@
      22
     ],
     "queda": true,
-    "motivo": "coherente"
+    "motivo": "coherente",
+    "ejemplos": []
    },
    {
     "id": "medi-18711a4e7e6a",
@@ -835,7 +904,8 @@
      15
     ],
     "queda": false,
-    "motivo": "mezcla (55 % de la muestra en la noticia principal)"
+    "motivo": "mezcla (55 % de la muestra en la noticia principal)",
+    "ejemplos": []
    }
   ],
   "uniones": [
@@ -896,9 +966,7 @@
     "queda": false,
     "motivo": "grupo grande con varios hechos distintos (57 fuentes; por ejemplo, todo un caso): sus titulares se vuelven a agrupar si faltan narrativas",
     "ejemplos": [
-     "Feliz navidad a todos!! 🎄❤️",
-     "✨ ¡UNA MUY FELIZ NAVIDAD LES DESEA REDGOL! 🎄",
-     "¡FELIZ NAVIDAD PARA TODOS! 🎄🎅"
+     "(solo Instagram)"
     ]
    },
    {
@@ -912,9 +980,7 @@
     "queda": false,
     "motivo": "grupo grande con varios hechos distintos (56 fuentes; por ejemplo, todo un caso): sus titulares se vuelven a agrupar si faltan narrativas",
     "ejemplos": [
-     "La especial Navidad de Fernando Solabarrieta e Ivette Vergara tras complejo proceso del animador",
-     "❤️🎄 ¡Una Navidad muy especial para pauli_isabella y matiastorresgh ✨!",
-     "🎅🏼✨ Esta Navidad recibimos una visita muy especial en Megamedia 👀🫣"
+     "La especial Navidad de Fernando Solabarrieta e Ivette Vergara tras complejo proceso del animador"
     ]
    },
    {
@@ -929,7 +995,6 @@
     "motivo": "coherente",
     "ejemplos": [
      "Alcalde de Peñaflor por calidad del agua tras contaminación del Mapocho: “No podemos tener ninguna seguridad",
-     "🚰 #Atacama | ¿Qué agua están consumiendo los vecinos de Vallenar?",
      "Todo sobre contaminación agua"
     ]
    },
@@ -960,9 +1025,7 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "\"Las comunicaciones puede que no hayan sido las mejores\": el \"mea culpa\" de la ministra May Chomali tras los derrames en el río Mapocho",
-     "🔴La ministra de Salud, May Chomali, levantó la prohibición de venta de lechugas afectadas por la emergencia en el río Mapocho y autorizó rea",
-     "🔴La ministra de Salud, May Chomali, anunció el levantamiento de la restricción de venta de lechugas regadas con aguas del río Mapocho, tras "
+     "\"Las comunicaciones puede que no hayan sido las mejores\": el \"mea culpa\" de la ministra May Chomali tras los derrames en el río Mapocho"
     ]
    },
    {
@@ -1009,8 +1072,7 @@
     "motivo": "efeméride, pero con 29 fuentes: queda",
     "ejemplos": [
      "Pasó el Viejito Pascuero y nos ponemos en modo Año Nuevo",
-     "“Fiscalizando” al Viejito Pascuero",
-     "Anoche pillé al Viejito Pascuero revisando mi refrigerador… 👀🎄"
+     "“Fiscalizando” al Viejito Pascuero"
     ]
    },
    {
@@ -1105,7 +1167,6 @@
     "motivo": "coherente",
     "ejemplos": [
      "Nuevas reglas para el mercado de capitales",
-     "Un peligro de la reforma al mercado de capitales ‼️",
      "Congreso despacha reforma al Mercado de Capitales y Financiamiento de la Casa Propia"
     ]
    },
@@ -1121,8 +1182,7 @@
     "motivo": "mezcla (16 % de la muestra en la noticia principal)",
     "ejemplos": [
      "¿Podría la inteligencia artificial convertirse en una amenaza para la humanidad?",
-     "El negocio de la inteligencia artificial a costa del periodismo local",
-     "Opinión | 🤖 ¿Quién gana y quién asume los costos del impulso a la inteligencia artificial en Chile?"
+     "El negocio de la inteligencia artificial a costa del periodismo local"
     ]
    },
    {
@@ -1153,8 +1213,7 @@
     "motivo": "coherente",
     "ejemplos": [
      "Anuncian interrupción eléctrica en Doñihue mañana martes",
-     "Más de 18.000 hogares se encuentran afectados por corte de energía eléctrica",
-     "El Faro Fairway cumplió 106 años desde que encendió por primera vez su luz el 6 de diciembre de 1920. Ubicado en los islotes Fairway, en la "
+     "Más de 18.000 hogares se encuentran afectados por corte de energía eléctrica"
     ]
    },
    {
@@ -1184,9 +1243,7 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "🔴 La Fiscalía investiga la crisis ambiental en Los Bronces y tomó declaración como imputado al CEO global de Anglo American, Duncan Wanblad.",
-     "Una mujer increpó en inglés al CEO global de Anglo American, Duncan Wanblad, tras su declaración como imputado ante la Fiscalía por el desas",
-     "⭕ El fiscal de Las Condes, Manuel Zará, quien investiga el caso del contaminación del río Mapocho desde la minera Los Bronces, se refirió a "
+     "(solo Instagram)"
     ]
    },
    {
@@ -1216,8 +1273,6 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "Latinoamérica enfrenta una compleja emergencia climática durante las fiestas de fin de año debido a los efectos del fenómeno de El Niño, que",
-     "🔴Al menos 17 personas murieron el pasado viernes en Ecuador por deslizamientos de tierra en la provincia costera de Esmeraldas, en medio de ",
      "El Niño amenaza la disponibilidad de pescados y mariscos: especies podrían cambiar su distribución"
     ]
    },
@@ -1248,7 +1303,6 @@
     "queda": false,
     "motivo": "criterio del equipo: notas de servicio sin un hecho (anuncio, votación o polémica)",
     "ejemplos": [
-     "Un compresor puede explicar lo que ocurrió la madrugada del 25 de noviembre, pero no doce años sin una piscina de emergencia ni cinco años d",
      "¿Abre Jumbo el 25 de diciembre? Esto es lo que debes saber sobre los supermercados en Navidad",
      "¿Abre Unimarc el 25 de diciembre? Esto es lo que debes saber sobre los supermercados en Navidad"
     ]
@@ -1412,9 +1466,7 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "Ministra Chomali por venta de lechugas: “El agua no tiene más cobre ni manganeso que lo que ha tenido históricamente”",
-     "Este 26 de diciembre, el Gobierno anunció el levantamiento de la restricción para comercializar lechugas regadas con aguas del río Mapocho. ",
-     "🔴La ministra de Salud, May Chomali, anunció el levantamiento de la restricción de venta de lechugas regadas con aguas del río Mapocho, tras "
+     "Ministra Chomali por venta de lechugas: “El agua no tiene más cobre ni manganeso que lo que ha tenido históricamente”"
     ]
    },
    {
@@ -1461,7 +1513,6 @@
     "motivo": "coherente",
     "ejemplos": [
      "Anglo American asegura que no retomará operaciones en Los Bronces hasta completar reparaciones",
-     "15 días hábiles más de paralización",
      "Derrames en el río Mapocho: Anglo American confirma paralización de Los Bronces por otros 15 días hábiles"
     ]
    },
@@ -1572,7 +1623,6 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "⚠️ ¡Atención si tienes pensado ir a la playa! Revisa cuáles son los sectores que mantienen prohibición de baño por presencia de fragata port",
      "Fragata portuguesa obliga a prohibir el baño en 92 playas de Chile",
      "Fragata portuguesa: mapa muestra en tiempo real las playas con prohibición de baño"
     ]
@@ -1588,7 +1638,6 @@
     "queda": true,
     "motivo": "la IA dijo mezcla, pero 78 % de la muestra es la misma noticia",
     "ejemplos": [
-     "La muerte de cisnes y peces en el Club de Golf Los Leones ha generado preocupación. Si bien aún no se confirma que esté relacionada con la c",
      "Contaminación en el río Mapocho: Investigan muerte de fauna en Club de Golf Los Leones",
      "SAG concreta toma de muestras para investigar muerte de aves y peces en Club de Golf Los Leones"
     ]
@@ -1605,8 +1654,7 @@
     "motivo": "coherente",
     "ejemplos": [
      "Anglo American y el Mapocho: utilidades aguas arriba, costos sociales aguas abajo",
-     "Valdivia se moviliza en defensa del río Mapocho y de todas las aguas de nuestros territorios",
-     "Una ola de calor en enero podría poner a prueba a Aguas Andinas, que opera sin seis plantas tras el derrame de Los Bronces."
+     "Valdivia se moviliza en defensa del río Mapocho y de todas las aguas de nuestros territorios"
     ]
    },
    {
@@ -1701,8 +1749,7 @@
     "motivo": "coherente",
     "ejemplos": [
      "Consuelo Raby asume como presidenta interina del directorio de ENAP tras polémica salida de Cristián Muga",
-     "Quién es Consuelo Raby, la abogada que reemplaza a Cristián Muga en la presidencia de Enap",
-     "Enap: ¿quién da la cara por Concón? Cristián Muga dejó la presidencia del directorio de Enap el miércoles, a petición del Presidente Kast, t"
+     "Quién es Consuelo Raby, la abogada que reemplaza a Cristián Muga en la presidencia de Enap"
     ]
    },
    {
@@ -1732,7 +1779,6 @@
     "queda": false,
     "motivo": "mezcla sin noticia común (la IA no la nombró)",
     "ejemplos": [
-     "Una conversación típica con inteligencia artificial consume una fracción de una cucharadita de agua, según un estudio de Sustainable AI Grou",
      "Antes de la inteligencia artificial, la inteligencia natural",
      "¿Podría la inteligencia artificial convertirse en una amenaza para la humanidad?"
     ]
@@ -1748,7 +1794,6 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "⭕ El ministro vocero de Gobierno, Gonzalo Arenas, sostuvo que el Ejecutivo solicitó la renuncia de Cristián Muga a la presidencia de ENAP en",
      "Ministro Mas evita responder cuándo se enteró Kast de representación de Muga a Anglo American",
      "Ministro Mas elude precisar cuándo Kast supo que Muga representaba a Anglo American"
     ]
@@ -1765,8 +1810,7 @@
     "motivo": "mezcla sin noticia común (la IA no la nombró)",
     "ejemplos": [
      "Pasó el Viejito Pascuero y nos ponemos en modo Año Nuevo",
-     "Punta Arenas celebra la Navidad: niños y familias disfrutaron de la llegada del Viejito Pascuero",
-     "🎄 ¿Cómo las trató el Viejito Pascuero? ¡Te leemos! 🎁😋"
+     "Punta Arenas celebra la Navidad: niños y familias disfrutaron de la llegada del Viejito Pascuero"
     ]
    },
    {
@@ -1780,9 +1824,7 @@
     "queda": false,
     "motivo": "mezcla sin noticia común (la IA no la nombró)",
     "ejemplos": [
-     "⭕ La Cámara de Diputadas y Diputados aprobó un proyecto de resolución que solicita la renuncia de la ministra de Medio Ambiente, Francisca T",
-     "#Actualidad | La Cámara de Diputados aprobó un proyecto de resolución que solicita la renuncia de la ministra de Medio Ambiente, Francisca T",
-     "🟠En medio de la emergencia ambiental en el río Mapocho, la Cámara de Diputadas y Diputados aprobó solicitar la renuncia de la ministra de Me"
+     "(solo Instagram)"
     ]
    },
    {
@@ -1796,7 +1838,6 @@
     "queda": true,
     "motivo": "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas",
     "ejemplos": [
-     "El hoy exjuez de familia Diego Illanes viajó a España por estudios, período en que presentó licencias y arbitró combates de boxeo. El magist",
      "La Suprema divulgará este lunes la lista de jueces apartados por viajar mientras tenían licencia médica",
      "Golpe en Poder Judicial: Suprema destituye a 18 jueces por viajar mientras estaban con licencia médica"
     ]
@@ -1812,9 +1853,7 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "Actualizan estado de salud de la diputada Gloria Naveillan: intubada y en coma inducido",
-     "La diputada del Partido Nacional Libertario, Gloria Naveillán, continúa internada en estado grave en el Instituto Nacional del Tórax. La par",
-     "A cinco días de su hospitalización, la diputada Gloria Naveillan permanece en estado grave en el Instituto Nacional del Tórax, en Santiago. "
+     "Actualizan estado de salud de la diputada Gloria Naveillan: intubada y en coma inducido"
     ]
    },
    {
@@ -1877,8 +1916,7 @@
     "motivo": "mezcla sin noticia común (la IA no la nombró)",
     "ejemplos": [
      "[El Desconcierto] Minería cierra 2026 marcada por derrames, contaminación del agua y flexibilización de exigencias ambientales – Fundación T",
-     "Ale Valle respalda a Mundaca:Tiene razón en molestarse, Kast hizo campaña contra medidas ambientales",
-     "Desde #Valdiviacl en la Región de Los Ríos, territorio que lamentablemente conoce de cerca el costo de las catástrofes ambientales, nuestra "
+     "Ale Valle respalda a Mundaca:Tiene razón en molestarse, Kast hizo campaña contra medidas ambientales"
     ]
    },
    {
@@ -1924,9 +1962,7 @@
     "queda": false,
     "motivo": "mezcla (15 % de la muestra en la noticia principal)",
     "ejemplos": [
-     "Lluvias en Chile: las imágenes de inundaciones, rescates y daños que dejó el temporal [PARTE 1]",
-     "📍 ANTOFAGASTA: ¡A expropiar la minera criminal! Las calles del centro de la capital minera gritaron contra Anglo American, el saqueo imperia",
-     "\"Que paguen los patrones de la miseria. No más Chile país de sacrificio\"."
+     "Lluvias en Chile: las imágenes de inundaciones, rescates y daños que dejó el temporal [PARTE 1]"
     ]
    },
    {
@@ -2065,7 +2101,7 @@
    },
    {
     "a": "Reapertura de bocatomas y venta de lechugas del Mapocho",
-    "b": "(grupo) 🟠El ministro de Minería, Daniel Mas, se reunió con la CEO en Chile y ejecutivos de Anglo American pa",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.24,
     "por": "la IA las separó",
     "relacion": "distinto"
@@ -2079,49 +2115,49 @@
    },
    {
     "a": "Manganeso en el río Maipo tras derrames de Los Bronces",
-    "b": "(grupo) 🟠El ministro de Minería, Daniel Mas, se reunió con la CEO en Chile y ejecutivos de Anglo American pa",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.16,
     "por": "la IA las separó",
     "relacion": "distinto"
    },
    {
     "a": "Crisis de descargas mineras en Los Bronces",
-    "b": "(grupo) 🟠El ministro de Minería, Daniel Mas, se reunió con la CEO en Chile y ejecutivos de Anglo American pa",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.16,
     "por": "la IA las separó",
     "relacion": "distinto"
    },
    {
     "a": "Paralización de la faena Los Bronces",
-    "b": "(grupo) 🟠El ministro de Minería, Daniel Mas, se reunió con la CEO en Chile y ejecutivos de Anglo American pa",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.26,
     "por": "la IA las separó",
     "relacion": "distinto"
    },
    {
     "a": "Filtraciones ácidas de Los Bronces al estero San Francisco",
-    "b": "(grupo) 🟠El ministro de Minería, Daniel Mas, se reunió con la CEO en Chile y ejecutivos de Anglo American pa",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.28,
     "por": "la IA las separó",
     "relacion": "distinto"
    },
    {
     "a": "Alertas tempranas preventivas por riesgo de incendios forestales",
-    "b": "(grupo) La Dirección Meteorológica de Chile (DMC) emitió un nuevo aviso por altas temperaturas para los próx",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.15,
     "por": "la IA las separó",
     "relacion": "distinto"
    },
    {
     "a": "Alertas tempranas preventivas por riesgo de incendios forestales",
-    "b": "(grupo) La Región Metropolitana enfrentará dos jornadas de altas temperaturas que podrían llevar los termóme",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.19,
     "por": "la IA las separó",
     "relacion": "distinto"
    },
    {
     "a": "Fichaje de Maximiliano Falcón a Everton",
-    "b": "(grupo) 🎪 ¡La Mamita Grande volverá a las pantallas! Tras realizar las nuevas versiones de “El Señor de la Q",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.3,
     "por": "la IA las separó",
     "relacion": "distinto"
@@ -2135,14 +2171,14 @@
    },
    {
     "a": "Renuncia de Cristián Muga en ENAP",
-    "b": "(grupo) Daniela Villalobos, la mujer que tapó en garabatos en perfecto inglés al CEO global de Anglo America",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.32,
     "por": "la IA las separó",
     "relacion": "decision"
    },
    {
     "a": "Renuncia de Cristián Muga en ENAP",
-    "b": "(grupo) 🟠El ministro de Minería, Daniel Mas, se reunió con la CEO en Chile y ejecutivos de Anglo American pa",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.16,
     "por": "la IA las separó",
     "relacion": "distinto"
@@ -2177,7 +2213,7 @@
    },
    {
     "a": "Ataque de Estados Unidos y ruptura diplomática con Cuba",
-    "b": "(grupo) El Ejército de Estados Unidos ejecutó un ataque aéreo sobre instalaciones militares y navales en el ",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.36,
     "por": "completó (ia)",
     "relacion": "mismo_hecho"
@@ -2198,14 +2234,14 @@
    },
    {
     "a": "Avisos de altas temperaturas en regiones",
-    "b": "(grupo) La Dirección Meteorológica de Chile (DMC) emitió un nuevo aviso por altas temperaturas para los próx",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.35,
     "por": "completó (ia)",
     "relacion": "prevencion"
    },
    {
     "a": "Ataque de Estados Unidos y ruptura diplomática con Cuba",
-    "b": "(grupo) #Internacional | El Presidente de Estados Unidos, Donald Trump, defendió el ataque militar contra Cu",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.33,
     "por": "completó (ia)",
     "relacion": "reaccion"
@@ -2219,28 +2255,28 @@
    },
    {
     "a": "Paralización de la faena Los Bronces",
-    "b": "(grupo) 👉 Mauricio Lorca, director del Servicio Nacional de Geología y Minería (Sernageomin), conversó con E",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.3,
     "por": "completó (ia)",
     "relacion": "mismo_hecho"
    },
    {
     "a": "Filtraciones ácidas de Los Bronces al estero San Francisco",
-    "b": "(grupo) #Actualidad | La emergencia ambiental vinculada a Los Bronces continúa sin estar contenida, pese a l",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.29,
     "por": "completó (ia)",
     "relacion": "relato"
    },
    {
     "a": "Ataque de Estados Unidos y ruptura diplomática con Cuba",
-    "b": "(grupo) #Internacional | El viceministro de Relaciones Exteriores de Cuba, Carlos Fernández de Cossío, se pr",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.29,
     "por": "completó (ia)",
     "relacion": "reaccion"
    },
    {
     "a": "Avisos de altas temperaturas en regiones",
-    "b": "(grupo) La Región Metropolitana enfrentará dos jornadas de altas temperaturas que podrían llevar los termóme",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.27,
     "por": "completó (ia)",
     "relacion": "prevencion"
@@ -2332,9 +2368,9 @@
     "fuentes": 56,
     "subgrupos": 3,
     "mayores": [
-     "¡Les deseamos una muy feliz Navidad y un próspero Año Nuevo! 🎄❤️",
+     "(publicación de Instagram)",
      "CON EL CARIÑO DE SIEMPRE, POLAR COMUNICACIONES LES DESEA UNA FELIZ NAVIDAD 2026",
-     "✨ ¡Feliz Navidad a toda la Familia Salesiana de Chile! 🎄🌟"
+     "(publicación de Instagram)"
     ]
    },
    {
@@ -2370,7 +2406,7 @@
      "Emilia Dides emocionó con gesto solidario en Navidad: “Terminé recibiendo mucho más de lo ",
      "El equipo brasileño que amenaza con quitarle a Colo Colo su gran regalo de Navidad para 20",
      "“El mejor regalo de Navidad”: Hilary Swank se convirtió en madre por tercera vez a los 52 ",
-     "¡Qué temazo y qué manera de recibir la Navidad! 🎄🔥"
+     "(publicación de Instagram)"
     ]
    },
    {
@@ -2454,9 +2490,7 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "🚰 #Atacama | ¿Qué agua están consumiendo los vecinos de Vallenar?",
-     "Manifestantes salieron a las calles de Rancagua en defensa del agua y los ríos.",
-     "🌎 ¡Por la vida, el agua y nuestros territorios!"
+     "Manifestantes salieron a las calles de Rancagua en defensa del agua y los ríos."
     ]
    },
    {
@@ -2470,7 +2504,6 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "98 playas y sectores de 7 regiones tienen prohibición de baño por fragata portuguesa, según las seremis de Salud.",
      "Autoridades llaman a extremar precauciones ante la presencia de fragata portuguesa",
      "Suben a 12 los balnearios costeros de La Araucanía con prohibición de baño por fragata portuguesa"
     ]
@@ -2518,7 +2551,6 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "El fenómeno de El Niño ha elevado la temperatura, provocando migración de peces y la mortandad de moluscos. Una crisis que también amenaza e",
      "“Las piedras están peladas, el huiro se quemó”: videos revelan los graves efectos de ‘El niño’ en la costa chilena",
      "EL NIÑO PODRÍA ALTERAR LA DISPONIBILIDAD DE PESCADOS Y MARISCOS EN MAGALLANES"
     ]
@@ -2582,8 +2614,6 @@
     "queda": true,
     "motivo": "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas",
     "ejemplos": [
-     "MedioAmbiente 🌱 | A más de un mes del primer derrame asociado a Los Bronces, los agricultores que riegan con aguas del Mapocho aún no saben ",
-     "El derrame en el Mapocho muestra una paradoja del desarrollo chileno: la estrategia que nos hizo prosperar también nos hace vulnerables.",
      "Gobierno descarta nuevo derrame en Los Bronces pero sí filtraciones remanentes"
     ]
    },
@@ -2599,7 +2629,6 @@
     "motivo": "coherente",
     "ejemplos": [
      "Impacto de derrames de la minera Anglo American llegó a la alimentación familiar: ferias libres alertan caída de hasta un 90% en ventas de l",
-     "⛏️ Anglo American contaminó el Mapocho y, aun así, puede conservar su concesión minera con solo pagar una patente. ¿La razón? Una ley hereda",
      "Emergencia por minera Los Bronces: Gobierno agradece a Boric pero apunta a las \"negligencias\" de años anteriores"
     ]
    },
@@ -2615,8 +2644,7 @@
     "motivo": "coherente",
     "ejemplos": [
      "Greenpeace se suma a acciones legales y presenta querella contra Anglo American",
-     "Gobierno se querella contra Anglo American y se suma a acciones del CDE, Sernageomin y Sernapesca",
-     "🔴 El Consejo de Defensa del Estado y la Delegación Presidencial anunciaron una querella contra Anglo American por la contaminación del agua,"
+     "Gobierno se querella contra Anglo American y se suma a acciones del CDE, Sernageomin y Sernapesca"
     ]
    },
    {
@@ -2630,9 +2658,7 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "🔴La ministra de Salud, May Chomali, anunció el levantamiento de la restricción de venta de lechugas regadas con aguas del río Mapocho, tras ",
-     "🔴La ministra de Salud, May Chomali, anunció este viernes el levantamiento de la restricción de comercialización de lechugas regadas con agua",
-     "Este 26 de diciembre, el Gobierno anunció el levantamiento de la restricción para comercializar lechugas regadas con aguas del río Mapocho. "
+     "(solo Instagram)"
     ]
    },
    {
@@ -2694,7 +2720,6 @@
     "queda": false,
     "motivo": "mezcla sin noticia común (la IA no la nombró)",
     "ejemplos": [
-     "⛏️ 20 carreras técnicas para trabajar en minería chilena en 2027: ¿qué estudiar y dónde hacerlo?",
      "[Austerra] Chañaral de Aceituno abre la temporada de ballenas y apunta a ser Zona de Interés Turístico en 2027",
      "[Aqua] El Niño complica pesca de jurel y genera incertidumbre para la industria en 2027"
     ]
@@ -2726,7 +2751,6 @@
     "queda": false,
     "motivo": "criterio del equipo: deporte o farándula sin debate público",
     "ejemplos": [
-     "😜 ¡PRIMERA VEZ QUE LO VEREMOS!",
      "Bruno Zaretti anunció que se convertirá en padre con su pareja a los 41 años tras sufrir dos pérdidas",
      "Bruno Zaretti emocionó con especial registro tras revelar la espera de su primer bebé: \"Con risas, lágrimas y mucha emoción\""
     ]
@@ -2775,7 +2799,6 @@
     "motivo": "coherente",
     "ejemplos": [
      "Corte Suprema remueve a 18 jueces por viajar con licencia médica",
-     "Actualidad 🌱 | La Corte Suprema removió este lunes a 18 jueces y juezas tras constatar que viajaron al extranjero mientras estaban con licen",
      "Corte Suprema concretó remoción de 18 jueces por viajar con licencia médica"
     ]
    },
@@ -2807,8 +2830,7 @@
     "motivo": "mezcla sin noticia común (la IA no la nombró)",
     "ejemplos": [
      "Xepelin lanza Elena, una inteligencia artificial que ordena las finanzas de las pymes desde WhatsApp",
-     "\"LA INTELIGENCIA ARTIFICIAL APLICADA A LA MINERÍA ES UN FACTOR RELEVANTE PARA LA PRODUCTIVIDAD\"",
-     "Una conversación típica con inteligencia artificial consume una fracción de una cucharadita de agua, según un estudio de Sustainable AI Grou"
+     "\"LA INTELIGENCIA ARTIFICIAL APLICADA A LA MINERÍA ES UN FACTOR RELEVANTE PARA LA PRODUCTIVIDAD\""
     ]
    },
    {
@@ -2822,9 +2844,7 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "🚨 Nuevos antecedentes se conocieron tras la evacuación de la Torre Titanium, en Las Condes, por sobres sospechosos dirigidos a ejecutivos de",
-     "🚨 Cerca de 200 personas fueron evacuadas este martes desde la Torre Titanium, en Las Condes, tras el hallazgo de sobres sospechosos dirigido",
-     "GOPE acude a Torre Titanium tras evacuación por sobres para ejecutivos de Anglo American"
+     "(solo Instagram)"
     ]
    },
    {
@@ -2839,7 +2859,6 @@
     "motivo": "efeméride, pero con 20 fuentes: queda",
     "ejemplos": [
      "Pasó el Viejito Pascuero y nos ponemos en modo Año Nuevo",
-     "🎄 ¿Cómo las trató el Viejito Pascuero? ¡Te leemos! 🎁😋",
      "Jojojo: Los sabrosos \"regalos\" del Viejito Pascuero en MasterChef"
     ]
    },
@@ -2886,9 +2905,7 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "🔵 Una mujer de 31 años resultó gravemente herida luego de recibir un perdigón en su cuello mientras participaba en una de las manifestacione",
-     "🟠Una mujer de 31 años resultó gravemente herida durante la manifestación contra Anglo American realizada la noche del lunes 28 de diciembre ",
-     "Carabineros confirmó que se efectuó una autodenuncia, a raíz del caso de la mujer de 31 años que resultó herida durante las manifestaciones "
+     "(solo Instagram)"
     ]
    },
    {
@@ -2919,8 +2936,7 @@
     "motivo": "coherente",
     "ejemplos": [
      "Ñuble mantiene Alerta Temprana Preventiva por incendios forestales, autoridades llaman a extremar la prevención ante temperaturas sobre 30 º",
-     "SENAPRED activa alerta preventiva por incendios forestales en el Maule",
-     "SENAPRED declaró Alerta Temprana Preventiva para toda la región debido al alto riesgo de incendios forestales."
+     "SENAPRED activa alerta preventiva por incendios forestales en el Maule"
     ]
    },
    {
@@ -2934,9 +2950,7 @@
     "queda": false,
     "motivo": "mezcla sin noticia común (la IA no la nombró)",
     "ejemplos": [
-     "➡️ ​Durante el reciente fin de semana de Navidad, en medio de las labores de prospección oceánica por 🌊 marejadas, el equipo de bluefree.cl ",
-     "Una Navidad con menos desechos, decorar con lo que tenemos y poner cariño en cada detalle.",
-     "#Opinión | Álvaro Ferrer: “Hace más de un siglo, los marinos de Paita, en el norte del Perú, notaron que una corriente cálida se hacía senti"
+     "(solo Instagram)"
     ]
    },
    {
@@ -2982,9 +2996,7 @@
     "queda": false,
     "motivo": "criterio del equipo: saludos o mensajes de una fiesta",
     "ejemplos": [
-     "El año del Niño",
-     "¡Feliz Navidad! El Amor se hizo Niño.",
-     "¡Feliz Nochebuena! El Amor se hace Niño."
+     "El año del Niño"
     ]
    }
   ],
@@ -3053,19 +3065,19 @@
    },
    {
     "a": "Renuncia de Cristián Muga en ENAP",
-    "b": "(grupo) La Empresa Nacional del Petróleo (Enap) informó que Consuelo Raby Guarda asumió como presidenta inte",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.5,
     "por": "completó (contenido)"
    },
    {
     "a": "Renuncia de Cristián Muga en ENAP",
-    "b": "(grupo) 🔴 El Presidente José Antonio Kast designó a Andrés Roccatagliata Orsini como nuevo presidente del di",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.52,
     "por": "completó (contenido)"
    },
    {
     "a": "Venta de lechugas regadas con aguas del Mapocho",
-    "b": "(grupo) AHORA | Se levanta la prohibición de venta de lechugas",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.53,
     "por": "completó (contenido)"
    },
@@ -3083,14 +3095,14 @@
    },
    {
     "a": "Querella del Gobierno contra Anglo American",
-    "b": "(grupo) AHORA | Se levanta la prohibición de venta de lechugas",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.16,
     "por": "la IA las separó",
     "relacion": "decision"
    },
    {
     "a": "Querella del Gobierno contra Anglo American",
-    "b": "(grupo) |📌 En ADN Hoy, la ministra de Salud, May Chomali, explicó el porqué de la restricción inicial a la c",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.19,
     "por": "la IA las separó",
     "relacion": "decision"
@@ -3104,7 +3116,7 @@
    },
    {
     "a": "Querella del Gobierno contra Anglo American",
-    "b": "(grupo) Con la mina Los Bronces paralizada tras la contaminación del Mapocho, una de las grandes preguntas e",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.31,
     "por": "la IA las separó",
     "relacion": "decision"
@@ -3118,7 +3130,7 @@
    },
    {
     "a": "Evacuación de la Torre Titanium por sobres",
-    "b": "(grupo) Momentos de tensión se vivieron en la Torre Titanium, en Las Condes, luego de que un misterioso enví",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.4,
     "por": "la IA las separó",
     "relacion": "decision"
@@ -3132,7 +3144,7 @@
    },
    {
     "a": "Alertas por lluvias y tormentas eléctricas",
-    "b": "(grupo) 🌡️ La Dirección Meteorológica de Chile emitió una alerta por un evento de altas temperaturas extrema",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.18,
     "por": "la IA las separó",
     "relacion": "distinto"
@@ -3153,7 +3165,7 @@
    },
    {
     "a": "Venta de lechugas regadas con aguas del Mapocho",
-    "b": "(grupo) |📌 En ADN Hoy, la ministra de Salud, May Chomali, explicó el porqué de la restricción inicial a la c",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.4,
     "por": "completó (ia)",
     "relacion": "mismo_hecho"
@@ -3167,7 +3179,7 @@
    },
    {
     "a": "Aviso por altas temperaturas en regiones de Chile",
-    "b": "(grupo) 🌡️ La Dirección Meteorológica de Chile emitió una alerta por un evento de altas temperaturas extrema",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.39,
     "por": "completó (ia)",
     "relacion": "mismo_hecho"
@@ -3181,21 +3193,21 @@
    },
    {
     "a": "Aviso por altas temperaturas en regiones de Chile",
-    "b": "(grupo) La Dirección Meteorológica de Chile (DMC) emitió un nuevo aviso por altas temperaturas para los próx",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.35,
     "por": "completó (ia)",
     "relacion": "seguimiento"
    },
    {
     "a": "Venta de lechugas regadas con aguas del Mapocho",
-    "b": "(grupo) La ministra de Salud, May Chomali, advirtió que los agricultores que utilizan aguas del río Mapocho ",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.33,
     "por": "completó (ia)",
     "relacion": "reaccion"
    },
    {
     "a": "Venta de lechugas regadas con aguas del Mapocho",
-    "b": "(grupo) ¿Por qué el Ministerio de Salud revirtió la prohibición de comercializar lechugas en medio de la eme",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.32,
     "por": "completó (ia)",
     "relacion": "reaccion"
@@ -3209,14 +3221,14 @@
    },
    {
     "a": "Alerta por riesgo de incendios forestales en Chile",
-    "b": "(grupo) El Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) declaró Alerta Amarilla en ",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.28,
     "por": "completó (ia)",
     "relacion": "prevencion"
    },
    {
     "a": "Crisis ambiental del derrame en Los Bronces",
-    "b": "(grupo) Con la mina Los Bronces paralizada tras la contaminación del Mapocho, una de las grandes preguntas e",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.16,
     "por": "completó (ia)",
     "relacion": "reaccion"
@@ -3294,7 +3306,7 @@
      "Gobierno se querella contra Anglo American por Ley de Seguridad del Estado",
      "“Todavía filtra un poquito de material”: Daniel Mas reconoce continuas filtraciones en el ",
      "Anglo American y el Gobierno coordinarán compensaciones para los afectados por la crisis d",
-     "🔵 El ministro de Minería, Daniel Mas, participó en una nueva vocería tras una inspección e"
+     "(publicación de Instagram)"
     ]
    },
    {
@@ -3374,10 +3386,10 @@
     "fuentes": 51,
     "subgrupos": 4,
     "mayores": [
-     "Desde todo el equipo de ITV Patagonia les deseamos una muy Feliz Navidad y un próspero Año",
-     "🎄¡Feliz Navidad les desea el equipo de IdeaPaís!",
-     "¡FELIZ NAVIDAD! 🎄 Celebramos la Navidad en TVN con una programación muy especial para toda",
-     "¡Feliz Navidad querida familia de Radio María! 🎄✨"
+     "(publicación de Instagram)",
+     "(publicación de Instagram)",
+     "(publicación de Instagram)",
+     "(publicación de Instagram)"
     ]
    },
    {
@@ -3389,7 +3401,7 @@
      "Alerta por calor extremo en Santiago: estas 7 comunas podrían llegar a los 37 °C antes de ",
      "Alerta por altas temperaturas extremas en la Región de Valparaíso: se espera hasta 37°C",
      "Altas temperaturas marcarán el cierre del año en la zona central",
-     "En las últimas horas, la Dirección Meteorológica de Chile (DMC) emitió un aviso por \"dorsa"
+     "(publicación de Instagram)"
     ]
    },
    {
@@ -3436,7 +3448,7 @@
      "De una fotografía a una alerta: angelinos podrán advertir sobre incendios forestales desde",
      "Declaran Alerta Roja en Litueche por incendio forestal cercano a sectores poblados",
      "[VIDEOS] Controlado incendio forestal en Quilpué tras nuevos rebrotes",
-     "#Nacional | El Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) decla",
+     "(publicación de Instagram)",
      "Bomberos combatió incendio forestal en sector oriente de Rancagua"
     ]
    }
@@ -3474,9 +3486,7 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "#EstáPasando Ante la reapertura de las bocatomas del Mapocho en medio de la incertidumbre ciudadana: ¿qué ha cambiado en la calidad de sus a",
-     "Actualización Catastro Colliers por pérdidas Agrícolas debido a contaminación provocada por mina Los Bronces: La reapertura de las bocatomas",
-     "Valoro la reapertura de las 18 bocatomas de riego que permanecían cerradas en la Región Metropolitana. Es una buena noticia para miles de ag"
+     "Actualización Catastro Colliers por pérdidas Agrícolas debido a contaminación provocada por mina Los Bronces: La reapertura de las bocatomas"
     ]
    },
    {
@@ -3490,7 +3500,6 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "Después del derrame: el futuro agrícola de la cuenca del Mapocho 💧🌱📊",
      "Plan de Monitoreo y Recuperación Ambiental para la cuenca Mapocho-Maipo tras derrames de Los Bronces",
      "Los Bronces: el plan en tres fases que propone el Colegio de Geólogos para remediar la cuenca del Mapocho"
     ]
@@ -3522,7 +3531,6 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "🐣🌊 #Atacama | Las playas también son su hogar: protejamos al pilpilén.",
      "Fragata portuguesa: levantan prohibición de baño en tres playas de La Serena",
      "Seremi de Salud prohíbe el baño y actividades recreativas en playa Ventanas por presencia de Fragata Portuguesa"
     ]
@@ -3538,9 +3546,7 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "Las diferencias al interior del Gobierno quedaron en evidencia durante la comisión investigadora por la crisis ambiental del río Mapocho, lu",
-     "En el marco de la segunda jornada de trabajo de la Comisión Investigadora de la Cámara de Diputados por la crisis ambiental de Los Bronces, ",
-     "El superintendente del Medio Ambiente, Emanuel Ibarra, reconoció ante la comisión investigadora por el derrame en Los Bronces que la SMA no "
+     "(solo Instagram)"
     ]
    },
    {
@@ -3570,8 +3576,6 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "La salmonicultura genera impactos que van más allá de los centros de cultivo y pueden afectar el equilibrio de los ecosistemas marinos 🌊",
-     "Un total de 157.172 personas deberán ser evacuadas de forma preventiva de zonas identificadas como de riesgo por las lluvias asociadas al fe",
      "El Niño eleva temperatura del mar en Antofagasta: advierten posibles efectos hasta marzo"
     ]
    },
@@ -3586,9 +3590,7 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "Anglo American dispone de US$100 millones para afectados",
-     "#Nacional | El ministro de Minería, Daniel Mas, valoró el anuncio del fondo de US$100 millones de Anglo American para ayudar a los afectados",
-     "¡Anglo American anunció un fondo de US$100 millones para ayudar a los afectados por la emergencia ambiental del río Mapocho! 🥰"
+     "Anglo American dispone de US$100 millones para afectados"
     ]
    },
    {
@@ -3603,8 +3605,7 @@
     "motivo": "coherente",
     "ejemplos": [
      "Incendios forestales en el Biobío: balance regional cifra en 77,4% la disminución de siniestros",
-     "Punilla enfrenta días de alto riesgo de incendios forestales",
-     "🎆 Se acerca Año Nuevo y, con las celebraciones, también aumenta el riesgo de incendios forestales."
+     "Punilla enfrenta días de alto riesgo de incendios forestales"
     ]
    },
    {
@@ -3619,7 +3620,6 @@
     "motivo": "mezcla sin noticia común (la IA no la nombró)",
     "ejemplos": [
      "Gobernador Orrego pide Estado de Catástrofe por crisis ambiental: \"Que el Gobierno se atreva\"",
-     "🚰 Ayer en La Granja acercando a los vecinos todo lo que ha estado pasando con el Río Mapocho. Agradezco a la muni_lagranja por este tipo de ",
      "Crisis del río Mapocho: Gobierno descarta Estado de Catástrofe y asegura que situación está bajo control ante deshielos"
     ]
    },
@@ -3635,7 +3635,6 @@
     "motivo": "coherente",
     "ejemplos": [
      "Anglo American concentra 73 derechos de aprovechamiento de aguas en las regiones Metropolitana y de Valparaíso",
-     "Hoy nos reunimos con el director regional de la Dirección General de Aguas (DGA), Jorge Santana, para conocer los avances y proyecciones par",
      "Proyecto de la U. de Chile usa aguas del río Maipo para diluir metales en el Mapocho: “La idea era muy simple”"
     ]
    },
@@ -3666,7 +3665,6 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "La periodista Monica Pérez entrevista a Alvaro Videla, Director Ingeniería de Minería UC, analizando el peor escenario frente a la emergenci",
      "\"El Tranque Pérez Caldera es una amenaza emergente por el mal manejo de la empresa\"",
      "Greenpeace denuncia a Anglo American por uso de tranque Pérez Caldera como botadero sin permiso"
     ]
@@ -3683,7 +3681,6 @@
     "motivo": "coherente",
     "ejemplos": [
      "Moreira y marchas medioambientales: “Por qué estos delincuentes hacen ‘tira’ la propiedad privada\"",
-     "La fiscal regional Lorena Parra entrega las primeras líneas de la investigación que lidera sobre la grave contaminación que sufrió el río Ma",
      "Emergencia por minera Los Bronces: Gobierno agradece a Boric pero apunta a las \"negligencias\" de años anteriores"
     ]
    },
@@ -3714,7 +3711,6 @@
     "queda": false,
     "motivo": "mezcla (43 % de la muestra en la noticia principal)",
     "ejemplos": [
-     "⭕ La mayor Declaración de Impacto Ambiental (DIA) jamás ingresada al Sistema de Evaluación de Impacto Ambiental (SEIA) obtuvo luz verde este",
      "Aprueban la mayor Declaración de Impacto Ambiental de la historia de Chile: BHP invertirá US$ 5.150 millones en Escondida",
      "Portuguesa EDP obtiene luz verde ambiental para parque energético de US$ 750 millones en Taltal y proyecta iniciar obras en 2027"
     ]
@@ -3730,9 +3726,7 @@
     "queda": true,
     "motivo": "la IA dijo mezcla, pero 61 % de la muestra es la misma noticia",
     "ejemplos": [
-     "Presidente José Antonio Kast designa a Andrés Roccatagliata como presidente del Directorio de ENAP",
-     "A casi una semana de la polémica renuncia de Cristián Muga, el presidente José Antonio Kast designó a Andrés Roccatagliata Orsini como nuevo",
-     "A casi una semana de la polémica salida de Cristián Muga, el presidente José Antonio Kast designó a Andrés Roccatagliata Orsini como nuevo p"
+     "Presidente José Antonio Kast designa a Andrés Roccatagliata como presidente del Directorio de ENAP"
     ]
    },
    {
@@ -3762,9 +3756,7 @@
     "queda": false,
     "motivo": "criterio del equipo: saludos o mensajes de una fiesta",
     "ejemplos": [
-     "Navidad frente a la Gobernación de Magallanes (1941)",
-     "¡Santiago brilló esta Navidad! 🎄✨",
-     "AMO LA NAVIDAD 🎄 ❤️"
+     "Navidad frente a la Gobernación de Magallanes (1941)"
     ]
    },
    {
@@ -3778,9 +3770,7 @@
     "queda": true,
     "motivo": "coherente, pero marcó casi todo como ajeno: se ignoran esas marcas",
     "ejemplos": [
-     "🏠 El Gobierno anunció cambios en el proceso para acceder a la exención del 100% de contribuciones de la vivienda principal, ampliando el pla",
-     "🚨 ¡Últimos días! Si tienes 65 años o más, puedes solicitar la exención del 100% de las contribuciones de tu vivienda principal, si cumples l",
-     "A todas las personas mayores de 65, no se olviden que tienen hasta el 31 de diciembre para postular a la exención de contribuciones a la viv"
+     "(solo Instagram)"
     ]
    },
    {
@@ -3842,9 +3832,7 @@
     "queda": false,
     "motivo": "criterio del equipo: saludos o mensajes de una fiesta",
     "ejemplos": [
-     "Navidad y la renovación del ciclo",
-     "🔊 Navidad Popular en la población El Bosque Uno",
-     "Mi navidad 🎄 🎅🏽"
+     "Navidad y la renovación del ciclo"
     ]
    },
    {
@@ -3858,9 +3846,7 @@
     "queda": true,
     "motivo": "coherente",
     "ejemplos": [
-     "🚨 Nuevos antecedentes se conocieron tras la evacuación de la Torre Titanium, en Las Condes, por sobres sospechosos dirigidos a ejecutivos de",
-     "🚨 Cerca de 200 personas fueron evacuadas este martes desde la Torre Titanium, en Las Condes, tras el hallazgo de sobres sospechosos dirigido",
-     "GOPE acude a Torre Titanium tras evacuación por sobres para ejecutivos de Anglo American"
+     "(solo Instagram)"
     ]
    },
    {
@@ -3874,7 +3860,6 @@
     "queda": false,
     "motivo": "criterio del equipo: notas de servicio sin un hecho (anuncio, votación o polémica)",
     "ejemplos": [
-     "🎡 ¿Recibir el Año Nuevo a 33 metros de altura y con vista privilegiada a los fuegos artificiales? La Gran Rueda de Viña del Mar prepara una ",
      "Año Nuevo 2027 en Viña del Mar: La Gran Rueda ofrecerá una experiencia exclusiva para disfrutar de los fuegos artificiales a 33 metros de al",
      "A 33 metros de altura y con vista a los fuegos artificiales: La Gran Rueda prepara una experiencia especial para Año Nuevo"
     ]
@@ -3922,9 +3907,7 @@
     "queda": false,
     "motivo": "grupo grande con varios hechos distintos (49 fuentes; por ejemplo, todo un caso): sus titulares se vuelven a agrupar si faltan narrativas",
     "ejemplos": [
-     "AMO LA NAVIDAD 🎄 ❤️",
-     "La Navidad de los dos Chile",
-     "¡La solidaridad también se multiplica en Navidad!"
+     "La Navidad de los dos Chile"
     ]
    },
    {
@@ -4019,7 +4002,6 @@
     "motivo": "coherente",
     "ejemplos": [
      "Senapred declara Alerta Amarilla en la Región Metropolitana por calor y temperaturas extremas",
-     "🔴 AHORA | SENAPRED DECLARA ALERTA AMARILLA POR #CALOR INTENSO EN TODA LA REGIÓN DEL #MAULE. ☀️🌡️",
      "Por calor intenso: Senapred declara alerta amarilla en las provincias de San Felipe y Los Andes"
     ]
    },
@@ -4119,7 +4101,7 @@
    },
    {
     "a": "Designación del presidente de ENAP",
-    "b": "(grupo) 🔴 El Presidente José Antonio Kast designó a Andrés Roccatagliata Orsini como nuevo presidente del di",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.61,
     "por": "completó (contenido)"
    },
@@ -4131,13 +4113,13 @@
    },
    {
     "a": "Evacuación de Torre Titanium por sobres sospechosos",
-    "b": "(grupo) Una nueva jornada de protesta llegó a las oficinas de Anglo American, en la Torre Titanium de Las Co",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.54,
     "por": "completó (contenido)"
    },
    {
     "a": "Balance de fallecidos en Navidad",
-    "b": "(grupo) Más de 1.900 controles policiales y 30 detenidos dejó el despliegue de seguridad del fin de semana l",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.57,
     "por": "completó (contenido)"
    },
@@ -4162,14 +4144,14 @@
    },
    {
     "a": "Fondo de US$100 millones de Anglo American por el Mapocho",
-    "b": "(grupo) #Actualidad | Los subsecretarios de Minería y Agricultura se reunieron con representantes de Anglo A",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.33,
     "por": "la IA las separó",
     "relacion": "distinto"
    },
    {
     "a": "Fondo de US$100 millones de Anglo American por el Mapocho",
-    "b": "(grupo) La crisis ambiental del río Mapocho abrió una nueva preocupación para el Ministerio de Salud: determ",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.18,
     "por": "la IA las separó",
     "relacion": "distinto"
@@ -4190,7 +4172,7 @@
    },
    {
     "a": "Desempleo baja a 9,7% pero sigue sobre el millón",
-    "b": "(grupo) En 6,4% se ubicó la tasa de desocupación en la Región de Magallanes durante el trimestre septiembre ",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.33,
     "por": "la IA las separó",
     "relacion": "distinto"
@@ -4211,7 +4193,7 @@
    },
    {
     "a": "Avisos de altas temperaturas en regiones",
-    "b": "(grupo) La zona central despedirá el 2026 con temperaturas extremas de hasta 37 °C en sectores de Valparaíso",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.34,
     "por": "la IA las separó",
     "relacion": "distinto"
@@ -4232,7 +4214,7 @@
    },
    {
     "a": "Avisos de altas temperaturas en regiones",
-    "b": "(grupo) ☀️🥵 Santiago podría despedir el año con temperaturas históricas. Para este 31 de diciembre, se prono",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.29,
     "por": "la IA las separó",
     "relacion": "distinto"
@@ -4267,14 +4249,14 @@
    },
    {
     "a": "Crisis del río Mapocho y reapertura de bocatomas",
-    "b": "(grupo) La crisis ambiental del río Mapocho abrió una nueva preocupación para el Ministerio de Salud: determ",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.33,
     "por": "completó (ia)",
     "relacion": "efecto"
    },
    {
     "a": "Crisis del río Mapocho y reapertura de bocatomas",
-    "b": "(grupo) #Actualidad | Los subsecretarios de Minería y Agricultura se reunieron con representantes de Anglo A",
+    "b": "(grupo) (publicación de Instagram)",
     "similitud": 0.18,
     "por": "completó (ia)",
     "relacion": "efecto"
