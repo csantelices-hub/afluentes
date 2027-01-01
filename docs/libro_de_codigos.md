@@ -177,6 +177,8 @@ tablero, las narrativas de un caso van seguidas dentro de su bloque, bajo «Caso
 | Cruzó a otras comunidades | Lo mismo que «cruza nichos»: es la medida principal de alcance | En uso (antes era parte de «trascendió») |
 | Se buscó / trascendió | Además de cruzar nichos, se buscó al menos tanto como la referencia | Contexto, **en revisión**: depende del término que elige la IA («Mapocho» trae búsquedas de otras cosas) |
 | Inclinación | Si el tema pesa más en la derecha o en la izquierda digital. Se muestra por tema solo con 20 publicaciones o más entre los dos lados, 3 fuentes o más en cada lado y ninguna fuente con más del 25 % de lo que su lado publicó del tema; si no, el tablero dice por qué | En uso con ese criterio (28-dic). En dic-2026 casi ningún tema lo cumple: Radio Agricultura es entre 41 % y 89 % de la derecha |
+| Eco en Instagram | Reacciones frente a lo que cada cuenta recibe normalmente (mediana de sus publicaciones de las 4 semanas anteriores, con 20 o más), comparado con lo que recibió el resto ese día. Cada cuenta vale uno. Desde 5 cuentas medibles; «más» o «menos» solo si saldría por casualidad menos de 1 vez en 100; si no, «sin diferencia clara», que no significa que no haya diferencia. No mide cuánta gente lo vio. Junto al eco se muestra qué parte del total pone la cuenta más grande | Con la versión 1.6 |
+| Dónde apareció primero | El tablero no lo afirma: dice si ya había publicaciones al empezar la semana, si las primeras (hasta el día en que ya iban 2 fuentes) son de varios nichos o de uno solo. En ese último caso hay que abrirlas para saber si hablan del mismo hecho. Reemplaza al «nicho de entrada» | Con la versión 1.6 |
 | Serie histórica | Peso de cada tema semana a semana | **Oculta** hasta tener 8 semanas completas de recolección propia (fines de enero de 2027): el histórico de GDELT falló (casi sin datos antes del 4-dic) |
 | Confianza | Fuentes distintas: alta 40 o más, media 15 a 39, baja menos | En uso |
 | Comparación con la semana anterior | Solo con las fuentes que publicaron las dos semanas por el mismo canal, y si pasa el control de volumen | Desde el 29-dic |
@@ -220,6 +222,7 @@ hecho antes de la IA.
 | 1.3 | 28-dic-2026 | El tema fijado por el equipo manda sobre la narrativa; paralización y clausura de una faena juntas; calor e incendios solo juntos con mucha conversación de los dos; debate minero y deshielos en el caso Mapocho; 10 narrativas por semana en la medición; guía para la Persona B |
 | 1.4 | 29-dic-2026 | Título fijo entre días (3 días sin aparecer = se cierra); propuestas sobre una crisis = reacciones; deshielos solo de Los Bronces en el caso Mapocho; pruebas de las decisiones del equipo (acción «Probar decisiones») y embudo de cada corrida |
 | 1.5 | 29-dic-2026 | Trabajo y pensiones se une a economía; tema secundario de cada narrativa; Subsidio Eléctrico en economía (energía como secundario) |
+| 1.6 | 1-ene-2027 | Eco en Instagram contra lo normal de cada cuenta, en vez de solo la suma de interacciones; se elimina el «nicho de entrada» y las flechas entre nichos; una cuenta que oculta los «me gusta» queda «sin dato», no en cero |
 
 **Escalamiento**: lo que no calza en estas reglas va a la revisión semanal de los lunes como decisión dudosa; lo que
 Cata decide se anota en config/correcciones_ia.yaml y, si cambia una regla, en este libro con una versión nueva.

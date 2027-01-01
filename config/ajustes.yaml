@@ -68,6 +68,12 @@ narrativa_minimo_nicho: 2
 # a farándula (9 de 12 narrativas el 20-dic-2026). Con 3 hace falta algo más que esos dos canales.
 narrativa_minimo_por_nicho: {derecha: 3, izquierda: 3, farandula: 3}
 
+# Eco en Instagram (afluentes/eco.py): reacciones frente a lo que cada cuenta recibe normalmente. Lo normal es la mediana de
+# sus publicaciones de los dias_referencia anteriores a la semana, si tiene al menos min_publicaciones y recibe al menos
+# min_reacciones (con 5 publicaciones la referencia erra más de un tercio la mitad de las veces). Con menos de min_cuentas
+# cuentas medibles no se da cifra: al azar, tres cuentas cualquiera dan entre 0,2 y 3,8 veces lo habitual (31-dic-2026).
+eco: {dias_referencia: 28, min_publicaciones: 20, min_reacciones: 10, min_cuentas: 5}
+
 # Nivel de confianza según cuántas fuentes distintas mencionaron la narrativa.
 confianza:
   alta: 40

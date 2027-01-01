@@ -80,7 +80,7 @@ details.analisis p{margin:8px 0 0;font-size:14px;line-height:1.6;color:var(--ink
 .pildora{font-size:14px;padding:8px 12px;min-height:40px;border-radius:999px;cursor:pointer;border:2px solid;background:#fff;color:var(--ink)}
 
 .tabla{overflow-x:auto}
-table{width:100%;min-width:860px;border-collapse:collapse;font-size:14px}
+table{width:100%;min-width:980px;border-collapse:collapse;font-size:14px}
 th{text-align:left;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.4px;padding:10px 8px;border-bottom:1px solid var(--line);font-weight:600;vertical-align:bottom}
 th .sub{text-transform:none;letter-spacing:0;font-weight:400}
 td{padding:12px 8px;border-bottom:1px solid var(--line2);vertical-align:top}

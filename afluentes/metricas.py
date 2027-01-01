@@ -18,6 +18,7 @@ import datetime as dt
 import math
 from collections import Counter, defaultdict
 
+from . import eco
 from .comun import ajustes, articulos_recientes, contiene, hoy, nichos, normalizar, temas_fijos
 from .tendencias import REGIONES, pico_serie, resumen_serie, semanal
 
@@ -102,8 +103,30 @@ def cuadrante(n_nichos: int, busq: int | None, cfg: dict, cr: dict | None = None
     return "burbuja"
 
 
+def aparicion(arts: list[dict], inicio: str) -> dict:
+    """Qué se puede decir de dónde apareció primero, sin inventar un origen. `inicio`: primer día de la ventana.
+
+    Antes el tablero mostraba siempre un «nicho de entrada»: el de la primera publicación encontrada. Pero esa primera
+    suele ser de otro hecho parecido (el 31-dic-2026, la cifra de desempleo «entraba» por una columna del 26, cuatro
+    días antes de que se publicara). Por eso una publicación suelta no basta: se cuenta desde el día en que
+    ya la habían publicado 2 fuentes distintas. Cuentan todos los nichos, también «medios generales»: si un medio lo
+    publicó antes, no apareció primero en otra parte. Las fechas no tienen hora. «primero» es solo una pista para abrir
+    las publicaciones: el tablero no afirma un origen."""
+    fuentes, nichos_vistos = set(), set()
+    for dia in sorted({a["fecha"] for a in arts}):
+        fuentes |= {a["fuente"] for a in arts if a["fecha"] == dia}
+        nichos_vistos |= {a["nicho"] for a in arts if a["fecha"] == dia}
+        if len(fuentes) >= 2:
+            break
+    else:
+        return {"estado": "sin_dato", "fecha": None, "nichos": []}
+    estado = ("ya_circulaba" if dia <= inicio else "varios" if len(nichos_vistos) > 1
+              else "un_nicho" if len({a["nicho"] for a in arts}) == 1 else "primero")
+    return {"estado": estado, "fecha": dia, "nichos": sorted(nichos_vistos)}
+
+
 def recorrido(arts: list[dict], reached: list[str]) -> list[dict]:
-    """Orden en que la narrativa apareció en cada nicho alcanzado."""
+    """Día en que la narrativa apareció en cada nicho alcanzado. No muestra que haya pasado de uno a otro."""
     primero = {}
     for a in sorted(arts, key=lambda a: a["fecha"]):
         primero.setdefault(a["nicho"], a["fecha"])
@@ -183,11 +206,13 @@ def medios_regionales(arts: list[dict]) -> dict[str, int]:
     return dict(Counter(a["region"] for a in arts if a.get("region")))
 
 
-def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=None, panel: set | None = None) -> list[dict]:
-    """`panel`: las (fuente, canal) que publicaron las dos semanas, si la comparación con la semana anterior pasó el
+def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=None, panel: set | None = None,
+                        fecha: dt.date | None = None, base_eco: dict | None = None) -> list[dict]:
+    """`fecha`: día de la corrida. `base_eco`: lo normal de cada cuenta de Instagram (eco.preparar). `panel`: las (fuente, canal) que publicaron las dos semanas, si la comparación con la semana anterior pasó el
     control (comparacion.confiable). Sin panel, no se informa tendencia ni posición de la semana anterior."""
     minimo = minimo or cfg["min_fuentes_por_nicho"]
     en_panel = (lambda xs: [a for a in xs if (a["fuente"], a.get("canal") or "?") in panel]) if panel is not None else None
+    inicio = ((fecha or hoy()) - dt.timedelta(days=cfg.get("ventana_dias", 7) - 1)).isoformat()
     salida = []
     for n in narrativas:
         arts, prev = n["articulos"], n.get("articulos_previos", [])
@@ -198,7 +223,6 @@ def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=
         b, b_prev = rs["indice"], rs["anterior"]
         fuentes = sorted({a["fuente"] for a in arts})
         nueva = len({a["fuente"] for a in prev}) < 2
-        entrada = min(arts, key=lambda a: a["fecha"])["nicho"]
         comparable = en_panel is not None
         if comparable:  # alcance de las dos semanas medido solo con las fuentes del panel
             prev_p = en_panel(prev)
@@ -227,7 +251,8 @@ def calcular_narrativas(narrativas: list[dict], trends: dict, cfg: dict, minimo=
             "cuadrante": cuadrante(len(reached), b, cfg, cr),
             "cuadrante_previo": (cuadrante(len(alc_p), b_prev, cfg, cruce(prev_p, alc_p))
                                  if comparable and not nueva else None),
-            "entrada": entrada, "recorrido": recorrido(arts, reached),
+            "aparicion": aparicion(arts, inicio), "eco": eco.de_narrativa(arts, base_eco) if base_eco else None,
+            "recorrido": recorrido(arts, reached),
             "nueva": nueva and comparable,
             "tendencia": tendencia(len(alc_a), len(alc_p), b, b_prev, nueva) if comparable else None,
             "regiones": regiones_de(tr), "medios_regionales": medios_regionales(arts),

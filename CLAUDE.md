@@ -44,6 +44,9 @@
   desde la última lectura. Los que ni así caben quedan en `google.en_tope` de `estado/fuentes.json`. La prueba de los lunes
   anota en `sin_medir` los medios que no puede medir y por qué. Rige desde la corrida del 1-ene-2027: entran cerca de 17 %
   más publicaciones por día (sin Instagram), así que los totales de antes y después de esa fecha no se comparan.
+- Eco y origen (Cata, 31-dic-2026; en el tablero desde la corrida del 2-ene-2027): `afluentes/eco.py` compara las reacciones
+  de Instagram con lo normal de cada cuenta y dice «más» o «menos» solo si es muy difícil que sea casualidad; el tablero ya
+  no muestra un «nicho de entrada» ni afirma dónde apareció primero un tema (`metricas.aparicion`). Ajustes en `eco`.
 - Criterios de la IA: `config/correcciones_ia.yaml` (criterios y casos que Cata decidió). La IA los lee en cada
   corrida; la revisión de los lunes le muestra a Cata las decisiones dudosas de la semana y anota ahí sus respuestas.
   El tablero muestra todo, ordenado: medio ambiente y energía y minería arriba (`temas_arriba` en ajustes), luego
