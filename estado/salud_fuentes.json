@@ -16,7 +16,7 @@
     "error": null,
     "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 2.4,
+    "promedio": 2.7,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -140,7 +140,7 @@
     "error": null,
     "ultimo_dato": "2026-12-31",
     "caida": false,
-    "promedio": 2.5,
+    "promedio": 2.0,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -168,7 +168,7 @@
    },
    "instagram": {
     "revisado": "2027-01-01",
-    "ultimo_conteo": 7,
+    "ultimo_conteo": 9,
     "error": null,
     "ultimo_dato": "2027-01-01",
     "caida": false,
@@ -176,12 +176,12 @@
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 18,
+     "viejas": 16,
      "sin_texto": 0,
      "sin_media": false,
      "limite": "2026-12-30",
-     "mas_reciente": "2026-12-31",
-     "mas_antigua": "2026-12-24"
+     "mas_reciente": "2027-01-01",
+     "mas_antigua": "2026-12-25"
     },
     "cuenta": "laderasur"
    }
@@ -204,7 +204,7 @@
     "error": null,
     "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 1.2,
+    "promedio": 1.4,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -232,20 +232,20 @@
    },
    "instagram": {
     "revisado": "2027-01-01",
-    "ultimo_conteo": 4,
+    "ultimo_conteo": 5,
     "error": null,
     "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 5.3,
+    "promedio": 5.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 21,
+     "viejas": 20,
      "sin_texto": 0,
      "sin_media": false,
      "limite": "2026-12-30",
-     "mas_reciente": "2026-12-31",
-     "mas_antigua": "2026-12-17"
+     "mas_reciente": "2027-01-01",
+     "mas_antigua": "2026-12-18"
     },
     "cuenta": "mongabaylatam"
    }
@@ -276,7 +276,7 @@
     "error": null,
     "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 1.5,
+    "promedio": 1.6,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -308,7 +308,7 @@
     "error": null,
     "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 0.5,
+    "promedio": 0.6,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -339,7 +339,7 @@
     "error": null,
     "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 4.3,
+    "promedio": 4.0,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -370,7 +370,7 @@
     "error": null,
     "ultimo_dato": "2026-12-27",
     "caida": false,
-    "promedio": 0.3,
+    "promedio": 0.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -584,7 +584,7 @@
     "error": null,
     "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 0.6,
+    "promedio": 0.7,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -715,7 +715,7 @@
     "error": null,
     "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 1.5,
+    "promedio": 1.4,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -777,7 +777,7 @@
     "error": null,
     "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 0.6,
+    "promedio": 0.7,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
@@ -896,20 +896,20 @@
    },
    "instagram": {
     "revisado": "2027-01-01",
-    "ultimo_conteo": 0,
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 0.6,
+    "promedio": 0.7,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 25,
+     "viejas": 24,
      "sin_texto": 0,
      "sin_media": false,
      "limite": "2026-12-30",
-     "mas_reciente": "2026-12-29",
-     "mas_antigua": "2026-09-17"
+     "mas_reciente": "2027-01-01",
+     "mas_antigua": "2026-09-25"
     },
     "cuenta": "fundacionplantae"
    }
@@ -11825,21 +11825,21 @@
     "promedio": 78.2
    },
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 50,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 37.9,
+    "promedio": 40.3,
     "diagnostico": {
      "entregadas": 50,
      "pedidas": 50,
      "viejas": 0,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-31",
-     "mas_antigua": "2026-12-29"
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
+     "mas_antigua": "2026-12-30"
     },
     "cuenta": "eldesconcierto"
    }
@@ -11888,19 +11888,19 @@
     "promedio": 0.8
    },
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 3.0,
+    "promedio": 3.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 21,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-12-09"
     },
@@ -11927,19 +11927,19 @@
     "promedio": 2.4
    },
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-30",
     "caida": false,
-    "promedio": 0.6,
+    "promedio": 0.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-28",
      "mas_antigua": "2026-07-07"
     },
@@ -11967,21 +11967,21 @@
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 5,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 6.4,
+    "promedio": 6.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 20,
+     "viejas": 18,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-31",
-     "mas_antigua": "2026-12-19"
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
+     "mas_antigua": "2026-12-20"
     },
     "cuenta": "pc_chile"
    }
@@ -11999,10 +11999,10 @@
     "promedio": 1.2
    },
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
     "promedio": 2.8,
     "diagnostico": {
@@ -12011,8 +12011,8 @@
      "viejas": 22,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-31",
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
      "mas_antigua": "2026-12-03"
     },
     "cuenta": "pschile"
@@ -12031,19 +12031,19 @@
     "promedio": 5.7
    },
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 11,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 9.2,
+    "promedio": 9.4,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 14,
+     "viejas": 15,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-12-22"
     },
@@ -12071,19 +12071,19 @@
     "ultimo_dato": "2026-12-25"
    },
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 3.0,
+    "promedio": 2.6,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 24,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-12-11"
     },
@@ -12109,19 +12109,19 @@
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 2,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 2.0,
+    "promedio": 1.8,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 23,
+     "viejas": 24,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-11-17"
     },
@@ -12140,19 +12140,19 @@
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 3.0,
+    "promedio": 3.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 21,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-12-04"
     },
@@ -12185,19 +12185,19 @@
     "promedio": 41.4
    },
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 12,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 8,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 10.9,
+    "promedio": 10.3,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 13,
+     "viejas": 17,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-12-23"
     },
@@ -12256,20 +12256,20 @@
     "ultimo_dato": "2027-01-01"
    },
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 11,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 8,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 11.0,
+    "promedio": 10.4,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 14,
+     "viejas": 17,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-31",
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
      "mas_antigua": "2026-12-23"
     },
     "cuenta": "rnuevomundo"
@@ -12288,20 +12288,20 @@
     "promedio": 5.8
    },
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 18,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 14,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 17.4,
+    "promedio": 16.7,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 7,
+     "viejas": 11,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-31",
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
      "mas_antigua": "2026-12-28"
     },
     "cuenta": "resumen.cl"
@@ -12357,19 +12357,19 @@
     "ultimo_dato": "2026-12-29"
    },
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 5,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 4.5,
+    "promedio": 4.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 20,
+     "viejas": 22,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-12-10"
     },
@@ -12389,10 +12389,10 @@
     "promedio": 0.8
    },
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
     "promedio": 2.2,
     "diagnostico": {
@@ -12401,9 +12401,9 @@
      "viejas": 23,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-30",
-     "mas_antigua": "2026-11-29"
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
+     "mas_antigua": "2026-11-30"
     },
     "cuenta": "movilh"
    }
@@ -12428,19 +12428,19 @@
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 2,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 1.6,
+    "promedio": 1.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 23,
+     "viejas": 24,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-11-21"
     },
@@ -12484,19 +12484,19 @@
     "promedio": 0.2
    },
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 2,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-31",
     "caida": false,
-    "promedio": 3.3,
+    "promedio": 2.6,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 23,
+     "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-29",
      "mas_antigua": "2026-11-28"
     },
@@ -12612,19 +12612,19 @@
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 8,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 6,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 7.1,
+    "promedio": 6.9,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 17,
+     "viejas": 19,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-12-21"
     },
@@ -13037,20 +13037,20 @@
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 2,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 1.4,
+    "promedio": 1.7,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 23,
+     "viejas": 22,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-31",
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
      "mas_antigua": "2026-11-20"
     },
     "cuenta": "karolcariolaoliva"
@@ -13069,21 +13069,21 @@
     "promedio": 8.3
    },
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 2.3,
+    "promedio": 2.4,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 22,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-31",
-     "mas_antigua": "2026-12-08"
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
+     "mas_antigua": "2026-12-09"
     },
     "cuenta": "gaelyeomans"
    }
@@ -14658,19 +14658,19 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 4,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 2.5,
+    "promedio": 2.4,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 21,
+     "viejas": 23,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-30",
      "mas_antigua": "2026-12-03"
     },
@@ -14682,19 +14682,19 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 3,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 2.9,
+    "promedio": 2.7,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 22,
+     "viejas": 23,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-12-13"
     },
@@ -14706,19 +14706,19 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 3.0,
+    "promedio": 2.8,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 23,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-12-07"
     },
@@ -16521,19 +16521,19 @@
     "promedio": 6.1
    },
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 2,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-31",
     "caida": false,
-    "promedio": 4.4,
+    "promedio": 3.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 23,
+     "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-29",
      "mas_antigua": "2026-12-10"
     },
@@ -18447,7 +18447,7 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 0,
     "error": null,
     "caida": false,
@@ -18458,7 +18458,7 @@
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-26",
      "mas_antigua": "2026-05-18"
     },
@@ -18471,7 +18471,7 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-19",
@@ -18483,7 +18483,7 @@
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-18",
      "mas_antigua": "2026-10-21"
     },
@@ -18519,19 +18519,19 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 1.4,
+    "promedio": 1.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 23,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-11-03"
     },
@@ -18543,21 +18543,21 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 1,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 0.8,
+    "promedio": 1.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 24,
+     "viejas": 22,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-30",
-     "mas_antigua": "2026-10-10"
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
+     "mas_antigua": "2026-10-26"
     },
     "cuenta": "jeannettejararoman"
    }
@@ -18567,7 +18567,7 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-22",
@@ -18579,7 +18579,7 @@
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-21",
      "mas_antigua": "2025-11-13"
     },
@@ -18591,19 +18591,19 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 5,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 3.0,
+    "promedio": 3.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 20,
+     "viejas": 21,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-11-25"
     },
@@ -18615,19 +18615,19 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-30",
     "caida": false,
-    "promedio": 0.5,
+    "promedio": 0.4,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-28",
      "mas_antigua": "2026-10-23"
     },
@@ -18639,19 +18639,19 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-28",
     "caida": false,
-    "promedio": 0.3,
+    "promedio": 0.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-26",
      "mas_antigua": "2024-11-02"
     },
@@ -18663,20 +18663,20 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 6,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 5.5,
+    "promedio": 5.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 17,
-     "sin_texto": 2,
+     "viejas": 18,
+     "sin_texto": 3,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-31",
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
      "mas_antigua": "2026-12-21"
     },
     "cuenta": "orregocl"
@@ -18687,21 +18687,21 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 3.3,
+    "promedio": 3.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 22,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-30",
-     "mas_antigua": "2026-12-07"
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
+     "mas_antigua": "2026-12-09"
     },
     "cuenta": "fabiolacampillai_senadora"
    }
@@ -18711,19 +18711,19 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-25",
     "caida": false,
-    "promedio": 0.5,
+    "promedio": 0.4,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-23",
      "mas_antigua": "2026-09-08"
     },
@@ -18735,19 +18735,19 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 6,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 6.0,
+    "promedio": 5.6,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 19,
+     "viejas": 21,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-12-21"
     },
@@ -18759,19 +18759,19 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 0.8,
+    "promedio": 1.0,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 23,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-10-30"
     },
@@ -18783,7 +18783,7 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-24",
@@ -18795,7 +18795,7 @@
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-27",
      "mas_antigua": "2026-10-01"
     },
@@ -18807,21 +18807,21 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 1.0,
+    "promedio": 1.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 23,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-31",
-     "mas_antigua": "2026-05-29"
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
+     "mas_antigua": "2026-06-01"
     },
     "cuenta": "monicarincon2017"
    }
@@ -18854,19 +18854,19 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-30",
     "caida": false,
-    "promedio": 0.8,
+    "promedio": 0.6,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-28",
      "mas_antigua": "2026-02-26"
     },
@@ -18902,21 +18902,21 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 3,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 2.4,
+    "promedio": 2.3,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 22,
+     "viejas": 23,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-31",
-     "mas_antigua": "2026-12-02"
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
+     "mas_antigua": "2026-12-03"
     },
     "cuenta": "ignacioachurra"
    }
@@ -19024,19 +19024,19 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-29",
     "caida": false,
-    "promedio": 0.3,
+    "promedio": 0.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-27",
      "mas_antigua": "2026-09-16"
     },
@@ -19048,19 +19048,19 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 3,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 1.4,
+    "promedio": 1.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 22,
+     "viejas": 23,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-11-12"
     },
@@ -19207,21 +19207,21 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 0,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-30",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 0.4,
+    "promedio": 0.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 25,
+     "viejas": 24,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-28",
-     "mas_antigua": "2025-05-15"
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
+     "mas_antigua": "2025-07-30"
     },
     "cuenta": "jorgebritoh"
    }
@@ -19231,20 +19231,20 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 2,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 2.1,
+    "promedio": 2.3,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 23,
+     "viejas": 22,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-31",
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
      "mas_antigua": "2026-12-01"
     },
     "cuenta": "emischneiderv"
@@ -19255,19 +19255,19 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 3,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 2.0,
+    "promedio": 1.8,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 22,
+     "viejas": 24,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-30",
      "mas_antigua": "2026-03-03"
     },
@@ -19545,19 +19545,19 @@
     "promedio": 3.4
    },
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 3,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 2.8,
+    "promedio": 2.6,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 22,
+     "viejas": 23,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-11-30"
     },
@@ -19582,19 +19582,19 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 15,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 10,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 12.8,
+    "promedio": 12.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 10,
+     "viejas": 15,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-12-24"
     },
@@ -19614,18 +19614,18 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 1,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 0,
     "error": null,
     "caida": false,
     "promedio": 0.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 24,
+     "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-27",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-27",
      "mas_antigua": "2025-02-03"
     },
@@ -19683,19 +19683,19 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 4,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
     "promedio": 3.2,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 21,
+     "viejas": 22,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-12-01"
     },
@@ -19731,21 +19731,21 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 0,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-29",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 0.5,
+    "promedio": 0.6,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 25,
+     "viejas": 24,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-27",
-     "mas_antigua": "2026-10-16"
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
+     "mas_antigua": "2026-10-18"
     },
     "cuenta": "marcelasabat"
    }
@@ -19755,20 +19755,20 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 5.4,
+    "promedio": 5.1,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 21,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-31",
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
      "mas_antigua": "2026-12-15"
     },
     "cuenta": "paulinanu"
@@ -19802,20 +19802,20 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 50,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 45.6,
+    "promedio": 46.5,
     "diagnostico": {
      "entregadas": 50,
      "pedidas": 50,
      "viejas": 0,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-31",
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
      "mas_antigua": "2026-12-30"
     },
     "cuenta": "chilenofurioso9"
@@ -19826,20 +19826,20 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 12,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 16,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 11.4,
+    "promedio": 12.3,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 11,
-     "sin_texto": 2,
+     "viejas": 8,
+     "sin_texto": 1,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-31",
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
      "mas_antigua": "2026-12-26"
     },
     "cuenta": "patriotas_por_chile"
@@ -20075,19 +20075,19 @@
     "promedio": 41.1
    },
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 12,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 7,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 15.5,
+    "promedio": 13.8,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 13,
+     "viejas": 18,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-12-27"
     },
@@ -20230,19 +20230,19 @@
     "promedio": 3.0
    },
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 4,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 5.6,
+    "promedio": 5.1,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 21,
+     "viejas": 22,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-12-16"
     },
@@ -20542,10 +20542,10 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 3,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
     "promedio": 2.9,
     "diagnostico": {
@@ -20554,9 +20554,9 @@
      "viejas": 22,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-30",
-     "mas_antigua": "2026-11-27"
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
+     "mas_antigua": "2026-12-01"
     },
     "cuenta": "javierolivaresnews"
    }
@@ -20566,20 +20566,20 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 3,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
     "promedio": 4.0,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 22,
+     "viejas": 21,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-31",
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
      "mas_antigua": "2026-12-11"
     },
     "cuenta": "hans_marowski"
@@ -20590,20 +20590,20 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 4.6,
+    "promedio": 4.5,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 21,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-31",
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
      "mas_antigua": "2026-12-11"
     },
     "cuenta": "pierkarlezi"
@@ -20614,21 +20614,21 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
-    "ultimo_conteo": 2,
+    "revisado": "2027-01-01",
+    "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 5.0,
+    "promedio": 4.8,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
-     "viejas": 23,
+     "viejas": 21,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
-     "mas_reciente": "2026-12-30",
-     "mas_antigua": "2026-12-06"
+     "limite": "2026-12-30",
+     "mas_reciente": "2027-01-01",
+     "mas_antigua": "2026-12-12"
     },
     "cuenta": "hotuititeao"
    }
@@ -20638,10 +20638,10 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
     "promedio": 1.8,
     "diagnostico": {
@@ -20650,7 +20650,7 @@
      "viejas": 23,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-10-26"
     },
@@ -20662,21 +20662,21 @@
   "nicho": "izquierda",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 4,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
-    "promedio": 6.2,
+    "promedio": 5.8,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 21,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
-     "mas_antigua": "2026-12-15"
+     "mas_antigua": "2026-12-16"
     },
     "cuenta": "marcosbarrazag"
    }
@@ -20686,19 +20686,19 @@
   "nicho": "derecha",
   "canales": {
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 0,
     "error": null,
     "ultimo_dato": "2026-12-28",
     "caida": false,
-    "promedio": 1.0,
+    "promedio": 0.8,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 25,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-21",
      "mas_antigua": "2026-02-10"
     },
