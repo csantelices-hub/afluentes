@@ -15975,10 +15975,10 @@
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2026-12-31",
+    "revisado": "2027-01-01",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2026-12-31",
+    "ultimo_dato": "2027-01-01",
     "caida": false,
     "promedio": 1.2,
     "diagnostico": {
@@ -15987,7 +15987,7 @@
      "viejas": 24,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-29",
+     "limite": "2026-12-30",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-10-05"
     },
