@@ -98,6 +98,36 @@ def _criterios_equipo() -> str:
                        for e in nombres) if nombres else ""))
 
 
+PIDE_NOMBRE = (
+    '"nombre": nombre neutro de la noticia o debate, en español, de 3 a 7 palabras, sin nombres de personas privadas. '
+    'Nombra lo que cuenta la mayoría de estos titulares, no el caso en general: si tratan de una decisión concreta '
+    '(una imputación, una querella, una clausura, una renuncia, la creación de un equipo de la Fiscalía), el nombre '
+    'dice esa decisión («Imputación del CEO de Anglo American», no «Derrame de la mina Los Bronces»; «Equipo de la '
+    'Fiscalía contra delitos ambientales», no «Crisis ambiental del derrame»). Usa «Crisis…» o el nombre del caso '
+    'solo si los titulares cuentan el caso en general;\n')
+PIDE_BUSQUEDA = (
+    '"busqueda": 1 o 2 palabras que una persona en Chile escribiría de verdad en Google para buscarlo, como un '
+    'nombre propio o una palabra clave («Mapocho», «Poduje», «IFE»); nunca una frase descriptiva;\n')
+PIDE_RESUMEN = (
+    '"resumen": una frase neutra con el hecho. Si fuentes de distintas posturas o nichos lo cuentan de forma claramente '
+    'distinta, agrega una segunda frase con el contraste más fuerte (por ejemplo: «Los medios de derecha lo presentan '
+    'como…; las organizaciones ambientales, como…»), basada solo en los titulares. Si todos lo cuentan parecido, no la agregues;\n')
+PIDE_RUIDO = (
+    '"ruido": exactamente uno de "no", "deporte_farandula", "efemeride", "saludo" o "servicio". "deporte_farandula" '
+    'solo si la noticia principal es deporte, espectáculos o farándula y no cruzó a un debate público (famosos, '
+    'humoristas o programas de farándula que comentan un caso de debate público, como el Mapocho, sí cruzaron: es '
+    '"no"); "efemeride" solo si es un aniversario, día internacional o fiesta (Navidad, el Viejito Pascuero) sin '
+    'anuncio, polémica ni decisión; "saludo" si son saludos o mensajes por una fiesta; "servicio" si son solo notas '
+    'de servicio (cómo postular, cuándo se paga, horarios, cierres, qué comprar) sin un anuncio, una votación o una '
+    'polémica. Cualquier otro caso, incluidas las mezclas y los titulares ajenos (eso va en "coherente" y "fuera"), '
+    'es "no". ')
+REGLAS_NOMBRE = (
+    "Reglas para nombre y resumen: usa solo hechos que aparezcan en al menos 2 de estos titulares; no agregues "
+    "años, cifras, causas ni lugares que no estén en ellos; nombra la institución exacta (la Cámara o el Senado, no "
+    "«el Congreso» si solo actuó una); no uses calificativos de gravedad («irregularidades», «alto riesgo», «escándalo») "
+    "si los titulares no los usan.")
+
+
 def _con_claude(cliente, modelo: str, n: dict) -> dict:
     ids = {m["id"]: m["definicion"] for m in marcos()}
     muestra = _muestra(n)
@@ -115,31 +145,12 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
         '"coherente": true si la mayoría trata de una misma noticia, hecho o debate concreto; false si es una mezcla '
         'de cosas distintas o solo comparten una palabra o una sección (por ejemplo, «noticias de mujeres» o «temporada de verano»);\n'
         '"fuera": lista con los números de los titulares que NO tratan de esa noticia o debate principal;\n'
-        '"nombre": nombre neutro de la noticia o debate, en español, de 3 a 7 palabras, sin nombres de personas privadas. '
-        'Nombra lo que cuenta la mayoría de estos titulares, no el caso en general: si tratan de una decisión concreta '
-        '(una imputación, una querella, una clausura, una renuncia, la creación de un equipo de la Fiscalía), el nombre '
-        'dice esa decisión («Imputación del CEO de Anglo American», no «Derrame de la mina Los Bronces»; «Equipo de la '
-        'Fiscalía contra delitos ambientales», no «Crisis ambiental del derrame»). Usa «Crisis…» o el nombre del caso '
-        'solo si los titulares cuentan el caso en general;\n'
-        '"busqueda": 1 o 2 palabras que una persona en Chile escribiría de verdad en Google para buscarlo, como un '
-        'nombre propio o una palabra clave («Mapocho», «Poduje», «IFE»); nunca una frase descriptiva;\n'
+        + PIDE_NOMBRE + PIDE_BUSQUEDA +
         f'"marco": el marco principal con que se cuenta, uno de {list(ids)} ({json.dumps(ids, ensure_ascii=False)});\n'
-        '"resumen": una frase neutra con el hecho. Si fuentes de distintas posturas o nichos lo cuentan de forma claramente '
-        'distinta, agrega una segunda frase con el contraste más fuerte (por ejemplo: «Los medios de derecha lo presentan '
-        'como…; las organizaciones ambientales, como…»), basada solo en los titulares. Si todos lo cuentan parecido, no la agregues;\n'
-        '"ruido": exactamente uno de "no", "deporte_farandula", "efemeride", "saludo" o "servicio". "deporte_farandula" '
-        'solo si la noticia principal es deporte, espectáculos o farándula y no cruzó a un debate público (famosos, '
-        'humoristas o programas de farándula que comentan un caso de debate público, como el Mapocho, sí cruzaron: es '
-        '"no"); "efemeride" solo si es un aniversario, día internacional o fiesta (Navidad, el Viejito Pascuero) sin '
-        'anuncio, polémica ni decisión; "saludo" si son saludos o mensajes por una fiesta; "servicio" si son solo notas '
-        'de servicio (cómo postular, cuándo se paga, horarios, cierres, qué comprar) sin un anuncio, una votación o una '
-        'polémica. Cualquier otro caso, incluidas las mezclas y los titulares ajenos (eso va en "coherente" y "fuera"), '
-        'es "no". El ruido se decide aparte: si marcas un ruido, igual responde "coherente" y "fuera" según si los '
+        + PIDE_RESUMEN + PIDE_RUIDO +
+        'El ruido se decide aparte: si marcas un ruido, igual responde "coherente" y "fuera" según si los '
         'titulares tratan de lo mismo (no marques todos como ajenos por ser ruido).\n\n'
-        "Reglas para nombre y resumen: usa solo hechos que aparezcan en al menos 2 de estos titulares; no agregues "
-        "años, cifras, causas ni lugares que no estén en ellos; nombra la institución exacta (la Cámara o el Senado, no "
-        "«el Congreso» si solo actuó una); no uses calificativos de gravedad («irregularidades», «alto riesgo», «escándalo») "
-        "si los titulares no los usan." + _criterios_equipo()
+        + REGLAS_NOMBRE + _criterios_equipo()
     )
     texto = preguntar_claude("narrativas", prompt, 1100, cliente)
     datos = extraer_json(texto)
@@ -147,25 +158,37 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
         datos["marco"] = por_palabras([a["titulo"] for a in n["articulos"]])
     fuera = {muestra[i]["enlace"] for i in datos.get("fuera") or [] if isinstance(i, int) and 0 <= i < len(muestra)}
     res = {k: datos.get(k, "") or "" for k in ("nombre", "busqueda", "marco", "resumen")}
-    # Solo valores fijos: el 22-dic la IA usó el campo para comentar titulares sueltos y descartó el IFE y Epstein.
-    ruido = RUIDO.get(str(datos.get("ruido") or "").strip().lower(), "")
+    aparte = None
     if not res["nombre"].strip() and datos.get("coherente", True):
-        # A veces la IA no nombra un grupo que dice coherente: se pide de nuevo una vez (clasificar reintenta). Si ella
-        # misma dijo que es una mezcla, no se reintenta: queda fuera (el 25-dic se reintentaban 7 mezclas evidentes).
-        raise ValueError("la IA no le puso nombre al grupo")
+        # A veces la IA dice que el grupo es coherente, marca todos los titulares como ajenos y no lo nombra. Repetir la
+        # misma pregunta suele fallar igual (el 1-ene-2027 se perdió el desempleo de 9,7 %, con 30 medios; en el ensayo,
+        # 2 de 3 veces). Se le pide solo el nombre y, más abajo, que diga cuáles titulares tratan de eso. Si ella misma
+        # dijo que es una mezcla, no se pregunta más: queda fuera (el 25-dic se reintentaban 7 mezclas evidentes).
+        aparte = _solo_nombre(cliente, lista)
+        if not aparte:
+            raise ValueError("la IA no le puso nombre al grupo")
+        # El ruido también se toma de esta respuesta: el de la otra no es confiable (en el ensayo, el balance de tránsito de
+        # Navidad salía «servicio», «efeméride» o «no» según la vez).
+        datos["ruido"] = aparte.pop("ruido")
+        res.update(aparte)
     clave_ruido = str(datos.get("ruido") or "").strip().lower()
+    # Solo valores fijos: el 22-dic la IA usó el campo para comentar titulares sueltos y descartó el IFE y Epstein.
+    ruido = RUIDO.get(clave_ruido, "")
     dice_coherente = bool(datos.get("coherente", True))
-    if (clave_ruido not in RUIDO and not dice_coherente and res["nombre"].strip() and muestra
+    if ((aparte or (clave_ruido not in RUIDO and not dice_coherente)) and res["nombre"].strip() and muestra
             and (not fuera or len(fuera) >= 0.9 * len(muestra))):
         # Respuesta contradictoria (diagnósticos del 28-dic-2026): «mezcla» con un nombre y resumen concretos y ningún
         # titular marcado como ajeno (pasó «Múltiples temas sobre inteligencia artificial») o todos marcados (se
         # perdieron Muga, el bono y el reajuste). Se pregunta de nuevo, en positivo: cuáles sí tratan de esa noticia.
+        # También si el nombre se pidió aparte: así no se publica un grupo solo porque la IA le encontró un nombre.
         dentro = _segunda_mirada(cliente, lista, res["nombre"], res["resumen"], len(muestra))
         if dentro is not None:
             fuera = {muestra[i]["enlace"] for i in range(len(muestra)) if i not in dentro}
             mayoria = (ajustes().get("ia_mayoria_coherente_tema") or {}).get(n.get("tema"), ajustes().get("ia_mayoria_coherente", 0.6))
             dice_coherente = len(dentro) / len(muestra) >= mayoria
-    if clave_ruido in RUIDO and res["nombre"].strip() and len(fuera) >= 0.8 * max(len(muestra), 1):
+        elif aparte:
+            raise ValueError("la IA nombró el grupo aparte, pero no dijo qué titulares tratan de eso")
+    if clave_ruido in RUIDO and not aparte and res["nombre"].strip() and len(fuera) >= 0.8 * max(len(muestra), 1):
         # Diagnóstico del 28-dic-2026: cuando la IA quiere descartar por ruido, además marca todo como ajeno y dice
         # «mezcla». Así el descarte quedaba como «mezcla 0 %» y no se aplicaban las reglas del equipo (efeméride con
         # 20+ fuentes, casos queda). Si nombró el grupo y le puso ruido, es un solo tema: decide el ruido.
@@ -179,6 +202,8 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
         ruido, motivo = "", f"efeméride, pero con {fuentes} fuentes: queda"
     if coherente and ruido:
         coherente, motivo = False, f"criterio del equipo: {ruido}"
+    if aparte:
+        motivo += " (el nombre se pidió aparte)"
     # Los nombres que el equipo corrigió se usan tal cual si el nombre calza casi igual (antes no se usaban: la revisión
     # pedía «nombre: …» pero ningún paso lo leía, 28-dic-2026).
     for e in correcciones()["ejemplos"]:
@@ -199,6 +224,22 @@ def _con_claude(cliente, modelo: str, n: dict) -> dict:
     res.update({"por": "ia", "coherente": coherente, "_fuera": fuera, "_motivo": motivo,
                 "_muestra": {a["enlace"] for a in muestra}})
     return res
+
+
+def _solo_nombre(cliente, lista: str) -> dict | None:
+    """Nombre, búsqueda, resumen y ruido de un grupo que la IA dio por coherente sin nombrarlo. None si dice que no hay una
+    noticia común o no responde bien."""
+    prompt = (f"Estos titulares de medios y cuentas chilenas de la última semana quedaron agrupados como un mismo tema:\n{lista}\n\n"
+              "¿Qué noticia, hecho o debate concreto comparte la mayoría? Responde solo con un objeto JSON con estas claves:\n"
+              + PIDE_NOMBRE + PIDE_BUSQUEDA + PIDE_RESUMEN + PIDE_RUIDO +
+              "\nSi no hay una noticia que comparta la mayoría, deja las claves vacías.\n\n" + REGLAS_NOMBRE + _criterios_equipo())
+    try:
+        datos = extraer_json(preguntar_claude("narrativas", prompt, 500, cliente))
+        res = {k: str(datos.get(k) or "").strip() for k in ("nombre", "busqueda", "resumen", "ruido")}
+    except Exception as exc:
+        log.warning("La IA no respondió al pedirle solo el nombre de un grupo: %s", exc)
+        return None
+    return res if res["nombre"] else None
 
 
 def _segunda_mirada(cliente, lista: str, nombre: str, resumen: str, n: int) -> set[int] | None:
@@ -754,7 +795,7 @@ def clasificar(narrativas: list[dict], min_fuentes: int = 3) -> dict:
                     log.warning("Claude no clasificó %s (intento %s): %s", n["id"], intento + 1, exc)
             if res is None:
                 # Hay IA pero esta respuesta falló (cortada o mal formada): el grupo no se limpió, así que no se publica.
-                n["descartar"] = True
+                n["descartar"] = n["fallo_ia"] = True
                 uso["descartadas"] += 1
                 uso["fallidas"] = uso.get("fallidas", 0) + 1
                 # Antes solo quedaba en el log: ahora sale en la revisión semanal y como aviso en el tablero.

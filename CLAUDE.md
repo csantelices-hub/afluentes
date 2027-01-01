@@ -26,6 +26,9 @@
   seis al día (en verano 8:47, 11:47, 14:47, 17:43, 20:43 y 23:43 de Chile; una hora antes en invierno; si se atrasan
   no importa).
   GitHub usa hora universal: las horas en Chile cambian una hora con el horario de invierno.
+- Si la IA acepta un grupo pero no lo nombra (1-ene-2027: se perdió el desempleo, con 30 medios), se le pide solo el nombre y
+  que diga qué titulares tratan de eso (`marcos._solo_nombre` y `_segunda_mirada`); si no es la mayoría, queda fuera. En
+  `narrativas_ia.json` el motivo lo dice: «el nombre se pidió aparte».
 - «Diagnóstico IA» muestra por qué la IA deja o descarta cada narrativa candidata, sin publicar nada.
 - Uniones de narrativas (Cata, 28-dic-2026): se unen el mismo hecho, sus efectos directos y lo que lo rodea; las decisiones de
   autoridades sobre un caso (clausura, imputación, renuncias) son narrativas aparte, agrupadas bajo el caso («caso» en

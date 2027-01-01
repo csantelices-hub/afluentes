@@ -65,11 +65,11 @@ def test_una_palabra_que_junta_cosas_distintas_no_es_un_hecho():
     assert vigia.omitidos(_relleno() + sueltas, [{"nombre": "Otra"}], HOY, {"otros": 0}, _uno, CFG) == []
 
 
-def _elegir(monkeypatch, descarta=False, grandes=0, cupo=8):
+def _elegir(monkeypatch, descarta=False, grandes=0, cupo=8, falla=False):
     def clasificar(ns):
         for n in ns:
             n["nombre"] = n.get("nombre") or n["central"]
-            n["descartar"] = descarta
+            n["descartar"], n["fallo_ia"] = descarta or falla, falla
         return {"ia": len(ns), "detalle": [{"id": n["id"]} for n in ns], "sobrantes": []}
     monkeypatch.setattr(marcos, "clasificar", clasificar)
     monkeypatch.setattr(marcos, "unir_repetidas", lambda ns, reg, distintas=0: ns)
@@ -109,6 +109,11 @@ def test_si_la_noticia_ya_esta_se_suma_y_no_sale_dos_veces(monkeypatch):
 def test_si_la_ia_lo_descarta_queda_anotado(monkeypatch):
     top, _, informe = _elegir(monkeypatch, descarta=True)
     assert not any(n.get("del_vigia") for n in top) and "mezcla" in informe[0]["motivo"]
+
+
+def test_si_la_ia_falla_no_se_anota_como_mezcla(monkeypatch):
+    _, _, informe = _elegir(monkeypatch, falla=True)
+    assert "falló" in informe[0]["motivo"] and "mezcla" not in informe[0]["motivo"]
 
 
 def test_no_desplaza_a_noticias_mas_habladas(monkeypatch):

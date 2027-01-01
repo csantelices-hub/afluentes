@@ -172,6 +172,8 @@ def _con_vigia(top, todas_ok, confirmadas, arts, previos, fecha, cfg, cupos, arr
         n = next((n for n, x in nuevas.values() if x is h), None)
         if n is None:
             motivo = "no se revisó (tope de rescates)"
+        elif n.get("fallo_ia"):
+            motivo = "la IA falló dos veces: no se revisó"
         elif n.get("descartar"):
             motivo = "la IA la consideró una mezcla o quedó con pocos medios"
         elif vigia.parte_cubierta(h, final) >= conf["cubierto"]:
