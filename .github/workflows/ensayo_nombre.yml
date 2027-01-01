@@ -1,0 +1,33 @@
+name: Ensayo de nombres
+
+# Solo en la rama de prueba: repite con una copia de los datos del 1-ene-2027. No guarda ni publica nada.
+on:
+  push:
+    branches: ["prueba-nombre"]
+
+permissions:
+  contents: read
+
+jobs:
+  nombres:
+    if: contains(github.event.head_commit.message, '[ensayo]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 05e65a9a74269f6c073f206c5d48b72f52e29e54
+          path: data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: mkdir -p /tmp/datos /tmp/sitio && cp -r data/. /tmp/datos/ && cp -r site/. /tmp/sitio/
+      - run: python herramientas/ensayo_nombre.py 3
+        env:
+          AFLUENTES_DATOS: /tmp/datos
+          AFLUENTES_SITIO: /tmp/sitio
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AFLUENTES_CLAVE: ${{ secrets.AFLUENTES_CLAVE }}
