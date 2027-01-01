@@ -117,7 +117,9 @@ def _palabras(t: str) -> set[str]:
 
 def muestra_titulares(arts: list[dict], k: int = 5, referencia: str = "") -> list[dict]:
     """Un titular por fuente, empezando por nichos distintos. Con `referencia` (nombre y resumen de la narrativa),
-    primero los titulares que más palabras comparten con ella: los que respaldan lo que dice el resumen."""
+    primero los titulares que más palabras comparten con ella: los que respaldan lo que dice el resumen. Sin los de
+    Instagram: su texto no se publica (se cuentan igual, y el tablero enlaza a las cuentas principales)."""
+    arts = [a for a in arts if _canal(a) != "instagram"]
     ref = _palabras(referencia) if referencia else set()
     orden = sorted(arts, key=lambda a: (len(ref & _palabras(a["titulo"])), a["fecha"]), reverse=True)
     vistos_f, vistos_n, salida = set(), set(), []

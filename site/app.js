@@ -243,7 +243,7 @@
             <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px">${pasos || '<span class="vacio">Todavía no alcanza ningún nicho con 2 fuentes.</span>'}</div>
             ${(n.actores || []).length ? `<p class="small" style="margin:0"><strong>De quién se habla:</strong> ${n.actores.map((a) => `${esc(a.nombre)} (${a.menciones})`).join(" · ")}</p>` : ""}
             <p class="small muted" style="margin:0">Entró por ${esc(nNicho(n.entrada))}. ${n.fuentes} fuentes distintas, ${n.intensidad} titulares esta semana (${n.intensidad_previa} la anterior).</p></div>
-          <div style="display:flex;flex-direction:column;gap:8px"><div style="font-weight:600">Titulares</div><ul style="margin:0;padding-left:18px;font-size:14px;display:flex;flex-direction:column;gap:4px">${tits}</ul></div>
+          <div style="display:flex;flex-direction:column;gap:8px"><div style="font-weight:600">Titulares</div><ul style="margin:0;padding-left:18px;font-size:14px;display:flex;flex-direction:column;gap:4px">${tits || '<li class="muted">Solo hay publicaciones de Instagram, que se cuentan pero cuyo texto no se muestra.</li>'}</ul></div>
           <div class="grid2"><div style="display:flex;flex-direction:column;gap:8px"><div style="font-weight:600">Cuentas principales en Instagram${tip("Cuentas públicas de las canastas que más interacción tuvieron con esta narrativa. Nunca personas comunes.")}</div>
             ${(n.cuentas || []).length ? n.cuentas.map((c) => `<div style="display:flex;flex-direction:column;gap:2px;border-bottom:1px solid var(--line2);padding-bottom:8px"><a class="ext" href="${url(c.enlace)}" target="_blank" rel="noopener noreferrer" style="font-weight:600;font-size:14px">${esc(c.fuente)}${EXT}</a><span class="small muted">${esc(nNicho(c.nicho))} · ${num(c.interacciones)} interacciones en ${c.posts} ${c.posts === 1 ? "post" : "posts"}</span></div>`).join("") : '<span class="small muted">Ninguna cuenta de Instagram de las canastas habló de esto esta semana.</span>'}</div>
             <div class="pronto"><strong>Edad del público</strong><br>La edad de quienes siguen @siguealchungungo está en «Nuestra cuenta». La edad del público general de un tema (TikTok) llega en una fase posterior. Las cuentas de X llegan en la Fase 2.</div></div></div>`;
@@ -320,7 +320,8 @@
         <td>${pct(t.peso.derecha)}</td><td>${pct(t.peso.izquierda)}</td><td>${pct(t.peso.ambientalismo)}</td>
         <td>${barra(t.inclinacion, t.inclinacion_fragil, t.inclinacion_motivo)}</td><td>${t.n_nichos}</td></tr>`).join("");
     const t = filas.find((x) => x.id === S.tema);
-    const lista = (xs) => (xs && xs.length ? `<ul>${xs.map((a) => `<li><a class="ext" href="${url(a.enlace)}" target="_blank" rel="noopener noreferrer">${esc(a.titulo)}${EXT}</a> <span class="muted">· ${esc(a.fuente)}</span></li>`).join("")}</ul>` : '<span class="xs muted">Sin publicaciones de este tema esta semana.</span>');
+    const SOLO_IG = '<span class="xs muted">Solo hay publicaciones de Instagram, que se cuentan pero cuyo texto no se muestra.</span>';
+    const lista = (xs, peso) => (xs && xs.length ? `<ul>${xs.map((a) => `<li><a class="ext" href="${url(a.enlace)}" target="_blank" rel="noopener noreferrer">${esc(a.titulo)}${EXT}</a> <span class="muted">· ${esc(a.fuente)}</span></li>`).join("")}</ul>` : peso > 0 ? SOLO_IG : '<span class="xs muted">Sin publicaciones de este tema esta semana.</span>');
     const nichosOrden = t ? Object.entries(t.peso).sort((a, b) => b[1] - a[1]) : [];
     const max = Math.max(1, ...nichosOrden.map(([, v]) => v));
     const otros = ag.otros_pct || 0;
@@ -332,9 +333,9 @@
       ${t ? `<div style="display:flex;flex-direction:column;gap:12px;border-top:1px solid var(--line);padding-top:16px">
         <div class="sobre">Cómo se cuenta: ${esc(t.nombre)}</div>
         <div class="lados">
-          <div class="lado"><h3>Derecha digital · ${pct(t.peso.derecha)}</h3>${lista(t.ejemplos.derecha)}</div>
-          <div class="lado"><h3>Izquierda digital · ${pct(t.peso.izquierda)}</h3>${lista(t.ejemplos.izquierda)}</div>
-          <div class="lado"><h3>Ambientalismo · ${pct(t.peso.ambientalismo)}</h3>${lista(t.ejemplos.ambientalismo)}</div>
+          <div class="lado"><h3>Derecha digital · ${pct(t.peso.derecha)}</h3>${lista(t.ejemplos.derecha, t.peso.derecha)}</div>
+          <div class="lado"><h3>Izquierda digital · ${pct(t.peso.izquierda)}</h3>${lista(t.ejemplos.izquierda, t.peso.izquierda)}</div>
+          <div class="lado"><h3>Ambientalismo · ${pct(t.peso.ambientalismo)}</h3>${lista(t.ejemplos.ambientalismo, t.peso.ambientalismo)}</div>
         </div>
         ${tablaActores(t.actores)}
         ${grafSerie(t.id)}

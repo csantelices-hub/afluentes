@@ -15,7 +15,7 @@ from sklearn.cluster import AgglomerativeClustering
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
-from .comun import ajustes, articulos_recientes, hoy, normalizar
+from .comun import ajustes, articulos_recientes, hoy, normalizar, representativo
 
 PARADAS = set(normalizar(p) for p in """
 a al algo algun alguna algunas alguno algunos ante antes aqui asi aun aunque bajo bien cada casi como con contra cual cuales
@@ -222,8 +222,8 @@ def dividir_grandes(narrativas: list[dict], previos: list[dict], registro: list 
         semana_anterior(sub, previos)
         salida += sub
         if registro is not None:
-            registro.append({"grupo": n.get("central", "")[:100], "fuentes": fuentes, "subgrupos": len(sub),
-                             "mayores": [x.get("central", "")[:90] for x in sub[:5]]})
+            registro.append({"grupo": representativo(n), "fuentes": fuentes, "subgrupos": len(sub),
+                             "mayores": [representativo(x, 90) for x in sub[:5]]})
     salida.sort(key=lambda n: len({a["fuente"] for a in n["articulos"]}), reverse=True)
     return salida
 

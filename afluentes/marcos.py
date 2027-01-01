@@ -22,7 +22,8 @@ import numpy as np
 from sklearn.metrics.pairwise import cosine_similarity
 
 from .comun import (DATOS, preguntar_claude, ajustes, contiene, correcciones, escribir_json, extraer_json, hoy, leer_json,
-                    log, marcos, nichos, normalizar)
+                    log, marcos, nichos, normalizar, representativo,
+                    titulares_a_la_vista)
 
 CACHE = DATOS / "estado" / "marcos_cache.json"
 
@@ -39,7 +40,7 @@ def por_palabras(titulos: list[str]) -> str:
 def _respaldo(n: dict) -> dict:
     titulos = [a["titulo"] for a in n["articulos"]]
     palabras = n["palabras"]
-    nombre = n.get("central") or titulos[0]
+    nombre = representativo(n, 200)  # se publica: nunca el texto de Instagram
     if len(nombre) > 70:
         nombre = nombre[:67].rsplit(" ", 1)[0] + "…"
     dobles = [p for p in palabras[:3] if " " in p]
@@ -425,7 +426,7 @@ def unir_repetidas(narrativas: list[dict], registro: list | None = None, distint
 
     def nombre(k):  # un grupo sin nombre (al completar) se anota con su primer titular
         x = narrativas[k]
-        return x.get("nombre") or ("(grupo) " + x["articulos"][0]["titulo"][:100] if x.get("articulos") else "")
+        return x.get("nombre") or ("(grupo) " + titulares_a_la_vista(x["articulos"], 1, 100)[0] if x.get("articulos") else "")
 
     def anotar(i, j, por):
         registro.append({"a": nombre(i), "b": nombre(j),
@@ -717,14 +718,12 @@ def fusionar(narrativas: list[dict], maximo: int = 60, registro: list | None = N
             padre[i] = padre[padre[i]]
             i = padre[i]
         return i
-    def ejemplo(x):
-        return (x.get("central") or (x.get("articulos") or [{}])[0].get("titulo") or x.get("id") or "")[:100]
     for i in range(len(cand)):
         for j in range(i + 1, len(cand)):
             if S[i, j] >= umbral and raiz(i) != raiz(j):
                 padre[raiz(j)] = raiz(i)
                 if registro is not None:  # para la revisión semanal: antes estas uniones no quedaban anotadas
-                    registro.append({"a": ejemplo(cand[i]), "b": ejemplo(cand[j]), "similitud": round(float(S[i, j]), 2),
+                    registro.append({"a": representativo(cand[i]), "b": representativo(cand[j]), "similitud": round(float(S[i, j]), 2),
                                      "por": "antes de la IA"})
     grupos = {}
     for i in range(len(cand)):
@@ -762,7 +761,7 @@ def clasificar(narrativas: list[dict], min_fuentes: int = 3) -> dict:
                 uso.setdefault("detalle", []).append({"id": n["id"], "tema": n.get("tema"), "nombre": "",
                                                       "fuentes": [len({a["fuente"] for a in n["articulos"]})] * 2,
                                                       "queda": False, "motivo": "la IA falló dos veces: no se revisó",
-                                                      "ejemplos": [a["titulo"][:140] for a in n["articulos"][:3]]})
+                                                      "ejemplos": titulares_a_la_vista(n["articulos"])})
                 continue
         if res is None and n["id"] in cache:  # sin IA hoy: se usa el nombre que tuvo antes
             n.update(cache[n["id"]])
@@ -798,7 +797,7 @@ def clasificar(narrativas: list[dict], min_fuentes: int = 3) -> dict:
             # Con titulares de ejemplo: la revisión de los lunes se los muestra a Cata para decidir sin abrir los datos.
             uso.setdefault("detalle", []).append({"id": n["id"], "tema": n.get("tema"), "nombre": res.get("nombre"),
                                                   "fuentes": [f_antes, f_despues], "queda": queda, "motivo": motivo,
-                                                  "ejemplos": [a["titulo"][:140] for a in (n["articulos"] or previos_grupo)[:3]]})
+                                                  "ejemplos": titulares_a_la_vista(n["articulos"] or previos_grupo)})
             log.info("Narrativa %s «%s» (%s → %s fuentes): %s — %s", n["id"], res.get("nombre") or "sin nombre",
                      f_antes, f_despues, "queda" if queda else "fuera", motivo)
         uso[res["por"]] += 1

@@ -50,3 +50,15 @@ def test_sin_ia_usa_el_nombre_y_lo_anota(tmp_path, monkeypatch):
     n = [_n("Ola de calor en la zona central", "abcd")]
     assert continuidad.asignar(n, dt.date(2026, 12, 28), None)["sin_titulo_ia"] == 1
     assert n[0]["titulo"] == "Ola de calor en la zona central"
+
+
+def test_repetir_la_corrida_el_mismo_dia_no_cruza_titulos(tmp_path, monkeypatch):
+    """31-dic-2026: al repetir la corrida, el desempleo quedó con el número y el título del ataque a Cuba."""
+    monkeypatch.setattr(continuidad, "RUTA", tmp_path / "r.json")
+    monkeypatch.setattr(continuidad, "correcciones", lambda: {"ejemplos": []})
+    dia = dt.date(2026, 12, 31)
+    continuidad.asignar([_n("Desempleo", "abcd"), _n("Cuba", "efgh")], dia, None)
+    otra = [_n("Incendio", "ijkl"), _n("Desempleo", "abcd"), _n("Calor", "mnop")]
+    continuidad.asignar(otra, dia, None)
+    assert [n["titulo"] for n in otra] == ["Incendio", "Desempleo", "Calor"]
+    assert len({n["id_estable"] for n in otra}) == 3

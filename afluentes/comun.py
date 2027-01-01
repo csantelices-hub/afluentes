@@ -140,6 +140,22 @@ def leer_json(ruta: Path, defecto=None):
 _CIFRADOS = ("titulo", "enlace")
 
 
+def titulares_a_la_vista(arts: list[dict], k: int = 3, largo: int = 140) -> list[str]:
+    """Titulares de ejemplo que se pueden dejar en un archivo público: nunca texto de Instagram. Si el grupo es solo de
+    Instagram, dice de qué cuentas es. Hasta el 31-dic-2026 esos textos quedaban a la vista en el tablero (32 de sus 90
+    titulares de ejemplo) y en estado/narrativas_ia.json, aunque en data/articulos estuvieran cifrados."""
+    medios = [a["titulo"][:largo] for a in arts if a.get("canal") != "instagram" and a.get("titulo")]
+    if medios or not arts:
+        return medios[:k]
+    return ["(solo Instagram: " + ", ".join(sorted({a["fuente"] for a in arts})[:4]) + ")"]
+
+
+def representativo(n: dict, largo: int = 100) -> str:
+    """El titular más central de un grupo, si es de un medio; si es de Instagram, otro del grupo que se pueda mostrar."""
+    arts = sorted(n.get("articulos") or [], key=lambda a: a.get("titulo") != n.get("central"))
+    return (titulares_a_la_vista(arts, 1, largo) or [n.get("id") or ""])[0]
+
+
 def _fernet():
     """La clave sale del secreto AFLUENTES_CLAVE: cualquier frase larga sirve (se convierte en una clave de 32 bytes)."""
     frase = os.environ.get("AFLUENTES_CLAVE")

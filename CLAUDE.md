@@ -12,6 +12,10 @@
 - Las acciones bajan esa rama dentro de `data/` y la guardan con `herramientas/guardar_datos.sh`. Los lunes la corrida
   diaria compacta su historia a un solo commit, después de subir un respaldo como release `respaldo-datos-AAAA-MM-DD`
   (quedan los últimos 4). Antes los datos estaban en `main` y el repositorio crecía unos 7 MB al día.
+- El texto de Instagram no puede quedar a la vista (ni en el tablero, ni en `data/`, ni en el registro de las acciones):
+  para dejar titulares de ejemplo en un archivo usa `titulares_a_la_vista` o `representativo` de `afluentes/comun.py`.
+  `tests/test_sin_texto_instagram.py` lo revisa de punta a punta. El 31-dic-2026 se limpió lo ya publicado; la historia de
+  `main` y los respaldos anteriores a esa fecha todavía lo tienen.
 - No escribas en la rama `datos` a mano salvo para reparar algo: la escriben las acciones.
 
 ## Corridas

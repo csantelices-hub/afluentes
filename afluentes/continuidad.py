@@ -86,7 +86,12 @@ def asignar(narrativas: list[dict], fecha: dt.date, cliente=None) -> dict:
     sin_titulo = 0
     for i, t in zip(nuevas, titulos):
         n = narrativas[i]
-        k = f"N{fecha.strftime('%Y%m%d')}-{i:02d}"
+        # Número libre: si la corrida se repite el mismo día, el registro ya tiene narrativas creadas hoy. Antes se
+        # reusaba el número y dos narrativas quedaban con el mismo título (31-dic-2026: el desempleo salió como «Ataque
+        # militar de Estados Unidos a Cuba»).
+        libre = i
+        while (k := f"N{fecha.strftime('%Y%m%d')}-{libre:02d}") in registro:
+            libre += 1
         if not t:
             sin_titulo += 1
         volvio = max(((_solape(claves[i], set(v["claves"])), kk) for kk, v in cerradas.items()), default=(0, None))

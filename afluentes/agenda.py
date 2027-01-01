@@ -325,9 +325,10 @@ def _fragiles(arts: list[dict], inclinaciones: dict) -> set[str]:
 
 
 def _ejemplos(arts: list[dict], nicho: str, tema: str, k: int = 3) -> list[dict]:
+    """Titulares recientes de un lado sobre un tema, uno por fuente. Sin los de Instagram: su texto no se publica."""
     vistos, salida = set(), []
     for a in sorted(arts, key=lambda a: a["fecha"], reverse=True):
-        if a["nicho"] == nicho and a.get("tema") == tema and a["fuente"] not in vistos:
+        if a["nicho"] == nicho and a.get("tema") == tema and a["fuente"] not in vistos and a.get("canal") != "instagram":
             vistos.add(a["fuente"])
             salida.append({"titulo": a["titulo"], "enlace": a["enlace"], "fuente": a["fuente"], "fecha": a["fecha"]})
             if len(salida) == k:
