@@ -1,26 +1,26 @@
 {
  "puntos": [
-  "La semana estuvo dominada por la contaminación del río Mapocho, que aparece en siete de los nichos, y por la agenda de deporte y espectáculos, que concentra el mayor peso total.",
-  "Anglo American es el actor más mencionado, aunque sus menciones cayeron 49 % respecto de la semana anterior.",
-  "El ambientalismo dedica 68 % de lo que publica a medio ambiente y clima, mientras que la izquierda digital lo hace en 19 % y la derecha digital en 8,9 %.",
-  "Las narrativas de mayor alcance son el ataque de Estados Unidos a Cuba y el caso del Mapocho, mientras que los aranceles al cobre y la exención de contribuciones aparecen solo en algunos nichos.",
-  "La agenda de gobierno y política tiene la inclinación más marcada hacia la derecha digital (20,8 % de lo publicado por ese nicho)."
+  "La semana estuvo dominada por la crisis ambiental del río Mapocho, que es la narrativa que cruza más nichos (5).",
+  "Los temas más pesados son deporte y espectáculos (23,7 %), medio ambiente y clima (9,6 %) y economía, trabajo y pensiones (9,5 %), aunque medio ambiente bajó 8,1 puntos.",
+  "Anglo American es el actor más mencionado (1.127 menciones), pero con una caída de 54 % frente a la semana anterior.",
+  "El ambientalismo dedica 68,6 % de lo que publica a medio ambiente, mientras la izquierda y la derecha lo hacen en menor medida.",
+  "Aparecen dos narrativas nuevas sobre aranceles al cobre y sobre energía en Chile, ambas con poca o nula presencia en el ambientalismo."
  ],
  "temas": [
   {
    "id": "deporte_espectaculos",
    "tema": "Deporte y espectáculos",
-   "peso": 24.1,
+   "peso": 23.7,
    "cambio": 0.7,
    "inclinacion": null,
    "lado": "poco presente en ambos lados",
-   "actor": "Gobierno / La Moneda"
+   "actor": "Municipalidades"
   },
   {
    "id": "medio_ambiente",
    "tema": "Medio ambiente y clima",
-   "peso": 10.4,
-   "cambio": -7.1,
+   "peso": 9.6,
+   "cambio": -8.1,
    "inclinacion": null,
    "lado": "poco presente en ambos lados",
    "actor": "Anglo American"
@@ -28,8 +28,8 @@
   {
    "id": "economia",
    "tema": "Economía, trabajo y pensiones",
-   "peso": 9.6,
-   "cambio": 1.2,
+   "peso": 9.5,
+   "cambio": 1.3,
    "inclinacion": null,
    "lado": "poco presente en ambos lados",
    "actor": "Gobierno / La Moneda"
@@ -37,7 +37,7 @@
   {
    "id": "internacional",
    "tema": "Internacional",
-   "peso": 7.9,
+   "peso": 8.0,
    "cambio": 5.7,
    "inclinacion": null,
    "lado": "poco presente en ambos lados",
@@ -46,7 +46,7 @@
   {
    "id": "seguridad",
    "tema": "Seguridad y delincuencia",
-   "peso": 5.7,
+   "peso": 5.8,
    "cambio": 0.9,
    "inclinacion": null,
    "lado": "poco presente en ambos lados",
@@ -56,46 +56,46 @@
  "analisis": [
   {
    "titulo": "Los temas de la semana",
-   "texto": "El tema con más peso es deporte y espectáculos, con 24,1 % de todo lo publicado, seguido por medio ambiente y clima (10,4 %), aunque este último bajó 7,1 puntos frente a la semana anterior. Economía, trabajo y pensiones (9,6 %) y la agenda internacional (7,9 %, con un alza de 5,7 puntos) completan los temas más presentes. Seguridad, estilo de vida y vivienda quedan por debajo de 6 %."
+   "texto": "El tema con mayor peso fue deporte y espectáculos, con 23,7 % de todo lo publicado y una leve alza de 0,7 puntos. Le siguieron medio ambiente y clima (9,6 %), que bajó 8,1 puntos respecto de la semana anterior, y economía, trabajo y pensiones (9,5 %), que subió 1,3 puntos. Internacional fue el tema que más creció, con 5,7 puntos adicionales y un peso de 8,0 %."
   },
   {
    "titulo": "Quién los empuja",
-   "texto": "Anglo American encabeza las menciones con 1.260, seguido por el Gobierno / La Moneda (874) y José Antonio Kast (532). Carabineros subió 64 % y Gabriel Boric 181 %. Aparece como nuevo el actor Ministerio de Salud? No: Ministerio de Salud ya se nombraba (subió 36 %). En el conjunto de actores listados no hay nombres que surjan por primera vez esta semana."
+   "texto": "Anglo American fue el actor más nombrado, con 1.127 menciones, seguido por el Gobierno / La Moneda (820) y José Antonio Kast (520). Carabineros subió 46 % y Gabriel Boric 139 %. Aparecen sin historial previo en la semana anterior los actores que se registran como nuevos en la serie, y en este caso ninguno figura como nuevo en los datos de actores de la semana."
   },
   {
    "titulo": "Cómo lo cuenta cada lado",
-   "texto": "En la derecha digital, la agenda se concentra en el gobierno, el Mapocho con tono de crítica a la contraparte y el deporte, con titulares sobre Colo Colo y espectáculos. La izquierda digital se enfoca en el Mapocho como responsabilidad de Anglo American y en la agenda internacional sobre Cuba, con titulares que cuestionan al gobierno. Según los titulares de muestra, el ambientalismo habla de concentración de derechos de agua y de la contaminación del río, sin presencia de deporte o espectáculo."
+   "texto": "En medio ambiente, la derecha digital habla de la contaminación del Mapocho junto con la fragata portuguesa y las altas temperaturas, con titulares como «Anglo American: una catástrofe ambiental que desnuda la ética empresarial», que lo presenta como falta de ética empresarial. La izquierda digital se enfoca en el daño acumulado, con titulares como «Chile parte 2027 sin saber cuánto daño dejó Los Bronces en el Mapocho» y «Reprimen a quienes defienden el agua mientras Anglo American contamina el Mapocho». En internacional, la izquierda usa marcos de conflicto frente a Estados Unidos y en economía se presenta el arancel al cobre como golpe a la economía chilena, mientras la derecha lo toma como alerta económica. Son muestras de titulares y podrían no representar el conjunto."
   },
   {
    "titulo": "El ángulo ambiental",
-   "texto": "En medio ambiente y clima, el ambientalismo aporta 68 % de lo publicado, con actores como Anglo American, la Superintendencia del Medio Ambiente y las salmoneras. La narrativa del Mapocho cruza siete nichos y se centra en responsabilidad, con un fondo de US$100 millones anunciado por la empresa que el Gobierno considera insuficiente. También aparecen la contaminación por manganeso en el río Maipo, que se mueve en conflicto entre autoridades regionales y el gobierno, y los efectos de El Niño, con tendencia a la baja."
+   "texto": "El ambientalismo dedica 68,6 % de lo que publica a medio ambiente y aparece en la narrativa del Mapocho con piezas como «La violencia lenta del Mapocho». Sus actores más nombrados son Anglo American, la Superintendencia del Medio Ambiente y las salmoneras. La narrativa de Mapocho se cruza con los nichos de ambientalismo, farándula, finanzas, izquierda y regiones, y en la parte de soluciones aparecen los balances de fin de año de medio ambiente, minería y energía. El Niño también se registra en ambientalismo y regiones, con baja tendencia."
   },
   {
    "titulo": "Qué mirar la próxima semana",
-   "texto": "Conviene seguir la evolución de la narrativa sobre el Mapocho, que está en tendencia a la baja pero cruza varios nichos, y la de Estados Unidos y Cuba, que sube. También será relevante cómo se desarrolla la nueva agenda de aranceles al cobre chileno, que entra como tema nuevo y aparece solo en algunos nichos."
+   "texto": "Conviene observar si la crisis del Mapocho mantiene su cruce entre nichos o se apaga, ya que su tendencia figura como baja. También importará cómo evoluciona la narrativa sobre el arancel del 15 % al cobre, que aparece como nueva y tiene cobertura de izquierda y finanzas, y la posición de Chile sobre Cuba, cuya tendencia es al alza. Por último, si el tema de medio ambiente recupera peso tras la caída de esta semana."
   },
   {
    "titulo": "Con cautela",
-   "texto": "Los titulares citados son muestras y no representan el total de lo publicado. Las cifras de inclinación y de agenda describen la distribución de temas por nicho, no posturas. Trece fuentes fallaron o no trajeron datos esa semana, y la IA no pudo revisar dos narrativas candidatas, por lo que puede faltar alguna noticia. Las búsquedas en Google no se usan en esta minuta porque su medición está en revisión."
+   "texto": "Los titulares y actores por lado son muestras y no representan el total de lo publicado. Hay 25 fuentes sin datos en algún canal y el alcance regional puede estar subestimado. Medios como G5noticias, PrensaFútbol y El Ciudadano tienen baja cobertura de su feed, y doce fuentes bajaron más de 70 %, por lo que sus cifras podrían no estar completas. Los porcentajes miden agenda y no posturas, y la medida de búsquedas en Google está en revisión, por lo que no se usa aquí."
   }
  ],
  "por": "ia",
  "semana": "2026-S53",
- "fecha": "2027-01-01",
+ "fecha": "2027-01-02",
  "titulares": [
   {
-   "titulo": "Crisis del Mapocho: Gobierno activa mesa intersectorial para fortalecer la normativa sanitaria y ambiental",
-   "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNU2VJRmVLN2owc3VYSHFSQTZ1blJjLVhsNldoV3NqRUNDS29QWTZiTzdlTk4wWElEeUVWeWphbDl6X0tkMUUtWnNtdzI1VDdieVFSckZWcUw0eFdKSmNLTm1oMWx2RHV2SkJlSW9QQUJuOXpCVnRXZWs2cmVJdFVLeWRNNHhRQ1ZXZ25YSS1CV01QelBvYTE0S2JJZ21xcnFrTHd6WVBvQk9lVGRpX01IWWE2SUkyeXE5MFpSd3c2d3hhNy1TTnE2dU5nMlNNeUNmYWJkMlZaXzdRbng3NVo2V3NITFNCSmY1c1FWQWVzbmh1ZVJfZk9QaQ?oc=5",
+   "titulo": "Año Nuevo con calor extremo y más de 90 playas con prohibición de baño por fragata portuguesa",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQUFzcV9KYUloYUlLMjNBNzJzMUN3cmw4SmJLLUp2SUxsczNNTExlNkFiR3g1anpJVlZaYllHcXV0ckQyTVhwejhZU2VMbEpzZnVfUjZkUUlyNzdMRDBqRFBPNXd5VUN6Z19WZ0M3SlNYVG93UEFsNG5xUWhHd1JRQVVhTWZoQV94VnpCRFF4SWJXak5vNnRrUnJucnlsTkpYUUlwSFBuMG8ybzlseHh6RVVqUzlZN09Zc0w0UEwtNE5PSURTOEEweg?oc=5",
    "fuente": "Radio Agricultura",
-   "fecha": "2026-12-31",
+   "fecha": "2027-01-01",
    "lado": "derecha",
    "tema": "Medio ambiente y clima"
   },
   {
-   "titulo": "Chile parte 2027 sin saber cuánto daño dejó Los Bronces en el Mapocho",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNk1mcThKOHp5TGRLVFRnMlhoeGNSUGpmS2FPXzJWUGQ5OVVCVGVnN21ZNkRWaU5FNEkxSFppU3V3cV95UFVvNjEtOTF5VW11WFk3QnFkc2hXNUVxMnlyVDZRNHdRRFR0X1lvLUFOWWNOeXNHX2JJdDlZYVljRkhxYzR6dEhSSzdkZEl6WmV4aFNDYmd4dkhjeklLS0VOWXZJaGtOYWZibw?oc=5",
-   "fuente": "Interferencia",
-   "fecha": "2027-01-01",
+   "titulo": "Huellas que no se borran: el impacto de los vehículos en la biodiversidad costera",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOHhCVllvZTFsOUU5cGZMMzgyaEpIcExIcmF5cFZvUVFSZ3FzLVZwQ0U1akZGSW1ETm53MjFLb2R4S2JoTTR3ZFZzX01pdHVyaVNpeTUxalc1bnUxWWtQcExfd3plQkhqbEJrZzJKMkk5SlhLQ0QzbzJ3dHBEdFVtbG9IdDk1elljcTN5VGZPYkk5RmdtSW5UNWt0ajJudlBlb3BTQlhULTNjOVNSVkxTdkg0N1dSaEFvVVM0TE1Mc2tJZw?oc=5",
+   "fuente": "El Desconcierto",
+   "fecha": "2027-01-02",
    "lado": "izquierda",
    "tema": "Medio ambiente y clima"
   },
@@ -108,10 +108,10 @@
    "tema": "Economía, trabajo y pensiones"
   },
   {
-   "titulo": "2027: Más de 3 mil trabajadores del Estado quedarán sin empleo tras no renovación de contratos",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQclNrcTAwYWpCV1ZRRXhBVG1rTnF0M0ZGS2tYaEFPTDIzVjhwM3VGbXV2dVJNTWYtdjZnX0x6c1RiYVZnMlluTlV2YWFMVng2cTFqTDNIcHFHTnAzQUdZNzZQUDRGdkpkVTdUcWpJZ3luOHdzR0hLUnNEclJBQXdSVkNoMjJFSE5VQzNsSktqTy0wSXFYWGl2NnBMQ1RFNENLcldnaGRTTUFBOTY1OUh5RW5CRQ?oc=5",
-   "fuente": "El Siglo",
-   "fecha": "2026-12-31",
+   "titulo": "El arancel de Trump al cobre refinado podría encarecer en más de US$ 1.200 millones al año los envíos chilenos a Estados Unidos",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWFNzN1ZUaFlERV96X3Z0Qk5aQnFPQVhTSDI4WDVJZExwbnFkZVYxNzdQbnVZbGx2SWFxWGkyNFgzOFhfUFp1aXRETFhRcjVIaHlwdko1dDVXdVozSlhiS2p5NHZtZFVxWV8xSEZEa0NuNEJjQ05yem53VmVYSlFBX3dnNHltdWxIN01maW1jSlZDWWlTUDd1am9pb1RfUGktOHkwbkVJLTlRakEtWVdObmhaVE1IOXVlTTF1VHB4bjY?oc=5",
+   "fuente": "Interferencia",
+   "fecha": "2027-01-02",
    "lado": "izquierda",
    "tema": "Economía, trabajo y pensiones"
   }

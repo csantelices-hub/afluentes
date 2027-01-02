@@ -77,5 +77,45 @@
    ],
    "motivo": "no se revisó (tope de rescates)"
   }
+ ],
+ "2027-01-02": [
+  {
+   "hecho": "Hasta un 8,5% más caros: Peajes y TAG estrenan nuevas tarifas este 2027",
+   "medios": 26,
+   "tema": "economia",
+   "palabras": [
+    "peaj",
+    "tag",
+    "tarifa",
+    "alza"
+   ],
+   "motivo": "rescatada"
+  },
+  {
+   "hecho": "Arica y Parinacota fin de año con menos desempleo, pero aumenta la informalidad laboral",
+   "medios": 25,
+   "tema": "economia",
+   "palabras": [
+    "ine",
+    "informalidad",
+    "desempleo",
+    "laboral",
+    "trimestre"
+   ],
+   "motivo": "rescatada"
+  },
+  {
+   "hecho": "Damián Pizarro detenido tras accidente y denuncia de fuga en Año Nuevo 2027",
+   "medios": 23,
+   "tema": "vivienda_ciudad",
+   "palabras": [
+    "damian",
+    "pizarro",
+    "accidente",
+    "detenido",
+    "fuga"
+   ],
+   "motivo": "sin cupo: hay otras más habladas"
+  }
  ]
 }
