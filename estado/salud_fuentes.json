@@ -16166,10 +16166,10 @@
     "promedio": 0.0
    },
    "instagram": {
-    "revisado": "2027-01-01",
+    "revisado": "2027-01-02",
     "ultimo_conteo": 5,
     "error": null,
-    "ultimo_dato": "2027-01-01",
+    "ultimo_dato": "2027-01-02",
     "caida": false,
     "promedio": 5.0,
     "diagnostico": {
@@ -16178,8 +16178,8 @@
      "viejas": 20,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-30",
-     "mas_reciente": "2027-01-01",
+     "limite": "2026-12-31",
+     "mas_reciente": "2027-01-02",
      "mas_antigua": "2026-12-20"
     },
     "cuenta": "ratacl"
@@ -17694,19 +17694,19 @@
   "nicho": "jovenes",
   "canales": {
    "instagram": {
-    "revisado": "2027-01-01",
+    "revisado": "2027-01-02",
     "ultimo_conteo": 1,
     "error": null,
-    "ultimo_dato": "2027-01-01",
+    "ultimo_dato": "2027-01-02",
     "caida": false,
-    "promedio": 0.2,
+    "promedio": 0.4,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 24,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-28",
+     "limite": "2026-12-31",
      "mas_reciente": "2026-12-31",
      "mas_antigua": "2026-02-28"
     },
@@ -19942,19 +19942,19 @@
     "ultimo_dato": "2026-12-24"
    },
    "instagram": {
-    "revisado": "2027-01-01",
+    "revisado": "2027-01-02",
     "ultimo_conteo": 2,
     "error": null,
-    "ultimo_dato": "2027-01-01",
+    "ultimo_dato": "2027-01-02",
     "caida": false,
-    "promedio": 3.4,
+    "promedio": 3.1,
     "diagnostico": {
      "entregadas": 25,
      "pedidas": 25,
      "viejas": 23,
      "sin_texto": 0,
      "sin_media": false,
-     "limite": "2026-12-30",
+     "limite": "2026-12-31",
      "mas_reciente": "2027-01-01",
      "mas_antigua": "2026-12-10"
     },
